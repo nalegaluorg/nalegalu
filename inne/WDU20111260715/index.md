@@ -24,8 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-05-12 |
 | Data wydania | 2011-06-17 |
-| Wejście w życie | 2011-12-18 |
-| Ostatnia zmiana | 2025-10-23 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111260715) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/715/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -89,8 +88,7 @@ source: pdf
 
 - **1)** konsument – konsument w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny;
 - **2)** kredytodawca – przedsiębiorca w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, który w zakresie swojej działalności gospodarczej lub zawodowej, udziela lub daje przyrzeczenie udzielenia konsumentowi kredytu;
-- **2a)** instytucja pożyczkowa – kredytodawca inny niż: zm. ), o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069) w zakresie, w jakim udziela kredytu płatniczego, o którym mowa w art. 74 ust. 3 tej ustawy;
-    - **a)** bank krajowy, bank zagraniczny, oddział banku zagranicznego, instytucja kredytowa lub oddział instytucji kredytowej w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn.
+- **2a)** instytucja pożyczkowa – kredytodawca inny niż: [a) bank krajowy, bank zagraniczny, oddział banku zagranicznego, instytucja kredytowa lub oddział instytucji kredytowej w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ),] <a) bank krajowy, bank zagraniczny, oddział z państwa trzeciego, instytucja kredytowa lub oddział instytucji kredytowej, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069) w zakresie, w jakim udziela kredytu płatniczego, o którym mowa w art. 74 ust. 3 tej ustawy;
     - **b)** spółdzielcza kasa oszczędnościowo-kredytowa oraz Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa,
     - **c)** podmiot, którego działalność polega na udzielaniu kredytów konsumenckich w postaci odroczenia zapłaty ceny lub wynagrodzenia na zakup oferowanych przez niego towarów i usług,
     - **d)** krajowa instytucja płatnicza, mała instytucja płatnicza, krajowa instytucja pieniądza elektronicznego, unijna instytucja płatnicza lub unijna instytucja pieniądza elektronicznego, w rozumieniu ustawy z dnia 19 sierpnia 2011 r.
@@ -516,7 +514,7 @@ source: pdf
 
 3. Pozaodsetkowe koszty kredytu wynikające z umowy o kredyt konsumencki nie należą się w części przekraczającej maksymalną wysokość pozaodsetkowych kosztów kredytu obliczoną w sposób określony w ust. 1–2.
 
-4. Przepisów art. 720 2 –720 Kodeksu cywilnego nie stosuje się do umowy pożyczki pieniężnej udzielanej przez instytucję pożyczkową na podstawie przepisów niniejszej ustawy.
+4. Przepisów art. 720 –720 Kodeksu cywilnego nie stosuje się do umowy pożyczki pieniężnej udzielanej przez instytucję pożyczkową na podstawie przepisów niniejszej ustawy.
 
 **Art. 36b.** W przypadku odroczenia spłaty zadłużenia wynikającego z umowy o kredyt konsumencki w okresie 120 dni od dnia wypłaty tego kredytu:
 
@@ -1031,7 +1029,5 @@ source: pdf
 
 **Art. 67.** Traci moc ustawa z dnia 20 lipca 2001 r. o kredycie konsumenckim (Dz. U. poz. 1081, z późn. zm. ).
 
-**Art. 68.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia .
-
-## Załączniki do ustawy z dnia 12 maja (Dz. U. z 2025 r. poz. 1362) Załącznik Załącznik Załącznik Załącznik
+**Art. 68.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia . Załączniki do ustawy z dnia 12 maja (Dz. U. z 2025 r. poz. 1362) Załącznik Załącznik Załącznik Załącznik
 

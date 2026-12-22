@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1982-01-26 |
 | Data wydania | 1982-02-01 |
-| Ostatnia zmiana | 2026-04-27 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19820030019) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1982/19/text.pdf) |
 
 #### Rozdział 1 Postanowienia wstępne
@@ -1687,7 +1687,8 @@ source: pdf
 - **3)** tygodniowy obowiązkowy wymiar godzin zajęć:
     - **a)** nauczycieli szkół niewymienionych w ust. 3, nauczycieli szkół, o których mowa w art. 1 ust. 2 pkt 1a, nauczycieli prowadzących kształcenie w formie zaocznej, nauczycieli kolegiów pracowników służb społecznych, nauczycieli kształcenia na odległość, bibliotekarzy bibliotek pedagogicznych oraz zasady zaliczania do wymiaru godzin poszczególnych zajęć w formie zaocznej i w kształceniu na odległość,
     - **b)** pedagogów, pedagogów specjalnych, psychologów, logopedów, terapeutów pedagogicznych, doradców zawodowych, z wyjątkiem nauczycieli zatrudnionych w poradniach psychologiczno-pedagogicznych, z tym że wymiar ten nie może przekraczać 22 godzin,
-    - **c)** nauczycieli przedszkoli i innych placówek przedszkolnych pracujących z grupami obejmującymi dzieci 6-letnie i dzieci młodsze, z tym że wymiar ten nie może przekraczać 25 godzin, [d) nauczycieli praktycznej nauki zawodu we wszystkich typach szkół i na kwalifikacyjnych kursach zawodowych, z tym że wymiar ten nie może przekraczać 20 godzin.] 7a. Zajęcia i czynności realizowane w ramach czasu pracy nauczyciela, o których mowa w ust. 2 pkt 1, są rejestrowane i rozliczane w okresach tygodniowych odpowiednio w dziennikach lekcyjnych lub dziennikach zajęć.
+    - **c)** nauczycieli przedszkoli i innych placówek przedszkolnych pracujących z grupami obejmującymi dzieci 6-letnie i dzieci młodsze, z tym że wymiar ten nie może przekraczać 25 godzin,
+    - **d)** (uchylona) 7a. Zajęcia i czynności realizowane w ramach czasu pracy nauczyciela, o których mowa w ust. 2 pkt 1, są rejestrowane i rozliczane w okresach tygodniowych odpowiednio w dziennikach lekcyjnych lub dziennikach zajęć.
 
 7b. Minister właściwy do spraw oświaty i wychowania, a w stosunku do nauczycieli zatrudnionych w okręgowych ośrodkach wychowawczych, zakładach poprawczych i schroniskach dla nieletnich – Minister Sprawiedliwości, określą, w drodze rozporządzeń, wykaz zajęć prowadzonych bezpośrednio z uczniami lub wychowankami albo na ich rzecz, o których mowa w ust. 2 pkt 1, przez nauczycieli, o których mowa w ust. 3 w tabeli w lp. 11 i ust. 7 pkt 3 lit. b, uwzględniając zróżnicowaną specyfikę szkół i placówek.
 
@@ -2088,15 +2089,17 @@ source: pdf
 
 5. Środki na realizację zadania, o którym mowa w ust. 4, w budżetach poszczególnych wojewodów wyodrębnia się w wysokości proporcjonalnej do liczby nauczycieli zatrudnionych w województwie, ustalonej na podstawie danych systemu informacji oświatowej.
 
-6. Ze środków, o których mowa w ust. 4, wojewoda udziela jednostkom samorządu terytorialnego prowadzącym placówki doskonalenia nauczycieli zatrudniające doradców metodycznych, o których mowa w art. 183 ust. 4 ustawy – Prawo oświatowe, dotacji na finansowanie wydatków związanych z zatrudnieniem nauczycieli w celu realizacji zadań doradcy metodycznego. Przekazanie dotacji następuje na podstawie umowy.
+6. Ze środków, o których mowa w ust. 4, wojewoda udziela jednostkom samorządu terytorialnego prowadzącym placówki doskonalenia nauczycieli zatrudniające doradców metodycznych, o których mowa w art. 183 ust. 4 ustawy – Prawo oświatowe, dotacji na finansowanie wydatków związanych z zatrudnieniem nauczycieli w celu realizacji zadań doradcy metodycznego. Przekazanie dotacji następuje na podstawie umowy. [7. W budżecie ministra właściwego do spraw oświaty i wychowania wyodrębnia się środki na realizację ogólnokrajowych zadań w zakresie doskonalenia zawodowego nauczycieli, w łącznej wysokości 2700 średnich wynagrodzeń nauczyciela dyplomowanego, z zastrzeżeniem ust. 8.] <7. W budżecie ministra właściwego do spraw oświaty i wychowania wyodrębnia się środki na realizację ogólnokrajowych zadań w zakresie doskonalenia zawodowego nauczycieli, w łącznej wysokości 3000 średnich wynagrodzeń nauczyciela dyplomowanego, z zastrzeżeniem ust. 8.>
 
-7. W budżecie ministra właściwego do spraw oświaty i wychowania wyodrębnia się środki na realizację ogólnokrajowych zadań w zakresie doskonalenia zawodowego nauczycieli, w łącznej wysokości 2700 średnich wynagrodzeń nauczyciela dyplomowanego, z zastrzeżeniem ust. 8.
-
-8. Przepis ust. 7 nie obejmuje finansowania publicznych placówek doskonalenia nauczycieli o zasięgu ogólnokrajowym prowadzonych przez ministra właściwego do spraw oświaty i wychowania.
-
-8a. Ze środków, o których mowa w ust. 7, dofinansowuje się:
+8. Przepis ust. 7 nie obejmuje finansowania publicznych placówek doskonalenia nauczycieli o zasięgu ogólnokrajowym prowadzonych przez ministra właściwego do spraw oświaty i wychowania. [8a. Ze środków, o których mowa w ust. 7, dofinansowuje się:
 
 - **1)** centralne programy kształcenia i doskonalenia zawodowego nauczycieli;
+- **2)** zadania w zakresie kształcenia i doskonalenia zawodowego nauczycieli, zlecane uczelniom lub innym podmiotom.] <8a. Ze środków, o których mowa w ust. 7, dofinansowuje się:
+- **1)** centralne programy kształcenia i doskonalenia zawodowego nauczycieli, a w szczególności szkolenia dla nauczycieli w zakresie nauczania:
+    - **a)** przedmiotów przyrodniczych, matematyki, technologii,
+    - **b)** interdyscyplinarnego przedmiotów przyrodniczych i ścisłych,
+    - **c)** poprzez eksperyment, praktyczne rozwiązywanie problemów i wykorzystanie metod doświadczalnych;
+
 - **2)** zadania w zakresie kształcenia i doskonalenia zawodowego nauczycieli, zlecane uczelniom lub innym podmiotom.
 
 9. (uchylony)

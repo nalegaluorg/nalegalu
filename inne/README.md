@@ -2,10 +2,635 @@
 
 Akty prawne z dziedziny: **Inne**.
 
-Łącznie: **19411** aktów
+Łącznie: **19835** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001728](WDU20260001728/index.md) | Ustawa z dnia 6 listopada 2026 r. zmieniająca ustawę o zmianie ustawy - Pra | Ustawa | obowiązujący |  |
+| [WDU20260001726](WDU20260001726/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 grudn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001725](WDU20260001725/index.md) | Rozporządzenie Rady Ministrów z dnia 14 grudnia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001723](WDU20260001723/index.md) | Rozporządzenie Ministra Infrastruktury oraz Ministra Finansów i Gospodarki  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001722](WDU20260001722/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001721](WDU20260001721/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001719](WDU20260001719/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001717](WDU20260001717/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 grudnia 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001716](WDU20260001716/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 3 grudnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001714](WDU20260001714/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001713](WDU20260001713/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o świadczeniach opieki  | Ustawa | obowiązujący |  |
+| [WDU20260001710](WDU20260001710/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001709](WDU20260001709/index.md) | Ustawa z dnia 19 listopada 2026 r. o usprawnieniu procesu inwestycyjnego w  | Ustawa | obowiązujący |  |
+| [WDU20260001708](WDU20260001708/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 11 grudnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001707](WDU20260001707/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001706](WDU20260001706/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001704](WDU20260001704/index.md) | Rozporządzenie Rady Ministrów z dnia 15 grudnia 2026 r. w sprawie wydatków  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001703](WDU20260001703/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o wychowaniu w trzeźwoś | Ustawa | obowiązujący |  |
+| [WDU20260001702](WDU20260001702/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001701](WDU20260001701/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 grudnia 2026 r. w spraw | Obwieszczenie | obowiązujący |  |
+| [WDU20260001700](WDU20260001700/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 grudnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001699](WDU20260001699/index.md) | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001697](WDU20260001697/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001694](WDU20260001694/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 2 grudnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001693](WDU20260001693/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001692](WDU20260001692/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001691](WDU20260001691/index.md) | Rozporządzenie Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001690](WDU20260001690/index.md) | Rozporządzenie Rady Ministrów z dnia 8 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001689](WDU20260001689/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001687](WDU20260001687/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001686](WDU20260001686/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o ochronie przyrody ora | Ustawa | obowiązujący |  |
+| [WDU20260001685](WDU20260001685/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001683](WDU20260001683/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 27 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001682](WDU20260001682/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001681](WDU20260001681/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001680](WDU20260001680/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o finansowym wsparciu n | Ustawa | obowiązujący |  |
+| [WDU20260001678](WDU20260001678/index.md) | Rozporządzenie Ministra Energii z dnia 9 grudnia 2026 r. w sprawie warunków | Rozporządzenie | obowiązujący |  |
+| [WDU20260001677](WDU20260001677/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001676](WDU20260001676/index.md) | Rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. w sprawie szczegółow | Rozporządzenie | obowiązujący |  |
+| [WDU20260001675](WDU20260001675/index.md) | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środowiska z dnia 5 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001674](WDU20260001674/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001673](WDU20260001673/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 25 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20260001672](WDU20260001672/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 9 grudnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001671](WDU20260001671/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001670](WDU20260001670/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 4 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001668](WDU20260001668/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o ubezpieczeniach gw | Ustawa | obowiązujący |  |
+| [WDU20260001667](WDU20260001667/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001666](WDU20260001666/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001663](WDU20260001663/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 8 grudnia 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001662](WDU20260001662/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001661](WDU20260001661/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001660](WDU20260001660/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001659](WDU20260001659/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001658](WDU20260001658/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001656](WDU20260001656/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o ewidencji ludności | Ustawa | obowiązujący |  |
+| [WDU20260001655](WDU20260001655/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001654](WDU20260001654/index.md) | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001653](WDU20260001653/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001652](WDU20260001652/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001649](WDU20260001649/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 grudnia 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001648](WDU20260001648/index.md) | Obwieszczenie Ministra Edukacji z dnia 25 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
+| [WDU20260001647](WDU20260001647/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 30 listopada 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260001646](WDU20260001646/index.md) | Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o Straży Granicznej oraz | Ustawa | obowiązujący |  |
+| [WDU20260001645](WDU20260001645/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001644](WDU20260001644/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001643](WDU20260001643/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001642](WDU20260001642/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001641](WDU20260001641/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001640](WDU20260001640/index.md) | Rozporządzenie Ministra Zdrowia z dnia 30 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001639](WDU20260001639/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. w sprawie rejestru | Rozporządzenie | obowiązujący |  |
+| [WDU20260001638](WDU20260001638/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001637](WDU20260001637/index.md) | Rozporządzenie Rady Ministrów z dnia 25 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001634](WDU20260001634/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001633](WDU20260001633/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 24 listopada 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001631](WDU20260001631/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 26 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001630](WDU20260001630/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001629](WDU20260001629/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001627](WDU20260001627/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001626](WDU20260001626/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001625](WDU20260001625/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001624](WDU20260001624/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001623](WDU20260001623/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001622](WDU20260001622/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001621](WDU20260001621/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo o ustroju sąd | Ustawa | obowiązujący |  |
+| [WDU20260001620](WDU20260001620/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001619](WDU20260001619/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 grudnia 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001618](WDU20260001618/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o świadczeniach opie | Ustawa | obowiązujący |  |
+| [WDU20260001616](WDU20260001616/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001615](WDU20260001615/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001614](WDU20260001614/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001613](WDU20260001613/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001612](WDU20260001612/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 30 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001609](WDU20260001609/index.md) | Ustawa z dnia 8 października 2026 r. o pomocy beneficjentom - osobom fizycz | Ustawa | obowiązujący |  |
+| [WDU20260001607](WDU20260001607/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działalności leczn | Ustawa | obowiązujący |  |
+| [WDU20260001606](WDU20260001606/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001605](WDU20260001605/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o postępowaniu w spr | Ustawa | obowiązujący |  |
+| [WDU20260001603](WDU20260001603/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20260001602](WDU20260001602/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 listopada 2026 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
+| [WDU20260001598](WDU20260001598/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001597](WDU20260001597/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001595](WDU20260001595/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001593](WDU20260001593/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001591](WDU20260001591/index.md) | Ustawa z dnia 22 października 2026 r. zmieniająca ustawę o zmianie ustawy o | Ustawa | obowiązujący |  |
+| [WDU20260001590](WDU20260001590/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o służbie zagraniczn | Ustawa | obowiązujący |  |
+| [WDU20260001589](WDU20260001589/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 19 listopada 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001588](WDU20260001588/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001587](WDU20260001587/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001584](WDU20260001584/index.md) | Ustawa z dnia 5 listopada 2026 r. o wsparciu przedsiębiorców sektorów energ | Ustawa | obowiązujący |  |
+| [WDU20260001583](WDU20260001583/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001582](WDU20260001582/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001580](WDU20260001580/index.md) | Rozporządzenie Rady Ministrów z dnia 26 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001579](WDU20260001579/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001578](WDU20260001578/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001576](WDU20260001576/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001575](WDU20260001575/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001573](WDU20260001573/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001572](WDU20260001572/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 listopada 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001571](WDU20260001571/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001570](WDU20260001570/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001569](WDU20260001569/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001568](WDU20260001568/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001567](WDU20260001567/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. w sprawie świad | Rozporządzenie | obowiązujący |  |
+| [WDU20260001559](WDU20260001559/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001558](WDU20260001558/index.md) | Obwieszczenie Ministra Edukacji z dnia 18 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
+| [WDU20260001557](WDU20260001557/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001556](WDU20260001556/index.md) | Ustawa z dnia 22 października 2026 r. o asystencji osobistej osób z niepełn | Ustawa | obowiązujący |  |
+| [WDU20260001555](WDU20260001555/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001554](WDU20260001554/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001553](WDU20260001553/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001551](WDU20260001551/index.md) | Poprawki do Załącznika do Międzynarodowej konwencji o wymaganiach w zakresi | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001549](WDU20260001549/index.md) | Rozporządzenie Rady Ministrów z dnia 24 listopada 2026 r. w sprawie minimal | Rozporządzenie | obowiązujący |  |
+| [WDU20260001547](WDU20260001547/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 4 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001546](WDU20260001546/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001544](WDU20260001544/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 23 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001543](WDU20260001543/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20260001542](WDU20260001542/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o wspieraniu nowych  | Ustawa | obowiązujący |  |
+| [WDU20260001540](WDU20260001540/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku akcyzowym  | Ustawa | obowiązujący |  |
+| [WDU20260001538](WDU20260001538/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 5 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001536](WDU20260001536/index.md) | Rozporządzenie Ministra Zdrowia z dnia 18 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001535](WDU20260001535/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001534](WDU20260001534/index.md) | Obwieszczenie Ministra Edukacji z dnia 12 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
+| [WDU20260001533](WDU20260001533/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001532](WDU20260001532/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 22 października 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001531](WDU20260001531/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 18 listopada 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001530](WDU20260001530/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 16 listopada 2026 r. w sprawie sz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001529](WDU20260001529/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001528](WDU20260001528/index.md) | Rozporządzenie Ministra Edukacji z dnia 16 listopada 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001527](WDU20260001527/index.md) | Ustawa z dnia 22 października 2026 r. zmieniająca niektóre ustawy w celu wy | Ustawa | obowiązujący |  |
+| [WDU20260001526](WDU20260001526/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001523](WDU20260001523/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 listopada 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001522](WDU20260001522/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o finansowym wspiera | Ustawa | obowiązujący |  |
+| [WDU20260001521](WDU20260001521/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. w sprawie zapot | Rozporządzenie | obowiązujący |  |
+| [WDU20260001520](WDU20260001520/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 listopada 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001519](WDU20260001519/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001518](WDU20260001518/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Prawo farmaceutycz | Ustawa | obowiązujący |  |
+| [WDU20260001517](WDU20260001517/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działaniach antyte | Ustawa | obowiązujący |  |
+| [WDU20260001516](WDU20260001516/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001515](WDU20260001515/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001514](WDU20260001514/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o Centralnym Porcie  | Ustawa | obowiązujący |  |
+| [WDU20260001513](WDU20260001513/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001512](WDU20260001512/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 15 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001511](WDU20260001511/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001510](WDU20260001510/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001508](WDU20260001508/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001507](WDU20260001507/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001506](WDU20260001506/index.md) | Obwieszczenie Ministra Edukacji z dnia 29 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001505](WDU20260001505/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001504](WDU20260001504/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001500](WDU20260001500/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 12 listopada 2026 r. w sprawie ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001499](WDU20260001499/index.md) | Obwieszczenie Ministra Edukacji z dnia 20 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001498](WDU20260001498/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
+| [WDU20260001497](WDU20260001497/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 5 listopada 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001496](WDU20260001496/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001495](WDU20260001495/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001493](WDU20260001493/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 listopada 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001492](WDU20260001492/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001491](WDU20260001491/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001490](WDU20260001490/index.md) | Obwieszczenie Ministra Zdrowia z dnia 4 listopada 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001486](WDU20260001486/index.md) | Rozporządzenie Rady Ministrów z dnia 9 listopada 2026 r. w sprawie zapewnie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001485](WDU20260001485/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001483](WDU20260001483/index.md) | Obwieszczenie Ministra Edukacji z dnia 28 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001482](WDU20260001482/index.md) | Rozporządzenie Rady Ministrów z dnia 5 listopada 2026 r. w sprawie Krajowej | Rozporządzenie | obowiązujący |  |
+| [WDU20260001481](WDU20260001481/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001480](WDU20260001480/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 listopa | Rozporządzenie | obowiązujący |  |
+| [WDU20260001477](WDU20260001477/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o prawie autorskim i pra | Ustawa | obowiązujący |  |
+| [WDU20260001476](WDU20260001476/index.md) | Ustawa z dnia 18 września 2026 r. o umorzeniu należności dochodzonych przez | Ustawa | obowiązujący |  |
+| [WDU20260001475](WDU20260001475/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie wyma | Rozporządzenie | obowiązujący |  |
+| [WDU20260001474](WDU20260001474/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001473](WDU20260001473/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001472](WDU20260001472/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001470](WDU20260001470/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
+| [WDU20260001468](WDU20260001468/index.md) | Poprawki do Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządz | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001466](WDU20260001466/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo o ruchu drogo | Ustawa | obowiązujący |  |
+| [WDU20260001465](WDU20260001465/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 listopada 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001464](WDU20260001464/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 2 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001463](WDU20260001463/index.md) | Rozporządzenie Ministra Edukacji z dnia 29 października 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001461](WDU20260001461/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 21 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001459](WDU20260001459/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001458](WDU20260001458/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001457](WDU20260001457/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 23 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001456](WDU20260001456/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 21 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001455](WDU20260001455/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 15 października 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260001454](WDU20260001454/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 30 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001451](WDU20260001451/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001450](WDU20260001450/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001449](WDU20260001449/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001448](WDU20260001448/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001445](WDU20260001445/index.md) | Obwieszczenie Ministra Edukacji z dnia 22 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001443](WDU20260001443/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001442](WDU20260001442/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001439](WDU20260001439/index.md) | Ustawa z dnia 18 września 2026 r. o ratyfikacji Międzynarodowej konwencji z | Ustawa | obowiązujący |  |
+| [WDU20260001438](WDU20260001438/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001437](WDU20260001437/index.md) | Rozporządzenie Rady Ministrów z dnia 23 października 2026 r. w sprawie plan | Rozporządzenie | obowiązujący |  |
+| [WDU20260001436](WDU20260001436/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001434](WDU20260001434/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001433](WDU20260001433/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001431](WDU20260001431/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001430](WDU20260001430/index.md) | Rozporządzenie Rady Ministrów z dnia 27 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001429](WDU20260001429/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001428](WDU20260001428/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 września 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001427](WDU20260001427/index.md) | Obwieszczenie Ministra Edukacji z dnia 19 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001425](WDU20260001425/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 15 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001424](WDU20260001424/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001422](WDU20260001422/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001421](WDU20260001421/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001420](WDU20260001420/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 października 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001418](WDU20260001418/index.md) | Rozporządzenie Ministra Energii z dnia 20 października 2026 r. w sprawie sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001417](WDU20260001417/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 26 października 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001416](WDU20260001416/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r. | Obwieszczenie | obowiązujący |  |
+| [WDU20260001414](WDU20260001414/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001413](WDU20260001413/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001412](WDU20260001412/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001411](WDU20260001411/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 22 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001410](WDU20260001410/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001409](WDU20260001409/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001408](WDU20260001408/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001406](WDU20260001406/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001405](WDU20260001405/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r. | Obwieszczenie | obowiązujący |  |
+| [WDU20260001403](WDU20260001403/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001402](WDU20260001402/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001400](WDU20260001400/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001399](WDU20260001399/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001398](WDU20260001398/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym | Ustawa | obowiązujący |  |
+| [WDU20260001397](WDU20260001397/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 8 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001396](WDU20260001396/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001395](WDU20260001395/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001394](WDU20260001394/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001392](WDU20260001392/index.md) | Rozporządzenie Rady Ministrów z dnia 19 października 2026 r. w sprawie zgła | Rozporządzenie | obowiązujący |  |
+| [WDU20260001390](WDU20260001390/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001389](WDU20260001389/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 18 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001388](WDU20260001388/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 13 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001387](WDU20260001387/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 9 października 2026 r. w spraw | Obwieszczenie | obowiązujący |  |
+| [WDU20260001384](WDU20260001384/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001381](WDU20260001381/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 2 października 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001376](WDU20260001376/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 13 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001375](WDU20260001375/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001373](WDU20260001373/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001370](WDU20260001370/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001368](WDU20260001368/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Gabinetem Ministrów Ukrainy | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001367](WDU20260001367/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 października 2026 r. w  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001366](WDU20260001366/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001365](WDU20260001365/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001364](WDU20260001364/index.md) | Obwieszczenie Ministra Zdrowia z dnia 2 października 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
+| [WDU20260001363](WDU20260001363/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001361](WDU20260001361/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001357](WDU20260001357/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 9 października 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001356](WDU20260001356/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 października 2026 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001355](WDU20260001355/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 7 października 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001353](WDU20260001353/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o przeciwdziałaniu nieucz | Ustawa | obowiązujący |  |
+| [WDU20260001352](WDU20260001352/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 22 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001351](WDU20260001351/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001349](WDU20260001349/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o szczególnych rozwiązani | Ustawa | obowiązujący |  |
+| [WDU20260001347](WDU20260001347/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o odnawialnych źródłach e | Ustawa | obowiązujący |  |
+| [WDU20260001346](WDU20260001346/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 22 września 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001344](WDU20260001344/index.md) | Traktat o wzajemnych stosunkach i współpracy w Azji Południowo-Wschodniej,  | Traktat | obowiązujący |  |
+| [WDU20260001343](WDU20260001343/index.md) | Ustawa z dnia 18 września 2026 r. o szczególnych rozwiązaniach związanych z | Ustawa | obowiązujący |  |
+| [WDU20260001341](WDU20260001341/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 września 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001339](WDU20260001339/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 października 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001336](WDU20260001336/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001333](WDU20260001333/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001332](WDU20260001332/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001331](WDU20260001331/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001330](WDU20260001330/index.md) | Rozporządzenie Ministra Zdrowia z dnia 8 października 2026 r. zmieniające r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001329](WDU20260001329/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 6 października 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001328](WDU20260001328/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001327](WDU20260001327/index.md) | Rozporządzenie Rady Ministrów z dnia 13 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001325](WDU20260001325/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001324](WDU20260001324/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001323](WDU20260001323/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 październ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001322](WDU20260001322/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 września 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001321](WDU20260001321/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001318](WDU20260001318/index.md) | Porozumienie wykonawcze między Rządem Rzeczypospolitej Polskiej a Rządem St | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001317](WDU20260001317/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 paździe | Rozporządzenie | obowiązujący |  |
+| [WDU20260001316](WDU20260001316/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 wrze | Rozporządzenie | obowiązujący |  |
+| [WDU20260001315](WDU20260001315/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001314](WDU20260001314/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 1 października 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001313](WDU20260001313/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001312](WDU20260001312/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 października 2026 r. zmieniające r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001311](WDU20260001311/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001310](WDU20260001310/index.md) | Obwieszczenie Ministra Zdrowia z dnia 16 września 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001309](WDU20260001309/index.md) | Rozporządzenie Rady Ministrów z dnia 2 października 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001306](WDU20260001306/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001305](WDU20260001305/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001304](WDU20260001304/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001301](WDU20260001301/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 30 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001300](WDU20260001300/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 25 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001299](WDU20260001299/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001298](WDU20260001298/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 15 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001297](WDU20260001297/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001296](WDU20260001296/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o świadczeniu usług drogą | Ustawa | obowiązujący |  |
+| [WDU20260001295](WDU20260001295/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 24 września 2026 r. w sprawie pos | Rozporządzenie | obowiązujący |  |
+| [WDU20260001294](WDU20260001294/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 września 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001293](WDU20260001293/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001292](WDU20260001292/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 17 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001291](WDU20260001291/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 września 2026 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001290](WDU20260001290/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Prawo o adwokaturze ora | Ustawa | obowiązujący |  |
+| [WDU20260001289](WDU20260001289/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001288](WDU20260001288/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001287](WDU20260001287/index.md) | Ustawa z dnia 18 września 2026 r. o podatku od nadzwyczajnych zysków osiągn | Ustawa | obowiązujący |  |
+| [WDU20260001286](WDU20260001286/index.md) | Rozporządzenie Ministra Zdrowia z dnia 29 września 2026 r. w sprawie określ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001285](WDU20260001285/index.md) | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środowiska z dnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001284](WDU20260001284/index.md) | Rozporządzenie Ministra Energii z dnia 24 września 2026 r. w sprawie przyzn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001283](WDU20260001283/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001282](WDU20260001282/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001281](WDU20260001281/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustaw w celu wzmocnienia nadzoru | Ustawa | obowiązujący |  |
+| [WDU20260001280](WDU20260001280/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001278](WDU20260001278/index.md) | Rozporządzenie Rady Ministrów z dnia 29 września 2026 r. w sprawie realizac | Rozporządzenie | obowiązujący |  |
+| [WDU20260001276](WDU20260001276/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001275](WDU20260001275/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001274](WDU20260001274/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001272](WDU20260001272/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001271](WDU20260001271/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001269](WDU20260001269/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 23 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001268](WDU20260001268/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001267](WDU20260001267/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001266](WDU20260001266/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001265](WDU20260001265/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 16 września 2026 r. w sprawie szc | Rozporządzenie | obowiązujący |  |
+| [WDU20260001264](WDU20260001264/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001262](WDU20260001262/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001260](WDU20260001260/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001259](WDU20260001259/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001257](WDU20260001257/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001256](WDU20260001256/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001254](WDU20260001254/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001252](WDU20260001252/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001251](WDU20260001251/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 11 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001250](WDU20260001250/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001249](WDU20260001249/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 22 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001248](WDU20260001248/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 22 września 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001247](WDU20260001247/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001246](WDU20260001246/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 września 2026 r. w sprawie świadc | Rozporządzenie | obowiązujący |  |
+| [WDU20260001244](WDU20260001244/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001243](WDU20260001243/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001242](WDU20260001242/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001240](WDU20260001240/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001239](WDU20260001239/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001238](WDU20260001238/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001237](WDU20260001237/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001236](WDU20260001236/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 2 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001235](WDU20260001235/index.md) | Rozporządzenie Rady Ministrów z dnia 17 września 2026 r. w sprawie ustanowi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001234](WDU20260001234/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001233](WDU20260001233/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 września 2026 r. w sprawie wzoru  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001231](WDU20260001231/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001230](WDU20260001230/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001229](WDU20260001229/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001228](WDU20260001228/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001227](WDU20260001227/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001226](WDU20260001226/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001225](WDU20260001225/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 września 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001223](WDU20260001223/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001222](WDU20260001222/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001221](WDU20260001221/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 8 września 2026 r. w sprawie prze | Rozporządzenie | obowiązujący |  |
+| [WDU20260001220](WDU20260001220/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001219](WDU20260001219/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 11 września  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001218](WDU20260001218/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001216](WDU20260001216/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001211](WDU20260001211/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 11 wrze | Rozporządzenie | obowiązujący |  |
+| [WDU20260001210](WDU20260001210/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001209](WDU20260001209/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 8 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001208](WDU20260001208/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001207](WDU20260001207/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 sierpnia 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001205](WDU20260001205/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001204](WDU20260001204/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001203](WDU20260001203/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 września 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001202](WDU20260001202/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 7 lipca 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001201](WDU20260001201/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001198](WDU20260001198/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 2 września 2026  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001196](WDU20260001196/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001195](WDU20260001195/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001193](WDU20260001193/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 4 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001192](WDU20260001192/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001191](WDU20260001191/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001189](WDU20260001189/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 20 sierpnia 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001188](WDU20260001188/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 wrześni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001187](WDU20260001187/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 3 września  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001186](WDU20260001186/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 sierpnia 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001185](WDU20260001185/index.md) | Rozporządzenie Rady Ministrów z dnia 2 września 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001184](WDU20260001184/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 września 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001183](WDU20260001183/index.md) | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001182](WDU20260001182/index.md) | Rozporządzenie Ministra Energii z dnia 3 września 2026 r. w sprawie sposobu | Rozporządzenie | obowiązujący |  |
+| [WDU20260001181](WDU20260001181/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 wrześni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001180](WDU20260001180/index.md) | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. w sprawie określeni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001179](WDU20260001179/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 28 sier | Rozporządzenie | obowiązujący |  |
+| [WDU20260001176](WDU20260001176/index.md) | Umowa o Międzynarodowym Funduszu Walutowym, sporządzona w Bretton Woods dni | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001175](WDU20260001175/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 4 września 2026 r. w sprawie kata | Rozporządzenie | obowiązujący |  |
+| [WDU20260001174](WDU20260001174/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001173](WDU20260001173/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 września 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001172](WDU20260001172/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 1 września 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001171](WDU20260001171/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 sierpnia 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001170](WDU20260001170/index.md) | Obwieszczenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001169](WDU20260001169/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 31 sierpnia 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001168](WDU20260001168/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001165](WDU20260001165/index.md) | Poprawki do Załącznika VI do Międzynarodowej konwencji o zapobieganiu zanie | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001164](WDU20260001164/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 21 sierpnia 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001162](WDU20260001162/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001160](WDU20260001160/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 sierpnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001159](WDU20260001159/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o ochotniczych strażach poż | Ustawa | obowiązujący |  |
+| [WDU20260001157](WDU20260001157/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustaw w celu wsparcia zrównoważone | Ustawa | obowiązujący |  |
+| [WDU20260001155](WDU20260001155/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o szczególnych rozwiązaniac | Ustawa | obowiązujący |  |
+| [WDU20260001154](WDU20260001154/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o jakości handlowej artykuł | Ustawa | obowiązujący |  |
+| [WDU20260001153](WDU20260001153/index.md) | Rozporządzenie Rady Ministrów z dnia 28 sierpnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001152](WDU20260001152/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001151](WDU20260001151/index.md) | Rozporządzenie Ministra Edukacji z dnia 28 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001150](WDU20260001150/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 19 sierpnia 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001149](WDU20260001149/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 26 sierpnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260001148](WDU20260001148/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001146](WDU20260001146/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001145](WDU20260001145/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001144](WDU20260001144/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 7 sierpnia 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001143](WDU20260001143/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001142](WDU20260001142/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001141](WDU20260001141/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 24 sierpnia 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001140](WDU20260001140/index.md) | Obwieszczenie Ministra Zdrowia z dnia 18 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001139](WDU20260001139/index.md) | Rozporządzenie Ministra Edukacji z dnia 25 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001138](WDU20260001138/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001137](WDU20260001137/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001135](WDU20260001135/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w sprawie leczen | Rozporządzenie | obowiązujący |  |
+| [WDU20260001134](WDU20260001134/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 13 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001133](WDU20260001133/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 24 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001132](WDU20260001132/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001131](WDU20260001131/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001130](WDU20260001130/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001128](WDU20260001128/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001127](WDU20260001127/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001126](WDU20260001126/index.md) | Rozporządzenie Ministra Edukacji z dnia 19 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001125](WDU20260001125/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001124](WDU20260001124/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001123](WDU20260001123/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o opiece nad dziećmi w wiek | Ustawa | obowiązujący |  |
+| [WDU20260001122](WDU20260001122/index.md) | Rozporządzenie Ministra Edukacji z dnia 20 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001121](WDU20260001121/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 18 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001120](WDU20260001120/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 13 sierpnia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260001118](WDU20260001118/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 19 sierpnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001117](WDU20260001117/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001116](WDU20260001116/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 sierpnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001115](WDU20260001115/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001114](WDU20260001114/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 sierpnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001113](WDU20260001113/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001112](WDU20260001112/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001111](WDU20260001111/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 sierpni | Obwieszczenie | obowiązujący |  |
+| [WDU20260001110](WDU20260001110/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001109](WDU20260001109/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 sierpnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001108](WDU20260001108/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 10 sierpnia 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001105](WDU20260001105/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001104](WDU20260001104/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001103](WDU20260001103/index.md) | Obwieszczenie Ministra Zdrowia z dnia 10 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001102](WDU20260001102/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o rehabilitacji zawodowej i | Ustawa | obowiązujący |  |
+| [WDU20260001101](WDU20260001101/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001100](WDU20260001100/index.md) | Ustawa z dnia 17 lipca 2026 r. o ratyfikacji Umowy między Rzecząpospolitą P | Ustawa | obowiązujący |  |
+| [WDU20260001099](WDU20260001099/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o nabywaniu nieruchomości p | Ustawa | obowiązujący |  |
+| [WDU20260001098](WDU20260001098/index.md) | Ustawa z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych | Ustawa | obowiązujący |  |
+| [WDU20260001097](WDU20260001097/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o przygotowaniu i realizacji | Ustawa | obowiązujący |  |
+| [WDU20260001096](WDU20260001096/index.md) | Obwieszczenie Ministra Zdrowia z dnia 6 sierpnia 2026 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
+| [WDU20260001095](WDU20260001095/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 sierpnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001094](WDU20260001094/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 sierpnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001093](WDU20260001093/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001091](WDU20260001091/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sierpnia 2026 r. w  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001090](WDU20260001090/index.md) | Rozporządzenie Ministra Edukacji z dnia 10 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001089](WDU20260001089/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 lipca 2026 r. w sprawie legi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001088](WDU20260001088/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 3 sierpnia 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001087](WDU20260001087/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 10 sierpnia 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001086](WDU20260001086/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001085](WDU20260001085/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001084](WDU20260001084/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 sierpnia 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001083](WDU20260001083/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 7 sierpnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001082](WDU20260001082/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 6 sierpnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001081](WDU20260001081/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026 r. w sprawie u | Rozporządzenie | obowiązujący |  |
+| [WDU20260001080](WDU20260001080/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 sierpnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001079](WDU20260001079/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie niektórych ustaw w celu wsparcia p | Ustawa | obowiązujący |  |
+| [WDU20260001078](WDU20260001078/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001077](WDU20260001077/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o ochronie praw nabywcy lok | Ustawa | obowiązujący |  |
+| [WDU20260001076](WDU20260001076/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lipca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260001075](WDU20260001075/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 5 sierpnia 2026 r. w spra | Obwieszczenie | obowiązujący |  |
+| [WDU20260001074](WDU20260001074/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie niektórych ustaw w związku z opłat | Ustawa | obowiązujący |  |
+| [WDU20260001073](WDU20260001073/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o zastawie rejestrowym i re | Ustawa | obowiązujący |  |
+| [WDU20260001072](WDU20260001072/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 31 lipc | Rozporządzenie | obowiązujący |  |
+| [WDU20260001071](WDU20260001071/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 sierpnia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001070](WDU20260001070/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001069](WDU20260001069/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 sierpnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001068](WDU20260001068/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001067](WDU20260001067/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 sierp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001066](WDU20260001066/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001065](WDU20260001065/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001064](WDU20260001064/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 lipca 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001063](WDU20260001063/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001062](WDU20260001062/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 29 lipca 2026 r. w sprawie szczeg | Rozporządzenie | obowiązujący |  |
+| [WDU20260001061](WDU20260001061/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001060](WDU20260001060/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001059](WDU20260001059/index.md) | Obwieszczenie Ministra Zdrowia z dnia 30 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001058](WDU20260001058/index.md) | Rozporządzenie Rady Ministrów z dnia 4 sierpnia 2026 r. w sprawie zwolnieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001057](WDU20260001057/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001056](WDU20260001056/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001055](WDU20260001055/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 lipca | Obwieszczenie | obowiązujący |  |
+| [WDU20260001054](WDU20260001054/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001053](WDU20260001053/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001051](WDU20260001051/index.md) | Umowa o Międzynarodowym Banku Odbudowy i Rozwoju, sporządzona w Bretton Woo | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001050](WDU20260001050/index.md) | Obwieszczenie Ministra Zdrowia z dnia 28 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001049](WDU20260001049/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001048](WDU20260001048/index.md) | Rozporządzenie Ministra Edukacji z dnia 30 lipca 2026 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260001047](WDU20260001047/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001045](WDU20260001045/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001044](WDU20260001044/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001042](WDU20260001042/index.md) | Rozporządzenie Rady Ministrów z dnia 29 lipca 2026 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
+| [WDU20260001041](WDU20260001041/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001040](WDU20260001040/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy o działalności pożytku pu | Ustawa | obowiązujący |  |
+| [WDU20260001039](WDU20260001039/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001038](WDU20260001038/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 24 lipca 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001037](WDU20260001037/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001036](WDU20260001036/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy - Prawo oświatowe | Ustawa | obowiązujący |  |
+| [WDU20260001034](WDU20260001034/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o ofercie publicznej i warun | Ustawa | obowiązujący |  |
+| [WDU20260001032](WDU20260001032/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 24 lipca | Obwieszczenie | obowiązujący |  |
+| [WDU20260001031](WDU20260001031/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001030](WDU20260001030/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 lipca 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001029](WDU20260001029/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001028](WDU20260001028/index.md) | Rozporządzenie Ministra Edukacji z dnia 22 lipca 2026 r. w sprawie ramowych | Rozporządzenie | obowiązujący |  |
+| [WDU20260001027](WDU20260001027/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001026](WDU20260001026/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001025](WDU20260001025/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001022](WDU20260001022/index.md) | Obwieszczenie Ministra Zdrowia z dnia 22 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001021](WDU20260001021/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001019](WDU20260001019/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001017](WDU20260001017/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 lipca 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001015](WDU20260001015/index.md) | Umowa o Międzynarodowym Stowarzyszeniu Rozwoju, sporządzona w Waszyngtonie  | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001014](WDU20260001014/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001012](WDU20260001012/index.md) | Rozporządzenie Ministra Edukacji z dnia 14 lipca 2026 r. w sprawie podstawy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001011](WDU20260001011/index.md) | Rozporządzenie Rady Ministrów z dnia 28 lipca 2026 r. w sprawie ustanowieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001010](WDU20260001010/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 lipca 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001009](WDU20260001009/index.md) | Rozporządzenie Ministra Edukacji z dnia 22 czerwca 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001008](WDU20260001008/index.md) | Rozporządzenie Ministra Edukacji z dnia 23 lipca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001006](WDU20260001006/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o imprezach turystycznych i  | Ustawa | obowiązujący |  |
+| [WDU20260001005](WDU20260001005/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o ochronie zwierząt | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20260001004](WDU20260001004/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o przeciwdziałaniu narkomani | Ustawa | obowiązujący |  |
+| [WDU20260001003](WDU20260001003/index.md) | Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji | Ustawa | obowiązujący |  |
+| [WDU20260001002](WDU20260001002/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 14 lipca 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001001](WDU20260001001/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001000](WDU20260001000/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 21 lipca 2026 r. w sprawie sposob | Rozporządzenie | obowiązujący |  |
+| [WDU20260000999](WDU20260000999/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 13 lipca 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260000998](WDU20260000998/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000997](WDU20260000997/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 21 lipca 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260000995](WDU20260000995/index.md) | Umowa o Międzynarodowej Korporacji Finansowej, sporządzona w Waszyngtonie d | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260000994](WDU20260000994/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260000992](WDU20260000992/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000991](WDU20260000991/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000990](WDU20260000990/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000989](WDU20260000989/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o pracowniczych planach kapi | Ustawa | obowiązujący |  |
+| [WDU20260000986](WDU20260000986/index.md) | Ustawa z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki d | Ustawa | obowiązujący |  |
+| [WDU20260000985](WDU20260000985/index.md) | Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach w zakresie rozpo | Ustawa | obowiązujący |  |
+| [WDU20260000983](WDU20260000983/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000982](WDU20260000982/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o drogach publicznych oraz n | Ustawa | obowiązujący |  |
+| [WDU20260000980](WDU20260000980/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000979](WDU20260000979/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 17 lipca 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000978](WDU20260000978/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. w sprawie ut | Rozporządzenie | obowiązujący |  |
+| [WDU20260000977](WDU20260000977/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000976](WDU20260000976/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000974](WDU20260000974/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o pomocy społecznej | Ustawa | obowiązujący |  |
+| [WDU20260000972](WDU20260000972/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy o świadczeniach opieki zd | Ustawa | obowiązujący |  |
+| [WDU20260000971](WDU20260000971/index.md) | Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach związanych z wyn | Ustawa | obowiązujący |  |
+| [WDU20260000968](WDU20260000968/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Greckiej o | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260000967](WDU20260000967/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000966](WDU20260000966/index.md) | Rozporządzenie Ministra Edukacji z dnia 17 lipca 2026 r. w sprawie sposobu  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000965](WDU20260000965/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o ubezpieczeniach upraw r | Ustawa | obowiązujący |  |
+| [WDU20260000964](WDU20260000964/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260000963](WDU20260000963/index.md) | Rozporządzenie Ministra Zdrowia z dnia 13 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000962](WDU20260000962/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000961](WDU20260000961/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 13 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000960](WDU20260000960/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000959](WDU20260000959/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 lipca 2026 r. w spra | Obwieszczenie | obowiązujący |  |
+| [WDU20260000958](WDU20260000958/index.md) | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000957](WDU20260000957/index.md) | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w sprawie wykazu doku | Rozporządzenie | obowiązujący |  |
+| [WDU20260000956](WDU20260000956/index.md) | Rozporządzenie Ministra Edukacji z dnia 10 lipca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260000955](WDU20260000955/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 13 lipca 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260000954](WDU20260000954/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 2 lipca 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260000953](WDU20260000953/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 lipca | Rozporządzenie | obowiązujący |  |
+| [WDU20260000951](WDU20260000951/index.md) | Umowa z dnia 10 września 2025 r. między Rządem Rzeczypospolitej Polskiej a  | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260000950](WDU20260000950/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 8 lipca 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260000949](WDU20260000949/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 lipca 2026 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000948](WDU20260000948/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 13 lipca 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
+| [WDU20260000947](WDU20260000947/index.md) | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000946](WDU20260000946/index.md) | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w sprawie szczegółowe | Rozporządzenie | obowiązujący |  |
+| [WDU20260000944](WDU20260000944/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000943](WDU20260000943/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000942](WDU20260000942/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000940](WDU20260000940/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 lipca 2026 r. w sprawie apli | Rozporządzenie | obowiązujący |  |
+| [WDU20260000939](WDU20260000939/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 lipca 2026 r. w sprawie dan | Rozporządzenie | obowiązujący |  |
+| [WDU20260000938](WDU20260000938/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000937](WDU20260000937/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000936](WDU20260000936/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000935](WDU20260000935/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000934](WDU20260000934/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000933](WDU20260000933/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260000932](WDU20260000932/index.md) | Rozporządzenie Rady Ministrów z dnia 10 lipca 2026 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
+| [WDU20260000931](WDU20260000931/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 6 lipca 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000930](WDU20260000930/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 3 lipca 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260000929](WDU20260000929/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000928](WDU20260000928/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 lipca 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260000927](WDU20260000927/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 lipca | Rozporządzenie | obowiązujący |  |
+| [WDU20260000926](WDU20260000926/index.md) | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. w sprawie szczegółowyc | Rozporządzenie | obowiązujący |  |
+| [WDU20260000925](WDU20260000925/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000924](WDU20260000924/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 lipca 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260000923](WDU20260000923/index.md) | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000922](WDU20260000922/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 lipca 2026 r. w sprawie legi | Rozporządzenie | obowiązujący |  |
+| [WDU20260000920](WDU20260000920/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000919](WDU20260000919/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000917](WDU20260000917/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 26 czerwca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260000916](WDU20260000916/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 2 lipca 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260000915](WDU20260000915/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 30 czerwca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000914](WDU20260000914/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000912](WDU20260000912/index.md) | Ustawa z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie p | Ustawa | obowiązujący |  |
 | [WDU20260000911](WDU20260000911/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
@@ -18,13 +643,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000904](WDU20260000904/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Prawo oświatowe | Ustawa | obowiązujący |  |
 | [WDU20260000903](WDU20260000903/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 30 czerwca  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000900](WDU20260000900/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie niektórych ustaw w celu dokonani | Ustawa | obowiązujący |  |
+| [WDU20260000898](WDU20260000898/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 czerwca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20260000897](WDU20260000897/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 26 czerwca 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260000896](WDU20260000896/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 1 lipca 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20260000895](WDU20260000895/index.md) | Rozporządzenie Rady Ministrów z dnia 30 czerwca 2026 r. w sprawie ustanowie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000893](WDU20260000893/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 26 czerwca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20260000892](WDU20260000892/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 22 czerwca 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000891](WDU20260000891/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 lipca 2026 r. zmieniające r | Rozporządzenie | obowiązujący |  |
-| [WDU20260000890](WDU20260000890/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 17 czerw | Obwieszczenie | obowiązujący |  |
 | [WDU20260000889](WDU20260000889/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000888](WDU20260000888/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 29 czerwca 2026 r. w sprawie l | Rozporządzenie | obowiązujący |  |
 | [WDU20260000887](WDU20260000887/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 czerwca 2026 r. w  | Obwieszczenie | obowiązujący |  |
@@ -32,6 +657,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000885](WDU20260000885/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 22 czerwca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20260000884](WDU20260000884/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000883](WDU20260000883/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 czerwca 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260000880](WDU20260000880/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000879](WDU20260000879/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 czerwca 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260000878](WDU20260000878/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 czerwca 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000877](WDU20260000877/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 30 czerwca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
@@ -56,6 +682,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000857](WDU20260000857/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 26 czerwca 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000856](WDU20260000856/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 czerwca 2026 r. w sprawie wysokoś | Rozporządzenie | obowiązujący |  |
 | [WDU20260000855](WDU20260000855/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 25 czerwca 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000854](WDU20260000854/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000853](WDU20260000853/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 czerwca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000852](WDU20260000852/index.md) | Rozporządzenie Rady Ministrów z dnia 23 czerwca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20260000850](WDU20260000850/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 czerwca 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
@@ -155,7 +782,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000742](WDU20260000742/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 czerwca 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20260000741](WDU20260000741/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000740](WDU20260000740/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 maja 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
-| [WDU20260000739](WDU20260000739/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o postępowaniu egzekucyjnym  | Ustawa | obowiązujący |  |
+| [WDU20260000739](WDU20260000739/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o postępowaniu egzekucyjnym  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000738](WDU20260000738/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 26 maja  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000737](WDU20260000737/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o ochronie przyrody oraz nie | Ustawa | obowiązujący |  |
 | [WDU20260000736](WDU20260000736/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 maja 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
@@ -179,6 +806,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000715](WDU20260000715/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 21 maja 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000714](WDU20260000714/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 maja 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000713](WDU20260000713/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000712](WDU20260000712/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 maja 2026 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000711](WDU20260000711/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000710](WDU20260000710/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 18 maja 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20260000709](WDU20260000709/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 maja 2026 r. w spra | Rozporządzenie | obowiązujący |  |
@@ -210,7 +838,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000678](WDU20260000678/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 maja 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
 | [WDU20260000677](WDU20260000677/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 maja 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000676](WDU20260000676/index.md) | Ustawa z dnia 30 kwietnia 2026 r. o zmianie ustawy o języku polskim oraz us | Ustawa | obowiązujący |  |
+| [WDU20260000675](WDU20260000675/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 13 maja 2026 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20260000674](WDU20260000674/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 14 maja 2026 r. w sprawie udo | Rozporządzenie | obowiązujący |  |
+| [WDU20260000673](WDU20260000673/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 7 maja 2026 r. w sprawie na | Rozporządzenie | obowiązujący |  |
 | [WDU20260000672](WDU20260000672/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 12 maja 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20260000671](WDU20260000671/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 17 maja 2026 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20260000670](WDU20260000670/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 maja 2026 | Obwieszczenie | obowiązujący |  |
@@ -261,6 +891,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000617](WDU20260000617/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 29 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000616](WDU20260000616/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 13 kwietnia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20260000615](WDU20260000615/index.md) | Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o sporcie | Ustawa | obowiązujący |  |
+| [WDU20260000614](WDU20260000614/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 30 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000612](WDU20260000612/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000611](WDU20260000611/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 20 kwietnia 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20260000610](WDU20260000610/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 30 kwietnia  | Obwieszczenie | obowiązujący |  |
@@ -300,7 +931,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000571](WDU20260000571/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 kwietnia 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000570](WDU20260000570/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 kwietnia | Rozporządzenie | obowiązujący |  |
 | [WDU20260000569](WDU20260000569/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 kwietnia 2026 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20260000566](WDU20260000566/index.md) | Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o działaczach opozycji anty | Ustawa | obowiązujący |  |
+| [WDU20260000566](WDU20260000566/index.md) | Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o działaczach opozycji anty | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000565](WDU20260000565/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 kwietnia 2026 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000564](WDU20260000564/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 kwietnia 2026 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000563](WDU20260000563/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 kwietnia  | Obwieszczenie | obowiązujący |  |
@@ -320,7 +951,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000546](WDU20260000546/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000545](WDU20260000545/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 15 kwietnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20260000544](WDU20260000544/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 17 kwietnia 202 | Rozporządzenie | obowiązujący |  |
-| [WDU20260000542](WDU20260000542/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o wykonywaniu mandatu posł | Ustawa | obowiązujący |  |
+| [WDU20260000542](WDU20260000542/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o wykonywaniu mandatu posł | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000541](WDU20260000541/index.md) | Obwieszczenie Ministra Zdrowia z dnia 14 kwietnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20260000540](WDU20260000540/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 15 kwietnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20260000539](WDU20260000539/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 kwietnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
@@ -328,6 +959,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000536](WDU20260000536/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 10 kwietnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000535](WDU20260000535/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 kwietnia 2026 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000534](WDU20260000534/index.md) | Rozporządzenie Rady Ministrów z dnia 14 kwietnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260000532](WDU20260000532/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000531](WDU20260000531/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 10 kwietnia 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20260000530](WDU20260000530/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 3 kwietni | Rozporządzenie | obowiązujący |  |
 | [WDU20260000529](WDU20260000529/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
@@ -342,12 +974,12 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000519](WDU20260000519/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 kwietnia 2026 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000518](WDU20260000518/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 kwiet | Rozporządzenie | obowiązujący |  |
 | [WDU20260000517](WDU20260000517/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 10 kwietnia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260000515](WDU20260000515/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000514](WDU20260000514/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 kwietnia 2026 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000513](WDU20260000513/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 kwietnia 2026 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000512](WDU20260000512/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 kwietnia 2026 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000511](WDU20260000511/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000510](WDU20260000510/index.md) | Rozporządzenie Rady Ministrów z dnia 3 kwietnia 2026 r. w sprawie szczegóło | Rozporządzenie | obowiązujący |  |
-| [WDU20260000509](WDU20260000509/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 kwietnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20260000508](WDU20260000508/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000507](WDU20260000507/index.md) | Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o Centralnej Ewidencji i In | Ustawa | obowiązujący |  |
 | [WDU20260000505](WDU20260000505/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
@@ -360,7 +992,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000498](WDU20260000498/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 kwietnia 2026 r. w sprawie m | Rozporządzenie | obowiązujący |  |
 | [WDU20260000497](WDU20260000497/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 kwietnia 2026 r. w sprawie standar | Rozporządzenie | obowiązujący |  |
 | [WDU20260000496](WDU20260000496/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 30 marca 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
-| [WDU20260000495](WDU20260000495/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 9 kwietnia 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20260000494](WDU20260000494/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 5 marca 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
 | [WDU20260000493](WDU20260000493/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000492](WDU20260000492/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 2 kwietnia 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
@@ -377,12 +1008,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000478](WDU20260000478/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000477](WDU20260000477/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000476](WDU20260000476/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 25 marc | Rozporządzenie | obowiązujący |  |
-| [WDU20260000475](WDU20260000475/index.md) | Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o publicznym transporcie z | Ustawa | obowiązujący |  |
+| [WDU20260000475](WDU20260000475/index.md) | Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o publicznym transporcie z | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000474](WDU20260000474/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 23 marca | Obwieszczenie | obowiązujący |  |
 | [WDU20260000473](WDU20260000473/index.md) | Ustawa z dnia 11 marca 2026 r. o zmianie ustawy o Państwowej Inspekcji Prac | Ustawa | obowiązujący |  |
 | [WDU20260000472](WDU20260000472/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 marca 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260000471](WDU20260000471/index.md) | Ustawa z dnia 13 marca 2026 r. o zmianie ustawy o obrocie z zagranicą towar | Ustawa | obowiązujący |  |
-| [WDU20260000470](WDU20260000470/index.md) | Rozporządzenie Rady Ministrów z dnia 31 marca 2026 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20260000469](WDU20260000469/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 marca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20260000467](WDU20260000467/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 kwietnia 2026 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000466](WDU20260000466/index.md) | Obwieszczenie Ministra Zdrowia z dnia 24 marca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
@@ -401,6 +1031,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000452](WDU20260000452/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 25 marc | Rozporządzenie | obowiązujący |  |
 | [WDU20260000451](WDU20260000451/index.md) | Ustawa z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spr | Ustawa | obowiązujący |  |
 | [WDU20260000450](WDU20260000450/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 marca 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
+| [WDU20260000449](WDU20260000449/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 marca 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
 | [WDU20260000448](WDU20260000448/index.md) | Rozporządzenie Ministra Edukacji z dnia 31 marca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260000447](WDU20260000447/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 26 marc | Rozporządzenie | obowiązujący |  |
 | [WDU20260000446](WDU20260000446/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 marca 2026 r. w sprawie dok | Rozporządzenie | obowiązujący |  |
@@ -422,7 +1053,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000429](WDU20260000429/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 marca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20260000427](WDU20260000427/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 marca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000426](WDU20260000426/index.md) | Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o finansach publicznych or | Ustawa | obowiązujący |  |
-| [WDU20260000425](WDU20260000425/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o emeryturach i rentach z  | Ustawa | obowiązujący |  |
+| [WDU20260000425](WDU20260000425/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o emeryturach i rentach z  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000423](WDU20260000423/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 marca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000421](WDU20260000421/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o Krajowym Rejestrze Karny | Ustawa | obowiązujący |  |
 | [WDU20260000420](WDU20260000420/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 marca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
@@ -462,7 +1093,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000384](WDU20260000384/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000383](WDU20260000383/index.md) | Obwieszczenie Ministra Zdrowia z dnia 23 stycznia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20260000382](WDU20260000382/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 10 marca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
-| [WDU20260000380](WDU20260000380/index.md) | Rozporządzenie Ministra Edukacji z dnia 12 marca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260000381](WDU20260000381/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 10 lutego 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20260000379](WDU20260000379/index.md) | Rozporządzenie Ministra Edukacji z dnia 18 marca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260000375](WDU20260000375/index.md) | Obwieszczenie Ministra Zdrowia z dnia 9 marca 2026 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000374](WDU20260000374/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 9 marca 20 | Obwieszczenie | obowiązujący |  |
@@ -530,7 +1161,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000308](WDU20260000308/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 20 lutego 2026 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20260000307](WDU20260000307/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 marca 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000306](WDU20260000306/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 3 marca 2026  | Obwieszczenie | obowiązujący |  |
-| [WDU20260000305](WDU20260000305/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o Planie Strategicznym dla | Ustawa | obowiązujący |  |
+| [WDU20260000305](WDU20260000305/index.md) | Ustawa z dnia 13 lutego 2026 r. o zmianie ustawy o Planie Strategicznym dla | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000304](WDU20260000304/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 9 marca 2026 r. w sprawie oce | Rozporządzenie | obowiązujący |  |
 | [WDU20260000303](WDU20260000303/index.md) | Rozporządzenie Ministra Zdrowia z dnia 9 marca 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20260000302](WDU20260000302/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 6 marca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -546,6 +1177,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000292](WDU20260000292/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 marca 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000291](WDU20260000291/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 marca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000290](WDU20260000290/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 marca 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260000289](WDU20260000289/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20260000288](WDU20260000288/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 marca 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000286](WDU20260000286/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Kanady o ochronie in | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20260000285](WDU20260000285/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 marca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -565,7 +1197,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000271](WDU20260000271/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000270](WDU20260000270/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 marca 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20260000269](WDU20260000269/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2026 r. w  | Rozporządzenie | obowiązujący |  |
-| [WDU20260000268](WDU20260000268/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000267](WDU20260000267/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260000266](WDU20260000266/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 marca 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000265](WDU20260000265/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lutego 2026 r. zm | Rozporządzenie | obowiązujący |  |
@@ -588,7 +1219,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000248](WDU20260000248/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000247](WDU20260000247/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 lutego | Rozporządzenie | obowiązujący |  |
 | [WDU20260000246](WDU20260000246/index.md) | Rozporządzenie Rady Ministrów z dnia 25 lutego 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
-| [WDU20260000245](WDU20260000245/index.md) | Rozporządzenie Ministra Edukacji z dnia 26 lutego 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260000244](WDU20260000244/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000243](WDU20260000243/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260000242](WDU20260000242/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w sp | Rozporządzenie | obowiązujący |  |
@@ -619,7 +1249,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000211](WDU20260000211/index.md) | Rozporządzenie Ministra Zdrowia z dnia 18 lutego 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260000210](WDU20260000210/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 lutego 2026 r. w sprawie s | Rozporządzenie | obowiązujący |  |
 | [WDU20260000209](WDU20260000209/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 16 lute | Rozporządzenie | obowiązujący |  |
-| [WDU20260000208](WDU20260000208/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000207](WDU20260000207/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 lutego 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260000206](WDU20260000206/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 12 lutego 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20260000204](WDU20260000204/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Federacyjnej Republi | Umowa międzynarodowa | obowiązujący |  |
@@ -627,7 +1256,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000202](WDU20260000202/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 lutego 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260000201](WDU20260000201/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 lutego 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260000200](WDU20260000200/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 20 | Obwieszczenie | obowiązujący |  |
-| [WDU20260000199](WDU20260000199/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000198](WDU20260000198/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 19 lutego 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260000197](WDU20260000197/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 lutego 2026 r. w sprawie grup śro | Rozporządzenie | obowiązujący |  |
 | [WDU20260000196](WDU20260000196/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 20 | Obwieszczenie | obowiązujący |  |
@@ -646,8 +1274,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000181](WDU20260000181/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 stycznia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20260000180](WDU20260000180/index.md) | Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Prawo o ruchu drogowym | Ustawa | obowiązujący |  |
 | [WDU20260000179](WDU20260000179/index.md) | Ustawa z dnia 23 stycznia 2026 r. o ustanowieniu Dnia Inwalidy Wojennego | Ustawa | obowiązujący |  |
-| [WDU20260000178](WDU20260000178/index.md) | Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Kodeks wyborczy | Ustawa | obowiązujący |  |
-| [WDU20260000177](WDU20260000177/index.md) | Ustawa z dnia 9 stycznia 2026 r. o zmianie ustawy o ograniczeniu prowadzeni | Ustawa | obowiązujący |  |
+| [WDU20260000178](WDU20260000178/index.md) | Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Kodeks wyborczy | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20260000177](WDU20260000177/index.md) | Ustawa z dnia 9 stycznia 2026 r. o zmianie ustawy o ograniczeniu prowadzeni | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000175](WDU20260000175/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 12 lutego 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000174](WDU20260000174/index.md) | Ustawa z dnia 9 stycznia 2026 r. o zmianie ustawy o gospodarce opakowaniami | Ustawa | obowiązujący |  |
 | [WDU20260000173](WDU20260000173/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 lutego 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
@@ -666,8 +1294,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000159](WDU20260000159/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000158](WDU20260000158/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000157](WDU20260000157/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000156](WDU20260000156/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000155](WDU20260000155/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2026 r. w sp | Obwieszczenie | obowiązujący |  |
-| [WDU20260000154](WDU20260000154/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260000153](WDU20260000153/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 5 lutego 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20260000152](WDU20260000152/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 3 lutego 2026 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20260000151](WDU20260000151/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
@@ -752,7 +1380,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000065](WDU20260000065/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 styczni | Obwieszczenie | obowiązujący |  |
 | [WDU20260000063](WDU20260000063/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 13 stycznia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20260000061](WDU20260000061/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 15 stycznia 2026 r. w sp | Obwieszczenie | obowiązujący |  |
-| [WDU20260000060](WDU20260000060/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000057](WDU20260000057/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 stycznia 2026 r. w sprawie kształ | Rozporządzenie | obowiązujący |  |
 | [WDU20260000056](WDU20260000056/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 16 stycznia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260000055](WDU20260000055/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 stycznia 2 | Obwieszczenie | obowiązujący |  |
@@ -767,7 +1394,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000045](WDU20260000045/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 12 stycznia | Rozporządzenie | obowiązujący |  |
 | [WDU20260000044](WDU20260000044/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 stycznia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000042](WDU20260000042/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 11 stycznia 2026 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20260000041](WDU20260000041/index.md) | Ustawa z dnia 18 grudnia 2025 r. o zmianie ustawy o transporcie kolejowym | Ustawa | obowiązujący |  |
+| [WDU20260000041](WDU20260000041/index.md) | Ustawa z dnia 18 grudnia 2025 r. o zmianie ustawy o transporcie kolejowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000040](WDU20260000040/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 stycznia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260000039](WDU20260000039/index.md) | Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o spółdzielniach mieszkani | Ustawa | obowiązujący |  |
 | [WDU20260000037](WDU20260000037/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 grudnia 20 | Obwieszczenie | obowiązujący |  |
@@ -789,9 +1416,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260000018](WDU20260000018/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 7 stycznia 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20260000017](WDU20260000017/index.md) | Rozporządzenie Rady Ministrów z dnia 5 stycznia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20260000016](WDU20260000016/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 18 listopada 2025 r. w spraw | Obwieszczenie | obowiązujący |  |
-| [WDU20260000015](WDU20260000015/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000014](WDU20260000014/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2025 r. zmi | Rozporządzenie | obowiązujący |  |
-| [WDU20260000013](WDU20260000013/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000012](WDU20260000012/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20260000011](WDU20260000011/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 stycznia 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260000010](WDU20260000010/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 31 grudnia 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
@@ -842,7 +1467,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001861](WDU20250001861/index.md) | Rozporządzenie Rady Ministrów z dnia 23 grudnia 2025 r. w sprawie wymiany i | Rozporządzenie | obowiązujący |  |
 | [WDU20250001860](WDU20250001860/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 22 grudnia 2025 r. w sprawie u | Rozporządzenie | obowiązujący |  |
 | [WDU20250001859](WDU20250001859/index.md) | Rozporządzenie Rady Ministrów z dnia 22 grudnia 2025 r. w sprawie sposobu k | Rozporządzenie | obowiązujący |  |
-| [WDU20250001857](WDU20250001857/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 grudnia 2025 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20250001856](WDU20250001856/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 grudnia 2025 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20250001855](WDU20250001855/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 grudnia 2025 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20250001854](WDU20250001854/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o podatku od spadków i  | Ustawa | akt objęty tekstem jednolitym |  |
@@ -876,10 +1500,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001816](WDU20250001816/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 grudnia 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001815](WDU20250001815/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 grudnia 2025 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20250001813](WDU20250001813/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o podatku akcyzowym | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20250001810](WDU20250001810/index.md) | Ustawa z dnia 21 listopada 2025 r. o ustanowieniu \"Programu modernizacji P | Ustawa | obowiązujący |  |
+| [WDU20250001810](WDU20250001810/index.md) | Ustawa z dnia 21 listopada 2025 r. o ustanowieniu "Programu modernizacji Po | Ustawa | obowiązujący |  |
 | [WDU20250001809](WDU20250001809/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o ubezpieczeniach obowią | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001808](WDU20250001808/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 11 grudnia  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001807](WDU20250001807/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o Centralnym Azylu dla  | Ustawa | obowiązujący |  |
+| [WDU20250001807](WDU20250001807/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o Centralnym Azylu dla  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001806](WDU20250001806/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o imprezach turystycznyc | Ustawa | obowiązujący |  |
 | [WDU20250001805](WDU20250001805/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 12 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20250001804](WDU20250001804/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o podatku od wydobycia  | Ustawa | obowiązujący |  |
@@ -910,7 +1534,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001776](WDU20250001776/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001775](WDU20250001775/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 grudnia 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001773](WDU20250001773/index.md) | Rozporządzenie Ministra Energii z dnia 4 grudnia 2025 r. w sprawie wzoru ro | Rozporządzenie | obowiązujący |  |
-| [WDU20250001772](WDU20250001772/index.md) | Rozporządzenie Ministra Energii z dnia 12 grudnia 2025 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20250001771](WDU20250001771/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 8 grudnia 2025 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001770](WDU20250001770/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001768](WDU20250001768/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2025 r. w sprawie oznaczen | Rozporządzenie | obowiązujący |  |
@@ -926,11 +1549,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001758](WDU20250001758/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 grudnia 2025 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20250001756](WDU20250001756/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001755](WDU20250001755/index.md) | Rozporządzenie Ministra Zdrowia z dnia 9 grudnia 2025 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250001754](WDU20250001754/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20250001753](WDU20250001753/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001752](WDU20250001752/index.md) | Rozporządzenie Rady Ministrów z dnia 8 grudnia 2025 r. w sprawie informacji | Rozporządzenie | obowiązujący |  |
 | [WDU20250001751](WDU20250001751/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 grudnia 2025 r. zm | Rozporządzenie | obowiązujący |  |
-| [WDU20250001750](WDU20250001750/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
-| [WDU20250001749](WDU20250001749/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001748](WDU20250001748/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudnia 2025 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001747](WDU20250001747/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 grudnia 2025 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001746](WDU20250001746/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o rehabilitacji zawodow | Ustawa | obowiązujący |  |
@@ -962,7 +1583,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001719](WDU20250001719/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 5 grudnia 2025 r. w sprawie wn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001718](WDU20250001718/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001717](WDU20250001717/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudnia 2025 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250001716](WDU20250001716/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o produktach biobójczych | Ustawa | obowiązujący |  |
+| [WDU20250001716](WDU20250001716/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o produktach biobójczych | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001715](WDU20250001715/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 28 listopada 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001714](WDU20250001714/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001712](WDU20250001712/index.md) | Obwieszczenie Ministra Sportu i Turystyki z dnia 26 listopada 2025 r. w spr | Obwieszczenie | obowiązujący |  |
@@ -974,14 +1595,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001706](WDU20250001706/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 28 listopada 2025 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20250001705](WDU20250001705/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o systemie informacji w  | Ustawa | obowiązujący |  |
 | [WDU20250001704](WDU20250001704/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 listopada 2025 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20250001703](WDU20250001703/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001702](WDU20250001702/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 listopada 2025 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20250001701](WDU20250001701/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 grudnia 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250001700](WDU20250001700/index.md) | Ustawa z dnia 17 października 2025 r. o zmianie ustawy o krajowym systemie  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001699](WDU20250001699/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 1 grudnia 2025 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20250001698](WDU20250001698/index.md) | Ustawa z dnia 17 października 2025 r. o zmianie ustawy o zdrowiu publicznym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001697](WDU20250001697/index.md) | Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy o środkach ochrony rośl | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20250001696](WDU20250001696/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o ochronie zwierząt | Ustawa | obowiązujący |  |
+| [WDU20250001696](WDU20250001696/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy o ochronie zwierząt | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001695](WDU20250001695/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 listopada 2025 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001694](WDU20250001694/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001693](WDU20250001693/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
@@ -990,7 +1610,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001689](WDU20250001689/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 grudnia | Rozporządzenie | obowiązujący |  |
 | [WDU20250001687](WDU20250001687/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 listopada 20 | Rozporządzenie | obowiązujący |  |
 | [WDU20250001686](WDU20250001686/index.md) | Rozporządzenie Ministra Zdrowia z dnia 28 listopada 2025 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250001685](WDU20250001685/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001683](WDU20250001683/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 18 listopada 2025 r. w  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001682](WDU20250001682/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20250001681](WDU20250001681/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 listopada 2025 r. z | Rozporządzenie | obowiązujący |  |
@@ -1012,11 +1631,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001662](WDU20250001662/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2025 r. w sprawie zasad g | Rozporządzenie | obowiązujący |  |
 | [WDU20250001661](WDU20250001661/index.md) | Ustawa z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieni | Ustawa | obowiązujący |  |
 | [WDU20250001660](WDU20250001660/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 listopada 2025 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20250001659](WDU20250001659/index.md) | Ustawa z dnia 5 listopada 2025 r. o zmianie ustawy o dochodach jednostek sa | Ustawa | obowiązujący |  |
+| [WDU20250001659](WDU20250001659/index.md) | Ustawa z dnia 5 listopada 2025 r. o zmianie ustawy o dochodach jednostek sa | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001656](WDU20250001656/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 24 listopada 2025 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001655](WDU20250001655/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2025 r. w sprawie realiza | Rozporządzenie | obowiązujący |  |
 | [WDU20250001654](WDU20250001654/index.md) | Rozporządzenie Rady Ministrów z dnia 25 listopada 2025 r. w sprawie działal | Rozporządzenie | obowiązujący |  |
-| [WDU20250001653](WDU20250001653/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001652](WDU20250001652/index.md) | Ustawa z dnia 9 października 2025 r. o zmianie ustawy o postępowaniu w spra | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001651](WDU20250001651/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 listopada 2025 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20250001650](WDU20250001650/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 25 listopad | Rozporządzenie | obowiązujący |  |
@@ -1086,11 +1704,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001577](WDU20250001577/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001576](WDU20250001576/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 listopada 2025 r. w sprawie dokon | Rozporządzenie | obowiązujący |  |
 | [WDU20250001574](WDU20250001574/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 listopada 2025 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001573](WDU20250001573/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 2 listopada 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250001572](WDU20250001572/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 listopada 2025 r. w | Obwieszczenie | obowiązujący |  |
 | [WDU20250001571](WDU20250001571/index.md) | Rozporządzenie Rady Ministrów z dnia 13 listopada 2025 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20250001570](WDU20250001570/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 30 październ | Obwieszczenie | obowiązujący |  |
-| [WDU20250001569](WDU20250001569/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 6 listopada 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250001568](WDU20250001568/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 3 listopada 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250001567](WDU20250001567/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001565](WDU20250001565/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
@@ -1103,7 +1719,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001557](WDU20250001557/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 listopada 2025 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001556](WDU20250001556/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy o Krajowym Rejestrze Sąd | Ustawa | obowiązujący |  |
 | [WDU20250001555](WDU20250001555/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 17 października 2025 r. w spra | Obwieszczenie | obowiązujący |  |
-| [WDU20250001554](WDU20250001554/index.md) | Rozporządzenie Rady Ministrów z dnia 7 listopada 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250001553](WDU20250001553/index.md) | Rozporządzenie Ministra Zdrowia z dnia 5 listopada 2025 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001552](WDU20250001552/index.md) | Rozporządzenie Ministra Zdrowia z dnia 5 listopada 2025 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001551](WDU20250001551/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 5 listopada 2025 r. zmieniaj | Rozporządzenie | obowiązujący |  |
@@ -1114,7 +1729,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001546](WDU20250001546/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 listopada 2025 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001545](WDU20250001545/index.md) | Ustawa z dnia 17 października 2025 r. o zmianie ustawy o rozpatrywaniu rekl | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001544](WDU20250001544/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 listopada 2025 r. w  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001542](WDU20250001542/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy - Prawo geodezyjne i kar | Ustawa | obowiązujący |  |
+| [WDU20250001542](WDU20250001542/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy - Prawo geodezyjne i kar | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001540](WDU20250001540/index.md) | Ustawa z dnia 26 września 2025 r. o pomocy państwa skierowanej do armatorów | Ustawa | obowiązujący |  |
 | [WDU20250001538](WDU20250001538/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250001537](WDU20250001537/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy o świadczeniach opieki z | Ustawa | obowiązujący |  |
@@ -1123,7 +1738,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001534](WDU20250001534/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 21 paźd | Rozporządzenie | obowiązujący |  |
 | [WDU20250001533](WDU20250001533/index.md) | Ustawa z dnia 26 września 2025 r. zmieniająca ustawę o zmianie ustawy - Pra | Ustawa | obowiązujący |  |
 | [WDU20250001532](WDU20250001532/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 27 październ | Obwieszczenie | obowiązujący |  |
-| [WDU20250001531](WDU20250001531/index.md) | Ustawa z dnia 24 września 2025 r. o zmianie ustawy o Centralnym Porcie Komu | Ustawa | obowiązujący |  |
+| [WDU20250001531](WDU20250001531/index.md) | Ustawa z dnia 24 września 2025 r. o zmianie ustawy o Centralnym Porcie Komu | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001530](WDU20250001530/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 października 2025 r | Rozporządzenie | obowiązujący |  |
 | [WDU20250001528](WDU20250001528/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 30 paźdz | Obwieszczenie | obowiązujący |  |
 | [WDU20250001526](WDU20250001526/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 październ | Obwieszczenie | obowiązujący |  |
@@ -1163,9 +1778,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001487](WDU20250001487/index.md) | Rozporządzenie Rady Ministrów z dnia 24 października 2025 r. w sprawie nada | Rozporządzenie | obowiązujący |  |
 | [WDU20250001485](WDU20250001485/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r | Rozporządzenie | obowiązujący |  |
 | [WDU20250001484](WDU20250001484/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 październ | Obwieszczenie | obowiązujący |  |
-| [WDU20250001483](WDU20250001483/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001481](WDU20250001481/index.md) | Zmiana zakresu obowiązywania Umowy o utworzeniu Europejskiego Banku Odbudow | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250001479](WDU20250001479/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 22 października 2025 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20250001477](WDU20250001477/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 16 października 2025 r. w | Obwieszczenie | obowiązujący |  |
 | [WDU20250001476](WDU20250001476/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001475](WDU20250001475/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 17 październ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001474](WDU20250001474/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 października 2025 | Rozporządzenie | obowiązujący |  |
@@ -1189,7 +1804,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001455](WDU20250001455/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001454](WDU20250001454/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20250001453](WDU20250001453/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 paździ | Rozporządzenie | obowiązujący |  |
-| [WDU20250001452](WDU20250001452/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20250001451](WDU20250001451/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001450](WDU20250001450/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r. | Obwieszczenie | obowiązujący |  |
 | [WDU20250001449](WDU20250001449/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 paździ | Rozporządzenie | obowiązujący |  |
@@ -1207,15 +1821,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001434](WDU20250001434/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001433](WDU20250001433/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001432](WDU20250001432/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 19 października 2025 | Rozporządzenie | obowiązujący |  |
-| [WDU20250001431](WDU20250001431/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001430](WDU20250001430/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001429](WDU20250001429/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 października 2025 r | Rozporządzenie | obowiązujący |  |
 | [WDU20250001428](WDU20250001428/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 9 października 2025 r. w spr | Obwieszczenie | obowiązujący |  |
-| [WDU20250001425](WDU20250001425/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy o organizacji i funkcjon | Ustawa | obowiązujący |  |
+| [WDU20250001425](WDU20250001425/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy o organizacji i funkcjon | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001424](WDU20250001424/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy o produktach pochodzenia | Ustawa | obowiązujący |  |
 | [WDU20250001422](WDU20250001422/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r. | Obwieszczenie | obowiązujący |  |
 | [WDU20250001421](WDU20250001421/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 paździ | Rozporządzenie | obowiązujący |  |
-| [WDU20250001419](WDU20250001419/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001418](WDU20250001418/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 października 2025 | Rozporządzenie | obowiązujący |  |
 | [WDU20250001416](WDU20250001416/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy - Prawo farmaceutyczne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001415](WDU20250001415/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy o zwrocie podatku akcyzo | Ustawa | akt objęty tekstem jednolitym |  |
@@ -1226,7 +1838,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001406](WDU20250001406/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r. | Obwieszczenie | obowiązujący |  |
 | [WDU20250001405](WDU20250001405/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20250001404](WDU20250001404/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r | Rozporządzenie | obowiązujący |  |
-| [WDU20250001402](WDU20250001402/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001401](WDU20250001401/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 7 października 2025 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001400](WDU20250001400/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r | Rozporządzenie | obowiązujący |  |
 | [WDU20250001399](WDU20250001399/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2025 r | Rozporządzenie | obowiązujący |  |
@@ -1259,7 +1870,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001366](WDU20250001366/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie niektórych ustaw w związku z ok | Ustawa | obowiązujący |  |
 | [WDU20250001365](WDU20250001365/index.md) | Rozporządzenie Rady Ministrów z dnia 9 października 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20250001364](WDU20250001364/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 października 2025  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001363](WDU20250001363/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001362](WDU20250001362/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001361](WDU20250001361/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 października 2025  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001360](WDU20250001360/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 30 wrześ | Obwieszczenie | obowiązujący |  |
@@ -1295,7 +1905,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001327](WDU20250001327/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 wrześn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001326](WDU20250001326/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 wrześn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001325](WDU20250001325/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 września 2025 r. zmieniaj | Rozporządzenie | obowiązujący |  |
-| [WDU20250001324](WDU20250001324/index.md) | Rozporządzenie Ministra Edukacji z dnia 29 września 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20250001323](WDU20250001323/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 15 września 2025 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20250001322](WDU20250001322/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 września 2025 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20250001321](WDU20250001321/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 15 września  | Rozporządzenie | obowiązujący |  |
@@ -1306,7 +1915,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001316](WDU20250001316/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 24 września 2025 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001315](WDU20250001315/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 23 września  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001314](WDU20250001314/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 24 września 2025 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250001312](WDU20250001312/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001310](WDU20250001310/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 24 września | Rozporządzenie | obowiązujący |  |
 | [WDU20250001309](WDU20250001309/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 września 2025 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001308](WDU20250001308/index.md) | Rozporządzenie Ministra Zdrowia z dnia 29 września 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -1338,9 +1946,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001279](WDU20250001279/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 19 września 2025 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20250001278](WDU20250001278/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 12 wrześn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001277](WDU20250001277/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 18 września 2025 r. zmieniają | Rozporządzenie | obowiązujący |  |
-| [WDU20250001275](WDU20250001275/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20250001276](WDU20250001276/index.md) | Obwieszczenie Ministra Energii z dnia 12 września 2025 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20250001274](WDU20250001274/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 wrześn | Rozporządzenie | obowiązujący |  |
-| [WDU20250001273](WDU20250001273/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001272](WDU20250001272/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 18 września 2025 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20250001271](WDU20250001271/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 15 września  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001270](WDU20250001270/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 29 sierp | Obwieszczenie | obowiązujący |  |
@@ -1370,7 +1977,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001237](WDU20250001237/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 2 września 2025 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20250001236](WDU20250001236/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 września 2025 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250001235](WDU20250001235/index.md) | Ustawa z dnia 5 sierpnia 2025 r. o certyfikacji wykonawców zamówień publicz | Ustawa | obowiązujący |  |
-| [WDU20250001234](WDU20250001234/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001233](WDU20250001233/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 wrześn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001232](WDU20250001232/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 września 2025 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20250001231](WDU20250001231/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 2 września 2025 r. w spr | Obwieszczenie | obowiązujący |  |
@@ -1389,7 +1995,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001211](WDU20250001211/index.md) | Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o świadczeniach opieki zd | Ustawa | obowiązujący |  |
 | [WDU20250001210](WDU20250001210/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 sierpn | Rozporządzenie | obowiązujący |  |
 | [WDU20250001209](WDU20250001209/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 sierpnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20250001208](WDU20250001208/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001207](WDU20250001207/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 sierpnia 2025 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20250001206](WDU20250001206/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 29 sierpnia 2025 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20250001205](WDU20250001205/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 sierpnia 2025 r. zm | Rozporządzenie | obowiązujący |  |
@@ -1399,7 +2004,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001198](WDU20250001198/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 sierpnia 2025 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001197](WDU20250001197/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 14 sierpnia 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250001196](WDU20250001196/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 21 sierpnia 2025 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001195](WDU20250001195/index.md) | Rozporządzenie Ministra Edukacji z dnia 28 sierpnia 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20250001194](WDU20250001194/index.md) | Rozporządzenie Ministra Edukacji z dnia 27 sierpnia 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20250001193](WDU20250001193/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 18 sier | Rozporządzenie | obowiązujący |  |
 | [WDU20250001192](WDU20250001192/index.md) | Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy o refundacji leków, środków | Ustawa | obowiązujący |  |
@@ -1423,7 +2027,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001168](WDU20250001168/index.md) | Ustawa z dnia 25 lipca 2025 r. o zmianie niektórych ustaw w celu uproszczen | Ustawa | obowiązujący |  |
 | [WDU20250001167](WDU20250001167/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o ochronie praw nabywcy loka | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001166](WDU20250001166/index.md) | Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o nieodpłatnej pomocy pra | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20250001164](WDU20250001164/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001163](WDU20250001163/index.md) | Obwieszczenie Ministra Energii z dnia 8 sierpnia 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20250001162](WDU20250001162/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy - Prawo o szkolnictwie wyższ | Ustawa | obowiązujący |  |
 | [WDU20250001161](WDU20250001161/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o funduszach inwestycyjnych  | Ustawa | akt objęty tekstem jednolitym |  |
@@ -1433,7 +2036,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001157](WDU20250001157/index.md) | Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy o kosztach sądowych w spraw | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001156](WDU20250001156/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001155](WDU20250001155/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 20 sierpnia  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250001154](WDU20250001154/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001152](WDU20250001152/index.md) | Rozporządzenie Rady Ministrów z dnia 20 sierpnia 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250001151](WDU20250001151/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 sierpnia | Obwieszczenie | obowiązujący |  |
 | [WDU20250001150](WDU20250001150/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 sierpnia 2025 r.  | Rozporządzenie | obowiązujący |  |
@@ -1454,7 +2056,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001134](WDU20250001134/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 11 sierpnia 2025 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001133](WDU20250001133/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 12 sierpnia 202 | Rozporządzenie | obowiązujący |  |
 | [WDU20250001132](WDU20250001132/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 sierpnia 2025 r. w sprawie Lekars | Rozporządzenie | obowiązujący |  |
-| [WDU20250001131](WDU20250001131/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001129](WDU20250001129/index.md) | Poprawki do Konwencji o pracy na morzu, przyjętej w Genewie dnia 23 lutego  | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250001128](WDU20250001128/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 7 sierpnia 2025 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20250001127](WDU20250001127/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 sierpnia 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -1465,7 +2066,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001122](WDU20250001122/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 31 lipca 2025 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20250001121](WDU20250001121/index.md) | Rozporządzenie Rady Ministrów z dnia 4 sierpnia 2025 r. w sprawie przyjęcia | Rozporządzenie | obowiązujący |  |
 | [WDU20250001120](WDU20250001120/index.md) | Rozporządzenie Ministra Edukacji z dnia 12 sierpnia 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
-| [WDU20250001119](WDU20250001119/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001118](WDU20250001118/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 4 sierpnia 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001117](WDU20250001117/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 1 sierpnia 2025 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20250001116](WDU20250001116/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 sierpnia 2025 r. zmieniają | Rozporządzenie | obowiązujący |  |
@@ -1505,7 +2105,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001076](WDU20250001076/index.md) | Rozporządzenie Rady Ministrów z dnia 5 sierpnia 2025 r. w sprawie przekszta | Rozporządzenie | obowiązujący |  |
 | [WDU20250001073](WDU20250001073/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 sierpnia 2025 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20250001072](WDU20250001072/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 sierpnia 2025 r. w sprawie  | Rozporządzenie | obowiązujący |  |
-| [WDU20250001070](WDU20250001070/index.md) | Rozporządzenie Rady Ministrów z dnia 31 lipca 2025 r. w sprawie szczegółowy | Rozporządzenie | obowiązujący |  |
 | [WDU20250001069](WDU20250001069/index.md) | Ustawa z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zap | Ustawa | obowiązujący |  |
 | [WDU20250001068](WDU20250001068/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 4 sierpnia 2025 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250001067](WDU20250001067/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
@@ -1522,7 +2121,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250001055](WDU20250001055/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 28 lipca | Obwieszczenie | obowiązujący |  |
 | [WDU20250001054](WDU20250001054/index.md) | Obwieszczenie Ministra Zdrowia z dnia 23 lipca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20250001053](WDU20250001053/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 30 lipca 2025 r | Rozporządzenie | obowiązujący |  |
-| [WDU20250001052](WDU20250001052/index.md) | Rozporządzenie Ministra Edukacji z dnia 21 lipca 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250001051](WDU20250001051/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 25 lipca 2025 r. w sprawie spo | Rozporządzenie | obowiązujący |  |
 | [WDU20250001050](WDU20250001050/index.md) | Rozporządzenie Ministra Edukacji z dnia 29 lipca 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250001047](WDU20250001047/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 31 lipca 2025 r. w sprawie szc | Rozporządzenie | obowiązujący |  |
@@ -1575,7 +2173,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000987](WDU20250000987/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 16 lipca 2025 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20250000986](WDU20250000986/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 8 lipca 2025 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20250000985](WDU20250000985/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 lipca 2025 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250000984](WDU20250000984/index.md) | Rozporządzenie Ministra Finansów z dnia 13 lipca 2025 r. w sprawie szczegół | Rozporządzenie | obowiązujący |  |
 | [WDU20250000983](WDU20250000983/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 17 lipca 2025 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20250000982](WDU20250000982/index.md) | Rozporządzenie Ministra Przemysłu z dnia 17 lipca 2025 r. w sprawie niektór | Rozporządzenie | obowiązujący |  |
 | [WDU20250000981](WDU20250000981/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 22 lipca 2025 r. w sprawie mia | Rozporządzenie | obowiązujący |  |
@@ -1588,7 +2185,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000973](WDU20250000973/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy o kontroli niektórych inwest | Ustawa | obowiązujący |  |
 | [WDU20250000972](WDU20250000972/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 lipca  | Rozporządzenie | obowiązujący |  |
 | [WDU20250000970](WDU20250000970/index.md) | Obwieszczenie Ministra Zdrowia z dnia 14 lipca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
-| [WDU20250000969](WDU20250000969/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 21 lipc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000968](WDU20250000968/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 21 lipc | Rozporządzenie | obowiązujący |  |
 | [WDU20250000966](WDU20250000966/index.md) | Rozporządzenie Ministra Finansów z dnia 15 lipca 2025 r. w sprawie rejestru | Rozporządzenie | obowiązujący |  |
 | [WDU20250000965](WDU20250000965/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 lipca 2025 r. zmie | Rozporządzenie | obowiązujący |  |
@@ -1608,11 +2204,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000950](WDU20250000950/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 8 lipca 2025 r. w sprawie waru | Rozporządzenie | obowiązujący |  |
 | [WDU20250000949](WDU20250000949/index.md) | Obwieszczenie Ministra Zdrowia z dnia 3 lipca 2025 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000948](WDU20250000948/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 lipca 2025 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20250000947](WDU20250000947/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 30 czerwca 2025 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20250000946](WDU20250000946/index.md) | Rozporządzenie Rady Ministrów z dnia 11 lipca 2025 r. w sprawie szczegółowy | Rozporządzenie | obowiązujący |  |
 | [WDU20250000945](WDU20250000945/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 30 czerw | Obwieszczenie | obowiązujący |  |
 | [WDU20250000944](WDU20250000944/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 lipca 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20250000943](WDU20250000943/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 lipca 2025 r. w sprawie szczegóło | Rozporządzenie | obowiązujący |  |
 | [WDU20250000941](WDU20250000941/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 lipca 2025 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20250000940](WDU20250000940/index.md) | Obwieszczenie Ministra Finansów z dnia 25 czerwca 2025 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20250000939](WDU20250000939/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 9 lipca 2025 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20250000936](WDU20250000936/index.md) | Wypowiedzenie przez Rzeczpospolitą Polską Konwencji o przekazywaniu i wykor | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250000935](WDU20250000935/index.md) | Ustawa z dnia 24 czerwca 2025 r. o zmianie ustawy o funduszach inwestycyjny | Ustawa | akt objęty tekstem jednolitym |  |
@@ -1641,7 +2239,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000905](WDU20250000905/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy - Prawo farmaceutyczne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000904](WDU20250000904/index.md) | Rozporządzenie Ministra Finansów z dnia 23 czerwca 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000903](WDU20250000903/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 12 czerwca 2025 r. w sprawie o | Obwieszczenie | obowiązujący |  |
-| [WDU20250000902](WDU20250000902/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000901](WDU20250000901/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000900](WDU20250000900/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy o ochotniczych strażach po | Ustawa | obowiązujący |  |
 | [WDU20250000899](WDU20250000899/index.md) | Obwieszczenie Ministra Finansów z dnia 25 czerwca 2025 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
@@ -1665,7 +2262,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000873](WDU20250000873/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 27 czerwca 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000872](WDU20250000872/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 22 czerwca 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000871](WDU20250000871/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 czerwca 2025 r. w  | Obwieszczenie | obowiązujący |  |
-| [WDU20250000869](WDU20250000869/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000868](WDU20250000868/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 czerwca 2025 r. w sprawie kursów  | Rozporządzenie | obowiązujący |  |
 | [WDU20250000867](WDU20250000867/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 17 czerwca 2025 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20250000866](WDU20250000866/index.md) | Obwieszczenie Ministra Zdrowia z dnia 26 czerwca 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
@@ -1673,7 +2269,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000863](WDU20250000863/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 czerwca 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000862](WDU20250000862/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 20 czerw | Obwieszczenie | obowiązujący |  |
 | [WDU20250000861](WDU20250000861/index.md) | Rozporządzenie Ministra Finansów z dnia 25 czerwca 2025 r. w sprawie kas re | Rozporządzenie | obowiązujący |  |
-| [WDU20250000860](WDU20250000860/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000859](WDU20250000859/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 24 czerwca 2025 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20250000858](WDU20250000858/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 czerwca 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000857](WDU20250000857/index.md) | Rozporządzenie Ministra Finansów z dnia 27 czerwca 2025 r. w sprawie przesy | Rozporządzenie | obowiązujący |  |
@@ -1698,7 +2293,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000837](WDU20250000837/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 25 czerwca 2025 r. w sprawie udzi | Rozporządzenie | obowiązujący |  |
 | [WDU20250000836](WDU20250000836/index.md) | Obwieszczenie Ministra Zdrowia z dnia 16 czerwca 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20250000835](WDU20250000835/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 czerwca 2025 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20250000834](WDU20250000834/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000833](WDU20250000833/index.md) | Rozporządzenie Rady Ministrów z dnia 13 czerwca 2025 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20250000832](WDU20250000832/index.md) | Obwieszczenie Ministra Finansów z dnia 14 czerwca 2025 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20250000831](WDU20250000831/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 25 czerwca 2025 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
@@ -1707,17 +2301,14 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000828](WDU20250000828/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 czerwca 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000827](WDU20250000827/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 czerwca 2025 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20250000826](WDU20250000826/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000825](WDU20250000825/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000824](WDU20250000824/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 czerwca 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000823](WDU20250000823/index.md) | Rozporządzenie Rady Ministrów z dnia 13 czerwca 2025 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000822](WDU20250000822/index.md) | Rozporządzenie Ministra Finansów z dnia 17 czerwca 2025 r. w sprawie wzoru  | Rozporządzenie | obowiązujący |  |
 | [WDU20250000821](WDU20250000821/index.md) | Obwieszczenie Ministra Zdrowia z dnia 9 czerwca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000820](WDU20250000820/index.md) | Ustawa z dnia 9 maja 2025 r. o zmianie ustawy o Służbie Więziennej oraz nie | Ustawa | obowiązujący |  |
 | [WDU20250000819](WDU20250000819/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000818](WDU20250000818/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 16 czerwca 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250000817](WDU20250000817/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000816](WDU20250000816/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000815](WDU20250000815/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 13 czerwca 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250000814](WDU20250000814/index.md) | Rozporządzenie Rady Ministrów z dnia 12 czerwca 2025 r. w sprawie szczegóło | Rozporządzenie | obowiązujący |  |
 | [WDU20250000813](WDU20250000813/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 czerwc | Rozporządzenie | obowiązujący |  |
 | [WDU20250000811](WDU20250000811/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 17 czerwca 2025 r. w sprawie og | Obwieszczenie | obowiązujący |  |
@@ -1729,7 +2320,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000804](WDU20250000804/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 czerwca 2025 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20250000803](WDU20250000803/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 11 czerwca 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250000801](WDU20250000801/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 czerwca 2025 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20250000799](WDU20250000799/index.md) | Ustawa z dnia 21 maja 2025 r. o zmianie ustawy o ochronie zdrowia przed nas | Ustawa | obowiązujący |  |
+| [WDU20250000799](WDU20250000799/index.md) | Ustawa z dnia 21 maja 2025 r. o zmianie ustawy o ochronie zdrowia przed nas | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000797](WDU20250000797/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000796](WDU20250000796/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 13 czerwc | Rozporządzenie | obowiązujący |  |
 | [WDU20250000795](WDU20250000795/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 11 czerwca 2025 r. w sprawi | Rozporządzenie | obowiązujący |  |
@@ -1823,7 +2414,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000680](WDU20250000680/index.md) | Ustawa z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach  | Ustawa | obowiązujący |  |
 | [WDU20250000679](WDU20250000679/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20250000678](WDU20250000678/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 maja 2025 r. zmieniające  | Rozporządzenie | obowiązujący |  |
-| [WDU20250000677](WDU20250000677/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 maja 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000676](WDU20250000676/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 21 maja 2025 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000674](WDU20250000674/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 19 maja 2025 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20250000672](WDU20250000672/index.md) | Rozporządzenie Ministra Finansów z dnia 9 maja 2025 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -1851,7 +2441,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000645](WDU20250000645/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20250000644](WDU20250000644/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 maja 2025  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000641](WDU20250000641/index.md) | Ustawa z dnia 4 kwietnia 2025 r. o zmianie ustawy o drogach publicznych | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20250000640](WDU20250000640/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000639](WDU20250000639/index.md) | Obwieszczenie Ministra Finansów z dnia 8 maja 2025 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000638](WDU20250000638/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 kwietnia 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000637](WDU20250000637/index.md) | Ustawa z dnia 24 kwietnia 2025 r. o zmianie ustawy o Państwowym Ratownictwi | Ustawa | obowiązujący |  |
@@ -1871,7 +2460,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000618](WDU20250000618/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 maja 2025 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20250000613](WDU20250000613/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 6 maja 2025 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000612](WDU20250000612/index.md) | Obwieszczenie Ministra Zdrowia z dnia 5 maja 2025 r. w sprawie ogłoszenia j | Obwieszczenie | obowiązujący |  |
-| [WDU20250000610](WDU20250000610/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000609](WDU20250000609/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 11 kwietnia 2025 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20250000608](WDU20250000608/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000607](WDU20250000607/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
@@ -1906,7 +2494,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000573](WDU20250000573/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000572](WDU20250000572/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000571](WDU20250000571/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 29 kwietnia 2025 r. w s | Rozporządzenie | obowiązujący |  |
-| [WDU20250000570](WDU20250000570/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000569](WDU20250000569/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 kwietnia 202 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000568](WDU20250000568/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000566](WDU20250000566/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
@@ -1915,7 +2502,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000562](WDU20250000562/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 kwietnia 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000560](WDU20250000560/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000559](WDU20250000559/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20250000558](WDU20250000558/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 9 kwietnia 2025 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20250000556](WDU20250000556/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 kwietnia 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000554](WDU20250000554/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 25 kwietnia 2025 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20250000553](WDU20250000553/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 16 kwietnia 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
@@ -1946,7 +2532,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000522](WDU20250000522/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 kwietnia 2025 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000520](WDU20250000520/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 kwietnia 2025 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250000519](WDU20250000519/index.md) | Obwieszczenie Ministra Finansów z dnia 25 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
-| [WDU20250000518](WDU20250000518/index.md) | Obwieszczenie Ministra Zdrowia z dnia 8 kwietnia 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20250000517](WDU20250000517/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000515](WDU20250000515/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000514](WDU20250000514/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
@@ -1957,17 +2542,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000508](WDU20250000508/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 16 kwietnia 2025 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20250000507](WDU20250000507/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 11 kwie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000505](WDU20250000505/index.md) | Rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r. w sprawie szczegó | Rozporządzenie | obowiązujący |  |
-| [WDU20250000504](WDU20250000504/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000502](WDU20250000502/index.md) | Obwieszczenie Ministra Finansów z dnia 25 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000500](WDU20250000500/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 kwietnia 2025 r. w sprawie l | Rozporządzenie | obowiązujący |  |
-| [WDU20250000499](WDU20250000499/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20250000498](WDU20250000498/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 marca 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000496](WDU20250000496/index.md) | Obwieszczenie Ministra Zdrowia z dnia 8 kwietnia 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20250000495](WDU20250000495/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 marca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20250000493](WDU20250000493/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 kwietn | Rozporządzenie | obowiązujący |  |
 | [WDU20250000492](WDU20250000492/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 25 marca 2025 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20250000491](WDU20250000491/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 10 lutego 2025 r. w sprawie w | Rozporządzenie | obowiązujący |  |
-| [WDU20250000490](WDU20250000490/index.md) | Rozporządzenie Ministra Zdrowia z dnia 9 kwietnia 2025 r. w sprawie wzoru k | Rozporządzenie | obowiązujący |  |
 | [WDU20250000489](WDU20250000489/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 kwietnia 2025 r. w  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000488](WDU20250000488/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 27 marca 2025 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20250000487](WDU20250000487/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 8 kwietnia 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -1986,19 +2567,19 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000471](WDU20250000471/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 kwietnia 2025 r. z | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000470](WDU20250000470/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000469](WDU20250000469/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000467](WDU20250000467/index.md) | Rozporządzenie Ministra Edukacji z dnia 7 kwietnia 2025 r. w sprawie sposob | Rozporządzenie | obowiązujący |  |
 | [WDU20250000466](WDU20250000466/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 13 marca 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000464](WDU20250000464/index.md) | Rozporządzenie Ministra Edukacji z dnia 3 kwietnia 2025 r. w sprawie przepr | Rozporządzenie | obowiązujący |  |
 | [WDU20250000461](WDU20250000461/index.md) | Obwieszczenie Ministra Finansów z dnia 27 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000460](WDU20250000460/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 3 kwietnia 2025 | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20250000459](WDU20250000459/index.md) | Obwieszczenie Ministra Finansów z dnia 21 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000457](WDU20250000457/index.md) | Międzynarodowa Konwencja w sprawie ochrony wszystkich osób przed wymuszonym | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250000456](WDU20250000456/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 3 kwietnia  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000455](WDU20250000455/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 kwietnia 2025 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20250000454](WDU20250000454/index.md) | Obwieszczenie Ministra Finansów z dnia 21 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000452](WDU20250000452/index.md) | Obwieszczenie Ministra Finansów z dnia 21 marca 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000451](WDU20250000451/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 marca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20250000449](WDU20250000449/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 2 kwiet | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000448](WDU20250000448/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 7 kwietnia 2025 r. zmien | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250000447](WDU20250000447/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000446](WDU20250000446/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 marca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20250000445](WDU20250000445/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000444](WDU20250000444/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 31 marca 2025 r. w sprawie p | Rozporządzenie | obowiązujący |  |
@@ -2046,16 +2627,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000384](WDU20250000384/index.md) | Obwieszczenie Ministra Zdrowia z dnia 10 marca 2025 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20250000382](WDU20250000382/index.md) | Rozporządzenie Ministra Edukacji z dnia 6 marca 2025 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20250000380](WDU20250000380/index.md) | Protokół przystąpienia do Umowy o handlu między Unią Europejską i jej państ | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20250000378](WDU20250000378/index.md) | Rozporządzenie Ministra Edukacji z dnia 6 marca 2025 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20250000377](WDU20250000377/index.md) | Rozporządzenie Ministra Finansów z dnia 18 marca 2025 r. w sprawie zmiany o | Rozporządzenie | obowiązujący |  |
 | [WDU20250000376](WDU20250000376/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 marca 2025 r. w sprawie u | Rozporządzenie | obowiązujący |  |
 | [WDU20250000375](WDU20250000375/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 19 marca 2025 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20250000374](WDU20250000374/index.md) | Ustawa z dnia 7 marca 2025 r. o zmianie ustawy - Prawo lotnicze | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000370](WDU20250000370/index.md) | Umowa o handlu między Unią Europejską i jej państwami członkowskimi, z jedn | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250000368](WDU20250000368/index.md) | Ustawa z dnia 7 marca 2025 r. o unijnej sieci danych dotyczących poziomu zr | Ustawa | obowiązujący |  |
-| [WDU20250000365](WDU20250000365/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000364](WDU20250000364/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 12 marca 2025 r. w sprawi | Obwieszczenie | obowiązujący |  |
-| [WDU20250000363](WDU20250000363/index.md) | Rozporządzenie Ministra Edukacji z dnia 12 marca 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250000362](WDU20250000362/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 13 marca 2025 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20250000360](WDU20250000360/index.md) | Protokół między Rządem Rzeczypospolitej Polskiej a Organizacją Bezpieczeńst | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250000359](WDU20250000359/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 17 marca 2025 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
@@ -2070,13 +2648,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000346](WDU20250000346/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 12 marca 2025 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000345](WDU20250000345/index.md) | Rozporządzenie Rady Ministrów z dnia 12 marca 2025 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20250000344](WDU20250000344/index.md) | Rozporządzenie Ministra Edukacji z dnia 18 marca 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
-| [WDU20250000343](WDU20250000343/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 17 marc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000342](WDU20250000342/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 lutego 20 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000341](WDU20250000341/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 marca 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000340](WDU20250000340/index.md) | Ustawa z dnia 20 lutego 2025 r. o zmianie ustawy o podatku akcyzowym, ustaw | Ustawa | obowiązujący |  |
-| [WDU20250000339](WDU20250000339/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000338](WDU20250000338/index.md) | Rozporządzenie Ministra Finansów z dnia 6 marca 2025 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250000337](WDU20250000337/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 lutego 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20250000336](WDU20250000336/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 20 lutego 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000335](WDU20250000335/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 14 marc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000333](WDU20250000333/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 marca 2025 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20250000332](WDU20250000332/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 marca 2025 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2114,12 +2689,12 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000294](WDU20250000294/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 marca 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000293](WDU20250000293/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 marca 2025 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000292](WDU20250000292/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 marca 2025 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20250000291](WDU20250000291/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 7 marca 2025 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20250000290](WDU20250000290/index.md) | Ustawa z dnia 21 lutego 2025 r. o zmianie ustawy o rynku mocy oraz niektóry | Ustawa | obowiązujący |  |
 | [WDU20250000289](WDU20250000289/index.md) | Ustawa z dnia 21 lutego 2025 r. o zmianie ustawy o funduszach promocji prod | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000288](WDU20250000288/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 7 marca | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000287](WDU20250000287/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 28 lutego 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000286](WDU20250000286/index.md) | Rozporządzenie Rady Ministrów z dnia 5 marca 2025 r. w sprawie ustanowienia | Rozporządzenie | obowiązujący |  |
-| [WDU20250000285](WDU20250000285/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000283](WDU20250000283/index.md) | Obwieszczenie Ministra Sportu i Turystyki z dnia 28 lutego 2025 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20250000282](WDU20250000282/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 marca | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000280](WDU20250000280/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 5 marca 2025 r. w spraw | Rozporządzenie | obowiązujący |  |
@@ -2158,6 +2733,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000236](WDU20250000236/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000235](WDU20250000235/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 lutego | Rozporządzenie | obowiązujący |  |
 | [WDU20250000234](WDU20250000234/index.md) | Obwieszczenie Ministra Obrony Narodowej oraz Ministra Spraw Wewnętrznych i  | Obwieszczenie | obowiązujący |  |
+| [WDU20250000233](WDU20250000233/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 lutego  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000232](WDU20250000232/index.md) | Obwieszczenie Ministra Finansów z dnia 16 lutego 2025 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20250000230](WDU20250000230/index.md) | Rozporządzenie Ministra Edukacji z dnia 19 lutego 2025 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20250000228](WDU20250000228/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 21 lutego 2025 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -2180,7 +2756,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000203](WDU20250000203/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 lutego | Obwieszczenie | obowiązujący |  |
 | [WDU20250000202](WDU20250000202/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 lutego 2025 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000200](WDU20250000200/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 8 lutego 2025 r. w spraw | Obwieszczenie | obowiązujący |  |
-| [WDU20250000198](WDU20250000198/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000196](WDU20250000196/index.md) | Obwieszczenie Ministra Zdrowia z dnia 11 lutego 2025 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20250000195](WDU20250000195/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000194](WDU20250000194/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
@@ -2192,7 +2767,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000187](WDU20250000187/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 4 lutego 2025 r. | Obwieszczenie | obowiązujący |  |
 | [WDU20250000186](WDU20250000186/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000185](WDU20250000185/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 4 lutego 2025 r. | Obwieszczenie | obowiązujący |  |
-| [WDU20250000184](WDU20250000184/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000183](WDU20250000183/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000182](WDU20250000182/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000181](WDU20250000181/index.md) | Rozporządzenie Rady Ministrów z dnia 11 lutego 2025 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
@@ -2210,6 +2784,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000166](WDU20250000166/index.md) | Rozporządzenie Ministra Zdrowia z dnia 6 lutego 2025 r. w sprawie zmiany ro | Rozporządzenie | obowiązujący |  |
 | [WDU20250000165](WDU20250000165/index.md) | Ustawa z dnia 9 stycznia 2025 r. o ustanowieniu Narodowego Dnia Pamięci Żoł | Ustawa | obowiązujący |  |
 | [WDU20250000162](WDU20250000162/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 6 lutego  | Rozporządzenie | obowiązujący |  |
+| [WDU20250000161](WDU20250000161/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 lutego 2025 r. w sprawie o | Rozporządzenie | obowiązujący |  |
 | [WDU20250000160](WDU20250000160/index.md) | Rozporządzenie Ministra Finansów z dnia 6 lutego 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250000159](WDU20250000159/index.md) | Ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy o rynku mocy | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000158](WDU20250000158/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 stycznia  | Obwieszczenie | obowiązujący |  |
@@ -2229,9 +2804,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000140](WDU20250000140/index.md) | Rozporządzenie Ministra Edukacji z dnia 30 stycznia 2025 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20250000139](WDU20250000139/index.md) | Obwieszczenie Ministra Finansów z dnia 20 stycznia 2025 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20250000138](WDU20250000138/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 24 stycznia 2025 r. w sprawie | Rozporządzenie | obowiązujący |  |
-| [WDU20250000136](WDU20250000136/index.md) | Rozporządzenie Rady Ministrów z dnia 23 stycznia 2025 r. w sprawie szczegół | Rozporządzenie | obowiązujący |  |
 | [WDU20250000135](WDU20250000135/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 22 stycznia 2025 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20250000134](WDU20250000134/index.md) | Rozporządzenie Rady Ministrów z dnia 17 stycznia 2025 r. w sprawie wykazu s | Rozporządzenie | obowiązujący |  |
 | [WDU20250000133](WDU20250000133/index.md) | Rozporządzenie Ministra Finansów z dnia 29 stycznia 2025 r. w sprawie spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20250000130](WDU20250000130/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20250000129](WDU20250000129/index.md) | Ustawa z dnia 5 grudnia 2024 r. o zmianie ustawy o świadczeniach opieki zdr | Ustawa | obowiązujący |  |
@@ -2249,6 +2822,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000113](WDU20250000113/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 15 stycznia 2025 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000112](WDU20250000112/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000110](WDU20250000110/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 20 stycznia 2025 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20250000109](WDU20250000109/index.md) | Obwieszczenie Ministra Finansów z dnia 17 stycznia 2025 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
+| [WDU20250000108](WDU20250000108/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 12 grudnia 2024 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20250000107](WDU20250000107/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 20 stycznia 2025 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000106](WDU20250000106/index.md) | Rozporządzenie Rady Ministrów z dnia 21 stycznia 2025 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20250000105](WDU20250000105/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 styczni | Obwieszczenie | obowiązujący |  |
@@ -2263,7 +2838,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000094](WDU20250000094/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000093](WDU20250000093/index.md) | Rozporządzenie Ministra Finansów z dnia 17 stycznia 2025 r. w sprawie wysok | Rozporządzenie | obowiązujący |  |
 | [WDU20250000092](WDU20250000092/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 14 stycznia 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20250000089](WDU20250000089/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000086](WDU20250000086/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20250000085](WDU20250000085/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000084](WDU20250000084/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 styczn | Rozporządzenie | obowiązujący |  |
@@ -2271,7 +2845,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000081](WDU20250000081/index.md) | Rozporządzenie Ministra Edukacji z dnia 23 grudnia 2024 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20250000080](WDU20250000080/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 10 stycznia 2025 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20250000078](WDU20250000078/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 styczn | Rozporządzenie | obowiązujący |  |
-| [WDU20250000076](WDU20250000076/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 stycznia 2025 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20250000074](WDU20250000074/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000073](WDU20250000073/index.md) | Rozporządzenie Rady Ministrów z dnia 14 stycznia 2025 r. w sprawie warunków | Rozporządzenie | obowiązujący |  |
 | [WDU20250000072](WDU20250000072/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 styczn | Rozporządzenie | obowiązujący |  |
@@ -2290,7 +2863,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000053](WDU20250000053/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 stycznia 2025 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000052](WDU20250000052/index.md) | Rozporządzenie Ministra Finansów z dnia 16 stycznia 2025 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20250000051](WDU20250000051/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 styczn | Obwieszczenie | obowiązujący |  |
-| [WDU20250000049](WDU20250000049/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000047](WDU20250000047/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20250000044](WDU20250000044/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20250000043](WDU20250000043/index.md) | Rozporządzenie Rady Ministrów z dnia 8 stycznia 2025 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
@@ -2308,6 +2880,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20250000029](WDU20250000029/index.md) | Umowa o partnerstwie strategicznym między Unią Europejską i jej państwami c | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20250000028](WDU20250000028/index.md) | Ustawa z dnia 5 grudnia 2024 r. o zmianie ustawy o sporcie | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250000027](WDU20250000027/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 stycznia 2025 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20250000026](WDU20250000026/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 grudnia 2024 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20250000025](WDU20250000025/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 stycznia 2025 r. w sprawie określe | Rozporządzenie | obowiązujący |  |
 | [WDU20250000024](WDU20250000024/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000023](WDU20250000023/index.md) | Rozporządzenie Ministra Finansów z dnia 17 grudnia 2024 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2361,7 +2934,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001944](WDU20240001944/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2024 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20240001943](WDU20240001943/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 19 grudnia 2024 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001942](WDU20240001942/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 20 grudnia 2024 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001941](WDU20240001941/index.md) | Rozporządzenie Rady Ministrów z dnia 18 grudnia 2024 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001939](WDU20240001939/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 grudnia 2024 r. w sprawie ramoweg | Rozporządzenie | obowiązujący |  |
 | [WDU20240001938](WDU20240001938/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2024 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20240001936](WDU20240001936/index.md) | Rozporządzenie Rady Ministrów z dnia 18 grudnia 2024 r. w sprawie Polskiej  | Rozporządzenie | obowiązujący |  |
@@ -2421,18 +2993,15 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001868](WDU20240001868/index.md) | Rozporządzenie Rady Ministrów z dnia 16 grudnia 2024 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001867](WDU20240001867/index.md) | Rozporządzenie Rady Ministrów z dnia 16 grudnia 2024 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001865](WDU20240001865/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 11 grudnia 2024  | Rozporządzenie | obowiązujący |  |
-| [WDU20240001864](WDU20240001864/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 11 grudnia 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20240001863](WDU20240001863/index.md) | Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy o rachunkowości, ustawy o  | Ustawa | obowiązujący |  |
 | [WDU20240001862](WDU20240001862/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 4 grudnia 2024 r. w sprawie planu | Rozporządzenie | obowiązujący |  |
 | [WDU20240001860](WDU20240001860/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 grudnia 2024 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20240001859](WDU20240001859/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 16 grudnia 2024 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20240001858](WDU20240001858/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 10 grudnia 2024 r. w sprawie wyso | Rozporządzenie | obowiązujący |  |
 | [WDU20240001857](WDU20240001857/index.md) | Rozporządzenie Ministra Edukacji z dnia 4 grudnia 2024 r. w sprawie akredyt | Rozporządzenie | obowiązujący |  |
 | [WDU20240001856](WDU20240001856/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 grudnia 2024 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20240001855](WDU20240001855/index.md) | Ustawa z dnia 21 listopada 2024 r. o zmianie ustawy o transporcie drogowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20240001854](WDU20240001854/index.md) | Rozporządzenie Ministra Edukacji z dnia 12 grudnia 2024 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20240001853](WDU20240001853/index.md) | Ustawa z dnia 21 listopada 2024 r. o zmianie ustawy o elektromobilności i p | Ustawa | obowiązujący |  |
-| [WDU20240001852](WDU20240001852/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20240001851](WDU20240001851/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 10 grudn | Obwieszczenie | obowiązujący |  |
 | [WDU20240001850](WDU20240001850/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 12 grudnia 2024 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20240001849](WDU20240001849/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 grudnia  | Obwieszczenie | obowiązujący |  |
@@ -2466,7 +3035,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001817](WDU20240001817/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 20 listopada 2024 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20240001816](WDU20240001816/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 grudnia 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240001815](WDU20240001815/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 29 listopada 2024 r. z | Rozporządzenie | obowiązujący |  |
-| [WDU20240001814](WDU20240001814/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 6 grudnia 2024 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20240001813](WDU20240001813/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 4 grudnia 2024 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20240001812](WDU20240001812/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 27 listopada 2024 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20240001811](WDU20240001811/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 26 listopada 2024 r. zmieniaj | Rozporządzenie | obowiązujący |  |
@@ -2478,8 +3046,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001803](WDU20240001803/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20240001801](WDU20240001801/index.md) | Rozporządzenie Rady Ministrów z dnia 3 grudnia 2024 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20240001798](WDU20240001798/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 grudnia 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
-| [WDU20240001797](WDU20240001797/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 grudnia 2024 r. zmieniające | Rozporządzenie | obowiązujący |  |
-| [WDU20240001796](WDU20240001796/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20240001795](WDU20240001795/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 grudnia 2024 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001794](WDU20240001794/index.md) | Rozporządzenie Rady Ministrów z dnia 29 listopada 2024 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001793](WDU20240001793/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 grudnia | Rozporządzenie | obowiązujący |  |
@@ -2516,16 +3082,17 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001755](WDU20240001755/index.md) | Ustawa z dnia 8 listopada 2024 r. o zmianie ustawy o szczególnych rozwiązan | Ustawa | obowiązujący |  |
 | [WDU20240001753](WDU20240001753/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 27 listopada 2024 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20240001752](WDU20240001752/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 28 listopada 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20240001751](WDU20240001751/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 listo | Obwieszczenie | obowiązujący |  |
 | [WDU20240001750](WDU20240001750/index.md) | Rozporządzenie Ministra Finansów z dnia 17 listopada 2024 r. w sprawie uzna | Rozporządzenie | obowiązujący |  |
+| [WDU20240001749](WDU20240001749/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 13 listopada 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001748](WDU20240001748/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 listopada 2024 r. | Rozporządzenie | obowiązujący |  |
-| [WDU20240001747](WDU20240001747/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20240001745](WDU20240001745/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 21 listopada 2024 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001743](WDU20240001743/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 20 listopada 2024 r. w sprawie po | Rozporządzenie | obowiązujący |  |
 | [WDU20240001742](WDU20240001742/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 21 listopada 2024 r. | Rozporządzenie | obowiązujący |  |
-| [WDU20240001741](WDU20240001741/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001740](WDU20240001740/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 13 listopada 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001738](WDU20240001738/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 listopada 2024 r. w sprawie ilośc | Rozporządzenie | obowiązujący |  |
 | [WDU20240001737](WDU20240001737/index.md) | Rozporządzenie Rady Ministrów z dnia 26 listopada 2024 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20240001736](WDU20240001736/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 7 listopada 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001735](WDU20240001735/index.md) | Rozporządzenie Ministra Finansów z dnia 12 listopada 2024 r. w sprawie tryb | Rozporządzenie | obowiązujący |  |
 | [WDU20240001733](WDU20240001733/index.md) | Obwieszczenie Ministra Zdrowia z dnia 18 listopada 2024 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20240001732](WDU20240001732/index.md) | Rozporządzenie Rady Ministrów z dnia 20 listopada 2024 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
@@ -2536,7 +3103,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001727](WDU20240001727/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 listopada 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001726](WDU20240001726/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 listopada 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001725](WDU20240001725/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 listopada | Obwieszczenie | obowiązujący |  |
-| [WDU20240001724](WDU20240001724/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001722](WDU20240001722/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 listopada 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001720](WDU20240001720/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 listopada 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001719](WDU20240001719/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 19 listopada 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2553,7 +3119,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001708](WDU20240001708/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 listopada 2024 r. w sprawie sposo | Rozporządzenie | obowiązujący |  |
 | [WDU20240001707](WDU20240001707/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 19 listopada 2024 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20240001706](WDU20240001706/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 12 listo | Obwieszczenie | obowiązujący |  |
-| [WDU20240001704](WDU20240001704/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001703](WDU20240001703/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 4 listopada 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001701](WDU20240001701/index.md) | Porozumienie z dnia 18 lipca 2023 r. między Rządem Rzeczypospolitej Polskie | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20240001700](WDU20240001700/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 4 listopada 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
@@ -2580,14 +3145,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001674](WDU20240001674/index.md) | Ustawa z dnia 18 października 2024 r. o świadczeniu honorowym z tytułu ukoń | Ustawa | obowiązujący |  |
 | [WDU20240001673](WDU20240001673/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001672](WDU20240001672/index.md) | Ustawa z dnia 11 października 2024 r. o zmianie ustawy o rozwoju lokalnym z | Ustawa | obowiązujący |  |
-| [WDU20240001669](WDU20240001669/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001668](WDU20240001668/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 6 listopada 2024 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001667](WDU20240001667/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 6 listopada 2024 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001665](WDU20240001665/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001664](WDU20240001664/index.md) | Rozporządzenie Rady Ministrów z dnia 5 listopada 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240001663](WDU20240001663/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 listopada 2024 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20240001662](WDU20240001662/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
-| [WDU20240001661](WDU20240001661/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001660](WDU20240001660/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 listopada 2024 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001659](WDU20240001659/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 listopada 2024 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001658](WDU20240001658/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 listopada 2024 r. w sprawi | Rozporządzenie | obowiązujący |  |
@@ -2641,11 +3203,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001591](WDU20240001591/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 października 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001590](WDU20240001590/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 października 2024 | Rozporządzenie | obowiązujący |  |
 | [WDU20240001589](WDU20240001589/index.md) | Obwieszczenie Ministra Finansów z dnia 2 października 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
-| [WDU20240001587](WDU20240001587/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 18 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20240001586](WDU20240001586/index.md) | Rozporządzenie Ministra Finansów z dnia 24 października 2024 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001585](WDU20240001585/index.md) | Ustawa z dnia 1 października 2024 r. o zmianie niektórych ustaw w celu wspa | Ustawa | obowiązujący |  |
 | [WDU20240001584](WDU20240001584/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 17 października 2024 r. w spr | Obwieszczenie | obowiązujący |  |
-| [WDU20240001583](WDU20240001583/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 25 września 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001582](WDU20240001582/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 21 października 2024 r. zmieni | Rozporządzenie | obowiązujący |  |
 | [WDU20240001581](WDU20240001581/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 22 paźd | Rozporządzenie | obowiązujący |  |
 | [WDU20240001580](WDU20240001580/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 9 października 2024 r. w sprawi | Obwieszczenie | obowiązujący |  |
@@ -2656,7 +3216,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001574](WDU20240001574/index.md) | Rozporządzenie Rady Ministrów z dnia 22 października 2024 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20240001573](WDU20240001573/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 18 październ | Rozporządzenie | obowiązujący |  |
 | [WDU20240001572](WDU20240001572/index.md) | Ustawa z dnia 1 października 2024 r. o dochodach jednostek samorządu teryto | Ustawa | obowiązujący |  |
-| [WDU20240001571](WDU20240001571/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001570](WDU20240001570/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 11 października 2024 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20240001566](WDU20240001566/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 11 października 2024 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20240001565](WDU20240001565/index.md) | Ustawa z dnia 13 września 2024 r. o zmianie ustawy o ubezpieczeniach obowią | Ustawa | obowiązujący |  |
@@ -2668,7 +3227,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001558](WDU20240001558/index.md) | Ustawa z dnia 27 września 2024 r. o zmianie ustawy o paszach | Ustawa | obowiązujący |  |
 | [WDU20240001554](WDU20240001554/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20240001553](WDU20240001553/index.md) | Obwieszczenie Ministra Nauki z dnia 8 października 2024 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
-| [WDU20240001549](WDU20240001549/index.md) | Rozporządzenie Ministra Finansów z dnia 9 października 2024 r. w sprawie wz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001548](WDU20240001548/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 października 2024 | Rozporządzenie | obowiązujący |  |
 | [WDU20240001546](WDU20240001546/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 10 października 2024 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20240001545](WDU20240001545/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 11 października 2024 r. w spr | Obwieszczenie | obowiązujący |  |
@@ -2687,10 +3245,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001522](WDU20240001522/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 października 2024 | Rozporządzenie | obowiązujący |  |
 | [WDU20240001516](WDU20240001516/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 29 września 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001515](WDU20240001515/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 7 października 2024 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20240001513](WDU20240001513/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20240001512](WDU20240001512/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20240001511](WDU20240001511/index.md) | Obwieszczenie Ministra Finansów z dnia 2 października 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240001510](WDU20240001510/index.md) | Rozporządzenie Ministra Finansów z dnia 9 października 2024 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001509](WDU20240001509/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001508](WDU20240001508/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 4 października 2024 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001507](WDU20240001507/index.md) | Rozporządzenie Ministra Finansów z dnia 11 października 2024 r. w sprawie o | Rozporządzenie | obowiązujący |  |
 | [WDU20240001506](WDU20240001506/index.md) | Rozporządzenie Rady Ministrów z dnia 8 października 2024 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
@@ -2762,7 +3320,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001407](WDU20240001407/index.md) | Obwieszczenie Ministra Nauki z dnia 11 września 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20240001406](WDU20240001406/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 8 września 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001402](WDU20240001402/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 20 wrze | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001400](WDU20240001400/index.md) | Rozporządzenie Ministra Finansów z dnia 18 września 2024 r. w sprawie wskaź | Rozporządzenie | obowiązujący |  |
 | [WDU20240001399](WDU20240001399/index.md) | Rozporządzenie Ministra Finansów z dnia 23 września 2024 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001398](WDU20240001398/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 13 września  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001397](WDU20240001397/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 12 września 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
@@ -2808,7 +3365,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001347](WDU20240001347/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 września 2024 r. w sprawie wykazu | Rozporządzenie | obowiązujący |  |
 | [WDU20240001346](WDU20240001346/index.md) | Rozporządzenie Ministra Zdrowia z dnia 30 sierpnia 2024 r. w sprawie rozpus | Rozporządzenie | obowiązujący |  |
 | [WDU20240001344](WDU20240001344/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 3 września 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
-| [WDU20240001343](WDU20240001343/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 6 września 2024 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20240001341](WDU20240001341/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 29 sierpnia 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001340](WDU20240001340/index.md) | Rozporządzenie Ministra Finansów z dnia 5 września 2024 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001339](WDU20240001339/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 29 sierpnia 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
@@ -2842,7 +3398,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001305](WDU20240001305/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 23 sierpnia 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240001304](WDU20240001304/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001303](WDU20240001303/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 23 sier | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001302](WDU20240001302/index.md) | Rozporządzenie Ministra Edukacji z dnia 26 sierpnia 2024 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001301](WDU20240001301/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 23 sier | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001300](WDU20240001300/index.md) | Rozporządzenie Rady Ministrów z dnia 22 sierpnia 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240001299](WDU20240001299/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 23 sier | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2853,7 +3408,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001293](WDU20240001293/index.md) | Rozporządzenie Ministra Finansów z dnia 21 sierpnia 2024 r. w sprawie prowa | Rozporządzenie | obowiązujący |  |
 | [WDU20240001292](WDU20240001292/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001291](WDU20240001291/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 sierpnia 2024 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001289](WDU20240001289/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001288](WDU20240001288/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001285](WDU20240001285/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 sierpnia 2024 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20240001284](WDU20240001284/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 21 sierpnia 2024 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2862,7 +3416,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001279](WDU20240001279/index.md) | Rozporządzenie Ministra Finansów z dnia 14 sierpnia 2024 r. w sprawie obowi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001278](WDU20240001278/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 sierpn | Rozporządzenie | obowiązujący |  |
 | [WDU20240001276](WDU20240001276/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20240001275](WDU20240001275/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240001274](WDU20240001274/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001273](WDU20240001273/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001271](WDU20240001271/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 14 sierpnia 2024 r. w s | Obwieszczenie | obowiązujący |  |
@@ -2904,7 +3457,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001218](WDU20240001218/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001216](WDU20240001216/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 31 lipca 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240001212](WDU20240001212/index.md) | Rozporządzenie Ministra Zdrowia z dnia 6 sierpnia 2024 r. w sprawie program | Rozporządzenie | obowiązujący |  |
-| [WDU20240001211](WDU20240001211/index.md) | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r. w sprawie wniosku  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001208](WDU20240001208/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001207](WDU20240001207/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001206](WDU20240001206/index.md) | Rozporządzenie Rady Ministrów z dnia 30 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2913,13 +3465,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001203](WDU20240001203/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2024 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001202](WDU20240001202/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 26 lipca 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240001201](WDU20240001201/index.md) | Rozporządzenie Ministra Zdrowia z dnia 6 sierpnia 2024 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001200](WDU20240001200/index.md) | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r. w sprawie wniosku  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001199](WDU20240001199/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20240001197](WDU20240001197/index.md) | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r. w sprawie wniosku  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001196](WDU20240001196/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 lipca  | Rozporządzenie | obowiązujący |  |
 | [WDU20240001195](WDU20240001195/index.md) | Rozporządzenie Ministra Finansów z dnia 2 sierpnia 2024 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20240001194](WDU20240001194/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 sierpnia 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20240001193](WDU20240001193/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 26 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001192](WDU20240001192/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 28 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001191](WDU20240001191/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 31 lipc | Rozporządzenie | obowiązujący |  |
 | [WDU20240001189](WDU20240001189/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 sierpnia 2024 r. w sprawie Zespołu | Rozporządzenie | obowiązujący |  |
@@ -2943,7 +3492,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001165](WDU20240001165/index.md) | Ustawa z dnia 24 lipca 2024 r. o zmianie ustawy o rehabilitacji zawodowej i | Ustawa | obowiązujący |  |
 | [WDU20240001164](WDU20240001164/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2024 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001163](WDU20240001163/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 lipca 2024 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240001162](WDU20240001162/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001161](WDU20240001161/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 28 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001160](WDU20240001160/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 22 lipca 2024 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20240001159](WDU20240001159/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 lipca 2024 r. w sprawie s | Rozporządzenie | obowiązujący |  |
@@ -2952,13 +3500,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001155](WDU20240001155/index.md) | Ustawa z dnia 24 lipca 2024 r. o zmianie ustawy o dokumentach publicznych | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20240001154](WDU20240001154/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 lipca 2024 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20240001153](WDU20240001153/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 lipca 2024 r. w sprawie s | Rozporządzenie | obowiązujący |  |
-| [WDU20240001151](WDU20240001151/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001150](WDU20240001150/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 24 lipca 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240001149](WDU20240001149/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 22 lipca 2024 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20240001144](WDU20240001144/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 lipca 2024 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20240001143](WDU20240001143/index.md) | Rozporządzenie Ministra Edukacji z dnia 26 lipca 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240001142](WDU20240001142/index.md) | Rozporządzenie Ministra Finansów z dnia 23 lipca 2024 r. w sprawie identyfi | Rozporządzenie | obowiązujący |  |
-| [WDU20240001141](WDU20240001141/index.md) | Rozporządzenie Rady Ministrów z dnia 15 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20240001140](WDU20240001140/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 25 lipca 2024 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001138](WDU20240001138/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 26 lipca 2024 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20240001136](WDU20240001136/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 lipca 2024 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -2971,17 +3517,14 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001128](WDU20240001128/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 lipca 2024 r. w sprawie zryczałto | Rozporządzenie | obowiązujący |  |
 | [WDU20240001127](WDU20240001127/index.md) | Rozporządzenie Rady Ministrów z dnia 22 lipca 2024 r. w sprawie sposobu i t | Rozporządzenie | obowiązujący |  |
 | [WDU20240001126](WDU20240001126/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 lipca 2024 r. w sprawie substancj | Rozporządzenie | obowiązujący |  |
-| [WDU20240001125](WDU20240001125/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001124](WDU20240001124/index.md) | Rozporządzenie Ministra Edukacji z dnia 24 lipca 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240001123](WDU20240001123/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 lipca 2024 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001120](WDU20240001120/index.md) | Rozporządzenie Rady Ministrów z dnia 22 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20240001119](WDU20240001119/index.md) | Rozporządzenie Rady Ministrów z dnia 18 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001118](WDU20240001118/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 lipca 202 | Obwieszczenie | obowiązujący |  |
-| [WDU20240001117](WDU20240001117/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 22 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001116](WDU20240001116/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 15 lipca 2024 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20240001115](WDU20240001115/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 9 lipca 2024 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20240001114](WDU20240001114/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 lipca 2024 r. zmi | Rozporządzenie | obowiązujący |  |
-| [WDU20240001113](WDU20240001113/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001111](WDU20240001111/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001110](WDU20240001110/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 lipca 2024 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001108](WDU20240001108/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 16 lipca 2024 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3006,6 +3549,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001079](WDU20240001079/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 16 lipca 2024 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001075](WDU20240001075/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 lipca 2024 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001074](WDU20240001074/index.md) | Rozporządzenie Rady Ministrów z dnia 16 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
+| [WDU20240001073](WDU20240001073/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 27 czerwca 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001072](WDU20240001072/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 lipca 2024 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001071](WDU20240001071/index.md) | Rozporządzenie Rady Ministrów z dnia 12 lipca 2024 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001070](WDU20240001070/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 12 lipca 2024 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3018,6 +3562,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001060](WDU20240001060/index.md) | Rozporządzenie Rady Ministrów z dnia 8 lipca 2024 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
 | [WDU20240001059](WDU20240001059/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 26 czerwca 2024 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20240001058](WDU20240001058/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 czerwca 2024 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20240001057](WDU20240001057/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 27 czerwca 2024 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20240001056](WDU20240001056/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 15 lipca 2024 r. w sprawie okr | Rozporządzenie | obowiązujący |  |
 | [WDU20240001055](WDU20240001055/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 lipca 2024 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001053](WDU20240001053/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 11 lipc | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3028,7 +3573,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240001046](WDU20240001046/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 lipca 2024 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20240001044](WDU20240001044/index.md) | Rozporządzenie Rady Ministrów z dnia 12 lipca 2024 r. w sprawie zweryfikowa | Rozporządzenie | obowiązujący |  |
 | [WDU20240001043](WDU20240001043/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 12 lipca 2024 r. zmieniające  | Rozporządzenie | obowiązujący |  |
-| [WDU20240001042](WDU20240001042/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 8 lipca 2024 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20240001041](WDU20240001041/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 lipca 2024 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240001040](WDU20240001040/index.md) | Obwieszczenie Ministra Finansów z dnia 13 czerwca 2024 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20240001039](WDU20240001039/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 8 lipca 2024 r. w sprawie Odzn | Rozporządzenie | obowiązujący |  |
@@ -3071,7 +3615,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000985](WDU20240000985/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 lipca 2024 r. zmieniające r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000983](WDU20240000983/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 28 czerwca 2024 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000982](WDU20240000982/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 28 czerwca 2024 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240000981](WDU20240000981/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 czerwca 2024 r. w  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000980](WDU20240000980/index.md) | Rozporządzenie Rady Ministrów z dnia 27 czerwca 2024 r. w sprawie określeni | Rozporządzenie | obowiązujący |  |
 | [WDU20240000976](WDU20240000976/index.md) | Rozporządzenie Rady Ministrów z dnia 21 czerwca 2024 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000974](WDU20240000974/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 czerwca 2024 r. w sp | Rozporządzenie | obowiązujący |  |
@@ -3115,7 +3658,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000928](WDU20240000928/index.md) | Ustawa z dnia 14 czerwca 2024 r. o ochronie sygnalistów | Ustawa | obowiązujący |  |
 | [WDU20240000926](WDU20240000926/index.md) | Rozporządzenie Ministra Finansów z dnia 12 czerwca 2024 r. w sprawie zmiany | Rozporządzenie | obowiązujący |  |
 | [WDU20240000922](WDU20240000922/index.md) | Rozporządzenie Rady Ministrów z dnia 10 czerwca 2024 r. w sprawie wyłączeni | Rozporządzenie | obowiązujący |  |
-| [WDU20240000921](WDU20240000921/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 17 czerwca 2024 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20240000919](WDU20240000919/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 14 czerwca 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20240000918](WDU20240000918/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 17 czerwca 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000917](WDU20240000917/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 czerwca 2 | Obwieszczenie | obowiązujący |  |
@@ -3125,10 +3667,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000912](WDU20240000912/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 17 czer | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000911](WDU20240000911/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 czerwca 2024 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000909](WDU20240000909/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 10 czerwca 2024 r. w spr | Obwieszczenie | obowiązujący |  |
-| [WDU20240000907](WDU20240000907/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 maja 2024 | Obwieszczenie | obowiązujący |  |
-| [WDU20240000906](WDU20240000906/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000905](WDU20240000905/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 czerwca 2024 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240000904](WDU20240000904/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 24 kwietnia 2024 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20240000902](WDU20240000902/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 12 czerwca 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20240000901](WDU20240000901/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 12 czerwca 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20240000900](WDU20240000900/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
@@ -3166,7 +3705,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000860](WDU20240000860/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 czerwca 2024 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20240000859](WDU20240000859/index.md) | Ustawa z dnia 23 maja 2024 r. o bonie energetycznym oraz o zmianie niektóry | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20240000858](WDU20240000858/index.md) | Ustawa z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej  | Ustawa | akt posiada tekst jednolity |  |
-| [WDU20240000857](WDU20240000857/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 czerwca 2024 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20240000856](WDU20240000856/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 czerwca 2024 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000855](WDU20240000855/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 6 czerwca 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240000854](WDU20240000854/index.md) | Ustawa z dnia 15 maja 2024 r. o zmianie ustawy o pomocy obywatelom Ukrainy  | Ustawa | obowiązujący |  |
@@ -3176,6 +3714,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000848](WDU20240000848/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 4 czerwca 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000847](WDU20240000847/index.md) | Rozporządzenie Ministra Finansów z dnia 5 czerwca 2024 r. w sprawie zaniech | Rozporządzenie | obowiązujący |  |
 | [WDU20240000846](WDU20240000846/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 1 czerwca 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20240000845](WDU20240000845/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 maja 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000843](WDU20240000843/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 czerwca 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20240000842](WDU20240000842/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 6 czerwca 2024 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000841](WDU20240000841/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 6 czerwca 2024 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -3205,20 +3744,17 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000805](WDU20240000805/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000803](WDU20240000803/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20240000800](WDU20240000800/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 maja 2024 r. w sprawie wysokości  | Rozporządzenie | obowiązujący |  |
-| [WDU20240000796](WDU20240000796/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 maja 2024 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000795](WDU20240000795/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 maja 2024 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000793](WDU20240000793/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 17 maja 2024 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000792](WDU20240000792/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 maja 2024 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000791](WDU20240000791/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 maja 2024 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000789](WDU20240000789/index.md) | Obwieszczenie Ministra Finansów z dnia 21 maja 2024 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
-| [WDU20240000788](WDU20240000788/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000787](WDU20240000787/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000786](WDU20240000786/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000785](WDU20240000785/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000784](WDU20240000784/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 21 maja 2024 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000783](WDU20240000783/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 maja 2024 r. w sprawie wzorów dok | Rozporządzenie | obowiązujący |  |
 | [WDU20240000782](WDU20240000782/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
-| [WDU20240000781](WDU20240000781/index.md) | Rozporządzenie Ministra Edukacji z dnia 20 maja 2024 r. w sprawie ramowych  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000780](WDU20240000780/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 12 kwietnia 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000779](WDU20240000779/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000778](WDU20240000778/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 12 kwietnia 2024  | Obwieszczenie | obowiązujący |  |
@@ -3240,7 +3776,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000758](WDU20240000758/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 16 maja 2024 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20240000757](WDU20240000757/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 maja 2024 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000756](WDU20240000756/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 13 maja 2024 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20240000755](WDU20240000755/index.md) | Obwieszczenie Ministra Edukacji z dnia 8 maja 2024 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000753](WDU20240000753/index.md) | Rozporządzenie Ministra Nauki z dnia 15 maja 2024 r. zmieniające rozporządz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000751](WDU20240000751/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 maja 2024 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20240000748](WDU20240000748/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 maja 2024 r. w sprawie współpracy  | Rozporządzenie | obowiązujący |  |
@@ -3259,7 +3794,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000730](WDU20240000730/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 maja 2024 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20240000729](WDU20240000729/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 2 maja 2024 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20240000727](WDU20240000727/index.md) | Rozporządzenie Rady Ministrów z dnia 7 maja 2024 r. zmieniające rozporządze | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240000726](WDU20240000726/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 9 maja 2024 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20240000724](WDU20240000724/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 9 maja 2024  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000722](WDU20240000722/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000720](WDU20240000720/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 8 maja 2024  | Rozporządzenie | obowiązujący |  |
@@ -3314,7 +3848,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000643](WDU20240000643/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000642](WDU20240000642/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 10 kwietnia 2024 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20240000641](WDU20240000641/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 kwietnia 2024 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20240000640](WDU20240000640/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 16 kwietnia 2024 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20240000637](WDU20240000637/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 kwietnia 2024 r. w sprawie rejest | Rozporządzenie | obowiązujący |  |
 | [WDU20240000635](WDU20240000635/index.md) | Rozporządzenie Ministra Finansów z dnia 23 kwietnia 2024 r. w sprawie udzie | Rozporządzenie | obowiązujący |  |
 | [WDU20240000631](WDU20240000631/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 kwietni | Obwieszczenie | obowiązujący |  |
@@ -3324,7 +3857,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000625](WDU20240000625/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 21 kwie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000623](WDU20240000623/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 19 kwietnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000622](WDU20240000622/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 kwietnia 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20240000621](WDU20240000621/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 19 marca 2024 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20240000619](WDU20240000619/index.md) | Ustawa z dnia 12 kwietnia 2024 r. o zmianie ustawy o rachunkowości oraz nie | Ustawa | obowiązujący |  |
 | [WDU20240000618](WDU20240000618/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 19 kwietnia 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000616](WDU20240000616/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 19 kwietnia 2024 r. w spraw | Rozporządzenie | obowiązujący |  |
@@ -3336,6 +3868,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000608](WDU20240000608/index.md) | Rozporządzenie Ministra Finansów z dnia 18 kwietnia 2024 r. w sprawie zanie | Rozporządzenie | obowiązujący |  |
 | [WDU20240000606](WDU20240000606/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 kwietnia 2024 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000602](WDU20240000602/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 10 kwietnia 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20240000601](WDU20240000601/index.md) | Obwieszczenie Ministra Finansów z dnia 21 marca 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20240000600](WDU20240000600/index.md) | Rozporządzenie Ministra Edukacji z dnia 16 kwietnia 2024 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20240000599](WDU20240000599/index.md) | Rozporządzenie Rady Ministrów z dnia 4 kwietnia 2024 r. w sprawie wykazu st | Rozporządzenie | obowiązujący |  |
 | [WDU20240000598](WDU20240000598/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 17 kwietnia  | Rozporządzenie | obowiązujący |  |
@@ -3358,7 +3891,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000571](WDU20240000571/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 4 kwietnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000567](WDU20240000567/index.md) | Poprawki do załączników A, B i C do Konwencji Sztokholmskiej w sprawie trwa | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20240000562](WDU20240000562/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20240000561](WDU20240000561/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000557](WDU20240000557/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 kwietnia 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000554](WDU20240000554/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 kwietnia 2024 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000552](WDU20240000552/index.md) | Obwieszczenie Ministra Edukacji z dnia 27 lutego 2024 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
@@ -3400,6 +3932,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000501](WDU20240000501/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 28 marca 2024 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20240000499](WDU20240000499/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000496](WDU20240000496/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 marca 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20240000495](WDU20240000495/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 marca 2024 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20240000494](WDU20240000494/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000493](WDU20240000493/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000492](WDU20240000492/index.md) | Ustawa z dnia 7 marca 2024 r. o zmianie zakresu obowiązywania Traktatu o ko | Ustawa | obowiązujący |  |
@@ -3417,7 +3950,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000478](WDU20240000478/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 marca 2024 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000477](WDU20240000477/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 27 marca 2024 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000476](WDU20240000476/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 marca 2024 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20240000474](WDU20240000474/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27 marca 2024 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20240000473](WDU20240000473/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27 marca 2024 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20240000472](WDU20240000472/index.md) | Rozporządzenie Ministra Finansów z dnia 22 marca 2024 r. w sprawie dodatkow | Rozporządzenie | obowiązujący |  |
 | [WDU20240000471](WDU20240000471/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 25 marca 2024 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3433,12 +3965,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000461](WDU20240000461/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 marca 2024 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000460](WDU20240000460/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 marca 20 | Rozporządzenie | obowiązujący |  |
 | [WDU20240000456](WDU20240000456/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 marca 2024 r. w sprawie kursów up | Rozporządzenie | obowiązujący |  |
-| [WDU20240000455](WDU20240000455/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 22 marca 2024 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
+| [WDU20240000452](WDU20240000452/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000451](WDU20240000451/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 25 marc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000448](WDU20240000448/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 25 marc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000447](WDU20240000447/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000446](WDU20240000446/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000445](WDU20240000445/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 marca  | Rozporządzenie | obowiązujący |  |
+| [WDU20240000443](WDU20240000443/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 marca 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000442](WDU20240000442/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000439](WDU20240000439/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 15 marca 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240000438](WDU20240000438/index.md) | Rozporządzenie Ministra Edukacji z dnia 22 marca 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
@@ -3457,6 +3990,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000420](WDU20240000420/index.md) | Rozporządzenie Ministra Zdrowia z dnia 13 marca 2024 r. w sprawie substancj | Rozporządzenie | obowiązujący |  |
 | [WDU20240000417](WDU20240000417/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 18 marc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000416](WDU20240000416/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 marca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20240000414](WDU20240000414/index.md) | Ustawa z dnia 22 lutego 2024 r. o zmianie ustawy o Krajowej Sieci Onkologic | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20240000411](WDU20240000411/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 12 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000408](WDU20240000408/index.md) | Obwieszczenie Ministra Finansów z dnia 5 marca 2024 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20240000404](WDU20240000404/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 14 marca 2024 r. w sprawie  | Rozporządzenie | obowiązujący |  |
@@ -3475,6 +4009,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000385](WDU20240000385/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 11 marca 2024 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20240000382](WDU20240000382/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 11 marca 2024 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20240000381](WDU20240000381/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 marca 2024 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20240000380](WDU20240000380/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000378](WDU20240000378/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 marca 2024 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20240000377](WDU20240000377/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000371](WDU20240000371/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 7 marca 2024 r. w sprawie s | Rozporządzenie | obowiązujący |  |
@@ -3502,6 +4037,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000341](WDU20240000341/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 marca 2024 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000339](WDU20240000339/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 marca 2024 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20240000337](WDU20240000337/index.md) | Obwieszczenie Ministra Finansów z dnia 5 marca 2024 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20240000335](WDU20240000335/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20240000334](WDU20240000334/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000333](WDU20240000333/index.md) | Obwieszczenie Ministra Edukacji z dnia 27 lutego 2024 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20240000331](WDU20240000331/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 4 marca 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -3516,6 +4052,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000317](WDU20240000317/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000316](WDU20240000316/index.md) | Rozporządzenie Ministra Finansów z dnia 23 lutego 2024 r. w sprawie postępo | Rozporządzenie | obowiązujący |  |
 | [WDU20240000315](WDU20240000315/index.md) | Rozporządzenie Ministra Finansów z dnia 28 lutego 2024 r. w sprawie oświadc | Rozporządzenie | obowiązujący |  |
+| [WDU20240000314](WDU20240000314/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 lutego  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000313](WDU20240000313/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 1 marca 2024 r. w sprawie C | Rozporządzenie | obowiązujący |  |
 | [WDU20240000311](WDU20240000311/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000310](WDU20240000310/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 lutego 20 | Obwieszczenie | obowiązujący |  |
@@ -3546,7 +4083,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000271](WDU20240000271/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 4 lutego 2024 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20240000270](WDU20240000270/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 lutego 2024 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000269](WDU20240000269/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
-| [WDU20240000268](WDU20240000268/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20240000267](WDU20240000267/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2024 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20240000259](WDU20240000259/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 21 lutego 2024 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20240000258](WDU20240000258/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 20 lutego 2024 r. w sprawie  | Obwieszczenie | obowiązujący |  |
@@ -3565,6 +4101,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000228](WDU20240000228/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 lutego 2024 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000227](WDU20240000227/index.md) | Ustawa z dnia 26 stycznia 2024 r. o zmianie ustawy o Narodowym Centrum Bada | Ustawa | obowiązujący |  |
 | [WDU20240000224](WDU20240000224/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lutego 2024 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20240000219](WDU20240000219/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 29 stycznia 2024 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20240000218](WDU20240000218/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 14 lutego 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240000217](WDU20240000217/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 lutego 2024 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20240000216](WDU20240000216/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 12 lutego  | Obwieszczenie | obowiązujący |  |
@@ -3584,6 +4121,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000198](WDU20240000198/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 15 lutego 2024 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20240000197](WDU20240000197/index.md) | Rozporządzenie Ministra Finansów z dnia 14 lutego 2024 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20240000196](WDU20240000196/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 14 lutego 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20240000194](WDU20240000194/index.md) | Obwieszczenie Ministra Nauki z dnia 9 lutego 2024 r. w sprawie ogłoszenia j | Obwieszczenie | obowiązujący |  |
 | [WDU20240000193](WDU20240000193/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 9 lutego 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000192](WDU20240000192/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 13 lutego 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240000191](WDU20240000191/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 13 lutego 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -3609,8 +4147,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000162](WDU20240000162/index.md) | Protokół w sprawie wyeliminowania nielegalnego obrotu wyrobami tytoniowymi  | Protokół | obowiązujący |  |
 | [WDU20240000160](WDU20240000160/index.md) | Obwieszczenie Ministra Zdrowia z dnia 31 stycznia 2024 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20240000159](WDU20240000159/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 lutego 2024 r. zmi | Rozporządzenie | obowiązujący |  |
-| [WDU20240000157](WDU20240000157/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 2 lutego 2024 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
-| [WDU20240000154](WDU20240000154/index.md) | Obwieszczenie Ministra Zdrowia z dnia 1 lutego 2024 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20240000158](WDU20240000158/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 29 stycznia 2024 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240000150](WDU20240000150/index.md) | Obwieszczenie Ministra Finansów z dnia 26 stycznia 2024 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20240000149](WDU20240000149/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 6 lutego 2024 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000148](WDU20240000148/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 stycznia 2024 r. w spraw | Rozporządzenie | obowiązujący |  |
@@ -3675,7 +4212,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000049](WDU20240000049/index.md) | Obwieszczenie Ministra Edukacji z dnia 11 stycznia 2024 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20240000048](WDU20240000048/index.md) | Rozporządzenie Ministra Edukacji z dnia 10 stycznia 2024 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20240000046](WDU20240000046/index.md) | Rozporządzenie Rady Ministrów z dnia 9 stycznia 2024 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
-| [WDU20240000045](WDU20240000045/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 23 listopada 2023 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20240000043](WDU20240000043/index.md) | Obwieszczenie Ministra Zdrowia z dnia 3 stycznia 2024 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20240000041](WDU20240000041/index.md) | Poprawki do Załącznika do Konwencji o ułatwieniu międzynarodowego obrotu mo | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20240000039](WDU20240000039/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 4 stycznia 2024 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3695,6 +4231,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20240000019](WDU20240000019/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 8 grudnia 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20240000016](WDU20240000016/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2023 r. w sprawie wzorów  | Rozporządzenie | obowiązujący |  |
 | [WDU20240000015](WDU20240000015/index.md) | Obwieszczenie Ministra Edukacji z dnia 27 grudnia 2023 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20240000014](WDU20240000014/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 listopada 2023 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20240000013](WDU20240000013/index.md) | Rozporządzenie Ministra Finansów z dnia 29 grudnia 2023 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20240000012](WDU20240000012/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000010](WDU20240000010/index.md) | Protokół zmieniający Umowę między Rzecząpospolitą Polską a Baliwatem Guerns | Umowa międzynarodowa | obowiązujący |  |
@@ -3734,7 +4271,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002790](WDU20230002790/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2023 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002789](WDU20230002789/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2023 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002788](WDU20230002788/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2023 r. w sprawie wykazu  | Rozporządzenie | obowiązujący |  |
-| [WDU20230002787](WDU20230002787/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 23 listopada 2023 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20230002786](WDU20230002786/index.md) | Rozporządzenie Ministra Finansów z dnia 19 grudnia 2023 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002785](WDU20230002785/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2023 r. w sprawie zmiany  | Rozporządzenie | obowiązujący |  |
 | [WDU20230002784](WDU20230002784/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2023 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3765,12 +4301,12 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002746](WDU20230002746/index.md) | Obwieszczenie Ministra Zdrowia z dnia 4 grudnia 2023 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20230002745](WDU20230002745/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 listopada 2023 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002744](WDU20230002744/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 listopada 2023 r.  | Obwieszczenie | obowiązujący |  |
-| [WDU20230002743](WDU20230002743/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 6 grudnia 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20230002742](WDU20230002742/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 4 grudnia 2023 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20230002741](WDU20230002741/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 grudnia 2023 r. sygn. akt SK 110/ | Orzeczenie | obowiązujący |  |
 | [WDU20230002740](WDU20230002740/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 grudnia 2023 r. sygn. akt P 12/22 | Orzeczenie | obowiązujący |  |
 | [WDU20230002739](WDU20230002739/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 grudnia 2023 r. sygn. akt P 20/19 | Orzeczenie | obowiązujący |  |
 | [WDU20230002738](WDU20230002738/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 21 listopada 2023 r. w spraw | Obwieszczenie | obowiązujący |  |
+| [WDU20230002737](WDU20230002737/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 21 listopada 2023 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20230002736](WDU20230002736/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 4 grudnia 2023 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002735](WDU20230002735/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 11 grudnia 2023 r. sygn. akt K 8/21 | Orzeczenie | obowiązujący |  |
 | [WDU20230002734](WDU20230002734/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 grudnia 2023 r. w sprawie wzoru ka | Rozporządzenie | obowiązujący |  |
@@ -3829,7 +4365,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002661](WDU20230002661/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 7 grudnia 2023 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20230002660](WDU20230002660/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 21 listopada 2023 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20230002659](WDU20230002659/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 24 listopada 2023 r. w sprawi | Rozporządzenie | obowiązujący |  |
-| [WDU20230002657](WDU20230002657/index.md) | Obwieszczenie Ministra Finansów z dnia 15 listopada 2023 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20230002656](WDU20230002656/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 4 grudnia 2023 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002654](WDU20230002654/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 grudnia 2023 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20230002653](WDU20230002653/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 4 grudnia 2023 r. zmieniają | Rozporządzenie | obowiązujący |  |
@@ -3875,14 +4410,12 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002603](WDU20230002603/index.md) | Rozporządzenie Ministra Zdrowia z dnia 29 listopada 2023 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002601](WDU20230002601/index.md) | Rozporządzenie Ministra Finansów z dnia 24 listopada 2023 r. w sprawie upow | Rozporządzenie | obowiązujący |  |
 | [WDU20230002591](WDU20230002591/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 28 listopada 2023 r. w sprawie | Rozporządzenie | obowiązujący |  |
-| [WDU20230002582](WDU20230002582/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 listopada 2023 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20230002581](WDU20230002581/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 23 listopada 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20230002580](WDU20230002580/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 24 listopada 2023 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002579](WDU20230002579/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 24 listopada 2023 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002578](WDU20230002578/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 21 listopada 2023 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20230002577](WDU20230002577/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 2023 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002576](WDU20230002576/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 24 listopada 2023 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230002575](WDU20230002575/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 24 listopada 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002574](WDU20230002574/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 listopada 2023 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20230002573](WDU20230002573/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 23 listopada 2023 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002572](WDU20230002572/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 10 listopada 2023 r. w spraw | Obwieszczenie | obowiązujący |  |
@@ -3928,7 +4461,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002521](WDU20230002521/index.md) | Obwieszczenie Ministra Finansów z dnia 10 listopada 2023 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20230002520](WDU20230002520/index.md) | Rozporządzenie Ministra Finansów z dnia 20 listopada 2023 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002519](WDU20230002519/index.md) | Rozporządzenie Ministra Finansów z dnia 21 listopada 2023 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230002518](WDU20230002518/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 16 listopada 2023 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002517](WDU20230002517/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 15 listopada 2023 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20230002516](WDU20230002516/index.md) | Rozporządzenie Rady Ministrów z dnia 31 października 2023 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
 | [WDU20230002514](WDU20230002514/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 11 listopada 2023 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -3967,7 +4499,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002471](WDU20230002471/index.md) | Rozporządzenie Rady Ministrów z dnia 26 października 2023 r. w sprawie jedn | Rozporządzenie | obowiązujący |  |
 | [WDU20230002470](WDU20230002470/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 10 listopad | Rozporządzenie | obowiązujący |  |
 | [WDU20230002469](WDU20230002469/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 23 października 2023 r. w sp | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20230002468](WDU20230002468/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 27 października 2023 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20230002467](WDU20230002467/index.md) | Obwieszczenie Ministra Finansów z dnia 9 listopada 2023 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20230002464](WDU20230002464/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 listopada 2023 r. w sprawie zmian | Rozporządzenie | obowiązujący |  |
 | [WDU20230002461](WDU20230002461/index.md) | Rozporządzenie Ministra Zdrowia z dnia 13 października 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002460](WDU20230002460/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 listopada 2023 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -3980,9 +4512,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002450](WDU20230002450/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 listopada 2023 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20230002448](WDU20230002448/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 paździe | Obwieszczenie | obowiązujący |  |
 | [WDU20230002445](WDU20230002445/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 7 listopada 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
-| [WDU20230002444](WDU20230002444/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 19 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20230002443](WDU20230002443/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 7 listopada 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
-| [WDU20230002442](WDU20230002442/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27 października 2023 r | Rozporządzenie | obowiązujący |  |
 | [WDU20230002440](WDU20230002440/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 listopada 2023 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20230002438](WDU20230002438/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 30 października 2023 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002434](WDU20230002434/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 31 października 2023 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -4009,6 +4539,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002392](WDU20230002392/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 18 wrześni | Obwieszczenie | obowiązujący |  |
 | [WDU20230002391](WDU20230002391/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 26 paździer | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002390](WDU20230002390/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 16 października 2023 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20230002387](WDU20230002387/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 6 października 2023 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20230002386](WDU20230002386/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 27 października 2023 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20230002385](WDU20230002385/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 października 2023 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20230002380](WDU20230002380/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 września 2023 r. w | Obwieszczenie | obowiązujący |  |
@@ -4054,6 +4585,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002318](WDU20230002318/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 19 października 2023 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20230002317](WDU20230002317/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 11 października 2023 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20230002316](WDU20230002316/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 października 2023 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20230002315](WDU20230002315/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 3 paździer | Obwieszczenie | obowiązujący |  |
 | [WDU20230002314](WDU20230002314/index.md) | Rozporządzenie Ministra Finansów z dnia 12 października 2023 r. zmieniające | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20230002311](WDU20230002311/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 października 2023 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002310](WDU20230002310/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 20 października 2023 r. | Rozporządzenie | obowiązujący |  |
@@ -4100,7 +4632,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002241](WDU20230002241/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 6 października 2023 r. zmieni | Rozporządzenie | obowiązujący |  |
 | [WDU20230002240](WDU20230002240/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 11 września 2023 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20230002239](WDU20230002239/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 11 września 2023 r. w s | Rozporządzenie | obowiązujący |  |
-| [WDU20230002238](WDU20230002238/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 29 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002233](WDU20230002233/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 października 2023 | Rozporządzenie | obowiązujący |  |
 | [WDU20230002232](WDU20230002232/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 września 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002231](WDU20230002231/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 13 październ | Rozporządzenie | obowiązujący |  |
@@ -4114,7 +4645,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002215](WDU20230002215/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 11 październik | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002213](WDU20230002213/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 wrześni | Obwieszczenie | obowiązujący |  |
 | [WDU20230002212](WDU20230002212/index.md) | Rozporządzenie Ministra Zdrowia z dnia 15 września 2023 r. w sprawie progra | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20230002211](WDU20230002211/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20230002210](WDU20230002210/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 11 październik | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002209](WDU20230002209/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 11 październik | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002208](WDU20230002208/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 4 października 2023 r. sygn. akt SK  | Orzeczenie | obowiązujący |  |
@@ -4131,7 +4661,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002189](WDU20230002189/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 września 2023 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20230002186](WDU20230002186/index.md) | Rozporządzenie Ministra Zdrowia z dnia 9 października 2023 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20230002185](WDU20230002185/index.md) | Rozporządzenie Ministra Finansów z dnia 9 października 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230002184](WDU20230002184/index.md) | Obwieszczenie Ministra Finansów z dnia 20 września 2023 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20230002183](WDU20230002183/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 6 paździe | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002182](WDU20230002182/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 września 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002181](WDU20230002181/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 września 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
@@ -4150,7 +4679,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002161](WDU20230002161/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 5 października 2023 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20230002159](WDU20230002159/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 12 września 2023 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20230002158](WDU20230002158/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 26 września 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20230002156](WDU20230002156/index.md) | Rozporządzenie Rady Ministrów z dnia 5 października 2023 r. w sprawie okreś | Rozporządzenie | obowiązujący |  |
 | [WDU20230002154](WDU20230002154/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 6 paździe | Rozporządzenie | obowiązujący |  |
 | [WDU20230002153](WDU20230002153/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 września 2023 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20230002152](WDU20230002152/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 29 września 2023 r. zmienia | Rozporządzenie | obowiązujący |  |
@@ -4184,7 +4712,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002100](WDU20230002100/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 września 2023 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002097](WDU20230002097/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 września 2023 r. w sprawie Zespoł | Rozporządzenie | obowiązujący |  |
 | [WDU20230002096](WDU20230002096/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 września 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230002094](WDU20230002094/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 21 sierpnia 2023 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20230002093](WDU20230002093/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 września 2023 r. w spraw | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20230002092](WDU20230002092/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 września 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002091](WDU20230002091/index.md) | Rozporządzenie Ministra Finansów z dnia 25 września 2023 r. w sprawie zanie | Rozporządzenie | obowiązujący |  |
@@ -4238,8 +4765,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230002010](WDU20230002010/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 września 2023 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002009](WDU20230002009/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20230002008](WDU20230002008/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 18 września 2023 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20230002007](WDU20230002007/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 31 sierpnia 2023 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20230002005](WDU20230002005/index.md) | Ustawa z dnia 30 sierpnia 2023 r. o zmianie ustawy - Prawo oświatowe oraz n | Ustawa | obowiązujący |  |
-| [WDU20230002004](WDU20230002004/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 4 września 2023 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20230002003](WDU20230002003/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 14 września 2023 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230002002](WDU20230002002/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 23 sierpnia 2023 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20230002001](WDU20230002001/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 12 września 2023 r. w sprawie | Rozporządzenie | obowiązujący |  |
@@ -4320,7 +4847,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001890](WDU20230001890/index.md) | Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o udostępnianiu informacji  | Ustawa | obowiązujący |  |
 | [WDU20230001888](WDU20230001888/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 24 sierpnia 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230001887](WDU20230001887/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 wrześni | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230001886](WDU20230001886/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 17 sierpnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20230001883](WDU20230001883/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 wrześni | Rozporządzenie | obowiązujący |  |
 | [WDU20230001882](WDU20230001882/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 24 sierpnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001881](WDU20230001881/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 wrześni | Rozporządzenie | obowiązujący |  |
@@ -4336,10 +4862,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001855](WDU20230001855/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 31 sierpnia 2023 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001853](WDU20230001853/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 17 sierpnia 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230001852](WDU20230001852/index.md) | Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o gospodarce opakowaniami i | Ustawa | obowiązujący |  |
-| [WDU20230001851](WDU20230001851/index.md) | Obwieszczenie Ministra Zdrowia z dnia 29 sierpnia 2023 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20230001850](WDU20230001850/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 26 lipca 2023 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20230001848](WDU20230001848/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 7 września 2023 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230001847](WDU20230001847/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 9 września 2023 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001845](WDU20230001845/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 23 sierpnia 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20230001844](WDU20230001844/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 21 sierpn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001843](WDU20230001843/index.md) | Ustawa z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie e | Ustawa | obowiązujący |  |
@@ -4389,16 +4913,15 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001776](WDU20230001776/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 30 sierpnia 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20230001775](WDU20230001775/index.md) | Rozporządzenie Ministra Finansów z dnia 31 sierpnia 2023 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001773](WDU20230001773/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 lipca 2023 | Obwieszczenie | obowiązujący |  |
-| [WDU20230001771](WDU20230001771/index.md) | Obwieszczenie Ministra Zdrowia z dnia 17 lipca 2023 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20230001769](WDU20230001769/index.md) | Rozporządzenie Rady Ministrów z dnia 16 sierpnia 2023 r. w sprawie określen | Rozporządzenie | obowiązujący |  |
 | [WDU20230001768](WDU20230001768/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 16 sierpnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001767](WDU20230001767/index.md) | Rozporządzenie Rady Ministrów z dnia 31 sierpnia 2023 r. w sprawie współdzi | Rozporządzenie | obowiązujący |  |
 | [WDU20230001766](WDU20230001766/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 sierpnia 2023 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20230001765](WDU20230001765/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 31 sierpnia 2023 r. w sp | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20230001764](WDU20230001764/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 sierpnia 2023 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001763](WDU20230001763/index.md) | Rozporządzenie Ministra Sprawiedliwości, Ministra Obrony Narodowej oraz Min | Rozporządzenie | obowiązujący |  |
 | [WDU20230001762](WDU20230001762/index.md) | Ustawa z dnia 17 sierpnia 2023 r. o zmianie ustawy o odnawialnych źródłach  | Ustawa | obowiązujący |  |
 | [WDU20230001761](WDU20230001761/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 29 sierpnia 2023 r. zm | Rozporządzenie | obowiązujący |  |
-| [WDU20230001759](WDU20230001759/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 28 sierpnia 2023 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20230001755](WDU20230001755/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 28 sierpnia 2023 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20230001750](WDU20230001750/index.md) | Rozporządzenie Rady Ministrów z dnia 29 sierpnia 2023 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20230001749](WDU20230001749/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 sierpn | Rozporządzenie | obowiązujący |  |
@@ -4493,7 +5016,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001626](WDU20230001626/index.md) | Obwieszczenie Ministra Finansów z dnia 28 lipca 2023 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20230001625](WDU20230001625/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sierpnia 2023 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20230001624](WDU20230001624/index.md) | Rozporządzenie Rady Ministrów z dnia 3 sierpnia 2023 r. w sprawie wykazu sp | Rozporządzenie | obowiązujący |  |
-| [WDU20230001621](WDU20230001621/index.md) | Rozporządzenie Rady Ministrów z dnia 7 sierpnia 2023 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001620](WDU20230001620/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 lipca 20 | Rozporządzenie | obowiązujący |  |
 | [WDU20230001619](WDU20230001619/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 21 lipca 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001617](WDU20230001617/index.md) | Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o sporcie oraz niektórych i | Ustawa | obowiązujący |  |
@@ -4513,13 +5035,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001591](WDU20230001591/index.md) | Rozporządzenie Ministra Finansów z dnia 1 sierpnia 2023 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001589](WDU20230001589/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001588](WDU20230001588/index.md) | Ustawa z dnia 7 lipca 2023 r. o zmianie ustawy o żegludze śródlądowej oraz  | Ustawa | obowiązujący |  |
-| [WDU20230001587](WDU20230001587/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 lipca 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001586](WDU20230001586/index.md) | Ustawa z dnia 7 lipca 2023 r. o zmianie ustawy o szczególnych rozwiązaniach | Ustawa | obowiązujący |  |
 | [WDU20230001585](WDU20230001585/index.md) | Obwieszczenie Ministra Finansów z dnia 6 lipca 2023 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20230001583](WDU20230001583/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 lipca  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001582](WDU20230001582/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 lipca 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001581](WDU20230001581/index.md) | Rozporządzenie Ministra Finansów z dnia 24 lipca 2023 r. w sprawie informac | Rozporządzenie | obowiązujący |  |
-| [WDU20230001580](WDU20230001580/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 lipca 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001579](WDU20230001579/index.md) | Rozporządzenie Rady Ministrów z dnia 24 lipca 2023 r. w sprawie nadania Głó | Rozporządzenie | obowiązujący |  |
 | [WDU20230001576](WDU20230001576/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 sierpnia 2023 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20230001575](WDU20230001575/index.md) | Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o uprawnieniach do ulgowych | Ustawa | obowiązujący |  |
@@ -4605,7 +5125,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001457](WDU20230001457/index.md) | Ustawa z dnia 7 lipca 2023 r. o zmianie ustawy o orderach i odznaczeniach | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20230001456](WDU20230001456/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 lipca 2023 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20230001450](WDU20230001450/index.md) | Ustawa z dnia 13 lipca 2023 r. o zmianie ustawy o podatku rolnym oraz niekt | Ustawa | obowiązujący |  |
-| [WDU20230001448](WDU20230001448/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001447](WDU20230001447/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 6 lipca 202 | Rozporządzenie | obowiązujący |  |
 | [WDU20230001445](WDU20230001445/index.md) | Rozporządzenie Rady Ministrów z dnia 7 lipca 2023 r. w sprawie współpracy o | Rozporządzenie | obowiązujący |  |
 | [WDU20230001444](WDU20230001444/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 6 czerwca 2023 r. w sprawie og | Obwieszczenie | obowiązujący |  |
@@ -4665,12 +5184,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001370](WDU20230001370/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 7 lipca 2023 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001369](WDU20230001369/index.md) | Ustawa z dnia 7 lipca 2023 r. o wsparciu rozwoju kompetencji cyfrowych nauc | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20230001368](WDU20230001368/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 lipca 2023 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230001367](WDU20230001367/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 lipca 2023 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001365](WDU20230001365/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 11 lipca 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20230001364](WDU20230001364/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 29 czerwca 2023 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20230001363](WDU20230001363/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 lipca 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001358](WDU20230001358/index.md) | Rozporządzenie Ministra Finansów z dnia 12 lipca 2023 r. w sprawie dotacji  | Rozporządzenie | obowiązujący |  |
-| [WDU20230001355](WDU20230001355/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001353](WDU20230001353/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 lipca 2023 r. w sprawie programu  | Rozporządzenie | obowiązujący |  |
 | [WDU20230001350](WDU20230001350/index.md) | Rozporządzenie Rady Ministrów z dnia 13 lipca 2023 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20230001349](WDU20230001349/index.md) | Obwieszczenie Ministra Finansów z dnia 13 czerwca 2023 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
@@ -4687,7 +5204,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001334](WDU20230001334/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 27 czerwca 2023 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20230001333](WDU20230001333/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 10 lipca 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001331](WDU20230001331/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 30 czerwca 2023 r. w sprawie og | Obwieszczenie | obowiązujący |  |
-| [WDU20230001324](WDU20230001324/index.md) | Obwieszczenie Ministra Zdrowia z dnia 9 czerwca 2023 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20230001323](WDU20230001323/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 4 lipca 2023 r. sygn. akt SK 8/20 | Orzeczenie | obowiązujący |  |
 | [WDU20230001321](WDU20230001321/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 czerwc | Rozporządzenie | obowiązujący |  |
 | [WDU20230001320](WDU20230001320/index.md) | Rozporządzenie Rady Ministrów z dnia 7 lipca 2023 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
@@ -4812,7 +5328,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001140](WDU20230001140/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 czerwca 2023 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001139](WDU20230001139/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 7 czerwca 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001137](WDU20230001137/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Radą Federalną Konfederacji | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20230001135](WDU20230001135/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27 kwietnia 2023 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20230001134](WDU20230001134/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 6 czerwca | Rozporządzenie | obowiązujący |  |
 | [WDU20230001131](WDU20230001131/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 maja 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001130](WDU20230001130/index.md) | Ustawa z dnia 9 maja 2023 r. o Funduszu Ochrony Rolnictwa | Ustawa | akt posiada tekst jednolity |  |
@@ -4851,7 +5366,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230001078](WDU20230001078/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 23 maja 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230001076](WDU20230001076/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 31 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20230001075](WDU20230001075/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20230001074](WDU20230001074/index.md) | Obwieszczenie Ministra Zdrowia z dnia 8 maja 2023 r. w sprawie ogłoszenia j | Obwieszczenie | obowiązujący |  |
 | [WDU20230001073](WDU20230001073/index.md) | Ustawa z dnia 26 maja 2023 r. o świadczeniu pieniężnym z tytułu pełnienia f | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20230001071](WDU20230001071/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20230001070](WDU20230001070/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 10 maja 2023 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
@@ -4908,7 +5422,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000969](WDU20230000969/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 14 kwietnia 2023 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20230000966](WDU20230000966/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 maja 2023 | Obwieszczenie | obowiązujący |  |
 | [WDU20230000965](WDU20230000965/index.md) | Ustawa z dnia 9 maja 2023 r. o zmianie ustawy o zwrocie podatku akcyzowego  | Ustawa | obowiązujący |  |
-| [WDU20230000964](WDU20230000964/index.md) | Rozporządzenie Rady Ministrów z dnia 17 maja 2023 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
 | [WDU20230000962](WDU20230000962/index.md) | Rozporządzenie Ministra Finansów z dnia 16 maja 2023 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000961](WDU20230000961/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 2 maja 2023 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20230000959](WDU20230000959/index.md) | Rozporządzenie Rady Ministrów z dnia 8 maja 2023 r. w sprawie udzielania z  | Rozporządzenie | obowiązujący |  |
@@ -4935,7 +5448,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000919](WDU20230000919/index.md) | Ustawa z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich | Ustawa | obowiązujący |  |
 | [WDU20230000918](WDU20230000918/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 12 maja 2023 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000917](WDU20230000917/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 10 maja 2023 r. w sprawie okr | Rozporządzenie | obowiązujący |  |
-| [WDU20230000916](WDU20230000916/index.md) | Obwieszczenie Ministra Zdrowia z dnia 11 kwietnia 2023 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20230000915](WDU20230000915/index.md) | Rozporządzenie Rady Ministrów z dnia 26 kwietnia 2023 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20230000912](WDU20230000912/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 11 maja 2023 r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000911](WDU20230000911/index.md) | Rozporządzenie Rady Ministrów z dnia 12 maja 2023 r. w sprawie ustanowienia | Rozporządzenie | obowiązujący |  |
@@ -4953,7 +5465,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000877](WDU20230000877/index.md) | Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy o obowiązkach przedsiębi | Ustawa | obowiązujący |  |
 | [WDU20230000874](WDU20230000874/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 3 kwietnia 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230000873](WDU20230000873/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 28 marca 2023 r. w spra | Obwieszczenie | obowiązujący |  |
-| [WDU20230000872](WDU20230000872/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 kwietnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20230000871](WDU20230000871/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 maja 2023 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000870](WDU20230000870/index.md) | Obwieszczenie Ministra Zdrowia z dnia 13 marca 2023 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20230000869](WDU20230000869/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 17 kwietnia 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5056,7 +5567,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000676](WDU20230000676/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 marca 2023 r. w sprawie p | Rozporządzenie | obowiązujący |  |
 | [WDU20230000675](WDU20230000675/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 marca 2023 r. w sprawie ustawiczn | Rozporządzenie | obowiązujący |  |
 | [WDU20230000674](WDU20230000674/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 30 marca 2023 r. zmieniające r | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230000673](WDU20230000673/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 marca 2023 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20230000672](WDU20230000672/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 27 marca 2023 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20230000670](WDU20230000670/index.md) | Rozporządzenie Ministra Finansów z dnia 3 kwietnia 2023 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000669](WDU20230000669/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 27 marca 2023 r. w sprawie wy | Rozporządzenie | obowiązujący |  |
@@ -5075,7 +5585,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000639](WDU20230000639/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 30 marca 2023 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000637](WDU20230000637/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU20230000635](WDU20230000635/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 marca  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230000632](WDU20230000632/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 30 marca 2023 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000631](WDU20230000631/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 24 marca 2023 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20230000630](WDU20230000630/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 20 marca 2023 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20230000629](WDU20230000629/index.md) | Rozporządzenie Ministra Finansów z dnia 29 marca 2023 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5107,7 +5616,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000586](WDU20230000586/index.md) | Rozporządzenie Rady Ministrów z dnia 20 marca 2023 r. w sprawie komisji lek | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20230000584](WDU20230000584/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 7 marca 2023 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20230000582](WDU20230000582/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Malezji w sprawie un | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20230000580](WDU20230000580/index.md) | Rozporządzenie Rady Ministrów z dnia 13 marca 2023 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000579](WDU20230000579/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 20 marca 2023 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20230000578](WDU20230000578/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 marca 2023 r. w sprawie na | Rozporządzenie | obowiązujący |  |
 | [WDU20230000577](WDU20230000577/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 24 marca 2023 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5128,11 +5636,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000548](WDU20230000548/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 marca 2023 r. w sprawie e | Rozporządzenie | obowiązujący |  |
 | [WDU20230000547](WDU20230000547/index.md) | Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o cudzoziemcach oraz niektór | Ustawa | obowiązujący |  |
 | [WDU20230000546](WDU20230000546/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 marca 2023 r. w sprawie or | Rozporządzenie | obowiązujący |  |
-| [WDU20230000545](WDU20230000545/index.md) | Obwieszczenie Ministra Zdrowia z dnia 1 marca 2023 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20230000544](WDU20230000544/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20230000543](WDU20230000543/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 marca 2023 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20230000542](WDU20230000542/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 15 marca 2023 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230000540](WDU20230000540/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 20 lutego 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230000536](WDU20230000536/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20230000535](WDU20230000535/index.md) | Ustawa z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy  | Ustawa | obowiązujący |  |
 | [WDU20230000534](WDU20230000534/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 16 marca 2023  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5195,7 +5701,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000456](WDU20230000456/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 8 marca 2023 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20230000454](WDU20230000454/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 marca 2023 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20230000453](WDU20230000453/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 lutego  | Obwieszczenie | obowiązujący |  |
-| [WDU20230000452](WDU20230000452/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 20 lutego 2023 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230000451](WDU20230000451/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 lutego  | Obwieszczenie | obowiązujący |  |
 | [WDU20230000450](WDU20230000450/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 marca 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000449](WDU20230000449/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 marca 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5225,7 +5730,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000412](WDU20230000412/index.md) | Ustawa z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20230000409](WDU20230000409/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 10 lutego 2023 | Rozporządzenie | obowiązujący |  |
 | [WDU20230000408](WDU20230000408/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 21 lutego 20 | Rozporządzenie | obowiązujący |  |
-| [WDU20230000407](WDU20230000407/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 1 marca 2023 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000405](WDU20230000405/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 16 lutego 2023 r. w sprawie udzie | Rozporządzenie | obowiązujący |  |
 | [WDU20230000404](WDU20230000404/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 lutego | Rozporządzenie | obowiązujący |  |
 | [WDU20230000402](WDU20230000402/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 26 stycznia 2023 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5283,7 +5787,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000317](WDU20230000317/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 lutego 2023 r. w sprawie badań na | Rozporządzenie | obowiązujący |  |
 | [WDU20230000316](WDU20230000316/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 13 lutego | Rozporządzenie | obowiązujący |  |
 | [WDU20230000314](WDU20230000314/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 6 lutego 2023 r. zmieniając | Rozporządzenie | obowiązujący |  |
-| [WDU20230000312](WDU20230000312/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 6 lutego 2023 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20230000311](WDU20230000311/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 lutego 2023 r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000310](WDU20230000310/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 8 lutego 2023 r. w sprawie o | Rozporządzenie | obowiązujący |  |
 | [WDU20230000309](WDU20230000309/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 31 stycznia 2023 r. w sprawie | Obwieszczenie | obowiązujący |  |
@@ -5327,7 +5830,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000248](WDU20230000248/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 lutego 2023 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000247](WDU20230000247/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 lutego 2023 r. w sprawie ok | Rozporządzenie | obowiązujący |  |
 | [WDU20230000246](WDU20230000246/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 25 stycznia 2023 r. w sprawie  | Obwieszczenie | obowiązujący |  |
-| [WDU20230000244](WDU20230000244/index.md) | Rozporządzenie Rady Ministrów z dnia 31 stycznia 2023 r. w sprawie \"Progra | Rozporządzenie | obowiązujący |  |
+| [WDU20230000244](WDU20230000244/index.md) | Rozporządzenie Rady Ministrów z dnia 31 stycznia 2023 r. w sprawie "Program | Rozporządzenie | obowiązujący |  |
 | [WDU20230000242](WDU20230000242/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 30 grudnia 2022 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20230000238](WDU20230000238/index.md) | Oświadczenie rządowe z dnia 30 grudnia 2022 r. w sprawie mocy obowiązującej | Oświadczenie rządowe | obowiązujący |  |
 | [WDU20230000237](WDU20230000237/index.md) | Umowa między Rzecząpospolitą Polską a Zjednoczonym Królestwem Wielkiej Bryt | Umowa międzynarodowa | obowiązujący |  |
@@ -5336,7 +5839,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000231](WDU20230000231/index.md) | Rozporządzenie Ministra Finansów z dnia 27 stycznia 2023 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000230](WDU20230000230/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 stycznia 2023 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20230000229](WDU20230000229/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 25 stycznia 2023 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230000226](WDU20230000226/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 30 stycznia 2023 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000220](WDU20230000220/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 13 stycznia 2023 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20230000219](WDU20230000219/index.md) | Rozporządzenie Rady Ministrów z dnia 16 stycznia 2023 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20230000218](WDU20230000218/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 stycznia 2023 r. w sprawie komisj | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -5399,7 +5901,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000087](WDU20230000087/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 23 grudnia 2022 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20230000085](WDU20230000085/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20230000080](WDU20230000080/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 stycznia 2023 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20230000079](WDU20230000079/index.md) | Obwieszczenie Ministra Zdrowia z dnia 23 grudnia 2022 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
 | [WDU20230000078](WDU20230000078/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 1 grudnia 2022 r. w spr | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20230000077](WDU20230000077/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 listopa | Obwieszczenie | obowiązujący |  |
 | [WDU20230000076](WDU20230000076/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 grudnia 2 | Obwieszczenie | obowiązujący |  |
@@ -5413,7 +5914,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20230000060](WDU20230000060/index.md) | Rozporządzenie Ministra Zdrowia z dnia 8 grudnia 2022 r. w sprawie programu | Rozporządzenie | obowiązujący |  |
 | [WDU20230000058](WDU20230000058/index.md) | Obwieszczenie Ministra Finansów z dnia 15 grudnia 2022 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20230000056](WDU20230000056/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 grudnia 2022 r. w sp | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20230000055](WDU20230000055/index.md) | Obwieszczenie Ministra Finansów z dnia 24 listopada 2022 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20230000054](WDU20230000054/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 22 grudnia 2022 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20230000053](WDU20230000053/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 28 grudnia 2022 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20230000052](WDU20230000052/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 grudnia 2022 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5490,7 +5990,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002802](WDU20220002802/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2022 r. w sprawie wyznac | Rozporządzenie | obowiązujący |  |
 | [WDU20220002801](WDU20220002801/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 20 grudnia 2022 r. w sprawi | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220002797](WDU20220002797/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 20 grudnia 2022 r. sygn. akt SK 66/2 | Orzeczenie | obowiązujący |  |
-| [WDU20220002796](WDU20220002796/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 19 grudnia 2022 r. w sprawie inwe | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220002795](WDU20220002795/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 12 grudnia 2022 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002794](WDU20220002794/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 23 grudnia 2022 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002793](WDU20220002793/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 grudnia 2022 r. w sp | Rozporządzenie | obowiązujący |  |
@@ -5665,9 +6164,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002510](WDU20220002510/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 7 listopada  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220002508](WDU20220002508/index.md) | Rozporządzenie Ministra Finansów z dnia 18 listopada 2022 r. w sprawie post | Rozporządzenie | obowiązujący |  |
 | [WDU20220002507](WDU20220002507/index.md) | Rozporządzenie Ministra Finansów z dnia 25 listopada 2022 r. w sprawie wyka | Rozporządzenie | obowiązujący |  |
-| [WDU20220002505](WDU20220002505/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 29 listopada 2022 r. w  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220002503](WDU20220002503/index.md) | Rozporządzenie Ministra Zdrowia z dnia 5 grudnia 2022 r. w sprawie badań le | Rozporządzenie | obowiązujący |  |
-| [WDU20220002502](WDU20220002502/index.md) | Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie upoważn | Rozporządzenie | obowiązujący |  |
 | [WDU20220002501](WDU20220002501/index.md) | Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie upoważn | Rozporządzenie | obowiązujący |  |
 | [WDU20220002499](WDU20220002499/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 7 listopada 2022 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20220002498](WDU20220002498/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 29 listopada | Rozporządzenie | obowiązujący |  |
@@ -5711,7 +6208,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002417](WDU20220002417/index.md) | Ustawa z dnia 7 października 2022 r. o szczególnych rozwiązaniach związanyc | Ustawa | obowiązujący |  |
 | [WDU20220002415](WDU20220002415/index.md) | Rozporządzenie Rady Ministrów z dnia 21 listopada 2022 r. w sprawie portalu | Rozporządzenie | obowiązujący |  |
 | [WDU20220002414](WDU20220002414/index.md) | Ustawa z dnia 4 listopada 2022 r. o zmianie ustawy o przeciwdziałaniu nadmi | Ustawa | obowiązujący |  |
-| [WDU20220002413](WDU20220002413/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 17 listopada | Rozporządzenie | obowiązujący |  |
 | [WDU20220002411](WDU20220002411/index.md) | Ustawa z dnia 27 października 2022 r. o zmianie ustawy o biokomponentach i  | Ustawa | obowiązujący |  |
 | [WDU20220002407](WDU20220002407/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 14 października 2022 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20220002399](WDU20220002399/index.md) | Rozporządzenie Rady Ministrów z dnia 21 listopada 2022 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
@@ -5728,6 +6224,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002377](WDU20220002377/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 14 października 2022 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20220002376](WDU20220002376/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2022 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20220002375](WDU20220002375/index.md) | Ustawa z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt | Ustawa | obowiązujący |  |
+| [WDU20220002372](WDU20220002372/index.md) | Rozporządzenie Ministrów Infrastruktury oraz Spraw Wewnętrznych i Administr | Rozporządzenie | obowiązujący |  |
 | [WDU20220002371](WDU20220002371/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 3 listopada 2022 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20220002368](WDU20220002368/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 listopada 2022 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20220002365](WDU20220002365/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 listopada 2022 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5736,7 +6233,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002358](WDU20220002358/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 4 listopada 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002357](WDU20220002357/index.md) | Rozporządzenie Ministra Finansów z dnia 1 listopada 2022 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002355](WDU20220002355/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 listopada 2022 r. w sprawie | Rozporządzenie | obowiązujący |  |
-| [WDU20220002354](WDU20220002354/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 listopada 2022 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20220002353](WDU20220002353/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 listopada 2022 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002352](WDU20220002352/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 listopada 2022 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20220002350](WDU20220002350/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 listopada 2022 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -5787,10 +6283,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002263](WDU20220002263/index.md) | Rozporządzenie Ministra Finansów z dnia 2 listopada 2022 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002262](WDU20220002262/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 października 2022 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002261](WDU20220002261/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 24 października 2022 r. w sp | Rozporządzenie | obowiązujący |  |
-| [WDU20220002260](WDU20220002260/index.md) | Obwieszczenie Ministra Zdrowia z dnia 11 października 2022 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20220002259](WDU20220002259/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 10 października 2022 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20220002256](WDU20220002256/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 października 2022 r | Obwieszczenie | obowiązujący |  |
-| [WDU20220002255](WDU20220002255/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 30 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20220002254](WDU20220002254/index.md) | Ustawa z dnia 7 października 2022 r. o zmianie ustawy o jakości handlowej a | Ustawa | obowiązujący |  |
 | [WDU20220002248](WDU20220002248/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 10 października 2022 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20220002243](WDU20220002243/index.md) | Ustawa z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na | Ustawa | akt posiada tekst jednolity |  |
@@ -5826,7 +6320,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220002164](WDU20220002164/index.md) | Ustawa z dnia 15 września 2022 r. o zmianie ustawy o wspieraniu rozwoju usł | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20220002163](WDU20220002163/index.md) | Rozporządzenie Ministra Finansów z dnia 18 października 2022 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002161](WDU20220002161/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 11 październ | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20220002160](WDU20220002160/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 wrześni | Obwieszczenie | obowiązujący |  |
 | [WDU20220002158](WDU20220002158/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 7 października 2022 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20220002155](WDU20220002155/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 11 października 2022 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220002150](WDU20220002150/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 7 październi | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -5989,7 +6482,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001839](WDU20220001839/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 sierpnia 2022 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001838](WDU20220001838/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 sierpnia 2022 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001837](WDU20220001837/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 30 sierpnia 2022 r. w s | Rozporządzenie | obowiązujący |  |
-| [WDU20220001836](WDU20220001836/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 9 sierpnia 2022 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20220001834](WDU20220001834/index.md) | Umowa o partnerstwie w zakresie stosunków i współpracy między Unią Europejs | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20220001833](WDU20220001833/index.md) | Rozporządzenie Ministra Finansów z dnia 31 sierpnia 2022 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001832](WDU20220001832/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 sierpn | Rozporządzenie | obowiązujący |  |
@@ -6033,7 +6525,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001767](WDU20220001767/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 9 sierpnia 2022 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001765](WDU20220001765/index.md) | Obwieszczenie Ministra Finansów z dnia 3 sierpnia 2022 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20220001764](WDU20220001764/index.md) | Rozporządzenie Ministra Finansów z dnia 5 sierpnia 2022 r. w sprawie wzoru  | Rozporządzenie | obowiązujący |  |
-| [WDU20220001763](WDU20220001763/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 lipca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220001761](WDU20220001761/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 sierpnia 2022 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001760](WDU20220001760/index.md) | Rozporządzenie Ministra Finansów z dnia 3 sierpnia 2022 r. w sprawie odbier | Rozporządzenie | obowiązujący |  |
 | [WDU20220001758](WDU20220001758/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 lipca 202 | Obwieszczenie | obowiązujący |  |
@@ -6062,12 +6553,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001722](WDU20220001722/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220001721](WDU20220001721/index.md) | Rozporządzenie Ministra Finansów z dnia 5 sierpnia 2022 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001718](WDU20220001718/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 5 sierpnia 2022 r. w sprawi | Rozporządzenie | obowiązujący |  |
-| [WDU20220001717](WDU20220001717/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 1 sierpnia 2022 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20220001716](WDU20220001716/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 sierpnia 2022 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20220001715](WDU20220001715/index.md) | Ustawa z dnia 5 sierpnia 2022 r. o transporcie materiałów niebezpiecznych d | Ustawa | obowiązujący |  |
 | [WDU20220001713](WDU20220001713/index.md) | Ustawa z dnia 5 sierpnia 2022 r. o zmianie ustawy o szczególnych rozwiązani | Ustawa | obowiązujący |  |
 | [WDU20220001712](WDU20220001712/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 16 sierpnia 2022 r. w s | Rozporządzenie | obowiązujący |  |
-| [WDU20220001711](WDU20220001711/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 11 sierpnia 2022 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001708](WDU20220001708/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 lipca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220001707](WDU20220001707/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 sierpnia 2022 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001706](WDU20220001706/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 29 lipca 2022 r. w spraw | Obwieszczenie | obowiązujący |  |
@@ -6088,7 +6577,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001677](WDU20220001677/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 sierpnia 2022 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20220001676](WDU20220001676/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 27 lipca 2022 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001674](WDU20220001674/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 lipca 2022 r. w s | Rozporządzenie | obowiązujący |  |
-| [WDU20220001673](WDU20220001673/index.md) | Rozporządzenie Ministra Finansów z dnia 28 lipca 2022 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001671](WDU20220001671/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 1 sierpnia 2022  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001670](WDU20220001670/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 12 lipca 2022 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20220001669](WDU20220001669/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 lipca 2022 r. w s | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -6108,7 +6596,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001638](WDU20220001638/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 29 lipca 2022 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20220001637](WDU20220001637/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 lipca 2022 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20220001636](WDU20220001636/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 2 sierpnia 2022 r. w sprawi | Rozporządzenie | obowiązujący |  |
-| [WDU20220001633](WDU20220001633/index.md) | Rozporządzenie Ministra Finansów z dnia 28 lipca 2022 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001632](WDU20220001632/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 lipca 2022 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001630](WDU20220001630/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 lipca 2022 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20220001629](WDU20220001629/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 lipca 2022 r. zmi | Rozporządzenie | obowiązujący |  |
@@ -6147,7 +6634,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001562](WDU20220001562/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 lipca 2022 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001561](WDU20220001561/index.md) | Ustawa z dnia 7 lipca 2022 r. o zmianie niektórych ustaw w zakresie sposobu | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20220001559](WDU20220001559/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 15 lipca 2022 r. w sprawie  | Rozporządzenie | obowiązujący |  |
-| [WDU20220001556](WDU20220001556/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 czerwca 2022 r. w  | Obwieszczenie | obowiązujący |  |
 | [WDU20220001554](WDU20220001554/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 lipca 2022 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
 | [WDU20220001551](WDU20220001551/index.md) | Rozporządzenie Rady Ministrów z dnia 4 lipca 2022 r. w sprawie zmiany rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20220001545](WDU20220001545/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 lipca 2022 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -6176,7 +6662,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001499](WDU20220001499/index.md) | Rozporządzenie Rady Ministrów z dnia 1 lipca 2022 r. w sprawie opłat za pas | Rozporządzenie | obowiązujący |  |
 | [WDU20220001498](WDU20220001498/index.md) | Rozporządzenie Rady Ministrów z dnia 1 lipca 2022 r. zmieniające rozporządz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001497](WDU20220001497/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 lipca 2022 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20220001493](WDU20220001493/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 14 lipca 2022 r. w sprawie określ | Rozporządzenie | obowiązujący |  |
 | [WDU20220001492](WDU20220001492/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 lipca 2022 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001491](WDU20220001491/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 lipca 2022 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001490](WDU20220001490/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 lipca 2022 r. | Rozporządzenie | obowiązujący |  |
@@ -6279,9 +6764,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001283](WDU20220001283/index.md) | Ustawa z dnia 28 kwietnia 2022 r. o zmianie ustawy o służbie zagranicznej o | Ustawa | obowiązujący |  |
 | [WDU20220001278](WDU20220001278/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej oraz Ministra Kultury | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001274](WDU20220001274/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 czerwca | Rozporządzenie | obowiązujący |  |
-| [WDU20220001273](WDU20220001273/index.md) | Obwieszczenie Ministra Zdrowia z dnia 28 kwietnia 2022 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
-| [WDU20220001272](WDU20220001272/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 10 czerwca 2022  | Rozporządzenie | obowiązujący |  |
-| [WDU20220001271](WDU20220001271/index.md) | Obwieszczenie Ministra Zdrowia z dnia 30 maja 2022 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20220001270](WDU20220001270/index.md) | Ustawa z dnia 26 maja 2022 r. o zmianie ustawy o krajowym systemie ewidencj | Ustawa | obowiązujący |  |
 | [WDU20220001268](WDU20220001268/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 czerwca 2022 r. sygn. akt SK 68/19 | Orzeczenie | obowiązujący |  |
 | [WDU20220001267](WDU20220001267/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 6 czerwca 2022 r. w spr | Rozporządzenie | obowiązujący |  |
@@ -6297,14 +6779,12 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001250](WDU20220001250/index.md) | Ustawa z dnia 12 maja 2022 r. o portowych urządzeniach do odbioru odpadów z | Ustawa | obowiązujący |  |
 | [WDU20220001249](WDU20220001249/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 czerwca | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001245](WDU20220001245/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 1 czerwca 2022 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20220001241](WDU20220001241/index.md) | Obwieszczenie Ministra Finansów z dnia 25 maja 2022 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20220001240](WDU20220001240/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 11 maja 2022  | Obwieszczenie | obowiązujący |  |
+| [WDU20220001238](WDU20220001238/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 czerwc | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001237](WDU20220001237/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 20 maja 2022 r. w sprawie n | Rozporządzenie | obowiązujący |  |
 | [WDU20220001236](WDU20220001236/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 8 czerwca 2022 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20220001230](WDU20220001230/index.md) | Obwieszczenie Ministra Zdrowia z dnia 10 maja 2022 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20220001227](WDU20220001227/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 2 czerwca 2022 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20220001226](WDU20220001226/index.md) | Obwieszczenie Ministra Finansów z dnia 16 maja 2022 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
-| [WDU20220001225](WDU20220001225/index.md) | Obwieszczenie Ministra Rozwoju i Technologii z dnia 15 kwietnia 2022 r. w s | Obwieszczenie | obowiązujący |  |
 | [WDU20220001222](WDU20220001222/index.md) | Obwieszczenie Ministra Finansów z dnia 12 maja 2022 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20220001220](WDU20220001220/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 czerwca 2022 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001219](WDU20220001219/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 11 maja 2022  | Obwieszczenie | obowiązujący |  |
@@ -6313,7 +6793,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001212](WDU20220001212/index.md) | Rozporządzenie Ministra Finansów z dnia 23 maja 2022 r. w sprawie wyznaczen | Rozporządzenie | obowiązujący |  |
 | [WDU20220001211](WDU20220001211/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 maja 2022 r. w sprawie ogłoszenia  | Obwieszczenie | obowiązujący |  |
 | [WDU20220001209](WDU20220001209/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 maja 2022 r. w sprawie wydawania  | Rozporządzenie | obowiązujący |  |
-| [WDU20220001208](WDU20220001208/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 16 maja 2022 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20220001207](WDU20220001207/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 czerwca 2022 r. w sprawie programu | Rozporządzenie | obowiązujący |  |
 | [WDU20220001204](WDU20220001204/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 maja 2022 r. w sprawie r | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220001203](WDU20220001203/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 czerwca 2022 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -6350,6 +6829,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001123](WDU20220001123/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 8 maja 2022 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001122](WDU20220001122/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 maja 2022 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20220001121](WDU20220001121/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 6 maja 2022 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20220001120](WDU20220001120/index.md) | Rozporządzenie Ministra Finansów z dnia 23 maja 2022 r. w sprawie wzoru rej | Rozporządzenie | obowiązujący |  |
+| [WDU20220001119](WDU20220001119/index.md) | Rozporządzenie Ministra Finansów z dnia 23 maja 2022 r. w sprawie wzoru rej | Rozporządzenie | obowiązujący |  |
 | [WDU20220001117](WDU20220001117/index.md) | Ustawa z dnia 12 maja 2022 r. o zmianie ustawy - Prawo o szkolnictwie wyższ | Ustawa | obowiązujący |  |
 | [WDU20220001116](WDU20220001116/index.md) | Ustawa z dnia 12 maja 2022 r. o zmianie ustawy o systemie oświaty oraz niek | Ustawa | obowiązujący |  |
 | [WDU20220001115](WDU20220001115/index.md) | Ustawa z dnia 12 maja 2022 r. o zmianie ustawy o zaopatrzeniu emerytalnym ż | Ustawa | obowiązujący |  |
@@ -6385,7 +6866,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220001052](WDU20220001052/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 maja 2022 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001049](WDU20220001049/index.md) | Obwieszczenie Ministra Zdrowia z dnia 22 kwietnia 2022 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20220001048](WDU20220001048/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 11 maja 2022 r. w sprawie k | Rozporządzenie | obowiązujący |  |
-| [WDU20220001047](WDU20220001047/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 maja 2022 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001046](WDU20220001046/index.md) | Rozporządzenie Rady Ministrów z dnia 5 maja 2022 r. w sprawie trybu udziela | Rozporządzenie | obowiązujący |  |
 | [WDU20220001043](WDU20220001043/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 maja 2022 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220001040](WDU20220001040/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 5 maja 2022 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -6509,7 +6989,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000802](WDU20220000802/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220000799](WDU20220000799/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 7 kwietnia 202 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000798](WDU20220000798/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 marca 2022 r. zmi | Rozporządzenie | obowiązujący |  |
-| [WDU20220000795](WDU20220000795/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 8 kwietnia 2022 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000794](WDU20220000794/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 1 kwietnia 202 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000789](WDU20220000789/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 kwietnia 2022 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000788](WDU20220000788/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 marca 2022 r. w spra | Rozporządzenie | obowiązujący |  |
@@ -6546,7 +7025,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000743](WDU20220000743/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 kwietni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000742](WDU20220000742/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 kwietnia 2022 r. w sprawie  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220000741](WDU20220000741/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 kwietni | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20220000739](WDU20220000739/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 25 marca 2022 r. w sprawie sz | Rozporządzenie | obowiązujący |  |
 | [WDU20220000737](WDU20220000737/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 kwietni | Rozporządzenie | obowiązujący |  |
 | [WDU20220000735](WDU20220000735/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 kwietni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000734](WDU20220000734/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 marca 2022 r. w sprawie potwierdz | Rozporządzenie | obowiązujący |  |
@@ -6590,11 +7068,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000665](WDU20220000665/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 marca 2022 r. w sprawie kredytów  | Rozporządzenie | obowiązujący |  |
 | [WDU20220000664](WDU20220000664/index.md) | Rozporządzenie Rady Ministrów z dnia 18 marca 2022 r. w sprawie wielokrotno | Rozporządzenie | obowiązujący |  |
 | [WDU20220000663](WDU20220000663/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 15 marca 2022 r. w sprawie d | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20220000661](WDU20220000661/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 23 lutego 2022 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20220000655](WDU20220000655/index.md) | Ustawa z dnia 11 marca 2022 r. o obronie Ojczyzny | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20220000652](WDU20220000652/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 17 marca 2022 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20220000646](WDU20220000646/index.md) | Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o Agencji Restrukturyzacji | Ustawa | obowiązujący |  |
-| [WDU20220000645](WDU20220000645/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 21 marca 2022 r. w sprawie  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220000644](WDU20220000644/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 21 marca 2022 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000643](WDU20220000643/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 10 marca 2022 r. sygn. akt K 7/21 | Orzeczenie | obowiązujący |  |
 | [WDU20220000642](WDU20220000642/index.md) | Rozporządzenie Rady Ministrów z dnia 17 marca 2022 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
@@ -6609,7 +7085,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000616](WDU20220000616/index.md) | Ustawa z dnia 24 lutego 2022 r. o zmianie ustawy o wsparciu przygotowania I | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20220000614](WDU20220000614/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 9 marca 2022 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000613](WDU20220000613/index.md) | Ustawa z dnia 11 marca 2022 r. o zmianie ustawy o obrocie z zagranicą towar | Ustawa | obowiązujący |  |
-| [WDU20220000609](WDU20220000609/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 8 marca 2022 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20220000607](WDU20220000607/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU20220000606](WDU20220000606/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 11 marca 2022 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000604](WDU20220000604/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 marca 2022 r. w sprawie zm | Rozporządzenie | obowiązujący |  |
@@ -6624,7 +7099,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000575](WDU20220000575/index.md) | Umowa między Rzecząpospolitą Polską a Republiką Białorusi o zabezpieczeniu  | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20220000573](WDU20220000573/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 10 marca 2022 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000571](WDU20220000571/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 marca 2022 r. zmie | Rozporządzenie | obowiązujący |  |
-| [WDU20220000567](WDU20220000567/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 9 lutego 2022 r. w sprawie urządz | Rozporządzenie | obowiązujący |  |
 | [WDU20220000566](WDU20220000566/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 9 marca 2022 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000564](WDU20220000564/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 marca 2022 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000563](WDU20220000563/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 7 marca 202 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -6641,7 +7115,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000538](WDU20220000538/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 4 marca 2022 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000537](WDU20220000537/index.md) | Rozporządzenie Rady Ministrów z dnia 23 lutego 2022 r. w sprawie wielokrotn | Rozporządzenie | obowiązujący |  |
 | [WDU20220000534](WDU20220000534/index.md) | Protokół między Rządem Rzeczypospolitej Polskiej a Rządem Malty o zmianie U | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20220000533](WDU20220000533/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 4 lutego 2022 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20220000532](WDU20220000532/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 marca 2022 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000529](WDU20220000529/index.md) | Rozporządzenie Ministra Finansów z dnia 24 lutego 2022 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000527](WDU20220000527/index.md) | Obwieszczenie Ministra Aktywów Państwowych z dnia 23 lutego 2022 r. w spraw | Obwieszczenie | obowiązujący |  |
@@ -6711,6 +7184,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000374](WDU20220000374/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 9 lutego 2022 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20220000373](WDU20220000373/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 12 stycznia 2022 r. w s | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220000365](WDU20220000365/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 lutego 2022 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20220000361](WDU20220000361/index.md) | Obwieszczenie Ministra Finansów z dnia 17 grudnia 2021 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20220000359](WDU20220000359/index.md) | Traktat w sprawie Eurokorpusu i statusu jego Dowództwa zawarty między Repub | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20220000358](WDU20220000358/index.md) | Rozporządzenie Ministra Zdrowia z dnia 9 lutego 2022 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000355](WDU20220000355/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 16 grudnia 2021 r. w sprawie  | Obwieszczenie | akt posiada tekst jednolity |  |
@@ -6730,6 +7204,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000293](WDU20220000293/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 grudnia | Obwieszczenie | obowiązujący |  |
 | [WDU20220000287](WDU20220000287/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 12 stycznia 2022 r. w s | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220000285](WDU20220000285/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 lutego 2022 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20220000284](WDU20220000284/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 grudnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220000283](WDU20220000283/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 lutego 2022 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000282](WDU20220000282/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 grudnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20220000280](WDU20220000280/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 grudnia 2021 r. w  | Obwieszczenie | obowiązujący |  |
@@ -6745,7 +7220,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20220000260](WDU20220000260/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20220000257](WDU20220000257/index.md) | Rozporządzenie Ministra Zdrowia z dnia 31 stycznia 2022 r. w sprawie progra | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20220000253](WDU20220000253/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 lutego 2022 r. zmi | Rozporządzenie | obowiązujący |  |
-| [WDU20220000248](WDU20220000248/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 31 stycznia 2022 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000245](WDU20220000245/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 stycznia 2022 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20220000244](WDU20220000244/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 31 stycznia 2022 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20220000241](WDU20220000241/index.md) | Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o funkcjonowaniu górnictw | Ustawa | akt objęty tekstem jednolitym |  |
@@ -6871,6 +7345,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002477](WDU20210002477/index.md) | Rozporządzenie Ministra Zdrowia z dnia 28 grudnia 2021 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002474](WDU20210002474/index.md) | Rozporządzenie Rady Ministrów z dnia 20 grudnia 2021 r. w sprawie udzielani | Rozporządzenie | obowiązujący |  |
 | [WDU20210002472](WDU20210002472/index.md) | Rozporządzenie Rady Ministrów z dnia 14 grudnia 2021 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20210002471](WDU20210002471/index.md) | Rozporządzenie Rady Ministrów z dnia 20 grudnia 2021 r. w sprawie udzielani | Rozporządzenie | obowiązujący |  |
 | [WDU20210002470](WDU20210002470/index.md) | Rozporządzenie Ministra Zdrowia z dnia 28 grudnia 2021 r. w sprawie zmiany  | Rozporządzenie | obowiązujący |  |
 | [WDU20210002469](WDU20210002469/index.md) | Ustawa z dnia 17 grudnia 2021 r. o zmianie ustawy o zdrowiu publicznym oraz | Ustawa | obowiązujący |  |
 | [WDU20210002468](WDU20210002468/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 grudnia 2021 r. w sp | Rozporządzenie | obowiązujący |  |
@@ -6885,7 +7360,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002452](WDU20210002452/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 22 grudnia 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20210002450](WDU20210002450/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 grudnia 2021 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002449](WDU20210002449/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 27 grudnia 2021  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20210002448](WDU20210002448/index.md) | Ustawa z dnia 17 grudnia 2021 r. o ustanowieniu \"Programu modernizacji Pol | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20210002448](WDU20210002448/index.md) | Ustawa z dnia 17 grudnia 2021 r. o ustanowieniu "Programu modernizacji Poli | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20210002447](WDU20210002447/index.md) | Ustawa z dnia 17 grudnia 2021 r. o zmianie niektórych ustaw w związku z pow | Ustawa | obowiązujący |  |
 | [WDU20210002443](WDU20210002443/index.md) | Rozporządzenie Ministra Finansów z dnia 23 grudnia 2021 r. w sprawie rodzaj | Rozporządzenie | obowiązujący |  |
 | [WDU20210002438](WDU20210002438/index.md) | Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy o zwalczaniu dopingu w spo | Ustawa | obowiązujący |  |
@@ -6905,7 +7380,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002411](WDU20210002411/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 grudnia 2021 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002409](WDU20210002409/index.md) | Rozporządzenie Ministra Finansów z dnia 21 grudnia 2021 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002407](WDU20210002407/index.md) | Rozporządzenie Rady Ministrów z dnia 21 grudnia 2021 r. w sprawie wydatków  | Rozporządzenie | obowiązujący |  |
-| [WDU20210002404](WDU20210002404/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 17 grudnia 2021 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20210002403](WDU20210002403/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 22 grudnia 2021 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002401](WDU20210002401/index.md) | Rozporządzenie Ministra Rozwoju i Technologii z dnia 17 grudnia 2021 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20210002400](WDU20210002400/index.md) | Rozporządzenie Ministra Zdrowia z dnia 15 grudnia 2021 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -6943,7 +7417,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002340](WDU20210002340/index.md) | Rozporządzenie Ministra Finansów z dnia 10 grudnia 2021 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002339](WDU20210002339/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 grudnia 2021 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20210002338](WDU20210002338/index.md) | Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o ochronie zwierząt wyk | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20210002334](WDU20210002334/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 24 listopada 2021 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20210002333](WDU20210002333/index.md) | Ustawa z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób  | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20210002329](WDU20210002329/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 grudnia 2021 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20210002328](WDU20210002328/index.md) | Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy - Prawo o ruchu drogowym o | Ustawa | obowiązujący |  |
@@ -7009,6 +7482,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002203](WDU20210002203/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 27 listopada 2021 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20210002200](WDU20210002200/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 listopada 2021 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002192](WDU20210002192/index.md) | Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o podatkach i opłatach  | Ustawa | obowiązujący |  |
+| [WDU20210002191](WDU20210002191/index.md) | Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o ochronie granicy pańs | Ustawa | obowiązujący |  |
 | [WDU20210002184](WDU20210002184/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 26 listopada | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210002179](WDU20210002179/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 21  | Obwieszczenie | obowiązujący |  |
 | [WDU20210002178](WDU20210002178/index.md) | Obwieszczenie Ministra Zdrowia z dnia 25 października 2021 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -7043,7 +7517,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210002122](WDU20210002122/index.md) | Ustawa z dnia 14 października 2021 r. o zmianie ustawy o Agencji Mienia Woj | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20210002120](WDU20210002120/index.md) | Ustawa z dnia 17 listopada 2021 r. o zmianie ustawy o świadczeniach opieki  | Ustawa | obowiązujący |  |
 | [WDU20210002118](WDU20210002118/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 15 listopada 2021 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20210002117](WDU20210002117/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20210002115](WDU20210002115/index.md) | Rozporządzenie Ministra Finansów z dnia 17 listopada 2021 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20210002112](WDU20210002112/index.md) | Ustawa z dnia 14 października 2021 r. o zmianie ustawy - Prawo łowieckie | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20210002110](WDU20210002110/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 8 listopada 2021 r. w sprawie | Rozporządzenie | obowiązujący |  |
@@ -7125,13 +7598,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210001908](WDU20210001908/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 października 2021 r. w sprawie na | Rozporządzenie | obowiązujący |  |
 | [WDU20210001905](WDU20210001905/index.md) | Poprawki do załącznika II do Międzynarodowej konwencji o zapobieganiu zanie | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20210001903](WDU20210001903/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 15 października 2021 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20210001901](WDU20210001901/index.md) | Ustawa z dnia 14 października 2021 r. o zmianie ustawy o szczególnych rozwi | Ustawa | obowiązujący |  |
 | [WDU20210001898](WDU20210001898/index.md) | Ustawa z dnia 17 września 2021 r. o zmianie ustawy - Prawo lotnicze oraz us | Ustawa | obowiązujący |  |
 | [WDU20210001897](WDU20210001897/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 18 października 2021 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001895](WDU20210001895/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 października 2021 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001891](WDU20210001891/index.md) | Ustawa z dnia 14 października 2021 r. o zmianie ustawy o ograniczeniu handl | Ustawa | obowiązujący |  |
 | [WDU20210001890](WDU20210001890/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 października 2021 r. w sprawie mi | Rozporządzenie | obowiązujący |  |
 | [WDU20210001885](WDU20210001885/index.md) | Obwieszczenie Ministra Zdrowia z dnia 27 września 2021 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
-| [WDU20210001884](WDU20210001884/index.md) | Rozporządzenie Rady Ministrów z dnia 30 września 2021 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001881](WDU20210001881/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 października 2021  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001879](WDU20210001879/index.md) | Protokół nr 15 zmieniający konwencję o ochronie praw człowieka i podstawowy | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20210001877](WDU20210001877/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 6 października 2021 r. zmieni | Rozporządzenie | obowiązujący |  |
@@ -7322,7 +7795,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210001537](WDU20210001537/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 sierpnia 2021 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20210001536](WDU20210001536/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 sierpn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001535](WDU20210001535/index.md) | Ustawa z dnia 11 sierpnia 2021 r. o zmianie ustawy o finansach publicznych  | Ustawa | obowiązujący |  |
-| [WDU20210001533](WDU20210001533/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 sierpnia 2021 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20210001530](WDU20210001530/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 3 sierpnia 2021 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20210001529](WDU20210001529/index.md) | Ustawa z dnia 8 lipca 2021 r. o zmianie ustawy o Państwowej Inspekcji Pracy | Ustawa | obowiązujący |  |
 | [WDU20210001528](WDU20210001528/index.md) | Rozporządzenie Rady Ministrów z dnia 9 sierpnia 2021 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
@@ -7444,6 +7916,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210001289](WDU20210001289/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 czerwca 2021 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001288](WDU20210001288/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 czerwca 2021 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001287](WDU20210001287/index.md) | Rozporządzenie Rady Ministrów z dnia 23 czerwca 2021 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20210001282](WDU20210001282/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 21  | Obwieszczenie | obowiązujący |  |
 | [WDU20210001273](WDU20210001273/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 lipca 2021 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210001272](WDU20210001272/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 21  | Obwieszczenie | obowiązujący |  |
 | [WDU20210001265](WDU20210001265/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 czerwca 2021 r. z | Rozporządzenie | obowiązujący |  |
@@ -7596,10 +8069,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000984](WDU20210000984/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20210000980](WDU20210000980/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 maja 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000979](WDU20210000979/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 maja 2021 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20210000978](WDU20210000978/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 maja 2021 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20210000976](WDU20210000976/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 21 maja 2021 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000975](WDU20210000975/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 27 | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20210000973](WDU20210000973/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 28 maja 2021 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000971](WDU20210000971/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 25 | Rozporządzenie | obowiązujący |  |
 | [WDU20210000960](WDU20210000960/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 10  | Obwieszczenie | obowiązujący |  |
 | [WDU20210000959](WDU20210000959/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 18 | Rozporządzenie | obowiązujący |  |
@@ -7664,6 +8135,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000829](WDU20210000829/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 kwietn | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20210000825](WDU20210000825/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 28 kwietnia 2021 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000820](WDU20210000820/index.md) | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 2 kwietnia 2021 | Rozporządzenie | obowiązujący |  |
+| [WDU20210000817](WDU20210000817/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 kwietn | Rozporządzenie | obowiązujący |  |
 | [WDU20210000815](WDU20210000815/index.md) | Ustawa z dnia 30 marca 2021 r. o zmianie ustawy o przeciwdziałaniu praniu p | Ustawa | obowiązujący |  |
 | [WDU20210000809](WDU20210000809/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 29 kwietnia 2021 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000808](WDU20210000808/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 24 kwietnia 2021 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -7751,7 +8223,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000613](WDU20210000613/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 marca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20210000612](WDU20210000612/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 marca 2021 | Obwieszczenie | obowiązujący |  |
 | [WDU20210000611](WDU20210000611/index.md) | Ustawa z dnia 30 marca 2021 r. o zmianie ustawy o Sądzie Najwyższym | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20210000604](WDU20210000604/index.md) | Obwieszczenie Ministra Rozwoju, Pracy i Technologii z dnia 26 lutego 2021 r | Obwieszczenie | obowiązujący |  |
 | [WDU20210000600](WDU20210000600/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 15 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000599](WDU20210000599/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 marca 2021 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000598](WDU20210000598/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 marca 2021 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -7851,7 +8322,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000405](WDU20210000405/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 25 lutego 2021 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20210000403](WDU20210000403/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20210000401](WDU20210000401/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 24 lutego 2021 r. sygn. akt SK 39/19 | Orzeczenie | obowiązujący |  |
-| [WDU20210000399](WDU20210000399/index.md) | Obwieszczenie Ministra Zdrowia z dnia 19 lutego 2021 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
 | [WDU20210000393](WDU20210000393/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 25 lutego 2021 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20210000392](WDU20210000392/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 10 lutego 2021 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20210000389](WDU20210000389/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 lutego 2021 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -7888,7 +8358,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000292](WDU20210000292/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 lutego 2021 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000285](WDU20210000285/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 12 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000282](WDU20210000282/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 lutego 2021 r. sygn. akt P 15/17 | Orzeczenie | obowiązujący |  |
-| [WDU20210000280](WDU20210000280/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 13 stycznia 2021 r. w sp | Obwieszczenie | obowiązujący |  |
 | [WDU20210000277](WDU20210000277/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 lutego 2021 r. w sprawie u | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000274](WDU20210000274/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 3 lutego 2021 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
 | [WDU20210000273](WDU20210000273/index.md) | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 29 stycznia 202 | Rozporządzenie | obowiązujący |  |
@@ -7910,7 +8379,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000228](WDU20210000228/index.md) | Obwieszczenie Ministra Zdrowia z dnia 26 stycznia 2021 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20210000227](WDU20210000227/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 1 lutego 2021 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000226](WDU20210000226/index.md) | Obwieszczenie Ministra Zdrowia z dnia 22 stycznia 2021 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
-| [WDU20210000223](WDU20210000223/index.md) | Ustawa z dnia 16 grudnia 2020 r. o zbywaniu nieruchomości z rozliczeniem \" | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20210000223](WDU20210000223/index.md) | Ustawa z dnia 16 grudnia 2020 r. o zbywaniu nieruchomości z rozliczeniem "l | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20210000221](WDU20210000221/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 lutego 2021 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20210000220](WDU20210000220/index.md) | Rozporządzenie Rady Ministrów z dnia 21 stycznia 2021 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000219](WDU20210000219/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 stycznia 2021 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -7993,7 +8462,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20210000031](WDU20210000031/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 18 | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20210000030](WDU20210000030/index.md) | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 30 grudnia 2020 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20210000027](WDU20210000027/index.md) | Rozporządzenie Rady Ministrów z dnia 1 grudnia 2020 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20210000024](WDU20210000024/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20210000022](WDU20210000022/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 grudnia 2020 r. sygn. akt SK 46/1 | Orzeczenie | obowiązujący |  |
 | [WDU20210000021](WDU20210000021/index.md) | Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o Krajowej Szkole Sądowni | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20210000020](WDU20210000020/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 grudnia 2020 r. sygn. akt SK 26/1 | Orzeczenie | obowiązujący |  |
@@ -8016,7 +8484,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200002452](WDU20200002452/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 30 grudnia 2020 r. w sprawie s | Rozporządzenie | obowiązujący |  |
 | [WDU20200002451](WDU20200002451/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20200002450](WDU20200002450/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 grudni | Rozporządzenie | obowiązujący |  |
-| [WDU20200002449](WDU20200002449/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 grudnia 2020 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20200002448](WDU20200002448/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20200002446](WDU20200002446/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 grudnia 2020 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002445](WDU20200002445/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 grudnia 2020 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8074,7 +8541,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200002355](WDU20200002355/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 17 grudnia 2020  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002354](WDU20200002354/index.md) | Rozporządzenie Rady Ministrów z dnia 23 grudnia 2020 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20200002352](WDU20200002352/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 grudnia 2020 r. w sprawie szczegó | Rozporządzenie | obowiązujący |  |
-| [WDU20200002351](WDU20200002351/index.md) | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 21 grudnia 2020 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002350](WDU20200002350/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2020 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002345](WDU20200002345/index.md) | Ustawa z dnia 10 grudnia 2020 r. o zmianie ustawy o świadczeniach opieki zd | Ustawa | obowiązujący |  |
 | [WDU20200002343](WDU20200002343/index.md) | Rozporządzenie Rady Ministrów z dnia 11 grudnia 2020 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8127,13 +8593,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200002249](WDU20200002249/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 grudnia 2020 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002247](WDU20200002247/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2020 r. w sprawie rodzajó | Rozporządzenie | obowiązujący |  |
 | [WDU20200002246](WDU20200002246/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 5 grudnia 2020 r. w spr | Rozporządzenie | obowiązujący |  |
-| [WDU20200002244](WDU20200002244/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 listopada 2020 r.  | Obwieszczenie | obowiązujący |  |
 | [WDU20200002242](WDU20200002242/index.md) | Obwieszczenie Ministra Zdrowia z dnia 27 listopada 2020 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20200002234](WDU20200002234/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 grudnia 2020 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002230](WDU20200002230/index.md) | Rozporządzenie Ministra Zdrowia z dnia 24 listopada 2020 r. w sprawie okreś | Rozporządzenie | obowiązujący |  |
 | [WDU20200002227](WDU20200002227/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 20  | Obwieszczenie | obowiązujący |  |
 | [WDU20200002226](WDU20200002226/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 grudnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20200002225](WDU20200002225/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 13 | Rozporządzenie | obowiązujący |  |
 | [WDU20200002224](WDU20200002224/index.md) | Rozporządzenie Rady Ministrów z dnia 11 grudnia 2020 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20200002223](WDU20200002223/index.md) | Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 3  | Rozporządzenie | obowiązujący |  |
 | [WDU20200002222](WDU20200002222/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 27 listopada 2020 r. w s | Rozporządzenie | obowiązujący |  |
@@ -8171,7 +8635,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200002144](WDU20200002144/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002142](WDU20200002142/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 grudnia 2020 r. w sprawie zmiany r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002140](WDU20200002140/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 listopada | Obwieszczenie | obowiązujący |  |
-| [WDU20200002138](WDU20200002138/index.md) | Obwieszczenie Ministra Edukacji i Nauki z dnia 17 listopada 2020 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20200002133](WDU20200002133/index.md) | Obwieszczenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 9 l | Obwieszczenie | obowiązujący |  |
 | [WDU20200002131](WDU20200002131/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2020 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200002130](WDU20200002130/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2020 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8250,7 +8713,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001923](WDU20200001923/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 7 października 2020 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20200001921](WDU20200001921/index.md) | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia 20 październik | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001919](WDU20200001919/index.md) | Ustawa z dnia 28 października 2020 r. o zmianie ustawy budżetowej na rok 20 | Ustawa | obowiązujący |  |
-| [WDU20200001916](WDU20200001916/index.md) | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 26 października | Rozporządzenie | obowiązujący |  |
 | [WDU20200001915](WDU20200001915/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 października 2020 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001912](WDU20200001912/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 października 2020 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001908](WDU20200001908/index.md) | Rozporządzenie Ministra Edukacji i Nauki z dnia 29 października 2020 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8291,9 +8753,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001831](WDU20200001831/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 16 października 2020 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20200001828](WDU20200001828/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 16 października 2020 r. w s | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20200001826](WDU20200001826/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 października 2020 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20200001823](WDU20200001823/index.md) | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dnia 28 września 2020  | Obwieszczenie | obowiązujący |  |
 | [WDU20200001821](WDU20200001821/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 14 października 2020 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20200001816](WDU20200001816/index.md) | Umowa o wspólnym obszarze lotniczym między Unią Europejską i jej państwami  | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20200001808](WDU20200001808/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 2 października 2020 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001805](WDU20200001805/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 8 października 2020 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20200001802](WDU20200001802/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 paździer | Obwieszczenie | obowiązujący |  |
 | [WDU20200001800](WDU20200001800/index.md) | Międzynarodowa konwencja o kontroli i postępowaniu ze statkowymi wodami bal | Umowa międzynarodowa | obowiązujący |  |
@@ -8321,7 +8783,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001750](WDU20200001750/index.md) | Rozporządzenie Ministra Zdrowia z dnia 8 października 2020 r. zmieniające r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001747](WDU20200001747/index.md) | Ustawa z dnia 7 października 2020 r. o zmianie niektórych ustaw w celu prze | Ustawa | obowiązujący |  |
 | [WDU20200001744](WDU20200001744/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 października 2020 r. w spr | Rozporządzenie | obowiązujący |  |
-| [WDU20200001743](WDU20200001743/index.md) | Rozporządzenie Ministra Rozwoju z dnia 1 października 2020 r. w sprawie ewi | Rozporządzenie | obowiązujący |  |
 | [WDU20200001742](WDU20200001742/index.md) | Rozporządzenie Ministra Klimatu z dnia 11 września 2020 r. w sprawie szczeg | Rozporządzenie | obowiązujący |  |
 | [WDU20200001738](WDU20200001738/index.md) | Ustawa z dnia 17 września 2020 r. o zmianie ustawy o Radzie Mediów Narodowy | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20200001735](WDU20200001735/index.md) | Rozporządzenie Rady Ministrów z dnia 7 października 2020 r. w sprawie utwor | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -8392,7 +8853,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001611](WDU20200001611/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 10 września 2020 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20200001610](WDU20200001610/index.md) | Ustawa z dnia 14 sierpnia 2020 r. o szczególnych rozwiązaniach dotyczących  | Ustawa | obowiązujący |  |
 | [WDU20200001609](WDU20200001609/index.md) | Rozporządzenie Ministra Rozwoju z dnia 11 września 2020 r. w sprawie szczeg | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20200001608](WDU20200001608/index.md) | Rozporządzenie Ministra Rozwoju z dnia 16 września 2020 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001606](WDU20200001606/index.md) | Rozporządzenie Ministra Finansów z dnia 17 września 2020 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001604](WDU20200001604/index.md) | Obwieszczenie Ministra Edukacji Narodowej z dnia 4 września 2020 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20200001603](WDU20200001603/index.md) | Rozporządzenie Rady Ministrów z dnia 1 września 2020 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8469,7 +8929,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001472](WDU20200001472/index.md) | Rozporządzenie Ministra Klimatu z dnia 27 sierpnia 2020 r. w sprawie sposob | Rozporządzenie | obowiązujący |  |
 | [WDU20200001471](WDU20200001471/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 sierpnia 2020 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20200001467](WDU20200001467/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 sierpnia 2020 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20200001464](WDU20200001464/index.md) | Rozporządzenie Rady Ministrów z dnia 19 sierpnia 2020 r. w sprawie planu dz | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20200001461](WDU20200001461/index.md) | Rozporządzenie Ministra Rozwoju z dnia 29 lipca 2020 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20200001460](WDU20200001460/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 sierpnia 2020 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20200001459](WDU20200001459/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 19 sierpnia 2020 r. zmien | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8624,7 +9083,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001136](WDU20200001136/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 29 czerwca 2020 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001132](WDU20200001132/index.md) | Rozporządzenie Ministra Finansów z dnia 24 czerwca 2020 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001131](WDU20200001131/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 maja 2020 r. w spr | Obwieszczenie | obowiązujący |  |
-| [WDU20200001130](WDU20200001130/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 22 czerwca 2020 r. w sprawie mini | Rozporządzenie | obowiązujący |  |
 | [WDU20200001128](WDU20200001128/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 9 czerwca 2020 r | Rozporządzenie | obowiązujący |  |
 | [WDU20200001127](WDU20200001127/index.md) | Rozporządzenie Ministra Finansów z dnia 25 czerwca 2020 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20200001125](WDU20200001125/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 czerwc | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8668,6 +9126,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001024](WDU20200001024/index.md) | Rozporządzenie Rady Ministrów z dnia 5 czerwca 2020 r. w sprawie legalnych  | Rozporządzenie | obowiązujący |  |
 | [WDU20200001023](WDU20200001023/index.md) | Rozporządzenie Rady Ministrów z dnia 4 czerwca 2020 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001021](WDU20200001021/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 8 czerwca 2020 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20200001020](WDU20200001020/index.md) | Obwieszczenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 8 m | Obwieszczenie | obowiązujący |  |
 | [WDU20200001019](WDU20200001019/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 28 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200001018](WDU20200001018/index.md) | Rozporządzenie Ministra Klimatu z dnia 30 maja 2020 r. w sprawie sposobu us | Rozporządzenie | obowiązujący |  |
 | [WDU20200001017](WDU20200001017/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 2 czerwca 2020 r. sygn. akt P 13/19 | Orzeczenie | obowiązujący |  |
@@ -8679,10 +9138,8 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200001000](WDU20200001000/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 maja 2020 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000999](WDU20200000999/index.md) | Rozporządzenie Ministra Finansów z dnia 3 czerwca 2020 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000997](WDU20200000997/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 3 czerwca 2020 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20200000996](WDU20200000996/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 czerwca 2020 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000992](WDU20200000992/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 2 czerwca 20 | Rozporządzenie | obowiązujący |  |
 | [WDU20200000987](WDU20200000987/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 czerwca 2020 r. zm | Rozporządzenie | obowiązujący |  |
-| [WDU20200000983](WDU20200000983/index.md) | Obwieszczenie Ministra Edukacji Narodowej z dnia 28 maja 2020 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20200000982](WDU20200000982/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 29 maja 2020 | Obwieszczenie | obowiązujący |  |
 | [WDU20200000980](WDU20200000980/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 maja 2020 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20200000978](WDU20200000978/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 19 maja 2020 r. zmie | Rozporządzenie | obowiązujący |  |
@@ -8718,7 +9175,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200000899](WDU20200000899/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 15 maja 2020 r. zmieniające r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000896](WDU20200000896/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 13 maja 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20200000894](WDU20200000894/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 12 | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20200000893](WDU20200000893/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 maja 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20200000890](WDU20200000890/index.md) | Rozporządzenie Ministra Klimatu z dnia 14 maja 2020 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000889](WDU20200000889/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 15 maja 2020 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000888](WDU20200000888/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 12 maja 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -8763,6 +9219,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200000784](WDU20200000784/index.md) | Rozporządzenie Ministra Zdrowia z dnia 28 kwietnia 2020 r. w sprawie inform | Rozporządzenie | obowiązujący |  |
 | [WDU20200000782](WDU20200000782/index.md) | Ustawa z dnia 16 kwietnia 2020 r. o zmianie ustawy - Prawo geodezyjne i kar | Ustawa | obowiązujący |  |
 | [WDU20200000778](WDU20200000778/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 kwietnia 2020 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20200000772](WDU20200000772/index.md) | Obwieszczenie Ministra Finansów z dnia 8 kwietnia 2020 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20200000771](WDU20200000771/index.md) | Rozporządzenie Ministra Klimatu z dnia 28 kwietnia 2020 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000770](WDU20200000770/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 23 kwietnia 2020 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20200000769](WDU20200000769/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 23 kwietnia 2020 r. sygn. akt SK 66/ | Orzeczenie | obowiązujący |  |
@@ -8887,7 +9344,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200000422](WDU20200000422/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 marca 2020 r. w sprawie sposobu i | Rozporządzenie | obowiązujący |  |
 | [WDU20200000420](WDU20200000420/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 12 marca 2020 r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000419](WDU20200000419/index.md) | Rozporządzenie Ministra Finansów z dnia 11 marca 2020 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20200000416](WDU20200000416/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 27 lutego 2020 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20200000413](WDU20200000413/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 4 marca 2020 r. sygn. akt P 22/19 | Orzeczenie | obowiązujący |  |
 | [WDU20200000412](WDU20200000412/index.md) | Ustawa z dnia 23 stycznia 2020 r. o zmianie ustawy o wspieraniu termomodern | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20200000400](WDU20200000400/index.md) | Ustawa z dnia 13 lutego 2020 r. o zmianie ustawy o transporcie kolejowym or | Ustawa | obowiązujący |  |
@@ -8981,7 +9437,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20200000169](WDU20200000169/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20200000168](WDU20200000168/index.md) | Rozporządzenie Ministra Rozwoju z dnia 20 stycznia 2020 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20200000165](WDU20200000165/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 stycznia 2020 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20200000164](WDU20200000164/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 grudnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20200000163](WDU20200000163/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 20 | Rozporządzenie | obowiązujący |  |
 | [WDU20200000162](WDU20200000162/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 2 stycznia 2020 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20200000161](WDU20200000161/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 stycznia 2020 r.  | Rozporządzenie | obowiązujący |  |
@@ -9258,7 +9713,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190002141](WDU20190002141/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
 | [WDU20190002139](WDU20190002139/index.md) | Rozporządzenie Ministra Finansów, Inwestycji i Rozwoju z dnia 16 październi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190002136](WDU20190002136/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 październ | Obwieszczenie | obowiązujący |  |
-| [WDU20190002135](WDU20190002135/index.md) | Rozporządzenie Rady Ministrów z dnia 7 października 2019 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20190002132](WDU20190002132/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190002131](WDU20190002131/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 października 2019 r. w sprawie Kr | Rozporządzenie | obowiązujący |  |
 | [WDU20190002127](WDU20190002127/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -9300,7 +9754,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190002060](WDU20190002060/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190002057](WDU20190002057/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20190002056](WDU20190002056/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 października 2019 r. w sprawie wz | Rozporządzenie | obowiązujący |  |
-| [WDU20190002055](WDU20190002055/index.md) | Obwieszczenie Ministra Finansów, Inwestycji i Rozwoju z dnia 3 października | Obwieszczenie | obowiązujący |  |
 | [WDU20190002051](WDU20190002051/index.md) | Konwencja powołująca Europejski Instytut Uniwersytecki, sporządzona we Flor | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20190002050](WDU20190002050/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190002049](WDU20190002049/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -9328,9 +9781,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001992](WDU20190001992/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 paździ | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001988](WDU20190001988/index.md) | Rozporządzenie Ministra Finansów, Inwestycji i Rozwoju z dnia 15 październi | Rozporządzenie | obowiązujący |  |
 | [WDU20190001987](WDU20190001987/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20190001986](WDU20190001986/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 października 2019  | Rozporządzenie | obowiązujący |  |
 | [WDU20190001984](WDU20190001984/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20190001983](WDU20190001983/index.md) | Rozporządzenie Ministra Zdrowia z dnia 11 października 2019 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001979](WDU20190001979/index.md) | Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy o transporcie kolejowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190001978](WDU20190001978/index.md) | Ustawa z dnia 11 września 2019 r. o uchyleniu ustawy o specjalnym podatku w | Ustawa | obowiązujący |  |
 | [WDU20190001977](WDU20190001977/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 października 2019  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -9373,7 +9824,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001908](WDU20190001908/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 30 | Rozporządzenie | obowiązujący |  |
 | [WDU20190001907](WDU20190001907/index.md) | Ustawa z dnia 11 września 2019 r. o zmianie ustawy o szczególnych rozwiązan | Ustawa | obowiązujący |  |
 | [WDU20190001905](WDU20190001905/index.md) | Ustawa z dnia 11 września 2019 r. o zmianie ustawy - Prawo farmaceutyczne o | Ustawa | obowiązujący |  |
-| [WDU20190001904](WDU20190001904/index.md) | Rozporządzenie Ministra Energii z dnia 22 września 2019 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001903](WDU20190001903/index.md) | Rozporządzenie Ministra Finansów, Inwestycji i Rozwoju z dnia 1 październik | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001901](WDU20190001901/index.md) | Ustawa z dnia 31 lipca 2019 r. o wsparciu finansowym armatorów śródlądowych | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20190001899](WDU20190001899/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 września 2019 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -9430,7 +9880,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001784](WDU20190001784/index.md) | Rozporządzenie Ministra Finansów z dnia 16 września 2019 r. w sprawie przed | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190001782](WDU20190001782/index.md) | Rozporządzenie Ministra Środowiska z dnia 10 września 2019 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20190001779](WDU20190001779/index.md) | Rozporządzenie Rady Ministrów z dnia 6 września 2019 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
-| [WDU20190001777](WDU20190001777/index.md) | Rozporządzenie Rady Ministrów z dnia 23 sierpnia 2019 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001775](WDU20190001775/index.md) | Ustawa z dnia 9 sierpnia 2019 r. o narodowym spisie powszechnym ludności i  | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20190001774](WDU20190001774/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 września  | Rozporządzenie | obowiązujący |  |
 | [WDU20190001773](WDU20190001773/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 10 września 2019 r.  | Rozporządzenie | obowiązujący |  |
@@ -9441,7 +9890,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001759](WDU20190001759/index.md) | Rozporządzenie Ministra Przedsiębiorczości i Technologii z dnia 6 września  | Rozporządzenie | obowiązujący |  |
 | [WDU20190001755](WDU20190001755/index.md) | Rozporządzenie Ministra Środowiska z dnia 29 sierpnia 2019 r. w sprawie wiz | Rozporządzenie | obowiązujący |  |
 | [WDU20190001752](WDU20190001752/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 27 | Rozporządzenie | obowiązujący |  |
-| [WDU20190001748](WDU20190001748/index.md) | Rozporządzenie Ministra Przedsiębiorczości i Technologii z dnia 22 sierpnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001743](WDU20190001743/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20190001742](WDU20190001742/index.md) | Rozporządzenie Ministra Finansów z dnia 21 sierpnia 2019 r. w sprawie sporz | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190001741](WDU20190001741/index.md) | Rozporządzenie Ministra Finansów z dnia 21 sierpnia 2019 r. w sprawie dokum | Rozporządzenie | obowiązujący |  |
@@ -9577,7 +10025,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001532](WDU20190001532/index.md) | Ustawa z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsek | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20190001531](WDU20190001531/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 30 lipca 2019 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001527](WDU20190001527/index.md) | Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o biokomponentach i biopali | Ustawa | obowiązujący |  |
-| [WDU20190001526](WDU20190001526/index.md) | Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy o ustanowieniu \"Programu mo | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20190001526](WDU20190001526/index.md) | Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy o ustanowieniu "Programu mod | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190001524](WDU20190001524/index.md) | Ustawa z dnia 19 lipca 2019 r. o zmianie ustawy o odnawialnych źródłach ene | Ustawa | obowiązujący |  |
 | [WDU20190001523](WDU20190001523/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 31 lipca 2019 r | Rozporządzenie | obowiązujący |  |
 | [WDU20190001522](WDU20190001522/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1 sierpnia 2019 r. z | Rozporządzenie | obowiązujący |  |
@@ -9602,7 +10050,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001476](WDU20190001476/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 lipca 2019 r. w sprawie u | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001474](WDU20190001474/index.md) | Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy o organizacji i funkcjono | Ustawa | obowiązujący |  |
 | [WDU20190001470](WDU20190001470/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 19 lipca 20 | Rozporządzenie | obowiązujący |  |
-| [WDU20190001467](WDU20190001467/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 11 lipca 2019 r. w sprawie przeta | Rozporządzenie | obowiązujący |  |
 | [WDU20190001466](WDU20190001466/index.md) | Ustawa z dnia 13 czerwca 2019 r. o zmianie ustawy - Prawo o ruchu drogowym  | Ustawa | obowiązujący |  |
 | [WDU20190001463](WDU20190001463/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20190001462](WDU20190001462/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
@@ -9642,6 +10089,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001376](WDU20190001376/index.md) | Rozporządzenie Ministra Finansów z dnia 28 czerwca 2019 r. w sprawie funkcj | Rozporządzenie | obowiązujący |  |
 | [WDU20190001375](WDU20190001375/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 lipca  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190001374](WDU20190001374/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lipca 2019 | Obwieszczenie | obowiązujący |  |
+| [WDU20190001371](WDU20190001371/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lipca 2019 | Obwieszczenie | obowiązujący |  |
 | [WDU20190001370](WDU20190001370/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lipca 2019 | Obwieszczenie | obowiązujący |  |
 | [WDU20190001369](WDU20190001369/index.md) | Rozporządzenie Ministra Energii z dnia 19 lipca 2019 r. w sprawie sposobu o | Rozporządzenie | obowiązujący |  |
 | [WDU20190001368](WDU20190001368/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 3 lipca 2019 r. sygn. akt SK 20/18 | Orzeczenie | obowiązujący |  |
@@ -9771,7 +10219,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190001122](WDU20190001122/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 14 czerwca  | Rozporządzenie | obowiązujący |  |
 | [WDU20190001121](WDU20190001121/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 14 czerwca  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190001119](WDU20190001119/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 6 czerwca 2019 r. w sprawie wz | Rozporządzenie | obowiązujący |  |
-| [WDU20190001110](WDU20190001110/index.md) | Rozporządzenie Rady Ministrów z dnia 7 maja 2019 r. zmieniające rozporządze | Rozporządzenie | obowiązujący |  |
 | [WDU20190001109](WDU20190001109/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 maja 2019 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20190001108](WDU20190001108/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 czerwca 2019 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20190001107](WDU20190001107/index.md) | Rozporządzenie Ministra Finansów z dnia 7 czerwca 2019 r. w sprawie wzoru d | Rozporządzenie | obowiązujący |  |
@@ -9946,6 +10393,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000743](WDU20190000743/index.md) | Ustawa z dnia 4 kwietnia 2019 r. o jednorazowym świadczeniu pieniężnym dla  | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20190000739](WDU20190000739/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 11 kwietnia 2019 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20190000738](WDU20190000738/index.md) | Rozporządzenie Rady Ministrów z dnia 17 kwietnia 2019 r. w sprawie postępow | Rozporządzenie | obowiązujący |  |
+| [WDU20190000735](WDU20190000735/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 15 | Rozporządzenie | obowiązujący |  |
 | [WDU20190000733](WDU20190000733/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 kwie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000732](WDU20190000732/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 kwie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000731](WDU20190000731/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 kwie | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -9964,6 +10412,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000698](WDU20190000698/index.md) | Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o drogach publicznych | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000697](WDU20190000697/index.md) | Rozporządzenie Rady Ministrów z dnia 20 marca 2019 r. w sprawie wzoru legit | Rozporządzenie | obowiązujący |  |
 | [WDU20190000694](WDU20190000694/index.md) | Ustawa z dnia 4 kwietnia 2019 r. o zmianie ustawy o wymianie informacji pod | Ustawa | obowiązujący |  |
+| [WDU20190000693](WDU20190000693/index.md) | Ustawa z dnia 15 marca 2019 r. o zmianie ustawy o kołach gospodyń wiejskich | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000690](WDU20190000690/index.md) | Ustawa z dnia 21 lutego 2019 r. o zmianie ustawy o transporcie drogowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000686](WDU20190000686/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 kwietnia  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190000685](WDU20190000685/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 28 marca 2019 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -10027,6 +10476,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000561](WDU20190000561/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 marca  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000559](WDU20190000559/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 marca  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000557](WDU20190000557/index.md) | Umowa ustanawiająca Europejskie Laboratorium Biologii Molekularnej, sporząd | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20190000552](WDU20190000552/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 7 marca 2019 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20190000551](WDU20190000551/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU20190000547](WDU20190000547/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 12 marca 2019 r. w sprawie wa | Rozporządzenie | obowiązujący |  |
 | [WDU20190000546](WDU20190000546/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 12 marca 2019 r. w sprawie pr | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -10054,7 +10504,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000488](WDU20190000488/index.md) | Rozporządzenie Ministra Środowiska z dnia 4 marca 2019 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000486](WDU20190000486/index.md) | Rozporządzenie Ministra Przedsiębiorczości i Technologii z dnia 7 marca 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20190000481](WDU20190000481/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 18 styczn | Rozporządzenie | obowiązujący |  |
-| [WDU20190000480](WDU20190000480/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20190000479](WDU20190000479/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 lutego  | Obwieszczenie | obowiązujący |  |
 | [WDU20190000478](WDU20190000478/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20190000474](WDU20190000474/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 21 lutego 2019 r. w sprawie og | Obwieszczenie | obowiązujący |  |
@@ -10235,7 +10684,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000092](WDU20190000092/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 28 grudnia 2018 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20190000091](WDU20190000091/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 grudnia  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190000089](WDU20190000089/index.md) | Rozporządzenie Ministra Przedsiębiorczości i Technologii z dnia 2 stycznia  | Rozporządzenie | obowiązujący |  |
-| [WDU20190000088](WDU20190000088/index.md) | Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o ustanowieniu \"Progra | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20190000088](WDU20190000088/index.md) | Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o ustanowieniu "Program | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000087](WDU20190000087/index.md) | Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy - Prawo o notariacie | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000085](WDU20190000085/index.md) | Rozporządzenie Rady Ministrów z dnia 28 grudnia 2018 r. w sprawie zniesieni | Rozporządzenie | obowiązujący |  |
 | [WDU20190000083](WDU20190000083/index.md) | Ustawa z dnia 22 listopada 2018 r. o zmianie ustawy o wspieraniu rozwoju ob | Ustawa | obowiązujący |  |
@@ -10268,7 +10717,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20190000028](WDU20190000028/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 stycznia 2019 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20190000027](WDU20190000027/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 stycznia 2019 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20190000026](WDU20190000026/index.md) | Rozporządzenie Ministra Finansów z dnia 28 grudnia 2018 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
-| [WDU20190000024](WDU20190000024/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20190000023](WDU20190000023/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 13 grudnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20190000022](WDU20190000022/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 13 grudnia 2018  | Rozporządzenie | obowiązujący |  |
 | [WDU20190000021](WDU20190000021/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 21 grudnia 2018 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -10287,7 +10735,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180002540](WDU20180002540/index.md) | Ustawa z dnia 6 grudnia 2018 r. o zmianie ustawy o przekształceniu prawa uż | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20180002538](WDU20180002538/index.md) | Ustawa z dnia 28 grudnia 2018 r. o zmianie ustawy o podatku akcyzowym oraz  | Ustawa | obowiązujący |  |
 | [WDU20180002536](WDU20180002536/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 grudnia 2018 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20180002534](WDU20180002534/index.md) | Rozporządzenie Ministra Finansów z dnia 28 grudnia 2018 r. w sprawie sposob | Rozporządzenie | obowiązujący |  |
 | [WDU20180002533](WDU20180002533/index.md) | Ustawa z dnia 14 grudnia 2018 r. zmieniająca ustawę o zmianie ustawy o biok | Ustawa | obowiązujący |  |
 | [WDU20180002532](WDU20180002532/index.md) | Ustawa z dnia 14 grudnia 2018 r. o zmianie ustawy o szczególnych rozwiązani | Ustawa | obowiązujący |  |
 | [WDU20180002531](WDU20180002531/index.md) | Rozporządzenie Ministra Środowiska z dnia 21 grudnia 2018 r. w sprawie zasa | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -10408,13 +10855,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180002333](WDU20180002333/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada 2018 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180002326](WDU20180002326/index.md) | Rozporządzenie Ministra Środowiska z dnia 3 grudnia 2018 r. w sprawie wzoró | Rozporządzenie | obowiązujący |  |
 | [WDU20180002325](WDU20180002325/index.md) | Rozporządzenie Ministra Finansów z dnia 7 grudnia 2018 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20180002324](WDU20180002324/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 11 grudnia 2018 r. w sprawie waru | Rozporządzenie | obowiązujący |  |
 | [WDU20180002323](WDU20180002323/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2018 r. w sprawie trybu u | Rozporządzenie | obowiązujący |  |
 | [WDU20180002322](WDU20180002322/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 grudnia 2018 r. sygn. akt K 6/17 | Orzeczenie | obowiązujący |  |
 | [WDU20180002320](WDU20180002320/index.md) | Ustawa z dnia 6 grudnia 2018 r. o zmianie ustawy o zwalczaniu dopingu w spo | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20180002319](WDU20180002319/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada 2018 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20180002317](WDU20180002317/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 grudnia 2018 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20180002315](WDU20180002315/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 2018 r. w sprawie przek | Rozporządzenie | obowiązujący |  |
 | [WDU20180002314](WDU20180002314/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 4 grudnia 2018 r. sygn. akt SK 10/17 | Orzeczenie | obowiązujący |  |
 | [WDU20180002311](WDU20180002311/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 30 listopada 2018 r. zmieni | Rozporządzenie | obowiązujący |  |
 | [WDU20180002306](WDU20180002306/index.md) | Rozporządzenie Ministra Środowiska z dnia 3 grudnia 2018 r. w sprawie roczn | Rozporządzenie | obowiązujący |  |
@@ -10462,6 +10907,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180002223](WDU20180002223/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20180002219](WDU20180002219/index.md) | Ustawa z dnia 9 listopada 2018 r. o zmianie ustawy o działalności lecznicze | Ustawa | obowiązujący |  |
 | [WDU20180002218](WDU20180002218/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 14 listopada 20 | Rozporządzenie | obowiązujący |  |
+| [WDU20180002217](WDU20180002217/index.md) | Rozporządzenie Ministra Finansów z dnia 13 listopada 2018 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180002215](WDU20180002215/index.md) | Ustawa z dnia 4 października 2018 r. o pracowniczych planach kapitałowych | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20180002213](WDU20180002213/index.md) | Rozporządzenie Ministra Inwestycji i Rozwoju z dnia 21 listopada 2018 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20180002212](WDU20180002212/index.md) | Ustawa z dnia 9 listopada 2018 r. o kołach gospodyń wiejskich | Ustawa | akt posiada tekst jednolity |  |
@@ -10616,7 +11062,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001883](WDU20180001883/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 19 | Rozporządzenie | obowiązujący |  |
 | [WDU20180001882](WDU20180001882/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 września 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20180001881](WDU20180001881/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 września 201 | Rozporządzenie | obowiązujący |  |
-| [WDU20180001879](WDU20180001879/index.md) | Obwieszczenie Ministra Finansów z dnia 10 września 2018 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20180001877](WDU20180001877/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 28 września 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20180001875](WDU20180001875/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 11 września 2018 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20180001874](WDU20180001874/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 wrześn | Rozporządzenie | obowiązujący |  |
@@ -10636,8 +11081,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001840](WDU20180001840/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 wrześn | Rozporządzenie | obowiązujący |  |
 | [WDU20180001838](WDU20180001838/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 września 201 | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20180001832](WDU20180001832/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 20 września 201 | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20180001831](WDU20180001831/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 20 września 2018 r. w sprawie wzo | Rozporządzenie | obowiązujący |  |
-| [WDU20180001830](WDU20180001830/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 20 września 2018 r. w sprawie kry | Rozporządzenie | obowiązujący |  |
 | [WDU20180001827](WDU20180001827/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 wrześn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001825](WDU20180001825/index.md) | Rozporządzenie Ministra Finansów z dnia 17 września 2018 r. w sprawie udzie | Rozporządzenie | obowiązujący |  |
 | [WDU20180001824](WDU20180001824/index.md) | Rozporządzenie Ministra Finansów z dnia 17 września 2018 r. w sprawie udzie | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -10782,6 +11225,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001547](WDU20180001547/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 25 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001546](WDU20180001546/index.md) | Ustawa z dnia 15 czerwca 2018 r. o ustanowieniu Medalu Stulecia Odzyskanej  | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20180001545](WDU20180001545/index.md) | Rozporządzenie Ministra Środowiska z dnia 18 czerwca 2018 r. w sprawie spec | Rozporządzenie | akt posiada tekst jednolity |  |
+| [WDU20180001544](WDU20180001544/index.md) | Ustawa z dnia 5 lipca 2018 r. o zmianie ustawy o usługach zaufania oraz ide | Ustawa | obowiązujący |  |
 | [WDU20180001540](WDU20180001540/index.md) | Ustawa z dnia 20 lipca 2018 r. o pomocy państwa w ponoszeniu wydatków miesz | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20180001539](WDU20180001539/index.md) | Ustawa z dnia 15 czerwca 2018 r. o zmianie ustawy o systemie monitorowania  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20180001538](WDU20180001538/index.md) | Rozporządzenie Ministra Zdrowia z dnia 30 lipca 2018 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -10802,7 +11246,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001503](WDU20180001503/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 27 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001500](WDU20180001500/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 lipca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20180001498](WDU20180001498/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 26 lipca 2018 r. w sprawi | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20180001496](WDU20180001496/index.md) | Ustawa z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji i | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20180001495](WDU20180001495/index.md) | Ustawa z dnia 20 lipca 2018 r. o zmianie ustawy o szczególnych rozwiązaniac | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20180001494](WDU20180001494/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 26 lipca 2018 r. w sprawi | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20180001493](WDU20180001493/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 27 | Rozporządzenie | obowiązujący |  |
@@ -10869,7 +11312,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001332](WDU20180001332/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 czerwca 2018 r. z | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001331](WDU20180001331/index.md) | Rozporządzenie Ministra Finansów z dnia 27 czerwca 2018 r. w sprawie legity | Rozporządzenie | obowiązujący |  |
 | [WDU20180001328](WDU20180001328/index.md) | Poprawka do Konwencji Rady Europy o praniu, ujawnianiu, zajmowaniu i konfis | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20180001327](WDU20180001327/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 29 czerwca 2018 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001322](WDU20180001322/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 28 czerwca 2018 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001319](WDU20180001319/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 czerwca 2018 r. w sprawie szczegó | Rozporządzenie | obowiązujący |  |
 | [WDU20180001318](WDU20180001318/index.md) | Ustawa z dnia 10 maja 2018 r. o zmianie ustawy o wykonywaniu mandatu posła  | Ustawa | akt objęty tekstem jednolitym |  |
@@ -10919,7 +11361,10 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001211](WDU20180001211/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 15 czerwca 2018 r. w sprawie u | Rozporządzenie | obowiązujący |  |
 | [WDU20180001209](WDU20180001209/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 8 czerw | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20180001208](WDU20180001208/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 7 czerwca 2018 r. w sprawie w | Rozporządzenie | akt posiada tekst jednolity |  |
+| [WDU20180001204](WDU20180001204/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 czerwc | Rozporządzenie | obowiązujący |  |
+| [WDU20180001203](WDU20180001203/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 czerwc | Rozporządzenie | obowiązujący |  |
 | [WDU20180001200](WDU20180001200/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 czerwc | Rozporządzenie | obowiązujący |  |
+| [WDU20180001199](WDU20180001199/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 19 czerwc | Rozporządzenie | obowiązujący |  |
 | [WDU20180001197](WDU20180001197/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 czerwca 2018 r. w sprawie Krajowe | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20180001196](WDU20180001196/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 czerwca 2018 r. w sprawie Polskie | Rozporządzenie | obowiązujący |  |
 | [WDU20180001195](WDU20180001195/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 maja 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -10928,7 +11373,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180001187](WDU20180001187/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 7 czerwca 2018 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20180001185](WDU20180001185/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 czerwca 2018 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180001181](WDU20180001181/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 czerwca 2018 r. w sprawie Rejestr | Rozporządzenie | obowiązujący |  |
-| [WDU20180001175](WDU20180001175/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 6 czerwca 2018 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20180001174](WDU20180001174/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 29 maja 2018 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20180001173](WDU20180001173/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 29 maja 2018 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20180001172](WDU20180001172/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 29 maja 2018 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
@@ -11085,7 +11529,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180000837](WDU20180000837/index.md) | Rozporządzenie Ministra Finansów z dnia 27 kwietnia 2018 r. w sprawie wzoru | Rozporządzenie | obowiązujący |  |
 | [WDU20180000835](WDU20180000835/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 kwietn | Rozporządzenie | obowiązujący |  |
 | [WDU20180000834](WDU20180000834/index.md) | Obwieszczenie Ministra Finansów z dnia 16 kwietnia 2018 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
-| [WDU20180000833](WDU20180000833/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 kwietnia 2018 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20180000830](WDU20180000830/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 26 kwietnia 2018 r. sygn. akt K 6/15 | Orzeczenie | obowiązujący |  |
 | [WDU20180000829](WDU20180000829/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 kwietn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000825](WDU20180000825/index.md) | Rozporządzenie Rady Ministrów z dnia 11 kwietnia 2018 r. w sprawie zniesien | Rozporządzenie | obowiązujący |  |
@@ -11115,7 +11558,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180000758](WDU20180000758/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 kwietnia 2018 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20180000756](WDU20180000756/index.md) | Ustawa z dnia 22 marca 2018 r. o zmianie ustawy o finansowym wsparciu tworz | Ustawa | obowiązujący |  |
 | [WDU20180000751](WDU20180000751/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 28 marca 2018 r. w sprawie  | Rozporządzenie | obowiązujący |  |
-| [WDU20180000747](WDU20180000747/index.md) | Rozporządzenie Ministra Przedsiębiorczości i Technologii z dnia 3 kwietnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20180000744](WDU20180000744/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 5 kwietnia 2018 r. zmieni | Rozporządzenie | obowiązujący |  |
 | [WDU20180000743](WDU20180000743/index.md) | Rozporządzenie Ministra Finansów z dnia 5 kwietnia 2018 r. w sprawie zmiany | Rozporządzenie | obowiązujący |  |
 | [WDU20180000742](WDU20180000742/index.md) | Obwieszczenie Ministra Zdrowia z dnia 28 marca 2018 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
@@ -11128,7 +11570,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180000726](WDU20180000726/index.md) | Obwieszczenie Ministra Inwestycji i Rozwoju z dnia 16 marca 2018 r. w spraw | Obwieszczenie | obowiązujący |  |
 | [WDU20180000723](WDU20180000723/index.md) | Ustawa z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz fina | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20180000721](WDU20180000721/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 28 marca 2018 r. w sprawi | Rozporządzenie | obowiązujący |  |
-| [WDU20180000718](WDU20180000718/index.md) | Rozporządzenie Rady Ministrów z dnia 29 marca 2018 r. w sprawie wielokrotno | Rozporządzenie | obowiązujący |  |
 | [WDU20180000717](WDU20180000717/index.md) | Rozporządzenie Rady Ministrów z dnia 23 marca 2018 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
 | [WDU20180000713](WDU20180000713/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 5 kwietnia 2018 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000709](WDU20180000709/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 16 marca 2018 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
@@ -11326,6 +11767,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180000277](WDU20180000277/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000274](WDU20180000274/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000271](WDU20180000271/index.md) | Rozporządzenie Rady Ministrów z dnia 26 stycznia 2018 r. w sprawie połączen | Rozporządzenie | obowiązujący |  |
+| [WDU20180000268](WDU20180000268/index.md) | Rozporządzenie Ministra Finansów z dnia 19 stycznia 2018 r. w sprawie szcze | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20180000264](WDU20180000264/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 11 styczni | Obwieszczenie | obowiązujący |  |
 | [WDU20180000259](WDU20180000259/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20180000257](WDU20180000257/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 19 styc | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -11345,6 +11787,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20180000230](WDU20180000230/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 styczn | Rozporządzenie | obowiązujący |  |
 | [WDU20180000226](WDU20180000226/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 23 stycznia 2018 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000224](WDU20180000224/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20180000221](WDU20180000221/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20180000218](WDU20180000218/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000216](WDU20180000216/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20180000215](WDU20180000215/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 styczn | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -11557,7 +12000,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170002288](WDU20170002288/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 28 listopada 2017 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20170002287](WDU20170002287/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 grudnia 2017 r. zmieniające  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170002286](WDU20170002286/index.md) | Ustawa z dnia 27 października 2017 r. o zmianie ustawy o ewidencji ludności | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20170002285](WDU20170002285/index.md) | Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 14 listopada 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170002284](WDU20170002284/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 4 grudnia 2017 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20170002282](WDU20170002282/index.md) | Ustawa z dnia 24 listopada 2017 r. o zmianie ustawy o repatriacji, ustawy o | Ustawa | obowiązujący |  |
 | [WDU20170002281](WDU20170002281/index.md) | Rozporządzenie Rady Ministrów z dnia 28 listopada 2017 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -11582,7 +12024,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170002230](WDU20170002230/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 15 listop | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170002229](WDU20170002229/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 listopada 2017 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170002228](WDU20170002228/index.md) | Ustawa z dnia 12 października 2017 r. o zmianie ustawy o ustanowieniu progr | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20170002221](WDU20170002221/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2017 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20170002220](WDU20170002220/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 listopada 2017 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170002217](WDU20170002217/index.md) | Ustawa z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20170002216](WDU20170002216/index.md) | Ustawa z dnia 27 października 2017 r. o zmianie ustawy o podatku akcyzowym  | Ustawa | obowiązujący |  |
@@ -11713,7 +12154,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170001862](WDU20170001862/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 28 września 2017 | Rozporządzenie | obowiązujący |  |
 | [WDU20170001859](WDU20170001859/index.md) | Zmieniony Załącznik II do Protokołu o ochronie środowiska do Układu w spraw | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20170001854](WDU20170001854/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 wrześ | Obwieszczenie | obowiązujący |  |
-| [WDU20170001852](WDU20170001852/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 15 września 2017 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20170001850](WDU20170001850/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 12 września 2017 r. w spr | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170001842](WDU20170001842/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 27 września 2017 r. sygn. akt SK 36/ | Orzeczenie | obowiązujący |  |
 | [WDU20170001841](WDU20170001841/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 27 września 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
@@ -11880,7 +12320,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170001557](WDU20170001557/index.md) | Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o ochronie roszczeń pracown | Ustawa | obowiązujący |  |
 | [WDU20170001556](WDU20170001556/index.md) | Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o zasadach finansowania nau | Ustawa | obowiązujący |  |
 | [WDU20170001555](WDU20170001555/index.md) | Ustawa z dnia 20 lipca 2017 r. o zmianie ustawy o dozorze technicznym | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20170001552](WDU20170001552/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 9 sierpnia 2017 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001551](WDU20170001551/index.md) | Rozporządzenie Rady Ministrów z dnia 27 lipca 2017 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001549](WDU20170001549/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 sierpnia 2017 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20170001544](WDU20170001544/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 9 sierpnia 2017 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -11933,8 +12372,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170001454](WDU20170001454/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 lipc | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170001452](WDU20170001452/index.md) | Ustawa z dnia 12 lipca 2017 r. o zmianie ustawy - Prawo o ustroju sądów pow | Ustawa | obowiązujący |  |
 | [WDU20170001449](WDU20170001449/index.md) | Zmiany do załączników do Międzynarodowej konwencji o zapobieganiu zanieczys | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20170001446](WDU20170001446/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 lipca 2017 r. w sprawi | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20170001445](WDU20170001445/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 lipca 2017 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001443](WDU20170001443/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 lipca 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20170001442](WDU20170001442/index.md) | Ustawa z dnia 22 czerwca 2017 r. o zmianie ustawy o niektórych formach popi | Ustawa | obowiązujący |  |
 | [WDU20170001441](WDU20170001441/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 lipca 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
@@ -12077,7 +12514,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170001104](WDU20170001104/index.md) | Rozporządzenie Ministra Zdrowia z dnia 6 czerwca 2017 r. w sprawie niepowta | Rozporządzenie | obowiązujący |  |
 | [WDU20170001103](WDU20170001103/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 30 maja 2017 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001102](WDU20170001102/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 maja 2017 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20170001100](WDU20170001100/index.md) | Rozporządzenie Rady Ministrów z dnia 23 maja 2017 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
 | [WDU20170001099](WDU20170001099/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 30 maja 2017 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001097](WDU20170001097/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 19 maja 2017 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20170001096](WDU20170001096/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 1 czerwca 2017 r. w spraw | Rozporządzenie | obowiązujący |  |
@@ -12089,7 +12525,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170001086](WDU20170001086/index.md) | Ustawa z dnia 25 maja 2017 r. o restytucji narodowych dóbr kultury | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20170001085](WDU20170001085/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 2 czerwca 2017 r. w sprawie ok | Rozporządzenie | obowiązujący |  |
 | [WDU20170001082](WDU20170001082/index.md) | Rozporządzenie Rady Ministrów z dnia 24 maja 2017 r. zmieniające rozporządz | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20170001081](WDU20170001081/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 31 maja 2017 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170001074](WDU20170001074/index.md) | Ustawa z dnia 11 maja 2017 r. o zmianie ustawy o ochronie przyrody | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20170001072](WDU20170001072/index.md) | Rozporządzenie Ministra Środowiska z dnia 11 maja 2017 r. w sprawie specjal | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170001071](WDU20170001071/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 25 maja 2017 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -12137,6 +12572,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000975](WDU20170000975/index.md) | Rozporządzenie Ministra Środowiska z dnia 28 marca 2017 r. w sprawie specja | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170000974](WDU20170000974/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 kwietni | Obwieszczenie | obowiązujący |  |
 | [WDU20170000973](WDU20170000973/index.md) | Ustawa z dnia 7 kwietnia 2017 r. o ustanowieniu Krzyża Zachodniego | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20170000963](WDU20170000963/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 20 kwietnia 2017 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20170000962](WDU20170000962/index.md) | Ustawa z dnia 7 kwietnia 2017 r. o zmianie ustawy o zatrudnianiu pracownikó | Ustawa | obowiązujący |  |
 | [WDU20170000961](WDU20170000961/index.md) | Ustawa z dnia 21 kwietnia 2017 r. o zmianie ustawy o kinematografii oraz ni | Ustawa | obowiązujący |  |
 | [WDU20170000956](WDU20170000956/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 maja 20 | Rozporządzenie | obowiązujący |  |
@@ -12155,7 +12591,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000925](WDU20170000925/index.md) | Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 25 kwietnia 201 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000924](WDU20170000924/index.md) | Ustawa z dnia 23 marca 2017 r. o zmianie ustawy o zatrudnianiu osób pozbawi | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20170000923](WDU20170000923/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 kwietnia 2017 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20170000920](WDU20170000920/index.md) | Rozporządzenie Rady Ministrów z dnia 24 kwietnia 2017 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000919](WDU20170000919/index.md) | Ustawa z dnia 7 kwietnia 2017 r. o Narodowych Obchodach Setnej Rocznicy Odz | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20170000917](WDU20170000917/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 kwietnia 2017 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000910](WDU20170000910/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 4 maja 2017 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -12241,13 +12676,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000744](WDU20170000744/index.md) | Rozporządzenie Ministra Środowiska z dnia 16 marca 2017 r. w sprawie specja | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170000738](WDU20170000738/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 29 marca 2017 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000735](WDU20170000735/index.md) | Rozporządzenie Ministra Zdrowia z dnia 29 marca 2017 r. w sprawie rezerwy s | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20170000733](WDU20170000733/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 marca 2017 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20170000730](WDU20170000730/index.md) | Ustawa z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląs | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20170000724](WDU20170000724/index.md) | Ustawa z dnia 10 lutego 2017 r. o zmianie ustawy o obrocie instrumentami fi | Ustawa | obowiązujący |  |
 | [WDU20170000721](WDU20170000721/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 16 marca 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20170000719](WDU20170000719/index.md) | Rozporządzenie Ministra Środowiska z dnia 22 marca 2017 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000718](WDU20170000718/index.md) | Ustawa z dnia 9 marca 2017 r. o szczególnych zasadach usuwania skutków praw | Ustawa | akt posiada tekst jednolity |  |
-| [WDU20170000717](WDU20170000717/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 14 marca 2017 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20170000716](WDU20170000716/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 24 marca 2017 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20170000715](WDU20170000715/index.md) | Ustawa z dnia 10 lutego 2017 r. o zmianie ustawy o emeryturach i rentach z  | Ustawa | obowiązujący |  |
 | [WDU20170000710](WDU20170000710/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 marca 20 | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -12262,7 +12695,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000693](WDU20170000693/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 marca 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000692](WDU20170000692/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 marca 2017 r. w s | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170000689](WDU20170000689/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Białorusi  | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20170000686](WDU20170000686/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 marca 2017 r. w sprawie szczegóło | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170000685](WDU20170000685/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 marca 2017 | Obwieszczenie | obowiązujący |  |
 | [WDU20170000681](WDU20170000681/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 marca 201 | Obwieszczenie | obowiązujący |  |
 | [WDU20170000677](WDU20170000677/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 10 marca 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
@@ -12396,7 +12828,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000361](WDU20170000361/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 22 lutego 2017 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000360](WDU20170000360/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 23 lutego 2017 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000359](WDU20170000359/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 21 lutego 2017 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20170000356](WDU20170000356/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 14 lutego 2017 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20170000354](WDU20170000354/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 15 lutego 2017 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20170000351](WDU20170000351/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 21 lutego 2017 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20170000350](WDU20170000350/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 21 lutego 2017 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -12501,7 +12932,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20170000099](WDU20170000099/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 stycznia 2017 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20170000098](WDU20170000098/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 stycznia 2017 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20170000097](WDU20170000097/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 30 grud | Rozporządzenie | obowiązujący |  |
-| [WDU20170000094](WDU20170000094/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 13 stycznia 2017 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20170000093](WDU20170000093/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 11 stycznia 2017 r. w sprawi | Rozporządzenie | obowiązujący |  |
 | [WDU20170000092](WDU20170000092/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 stycznia 2017 r. w sprawi | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20170000090](WDU20170000090/index.md) | Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 20 grudnia 2016 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -12621,7 +13051,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160002182](WDU20160002182/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 9 grudnia 2016 r. w spraw | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20160002181](WDU20160002181/index.md) | Ustawa z dnia 15 grudnia 2016 r. o zmianie ustawy o ubezpieczeniach upraw r | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20160002179](WDU20160002179/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 grudnia 2016 r. w sprawie sposobu | Rozporządzenie | obowiązujący |  |
-| [WDU20160002176](WDU20160002176/index.md) | Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Słu | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20160002176](WDU20160002176/index.md) | Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu "Programu modernizacji Służ | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20160002175](WDU20160002175/index.md) | Ustawa z dnia 2 grudnia 2016 r. o zmianie ustawy o nabywaniu nieruchomości  | Ustawa | obowiązujący |  |
 | [WDU20160002174](WDU20160002174/index.md) | Ustawa z dnia 2 grudnia 2016 r. o zmianie ustawy o pomocy społecznej | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20160002173](WDU20160002173/index.md) | Ustawa z dnia 4 listopada 2016 r. o zmianie ustawy o świadczeniach opieki z | Ustawa | obowiązujący |  |
@@ -12640,7 +13070,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160002148](WDU20160002148/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 grudnia 2016 r. w | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20160002146](WDU20160002146/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 grudnia 2016 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20160002141](WDU20160002141/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 12 grudnia 2016 r. w spra | Rozporządzenie | obowiązujący |  |
-| [WDU20160002140](WDU20160002140/index.md) | Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu \"Programu modernizacji Pol | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20160002140](WDU20160002140/index.md) | Ustawa z dnia 15 grudnia 2016 r. o ustanowieniu "Programu modernizacji Poli | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20160002138](WDU20160002138/index.md) | Ustawa z dnia 16 listopada 2016 r. o zmianie ustawy o powszechnym obowiązku | Ustawa | obowiązujący |  |
 | [WDU20160002130](WDU20160002130/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 13 grudnia 2016 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20160002128](WDU20160002128/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 13 grudnia 2016 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
@@ -12755,10 +13185,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160001884](WDU20160001884/index.md) | Obwieszczenie Ministra Rozwoju i Finansów z dnia 4 listopada 2016 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20160001882](WDU20160001882/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 17 listopada 2016 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20160001875](WDU20160001875/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 9 listopada 2016 r. zmien | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20160001874](WDU20160001874/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20160001873](WDU20160001873/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 15 listopada 2016 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20160001864](WDU20160001864/index.md) | Rozporządzenie Rady Ministrów z dnia 3 października 2016 r. w sprawie Klasy | Rozporządzenie | obowiązujący |  |
-| [WDU20160001860](WDU20160001860/index.md) | Ustawa z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin \"Za ż | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20160001860](WDU20160001860/index.md) | Ustawa z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin "Za ży | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20160001856](WDU20160001856/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 listopada 2016 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001853](WDU20160001853/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 listopada 2016 r. zmieniając | Rozporządzenie | obowiązujący |  |
 | [WDU20160001850](WDU20160001850/index.md) | Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2016 r. w spr | Rozporządzenie | obowiązujący |  |
@@ -12771,7 +13200,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160001830](WDU20160001830/index.md) | Rozporządzenie Rady Ministrów z dnia 31 października 2016 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20160001825](WDU20160001825/index.md) | Rozporządzenie Ministra Zdrowia z dnia 4 listopada 2016 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001823](WDU20160001823/index.md) | Ustawa z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsum | Ustawa | obowiązujący |  |
-| [WDU20160001821](WDU20160001821/index.md) | Rozporządzenie Rady Ministrów z dnia 28 października 2016 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20160001820](WDU20160001820/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 listopada 2016 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001814](WDU20160001814/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 19 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20160001810](WDU20160001810/index.md) | Ustawa z dnia 6 października 2016 r. o zmianie ustawy o urzędach i izbach s | Ustawa | obowiązujący |  |
@@ -12881,7 +13309,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160001543](WDU20160001543/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 15 wrze | Rozporządzenie | obowiązujący |  |
 | [WDU20160001533](WDU20160001533/index.md) | Rozporządzenie Ministra Rozwoju z dnia 8 września 2016 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001531](WDU20160001531/index.md) | Układ o stowarzyszeniu między Unią Europejską i Europejską Wspólnotą Energi | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20160001530](WDU20160001530/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 21 września 2016 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20160001527](WDU20160001527/index.md) | Rozporządzenie Ministra Rozwoju z dnia 16 września 2016 r. w sprawie nadani | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20160001525](WDU20160001525/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 9 września 2016 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001524](WDU20160001524/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 9 września 2016 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -12927,7 +13354,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160001437](WDU20160001437/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 6  | Rozporządzenie | obowiązujący |  |
 | [WDU20160001435](WDU20160001435/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 6  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20160001431](WDU20160001431/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 7 września 2016 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20160001430](WDU20160001430/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 8 września 2016 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20160001429](WDU20160001429/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 8 września 2016 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20160001428](WDU20160001428/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 2 września 2016  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160001425](WDU20160001425/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 5 września 2016 r. w sprawie p | Rozporządzenie | obowiązujący |  |
@@ -13066,7 +13492,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160001158](WDU20160001158/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 sierpnia  | Rozporządzenie | obowiązujący |  |
 | [WDU20160001156](WDU20160001156/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 18 lipca 2016 r | Rozporządzenie | obowiązujący |  |
 | [WDU20160001155](WDU20160001155/index.md) | Ustawa z dnia 6 lipca 2016 r. o podatku od sprzedaży detalicznej | Ustawa | akt posiada tekst jednolity |  |
-| [WDU20160001154](WDU20160001154/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 lipca 2016 r. w sprawie grup środ | Rozporządzenie | obowiązujący |  |
 | [WDU20160001153](WDU20160001153/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 lipca 2016 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20160001150](WDU20160001150/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 20 lipca 2016 r. w sprawie wyjaśn | Rozporządzenie | obowiązujący |  |
 | [WDU20160001149](WDU20160001149/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 29 lipca 2016 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -13173,7 +13598,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160000888](WDU20160000888/index.md) | Ustawa z dnia 10 czerwca 2016 r. o zmianie ustawy o gwarantowanych przez Sk | Ustawa | obowiązujący |  |
 | [WDU20160000878](WDU20160000878/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 17 czerwca 2016 r. w sprawie doko | Rozporządzenie | obowiązujący |  |
 | [WDU20160000877](WDU20160000877/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 czerwca 2016 r. zm | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20160000873](WDU20160000873/index.md) | Rozporządzenie Ministra Finansów z dnia 15 czerwca 2016 r. w sprawie określ | Rozporządzenie | obowiązujący |  |
 | [WDU20160000872](WDU20160000872/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 czerwca 2016 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000869](WDU20160000869/index.md) | Zmiany do załącznika do Międzynarodowej konwencji o bezpieczeństwie życia n | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20160000868](WDU20160000868/index.md) | Ustawa z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadcz | Ustawa | akt posiada tekst jednolity |  |
@@ -13259,7 +13683,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160000668](WDU20160000668/index.md) | Ustawa z dnia 18 marca 2016 r. o zmianie ustawy - Karta Nauczyciela oraz ni | Ustawa | obowiązujący |  |
 | [WDU20160000667](WDU20160000667/index.md) | Rozporządzenie Ministra Gospodarki Morskiej i Żeglugi Śródlądowej z dnia 6  | Rozporządzenie | obowiązujący |  |
 | [WDU20160000664](WDU20160000664/index.md) | Drugi protokół między Rządem Rzeczypospolitej Polskiej a Gabinetem Ministró | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20160000660](WDU20160000660/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 12 maja 2016 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000659](WDU20160000659/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 26 kwietn | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000658](WDU20160000658/index.md) | Rozporządzenie Ministra Finansów z dnia 4 maja 2016 r. w sprawie wykazu tyt | Rozporządzenie | obowiązujący |  |
 | [WDU20160000653](WDU20160000653/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 kwietnia 2016 r.  | Rozporządzenie | obowiązujący |  |
@@ -13357,7 +13780,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160000412](WDU20160000412/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 23 marca 2016 r. w sprawie zakres | Rozporządzenie | obowiązujący |  |
 | [WDU20160000411](WDU20160000411/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 marca 2016 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000410](WDU20160000410/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 marca 2016 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20160000409](WDU20160000409/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 25 marca 2016 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000408](WDU20160000408/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 21 marca 2016 r. w sprawie s | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20160000403](WDU20160000403/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 marca  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20160000402](WDU20160000402/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 22 marca 2016 r. w sprawie u | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -13495,7 +13917,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20160000002](WDU20160000002/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 grudnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20150002364](WDU20150002364/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 grudni | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002358](WDU20150002358/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 30 grudnia 2015 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20150002356](WDU20150002356/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20150002355](WDU20150002355/index.md) | Rozporządzenie Ministra Finansów z dnia 29 grudnia 2015 r. w sprawie zaświa | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002354](WDU20150002354/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 22 grud | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002352](WDU20150002352/index.md) | Rozporządzenie Rady Ministrów z dnia 28 grudnia 2015 r. w sprawie zniesieni | Rozporządzenie | obowiązujący |  |
@@ -13507,7 +13928,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150002338](WDU20150002338/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2015 r. w sprawie szczeg | Rozporządzenie | obowiązujący |  |
 | [WDU20150002337](WDU20150002337/index.md) | Rozporządzenie Ministra Finansów z dnia 29 grudnia 2015 r. w sprawie wzorów | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002334](WDU20150002334/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 grudni | Rozporządzenie | obowiązujący |  |
-| [WDU20150002333](WDU20150002333/index.md) | Rozporządzenie Rady Ministrów z dnia 28 grudnia 2015 r. w sprawie organizac | Rozporządzenie | obowiązujący |  |
 | [WDU20150002332](WDU20150002332/index.md) | Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 23 grudnia 2015 | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002328](WDU20150002328/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 16 grudnia 2015 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20150002327](WDU20150002327/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 grudni | Rozporządzenie | obowiązujący |  |
@@ -13538,7 +13958,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150002259](WDU20150002259/index.md) | Rozporządzenie Ministra Finansów z dnia 22 grudnia 2015 r. w sprawie wykazu | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002257](WDU20150002257/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 grudni | Rozporządzenie | obowiązujący |  |
 | [WDU20150002256](WDU20150002256/index.md) | Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 23 grudnia 2015 | Rozporządzenie | obowiązujący |  |
-| [WDU20150002253](WDU20150002253/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 22 grud | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002248](WDU20150002248/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 grudnia 2015 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002245](WDU20150002245/index.md) | Rozporządzenie Ministra Finansów z dnia 14 grudnia 2015 r. w sprawie deklar | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002237](WDU20150002237/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 18 grudnia 2015 r. w spr | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -13552,7 +13971,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150002215](WDU20150002215/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 grudnia 2015 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20150002212](WDU20150002212/index.md) | Rozporządzenie Ministra Finansów z dnia 16 grudnia 2015 r. w sprawie przypa | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002209](WDU20150002209/index.md) | Rozporządzenie Ministra Finansów z dnia 18 grudnia 2015 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20150002205](WDU20150002205/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 8 grudn | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002204](WDU20150002204/index.md) | Rozporządzenie Ministra Środowiska z dnia 21 grudnia 2015 r. zmieniające ro | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002200](WDU20150002200/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 17 grudni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002198](WDU20150002198/index.md) | Ustawa z dnia 16 grudnia 2015 r. zmieniająca ustawę o zmianie ustawy o świa | Ustawa | obowiązujący |  |
@@ -13578,7 +13996,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150002145](WDU20150002145/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 grudnia | Rozporządzenie | obowiązujący |  |
 | [WDU20150002144](WDU20150002144/index.md) | Rozporządzenie Ministra Środowiska z dnia 30 października 2015 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20150002137](WDU20150002137/index.md) | Rozporządzenie Ministra Rozwoju z dnia 11 grudnia 2015 r. w sprawie wymagań | Rozporządzenie | obowiązujący |  |
-| [WDU20150002132](WDU20150002132/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2015 r. w sprawie  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002129](WDU20150002129/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 3 grudnia 2015 r. sygn. akt K 34/15 | Orzeczenie | obowiązujący |  |
 | [WDU20150002127](WDU20150002127/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2015 r. zmieniając | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002123](WDU20150002123/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 11 grudnia 2015 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -13618,7 +14035,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150002013](WDU20150002013/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 10 listopada 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20150002011](WDU20150002011/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 5 listopada 2015 r. | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150002010](WDU20150002010/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 5 listopada 2015 r. | Rozporządzenie | obowiązujący |  |
-| [WDU20150002009](WDU20150002009/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2015 r. w sprawie sposobu | Rozporządzenie | obowiązujący |  |
 | [WDU20150002006](WDU20150002006/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 listopada | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150002000](WDU20150002000/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 10 listopada 201 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001994](WDU20150001994/index.md) | Ustawa z dnia 25 września 2015 r. o zawodzie fizjoterapeuty | Ustawa | akt posiada tekst jednolity |  |
@@ -13770,7 +14186,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150001709](WDU20150001709/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 października 2015  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001708](WDU20150001708/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 października 2015 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001707](WDU20150001707/index.md) | Ustawa z dnia 11 września 2015 r. o zmianie ustawy o bezpieczeństwie imprez | Ustawa | obowiązujący |  |
-| [WDU20150001705](WDU20150001705/index.md) | Ustawa z dnia 11 września 2015 r. o osobach starszych | Ustawa | obowiązujący |  |
 | [WDU20150001703](WDU20150001703/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 30 września 2015 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20150001701](WDU20150001701/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 8 października 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20150001700](WDU20150001700/index.md) | Ustawa z dnia 25 września 2015 r. o zmianie ustawy o ustanowieniu programu  | Ustawa | akt objęty tekstem jednolitym |  |
@@ -13864,6 +14279,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150001509](WDU20150001509/index.md) | Rozporządzenie Rady Ministrów z dnia 23 września 2015 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001508](WDU20150001508/index.md) | Rozporządzenie Rady Ministrów z dnia 23 września 2015 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001506](WDU20150001506/index.md) | Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o ubezpieczeniu społeczny | Ustawa | obowiązujący |  |
+| [WDU20150001505](WDU20150001505/index.md) | Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustaw regulujących warunki dostę | Ustawa | obowiązujący |  |
 | [WDU20150001504](WDU20150001504/index.md) | Rozporządzenie Ministra Finansów z dnia 18 września 2015 r. w sprawie późni | Rozporządzenie | obowiązujący |  |
 | [WDU20150001501](WDU20150001501/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 września 2015 r. w sprawie chorób | Rozporządzenie | obowiązujący |  |
 | [WDU20150001497](WDU20150001497/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 11 września 2015 | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -13944,7 +14360,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150001320](WDU20150001320/index.md) | Ustawa z dnia 24 lipca 2015 r. o zmianie ustawy o bezpieczeństwie morskim o | Ustawa | obowiązujący |  |
 | [WDU20150001319](WDU20150001319/index.md) | Rozporządzenie Rady Ministrów z dnia 4 sierpnia 2015 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001316](WDU20150001316/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sierpnia 2015 r. z | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20150001315](WDU20150001315/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sierpnia 2015 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20150001314](WDU20150001314/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 3 lipca 2015 r. zmi | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001313](WDU20150001313/index.md) | Rozporządzenie Ministrów Infrastruktury i Rozwoju oraz Spraw Wewnętrznych z | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150001310](WDU20150001310/index.md) | Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o pomocy społecznej | Ustawa | obowiązujący |  |
@@ -14091,7 +14506,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000979](WDU20150000979/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 2 lipca 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20150000973](WDU20150000973/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 czerwca 2015 r. z | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150000969](WDU20150000969/index.md) | Rozporządzenie Rady Ministrów z dnia 12 czerwca 2015 r. w sprawie ustanowie | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20150000968](WDU20150000968/index.md) | Rozporządzenie Ministra Środowiska z dnia 1 lipca 2015 r. w sprawie dokumen | Rozporządzenie | obowiązujący |  |
 | [WDU20150000964](WDU20150000964/index.md) | Rozporządzenie Ministra Środowiska z dnia 1 lipca 2015 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150000961](WDU20150000961/index.md) | Konwencja Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i p | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20150000960](WDU20150000960/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 24 czerwca 2015 r. w sprawie s | Rozporządzenie | obowiązujący |  |
@@ -14113,7 +14527,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000913](WDU20150000913/index.md) | Rozporządzenie Ministra Finansów z dnia 22 czerwca 2015 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150000908](WDU20150000908/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 czerwca 2015 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20150000905](WDU20150000905/index.md) | Ustawa z dnia 24 kwietnia 2015 r. o zmianie ustawy o działalności lecznicze | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20150000903](WDU20150000903/index.md) | Rozporządzenie Ministra Środowiska z dnia 9 czerwca 2015 r. w sprawie przek | Rozporządzenie | obowiązujący |  |
 | [WDU20150000902](WDU20150000902/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 czerwca 2015 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20150000901](WDU20150000901/index.md) | Ustawa z dnia 25 czerwca 2015 r. o zmianie ustawy o autostradach płatnych o | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20150000899](WDU20150000899/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 11 czerwca 2015 r. w sprawie | Rozporządzenie | obowiązujący |  |
@@ -14135,6 +14548,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000867](WDU20150000867/index.md) | Ustawa z dnia 15 maja 2015 r. o zmianie ustawy o ochronie przeciwpożarowej | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20150000864](WDU20150000864/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 czerwca 2015 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20150000863](WDU20150000863/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 czerwca 2015 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20150000857](WDU20150000857/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 12 czerwca 2015 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150000855](WDU20150000855/index.md) | Ustawa z dnia 9 kwietnia 2015 r. o zmianie ustawy o statystyce publicznej o | Ustawa | obowiązujący |  |
 | [WDU20150000852](WDU20150000852/index.md) | Postanowienie Prezydenta Rzeczypospolitej Polskiej z dnia 17 czerwca 2015 r | Postanowienie | obowiązujący |  |
 | [WDU20150000851](WDU20150000851/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 czerwca 2015 r. w  | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -14217,7 +14631,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000596](WDU20150000596/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 24 kwietnia 2015 r. w spr | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150000592](WDU20150000592/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 kwietnia 2015 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20150000591](WDU20150000591/index.md) | Ustawa z dnia 9 kwietnia 2015 r. o zmianie ustawy - Prawo o ruchu drogowym | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20150000587](WDU20150000587/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 28 kwietnia 2015 r. w sprawie  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150000585](WDU20150000585/index.md) | Rozporządzenie Rady Ministrów z dnia 17 kwietnia 2015 r. w sprawie wyłączen | Rozporządzenie | obowiązujący |  |
 | [WDU20150000579](WDU20150000579/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 23 kwietnia 2015 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20150000576](WDU20150000576/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 21 kwietnia 2015 r. | Rozporządzenie | obowiązujący |  |
@@ -14296,6 +14709,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000366](WDU20150000366/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 2 marca 2015 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20150000364](WDU20150000364/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 marca 2015 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20150000359](WDU20150000359/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 2 marca 2015 r. w sprawie za | Rozporządzenie | akt posiada tekst jednolity |  |
+| [WDU20150000357](WDU20150000357/index.md) | Ustawa z dnia 20 lutego 2015 r. o zmianie ustawy o systemie oświaty oraz ni | Ustawa | obowiązujący |  |
 | [WDU20150000350](WDU20150000350/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 11 marca 2015 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20150000349](WDU20150000349/index.md) | Ustawa z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z u | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20150000347](WDU20150000347/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 marca 2015 r. zmie | Rozporządzenie | obowiązujący |  |
@@ -14368,6 +14782,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000180](WDU20150000180/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 22 stycznia 2015 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20150000179](WDU20150000179/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 22 stycznia 2015 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20150000176](WDU20150000176/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 23 stycznia 2015 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20150000175](WDU20150000175/index.md) | Rozporządzenie Ministra Finansów z dnia 27 stycznia 2015 r. zmieniające roz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150000174](WDU20150000174/index.md) | Rozporządzenie Rady Ministrów z dnia 9 stycznia 2015 r. w sprawie warunków  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20150000170](WDU20150000170/index.md) | Rozporządzenie Ministra Środowiska z dnia 21 stycznia 2015 r. w sprawie spo | Rozporządzenie | obowiązujący |  |
 | [WDU20150000169](WDU20150000169/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 stycznia  | Obwieszczenie | obowiązujący |  |
@@ -14393,7 +14808,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000110](WDU20150000110/index.md) | Rozporządzenie Ministra Gospodarki z dnia 16 stycznia 2015 r. w sprawie rod | Rozporządzenie | obowiązujący |  |
 | [WDU20150000107](WDU20150000107/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 16 stycznia 2015  | Rozporządzenie | obowiązujący |  |
 | [WDU20150000100](WDU20150000100/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 16 grudnia 2014 r. w sprawie og | Obwieszczenie | obowiązujący |  |
-| [WDU20150000099](WDU20150000099/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 16 stycznia 2015  | Rozporządzenie | obowiązujący |  |
 | [WDU20150000091](WDU20150000091/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 22 grudnia 2014 r. zmieniaj | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20150000087](WDU20150000087/index.md) | Ustawa z dnia 28 listopada 2014 r. o zmianie ustawy o utrzymaniu czystości  | Ustawa | obowiązujący | [tak](WDU20150000087/orzecznictwo.md) |
 | [WDU20150000085](WDU20150000085/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 13 stycznia 2015 r. sygn. akt SK 34/ | Orzeczenie | obowiązujący |  |
@@ -14424,7 +14838,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20150000018](WDU20150000018/index.md) | Ustawa z dnia 28 listopada 2014 r. o zmianie ustawy o podatku akcyzowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20150000016](WDU20150000016/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 18 grudnia 2014 r. sygn. akt K 33/13 | Orzeczenie | obowiązujący |  |
 | [WDU20150000013](WDU20150000013/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 grudnia 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20150000012](WDU20150000012/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 12 grudnia 2014 r | Rozporządzenie | obowiązujący |  |
 | [WDU20150000008](WDU20150000008/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 31 grudnia 2014 r. w sprawie w | Rozporządzenie | obowiązujący |  |
 | [WDU20150000001](WDU20150000001/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 grudnia 2014 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20140001993](WDU20140001993/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 29 grudnia 2014 r. zmieni | Rozporządzenie | obowiązujący |  |
@@ -14437,6 +14850,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140001970](WDU20140001970/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 23 grudnia 2014  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140001967](WDU20140001967/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 22 grudnia 2014  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20140001963](WDU20140001963/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 grudnia 2014 r. zmieniające rozpo | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20140001961](WDU20140001961/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 24 grudnia 2014 r. zmieni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20140001959](WDU20140001959/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 24 grudnia 2014 r. w sprawie w | Rozporządzenie | obowiązujący |  |
 | [WDU20140001953](WDU20140001953/index.md) | Rozporządzenie Ministra Finansów z dnia 23 grudnia 2014 r. zmieniające rozp | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20140001951](WDU20140001951/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 24 grudnia 2014 r. w spra | Rozporządzenie | obowiązujący |  |
@@ -14501,7 +14915,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140001827](WDU20140001827/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2014 r. w sprawie ok | Rozporządzenie | obowiązujący |  |
 | [WDU20140001826](WDU20140001826/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 grudnia 2014 r. sygn. akt K 46/13 | Orzeczenie | obowiązujący |  |
 | [WDU20140001822](WDU20140001822/index.md) | Ustawa z dnia 28 listopada 2014 r. o komisjach lekarskich podległych minist | Ustawa | akt posiada tekst jednolity |  |
-| [WDU20140001821](WDU20140001821/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia 2014 r. w sprawie sp | Rozporządzenie | obowiązujący |  |
 | [WDU20140001819](WDU20140001819/index.md) | Rozporządzenie Rady Ministrów z dnia 1 grudnia 2014 r. w sprawie trybu i za | Rozporządzenie | obowiązujący |  |
 | [WDU20140001818](WDU20140001818/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2014 r. w sprawie regulam | Rozporządzenie | obowiązujący |  |
 | [WDU20140001816](WDU20140001816/index.md) | Rozporządzenie Ministra Zdrowia z dnia 8 grudnia 2014 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -14558,7 +14971,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140001662](WDU20140001662/index.md) | Ustawa z dnia 7 listopada 2014 r. o ułatwieniu wykonywania działalności gos | Ustawa | obowiązujący |  |
 | [WDU20140001658](WDU20140001658/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 14 listopada 2014 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20140001654](WDU20140001654/index.md) | Rozporządzenie Ministra Środowiska z dnia 7 listopada 2014 r. zmieniające r | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20140001653](WDU20140001653/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 listopada 2014 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20140001652](WDU20140001652/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 18 listopada 2014 r. sygn. akt SK 7/ | Orzeczenie | obowiązujący |  |
 | [WDU20140001651](WDU20140001651/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 listopada 2014 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20140001646](WDU20140001646/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 5 listopada | Rozporządzenie | obowiązujący |  |
@@ -14598,7 +15010,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140001507](WDU20140001507/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 24 września 2014 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20140001505](WDU20140001505/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 sierpnia 2014 r. w | Obwieszczenie | obowiązujący |  |
 | [WDU20140001498](WDU20140001498/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 14 października 2 | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20140001496](WDU20140001496/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 14 października 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20140001494](WDU20140001494/index.md) | Rozporządzenie Ministra Finansów z dnia 30 października 2014 r. w sprawie o | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140001493](WDU20140001493/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 lipca 2014 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20140001492](WDU20140001492/index.md) | Rozporządzenie Ministra Środowiska z dnia 21 października 2014 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -14858,7 +15269,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140000870](WDU20140000870/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 25 czerwca 2014  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000869](WDU20140000869/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 25 czerwca 2014 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20140000868](WDU20140000868/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 26 czerwca 2014 r. w spra | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20140000867](WDU20140000867/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 5 czerwca 2014 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20140000862](WDU20140000862/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 26 czerwca 2014 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20140000861](WDU20140000861/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 18 czerwca 2014 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000854](WDU20140000854/index.md) | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia 18 czerwca 2014 r.  | Rozporządzenie | akt posiada tekst jednolity |  |
@@ -15020,9 +15430,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140000477](WDU20140000477/index.md) | Ustawa z dnia 14 marca 2014 r. o zmianie ustawy o Chrześcijańskiej Akademii | Ustawa | obowiązujący |  |
 | [WDU20140000476](WDU20140000476/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 1 kwietnia 2014  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20140000475](WDU20140000475/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 grudnia 2013 r. w  | Obwieszczenie | obowiązujący |  |
-| [WDU20140000471](WDU20140000471/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 19 marca 2014 r.  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000465](WDU20140000465/index.md) | Obwieszczenie Ministra Zdrowia z dnia 27 lutego 2014 r. w sprawie ogłoszeni | Obwieszczenie | obowiązujący |  |
-| [WDU20140000464](WDU20140000464/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 26 marca 2014 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20140000461](WDU20140000461/index.md) | Porozumienie z Locarno ustanawiające międzynarodową klasyfikację wzorów prz | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20140000460](WDU20140000460/index.md) | Rozporządzenie Rady Ministrów z dnia 4 kwietnia 2014 r. w sprawie realizacj | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000458](WDU20140000458/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 marca 2014 r. w s | Rozporządzenie | obowiązujący |  |
@@ -15090,7 +15498,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140000288](WDU20140000288/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 27 lutego 2014 r. sygn. akt P 31/13 | Orzeczenie | obowiązujący |  |
 | [WDU20140000287](WDU20140000287/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 26 lutego 2014 r. sygn. akt K 22/10 | Orzeczenie | obowiązujący |  |
 | [WDU20140000285](WDU20140000285/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 24 lutego 2014 r. zmienia | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20140000283](WDU20140000283/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20140000281](WDU20140000281/index.md) | Rozporządzenie Ministra Gospodarki z dnia 17 lutego 2014 r. w sprawie wymag | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000268](WDU20140000268/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 25 lutego 2014 r. sygn. akt SK 65/12 | Orzeczenie | obowiązujący |  |
 | [WDU20140000267](WDU20140000267/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 25 lutego 2014 r. sygn. akt SK 18/13 | Orzeczenie | obowiązujący |  |
@@ -15122,7 +15529,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20140000171](WDU20140000171/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 stycznia 2014 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20140000169](WDU20140000169/index.md) | Ustawa z dnia 13 grudnia 2013 r. o ustaleniu i wypłacie emerytur, do któryc | Ustawa | obowiązujący |  |
 | [WDU20140000165](WDU20140000165/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Królestwa Marokański | Umowa międzynarodowa | obowiązujący |  |
-| [WDU20140000161](WDU20140000161/index.md) | Rozporządzenie Rady Ministrów z dnia 27 grudnia 2013 r. w sprawie Krajowej  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20140000156](WDU20140000156/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 29 stycznia 2014 | Rozporządzenie | obowiązujący |  |
 | [WDU20140000146](WDU20140000146/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 28 stycznia 2014 | Rozporządzenie | obowiązujący |  |
 | [WDU20140000143](WDU20140000143/index.md) | Rozporządzenie Rady Ministrów z dnia 23 stycznia 2014 r. w sprawie trybu i  | Rozporządzenie | obowiązujący |  |
@@ -15270,7 +15676,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130001583](WDU20130001583/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2013 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130001579](WDU20130001579/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2013 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130001578](WDU20130001578/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2013 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
-| [WDU20130001576](WDU20130001576/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 2 grudnia 2013 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20130001574](WDU20130001574/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 listopada 2013 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20130001573](WDU20130001573/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2013 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130001572](WDU20130001572/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2013 r. zmieniają | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -15306,6 +15711,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130001474](WDU20130001474/index.md) | Ustawa z dnia 8 listopada 2013 r. o zmianie ustawy o dostępie do informacji | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20130001471](WDU20130001471/index.md) | Rozporządzenie Ministra Rozwoju Regionalnego z dnia 26 listopada 2013 r. w  | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130001468](WDU20130001468/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 26 listopada 2013 | Rozporządzenie | akt posiada tekst jednolity |  |
+| [WDU20130001466](WDU20130001466/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 25 listopada 2013 | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130001462](WDU20130001462/index.md) | Rozporządzenie Ministra Zdrowia z dnia 6 listopada 2013 r. w sprawie świadc | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130001453](WDU20130001453/index.md) | Rozporządzenie Ministra Gospodarki z dnia 21 listopada 2013 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20130001448](WDU20130001448/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Mongolii o współprac | Umowa międzynarodowa | obowiązujący |  |
@@ -15495,7 +15901,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000931](WDU20130000931/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 lipca 2013 r. w sprawie świadczeń | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000929](WDU20130000929/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 9 maja 2013 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
 | [WDU20130000928](WDU20130000928/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 23 lipca 2013 r. sygn. akt P 36/12 | Orzeczenie | obowiązujący |  |
-| [WDU20130000926](WDU20130000926/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130000924](WDU20130000924/index.md) | Obwieszczenie Ministra Pracy i Polityki Społecznej z dnia 30 kwietnia 2013  | Obwieszczenie | obowiązujący |  |
 | [WDU20130000923](WDU20130000923/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 18 kwietnia 2013 r. w | Obwieszczenie | obowiązujący | [tak](WDU20130000923/orzecznictwo.md) |
 | [WDU20130000920](WDU20130000920/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 5 sierpnia 2013 r. zmieniające | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -15609,7 +16014,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000645](WDU20130000645/index.md) | Ustawa z dnia 10 maja 2013 r. o zmianie ustawy o pracownikach samorządowych | Ustawa | obowiązujący |  |
 | [WDU20130000644](WDU20130000644/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 14 maja 2013 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000641](WDU20130000641/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 3 czerwca 2013 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20130000640](WDU20130000640/index.md) | Rozporządzenie Ministra Gospodarki z dnia 26 kwietnia 2013 r. w sprawie war | Rozporządzenie | obowiązujący | [tak](WDU20130000640/orzecznictwo.md) |
 | [WDU20130000638](WDU20130000638/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 czerwca 2013 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20130000635](WDU20130000635/index.md) | Rozporządzenie Ministra Finansów z dnia 24 maja 2013 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130000634](WDU20130000634/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 21 maja 2013 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -15646,8 +16050,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000545](WDU20130000545/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 29 kwietnia 2013  | Rozporządzenie | akt posiada tekst jednolity | [tak](WDU20130000545/orzecznictwo.md) |
 | [WDU20130000542](WDU20130000542/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 6 maja 2013 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20130000539](WDU20130000539/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 30 kwietnia 2013 r.  | Rozporządzenie | obowiązujący |  |
-| [WDU20130000537](WDU20130000537/index.md) | Rozporządzenie Ministra Finansów z dnia 30 kwietnia 2013 r. w sprawie zawie | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20130000536](WDU20130000536/index.md) | Rozporządzenie Ministra Finansów z dnia 30 kwietnia 2013 r. w sprawie dokon | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000535](WDU20130000535/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 17 kwietnia 2013 r. w spraw | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000533](WDU20130000533/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 18 kwietnia 2013 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130000532](WDU20130000532/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 30 kwietnia 2013 r. w spr | Rozporządzenie | obowiązujący |  |
@@ -15712,7 +16114,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000372](WDU20130000372/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000370](WDU20130000370/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20130000369](WDU20130000369/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 28 lutego 2013 r. w spraw | Rozporządzenie | obowiązujący |  |
-| [WDU20130000368](WDU20130000368/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 marca 2013 r. w sprawie leczenia s | Rozporządzenie | obowiązujący |  |
 | [WDU20130000365](WDU20130000365/index.md) | Rozporządzenie Ministra Rozwoju Regionalnego z dnia 8 marca 2013 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20130000354](WDU20130000354/index.md) | Rozporządzenie Ministra Edukacji Narodowej z dnia 1 marca 2013 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20130000351](WDU20130000351/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 26 lutego 2013 r. sygn. akt K 15/10 | Orzeczenie | obowiązujący |  |
@@ -15790,7 +16191,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000158](WDU20130000158/index.md) | Program Wykonawczy do Umowy między Rządem Rzeczypospolitej Polskiej a Rząde | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20130000155](WDU20130000155/index.md) | Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o gospodarowaniu nierucho | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20130000154](WDU20130000154/index.md) | Ustawa z dnia 14 grudnia 2012 r. o zmianie ustawy o świadczeniach opieki zd | Ustawa | obowiązujący |  |
-| [WDU20130000149](WDU20130000149/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 stycznia 2013 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20130000147](WDU20130000147/index.md) | Rozporządzenie Rady Ministrów z dnia 22 stycznia 2013 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20130000142](WDU20130000142/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 22 stycznia 2013 r. sygn. akt SK 18/ | Orzeczenie | obowiązujący |  |
 | [WDU20130000141](WDU20130000141/index.md) | Rozporządzenie Ministra Zdrowia z dnia 18 stycznia 2013 r. w sprawie wykazu | Rozporządzenie | obowiązujący |  |
@@ -15824,7 +16224,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20130000082](WDU20130000082/index.md) | Ustawa z dnia 4 stycznia 2013 r. o zmianie ustawy o kierujących pojazdami | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20130000080](WDU20130000080/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20130000079](WDU20130000079/index.md) | Rozporządzenie Rady Ministrów z dnia 2 stycznia 2013 r. w sprawie reorganiz | Rozporządzenie | obowiązujący |  |
-| [WDU20130000074](WDU20130000074/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 grudnia 2012 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20130000073](WDU20130000073/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o ochronie przyrody oraz u | Ustawa | obowiązujący |  |
 | [WDU20130000070](WDU20130000070/index.md) | Ustawa z dnia 23 listopada 2012 r. o zmianie ustawy o funduszach inwestycyj | Ustawa | obowiązujący |  |
 | [WDU20130000069](WDU20130000069/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 20 grudnia 2012 r. w sprawie | Rozporządzenie | akt posiada tekst jednolity | [tak](WDU20130000069/orzecznictwo.md) |
@@ -15857,7 +16256,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20120001540](WDU20120001540/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o podatku tonażowym oraz n | Ustawa | obowiązujący |  |
 | [WDU20120001539](WDU20120001539/index.md) | Rozporządzenie Ministra Finansów z dnia 21 grudnia 2012 r. w sprawie płatno | Rozporządzenie | akt posiada tekst jednolity |  |
 | [WDU20120001529](WDU20120001529/index.md) | Ustawa z dnia 23 listopada 2012 r. Prawo pocztowe | Ustawa | akt posiada tekst jednolity | [tak](WDU20120001529/orzecznictwo.md) |
-| [WDU20120001527](WDU20120001527/index.md) | Rozporządzenie Ministra Administracji i Cyfryzacji z dnia 13 grudnia 2012 r | Rozporządzenie | obowiązujący |  |
 | [WDU20120001523](WDU20120001523/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o składkach na ubezpieczen | Ustawa | obowiązujący |  |
 | [WDU20120001521](WDU20120001521/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 20 grudnia 2012 r. z | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120001519](WDU20120001519/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o wspieraniu rodziny i sys | Ustawa | akt objęty tekstem jednolitym |  |
@@ -15950,7 +16348,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20120001298](WDU20120001298/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 12 listopada 2012 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120001293](WDU20120001293/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 13 listopada 2012 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20120001291](WDU20120001291/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 13 listopada 201 | Rozporządzenie | obowiązujący |  |
-| [WDU20120001289](WDU20120001289/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120001288](WDU20120001288/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 7 listopada 201 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120001285](WDU20120001285/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 13 listopada 2012 r. sygn. akt K 2/1 | Orzeczenie | obowiązujący | [tak](WDU20120001285/orzecznictwo.md) |
 | [WDU20120001284](WDU20120001284/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 15 listopada 201 | Rozporządzenie | obowiązujący |  |
@@ -16101,8 +16498,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20120000928](WDU20120000928/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 7 sierpnia 2012  | Rozporządzenie | obowiązujący |  |
 | [WDU20120000927](WDU20120000927/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 7 sierpnia 2012  | Rozporządzenie | obowiązujący |  |
 | [WDU20120000925](WDU20120000925/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych z dnia 7 sierpnia 2012 r. w spra | Rozporządzenie | obowiązujący |  |
-| [WDU20120000924](WDU20120000924/index.md) | Rozporządzenie Ministra Gospodarki z dnia 30 lipca 2012 r. w sprawie wzorów | Rozporządzenie | akt posiada tekst jednolity |  |
-| [WDU20120000923](WDU20120000923/index.md) | Rozporządzenie Ministra Gospodarki z dnia 30 lipca 2012 r. w sprawie wzoru  | Rozporządzenie | obowiązujący |  |
 | [WDU20120000921](WDU20120000921/index.md) | Ustawa z dnia 13 lipca 2012 r. o zmianie ustawy o ewidencji ludności i dowo | Ustawa | obowiązujący |  |
 | [WDU20120000920](WDU20120000920/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20120000917](WDU20120000917/index.md) | Rozporządzenie Rady Ministrów z dnia 24 lipca 2012 r. zmieniające rozporząd | Rozporządzenie | akt objęty tekstem jednolitym |  |
@@ -16242,7 +16637,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20120000612](WDU20120000612/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 24 maja 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20120000610](WDU20120000610/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 24 maja 201 | Rozporządzenie | obowiązujący |  |
 | [WDU20120000609](WDU20120000609/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 9 maja 2012 r. w sprawie re | Rozporządzenie | obowiązujący |  |
-| [WDU20120000604](WDU20120000604/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 15 maja 2012 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000600](WDU20120000600/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 23 maja 2012 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000599](WDU20120000599/index.md) | Rozporządzenie Ministra Rolnictwa I Rozwoju Wsi z dnia 24 maja 2012 r. zmie | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000596](WDU20120000596/index.md) | Ustawa z dnia 30 marca 2012 r. o uchyleniu ustawy o narodowych funduszach i | Ustawa | obowiązujący |  |
@@ -16432,7 +16826,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20120000132](WDU20120000132/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 2 lutego 2012 r. | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000129](WDU20120000129/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 stycznia 2012 r.  | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000127](WDU20120000127/index.md) | Rozporządzenie Ministra Gospodarki z dnia 28 grudnia 2011 r. w sprawie utwo | Rozporządzenie | obowiązujący |  |
-| [WDU20120000123](WDU20120000123/index.md) | Ustawa z dnia 13 stycznia 2012 r. o składkach na ubezpieczenie zdrowotne ro | Ustawa | obowiązujący |  |
 | [WDU20120000122](WDU20120000122/index.md) | Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 23 stycznia 2012 | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20120000120](WDU20120000120/index.md) | Rozporządzenie Ministra Transportu, Budownictwa i Gospodarki Morskiej z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20120000118](WDU20120000118/index.md) | Ustawa z dnia 13 stycznia 2012 r. o zmianie ustawy o emeryturach i rentach  | Ustawa | obowiązujący |  |
@@ -16563,6 +16956,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20111681005](WDU20111681005/index.md) | Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy o czasie pracy kierowców or | Ustawa | obowiązujący |  |
 | [WDU20111681004](WDU20111681004/index.md) | Ustawa z dnia 15 lipca 2011 r. o zmianie ustawy o Rzeczniku Praw Obywatelsk | Ustawa | obowiązujący |  |
 | [WDU20111681003](WDU20111681003/index.md) | Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy o żegludze śródlądowej or | Ustawa | obowiązujący |  |
+| [WDU20111681002](WDU20111681002/index.md) | Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy o komercjalizacji, restru | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20111681001](WDU20111681001/index.md) | Ustawa z dnia 10 czerwca 2011 r. o zmianie ustawy o emeryturach i rentach z | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20111681001/orzecznictwo.md) |
 | [WDU20111630981](WDU20111630981/index.md) | Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i górnicze | Ustawa | akt posiada tekst jednolity | [tak](WDU20111630981/orzecznictwo.md) |
 | [WDU20111610966](WDU20111610966/index.md) | Ustawa z dnia 13 maja 2011 r. o zmianie ustawy o działalności lobbingowej w | Ustawa | akt objęty tekstem jednolitym |  |
@@ -16609,29 +17003,42 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20111170678](WDU20111170678/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o przeciwdziałaniu narkom | Ustawa | obowiązujący | [tak](WDU20111170678/orzecznictwo.md) |
 | [WDU20111170677](WDU20111170677/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o Policji oraz niektórych | Ustawa | obowiązujący |  |
 | [WDU20111170676](WDU20111170676/index.md) | Ustawa z dnia 4 marca 2011 r. o zmianie ustawy o ogłaszaniu aktów normatywn | Ustawa | obowiązujący |  |
+| [WDU20111150674](WDU20111150674/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 maja 2011 r. sygn. akt k 20/09 | Orzeczenie | obowiązujący |  |
+| [WDU20111150673](WDU20111150673/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 maja 2011 r. sygn. akt SK 9/08 | Orzeczenie | obowiązujący |  |
 | [WDU20111130660](WDU20111130660/index.md) | Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy o prawach pacjenta i Rze | Ustawa | obowiązujący |  |
 | [WDU20111130659](WDU20111130659/index.md) | Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów  | Ustawa | obowiązujący | [tak](WDU20111130659/orzecznictwo.md) |
 | [WDU20111130658](WDU20111130658/index.md) | Ustawa z dnia 28 kwietnia 2011 r. o zmianie ustawy o zawodach lekarza i lek | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20111130658/orzecznictwo.md) |
 | [WDU20111130657](WDU20111130657/index.md) | Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia | Ustawa | akt posiada tekst jednolity | [tak](WDU20111130657/orzecznictwo.md) |
 | [WDU20111120654](WDU20111120654/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej | Ustawa | akt posiada tekst jednolity | [tak](WDU20111120654/orzecznictwo.md) |
+| [WDU20111090640](WDU20111090640/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 maja 2011 r. sygn. akt P 38/08 | Orzeczenie | obowiązujący |  |
 | [WDU20111090627](WDU20111090627/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy - Prawo o ustroju sądów  | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20111060622](WDU20111060622/index.md) | Ustawa z dnia 25 marca 2011 r. o ograniczaniu barier administracyjnych dla  | Ustawa | obowiązujący | [tak](WDU20111060622/orzecznictwo.md) |
+| [WDU20111050621](WDU20111050621/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 11 maja 2011 r. sygn. akt SK 11/09 | Orzeczenie | obowiązujący |  |
 | [WDU20111050614](WDU20111050614/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy o przeciwdziałaniu narko | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20111050614/orzecznictwo.md) |
 | [WDU20111050613](WDU20111050613/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o ustanowieniu programu w | Ustawa | obowiązujący |  |
 | [WDU20111020588](WDU20111020588/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy - Kodeks wyborczy oraz u | Ustawa | obowiązujący |  |
 | [WDU20111020586](WDU20111020586/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy o systemie oceny zgodnoś | Ustawa | obowiązujący |  |
 | [WDU20111020585](WDU20111020585/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy o rachunkowości oraz nie | Ustawa | obowiązujący |  |
 | [WDU20111020584](WDU20111020584/index.md) | Ustawa z dnia 15 kwietnia 2011 r. o zmianie ustawy o podatkach i opłatach l | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20110990581](WDU20110990581/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 maja 2011 r. sygn. akt P 110/08 | Orzeczenie | obowiązujący |  |
 | [WDU20110940550](WDU20110940550/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy - Ordynacja wyborcza do S | Ustawa | obowiązujący |  |
 | [WDU20110920532](WDU20110920532/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o wjeździe na terytorium  | Ustawa | obowiązujący |  |
 | [WDU20110920530](WDU20110920530/index.md) | Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy - Prawo o ruchu drogowym  | Ustawa | obowiązujący | [tak](WDU20110920530/orzecznictwo.md) |
 | [WDU20110920529](WDU20110920529/index.md) | Ustawa z dnia 1 kwietnia 2011 r. Prawo probiercze | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20110920528](WDU20110920528/index.md) | Ustawa z dnia 25 lutego 2011 r. o zmianie ustawy o systemie oceny zgodności | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20110890515](WDU20110890515/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 kwietnia 2011 r. sygn. akt P 41/0 | Orzeczenie | obowiązujący |  |
+| [WDU20110890514](WDU20110890514/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 kwietnia 2011 r. sygn. akt K 19/0 | Orzeczenie | obowiązujący |  |
+| [WDU20110870494](WDU20110870494/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 13 kwietnia 2011 r. sygn. akt SK 33/ | Orzeczenie | obowiązujący |  |
+| [WDU20110870493](WDU20110870493/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 kwietnia 2011 r. sygn. akt P 90/0 | Orzeczenie | obowiązujący |  |
+| [WDU20110870492](WDU20110870492/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 kwietnia 2011 r. sygn. akt SK 62/ | Orzeczenie | obowiązujący |  |
 | [WDU20110870483](WDU20110870483/index.md) | Ustawa z dnia 25 lutego 2011 r. o zmianie ustawy - Prawo o notariacie | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20110860480](WDU20110860480/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 kwietnia 2011 r. sygn. akt K 4/09 | Orzeczenie | obowiązujący |  |
 | [WDU20110850459](WDU20110850459/index.md) | Ustawa z dnia 25 marca 2011 r. o zmianie ustawy o radiofonii i telewizji or | Ustawa | obowiązujący | [tak](WDU20110850459/orzecznictwo.md) |
 | [WDU20110850457](WDU20110850457/index.md) | Ustawa z dnia 3 lutego 2011 r. o zmianie ustawy o niektórych formach wspier | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20110840455](WDU20110840455/index.md) | Ustawa z dnia 18 marca 2011 r. o zmianie ustawy - Prawo o szkolnictwie wyżs | Ustawa | obowiązujący | [tak](WDU20110840455/orzecznictwo.md) |
 | [WDU20110820451](WDU20110820451/index.md) | Ustawa z dnia 18 marca 2011 r. o Urzędzie Rejestracji Produktów Leczniczych | Ustawa | akt posiada tekst jednolity | [tak](WDU20110820451/orzecznictwo.md) |
+| [WDU20110810450](WDU20110810450/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 kwietnia 2011 r. sygn. akt P 6/10 | Orzeczenie | obowiązujący |  |
+| [WDU20110810449](WDU20110810449/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 kwietnia 2011 r. sygn. akt P 26/09 | Orzeczenie | obowiązujący |  |
 | [WDU20110810440](WDU20110810440/index.md) | Ustawa z dnia 18 marca 2011 r. o zmianie ustawy o pomocy społecznej oraz us | Ustawa | obowiązujący |  |
 | [WDU20110810439](WDU20110810439/index.md) | Ustawa z dnia 4 lutego 2011 r. o zmianie ustawy o urzędzie Ministra Obrony  | Ustawa | obowiązujący |  |
 | [WDU20110800432](WDU20110800432/index.md) | Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzynarodowe | Ustawa | akt posiada tekst jednolity | [tak](WDU20110800432/orzecznictwo.md) |
@@ -16639,8 +17046,13 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20110760407](WDU20110760407/index.md) | Ustawa z dnia 3 lutego 2011 r. o zmianie ustawy o uposażeniu byłego Prezyde | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20110750398](WDU20110750398/index.md) | Ustawa z dnia 25 marca 2011 r. o zmianie niektórych ustaw związanych z funk | Ustawa | obowiązujący | [tak](WDU20110750398/orzecznictwo.md) |
 | [WDU20110730390](WDU20110730390/index.md) | Ustawa z dnia 4 marca 2011 r. o zmianie ustawy o lecznictwie uzdrowiskowym, | Ustawa | obowiązujący |  |
+| [WDU20110720389](WDU20110720389/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 22 marca 2011 r. sygn. akt SK 13/08 | Orzeczenie | obowiązujący |  |
+| [WDU20110720388](WDU20110720388/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 15 marca 2011 r. sygn. akt P 7/09 | Orzeczenie | obowiązujący |  |
 | [WDU20110720380](WDU20110720380/index.md) | Ustawa z dnia 25 lutego 2011 r. o zmianie ustawy o świadczeniach pieniężnyc | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20110630322](WDU20110630322/index.md) | Ustawa z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszanina | Ustawa | akt posiada tekst jednolity | [tak](WDU20110630322/orzecznictwo.md) |
+| [WDU20110610315](WDU20110610315/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 marca 2011 r. sygn. akt P 15/10 | Orzeczenie | obowiązujący |  |
+| [WDU20110540285](WDU20110540285/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 3 marca 2011 r. sygn. akt K 23/09 | Orzeczenie | obowiązujący |  |
+| [WDU20110530277](WDU20110530277/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 1 marca 2011 r. sygn. akt P 21/09 | Orzeczenie | obowiązujący |  |
 | [WDU20110510263](WDU20110510263/index.md) | Ustawa z dnia 25 lutego 2011 r. zmieniająca ustawę o zmianie ustawy o broni | Ustawa | obowiązujący |  |
 | [WDU20110500255](WDU20110500255/index.md) | Ustawa z dnia 5 stycznia 2011 r. o zmianie ustawy o ochronie granicy państw | Ustawa | obowiązujący |  |
 | [WDU20110480247](WDU20110480247/index.md) | Ustawa z dnia 4 lutego 2011 r. o zmianie ustawy o transporcie drogowym | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20110480247/orzecznictwo.md) |
@@ -16678,6 +17090,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20102401601](WDU20102401601/index.md) | Ustawa z dnia 26 listopada 2010 r. o zmianie ustawy o powszechnym obowiązku | Ustawa | obowiązujący |  |
 | [WDU20102401600](WDU20102401600/index.md) | Ustawa z dnia 29 października 2010 r. o zmianie ustawy o zarządzaniu kryzys | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20102391593](WDU20102391593/index.md) | Ustawa z dnia 3 grudnia 2010 r. o zmianie ustawy o cudzoziemcach oraz niekt | Ustawa | obowiązujący |  |
+| [WDU20102391592](WDU20102391592/index.md) | Ustawa z dnia 25 listopada 2010 r. o zmianie ustawy o Inspekcji Ochrony Śro | Ustawa | obowiązujący |  |
 | [WDU20102391591](WDU20102391591/index.md) | Ustawa z dnia 25 listopada 2010 r. o Centralnym Ośrodku Badania Odmian Rośl | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20102391590](WDU20102391590/index.md) | Ustawa z dnia 29 października 2010 r. o zmianie ustawy o licencji syndyka | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20102391590/orzecznictwo.md) |
 | [WDU20102391589](WDU20102391589/index.md) | Ustawa z dnia 29 października 2010 r. o zmianie ustawy o Państwowej Straży  | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20102391589/orzecznictwo.md) |
@@ -16771,7 +17184,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20101340903](WDU20101340903/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 lipca 2010 r. sygn. akt P 31/09 | Orzeczenie | obowiązujący |  |
 | [WDU20101330898](WDU20101330898/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 29 czerwca 2010 r. sygn. akt P 28/09 | Orzeczenie | obowiązujący |  |
 | [WDU20101270858](WDU20101270858/index.md) | Ustawa z dnia 25 czerwca 2010 r. o zmianie ustawy o kontroli skarbowej oraz | Ustawa | obowiązujący | [tak](WDU20101270858/orzecznictwo.md) |
-| [WDU20101230835](WDU20101230835/index.md) | Ustawa z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z  | Ustawa | obowiązujący |  |
+| [WDU20101230835](WDU20101230835/index.md) | Ustawa z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z  | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20101220828](WDU20101220828/index.md) | Obwieszczenie Państwowej Komisji Wyborczej z dnia 5 lipca 2010 r. o wynikac | Obwieszczenie | obowiązujący |  |
 | [WDU20101220827](WDU20101220827/index.md) | Ustawa z dnia 10 czerwca 2010 r. o zmianie ustawy - Prawo o ruchu drogowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20101220826](WDU20101220826/index.md) | Ustawa z dnia 10 czerwca 2010 r. o zmianie ustawy o doradztwie podatkowym o | Ustawa | obowiązujący |  |
@@ -16862,6 +17275,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20100240125](WDU20100240125/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 lutego 2010 r. sygn. akt SK 10/09 | Orzeczenie | obowiązujący | [tak](WDU20100240125/orzecznictwo.md) |
 | [WDU20100240124](WDU20100240124/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 lutego 2010 r. sygn. akt P 58/08 | Orzeczenie | obowiązujący |  |
 | [WDU20100210110](WDU20100210110/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 27 stycznia 2010 r. sygn. akt SK 41/ | Orzeczenie | obowiązujący | [tak](WDU20100210110/orzecznictwo.md) |
+| [WDU20100210105](WDU20100210105/index.md) | Ustawa z dnia 8 stycznia 2010 r. o zmianie ustawy o bezpieczeństwie żywnośc | Ustawa | obowiązujący |  |
 | [WDU20100180100](WDU20100180100/index.md) | Ustawa z dnia 8 stycznia 2010 r. o zmianie ustawy o ochronie roszczeń praco | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20100180100/orzecznictwo.md) |
 | [WDU20100180099](WDU20100180099/index.md) | Ustawa z dnia 8 stycznia 2010 r. o zmianie ustawy o postępowaniu w sprawach | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20100180098](WDU20100180098/index.md) | Ustawa z dnia 17 grudnia 2009 r. o zmianie ustawy o indywidualnych kontach  | Ustawa | obowiązujący |  |
@@ -16936,7 +17350,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20091561239](WDU20091561239/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 14 września 2009 r. sygn. akt SK 47/ | Orzeczenie | obowiązujący | [tak](WDU20091561239/orzecznictwo.md) |
 | [WDU20091441177](WDU20091441177/index.md) | Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o wykonywaniu mandatu posła | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20091441175](WDU20091441175/index.md) | Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o wychowaniu w trzeźwości i | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20091441174](WDU20091441174/index.md) | Ustawa z dnia 2 lipca 2009 r. o zmianie ustawy o ustanowieniu \"Programu mo | Ustawa | obowiązujący |  |
+| [WDU20091441174](WDU20091441174/index.md) | Ustawa z dnia 2 lipca 2009 r. o zmianie ustawy o ustanowieniu "Programu mod | Ustawa | obowiązujący |  |
 | [WDU20091431164](WDU20091431164/index.md) | Ustawa z dnia 16 lipca 2009 r. o zmianie ustawy o autostradach płatnych ora | Ustawa | obowiązujący |  |
 | [WDU20091311076](WDU20091311076/index.md) | Ustawa z dnia 17 lipca 2009 r. o zmianie ustawy o zarządzaniu kryzysowym | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20091311076/orzecznictwo.md) |
 | [WDU20091311075](WDU20091311075/index.md) | Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o księgach wieczystych i  | Ustawa | obowiązujący | [tak](WDU20091311075/orzecznictwo.md) |
@@ -17035,6 +17449,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20090630533](WDU20090630533/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 kwietnia 2009 r. sygn. akt P 11/0 | Orzeczenie | obowiązujący | [tak](WDU20090630533/orzecznictwo.md) |
 | [WDU20090630532](WDU20090630532/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 8 kwietnia 2009 r. sygn. akt K 37/06 | Orzeczenie | obowiązujący |  |
 | [WDU20090630531](WDU20090630531/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 kwietnia 2009 r. sygn. akt P/08 | Orzeczenie | obowiązujący |  |
+| [WDU20090630520](WDU20090630520/index.md) | Ustawa z dnia 20 marca 2009 r. o zmianie ustawy o przeciwdziałaniu narkoman | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20090630518](WDU20090630518/index.md) | Ustawa z dnia 20 marca 2009 r. o zmianie ustawy o zapobieganiu zanieczyszcz | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20090620517](WDU20090620517/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 kwietnia 2009 r. sygn. akt P 53/08 | Orzeczenie | obowiązujący |  |
 | [WDU20090620504](WDU20090620504/index.md) | Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych | Ustawa | akt posiada tekst jednolity | [tak](WDU20090620504/orzecznictwo.md) |
@@ -17074,6 +17489,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20090190100](WDU20090190100/index.md) | Ustawa z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym | Ustawa | akt posiada tekst jednolity | [tak](WDU20090190100/orzecznictwo.md) |
 | [WDU20090140075](WDU20090140075/index.md) | Ustawa z dnia 9 stycznia 2009 r. o zmianie ustawy o systemie ubezpieczeń sp | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20090140074](WDU20090140074/index.md) | Ustawa z dnia 19 grudnia 2008 r. o zmianie ustawy o uznaniu za nieważne orz | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20090130070](WDU20090130070/index.md) | Ustawa z dnia 19 grudnia 2008 r. o zmianie ustawy o komercjalizacji i prywa | Ustawa | obowiązujący |  |
 | [WDU20090110066](WDU20090110066/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 20 stycznia 2009 r. sygn. akt P 40/0 | Orzeczenie | obowiązujący |  |
 | [WDU20090110059](WDU20090110059/index.md) | Ustawa z dnia 5 grudnia 2008 r. o zmianie ustawy o ochronie przeciwpożarowe | Ustawa | obowiązujący |  |
 | [WDU20090090057](WDU20090090057/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 15 stycznia 2009 r. sygn. akt K 45/0 | Orzeczenie | obowiązujący | [tak](WDU20090090057/orzecznictwo.md) |
@@ -17406,6 +17822,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20071020689](WDU20071020689/index.md) | Ustawa z dnia 9 maja 2007 r. o zmianie ustawy - Karta Nauczyciela | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20070990666](WDU20070990666/index.md) | Ustawa z dnia 11 maja 2007 r. o zmianie ustawy o podatku akcyzowym oraz o z | Ustawa | obowiązujący | [tak](WDU20070990666/orzecznictwo.md) |
 | [WDU20070990662](WDU20070990662/index.md) | Ustawa z dnia 9 maja 2007 r. o zmianie ustawy o prawie autorskim i prawach  | Ustawa | obowiązujący | [tak](WDU20070990662/orzecznictwo.md) |
+| [WDU20070990661](WDU20070990661/index.md) | Ustawa z dnia 26 kwietnia 2007 r. o zmianie ustawy o czasie pracy kierowców | Ustawa | obowiązujący |  |
 | [WDU20070990660](WDU20070990660/index.md) | Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy o ochronie konkurencji i | Ustawa | obowiązujący |  |
 | [WDU20070990659](WDU20070990659/index.md) | Ustawa z dnia 30 marca 2007 r. o nadaniu Śląskiej Akademii Medycznej imieni | Ustawa | obowiązujący |  |
 | [WDU20070980657](WDU20070980657/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 22 maja 2007 r. sygn. akt SK 36/06 | Orzeczenie | obowiązujący |  |
@@ -17459,7 +17876,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20070350219](WDU20070350219/index.md) | Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy o dodatku pieniężnym dla n | Ustawa | obowiązujący |  |
 | [WDU20070350218](WDU20070350218/index.md) | Ustawa z dnia 26 stycznia 2007 r. o zmianie ustawy o gospodarowaniu nieruch | Ustawa | obowiązujący |  |
 | [WDU20070350216](WDU20070350216/index.md) | Ustawa z dnia 12 stycznia 2007 r. o zmianie ustawy o Agencji Rynku Rolnego  | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20070350213](WDU20070350213/index.md) | Ustawa z dnia 12 stycznia 2007 r. o ustanowieniu \"Programu modernizacji Po | Ustawa | obowiązujący | [tak](WDU20070350213/orzecznictwo.md) |
+| [WDU20070350213](WDU20070350213/index.md) | Ustawa z dnia 12 stycznia 2007 r. o ustanowieniu "Programu modernizacji Pol | Ustawa | obowiązujący | [tak](WDU20070350213/orzecznictwo.md) |
 | [WDU20070270187](WDU20070270187/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 13 lutego 2007 r. sygn. akt K 46/05 | Orzeczenie | obowiązujący |  |
 | [WDU20070250162](WDU20070250162/index.md) | Ustawa z dnia 14 lutego 2007 r. o zmianie ustawy o ujawnianiu informacji o  | Ustawa | obowiązujący |  |
 | [WDU20070230144](WDU20070230144/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 6 lutego 2007 r. sygn. akt P 25/06 | Orzeczenie | obowiązujący |  |
@@ -17642,7 +18059,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20060830574](WDU20060830574/index.md) | Ustawa z dnia 25 kwietnia 2006 r. o zmianie ustawy o radiofonii i telewizji | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20060790550](WDU20060790550/index.md) | Ustawa z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzan | Ustawa | obowiązujący | [tak](WDU20060790550/orzecznictwo.md) |
 | [WDU20060790549](WDU20060790549/index.md) | Ustawa z dnia 10 marca 2006 r. o zmianie ustawy o pracownikach samorządowyc | Ustawa | obowiązujący |  |
-| [WDU20060790546](WDU20060790546/index.md) | Ustawa z dnia 10 maja 2006 r. o administrowaniu obrotem usługowym z zagrani | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20060790546](WDU20060790546/index.md) | Ustawa z dnia 10 marca 2006 r. o administrowaniu obrotem usługowym z zagran | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20060750529](WDU20060750529/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 kwietnia 2006 r. sygn. akt K 6/06 | Orzeczenie | obowiązujący |  |
 | [WDU20060750519](WDU20060750519/index.md) | Ustawa z dnia 23 marca 2006 r. o zmianie ustawy o ubezpieczeniu społecznym  | Ustawa | obowiązujący | [tak](WDU20060750519/orzecznictwo.md) |
 | [WDU20060730501](WDU20060730501/index.md) | Ustawa z dnia 10 marca 2006 r. o zmianie ustawy o wydawaniu Monitora Sądowe | Ustawa | obowiązujący |  |
@@ -17686,7 +18103,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20060120061](WDU20060120061/index.md) | Ustawa z dnia 16 grudnia 2005 r. o Funduszu Kolejowym | Ustawa | akt posiada tekst jednolity | [tak](WDU20060120061/orzecznictwo.md) |
 | [WDU20060060042](WDU20060060042/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 9 stycznia 2006 r. sygn. akt SK 55/0 | Orzeczenie | obowiązujący |  |
 | [WDU20052672260](WDU20052672260/index.md) | Ustawa z dnia 29 grudnia 2005 r. o zmianie ustawy o świadczeniach rodzinnyc | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20052672260/orzecznictwo.md) |
-| [WDU20052672259](WDU20052672259/index.md) | Ustawa z dnia 29 grudnia 2005 r. o ustanowieniu programu wieloletniego \"Po | Ustawa | obowiązujący | [tak](WDU20052672259/orzecznictwo.md) |
+| [WDU20052672259](WDU20052672259/index.md) | Ustawa z dnia 29 grudnia 2005 r. o ustanowieniu programu wieloletniego "Pom | Ustawa | obowiązujący | [tak](WDU20052672259/orzecznictwo.md) |
 | [WDU20052672258](WDU20052672258/index.md) | Ustawa z dnia 29 grudnia 2005 r. o przekształceniach i zmianach w podziale  | Ustawa | obowiązujący | [tak](WDU20052672258/orzecznictwo.md) |
 | [WDU20052672257](WDU20052672257/index.md) | Ustawa z dnia 16 grudnia 2005 r. zmieniająca ustawę o zmianie niektórych us | Ustawa | obowiązujący | [tak](WDU20052672257/orzecznictwo.md) |
 | [WDU20052672254](WDU20052672254/index.md) | Ustawa z dnia 16 grudnia 2005 r. zmieniająca ustawę o zmianie ustawy o ewid | Ustawa | obowiązujący |  |
@@ -17735,7 +18152,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20051791485](WDU20051791485/index.md) | Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii | Ustawa | akt posiada tekst jednolity | [tak](WDU20051791485/orzecznictwo.md) |
 | [WDU20051781480](WDU20051781480/index.md) | Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o warunkach zdrowotnych żyw | Ustawa | obowiązujący |  |
 | [WDU20051751462](WDU20051751462/index.md) | Ustawa z dnia 29 lipca 2005 r. o zmianie niektórych ustaw w związku ze zmia | Ustawa | obowiązujący | [tak](WDU20051751462/orzecznictwo.md) |
+| [WDU20051751461](WDU20051751461/index.md) | Ustawa z dnia 29 lipca 2005 r. o zmianie ustawy o zawodach pielęgniarki i p | Ustawa | obowiązujący |  |
 | [WDU20051751459](WDU20051751459/index.md) | Ustawa z dnia 29 lipca 2005 r. o przekształceniu prawa użytkowania wieczyst | Ustawa | akt posiada tekst jednolity | [tak](WDU20051751459/orzecznictwo.md) |
+| [WDU20051751458](WDU20051751458/index.md) | Ustawa z dnia 29 lipca 2005 r. o zmianie ustawy o odpadach oraz o zmianie n | Ustawa | obowiązujący |  |
 | [WDU20051721440](WDU20051721440/index.md) | Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o drogach publicznych oraz  | Ustawa | obowiązujący |  |
 | [WDU20051721439](WDU20051721439/index.md) | Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o godle, barwach i hymnie R | Ustawa | obowiązujący |  |
 | [WDU20051691421](WDU20051691421/index.md) | Ustawa z dnia 28 lipca 2005 r. o zmianie ustawy o emeryturach i rentach z F | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20051691421/orzecznictwo.md) |
@@ -17762,7 +18181,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20051431207](WDU20051431207/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 19 lipca 2005 r. sygn. akt SK 20/03 | Orzeczenie | obowiązujący |  |
 | [WDU20051431204](WDU20051431204/index.md) | Ustawa z dnia 8 lipca 2005 r. o zmianie ustawy o działalności ubezpieczenio | Ustawa | obowiązujący | [tak](WDU20051431204/orzecznictwo.md) |
 | [WDU20051431202](WDU20051431202/index.md) | Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o organizacji i funkcjonowan | Ustawa | obowiązujący |  |
-| [WDU20051431200](WDU20051431200/index.md) | Ustawa z dnia 1 lipca 2005 r. o ustanowieniu programu wieloletniego \"Narod | Ustawa | obowiązujący | [tak](WDU20051431200/orzecznictwo.md) |
+| [WDU20051431200](WDU20051431200/index.md) | Ustawa z dnia 1 lipca 2005 r. o ustanowieniu programu wieloletniego "Narodo | Ustawa | obowiązujący | [tak](WDU20051431200/orzecznictwo.md) |
 | [WDU20051431198](WDU20051431198/index.md) | Ustawa z dnia 3 czerwca 2005 r. o wyłączeniu bezprawności posiadania bez wy | Ustawa | obowiązujący |  |
 | [WDU20051411184](WDU20051411184/index.md) | Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o przewozie drogowym towarów | Ustawa | obowiązujący |  |
 | [WDU20051411183](WDU20051411183/index.md) | Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o ochronie zdrowia psychiczn | Ustawa | akt objęty tekstem jednolitym |  |
@@ -17783,7 +18202,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20051231035](WDU20051231035/index.md) | Postanowienie Trybunału Konstytucyjnego z dnia 22 czerwca 2005 r. sygn. akt | Postanowienie | obowiązujący |  |
 | [WDU20051221024](WDU20051221024/index.md) | Ustawa z dnia 3 czerwca 2005 r. o zmianie ustawy o spółdzielniach mieszkani | Ustawa | obowiązujący | [tak](WDU20051221024/orzecznictwo.md) |
 | [WDU20051221023](WDU20051221023/index.md) | Ustawa z dnia 3 czerwca 2005 r. o zmianie ustawy o sejmowej komisji śledcze | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20051221022](WDU20051221022/index.md) | Ustawa z dnia 3 czerwca 2005 r. o ustanowieniu programu wieloletniego \"Wym | Ustawa | obowiązujący |  |
+| [WDU20051221022](WDU20051221022/index.md) | Ustawa z dnia 3 czerwca 2005 r. o ustanowieniu programu wieloletniego "Wymi | Ustawa | obowiązujący |  |
 | [WDU20051221020](WDU20051221020/index.md) | Ustawa z dnia 6 maja 2005 r. o zmianie ustawy o pracownikach samorządowych, | Ustawa | obowiązujący |  |
 | [WDU20051191015](WDU20051191015/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 23 czerwca 2005 r. sygn. akt K 17/04 | Orzeczenie | obowiązujący |  |
 | [WDU20051090925](WDU20051090925/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 czerwca 2005 r. sygn. akt K 23/04 | Orzeczenie | obowiązujący |  |
@@ -17799,7 +18218,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20050940788](WDU20050940788/index.md) | Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy o cudzoziemcach i ustawy | Ustawa | obowiązujący | [tak](WDU20050940788/orzecznictwo.md) |
 | [WDU20050940787](WDU20050940787/index.md) | Ustawa z dnia 21 kwietnia 2005 r. o zmianie ustawy - Prawo farmaceutyczne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20050940786](WDU20050940786/index.md) | Ustawa z dnia 21 kwietnia 2005 r. o zmianie ustawy o pomocy państwa w spłac | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20050940784](WDU20050940784/index.md) | Ustawa z dnia 4 marca 2005 r. o ustanowieniu programu wieloletniego \"Progr | Ustawa | obowiązujący |  |
+| [WDU20050940784](WDU20050940784/index.md) | Ustawa z dnia 4 marca 2005 r. o ustanowieniu programu wieloletniego "Progra | Ustawa | obowiązujący |  |
 | [WDU20050900759](WDU20050900759/index.md) | Ustawa z dnia 6 maja 2005 r. o Komisji Wspólnej Rządu i Samorządu Terytoria | Ustawa | akt posiada tekst jednolity | [tak](WDU20050900759/orzecznictwo.md) |
 | [WDU20050900758](WDU20050900758/index.md) | Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy - Prawo geologiczne i gó | Ustawa | obowiązujący |  |
 | [WDU20050900757](WDU20050900757/index.md) | Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy o Straży Granicznej oraz | Ustawa | obowiązujący | [tak](WDU20050900757/orzecznictwo.md) |
@@ -17809,6 +18228,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20050850729](WDU20050850729/index.md) | Ustawa z dnia 22 kwietnia 2005 r. o zmianie ustawy o zbiorowym zaopatrzeniu | Ustawa | obowiązujący | [tak](WDU20050850729/orzecznictwo.md) |
 | [WDU20050850728](WDU20050850728/index.md) | Ustawa z dnia 21 kwietnia 2005 r. o opłatach abonamentowych | Ustawa | akt posiada tekst jednolity | [tak](WDU20050850728/orzecznictwo.md) |
 | [WDU20050850727](WDU20050850727/index.md) | Ustawa z dnia 15 kwietnia 2005 r. o zmianie ustawy o ochronie informacji ni | Ustawa | obowiązujący | [tak](WDU20050850727/orzecznictwo.md) |
+| [WDU20050850726](WDU20050850726/index.md) | Ustawa z dnia 15 kwietnia 2005 r. o zmianie ustawy o kulturze fizycznej ora | Ustawa | obowiązujący |  |
 | [WDU20050830719](WDU20050830719/index.md) | Ustawa z dnia 15 kwietnia 2005 r. nadzorze uzupełniającym nad instytucjami  | Ustawa | akt posiada tekst jednolity | [tak](WDU20050830719/orzecznictwo.md) |
 | [WDU20050780684](WDU20050780684/index.md) | Ustawa z dnia 15 kwietnia 2005 r. o pomocy publicznej i restrukturyzacji pu | Ustawa | akt posiada tekst jednolity | [tak](WDU20050780684/orzecznictwo.md) |
 | [WDU20050770680](WDU20050770680/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 27 kwietnia 2005 r. sygn. akt P 1/05 | Orzeczenie | obowiązujący |  |
@@ -17841,6 +18261,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20050390377](WDU20050390377/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 22 lutego 2005 r. sygn. akt K 10/04 | Orzeczenie | obowiązujący |  |
 | [WDU20050380364](WDU20050380364/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 28 lutego 2005 r. sygn. akt P 7/03 | Orzeczenie | obowiązujący |  |
 | [WDU20050370336](WDU20050370336/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 21 lutego 2005 r. sygn. akt U 3/04 | Orzeczenie | obowiązujący |  |
+| [WDU20050330291](WDU20050330291/index.md) | Ustawa z dnia 21 stycznia 2005 r. o zmianie ustawy o obowiązkach przedsiębi | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20050330290](WDU20050330290/index.md) | Ustawa z dnia 21 stycznia 2005 r. o zmianie ustawy o zakwaterowaniu Sił Zbr | Ustawa | obowiązujący | [tak](WDU20050330290/orzecznictwo.md) |
 | [WDU20050330288](WDU20050330288/index.md) | Ustawa z dnia 25 listopada 2004 r. o zmianie ustawy o samorządowych kolegia | Ustawa | obowiązujący |  |
 | [WDU20050300262](WDU20050300262/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 15 lutego 2005 r. sygn. akt K 48/04 | Orzeczenie | obowiązujący |  |
@@ -17920,7 +18341,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20042022067](WDU20042022067/index.md) | Ustawa z dnia 30 lipca 2004 r. o zmianie ustawy - Prawo o adwokaturze, usta | Ustawa | obowiązujący |  |
 | [WDU20042022065](WDU20042022065/index.md) | Ustawa z dnia 23 lipca 2004 r. o zmianie ustawy o narodowym zasobie archiwa | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20041921963](WDU20041921963/index.md) | Ustawa z dnia 30 lipca 2004 r. o zmianie ustawy o świadczeniach rodzinnych | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20041921962](WDU20041921962/index.md) | Ustawa z dnia 22 lipca 2004 r. o ustanowieniu programu wieloletniego \"Uniw | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20041921962](WDU20041921962/index.md) | Ustawa z dnia 22 lipca 2004 r. o ustanowieniu programu wieloletniego "Uniwe | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20041911954](WDU20041911954/index.md) | Ustawa z dnia 16 lipca 2004 r. o zmianie ustawy o emeryturach i rentach z F | Ustawa | obowiązujący | [tak](WDU20041911954/orzecznictwo.md) |
 | [WDU20041871925](WDU20041871925/index.md) | Ustawa z dnia 30 lipca 2004 r. o uposażeniu posłów do Parlamentu Europejski | Ustawa | obowiązujący | [tak](WDU20041871925/orzecznictwo.md) |
 | [WDU20041851907](WDU20041851907/index.md) | Ustawa z dnia 23 lipca 2004 r. o zmianie ustawy - Prawo o ustroju sądów pow | Ustawa | obowiązujący |  |
@@ -17974,7 +18395,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20041281350](WDU20041281350/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 17 maja 2004 r. sygn. akt Sk 32/03 | Orzeczenie | obowiązujący |  |
 | [WDU20041231291](WDU20041231291/index.md) | Ustawa z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pom | Ustawa | akt posiada tekst jednolity | [tak](WDU20041231291/orzecznictwo.md) |
 | [WDU20041221290](WDU20041221290/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 maja 2004 r. sygn. akt U 1/04 | Orzeczenie | obowiązujący |  |
+| [WDU20041221289](WDU20041221289/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 12 maja 2004 r. sygn. akt SK 34/02 | Orzeczenie | obowiązujący |  |
 | [WDU20041221288](WDU20041221288/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 11 maja 2004 r. sygn. akt K 4/03 | Orzeczenie | obowiązujący |  |
+| [WDU20041211265](WDU20041211265/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy o usługach detektywistyc | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20041211264](WDU20041211264/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy o emeryturach i rentach  | Ustawa | obowiązujący | [tak](WDU20041211264/orzecznictwo.md) |
 | [WDU20041201252](WDU20041201252/index.md) | Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach przedemerytalnych | Ustawa | akt posiada tekst jednolity | [tak](WDU20041201252/orzecznictwo.md) |
 | [WDU20041161207](WDU20041161207/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych | Ustawa | akt posiada tekst jednolity | [tak](WDU20041161207/orzecznictwo.md) |
@@ -17995,6 +18418,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20040991002](WDU20040991002/index.md) | Ustawa z dnia 29 kwietnia 2004 r. o zmianie ustawy - Prawo lotnicze | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20040970964](WDU20040970964/index.md) | Ustawa z dnia 16 kwietnia 2004 r. o nadmiernych zapasach produktów rolnych  | Ustawa | obowiązujący |  |
 | [WDU20040970963](WDU20040970963/index.md) | Ustawa z dnia 16 kwietnia 2004 r. o administrowaniu obrotem towarowym z zag | Ustawa | akt posiada tekst jednolity | [tak](WDU20040970963/orzecznictwo.md) |
+| [WDU20040960959](WDU20040960959/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o zmianie i uchyleniu niektórych ustaw w  | Ustawa | obowiązujący |  |
 | [WDU20040930897](WDU20040930897/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o organizacji rynku mleka i przetworów ml | Ustawa | akt posiada tekst jednolity | [tak](WDU20040930897/orzecznictwo.md) |
 | [WDU20040930895](WDU20040930895/index.md) | Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy o bezpieczeństwie morski | Ustawa | obowiązujący |  |
 | [WDU20040930891](WDU20040930891/index.md) | Ustawa z 16 kwietnia 2004 r. o zmianie ustawy o ochronie konkurencji i kons | Ustawa | obowiązujący | [tak](WDU20040930891/orzecznictwo.md) |
@@ -18123,7 +18547,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20031491453](WDU20031491453/index.md) | Ustawa z dnia 24 lipca 2003 r. o spłacie pożyczek udzielonych w 2000 r. kas | Ustawa | obowiązujący |  |
 | [WDU20031491452](WDU20031491452/index.md) | Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o transporcie drogowym oraz | Ustawa | obowiązujący |  |
 | [WDU20031491451](WDU20031491451/index.md) | Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy - Prawo o ruchu drogowym | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20031491451/orzecznictwo.md) |
-| [WDU20031491450](WDU20031491450/index.md) | Ustawa z dnia 23 lipca 2003 r. o przejęciu przez Skarb Państwa zobowiązań Z | Ustawa | obowiązujący |  |
 | [WDU20031391325](WDU20031391325/index.md) | Ustawa z dnia 27 czerwca 2003 r. o zmianie ustawy o poręczeniach i gwarancj | Ustawa | obowiązujący |  |
 | [WDU20031391324](WDU20031391324/index.md) | Ustawa z dnia 26 czerwca 2003 r. o zmianie ustawy o rachunkowości | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20031371304](WDU20031371304/index.md) | Ustawa z dnia 27 czerwca 2003 r. o zmianie ustawy o systemie oświaty oraz o | Ustawa | obowiązujący | [tak](WDU20031371304/orzecznictwo.md) |
@@ -18187,7 +18610,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20030730661](WDU20030730661/index.md) | Ustawa z dnia 11 kwietnia 2003 r. o zmianie ustawy o języku polskim | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20030720658](WDU20030720658/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 15 kwietnia 2003 r. sygn. akt SK 4/0 | Orzeczenie | obowiązujący |  |
 | [WDU20030720657](WDU20030720657/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 14 kwietnia 2003 r. sygn. akt K 34/0 | Orzeczenie | obowiązujący |  |
-| [WDU20030670621](WDU20030670621/index.md) | Ustawa z dnia 28 marca 2003 r. o ustanowieniu programu wieloletniego \"Prog | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20030670621](WDU20030670621/index.md) | Ustawa z dnia 28 marca 2003 r. o ustanowieniu programu wieloletniego "Progr | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20030650598](WDU20030650598/index.md) | Ustawa z dnia 14 marca 2003 r. o dokonywaniu europejskich zgłoszeń patentow | Ustawa | akt posiada tekst jednolity | [tak](WDU20030650598/orzecznictwo.md) |
 | [WDU20030650596](WDU20030650596/index.md) | Ustawa z dnia 14 marca 2003 r. o zmianie ustawy o zakazie stosowania wyrobó | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20030650594](WDU20030650594/index.md) | Ustawa z dnia 14 marca 2003 r. o Banku Gospodarstwa Krajowego | Ustawa | akt posiada tekst jednolity | [tak](WDU20030650594/orzecznictwo.md) |
@@ -18383,7 +18806,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20011541799](WDU20011541799/index.md) | Ustawa z dnia 21 grudnia 2001 r. o zmianie ustawy o kształtowaniu wynagrodz | Ustawa | obowiązujący | [tak](WDU20011541799/orzecznictwo.md) |
 | [WDU20011541798](WDU20011541798/index.md) | Ustawa z dnia 21 grudnia 2001 r. o zmianie ustawy o zawodzie psychologa i s | Ustawa | obowiązujący |  |
 | [WDU20011541796](WDU20011541796/index.md) | Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o powszechnym ubezpieczen | Ustawa | obowiązujący |  |
-| [WDU20011541794](WDU20011541794/index.md) | Ustawa z dnia 17 grudnia 2001 r. zmieniająca ustawę o zmianie ustawy - Kart | Ustawa | obowiązujący |  |
+| [WDU20011541794](WDU20011541794/index.md) | Ustawa z dnia 17 grudnia 2001 r. zmieniająca ustawę o zmianie ustawy - Kart | Ustawa | obowiązujący | [tak](WDU20011541794/orzecznictwo.md) |
 | [WDU20011541793](WDU20011541793/index.md) | Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o gospodarowaniu nierucho | Ustawa | obowiązujący | [tak](WDU20011541793/orzecznictwo.md) |
 | [WDU20011541792](WDU20011541792/index.md) | Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o pomocy społecznej, usta | Ustawa | obowiązujący | [tak](WDU20011541792/orzecznictwo.md) |
 | [WDU20011541791](WDU20011541791/index.md) | Ustawa z dnia 17 grudnia 2001 r. o zmianie ustawy o funduszu alimentacyjnym | Ustawa | obowiązujący | [tak](WDU20011541791/orzecznictwo.md) |
@@ -18456,7 +18879,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20010981068](WDU20010981068/index.md) | Ustawa z dnia 18 lipca 2001 r. o zmianie ustawy o postępowaniu egzekucyjnym | Ustawa | obowiązujący |  |
 | [WDU20010971051](WDU20010971051/index.md) | Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicz | Ustawa | akt posiada tekst jednolity | [tak](WDU20010971051/orzecznictwo.md) |
 | [WDU20010941032](WDU20010941032/index.md) | Ustawa z dnia 24 sierpnia 2001 r. o zmianie ustawy o wykonaniu mandatu posł | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20010890972](WDU20010890972/index.md) | Ustawa z dnia 22 czerwca 2001 r. o ustanowieniu programu wieloletniego \"Wy | Ustawa | obowiązujący |  |
+| [WDU20010890972](WDU20010890972/index.md) | Ustawa z dnia 22 czerwca 2001 r. o ustanowieniu programu wieloletniego "Wyp | Ustawa | obowiązujący |  |
 | [WDU20010890971](WDU20010890971/index.md) | Ustawa z dnia 22 czerwca 2001 r. o zmianie ustawy o pracownikach samorządow | Ustawa | obowiązujący |  |
 | [WDU20010890969](WDU20010890969/index.md) | Ustawa z dnia 21 czerwca 2001 r. o zmianie ustawy o zawodach pielęgniarki i | Ustawa | obowiązujący |  |
 | [WDU20010880961](WDU20010880961/index.md) | Ustawa z dnia 20 lipca 2001 r. o zmianie ustawy o powszechnym ubezpieczeniu | Ustawa | obowiązujący | [tak](WDU20010880961/orzecznictwo.md) |
@@ -18491,7 +18914,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20010690722](WDU20010690722/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 26 czerwca 2001 sygn. akt U. 6/2000. | Orzeczenie | obowiązujący |  |
 | [WDU20010670715](WDU20010670715/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 21 czerwca 2001 r. sygn. akt SK. 6/2 | Orzeczenie | obowiązujący |  |
 | [WDU20010670714](WDU20010670714/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 18 czerwca 2001 r. sygn. akt P. 6/20 | Orzeczenie | obowiązujący |  |
-| [WDU20010670677](WDU20010670677/index.md) | Ustawa z dnia 23 maja 2001 r. o ustanowieniu programu wieloletniego \"Budow | Ustawa | akt posiada tekst jednolity |  |
+| [WDU20010670677](WDU20010670677/index.md) | Ustawa z dnia 23 maja 2001 r. o ustanowieniu programu wieloletniego "Budowa | Ustawa | akt posiada tekst jednolity |  |
 | [WDU20010640658](WDU20010640658/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 7 czerwca 2001 r. sygn. akt K. 20/20 | Orzeczenie | obowiązujący |  |
 | [WDU20010640657](WDU20010640657/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 5 czerwca 2001 r. sygn. akt K. 18/20 | Orzeczenie | obowiązujący |  |
 | [WDU20010630640](WDU20010630640/index.md) | Ustawa z dnia 25 maja 2001 r. o skutkach wprowadzania w niektórych państwac | Ustawa | obowiązujący | [tak](WDU20010630640/orzecznictwo.md) |
@@ -18630,6 +19053,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20000500600](WDU20000500600/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 14 czerwca 2000 r. sygn. akt P. 3/20 | Orzeczenie | obowiązujący |  |
 | [WDU20000500581](WDU20000500581/index.md) | Ustawa z dnia 26 maja 2000 r. o zmianie ustawy o niektórych formach popiera | Ustawa | obowiązujący |  |
 | [WDU20000500580](WDU20000500580/index.md) | Ustawa z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym. | Ustawa | akt posiada tekst jednolity | [tak](WDU20000500580/orzecznictwo.md) |
+| [WDU20000480553](WDU20000480553/index.md) | Ustawa z dnia 12 maj 2000 r. o zmianie ustawy o prokuraturze, ustawy o dysc | Ustawa | obowiązujący |  |
 | [WDU20000480551](WDU20000480551/index.md) | Ustawa z dnia 12 maja 2000 r. o zmianie ustawy - Prawo o notariacie i ustaw | Ustawa | obowiązujący |  |
 | [WDU20000480546](WDU20000480546/index.md) | Ustawa z dnia 16 marca 2000 r. o zmianie ustawy o narodowym zasobie archiwa | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20000480545](WDU20000480545/index.md) | Ustawa z dnia 16 marca 2000 r. o zmianie ustawy o radcach prawnych. | Ustawa | akt objęty tekstem jednolitym |  |
@@ -18753,7 +19177,6 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19990750850](WDU19990750850/index.md) | Rozporządzenie Ministra Transportu i Gospodarki Morskiej z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
 | [WDU19990750847](WDU19990750847/index.md) | Rozporządzenie Ministra Pracy i Polityki Socjalnej z dnia 7 września 1999 r | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU19990750846](WDU19990750846/index.md) | Rozporządzenie Ministra Gospodarki z dnia 6 września 1999 r. w sprawie bezp | Rozporządzenie | obowiązujący | [tak](WDU19990750846/orzecznictwo.md) |
-| [WDU19990740836](WDU19990740836/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 16 sierpn | Rozporządzenie | obowiązujący | [tak](WDU19990740836/orzecznictwo.md) |
 | [WDU19990740833](WDU19990740833/index.md) | Rozporządzenie Ministra Finansów z dnia 7 września 1999 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU19990740828](WDU19990740828/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 8 września 1999 r. w sprawie m | Rozporządzenie | obowiązujący |  |
 | [WDU19990720804](WDU19990720804/index.md) | Ustawa z dnia 24 lipca 1999 r. o szczególnych zasadach, warunkach i trybie  | Ustawa | akt posiada tekst jednolity |  |
@@ -18847,7 +19270,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19990250226](WDU19990250226/index.md) | Rozporządzenie Ministra Rolnictwa i Gospodarki Żywnościowej z dnia 10 marca | Rozporządzenie | obowiązujący | [tak](WDU19990250226/orzecznictwo.md) |
 | [WDU19990250225](WDU19990250225/index.md) | Rozporządzenie Ministra Rolnictwa i Gospodarki Żywnościowej z dnia 9 marca  | Rozporządzenie | obowiązujący |  |
 | [WDU19990250218](WDU19990250218/index.md) | Rozporządzenie Rady Ministrów z dnia 2 marca 1999 r. w sprawie Polskiej Kla | Rozporządzenie | obowiązujący |  |
-| [WDU19990220212](WDU19990220212/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 lutego 1999 r. sygn. akt K. 35/98 | Orzeczenie | obowiązujący |  |
+| [WDU19990220212](WDU19990220212/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 marca 1999 r. sygn. akt K. 35/98 | Orzeczenie | obowiązujący |  |
 | [WDU19990220211](WDU19990220211/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 16 marca 1999 r. sygn. akt SK. 19/98 | Orzeczenie | obowiązujący |  |
 | [WDU19990220208](WDU19990220208/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 marca 1 | Rozporządzenie | obowiązujący |  |
 | [WDU19990210196](WDU19990210196/index.md) | Wyrok Trybunału Konstytucyjnego z dnia 24 lutego 1999 r. sygn. akt SK. 4/98 | Orzeczenie | obowiązujący |  |
@@ -19156,6 +19579,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19940860405](WDU19940860405/index.md) | Obwieszczenie Prezesa Trybunału Konstytucyjnego z dnia 13 lipca 1994 r. o u | Obwieszczenie | obowiązujący |  |
 | [WDU19940860398](WDU19940860398/index.md) | Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb  | Ustawa | akt posiada tekst jednolity | [tak](WDU19940860398/orzecznictwo.md) |
 | [WDU19940860397](WDU19940860397/index.md) | Ustawa z dnia 24 czerwca 1994 r. zmieniająca ustawę o zmianie ustawy o samo | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU19940860396](WDU19940860396/index.md) | Ustawa z dnia 24 czerwca 1994 r. o przedłużeniu kadencji kolegiów odwoławcz | Ustawa | obowiązujący |  |
 | [WDU19940860395](WDU19940860395/index.md) | Ustawa z dnia 10 czerwca 1994 r. o uregulowaniu niektórych praw majątkowych | Ustawa | obowiązujący |  |
 | [WDU19940850388](WDU19940850388/index.md) | Ustawa z dnia 24 czerwca 1994 r. o własności lokali. | Ustawa | akt posiada tekst jednolity | [tak](WDU19940850388/orzecznictwo.md) |
 | [WDU19940840386](WDU19940840386/index.md) | Ustawa z dnia 7 lipca 1994 r. o denominacji złotego. | Ustawa | obowiązujący | [tak](WDU19940840386/orzecznictwo.md) |
@@ -19305,7 +19729,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19890340185](WDU19890340185/index.md) | Ustawa z dnia 29 maja 1989 r. o nadaniu Akademii Rolniczo-Technicznej w Ols | Ustawa | obowiązujący |  |
 | [WDU19890340184](WDU19890340184/index.md) | Ustawa z dnia 29 maja 1989 r. o nadaniu Uniwersytetowi Wrocławskiemu im. Bo | Ustawa | obowiązujący |  |
 | [WDU19890340179](WDU19890340179/index.md) | Ustawa z dnia 29 maja 1989 r. o przebaczeniu i puszczeniu w niepamięć niekt | Ustawa | obowiązujący | [tak](WDU19890340179/orzecznictwo.md) |
-| [WDU19890340178](WDU19890340178/index.md) | Ustawa z dnia 29 maja 1989 r. o przekazaniu dotychczasowych kompetencji Rad | Ustawa | obowiązujący |  |
+| [WDU19890340178](WDU19890340178/index.md) | Ustawa z dnia 29 maja 1989 r. o przekazaniu dotychczasowych kompetencji Rad | Ustawa | obowiązujący | [tak](WDU19890340178/orzecznictwo.md) |
 | [WDU19890320169](WDU19890320169/index.md) | Ustawa z dnia 24 maja 1989 r. o zmianie ustawy o ubezpieczeniu społecznym r | Ustawa | obowiązujący | [tak](WDU19890320169/orzecznictwo.md) |
 | [WDU19890300163](WDU19890300163/index.md) | Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i kartograficzne. | Ustawa | akt posiada tekst jednolity | [tak](WDU19890300163/orzecznictwo.md) |
 | [WDU19890290155](WDU19890290155/index.md) | Ustawa z dnia 17 maja 1989 r. o gwarancjach wolności sumienia i wyznania. | Ustawa | akt posiada tekst jednolity | [tak](WDU19890290155/orzecznictwo.md) |
@@ -19331,7 +19755,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19840550282](WDU19840550282/index.md) | Ustawa z dnia 3 grudnia 1984 r. o uznaniu ważności umów o przekazanie gospo | Ustawa | obowiązujący | [tak](WDU19840550282/orzecznictwo.md) |
 | [WDU19840530272](WDU19840530272/index.md) | Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe. | Ustawa | akt posiada tekst jednolity | [tak](WDU19840530272/orzecznictwo.md) |
 | [WDU19840520268](WDU19840520268/index.md) | Ustawa z dnia 15 listopada 1984 r. o podatku rolnym. | Ustawa | akt posiada tekst jednolity | [tak](WDU19840520268/orzecznictwo.md) |
-| [WDU19840360192](WDU19840360192/index.md) | Ustawa z dnia 21 lipca 1984 r. o amnestii. | Ustawa | obowiązujący |  |
+| [WDU19840360192](WDU19840360192/index.md) | Ustawa z dnia 21 lipca 1984 r. o amnestii. | Ustawa | obowiązujący | [tak](WDU19840360192/orzecznictwo.md) |
 | [WDU19840360191](WDU19840360191/index.md) | Ustawa z dnia 21 lipca 1984 r. o utworzeniu Akademii Medycznej w Bydgoszczy | Ustawa | obowiązujący |  |
 | [WDU19840360190](WDU19840360190/index.md) | Ustawa z dnia 21 lipca 1984 r. o utworzeniu Uniwersytetu Szczecińskiego. | Ustawa | obowiązujący |  |
 | [WDU19840210097](WDU19840210097/index.md) | Ustawa z dnia 6 kwietnia 1984 r. o fundacjach. | Ustawa | akt posiada tekst jednolity | [tak](WDU19840210097/orzecznictwo.md) |
@@ -19418,4 +19842,4 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19310380294](WDU19310380294/index.md) | Ustawa z dnia 17 marca 1931 r. w sprawie przystąpienia Polski do traktatu,  | Ustawa | obowiązujący |  |
 | [WDU19200310178](WDU19200310178/index.md) | Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców | Ustawa | akt posiada tekst jednolity | [tak](WDU19200310178/orzecznictwo.md) |
 
-*19411 aktów • [← Powrót do spisu głównego](../README.md)*
+*19835 aktów • [← Powrót do spisu głównego](../README.md)*

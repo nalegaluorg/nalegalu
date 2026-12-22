@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-07-17 |
 | Data wydania | 2009-08-18 |
-| Ostatnia zmiana | 2026-04-29 |
+| Ostatnia zmiana | 2026-09-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20091301070) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/1070/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -114,13 +114,13 @@ source: pdf
 - **7)** opracowywanie metodyki ustalania wielkości emisji dla poszczególnych rodzajów instalacji lub aktywności oraz metodyki wyznaczania wskaźników emisji na jednostkę wyprodukowanego towaru, zużytego paliwa lub surowca;
 - **8)** opracowywanie wskaźników emisji na jednostkę wyprodukowanego towaru, zużytego paliwa lub surowca;
 - **9)** monitorowanie działań związanych z realizacją projektów wspólnych wdrożeń i projektów mechanizmów czystego rozwoju oraz innych projektów powodujących redukcję lub uniknięcie emisji gazów cieplarnianych;
-- **10)** administrowanie systemem handlu uprawnieniami do emisji gazów cieplarnianych, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, w szczególności: zm.), o systemie handlu uprawnieniami do emisji gazów cieplarnianych, UE L 423 z 15.12.2020, str. 37) i z zatwierdzonym planem monitorowania,
+- **10)** administrowanie systemem handlu uprawnieniami do emisji gazów cieplarnianych, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, oraz wykonywanie zadań związanych z mechanizmem CORSIA, o którym mowa w tej ustawie, w szczególności: zm.), o systemie handlu uprawnieniami do emisji gazów cieplarnianych, UE L 423 z 15.12.2020, str. 37) i z zatwierdzonym planem monitorowania,
     - **a)** prowadzenie, w postaci elektronicznej, bazy danych zawierającej informacje o instalacjach, z których emisja gazów cieplarnianych jest objęta systemem handlu uprawnieniami do emisji gazów cieplarnianych, niezbędne do opracowania projektu wykazu, o którym mowa w art. 26d ust. 1 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, oraz opracowania informacji, o których mowa w art. 64b ust. 6 i art. 70a ust. 3 tej ustawy, a także monitorowanie sposobu wywiązania się przez prowadzących instalacje z obowiązków związanych z systemem,
     - **b)** pełnienie funkcji prowadzącego aukcję uprawnień do emisji w rozumieniu art. 3 pkt 20 rozporządzenia Komisji (UE) nr 1031/2010 z dnia 12 listopada 2010 r. w sprawie harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych na mocy dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady ustanawiającej system handlu przydziałami do emisji gazów cieplarnianych we Wspólnocie (Dz. Urz. UE L 302 z 18.11.2010, str. 1, z późn.
-    - **c)** prowadzenie, w postaci elektronicznej, bazy danych zawierającej informacje o operatorach statków powietrznych wykonujących operacje lotnicze objęte systemem, niezbędne do monitorowania sposobu wywiązania się przez operatorów statków powietrznych z obowiązków związanych z uczestnictwem w systemie,
+    - **c)** prowadzenie, w postaci elektronicznej, bazy danych zawierającej informacje o operatorach statków powietrznych wykonujących operacje lotnicze objęte systemem oraz o operatorach CORSIA wykonujących operacje CORSIA, niezbędne do monitorowania sposobu wywiązania się przez operatorów statków powietrznych lub operatorów CORSIA z obowiązków związanych z uczestnictwem w systemie oraz mechanizmie CORSIA,
     - **d)** obliczanie całkowitej rocznej liczby uprawnień do emisji dla instalacji, o której mowa w art. 25 ust. 2 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych,
     - **e)** opiniowanie planów monitorowania wielkości emisji i planów poboru próbek, o których mowa w art. 54 ust. 2 ustawy z dnia 12 czerwca 2015 r.
-    - **f)** opiniowanie planów monitorowania w zakresie emisji z operacji lotniczych, dokumentów uzupełniających i informacji, o których mowa w art. 74 ust. 1 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych oraz uproszczonych planów monitorowania w zakresie emisji z operacji lotniczych i planów monitorowania odnoszących się do monitorowania i raportowania w zakresie danych dotyczących tonokilometrów, o których mowa w art. 74 ust. 2 i 3 tej ustawy,
+    - **f)** opiniowanie planów monitorowania emisji z operacji lotniczych, dokumentów uzupełniających i informacji, o których mowa w art. 74 ust. 1 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, oraz uproszczonych planów monitorowania emisji z operacji lotniczych, o których mowa w art. 74 ust. 2 tej ustawy,
     - **g)** sprawdzanie wniosków o przydział uprawnień do emisji dla instalacji nowej,
     - **h)** sprawdzanie informacji w zakresie znaczącego zmniejszenia zdolności produkcyjnej,
     - **i)** opracowywanie wykazu instalacji, które zaprzestały działalności,
@@ -131,7 +131,7 @@ source: pdf
     - **n)** udzielanie wyjaśnień, opracowywanie materiałów informacyjnych i szkoleniowych oraz prowadzenie szkoleń dotyczących funkcjonowania systemu,
     - **o)** współpraca z organami administracji publicznej w zakresie związanym z funkcjonowaniem systemu oraz realizacją zobowiązań międzynarodowych w zakresie systemu,
     - **p)** opiniowanie, na wniosek ministra właściwego do spraw klimatu, projektów aktów prawnych i dokumentów dotyczących funkcjonowania systemu,
-    - **q)** sporządzanie wykazów prowadzących instalacje oraz operatorów statków powietrznych, którzy naruszyli obowiązki związane z uczestnictwem w systemie, i przekazywanie ich właściwym organom, stosownie do art. 94–97 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych;
+    - **q)** sporządzanie wykazów prowadzących instalacje oraz operatorów statków powietrznych, którzy naruszyli obowiązki związane z uczestnictwem w systemie, i przekazywanie ich właściwym organom, stosownie do art. 94, art. 96 i art. 97 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych;
     - **r)** (uchylona)
     - **s)** (uchylona)
     - **t)** (uchylona) 10a) monitorowanie działań w zakresie polityki klimatycznej, a także przygotowywanie analiz, przeglądów i ocen jej funkcjonowania;
@@ -1539,9 +1539,5 @@ source: pdf
 
 **Art. 61.** Przepisy wykonawcze wydane na podstawie art. 286 ust. 3 ustawy zmienianej w art. 56 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 286 ust. 6 ustawy zmienianej w art. 56 .
 
-**Art. 62.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia , z wyjątkiem art. 56 pkt 7, 7a i 10a, które wchodzą w życie z dniem 1 stycznia 2019 r.
-
-## Załączniki do ustawy z dnia 17 2009 r.
-
-(Dz. U. z 2026 r. poz. 526) Załącznik Załącznik Załącznik
+**Art. 62.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia , z wyjątkiem art. 56 pkt 7, 7a i 10a, które wchodzą w życie z dniem 1 stycznia 2019 r. Załączniki do ustawy z dnia 17 2009 r. (Dz. U. z 2026 r. poz. 526) Załącznik Załącznik Załącznik
 

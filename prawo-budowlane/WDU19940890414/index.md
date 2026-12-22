@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1994-07-07 |
 | Data wydania | 1994-07-07 |
-| Ostatnia zmiana | 2026-05-27 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940890414) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1994/414/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -46,7 +46,15 @@ source: pdf
 - **1)** obiekcie budowlanym – należy przez to rozumieć budynek, budowlę bądź obiekt małej architektury, wraz z instalacjami zapewniającymi możliwość użytkowania obiektu zgodnie z jego przeznaczeniem, wzniesiony z użyciem wyrobów budowlanych;
 - **2)** budynku – należy przez to rozumieć taki obiekt budowlany, który jest trwale związany z gruntem, wydzielony z przestrzeni za pomocą przegród budowlanych oraz posiada fundamenty i dach;
 - **2a)** budynku mieszkalnym jednorodzinnym – należy przez to rozumieć budynek wolno stojący albo budynek w zabudowie bliźniaczej, szeregowej lub grupowej, służący zaspokajaniu potrzeb mieszkaniowych, stanowiący konstrukcyjnie samodzielną całość, w którym dopuszcza się wydzielenie niewięcej niż dwóch lokali mieszkalnych albo jednego lokalu mieszkalnego i lokalu użytkowego o powierzchni całkowitej nieprzekraczającej 30 % powierzchni całkowitej budynku;
-- **2b)** budynku mieszkalnym – należy przez to rozumieć: a) budynek mieszkalny wielorodzinny, b) budynek mieszkalny jednorodzinny; 2c) budynku mieszkalnym wielorodzinnym – należy przez to rozumieć budynek służący zaspokajaniu potrzeb mieszkaniowych niebędący budynkiem mieszkalnym jednorodzinnym; 2d) budynku gospodarczym – należy przez to rozumieć budynek przeznaczony do niezawodowego wykonywania prac warsztatowych oraz do przechowywania materiałów, narzędzi, sprzętu i płodów rolnych; 2e) budynku użyteczności publicznej – należy przez to rozumieć budynek przeznaczony na potrzeby administracji publicznej, wymiaru sprawiedliwości, kultury, kultu religijnego, oświaty, szkolnictwa wyższego, nauki, wychowania, działalności leczniczej, społecznej lub socjalnej, obsługi bankowej, handlu, gastronomii, usług, w tym usług farmaceutycznych, pocztowych lub telekomunikacyjnych, turystyki, sportu i rekreacji lub obsługi pasażerów w transporcie kolejowym, drogowym, lotniczym, morskim lub wodnym śródlądowym oraz inny budynek przeznaczony do spełniania podobnych funkcji; za budynek użyteczności publicznej uznaje się także budynek biurowy, z wyłączeniem budynków zlokalizowanych na terenach zamkniętych określonych decyzją Ministra Obrony Narodowej, w których nie są realizowane zadania użyteczności publicznej; 2f) budynku zamieszkania zbiorowego – należy przez to rozumieć budynek przeznaczony do okresowego pobytu ludzi, w szczególności hotel, motel, pensjonat, dom wypoczynkowy, dom wycieczkowy, schronisko młodzieżowe, schronisko, internat, dom studencki, budynek koszarowy, budynek zakwaterowania na terenie zakładu karnego, aresztu śledczego, zakładu poprawczego lub schroniska dla nieletnich lub budynek socjalny, a także budynek przeznaczony do stałego pobytu ludzi, w szczególności placówkę opiekuńczo-wychowawczą, z wyłączeniem placówki opiekuńczo-wychowawczej typu rodzinnego, dom rencisty i dom zakonny; 2g) budynku rekreacji indywidualnej – należy przez to rozumieć budynek przeznaczony do okresowego wypoczynku;
+- **2b)** budynku mieszkalnym – należy przez to rozumieć:
+    - **a)** budynek mieszkalny wielorodzinny,
+    - **b)** budynek mieszkalny jednorodzinny;
+
+- **2c)** budynku mieszkalnym wielorodzinnym – należy przez to rozumieć budynek służący zaspokajaniu potrzeb mieszkaniowych niebędący budynkiem mieszkalnym jednorodzinnym;
+- **2d)** budynku gospodarczym – należy przez to rozumieć budynek przeznaczony do niezawodowego wykonywania prac warsztatowych oraz do przechowywania materiałów, narzędzi, sprzętu i płodów rolnych;
+- **2e)** budynku użyteczności publicznej – należy przez to rozumieć budynek przeznaczony na potrzeby administracji publicznej, wymiaru sprawiedliwości, kultury, kultu religijnego, oświaty, szkolnictwa wyższego, nauki, wychowania, działalności leczniczej, społecznej lub socjalnej, obsługi bankowej, handlu, gastronomii, usług, w tym usług farmaceutycznych, pocztowych lub telekomunikacyjnych, turystyki, sportu i rekreacji lub obsługi pasażerów w transporcie kolejowym, drogowym, lotniczym, morskim lub wodnym śródlądowym oraz inny budynek przeznaczony do spełniania podobnych funkcji; za budynek użyteczności publicznej uznaje się także budynek biurowy, z wyłączeniem budynków zlokalizowanych na terenach zamkniętych określonych decyzją Ministra Obrony Narodowej, w których nie są realizowane zadania użyteczności publicznej;
+- **2f)** budynku zamieszkania zbiorowego – należy przez to rozumieć budynek przeznaczony do okresowego pobytu ludzi, w szczególności hotel, motel, pensjonat, dom wypoczynkowy, dom wycieczkowy, schronisko młodzieżowe, schronisko, internat, dom studencki, budynek koszarowy, budynek zakwaterowania na terenie zakładu karnego, aresztu śledczego, zakładu poprawczego lub schroniska dla nieletnich lub budynek socjalny, a także budynek przeznaczony do stałego pobytu ludzi, w szczególności placówkę opiekuńczo-wychowawczą, z wyłączeniem placówki opiekuńczo-wychowawczej typu rodzinnego, dom rencisty i dom zakonny;
+- **2g)** budynku rekreacji indywidualnej – należy przez to rozumieć budynek przeznaczony do okresowego wypoczynku;
 - **3)** budowli – należy przez to rozumieć każdy obiekt budowlany niebędący budynkiem lub obiektem małej architektury, jak: obiekty liniowe, lotniska, mosty, wiadukty, estakady, tunele, przepusty, sieci techniczne, wolno stojące maszty antenowe, wolno stojące trwale związane z gruntem tablice reklamowe i urządzenia reklamowe, budowle ziemne, obronne (fortyfikacje), ochronne, hydrotechniczne, zbiorniki, wolno stojące instalacje przemysłowe lub urządzenia techniczne, oczyszczalnie ścieków, składowiska odpadów, stacje uzdatniania wody, konstrukcje oporowe, nadziemne i podziemne przejścia dla pieszych, sieci uzbrojenia terenu, budowle sportowe, cmentarze, pomniki, a także części budowlane urządzeń technicznych (kotłów, pieców przemysłowych, elektrowni jądrowych, elektrowni wiatrowych, biogazowni, biogazowni rolniczej, biometanowni i innych urządzeń), oraz fundamenty pod maszyny i urządzenia, w tym pod morskie turbiny wiatrowe oraz stacje elektroenergetyczne zlokalizowane na morzu, jako odrębne pod względem technicznym części przedmiotów składających się na całość użytkową;
 - **3a)** obiekcie liniowym – należy przez to rozumieć obiekt budowlany, którego charakterystycznym parametrem jest długość, w szczególności droga wraz ze zjazdami, droga kolejowa, wodociąg, kanał, gazociąg, ciepłociąg, rurociąg, linia i trakcja elektroenergetyczna, linia kablowa nadziemna i, umieszczona bezpośrednio w ziemi, podziemna, wał przeciwpowodziowy oraz kanalizacja kablowa, przy czym kable zainstalowane w kanalizacji kablowej, kable zainstalowane w kanale technologicznym oraz kable telekomunikacyjne dowieszone do już istniejącej linii kablowej nadziemnej nie stanowią obiektu budowlanego lub jego części ani urządzenia budowlanego;
 - **4)** obiekcie małej architektury – należy przez to rozumieć niewielkie obiekty, a w szczególności:
@@ -76,8 +84,12 @@ source: pdf
 - **19)** organie samorządu zawodowego – należy przez to rozumieć organy określone w ustawie z dnia 15 grudnia 2000 r. o samorządach zawodowych architektów oraz inżynierów budownictwa (Dz. U. z 2025 r. poz. 1783);
 - **20)** obszarze oddziaływania obiektu – należy przez to rozumieć teren wyznaczony w otoczeniu obiektu budowlanego na podstawie przepisów odrębnych, wprowadzających związane z tym obiektem ograniczenia w zabudowie tego terenu;
 - **21)** (uchylony)
-- **22)** (uchylony) 23) (uchylony)
-- **24)** zabudowie jednorodzinnej – należy przez to rozumieć jeden budynek mieszkalny jednorodzinny lub zespół takich budynków, wraz z garażami lub budynkami gospodarczymi; 25) zabudowie zagrodowej – należy przez to rozumieć budynki mieszkalne jednorodzinne oraz obiekty gospodarcze lub inwentarskie związane z produkcją rolną w ramach istniejącej działki siedliskowej, w rodzinnych gospodarstwach rolnych, hodowlanych lub ogrodniczych oraz w gospodarstwach leśnych; 26) działce budowlanej – należy przez to rozumieć działkę budowlaną w rozumieniu art. 2 pkt 12 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, z późn. zm. ); 27) magazynie energii elektrycznej – należy przez to rozumieć magazyn energii elektrycznej w rozumieniu art. 3 pkt 10k ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43), a także instalację umożliwiającą magazynowanie energii elektrycznej i wprowadzenie jej do instalacji elektrycznej obiektu budowlanego lub bezpośrednie zasilanie urządzeń budowlanych.
+- **22)** (uchylony)
+- **23)** (uchylony)
+- **24)** zabudowie jednorodzinnej – należy przez to rozumieć jeden budynek mieszkalny jednorodzinny lub zespół takich budynków, wraz z garażami lub budynkami gospodarczymi;
+- **25)** zabudowie zagrodowej – należy przez to rozumieć budynki mieszkalne jednorodzinne oraz obiekty gospodarcze lub inwentarskie związane z produkcją rolną w ramach istniejącej działki siedliskowej, w rodzinnych gospodarstwach rolnych, hodowlanych lub ogrodniczych oraz w gospodarstwach leśnych;
+- **26)** działce budowlanej – należy przez to rozumieć działkę budowlaną w rozumieniu art. 2 pkt 12 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, z późn. zm. );
+- **27)** magazynie energii elektrycznej – należy przez to rozumieć magazyn energii elektrycznej w rozumieniu art. 3 pkt 10k ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43), a także instalację umożliwiającą magazynowanie energii elektrycznej i wprowadzenie jej do instalacji elektrycznej obiektu budowlanego lub bezpośrednie zasilanie urządzeń budowlanych.
 
 **Art. 4.** Każdy ma prawo zabudowy nieruchomości gruntowej, jeżeli wykaże prawo do dysponowania nieruchomością na cele budowlane, pod warunkiem zgodności zamierzenia budowlanego z przepisami.
 
@@ -208,13 +220,17 @@ source: pdf
 
 5. Odstępstwa, o którym mowa w ust. 1, nie dopuszcza się w postępowaniach, o których mowa w rozdziale 5b.
 
-6. W przypadku nadbudowy, rozbudowy, przebudowy lub zmiany sposobu użytkowania istniejących obiektów budowlanych oraz w przypadku dostosowywania tych obiektów do wymagań ochrony przeciwpożarowej, w szczególności przy usuwaniu stanu zagrożenia życia ludzi, rozwiązania zamienne w stosunku do wymagań ochrony przeciwpożarowej stosuje się na podstawie zgody udzielonej w postanowieniu, o którym mowa w art. 6a ust. 2 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej, bez wymogu uzyskiwania zgody na odstępstwo, o której mowa w ust. 2. <7. W przypadku przebudowy lub zmiany sposobu użytkowania istniejących obiektów budowlanych rozwiązania zamienne w stosunku do wymagań w zakresie ochrony:
+6. W przypadku nadbudowy, rozbudowy, przebudowy lub zmiany sposobu użytkowania istniejących obiektów budowlanych oraz w przypadku dostosowywania tych obiektów do wymagań ochrony przeciwpożarowej, w szczególności przy usuwaniu stanu zagrożenia życia ludzi, rozwiązania zamienne w stosunku do wymagań ochrony przeciwpożarowej stosuje się na podstawie zgody udzielonej w postanowieniu, o którym mowa w art. 6a ust. 2 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej, bez wymogu uzyskiwania zgody na odstępstwo, o której mowa w ust. 2.
+
+7. W przypadku przebudowy lub zmiany sposobu użytkowania istniejących obiektów budowlanych rozwiązania zamienne w stosunku do wymagań w zakresie ochrony:
 
 - **1)** higieny i zdrowia – stosuje się na podstawie zgody państwowego wojewódzkiego inspektora sanitarnego,
 - **2)** środowiska – stosuje się na podstawie pozytywnej opinii wojewódzkiego inspektora ochrony środowiska,
 - **3)** bezpieczeństwa i higieny pracy – stosuje się na podstawie zgody właściwego państwowego wojewódzkiego inspektora sanitarnego wydanej w porozumieniu z właściwym okręgowym inspektorem pracy – bez wymogu uzyskiwania zgody na odstępstwo, o której mowa w ust. 2.
 
 8. Rozwiązania zamienne, o których mowa w ust. 7, po spełnieniu określonych warunków zamiennych nie mogą powodować zagrożenia życia ludzi lub bezpieczeństwa mienia, a w stosunku do obiektów użyteczności publicznej i mieszkaniowego budownictwa wielorodzinnego – ograniczenia dostępności dla potrzeb osób ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami, oraz nie mogą powodować pogorszenia warunków zdrowotno-sanitarnych i użytkowych, a także stanu środowiska.
+
+**Art. 9a.** Przepisów art. 9 nie stosuje się do gazociągu bezpośredniego w rozumieniu art. 3 pkt 11e ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne służącego do dostarczania biogazu, biogazu rolniczego lub biometanu.
 
 **Art. 10.** Wyroby wytworzone w celu zastosowania w obiekcie budowlanym w sposób trwały o właściwościach użytkowych umożliwiających prawidłowo zaprojektowanym i wykonanym obiektom budowlanym spełnienie podstawowych wymagań, można stosować przy wykonywaniu robót budowlanych wyłącznie, jeżeli wyroby te zostały wprowadzone do obrotu lub udostępnione na rynku krajowym zgodnie z przepisami odrębnymi, a w przypadku wyrobów budowlanych – również zgodnie z zamierzonym zastosowaniem.
 
@@ -320,6 +336,8 @@ source: pdf
 7. Podstawę do wykonywania samodzielnych funkcji technicznych w budownictwie stanowi wpis na listę członków właściwej izby samorządu zawodowego potwierdzony zaświadczeniem wydanym przez tę izbę z określonym w nim terminem ważności.
 
 7a. Wymogu w zakresie przedkładania zaświadczenia, o którym mowa w ust. 7, nie stosuje się w stosunku do osób wpisanych do centralnego rejestru osób posiadających uprawnienia budowlane.
+
+7b. Osoba zawieszona w prawach członka izby samorządu zawodowego nie może wykonywać samodzielnej funkcji technicznej w budownictwie, w okresie zawieszenia.
 
 8. (uchylony)
 
@@ -887,7 +905,7 @@ source: pdf
 7. Roboty budowlane, o których mowa w ust. 1–4, wykonywane:
 
 - **1)** przy obiekcie budowlanym wpisanym do rejestru zabytków – wymagają decyzji o pozwoleniu na budowę,
-- **2)** na obszarze wpisanym do rejestru zabytków – wymagają dokonania zgłoszenia [– przy czym do wniosku o decyzję o pozwoleniu na budowę oraz zgłoszenia należy dołączyć pozwolenie właściwego wojewódzkiego konserwatora zabytków wydane na podstawie przepisów o ochronie zabytków i opiece nad zabytkami.] <– przy czym do wniosku o decyzję o pozwoleniu na budowę oraz zgłoszenia należy dołączyć pozwolenie właściwego wojewódzkiego konserwatora zabytków wydane na podstawie przepisów o ochronie zabytków i opiece nad zabytkami albo zaświadczenie wojewódzkiego konserwatora zabytków o dokonaniu zgłoszenia na podstawie przepisów o ochronie zabytków i opiece nad zabytkami, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu.>
+- **2)** na obszarze wpisanym do rejestru zabytków – wymagają dokonania zgłoszenia – przy czym do wniosku o decyzję o pozwoleniu na budowę oraz zgłoszenia należy dołączyć pozwolenie właściwego wojewódzkiego konserwatora zabytków wydane na podstawie przepisów o ochronie zabytków i opiece nad zabytkami albo zaświadczenie wojewódzkiego konserwatora zabytków o dokonaniu zgłoszenia na podstawie przepisów o ochronie zabytków i opiece nad zabytkami, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu.
 
 8. Przepisów ust. 6 i 7 nie stosuje się do przedsięwzięć, o których mowa w ust. 1 pkt 7, polegających na budowie i przebudowie przenośnych wolno stojących masztów antenowych, w przypadku, gdy inwestorem jest przedsiębiorca telekomunikacyjny lub podmiot, o którym mowa w art. 2 pkt 87 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252).
 
@@ -1268,7 +1286,8 @@ source: pdf
 
 - **1)** zgodność projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego z:
     - **a)** ustaleniami miejscowego planu zagospodarowania przestrzennego i innymi aktami prawa miejscowego albo decyzji o warunkach zabudowy i zagospodarowania terenu w przypadku braku miejscowego planu,
-    - **b)** wymaganiami ochrony środowiska, w szczególności określonymi w decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, [c) ustaleniami uchwały o ustaleniu lokalizacji inwestycji mieszkaniowej;]
+    - **b)** wymaganiami ochrony środowiska, w szczególności określonymi w decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko,
+    - **c)** (uchylona)
 
 - **2)** zgodność projektu zagospodarowania działki lub terenu z przepisami, w tym techniczno-budowlanymi;
 - **3)** kompletność projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego, w tym dołączenie:
@@ -1382,7 +1401,7 @@ source: pdf
 - **3)** warunków niezbędnych do korzystania z obiektu budowlanego przez osoby niepełnosprawne, o których mowa w art. 1 Konwencji o prawach osób niepełnosprawnych, sporządzonej w Nowym Jorku dnia 13 grudnia 2006 r., w tym osoby starsze;
 - **4)** zmiany zamierzonego sposobu użytkowania obiektu budowlanego lub jego części;
 - **5)** ustaleń miejscowego planu zagospodarowania przestrzennego, innych aktów prawa miejscowego lub decyzji o warunkach zabudowy i zagospodarowania terenu;
-- **6)** [wymagającym uzyskania lub zmiany decyzji, pozwoleń lub uzgodnień, które są wymagane do uzyskania decyzji o pozwoleniu na budowę lub do dokonania zgłoszenia:] <wymagającym uzyskania lub zmiany decyzji, pozwoleń, uzgodnień lub zgłoszeń, które są wymagane do uzyskania decyzji o pozwoleniu na budowę lub do dokonania zgłoszenia:>
+- **6)** wymagającym uzyskania lub zmiany decyzji, pozwoleń, uzgodnień lub zgłoszeń, które są wymagane do uzyskania decyzji o pozwoleniu na budowę lub do dokonania zgłoszenia:
     - **a)** budowy, o której mowa w art. 29 ust. 1 pkt 1–4, lub
     - **b)** przebudowy, o której mowa w art. 29 ust. 3 pkt 1 lit. a, oraz instalowania, o którym mowa w art. 29 ust. 3 pkt 3 lit. d;
 
@@ -1392,7 +1411,8 @@ source: pdf
 
 - **1)** pkt 1 nie stosuje się do urządzeń budowlanych oraz obiektów małej architektury;
 - **2)** pkt 6 nie stosuje się w zakresie odstąpienia od:
-    - **a)** projektowanych warunków ochrony przeciwpożarowej, jeżeli odstąpienie zostało uzgodnione pod względem ochrony przeciwpożarowej, [b) wymagań zawartych w pozwoleniu właściwego konserwatora zabytków wydanego na podstawie przepisów o ochronie zabytków i opiece nad zabytkami, jeżeli odstąpienie zostało uzgodnione z właściwym wojewódzkim konserwatorem zabytków.] <b) wymagań zawartych w pozwoleniu właściwego konserwatora zabytków wydanym na podstawie przepisów o ochronie zabytków i opiece nad zabytkami albo od treści zgłoszenia dokonanego do wojewódzkiego konserwatora zabytków, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu, jeżeli odstąpienie zostało uzgodnione z właściwym wojewódzkim konserwatorem zabytków.>
+    - **a)** projektowanych warunków ochrony przeciwpożarowej, jeżeli odstąpienie zostało uzgodnione pod względem ochrony przeciwpożarowej,
+    - **b)** wymagań zawartych w pozwoleniu właściwego konserwatora zabytków wydanym na podstawie przepisów o ochronie zabytków i opiece nad zabytkami albo od treści zgłoszenia dokonanego do wojewódzkiego konserwatora zabytków, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu, jeżeli odstąpienie zostało uzgodnione z właściwym wojewódzkim konserwatorem zabytków.
     - **c)** (uchylona)
 
 6. Projektant dokonuje kwalifikacji zamierzonego odstąpienia od projektu zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego lub innych warunków decyzji o pozwoleniu na budowę, a w przypadku uznania, że jest ono nieistotne, dołącza do dokumentacji budowy odpowiednie informacje (rysunek i opis) dotyczące tego odstąpienia. Nieistotne odstąpienie od zatwierdzonego projektu zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego, lub innych warunków decyzji o pozwoleniu na budowę nie wymaga uzyskania decyzji o zmianie pozwolenia na budowę oraz ponownego zgłoszenia.
@@ -1447,7 +1467,15 @@ source: pdf
 
 4. Przepisy ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko wskazują przypadki, gdy informacje o wydanych decyzjach o pozwoleniu na budowę podaje się do publicznej wiadomości oraz gdy dane o tych decyzjach zamieszcza się w publicznie dostępnych wykazach.
 
-**Art. 39.** [1. Prowadzenie robót budowlanych przy obiekcie budowlanym wpisanym do rejestru zabytków lub na obszarze wpisanym do rejestru zabytków wymaga, przed wydaniem decyzji o pozwoleniu na budowę, uzyskania pozwolenia na prowadzenie tych robót, wydanego przez właściwego wojewódzkiego konserwatora zabytków.] <1. Prowadzenie robót budowlanych przy obiekcie budowlanym wpisanym do rejestru zabytków lub na obszarze wpisanym do rejestru zabytków wymaga, przed wydaniem decyzji o pozwoleniu na budowę albo przed dokonaniem zgłoszenia właściwemu organowi administracji architektoniczno-budowlanej, uzyskania odpowiednio pozwolenia na prowadzenie tych robót wydanego przez właściwego wojewódzkiego konserwatora zabytków albo dokonania do wojewódzkiego konserwatora zabytków zgłoszenia prowadzenia robót, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu.> 2. Decyzja o pozwoleniu na rozbiórkę obiektu budowlanego wpisanego do rejestru zabytków może być wydana po uzyskaniu decyzji Generalnego Konserwatora Zabytków działającego w imieniu ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego o skreśleniu tego obiektu z rejestru zabytków. 3. W stosunku do obiektów budowlanych oraz obszarów niewpisanych do rejestru zabytków, a ujętych w gminnej ewidencji zabytków, pozwolenie na budowę lub rozbiórkę obiektu budowlanego wydaje organ administracji architektonicznobudowlanej w uzgodnieniu z wojewódzkim konserwatorem zabytków. 4. Wojewódzki konserwator zabytków jest obowiązany zająć stanowisko w sprawie wniosku o pozwolenie na budowę lub rozbiórkę obiektów budowlanych, o których mowa w ust. 3, w terminie 30 dni od dnia jego doręczenia. Niezajęcie stanowiska w tym terminie uznaje się jako brak zastrzeżeń do przedstawionych we wniosku rozwiązań projektowych.
+**Art. 39.**
+
+1. Prowadzenie robót budowlanych przy obiekcie budowlanym wpisanym do rejestru zabytków lub na obszarze wpisanym do rejestru zabytków wymaga, przed wydaniem decyzji o pozwoleniu na budowę albo przed dokonaniem zgłoszenia właściwemu organowi administracji architektoniczno-budowlanej, uzyskania odpowiednio pozwolenia na prowadzenie tych robót wydanego przez właściwego wojewódzkiego konserwatora zabytków albo dokonania do wojewódzkiego konserwatora zabytków zgłoszenia prowadzenia robót, wobec którego wojewódzki konserwator zabytków nie wniósł sprzeciwu.
+
+2. Decyzja o pozwoleniu na rozbiórkę obiektu budowlanego wpisanego do rejestru zabytków może być wydana po uzyskaniu decyzji Generalnego Konserwatora Zabytków działającego w imieniu ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego o skreśleniu tego obiektu z rejestru zabytków.
+
+3. W stosunku do obiektów budowlanych oraz obszarów niewpisanych do rejestru zabytków, a ujętych w gminnej ewidencji zabytków, pozwolenie na budowę lub rozbiórkę obiektu budowlanego wydaje organ administracji architektonicznobudowlanej w uzgodnieniu z wojewódzkim konserwatorem zabytków.
+
+4. Wojewódzki konserwator zabytków jest obowiązany zająć stanowisko w sprawie wniosku o pozwolenie na budowę lub rozbiórkę obiektów budowlanych, o których mowa w ust. 3, w terminie 30 dni od dnia jego doręczenia. Niezajęcie stanowiska w tym terminie uznaje się jako brak zastrzeżeń do przedstawionych we wniosku rozwiązań projektowych.
 
 **Art. 39a.** Budowa obiektu budowlanego, tymczasowego obiektu budowlanego i urządzenia budowlanego na obszarze Pomnika Zagłady lub jego strefy ochronnej w rozumieniu ustawy z dnia 7 maja 1999 r. o ochronie terenów byłych hitlerowskich obozów zagłady (Dz. U. z 2015 r. poz. 2120) wymaga, przed wydaniem decyzji o pozwoleniu na budowę, uzyskania zgody właściwego wojewody.
 
@@ -1942,10 +1970,15 @@ source: pdf
 
 **Art. 48b.**
 
-1. W przypadku złożenia wniosku o legalizację organ nadzoru budowlanego nakłada, w drodze postanowienia, obowiązek przedłożenia dokumentów legalizacyjnych w terminie niekrótszym niż 60 dni od dnia doręczenia tego postanowienia. 2. W przypadku budowy wymagającej decyzji o pozwoleniu na budowę lub w przypadku budowy, o której mowa w art. 29 ust. 1 pkt 1–3, do dokumentów legalizacyjnych należą: [1) zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z ustaleniami: obowiązującego miejscowego planu zagospodarowania przestrzennego i innymi aktami prawa miejscowego albo decyzji o warunkach zabudowy i zagospodarowania terenu, w przypadku braku obowiązującego planu zagospodarowania przestrzennego lub uchwał w sprawie ustalenia lokalizacji inwestycji mieszkaniowej lub towarzyszącej;]
+1. W przypadku złożenia wniosku o legalizację organ nadzoru budowlanego nakłada, w drodze postanowienia, obowiązek przedłożenia dokumentów legalizacyjnych w terminie niekrótszym niż 60 dni od dnia doręczenia tego postanowienia.
+
+2. W przypadku budowy wymagającej decyzji o pozwoleniu na budowę lub w przypadku budowy, o której mowa w art. 29 ust. 1 pkt 1–3, do dokumentów legalizacyjnych należą:
 
 - **1)** zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z ustaleniami: obowiązującego miejscowego planu zagospodarowania przestrzennego i innymi aktami prawa miejscowego albo decyzji o warunkach zabudowy i zagospodarowania terenu, w przypadku braku obowiązującego planu zagospodarowania przestrzennego;
-- **2)** dokumenty, o których mowa w art. 33 ust. 2 pkt 1, 2 i 4, oraz dwa egzemplarze projektu technicznego. 3. W przypadku budowy innej niż budowa wymagająca decyzji o pozwoleniu na budowę lub budowy innej niż budowa, o której mowa w art. 29 ust. 1 pkt 1–3, do dokumentów legalizacyjnych należą: [1) zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z ustaleniami obowiązującego miejscowego planu zagospodarowania przestrzennego i innymi aktami prawa miejscowego albo decyzji o warunkach zabudowy i zagospodarowania terenu, w przypadku braku obowiązującego planu zagospodarowania przestrzennego lub uchwał w sprawie ustalenia lokalizacji inwestycji mieszkaniowej lub towarzyszącej;]
+- **2)** dokumenty, o których mowa w art. 33 ust. 2 pkt 1, 2 i 4, oraz dwa egzemplarze projektu technicznego.
+
+3. W przypadku budowy innej niż budowa wymagająca decyzji o pozwoleniu na budowę lub budowy innej niż budowa, o której mowa w art. 29 ust. 1 pkt 1–3, do dokumentów legalizacyjnych należą:
+
 - **1)** zaświadczenie wójta, burmistrza albo prezydenta miasta o zgodności budowy z ustaleniami obowiązującego miejscowego planu zagospodarowania przestrzennego i innymi aktami prawa miejscowego albo decyzji o warunkach zabudowy i zagospodarowania terenu, w przypadku braku obowiązującego planu zagospodarowania przestrzennego;
 - **2)** oświadczenie, o którym mowa w art. 32 ust. 4 pkt 2;
 - **3)** projekt zagospodarowania działki lub terenu.
@@ -3574,7 +3607,7 @@ source: pdf
 
 5. Zakaz wykonywania samodzielnej funkcji technicznej w budownictwie określa się w latach i miesiącach. Kara biegnie od dnia, w którym decyzja o ukaraniu z tytułu odpowiedzialności zawodowej w budownictwie stała się ostateczna.
 
-6. Osobie ukaranej z jednoczesnym nałożeniem obowiązku złożenia egzaminu, która w wyznaczonym terminie egzaminu nie zdała, wyznacza się termin dodatkowy, niekrótszy niż 3 miesiące i niedłuższy niż 6 miesięcy. W przypadku nieuzyskania oceny pozytywnej w terminie dodatkowym, stwierdza się utratę uprawnień do pełnienia samodzielnej funkcji technicznej w budownictwie.
+6. Osobie ukaranej z jednoczesnym nałożeniem obowiązku złożenia egzaminu, która w wyznaczonym terminie egzaminu nie zdała, właściwa okręgowa komisja kwalifikacyjna izby samorządu zawodowego wyznacza termin dodatkowy, niekrótszy niż 3 miesiące i niedłuższy niż 6 miesięcy. W przypadku nieuzyskania oceny pozytywnej w terminie dodatkowym, właściwy okręgowy sąd dyscyplinarny stwierdza utratę uprawnień budowlanych w specjalności i zakresie, które były objęte egzaminem.
 
 **Art. 97.**
 
@@ -3597,7 +3630,9 @@ source: pdf
 - **1)** jednostce organizacyjnej zatrudniającej osobę ukaraną;
 - **2)** właściwemu stowarzyszeniu;
 - **3)** organowi, który wydał ukaranemu uprawnienia do pełnienia samodzielnej funkcji technicznej w budownictwie.
-- **4)** (uchylony)
+- **4)** (uchylony) 1a. Właściwej okręgowej radzie izby samorządu zawodowego niezwłocznie doręcza się odpis ostatecznej decyzji:
+- **1)** o ukaraniu zakazem wykonywania samodzielnej funkcji technicznej w budownictwie w przypadku, o którym mowa w art. 96 ust. 1 pkt 3;
+- **2)** stwierdzającej utratę uprawnień budowlanych w przypadku, o którym mowa w art. 96 ust. 6.
 
 2. Dane identyfikujące decyzję o ukaraniu z tytułu odpowiedzialności zawodowej w budownictwie oraz dane dotyczące osoby ukaranej podlegają wpisowi do centralnego rejestru ukaranych z tytułu odpowiedzialności zawodowej w budownictwie.
 
@@ -3630,6 +3665,26 @@ source: pdf
 4. W przypadku stwierdzenia nieprawidłowości w zakresie informacji o zatarciu kary przekazanej za pomocą systemu e-CRUB, Główny Inspektor Nadzoru Budowlanego występuje do organu, o którym mowa w ust. 1, o weryfikację informacji, wskazując stwierdzone nieprawidłowości, które wymagają wyjaśnienia.
 
 **Art. 102.** (uchylony)
+
+#### Rozdział 10a Przepisy epizodyczne
+
+**Art. 102a.**
+
+1. W okresie 18 miesięcy od dnia 20 września 2026 r. projekt zagospodarowania działki lub terenu lub projekt architektoniczno-budowlany, może zostać sporządzony zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1, obowiązującymi do dnia 19 września 2026 r. do:
+
+- **1)** wniosku o pozwolenie na budowę,
+- **2)** wniosku o wydanie odrębnej decyzji o zatwierdzeniu projektu zagospodarowania działki lub terenu lub projektu architektoniczno-budowlanego,
+- **3)** zgłoszenia budowy – po złożeniu organowi prowadzącemu postępowanie oświadczenia inwestora o stosowaniu tych przepisów.
+
+2. W przypadku złożenia przez inwestora oświadczenia, o którym mowa w ust. 1, inwestor sporządza projekt techniczny zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1, obowiązującymi do dnia 19 września 2026 r.
+
+3. Przepis ust. 1 stosuje się także do dokumentów legalizacyjnych, o których mowa w art. 48b ust. 2 i 3, oraz wykonania obowiązku, o którym mowa w art. 51 ust. 1 pkt 3.
+
+4. W przypadku złożenia przez inwestora oświadczenia, o którym mowa w ust. 1, przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. stosuje się do decyzji administracyjnych dotyczących całego zamierzenia budowlanego.
+
+**Art. 102b.** W okresie 18 miesięcy od dnia 20 września 2026 r. inwestor może stosować przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. do budowy, o której mowa w art. 29 ust. 2, oraz wykonywania robót budowlanych, o których mowa w art. 29 ust. 4.
+
+**Art. 102c.** W okresie 18 miesięcy od dnia 20 września 2026 r. dopuszcza się utrzymywanie i użytkowanie budynków mieszkalnych zgodnie z przepisami wydanymi na podstawie art. 7 ust. 3 pkt 1, obowiązującymi do dnia 19 września 2026 r.
 
 #### Rozdział 11 Przepisy przejściowe i końcowe
 

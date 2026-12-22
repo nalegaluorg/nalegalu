@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 30 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o pomocy społecznej
 
+*USTAWA z dnia 12 marca 2004 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 639 |
@@ -22,19 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-30 |
 | Data wydania | 2026-05-13 |
-| Ostatnia zmiana | 2026-05-14 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000639) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/639/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2025 r. poz. 1214), z uwzględnieniem stanu prawnego na dzień 28 kwietnia 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (Dz. U. poz. 1302);
-2) ustawą z dnia 18 grudnia 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 26);
-3) ustawą z dnia 23 stycznia 2026 r. o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz o zmianie niektórych innych ustaw (Dz. U. poz. 203).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 20 ustawy z dnia 12 września 2025 r. o bonie ciepłowniczym oraz o zmianie niektórych ustaw w celu ograniczenia wysokości cen energii elektrycznej (Dz. U. poz. 1302), który stanowi: „ Art. 20. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem art. 15, który wchodzi w życie z dniem ogłoszenia, z mocą od dnia 30 września 2025 r.”;
-2) art. 43 ustawy z dnia 18 grudnia 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 26), który stanowi: „ Art. 43. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 3, art. 12 pkt 1 oraz art. 13 pkt 5, 6 lit. a i b oraz pkt 7, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 2) art. 12 pkt 4 i 5, które wchodzą w życie z dniem 1 października 2026 r.; 3) art. 1 pkt 2 lit. a tiret pierwsze i drugie, lit. b, pkt 5, 6 i 9 w zakresie art. 85a ust. 1 i art. 85c–85j, art. 2, art. 3 pkt 2 i 3, art. 4–11, art. 12 pkt 2, 3, 6–8, art. 13 pkt 1, 2 lit. b w zakresie ust. 1d i 1e, pkt 3, 4 i 6 lit. c, art. 14, art. 15, art. 17–25 oraz art. 28–33, które wchodzą w życie z dniem 1 stycznia 2027 r.”;
-3) art. 21 i art. 54 ustawy z dnia 23 stycznia 2026 r. o wygaszeniu rozwiązań wynikających z ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz o zmianie niektórych innych ustaw (Dz. U. poz. 203), które stanowią: „ Art. 21. 1. W okresie od dnia wejścia w życie niniejszej ustawy do końca okresu obowiązywania ochrony czasowej, wprowadzonej decyzją wykonawczą Rady (UE) 2022/382 z dnia 4 marca 2022 r. stwierdzającą istnienie masowego napływu wysiedleńców z Ukrainy w rozumieniu art. 5 dyrektywy 2001/55/WE i skutkującą wprowadzeniem tymczasowej ochrony (Dz. Urz. UE L 71 z 04.03.2022, str. 1), określonego w decyzjach Rady Unii Europejskiej wydawanych na podstawie art. 4 ust. 2 dyrektywy Rady 2001/55/WE z dnia 20 lipca 2001 r. w sprawie minimalnych standardów przyznawania tymczasowej ochrony na wypadek masowego napływu wysiedleńców oraz środków wspierających równowagę wysiłków między Państwami Członkowskimi związanych z przyjęciem takich osób wraz z jego następstwami (Dz. Urz. UE L 212 z 07.08.2001, str. 12 – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 19, t. 4, str. 162), funkcję krajowego punktu kontaktowego, o którym mowa w art. 27 tej dyrektywy, ustanowionego do celów wymiany z właściwymi organami innych niż Rzeczpospolita Polska państw członkowskich Unii Europejskiej informacji dotyczących osób korzystających z ochrony czasowej, pełni Komendant Główny Straży Granicznej. 2. W okresie, o którym mowa w ust. 1, Komendant Główny Straży Granicznej zapewnia udostępnienie w drodze teletransmisji danych, o których mowa w art. 110b ust. 2 ustawy zmienianej w art. 4: 1) następującym podmiotom, w zakresie niezbędnym do realizacji ich zadań ustawowych: a) Agencji Bezpieczeństwa Wewnętrznego, b) Agencji Wywiadu, c) Centralnemu Biuru Antykorupcyjnemu, d) Szefowi Służby Kontrwywiadu Wojskowego, e) Szefowi Służby Wywiadu Wojskowego, f) ministrowi właściwemu do spraw zdrowia, g) ministrowi właściwemu do spraw pracy, h) ministrowi właściwemu do spraw rodziny, i) ministrowi właściwemu do spraw zabezpieczenia społecznego, j) ministrowi właściwemu do spraw informatyzacji, k) ministrowi właściwemu do spraw gospodarki, l) Szefowi Urzędu do Spraw Cudzoziemców, m) organom Policji, n) Komendantowi Służby Ochrony Państwa, o) organom Krajowej Administracji Skarbowej, p) Narodowemu Funduszowi Zdrowia, q) Państwowej Inspekcji Pracy, r) Kasie Rolniczego Ubezpieczenia Społecznego, s) Głównemu Urzędowi Statystycznemu, t) jednostce podległej ministrowi właściwemu do spraw zdrowia, właściwej w zakresie systemów informacyjnych ochrony zdrowia, u) wojewodom, v) ministrowi właściwemu do spraw rozwoju regionalnego; 2) organowi właściwemu w rozumieniu ustawy zmienianej w art. 5 w celu realizacji zadania, o którym mowa w art. 22c ustawy zmienianej w art. 5, za pośrednictwem ministra właściwego do spraw rodziny, oraz Zakładowi Ubezpieczeń Społecznych w zakresie niezbędnym do realizacji zadań ustawowych; 3) ośrodkowi pomocy społecznej, centrum usług społecznych – w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165) oraz powiatowemu centrum pomocy rodzinie, za pośrednictwem ministra właściwego do spraw zabezpieczenia społecznego, w zakresie niezbędnym do realizacji zadań określonych w ustawie zmienianej w art. 6 w brzmieniu nadanym niniejszą ustawą.” „Art. 54. Ustawa wchodzi w życie z dniem 5 marca 2026 r., z wyjątkiem: 1) art. 17 pkt 3 lit. d tiret drugie i pkt 51 w zakresie uchylenia art. 110, które wchodzą w życie z dniem 1 stycznia 2027 r.; 2) art. 17 pkt 46 i 51 w zakresie uchylenia art. 113, które wchodzą w życie z dniem 5 marca 2027 r.; 3) art. 14, który wchodzi w życie z dniem 1 września 2027 r.; 4) art. 17 pkt 22–31, które wchodzą w życie z dniem określonym w komunikacie, o którym mowa w art. 33 ustawy z dnia 15 maja 2024 r. o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (Dz. U. poz. 854).”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 12 marca 2004 r.
-o pomocy społecznej
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -68,9 +59,9 @@ o pomocy społecznej
 **Art. 5.** Prawo do świadczeń z pomocy społecznej, jeżeli umowy międzynarodowe nie stanowią inaczej, przysługuje:
 
 - **1)** osobom posiadającym obywatelstwo polskie mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej;
-- **2)** cudzoziemcom mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej:
+- **2)** cudzoziemcom mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej: z 2025 r. poz. 223, 389, 619, 621 i 1794 oraz z 2026 r. poz. 203) lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy – w formie schronienia, posiłku, niezbędnego ubrania oraz zasiłku celowego;
     - **a)** na podstawie zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, zezwolenia na pobyt czasowy udzielonego w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d lub w art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), lub w związku z uzyskaniem w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej,
-    - **b)** w związku z uzyskaniem w Rzeczypospolitej Polskiej zgody na pobyt ze względów humanitarnych lub zgody na pobyt tolerowany oraz cudzoziemcom przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389, 619, 621 i 1794 oraz z 2026 r. poz. 203) lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy – w formie schronienia, posiłku, niezbędnego ubrania oraz zasiłku celowego;
+    - **b)** w związku z uzyskaniem w Rzeczypospolitej Polskiej zgody na pobyt ze względów humanitarnych lub zgody na pobyt tolerowany oraz cudzoziemcom przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U.
 
 - **3)** mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej obywatelom państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej oraz członkom ich rodzin w rozumieniu art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164 i 1794), posiadającym prawo pobytu lub prawo stałego pobytu na terytorium Rzeczypospolitej Polskiej.
 
@@ -313,6 +304,8 @@ o pomocy społecznej
     - **c)** sposobu realizacji strategii oraz jej ram finansowych,
     - **d)** wskaźników realizacji działań.
 
+2a. Projekt strategii, o której mowa w ust. 1, gmina przekazuje do zaopiniowania przez koordynatora do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986).
+
 3. Strategia, o której mowa w ust. 1, opracowana przez gminę i powiat określa usługi społeczne w zakresie, o którym mowa w art. 2 ust. 1 pkt 1–14 ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych, oraz zadania publiczne, o których mowa w art. 4 ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338), zlecane w trybach, o których mowa w tej ustawie.
 
 **Art. 17.**
@@ -382,7 +375,7 @@ o pomocy społecznej
 - **3)** (uchylony)
 - **4)** (uchylony)
 - **5)** (uchylony)
-- **6)** przyznawanie pomocy pieniężnej na usamodzielnienie oraz na kontynuowanie nauki osobom opuszczającym domy pomocy społecznej dla dzieci i młodzieży niepełnosprawnych intelektualnie, domy dla matek z małoletnimi dziećmi i kobiet w ciąży oraz okręgowe ośrodki wychowawcze, zakłady poprawcze, schroniska dla nieletnich, specjalne ośrodki szkolno-wychowawcze, specjalne ośrodki wychowawcze, młodzieżowe ośrodki socjoterapii zapewniające całodobową opiekę lub młodzieżowe ośrodki wychowawcze;
+- **6)** przyznawanie pomocy pieniężnej na usamodzielnienie oraz na kontynuowanie nauki osobom opuszczającym domy pomocy społecznej dla dzieci i młodzieży niepełnosprawnych intelektualnie, domy dla matek z małoletnimi dziećmi i kobiet w ciąży oraz okręgowe ośrodki wychowawcze, zakłady poprawcze, schroniska dla nieletnich, specjalne ośrodki szkolnowychowawcze, specjalne ośrodki wychowawcze, młodzieżowe ośrodki socjoterapii zapewniające całodobową opiekę lub młodzieżowe ośrodki wychowawcze;
 - **7)** pomoc w integracji ze środowiskiem osób mających trudności w przystosowaniu się do życia, młodzieży opuszczającej domy pomocy społecznej dla dzieci i młodzieży niepełnosprawnych intelektualnie, domy dla matek z małoletnimi dziećmi i kobiet w ciąży oraz okręgowe ośrodki wychowawcze, zakłady poprawcze, schroniska dla nieletnich, specjalne ośrodki szkolno-wychowawcze, specjalne ośrodki wychowawcze, młodzieżowe ośrodki socjoterapii zapewniające całodobową opiekę lub młodzieżowe ośrodki wychowawcze, mających braki w przystosowaniu się;
 - **8)** pomoc cudzoziemcom, którzy uzyskali w Rzeczypospolitej Polskiej status uchodźcy, ochronę uzupełniającą lub zezwolenie na pobyt czasowy udzielone w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, mającym trudności w integracji ze środowiskiem;
 - **9)** (uchylony)
@@ -975,48 +968,72 @@ o pomocy społecznej
 
 **Art. 50.**
 
-1. Osobie samotnej, która z powodu wieku, choroby lub innych przyczyn wymaga pomocy innych osób, a jest jej pozbawiona, przysługuje pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych.
+1. Osobie, która wymaga pomocy innych osób z powodu wieku, choroby lub innych przyczyn:
 
-1a. Usługi opiekuńcze w miejscu zamieszkania mogą być przyznane w formie usług sąsiedzkich.
+- **1)** przysługuje pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych, jeżeli jest osobą samotną i jest pozbawiona pomocy, której wymaga;
+- **2)** może być przyznana pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych, jeżeli jej rodzina, a także wspólnie niezamieszkujący małżonek, wstępni ani zstępni nie mogą zapewnić pomocy, której wymaga.
 
-2. Usługi opiekuńcze lub specjalistyczne usługi opiekuńcze mogą być przyznane również osobie, która wymaga pomocy innych osób, a rodzina, a także wspólnie niezamieszkujący małżonek, wstępni, zstępni nie mogą takiej pomocy zapewnić.
+1a. Usługi opiekuńcze obejmują pomoc w zaspokajaniu codziennych potrzeb życiowych, opiekę higieniczną, zaleconą przez lekarza pielęgnację w zakresie niewymagającym specjalistycznej wiedzy i kompetencji oraz, w miarę możliwości, zapewnienie kontaktów z otoczeniem.
 
-3. Usługi opiekuńcze obejmują pomoc w zaspokajaniu codziennych potrzeb życiowych, opiekę higieniczną, zaleconą przez lekarza pielęgnację oraz, w miarę możliwości, zapewnienie kontaktów z otoczeniem.
+2. Specjalistyczne usługi opiekuńcze obejmują dostosowane do szczególnych potrzeb wynikających z rodzaju schorzenia lub niepełnosprawności usługi świadczone przez osoby ze specjalistycznym przygotowaniem zawodowym.
+
+3. Usługi opiekuńcze w miejscu zamieszkania mogą być przyznane w formie usług sąsiedzkich.
 
 3a. Usługi sąsiedzkie obejmują pomoc w zaspokajaniu podstawowych potrzeb życiowych, podstawową opiekę higieniczno-pielęgnacyjną, przez którą należy rozumieć formy wsparcia niewymagające specjalistycznej wiedzy i kompetencji, oraz, w miarę potrzeb i możliwości, zapewnienie kontaktów z otoczeniem.
 
 3b. Organizatorem usług sąsiedzkich jest gmina właściwa ze względu na miejsce zamieszkania osoby korzystającej z usług sąsiedzkich lub podmiot uprawniony.
 
-4. Specjalistyczne usługi opiekuńcze są to usługi dostosowane do szczególnych potrzeb wynikających z rodzaju schorzenia lub niepełnosprawności, świadczone przez osoby ze specjalistycznym przygotowaniem zawodowym.
-
-4a. Osobą wykonującą usługi sąsiedzkie może być osoba, która:
+4. (uchylony) 4a. Osobą wykonującą usługi opiekuńcze może być osoba, która:
 
 - **1)** jest pełnoletnia;
-- **2)** nie jest członkiem rodziny osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **3)** nie jest oddzielnie zamieszkującym małżonkiem, wstępnym ani zstępnym osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **4)** złożyła organizatorowi usług sąsiedzkich oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
-- **5)** zamieszkuje w najbliższej okolicy osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **6)** ukończyła szkolenie z zakresu udzielania pierwszej pomocy;
-- **7)** została zaakceptowana przez osobę, na rzecz której są świadczone usługi sąsiedzkie;
-- **8)** została zaakceptowana przez organizatora usług sąsiedzkich.
+- **2)** nie jest członkiem rodziny osoby, na rzecz której są świadczone usługi opiekuńcze;
+- **3)** nie jest oddzielnie zamieszkującym małżonkiem, wstępnym ani zstępnym osoby, na rzecz której są świadczone usługi opiekuńcze;
+- **4)** złożyła podmiotowi świadczącemu usługi opiekuńcze oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
+- **5)** ukończyła szkolenie z zakresu udzielania pierwszej pomocy.
 
-4b. W przypadku nieukończenia szkolenia, o którym mowa w ust. 4a pkt 6, organizacja szkolenia należy do organizatora usług sąsiedzkich.
+4b. Osobą wykonującą usługi sąsiedzkie może być osoba, która:
 
-5. Ośrodek pomocy społecznej albo centrum usług społecznych, o którym mowa w ustawie z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych, przyznając usługi opiekuńcze, ustala ich zakres, okres i miejsce świadczenia.
+- **1)** spełnia wymagania, o których mowa w ust. 4a pkt 1–3 i 5;
+- **2)** złożyła organizatorowi usług sąsiedzkich oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
+- **3)** zamieszkuje w najbliższej okolicy osoby, na rzecz której są świadczone usługi sąsiedzkie;
+- **4)** została zaakceptowana przez osobę, na rzecz której są świadczone usługi sąsiedzkie;
+- **5)** została zaakceptowana przez organizatora usług sąsiedzkich.
+
+4c. Jeżeli osoba wykonująca usługi sąsiedzkie nie ukończyła szkolenia, o którym mowa w ust. 4a pkt 5, organizator usług sąsiedzkich jest obowiązany zorganizować to szkolenie.
+
+5. W decyzji o przyznaniu usług opiekuńczych ustala się ich zakres, okres i miejsce świadczenia.
 
 6. Rada gminy określa, w drodze uchwały, szczegółowe warunki przyznawania i odpłatności za usługi opiekuńcze i specjalistyczne usługi opiekuńcze, z wyłączeniem specjalistycznych usług opiekuńczych dla osób z zaburzeniami psychicznymi, oraz szczegółowe warunki częściowego lub całkowitego zwolnienia od opłat, jak również tryb ich pobierania.
 
 6a. W przypadku organizowania przez gminę usług opiekuńczych w formie usług sąsiedzkich rada gminy w uchwale, o której mowa w ust. 6, określa także szczegółowe warunki przyznawania usług sąsiedzkich, wymiar i zakres usług sąsiedzkich oraz sposób rozliczania wykonywania takich usług.
 
-6b. Rada gminy może postanowić o rozszerzeniu katalogu osób, o których mowa w ust. 1 i 2, o osoby, dla których wsparcie w postaci usług sąsiedzkich będzie miało charakter uzupełniający opiekę sprawowaną przez rodzinę, a także wspólnie niezamieszkującego małżonka, wstępnych i zstępnych.
+6b. Rada gminy może postanowić o rozszerzeniu katalogu osób, o których mowa w ust. 1, o osoby, dla których wsparcie w postaci usług sąsiedzkich będzie miało charakter uzupełniający opiekę sprawowaną przez rodzinę, a także wspólnie niezamieszkującego małżonka, wstępnych i zstępnych.
 
 7. Minister właściwy do spraw zabezpieczenia społecznego w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, rodzaje specjalistycznych usług opiekuńczych i kwalifikacje osób świadczących te usługi oraz warunki i tryb ustalania i pobierania opłat za specjalistyczne usługi opiekuńcze świadczone osobom z zaburzeniami psychicznymi, jak również warunki częściowego lub całkowitego zwolnienia z tych opłat, ze względu na szczególne potrzeby osób korzystających z usług, uwzględniając sytuację materialną tych osób.
 
 **Art. 50a.**
 
-1. W szczególnie uzasadnionych przypadkach osobom, o których mowa w art. 50 ust. 1 i 2, w szczególności gdy doszło do nagłego pogorszenia stanu zdrowia lub gdy objęcie osób usługami opiekuńczymi lub specjalistycznymi usługami opiekuńczymi wynika z konieczności zapewnienia takim osobom odpowiedniej opieki, usługi te mogą być przyznane w trybie pilnym.
+1. W szczególnie uzasadnionych przypadkach osobom, o których mowa w art. 50 ust. 1, w szczególności gdy doszło do nagłego pogorszenia stanu zdrowia lub gdy objęcie osób usługami opiekuńczymi lub specjalistycznymi usługami opiekuńczymi wynika z konieczności zapewnienia takim osobom odpowiedniej opieki, usługi te mogą być przyznane w trybie pilnym.
 
 2. Przyznanie usług w trybie pilnym następuje niezwłocznie po przeprowadzeniu rodzinnego wywiadu środowiskowego, a wydanie decyzji o przyznaniu usług oraz decyzji ustalającej odpłatność za przyznane usługi może nastąpić po rozpoczęciu ich rzeczywistego świadczenia, niepóźniej jednak niż w terminie 10 dni od dnia rozpoczęcia świadczenia usług.
+
+**Art. 50b.**
+
+1. Usługi opiekuńcze w miejscu zamieszkania świadczy się zgodnie ze standardem świadczenia usług opiekuńczych w miejscu zamieszkania, uwzględniającym czynności wykonywane w obszarach wskazanych w art. 50 ust. 1a, określonym w przepisach wydanych na podstawie ust. 5, w sposób zapewniający uwzględnienie potrzeb osoby, na rzecz której są świadczone usługi.
+
+2. Gmina monitoruje i ocenia świadczenie usług opiekuńczych w miejscu zamieszkania.
+
+3. Monitorowanie, o którym mowa w ust. 2, obejmuje zbieranie i analizowanie informacji na temat świadczonych usług opiekuńczych w miejscu zamieszkania w celu dokonania oceny świadczenia tych usług.
+
+4. Ocena, o której mowa w ust. 2, jest dokonywana w celu zapewnienia odpowiedniej jakości usług opiekuńczych w miejscu zamieszkania świadczonych zgodnie ze standardem świadczenia tych usług i obejmuje w szczególności ocenę bezpieczeństwa, skuteczności i celowości tych usług.
+
+5. W przypadku stwierdzenia nieprawidłowości podczas świadczeniu usług opiekuńczych w miejscu zamieszkania gmina podejmuje w stosunku do podmiotu świadczącego te usługi działania mające na celu wyeliminowanie nieprawidłowości.
+
+6. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia:
+
+- **1)** standard świadczenia usług opiekuńczych w miejscu zamieszkania,
+- **2)** sposób świadczenia usług opiekuńczych w miejscu zamieszkania,
+- **3)** sposób monitorowania i oceny świadczenia usług opiekuńczych w miejscu zamieszkania – kierując się potrzebą zapewnienia odpowiedniej jakości usług opiekuńczych w miejscu zamieszkania, uwzględniających indywidualne potrzeby i możliwości psychofizyczne osób korzystających z tych usług.
 
 **Art. 51.**
 
@@ -1546,16 +1563,16 @@ o pomocy społecznej
 
 - **1)** spełnia warunki określone w niniejszej ustawie;
 - **2)** spełnia standardy, o których mowa w art. 68;
-- **3)** przedstawi:
+- **3)** przedstawi: z 2026 r. poz. 524),
     - **a)** wniosek o zezwolenie,
     - **b)** dokumenty potwierdzające tytuł prawny do nieruchomości, na której jest usytuowany dom,
-    - **c)** zaświadczenie organu nadzoru budowlanego potwierdzające możliwość użytkowania obiektu budowlanego określonego w kategorii XI załącznika do ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524),
+    - **c)** zaświadczenie organu nadzoru budowlanego potwierdzające możliwość użytkowania obiektu budowlanego określonego w kategorii XI załącznika do ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U.
     - **d)** koncepcję prowadzenia placówki,
     - **e)** informację o sposobie finansowania placówki i niezaleganiu z płatnościami wobec urzędu skarbowego i składkami do Zakładu Ubezpieczeń Społecznych,
     - **f)** informację z Krajowego Rejestru Karnego o niekaralności osoby, która będzie kierowała placówką, i zaświadczenie, że ze względu na stan zdrowia jest ona zdolna do prowadzenia placówki,
     - **g)** oświadczenie, że nie został prawomocnie ukarany za czyny, o których mowa w art. 130 ust. 4–6, w okresie 5 lat poprzedzających dzień złożenia wniosku o wydanie zezwolenia na prowadzenie placówki;
 
-- **4)** nie został prawomocnie ukarany za czyny, o których mowa w art. 130 ust. 4–6, w okresie 5 lat poprzedzających dzień złożenia wniosku o wydanie zezwolenia na prowadzenie placówki.
+- **4)** nie został prawomocnie ukarany za czyny, o których mowa w art. 130 ust. 4– 6, w okresie 5 lat poprzedzających dzień złożenia wniosku o wydanie zezwolenia na prowadzenie placówki.
 
 2a. Oświadczenie, o którym mowa w ust. 2 pkt 3 lit. g, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
@@ -2229,7 +2246,6 @@ o pomocy społecznej
 - **2)** skróconego odpisu aktu urodzenia dziecka lub książeczki zdrowia dziecka;
 - **3)** dokumentów określających status cudzoziemca w Rzeczypospolitej Polskiej;
 - **4)** decyzji właściwego organu w sprawie renty, emerytury, świadczenia przedemerytalnego lub zasiłku przedemerytalnego, emerytury pomostowej, nauczycielskiego świadczenia kompensacyjnego, uposażenia w stanie spoczynku, renty strukturalnej oraz renty socjalnej;
-- **5)** orzeczenia komisji do spraw inwalidztwa i zatrudnienia wydanego przed dniem 1 września 1997 r., orzeczenia lekarza orzecznika o niezdolności do pracy, niezdolności do samodzielnej egzystencji, orzeczenia komisji lekarskiej;
 - **5)** orzeczenia komisji do spraw inwalidztwa i zatrudnienia wydanego przed dniem 1 września 1997 r., orzeczenia lekarza orzecznika o niezdolności do pracy, niezdolności do samodzielnej egzystencji, orzeczenia komisji lekarskiej, orzeczenia pielęgniarki lub pielęgniarza o niezdolności do samodzielnej egzystencji;
 - **6)** orzeczenia o niepełnosprawności albo orzeczenia o stopniu niepełnosprawności;
 - **7)** zaświadczenia albo oświadczenia o wysokości wynagrodzenia z tytułu zatrudnienia, zawierającego informacje o wysokości potrąconej zaliczki na podatek dochodowy od osób fizycznych, kosztów uzyskania przychodu, składki na ubezpieczenie zdrowotne, składek na ubezpieczenia emerytalne i rentowe w części finansowanej przez ubezpieczonego oraz składki na ubezpieczenie chorobowe;
@@ -2349,6 +2365,12 @@ o pomocy społecznej
 
 3. Osoby kierujące jednostkami organizacyjnymi pomocy społecznej będącymi w strukturze ośrodka pomocy społecznej, centrum usług społecznych lub domu pomocy społecznej obowiązane są spełniać obowiązujące wymagania dla kierowników jednostek organizacyjnych pomocy społecznej.
 
+**Art. 111b.**
+
+1. Ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – centrum usług społecznych, oraz inne jednostki organizacyjne gminy, o których mowa w art. 111, współpracują z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej, w zakresie wymiany informacji o dostępnych usługach i świadczeniach opieki długoterminowej w obszarze pomocy społecznej i ochrony zdrowia, w szczególności w zakresie upowszechniania informacji na temat realizowanych usług i świadczeń oraz ich dostępności.
+
+2. Informacje, o których mowa w ust. 1, w szczególności informacje na temat wolnych miejsc w domach pomocy społecznej, ośrodkach wsparcia oraz mieszkaniach wspomaganych, są przekazywane na bieżąco, przy czym nierzadziej niż raz w miesiącu, albo każdorazowo na wniosek koordynatora do spraw opieki długoterminowej.
+
 **Art. 112.**
 
 1. Zadania pomocy społecznej w powiatach wykonują jednostki organizacyjne – powiatowe centra pomocy rodzinie.
@@ -2386,6 +2408,12 @@ o pomocy społecznej
 2. W przypadku połączenia, o którym mowa w ust. 1, ośrodek interwencji kryzysowej działa w strukturze powiatowego centrum pomocy rodzinie.
 
 3. Osoby kierujące jednostkami organizacyjnymi pomocy społecznej będącymi w strukturze powiatowego centrum pomocy rodzinie są obowiązane spełniać wymagania dla kierowników jednostek organizacyjnych pomocy społecznej.
+
+**Art. 112b.**
+
+1. Powiatowe jednostki organizacyjne pomocy społecznej, realizujące usługi z obszaru opieki długoterminowej, współpracują z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej, w zakresie wymiany informacji o dostępnych usługach i świadczeniach opieki długoterminowej w obszarze pomocy społecznej i ochrony zdrowia, w szczególności w zakresie upowszechniania informacji na temat realizowanych usług i świadczeń oraz ich dostępności.
+
+2. Informacje, o których mowa w ust. 1, w szczególności informacje na temat wolnych miejsc w domach pomocy społecznej, ośrodkach wsparcia oraz mieszkaniach wspomaganych, są przekazywane nierzadziej niż raz w miesiącu albo każdorazowo na wniosek koordynatora do spraw opieki długoterminowej.
 
 **Art. 113.**
 
@@ -3001,18 +3029,20 @@ o pomocy społecznej
 
 - **1)** przygotowanie i przeprowadzenie postępowań o udzielenie zamówienia publicznego na dostawy artykułów spożywczych do magazynów beneficjentów-organizacji partnerskich;
 - **2)** zawieranie z beneficjentami-organizacjami partnerskimi i rozliczanie umów o dofinansowanie projektów, które określają szczegółowe warunki dofinansowania projektów zgodnie z art. 206 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych;
-- **3)** realizacja wypłat:
+- **3)** realizacja wypłat: 1 lit. d rozporządzenia EFS+, – środków towarzyszących, o których mowa w art. 22 ust. 1 lit. e rozporządzenia EFS+;
     - **a)** dla wykonawców z tytułu zakupu żywności, o którym mowa w art. 22 ust. 1 lit. a rozporządzenia EFS+,
-    - **b)** dla beneficjentów-organizacji partnerskich, z tytułu kosztów: – administracyjnych, transportu i magazynowania, o których mowa w art. 22 ust. 1 lit. c rozporządzenia EFS+, – gromadzenia, transportu, magazynowania i dystrybucji darów żywnościowych oraz koszt bezpośrednio z tym związanych działań podnoszących świadomość społeczną, o których mowa w art. 22 ust. 1 lit. d rozporządzenia EFS+, – środków towarzyszących, o których mowa w art. 22 ust. 1 lit. e rozporządzenia EFS+;
+    - **b)** dla beneficjentów-organizacji partnerskich, z tytułu kosztów: – administracyjnych, transportu i magazynowania, o których mowa w art. 22 ust. 1 lit. c rozporządzenia EFS+, – gromadzenia, transportu, magazynowania i dystrybucji darów żywnościowych oraz koszt bezpośrednio z tym związanych działań podnoszących świadomość społeczną, o których mowa w art. 22 ust.
 
 - **4)** opracowanie procedur dokonywania czynności w ramach realizacji Programu;
 - **5)** przeprowadzanie kontroli u beneficjentów-organizacji partnerskich w zakresie realizacji operacji finansowanych w ramach Programu;
-- **6)** odzyskiwanie kwot nienależnie wypłaconych wykonawcom i beneficjentom-organizacjom partnerskim, a także nakładanie korekt finansowych w rozumieniu art. 2 pkt 13 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027;
+- **6)** odzyskiwanie kwot nienależnie wypłaconych wykonawcom i beneficjentomorganizacjom partnerskim, a także nakładanie korekt finansowych w rozumieniu art. 2 pkt 13 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027;
 - **7)** sprawozdawczość do ministra właściwego do spraw zabezpieczenia społecznego;
 - **8)** realizacja działań w ramach widoczności, przejrzystości i komunikacji, o których mowa w art. 46–48 rozporządzenia ogólnego;
 - **9)** zlecanie Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych badań laboratoryjnych próbek artykułów rolno-spożywczych na potrzeby realizacji operacji realizowanych w ramach Programu.
 
-3. Do działań określonych w ust. 2 pkt 5 i 6 stosuje się odpowiednio art. 24 ust. 2 pkt 2 lit. a, b i e, art. 25 ust. 1–3 oraz ust. 5–15, art. 26 ust. 1–6 oraz ust. 8 i 9, art. 27 i art. 28 ust. 7 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027.
+3. Do działań określonych w ust. 2 pkt 5 i 6 stosuje się odpowiednio art. 24 ust. 2 pkt 2 lit. a, b i e, art. 25 ust. 1–3 oraz ust. 5–15, art. 26 ust. 1–6 oraz ust. 8 i 9, art. 27 i art. 28 ust. 7 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–
+
+2027.
 
 4. Zadania, o których mowa w ust. 2, są wykonywane przez Krajowy Ośrodek na podstawie porozumienia o powierzeniu zadań instytucji pośredniczącej, zawartego z ministrem właściwym do spraw zabezpieczenia społecznego, zawierającego w szczególności zobowiązanie do stosowania wytycznych, o których mowa w art. 134n ust. 1 pkt 6.
 

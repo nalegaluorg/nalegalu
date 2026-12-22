@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-07-20 |
 | Data wydania | 2018-08-30 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001668) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/1668/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -82,22 +82,22 @@ source: pdf
 
 - **1)** uczelnie;
 - **2)** federacje podmiotów systemu szkolnictwa wyższego i nauki, zwane dalej „federacjami”;
-- **3)** Polska Akademia Nauk, działająca na podstawie ustawy z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz. U. z 2020 r. poz. 1796), zwana dalej „PAN”;
+- **3)** Polska Akademia Nauk, działająca na podstawie ustawy z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz. U. z 2026 r. poz. 168), zwana dalej „PAN”;
 - **4)** instytuty naukowe PAN, działające na podstawie ustawy, o której mowa w pkt 3, zwane dalej „instytutami PAN”;
-- **5)** instytuty badawcze, działające na podstawie ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534);
+- **5)** instytuty badawcze, działające na podstawie ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741);
 - **6)** międzynarodowe instytuty naukowe utworzone na podstawie odrębnych ustaw działające na terytorium Rzeczypospolitej Polskiej, zwane dalej „instytutami międzynarodowymi”;
-- **6a)** Centrum Łukasiewicz, działające na podstawie ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz (Dz. U. z 2024 r. poz. 925 i 1089);
+- **6a)** Centrum Łukasiewicz, działające na podstawie ustawy z dnia 21 lutego 2019 r. o Sieci Badawczej Łukasiewicz (Dz. U. z 2026 r. poz. 194);
 - **6b)** instytuty działające w ramach Sieci Badawczej Łukasiewicz, zwane dalej „instytutami Sieci Łukasiewicz”;
-- **6c)** Centrum Medycznego Kształcenia Podyplomowego, działające na podstawie ustawy z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego (Dz. U. z 2024 r. poz. 570 i 1897), zwane dalej „CMKP”;
+- **6c)** Centrum Medycznego Kształcenia Podyplomowego, działające na podstawie ustawy z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego (Dz. U. z 2025 r. poz. 269), zwane dalej „CMKP”;
 - **7)** Polska Akademia Umiejętności, zwana dalej „PAU”;
 - **8)** inne podmioty prowadzące głównie działalność naukową w sposób samodzielny i ciągły.
 
 2. Na rzecz systemu szkolnictwa wyższego i nauki działają:
 
-- **1)** Narodowa Agencja Wymiany Akademickiej, działająca na podstawie ustawy z dnia 7 lipca 2017 r. o Narodowej Agencji Wymiany Akademickiej (Dz. U. z 2023 r. poz. 843), zwana dalej „NAWA”;
+- **1)** Narodowa Agencja Wymiany Akademickiej, działająca na podstawie ustawy z dnia 7 lipca 2017 r. o Narodowej Agencji Wymiany Akademickiej (Dz. U. z 2025 r. poz. 1643 oraz z 2026 r. poz. 676), zwana dalej „NAWA”;
 - **2)** Narodowe Centrum Badań i Rozwoju, działające na podstawie ustawy z dnia 30 kwietnia 2010 r. o Narodowym Centrum Badań i Rozwoju (Dz. U. z 2024 r. poz. 1170), zwane dalej „NCBiR”;
-- **3)** Narodowe Centrum Nauki, działające na podstawie ustawy z dnia 30 kwietnia 2010 r. o Narodowym Centrum Nauki (Dz. U. z 2023 r. poz. 153), zwane dalej „NCN”;
-- **4)** Agencja Badań Medycznych, działająca na podstawie ustawy z dnia 21 lutego 2019 r. o Agencji Badań Medycznych (Dz. U. z 2023 r. poz. 2064);
+- **3)** Narodowe Centrum Nauki, działające na podstawie ustawy z dnia 30 kwietnia 2010 r. o Narodowym Centrum Nauki (Dz. U. z 2026 r. poz. 101), zwane dalej „NCN”;
+- **4)** Agencja Badań Medycznych, działająca na podstawie ustawy z dnia 21 lutego 2019 r. o Agencji Badań Medycznych (Dz. U. z 2025 r. poz. 259);
 - **5)** Akademia Kopernikańska, działająca na podstawie ustawy z dnia 28 kwietnia 2022 r. o Akademii Kopernikańskiej (Dz. U. z 2024 r. poz. 463).
 
 **Art. 8.**
@@ -275,7 +275,7 @@ source: pdf
 
 2. Osoby spoza wspólnoty uczelni stanowią co najmniej 50 % osób, o których mowa w ust. 1 pkt 1.
 
-3. W posiedzeniach rady uczelni uczestniczy z głosem doradczym przedstawiciel każdej działającej w uczelni zakładowej organizacji związkowej, o której mowa w art. 25 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2022 r. poz. 854), będący jej członkiem.
+3. W posiedzeniach rady uczelni uczestniczy z głosem doradczym przedstawiciel każdej działającej w uczelni zakładowej organizacji związkowej, o której mowa w art. 25 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549), będący jej członkiem.
 
 **Art. 20.**
 
@@ -285,11 +285,11 @@ source: pdf
 - **2)** korzysta z pełni praw publicznych;
 - **3)** nie była skazana prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe;
 - **4)** nie była karana karą dyscyplinarną;
-- **5)** w okresie od dnia 22 lipca 1944 r. do dnia 31 lipca 1990 r. nie pracowała w organach bezpieczeństwa państwa w rozumieniu art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 273 i 834), nie pełniła w nich służby ani nie współpracowała z tymi organami;
+- **5)** w okresie od dnia 22 lipca 1944 r. do dnia 31 lipca 1990 r. nie pracowała w organach bezpieczeństwa państwa w rozumieniu art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519), nie pełniła w nich służby ani nie współpracowała z tymi organami;
 - **6)** posiada wykształcenie wyższe – w przypadku członków rady uczelni, o których mowa w art. 19 ust. 1 pkt 1;
 - **7)** nie ukończyła 70. roku życia do dnia rozpoczęcia kadencji.
 
-2. Do członków rad uczelni nie stosuje się przepisów art. 19 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125 i 834).
+2. Do członków rad uczelni nie stosuje się przepisów art. 19 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
 3. Członkostwa w radzie uczelni nie można łączyć z pełnieniem funkcji organu tej lub innej uczelni, członkostwem w radzie innej uczelni ani zatrudnieniem w administracji publicznej.
 
@@ -309,7 +309,7 @@ source: pdf
 
 1. Kadencja rady uczelni trwa 4 lata i rozpoczyna się w dniu 1 stycznia roku następującego po roku, w którym rozpoczęła się kadencja senatu.
 
-2. Ta sama osoba może być członkiem rady uczelni nie więcej niż przez 2 następujące po sobie kadencje. Okresu, o którym mowa w art. 20 ust. 6, nie wlicza się do liczby tych kadencji.
+2. Ta sama osoba może być członkiem rady uczelni niewięcej niż przez 2 następujące po sobie kadencje. Okresu, o którym mowa w art. 20 ust. 6, nie wlicza się do liczby tych kadencji.
 
 **Art. 22.**
 
@@ -391,11 +391,11 @@ source: pdf
 - **1)** publicznej – powołuje minister na okres roku i nawiązuje z nim stosunek pracy oraz wyznacza termin na zorganizowanie i przeprowadzenie wyborów do senatu;
 - **2)** niepublicznej – powołuje założyciel.
 
-10. Osoba wybrana albo powołana do pełnienia funkcji rektora jest zatrudniana w uczelni jako podstawowym miejscu pracy w rozumieniu ustawy nie później niż z dniem rozpoczęcia kadencji. Do zatrudnienia tej osoby nie stosuje się przepisu art. 119 ust. 1.
+10. Osoba wybrana albo powołana do pełnienia funkcji rektora jest zatrudniana w uczelni jako podstawowym miejscu pracy w rozumieniu ustawy niepóźniej niż z dniem rozpoczęcia kadencji. Do zatrudnienia tej osoby nie stosuje się przepisu art. 119 ust. 1.
 
 **Art. 25.**
 
-1. Skład kolegium elektorów w uczelni publicznej oraz tryb wyboru jego członków określa statut, przy czym nie mniej niż 20 % składu stanowią studenci i doktoranci. Liczbę studentów i doktorantów ustala się proporcjonalnie do liczebności obu tych grup w uczelni, z tym że każda z tych grup jest reprezentowana przez co najmniej jednego przedstawiciela.
+1. Skład kolegium elektorów w uczelni publicznej oraz tryb wyboru jego członków określa statut, przy czym niemniej niż 20 % składu stanowią studenci i doktoranci. Liczbę studentów i doktorantów ustala się proporcjonalnie do liczebności obu tych grup w uczelni, z tym że każda z tych grup jest reprezentowana przez co najmniej jednego przedstawiciela.
 
 2. Członkiem kolegium elektorów może być osoba, która spełnia wymagania określone w art. 20 ust. 1 pkt 1–5 i 7.
 
@@ -409,7 +409,7 @@ source: pdf
 
 1. Kadencja rektora uczelni publicznej trwa 4 lata i rozpoczyna się w dniu 1 września roku, w którym został wybrany.
 
-2. Ta sama osoba może być rektorem uczelni publicznej nie więcej niż przez 2 następujące po sobie kadencje. Okresu, o którym mowa w art. 24 ust. 7 i ust. 9 pkt 1, nie wlicza się do liczby tych kadencji.
+2. Ta sama osoba może być rektorem uczelni publicznej niewięcej niż przez 2 następujące po sobie kadencje. Okresu, o którym mowa w art. 24 ust. 7 i ust. 9 pkt 1, nie wlicza się do liczby tych kadencji.
 
 3. W przypadku niedokonania wyboru rektora przed dniem, o którym mowa w ust. 1, przepis art. 24 ust. 8 stosuje się odpowiednio.
 
@@ -443,7 +443,7 @@ source: pdf
 - **14)** wskazywanie kandydatów do instytucji przedstawicielskich środowiska szkolnictwa wyższego i nauki;
 - **15)** wykonywanie zadań związanych z:
     - **a)** przypisywaniem poziomów Polskiej Ramy Kwalifikacji, zwanej dalej „PRK”, do kwalifikacji nadawanych po ukończeniu studiów podyplomowych,
-    - **b)** włączeniem do Zintegrowanego Systemu Kwalifikacji kwalifikacji nadawanych po ukończeniu studiów podyplomowych i innych form kształcenia – zgodnie z ustawą z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz. U. z 2020 r. poz. 226 oraz z 2023 r. poz. 2005);
+    - **b)** włączeniem do Zintegrowanego Systemu Kwalifikacji kwalifikacji nadawanych po ukończeniu studiów podyplomowych i innych form kształcenia – zgodnie z ustawą z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji (Dz. U. z 2024 r. poz. 1606);
 
 - **16)** wykonywanie innych zadań określonych w statucie.
 
@@ -460,22 +460,22 @@ source: pdf
 1. W skład senatu wchodzą:
 
 - **1)** w publicznej uczelni akademickiej:
-    - **a)** profesorowie i profesorowie uczelni, którzy stanowią nie mniej niż 50 % składu senatu,
-    - **b)** studenci i doktoranci, którzy stanowią nie mniej niż 20 % składu senatu,
-    - **c)** nauczyciele akademiccy zatrudnieni na stanowiskach innych niż określone w lit. a i pracownicy niebędący nauczycielami akademickimi, którzy stanowią nie mniej niż 25 % składu senatu;
+    - **a)** profesorowie i profesorowie uczelni, którzy stanowią niemniej niż 50 % składu senatu,
+    - **b)** studenci i doktoranci, którzy stanowią niemniej niż 20 % składu senatu,
+    - **c)** nauczyciele akademiccy zatrudnieni na stanowiskach innych niż określone w lit. a i pracownicy niebędący nauczycielami akademickimi, którzy stanowią niemniej niż 25 % składu senatu;
 
 - **2)** w publicznej uczelni zawodowej:
-    - **a)** nauczyciele akademiccy posiadający co najmniej stopień doktora, którzy stanowią nie mniej niż 50 % składu senatu,
-    - **b)** studenci, którzy stanowią nie mniej niż 20 % składu senatu,
-    - **c)** nauczyciele akademiccy nieposiadający stopnia doktora i pracownicy niebędący nauczycielami akademickimi, którzy stanowią nie mniej niż 25 % składu senatu;
+    - **a)** nauczyciele akademiccy posiadający co najmniej stopień doktora, którzy stanowią niemniej niż 50 % składu senatu,
+    - **b)** studenci, którzy stanowią niemniej niż 20 % składu senatu,
+    - **c)** nauczyciele akademiccy nieposiadający stopnia doktora i pracownicy niebędący nauczycielami akademickimi, którzy stanowią niemniej niż 25 % składu senatu;
 
 - **3)** w niepublicznej uczelni akademickiej:
     - **a)** nauczyciele akademiccy i pracownicy niebędący nauczycielami akademickimi,
-    - **b)** studenci i doktoranci, którzy stanowią nie mniej niż 20 % składu senatu;
+    - **b)** studenci i doktoranci, którzy stanowią niemniej niż 20 % składu senatu;
 
 - **4)** w niepublicznej uczelni zawodowej:
     - **a)** nauczyciele akademiccy i pracownicy niebędący nauczycielami akademickimi,
-    - **b)** studenci, którzy stanowią nie mniej niż 20 % składu senatu.
+    - **b)** studenci, którzy stanowią niemniej niż 20 % składu senatu.
 
 2. Liczbę studentów i doktorantów ustala się proporcjonalnie do liczebności obu tych grup w uczelni, z tym że każda z tych grup jest reprezentowana przez co najmniej jednego przedstawiciela.
 
@@ -489,7 +489,7 @@ source: pdf
 
 1. Kadencja senatu trwa 4 lata i rozpoczyna się w dniu 1 września.
 
-2. W uczelni publicznej ta sama osoba może być członkiem senatu nie więcej niż przez 2 następujące po sobie kadencje.
+2. W uczelni publicznej ta sama osoba może być członkiem senatu niewięcej niż przez 2 następujące po sobie kadencje.
 
 3. Tryb wyboru do senatu studenta i doktoranta oraz czas trwania jego członkostwa w senacie określa odpowiednio regulamin samorządu studenckiego oraz regulamin samorządu doktorantów.
 
@@ -619,7 +619,7 @@ source: pdf
 
 10. W uczelni postawionej w stan likwidacji:
 
-- **1)** prowadzone kształcenie może być kontynuowane nie dłużej niż do końca roku akademickiego,
+- **1)** prowadzone kształcenie może być kontynuowane niedłużej niż do końca roku akademickiego,
 - **2)** stosunki pracy nauczycieli akademickich wygasają z końcem roku akademickiego – w którym postawiono uczelnię w stan likwidacji.
 
 11. Likwidator zapewnia studentom oraz doktorantom możliwość kontynuowania kształcenia; przepisy art. 82 i art. 206 stosuje się odpowiednio.
@@ -640,7 +640,7 @@ source: pdf
 
 17. W przypadku likwidacji uczelni jej mienie, po spłaceniu zobowiązań, staje się mieniem Skarbu Państwa albo mieniem jednostki samorządu terytorialnego – odpowiednio do źródła pochodzenia tego mienia. O przeznaczeniu mienia Skarbu Państwa decyduje minister.
 
-18. W przypadku likwidacji uczelni likwidator przekazuje dokumentację przebiegu studiów i dokumentację kształcenia w szkole doktorskiej na przechowanie podmiotowi wykonującemu działalność, o której mowa w art. 51a ust. 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164), zapewniając na ten cel środki finansowe. Do przechowywania dokumentacji stosuje się przepisy tej ustawy.
+18. W przypadku likwidacji uczelni likwidator przekazuje dokumentację przebiegu studiów i dokumentację kształcenia w szkole doktorskiej na przechowanie podmiotowi wykonującemu działalność, o której mowa w art. 51a ust. 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173), zapewniając na ten cel środki finansowe. Do przechowywania dokumentacji stosuje się przepisy tej ustawy.
 
 **Art. 37.**
 
@@ -683,7 +683,7 @@ source: pdf
 - **5)** wykaz i wartość rzeczy przekazanych uczelni na własność oraz termin ich przekazania;
 - **6)** sposób finansowania uczelni.
 
-3. Środki finansowe, o których mowa w ust. 2 pkt 4, nie mogą być mniejsze niż 3 000 000 zł. Przekazanie środków na rachunek bankowy uczelni następuje nie później niż 30 dni od dnia wpisu do ewidencji.
+3. Środki finansowe, o których mowa w ust. 2 pkt 4, nie mogą być mniejsze niż 3 000 000 zł. Przekazanie środków na rachunek bankowy uczelni następuje niepóźniej niż 30 dni od dnia wpisu do ewidencji.
 
 **Art. 39.**
 
@@ -716,7 +716,7 @@ source: pdf
 
 **Art. 41.**
 
-1. Założyciel składa wniosek o przedłużenie ważności wpisu uczelni niepublicznej do ewidencji nie wcześniej niż 12 miesięcy i nie później niż 6 miesięcy przed upływem jego ważności.
+1. Założyciel składa wniosek o przedłużenie ważności wpisu uczelni niepublicznej do ewidencji niewcześniej niż 12 miesięcy i niepóźniej niż 6 miesięcy przed upływem jego ważności.
 
 2. W przypadku niezłożenia wniosku w terminie określonym w ust. 1, minister wszczyna postępowanie w sprawie likwidacji uczelni w trybie określonym w art. 430.
 
@@ -782,14 +782,14 @@ source: pdf
 
 5. W uczelni postawionej w stan likwidacji:
 
-- **1)** prowadzone kształcenie może być kontynuowane nie dłużej niż do końca roku akademickiego,
+- **1)** prowadzone kształcenie może być kontynuowane niedłużej niż do końca roku akademickiego,
 - **2)** stosunki pracy nauczycieli akademickich wygasają z końcem roku akademickiego – w którym postawiono uczelnię w stan likwidacji.
 
 6. Uczelnia postawiona w stan likwidacji używa nazwy z dodaniem oznaczenia „w likwidacji”.
 
 7. Minister dokonuje zmiany wpisu w ewidencji przez dodanie do nazwy uczelni oznaczenia „w likwidacji”.
 
-8. W przypadku niezłożenia aktu, o którym mowa w ust. 3, w terminie określonym w tym przepisie, wykonanie obowiązku postawienia uczelni w stan likwidacji następuje w sposób określony w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2023 r. poz. 2505 i 2760 oraz z 2024 r. poz. 858, 859 i 1222).
+8. W przypadku niezłożenia aktu, o którym mowa w ust. 3, w terminie określonym w tym przepisie, wykonanie obowiązku postawienia uczelni w stan likwidacji następuje w sposób określony w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 **Art. 46.**
 
@@ -797,7 +797,7 @@ source: pdf
 
 2. Likwidację prowadzi założyciel.
 
-3. Założyciel przystępuje do likwidacji nie później niż w terminie 30 dni od dnia postawienia uczelni w stan likwidacji.
+3. Założyciel przystępuje do likwidacji niepóźniej niż w terminie 30 dni od dnia postawienia uczelni w stan likwidacji.
 
 4. Założyciel niezwłocznie zawiadamia ministra o przystąpieniu do likwidacji.
 
@@ -824,7 +824,7 @@ source: pdf
 - **1)** pozwolenia ministra, wydanego po zasięgnięciu opinii ministra właściwego do spraw zagranicznych i PKA;
 - **2)** pozytywnej oceny agencji oceniającej jakość kształcenia uznawanej przez władze państwa, w którym ma siedzibę ta uczelnia, albo agencji zarejestrowanej w Europejskim Rejestrze Instytucji Działających na rzecz Zapewniania Jakości w Szkolnictwie Wyższym (EQAR) lub agencji innego państwa, której oceny są uznawane przez PKA.
 
-**Art. 48.** Do postępowań w sprawach, o których mowa w art. 16 ust. 6, art. 37 ust. 7, art. 41 ust. 3, art. 45 ust. 1, art. 46 ust. 7 i art. 47 pkt 1, nie stosuje się przepisów art. 35–37, art. 79a oraz art. 96a–96n ustawy z dnia 14 czerwca 1960 r. ‒ Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572), zwanej dalej „Kpa”.
+**Art. 48.** Do postępowań w sprawach, o których mowa w art. 16 ust. 6, art. 37 ust. 7, art. 41 ust. 3, art. 45 ust. 1, art. 46 ust. 7 i art. 47 pkt 1, nie stosuje się przepisów art. 35–37, art. 79a oraz art. 96a–96n ustawy z dnia 14 czerwca 1960 r. ‒ Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kpa”.
 
 **Art. 49.**
 
@@ -888,7 +888,7 @@ source: pdf
 5. W okresie ograniczenia lub zawieszenia funkcjonowania uczelni:
 
 - **1)** nie przeprowadza się ocen okresowych nauczycieli akademickich;
-- **2)** nie kieruje się nauczycieli akademickich na badania okresowe, o których mowa w art. 229 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465 oraz z 2024 r. poz. 878 i 1222) oraz na badania w celu wydania orzeczenia o potrzebie udzielenia urlopu dla poratowania zdrowia, o którym mowa w art. 131 ust. 5.
+- **2)** nie kieruje się nauczycieli akademickich na badania okresowe, o których mowa w art. 229 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ) oraz na badania w celu wydania orzeczenia o potrzebie udzielenia urlopu dla poratowania zdrowia, o którym mowa w art. 131 ust. 5.
 
 6. W przypadku ograniczenia lub zawieszenia funkcjonowania uczelni wymiar praktyk zawodowych przewidzianych w programie studiów o profilu praktycznym może zostać ustalony na poziomie niższym niż określony w art. 67 ust. 5. Senat dokonuje zmian w programie studiów, w tym ustala wymiar praktyk zawodowych, mając na względzie konieczność zapewnienia wysokiej jakości kształcenia i umożliwienia osiągnięcia efektów uczenia się określonych w programie studiów.
 
@@ -952,7 +952,7 @@ source: pdf
 
 **Art. 54.**
 
-1. Uczelnia występuje z wnioskiem o pozwolenie na utworzenie studiów na określonym kierunku, poziomie i profilu. Wniosek składa się nie później niż 6 miesięcy przed planowanym rozpoczęciem prowadzenia studiów.
+1. Uczelnia występuje z wnioskiem o pozwolenie na utworzenie studiów na określonym kierunku, poziomie i profilu. Wniosek składa się niepóźniej niż 6 miesięcy przed planowanym rozpoczęciem prowadzenia studiów.
 
 2. Minister wydaje pozwolenie po zasięgnięciu opinii:
 
@@ -962,7 +962,7 @@ source: pdf
 
 3. Minister wydaje pozwolenie, jeżeli uczelnia spełnia wymagania określone w przepisach wydanych na podstawie art. 81.
 
-4. Pozwolenie na utworzenie studiów na kierunkach pielęgniarstwo lub położnictwo na określonym poziomie może być wydane uczelni posiadającej akredytację udzieloną na podstawie art. 59 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2024 r. poz. 814 i 854).
+4. Pozwolenie na utworzenie studiów na kierunkach pielęgniarstwo lub położnictwo na określonym poziomie może być wydane uczelni posiadającej akredytację udzieloną na podstawie art. 59 ustawy z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15, 26, 203, 986 i 1123).
 
 **Art. 55.**
 
@@ -972,7 +972,7 @@ source: pdf
     - **a)** rektor nie wprowadził do systemu, o którym mowa w art. 342 ust. 1, danych, o których mowa w art. 343 ust. 1, art. 343a ust. 1, art. 344 ust. 1 lub art. 345 ust. 1,
     - **b)** uczelnia posiada zaległości podatkowe, z tytułu składek na ubezpieczenia społeczne lub zdrowotne, innych danin publicznych lub została wpisana do rejestru dłużników niewypłacalnych Krajowego Rejestru Sądowego,
     - **c)** uczelnia została postawiona w stan likwidacji,
-    - **d)** uczelnia posiada wymagalne zobowiązania wobec Skarbu Państwa z tytułu subwencji dla podmiotów systemu szkolnictwa wyższego i nauki, o której mowa w art. 112 ust. 1 pkt 3a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2023 r. poz. 1270, z późn. zm. ), zwanej dalej „subwencją”, lub dotacji,
+    - **d)** uczelnia posiada wymagalne zobowiązania wobec Skarbu Państwa z tytułu subwencji dla podmiotów systemu szkolnictwa wyższego i nauki, o której mowa w art. 112 ust. 1 pkt 3a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), zwanej dalej „subwencją”, lub dotacji,
     - **e)** uczelnia publiczna jest objęta programem naprawczym, o którym mowa w art. 418 ust. 1, i brak jest ekonomicznego uzasadnienia dla wydania pozwolenia lub
     - **f)** uczelnia nie realizuje wniosków lub zaleceń sporządzonych w wyniku kontroli, o której mowa w art. 427 ust. 1;
 
@@ -1145,13 +1145,15 @@ source: pdf
 
 3. Na studia drugiego stopnia może być przyjęta osoba, która posiada dyplom ukończenia studiów.
 
-4. Przypisanie studenta do określonego kierunku studiów może nastąpić nie później niż od drugiego roku studiów.
+4. Przypisanie studenta do określonego kierunku studiów może nastąpić niepóźniej niż od drugiego roku studiów.
 
 **Art. 70.**
 
-1. Uczelnia ustala warunki, tryb oraz termin rozpoczęcia i zakończenia rekrutacji oraz sposób jej przeprowadzenia. Uchwała senatu jest udostępniana nie później niż do dnia 30 czerwca roku poprzedzającego rok akademicki, w którym ma się odbyć rekrutacja, a w przypadku utworzenia uczelni lub studiów na określonym kierunku, poziomie i profilu – niezwłocznie.
+1. Uczelnia ustala warunki, tryb oraz termin rozpoczęcia i zakończenia rekrutacji oraz sposób jej przeprowadzenia. Uchwała senatu jest udostępniana niepóźniej niż do dnia 30 czerwca roku poprzedzającego rok akademicki, w którym ma się odbyć rekrutacja, a w przypadku utworzenia uczelni lub studiów na określonym kierunku, poziomie i profilu – niezwłocznie.
 
-2. Uczelnia uwzględnia możliwość przeprowadzania rekrutacji uzupełniającej dla osób, które ubiegały się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na danym kierunku studiów na rok akademicki, na który jest przeprowadzana rekrutacja, oraz których wynik egzaminu maturalnego z danego przedmiotu lub przedmiotów został podwyższony w wyniku weryfikacji sumy punktów lub odwołania, o których mowa w art. 44zzz ustawy z dnia 7 września 1991 r. o systemie oświaty.
+2. Uczelnia uwzględnia możliwość przeprowadzania rekrutacji uzupełniającej dla osób, które ubiegały się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na danym kierunku studiów na rok akademicki, na który jest przeprowadzana rekrutacja, oraz których wynik egzaminu maturalnego z danego przedmiotu lub przedmiotów został podwyższony w wyniku weryfikacji sumy punktów lub odwołania, o których mowa w art. 44zzz ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i
+
+- **319)** .
 
 3. Podstawą przyjęcia na studia pierwszego stopnia lub jednolite studia magisterskie są wyniki:
 
@@ -1166,7 +1168,7 @@ source: pdf
 
 5. Przepisy ust. 3 stosuje się odpowiednio do wyników egzaminu zagranicznego lub wyników kształcenia, potwierdzonych świadectwem, dyplomem lub innym dokumentem, o którym mowa w art. 69 ust. 2 pkt 4 i 7.
 
-5a. W stosunku do cudzoziemców niebędących obywatelami UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619), ubiegających się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, uczelnia dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nie niższym niż B2.
+5a. W stosunku do cudzoziemców niebędących obywatelami UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065), ubiegających się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, uczelnia dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 5b. W stosunku do cudzoziemców ubiegających się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który nie jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, uczelnia:
 
@@ -1174,28 +1176,28 @@ source: pdf
     - **a)** dokumentu wydanego za granicą przez szkołę lub instytucję edukacyjną uznawaną przez państwo, na którego terytorium lub w którego systemie edukacji działa, wraz z pisemną informacją o tym dokumencie wydaną przez dyrektora NAWA potwierdzającą uprawnienie do ubiegania się o przyjęcie na studia albo
     - **b)** pisemnej informacji o tym dokumencie wydanej przez dyrektora NAWA potwierdzającej uprawnienie do ubiegania się o przyjęcie na studia – w przypadkach, o których mowa w art. 93a ustawy z dnia 7 września 1991 r. o systemie oświaty;
 
-- **2)** dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nie niższym niż B2;
+- **2)** dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nieniższym niż B2;
 - **3)** przeprowadza egzaminy wstępne w celu sprawdzenia:
     - **a)** wiedzy w zakresie niezbędnym do podjęcia studiów na określonym kierunku, poziomie i profilu lub
     - **b)** uzdolnień artystycznych, sprawności fizycznej lub szczególnych predyspozycji do podjęcia studiów na określonym kierunku, poziomie i profilu – przy czym wyniki egzaminu wstępnego mogą stanowić do 100 % łącznego wyniku możliwego do uzyskania przez kandydata w toku rekrutacji.
 
-5c. W stosunku do cudzoziemców niebędących obywatelami UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegających się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, albo został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, uczelnia dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nie niższym niż B2.
+5c. W stosunku do cudzoziemców niebędących obywatelami UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegających się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, albo został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, uczelnia dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 5d. W stosunku do cudzoziemców ubiegających się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który nie jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, a także nie został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, uczelnia:
 
 - **1)** wymaga przedstawienia w toku rekrutacji dyplomu ukończenia studiów wydanego za granicą przez uczelnię uznawaną przez państwo, na którego terytorium lub w którego systemie szkolnictwa wyższego działa, wraz z pisemną informacją o tym dyplomie wydaną przez dyrektora NAWA potwierdzającą uprawnienie do ubiegania się o przyjęcie na studia;
-- **2)** dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nie niższym niż B2.
+- **2)** dokonuje weryfikacji znajomości języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez tę uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 5e. Uczelnia dokonuje weryfikacji, o której mowa w ust. 5a, ust. 5b pkt 2, ust. 5c i ust. 5d pkt 2, na podstawie przedstawionego przez cudzoziemca w toku rekrutacji dokumentu poświadczającego znajomość:
 
 - **1)** języka polskiego – jeżeli kształcenie na studiach na określonym kierunku, poziomie i profilu odbywa się w języku polskim,
-- **2)** języka obcego – jeżeli kształcenie na studiach na określonym kierunku, poziomie i profilu odbywa się w języku obcym – na ustalonym przez tę uczelnię poziomie biegłości językowej, nie niższym niż B2.
+- **2)** języka obcego – jeżeli kształcenie na studiach na określonym kierunku, poziomie i profilu odbywa się w języku obcym – na ustalonym przez tę uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
-5f. Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, rodzaje dokumentów, o których mowa w ust. 5e, uwzględniając konieczność zapewnienia obiektywnej weryfikacji znajomości przez cudzoziemca języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2.
+5f. Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, rodzaje dokumentów, o których mowa w ust. 5e, uwzględniając konieczność zapewnienia obiektywnej weryfikacji znajomości przez cudzoziemca języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 5g. Informacje o:
 
-- **1)** dokonywaniu weryfikacji, o której mowa w ust. 5a, ust. 5b pkt 2, ust. 5c i ust. 5d pkt 2, oraz dokumentach poświadczających znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o których mowa w przepisach wydanych na podstawie ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2,
+- **1)** dokonywaniu weryfikacji, o której mowa w ust. 5a, ust. 5b pkt 2, ust. 5c i ust. 5d pkt 2, oraz dokumentach poświadczających znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o których mowa w przepisach wydanych na podstawie ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2,
 - **2)** wymogach, o których mowa w ust. 5b pkt 1 i ust. 5d pkt 1,
 - **3)** przeprowadzeniu egzaminów wstępnych, o których mowa w ust. 5b pkt 3, oraz ich zakresie – uczelnia podaje do wiadomości publicznej w terminie, o którym mowa w ust. 1.
 
@@ -1222,7 +1224,7 @@ source: pdf
 - **3)** kwalifikację pełną na poziomie 6 PRK i co najmniej 3 lata doświadczenia zawodowego po ukończeniu studiów pierwszego stopnia – w przypadku ubiegania się o przyjęcie na studia drugiego stopnia;
 - **4)** kwalifikację pełną na poziomie 7 PRK i co najmniej 2 lata doświadczenia zawodowego po ukończeniu studiów drugiego stopnia albo jednolitych studiów magisterskich – w przypadku ubiegania się o przyjęcie na kolejne studia pierwszego stopnia lub drugiego stopnia lub jednolite studia magisterskie.
 
-5. W wyniku potwierdzenia efektów uczenia się można zaliczyć nie więcej niż 50 % punktów ECTS przypisanych do zajęć objętych programem studiów.
+5. W wyniku potwierdzenia efektów uczenia się można zaliczyć niewięcej niż 50 % punktów ECTS przypisanych do zajęć objętych programem studiów.
 
 6. O kolejności przyjęcia na studia decyduje wynik potwierdzenia efektów uczenia się.
 
@@ -1265,9 +1267,11 @@ source: pdf
 
 4. Uczelnia wydaje studentowi legitymację studencką.
 
-4a. Uczelnia, w której student zagranicznej uczelni odbywa część studiów, wydaje temu studentowi, na jego wniosek, legitymację studencką. <4b. Legitymacja studencka jest wydawana w postaci:
+4a. Uczelnia, w której student zagranicznej uczelni odbywa część studiów, wydaje temu studentowi, na jego wniosek, legitymację studencką.
 
-- **1)** dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275) – studentowi posiadającemu numer PESEL;
+4b. Legitymacja studencka jest wydawana w postaci:
+
+- **1)** dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019) – studentowi posiadającemu numer PESEL;
 - **2)** elektronicznej karty procesorowej:
     - **a)** studentowi nieposiadającemu numeru PESEL,
     - **b)** na wniosek studenta.
@@ -1399,7 +1403,7 @@ source: pdf
 
 2. Uczelnia przed rozpoczęciem rekrutacji ustala opłaty pobierane od studentów oraz ich wysokość. Ustalenie opłat wymaga zasięgnięcia opinii samorządu studenckiego.
 
-3. Do czasu ukończenia studiów przez osoby przyjęte na studia na dany rok akademicki uczelnia nie może wprowadzić dla nich nowych opłat, a zwiększenia wysokości opłat, o których mowa w ust. 2, może dokonać raz w roku akademickim i nie więcej niż o wskaźnik cen towarów i usług konsumpcyjnych ogółem w poprzednim roku kalendarzowym, ogłoszony przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834, 858 i 1243), łącznie nie więcej niż o 30 % wysokości tych opłat. Nie dotyczy to zwiększania wysokości opłat za prowadzenie zajęć nieobjętych programem studiów oraz za korzystanie z domów studenckich i stołówek studenckich.
+3. Do czasu ukończenia studiów przez osoby przyjęte na studia na dany rok akademicki uczelnia nie może wprowadzić dla nich nowych opłat, a zwiększenia wysokości opłat, o których mowa w ust. 2, może dokonać raz w roku akademickim i niewięcej niż o wskaźnik cen towarów i usług konsumpcyjnych ogółem w poprzednim roku kalendarzowym, ogłoszony przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), łącznie niewięcej niż o 30 % wysokości tych opłat. Nie dotyczy to zwiększania wysokości opłat za prowadzenie zajęć nieobjętych programem studiów oraz za korzystanie z domów studenckich i stołówek studenckich.
 
 4. Wysokość opłaty za przeprowadzenie potwierdzania efektów uczenia się nie może przekroczyć jego kosztów o więcej niż 20 %.
 
@@ -1480,7 +1484,7 @@ source: pdf
 
 1. Stypendium socjalne może otrzymać student znajdujący się w trudnej sytuacji materialnej.
 
-2. Wysokość miesięcznego dochodu na osobę w rodzinie studenta uprawniająca do ubiegania się o stypendium socjalne nie przekracza 45 % minimalnego wynagrodzenia za pracę ustalonego od dnia 1 stycznia roku poprzedzającego rok akademicki, na który przyznawane jest stypendium socjalne, na podstawie ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2020 r. poz. 2207 oraz z 2023 r. poz. 1667).
+2. Wysokość miesięcznego dochodu na osobę w rodzinie studenta uprawniająca do ubiegania się o stypendium socjalne nie przekracza 45 % minimalnego wynagrodzenia za pracę ustalonego od dnia 1 stycznia roku poprzedzającego rok akademicki, na który przyznawane jest stypendium socjalne, na podstawie ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
 
 3. W szczególnie uzasadnionych przypadkach student może otrzymać stypendium socjalne w zwiększonej wysokości.
 
@@ -1494,7 +1498,7 @@ source: pdf
     - **c)** rodziców, opiekunów prawnych lub faktycznych studenta,
     - **d)** będące na utrzymaniu osób, o których mowa w lit. a–c, dzieci niepełnoletnie, dzieci pobierające naukę do 26. roku życia, a jeżeli 26. rok życia przypada w ostatnim roku studiów, do ich ukończenia, oraz dzieci niepełnosprawne bez względu na wiek;
 
-- **2)** nie uwzględnia się: o podatku dochodowym od osób fizycznych (Dz. U. z 2024 r. poz. 226, 232, 854, 858, 859 i 863).
+- **2)** nie uwzględnia się: o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123).
     - **a)** świadczeń, o których mowa w art. 86 ust. 1, art. 359 ust. 1 i art. 420 ust. 1,
     - **b)** stypendiów otrzymywanych przez uczniów, studentów i doktorantów w ramach: – funduszy strukturalnych Unii Europejskiej, – niepodlegających zwrotowi środków pochodzących z pomocy udzielanej przez państwa członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA), – umów międzynarodowych lub programów wykonawczych, sporządzanych do tych umów, albo międzynarodowych programów stypendialnych,
     - **c)** świadczeń pomocy materialnej otrzymywanych przez uczniów na podstawie przepisów o systemie oświaty,
@@ -1516,7 +1520,7 @@ source: pdf
 
 5. W przypadku gdy student, o którym mowa w ust. 4, lub członkowie jego rodziny nie korzystają ze świadczeń z pomocy społecznej, rektor, komisja stypendialna albo odwoławcza komisja stypendialna może przyznać temu studentowi stypendium socjalne, jeżeli udokumentował źródła utrzymania rodziny.
 
-**Art. 89.** Stypendium dla osób niepełnosprawnych może otrzymać student posiadający orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności albo orzeczenie, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089 i 1165).
+**Art. 89.** Stypendium dla osób niepełnosprawnych może otrzymać student posiadający orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności albo orzeczenie, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102).
 
 **Art. 90.** Zapomogę może otrzymać student, który znalazł się przejściowo w trudnej sytuacji życiowej.
 
@@ -1529,13 +1533,13 @@ source: pdf
 - **1)** laureatem olimpiady międzynarodowej albo laureatem lub finalistą olimpiady stopnia centralnego, o których mowa w przepisach o systemie oświaty;
 - **2)** medalistą co najmniej współzawodnictwa sportowego o tytuł Mistrza Polski w danym sporcie, o którym mowa w przepisach o sporcie.
 
-3. Stypendium rektora przyznaje się nie więcej niż 10 % studentów na określonym kierunku studiów. Jeżeli liczba studentów jest mniejsza niż 10, stypendium rektora może być przyznane 1 studentowi. Studentów, o których mowa w ust. 2, nie uwzględnia się przy ustalaniu liczby studentów otrzymujących stypendium rektora, o której mowa w zdaniu pierwszym.
+3. Stypendium rektora przyznaje się niewięcej niż 10 % studentów na określonym kierunku studiów. Jeżeli liczba studentów jest mniejsza niż 10, stypendium rektora może być przyznane 1 studentowi. Studentów, o których mowa w ust. 2, nie uwzględnia się przy ustalaniu liczby studentów otrzymujących stypendium rektora, o której mowa w zdaniu pierwszym.
 
 **Art. 92.**
 
 1. Stypendia, o których mowa w art. 86 ust. 1 pkt 1, 2 i 4, są przyznawane na semestr lub na rok akademicki i wypłacane co miesiąc przez okres do 10 miesięcy, a gdy kształcenie trwa semestr – przez okres do 5 miesięcy.
 
-2. Zapomoga może być przyznana nie częściej niż 2 razy w roku akademickim.
+2. Zapomoga może być przyznana nieczęściej niż 2 razy w roku akademickim.
 
 3. Łączna miesięczna kwota stypendiów, o których mowa w art. 86 ust. 1 pkt 1 i 4, dla studenta nie może być wyższa niż 38 % wynagrodzenia profesora.
 
@@ -1552,8 +1556,8 @@ source: pdf
 
 4. Łączny okres, przez który przysługują świadczenia, o których mowa w art. 86 ust. 1 pkt 1–4 i art. 359 ust. 1, wynosi 12 semestrów, bez względu na ich pobieranie przez studenta, z zastrzeżeniem że w ramach tego okresu świadczenia przysługują na studiach:
 
-- **1)** pierwszego stopnia – nie dłużej niż przez 9 semestrów;
-- **2)** drugiego stopnia – nie dłużej niż przez 7 semestrów.
+- **1)** pierwszego stopnia – niedłużej niż przez 9 semestrów;
+- **2)** drugiego stopnia – niedłużej niż przez 7 semestrów.
 
 5. Łączny okres, o którym mowa w ust. 4, jest dłuższy o 2 semestry w przypadku, gdy student podjął jednolite studia magisterskie, których czas trwania określony w przepisach prawa wynosi 11 albo 12 semestrów.
 
@@ -1605,15 +1609,15 @@ source: pdf
 
 2. Kredyt studencki jest udzielany przez bank lub spółdzielczą kasę oszczędnościowo-kredytową, zwane dalej „instytucją kredytującą”, które zawarły z Bankiem Gospodarstwa Krajowego, zwanym dalej „BGK”, umowę określającą zasady korzystania ze środków Funduszu Kredytów Studenckich.
 
-2a. Spłata kredytu studenckiego ze środków Funduszu Kredytów Studenckich może zostać objęta poręczeniem BGK udzielonym na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) lub innych niż BGK osób prawnych uprawnionych do udzielania poręczeń lub gwarancji w ramach powierzonych im zadań publicznych lub w zakresie wykonywanej przez nie działalności gospodarczej, do 100 % kwoty kapitału kredytu wraz z odsetkami.
+2a. Spłata kredytu studenckiego ze środków Funduszu Kredytów Studenckich może zostać objęta poręczeniem BGK udzielonym na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) lub innych niż BGK osób prawnych uprawnionych do udzielania poręczeń lub gwarancji w ramach powierzonych im zadań publicznych lub w zakresie wykonywanej przez nie działalności gospodarczej, do 100 % kwoty kapitału kredytu wraz z odsetkami.
 
-3. Kredyt studencki nie jest kredytem w rozumieniu ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2023 r. poz. 1028, 1285, 1394 i 1723 oraz z 2024 r. poz. 653).
+3. Kredyt studencki nie jest kredytem w rozumieniu ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362).
 
 4. Minister ogłasza w BIP na swojej stronie podmiotowej wysokość miesięcznego dochodu na osobę w rodzinie osoby ubiegającej się o kredyt studencki uprawniającą do otrzymania kredytu studenckiego w danym roku akademickim.
 
 **Art. 99.**
 
-1. Kredyt studencki jest udzielany na okres studiów tylko raz, nie dłużej niż na 6 lat.
+1. Kredyt studencki jest udzielany na okres studiów tylko raz, niedłużej niż na 6 lat.
 
 2. Na tym samym poziomie studiów kredyt studencki jest udzielany raz.
 
@@ -1643,7 +1647,7 @@ source: pdf
 
 3. Wysokość oprocentowania kredytu studenckiego jest równa sumie marży instytucji kredytującej oraz 1,2 stopy redyskontowej weksli Narodowego Banku Polskiego.
 
-3a. Marża instytucji kredytującej jest stała w okresie kredytowania i wynosi nie więcej niż 2 punkty procentowe.
+3a. Marża instytucji kredytującej jest stała w okresie kredytowania i wynosi niewięcej niż 2 punkty procentowe.
 
 4. Wysokość oprocentowania kredytu studenckiego spłacanego przez kredytobiorcę wynosi:
 
@@ -1656,7 +1660,7 @@ source: pdf
 
 **Art. 102.**
 
-1. Na wniosek kredytobiorcy w przypadku trudnej sytuacji życiowej spłata kredytu studenckiego wraz z odsetkami może być zawieszona na okres nie dłuższy niż 12 miesięcy.
+1. Na wniosek kredytobiorcy w przypadku trudnej sytuacji życiowej spłata kredytu studenckiego wraz z odsetkami może być zawieszona na okres niedłuższy niż 12 miesięcy.
 
 2. Kredyt studencki może być umorzony:
 
@@ -1732,11 +1736,11 @@ source: pdf
 
 9. Spłata kredytu na studia medyczne ze środków FKSM może zostać objęta poręczeniem BGK udzielonym na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne lub innych niż BGK osób prawnych uprawnionych do udzielania poręczeń lub gwarancji w ramach powierzonych im zadań publicznych lub w zakresie wykonywanej przez nie działalności gospodarczej, do 100 % kwoty kapitału kredytu wraz z odsetkami.
 
-10. Rektorzy uczelni, w których są prowadzone studia, o których mowa w ust. 1, przekazują ministrowi właściwemu do spraw zdrowia, przed rozpoczęciem rekrutacji na te studia, nie później jednak niż do dnia 31 marca roku, w którym rozpoczynają się te studia, informację o planowanej wysokości opłat za usługi edukacyjne w całym okresie tych studiów.
+10. Rektorzy uczelni, w których są prowadzone studia, o których mowa w ust. 1, przekazują ministrowi właściwemu do spraw zdrowia, przed rozpoczęciem rekrutacji na te studia, niepóźniej jednak niż do dnia 31 marca roku, w którym rozpoczynają się te studia, informację o planowanej wysokości opłat za usługi edukacyjne w całym okresie tych studiów.
 
 11. Minister właściwy do spraw zdrowia, w terminie 60 dni od dnia przekazania przez rektorów informacji, o której mowa w ust. 10, ustala i ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, maksymalną wysokość kredytu na studia medyczne za cały okres studiów w przeliczeniu na 1 semestr.
 
-12. Kredyt na studia medyczne jest udzielany kredytobiorcy na okres studiów tylko raz, nie dłużej niż na 6 lat.
+12. Kredyt na studia medyczne jest udzielany kredytobiorcy na okres studiów tylko raz, niedłużej niż na 6 lat.
 
 13. Do okresu, o którym mowa w ust. 12, nie wlicza się okresów zawieszenia wypłaty semestralnych transz kredytu w przypadku zaistnienia okoliczności, o których mowa w art. 103b ust. 3.
 
@@ -1744,7 +1748,7 @@ source: pdf
 
 **Art. 103b.**
 
-1. Bank dokonuje wypłaty kredytu na studia medyczne na wskazany w umowie kredytu na studia medyczne rachunek bankowy uczelni, w której kredytobiorca odbywa kształcenie. Wypłata kredytu na studia medyczne jest dokonywana w równych transzach semestralnych w terminie wskazanym w umowie kredytu na studia medyczne, nie dłuższym niż 60 dni od dnia rozpoczęcia danego semestru studiów.
+1. Bank dokonuje wypłaty kredytu na studia medyczne na wskazany w umowie kredytu na studia medyczne rachunek bankowy uczelni, w której kredytobiorca odbywa kształcenie. Wypłata kredytu na studia medyczne jest dokonywana w równych transzach semestralnych w terminie wskazanym w umowie kredytu na studia medyczne, niedłuższym niż 60 dni od dnia rozpoczęcia danego semestru studiów.
 
 2. Bank zaprzestaje wypłaty semestralnych transz kredytu na studia medyczne w przypadku:
 
@@ -1768,23 +1772,23 @@ source: pdf
 
 7. Bank w terminie 7 dni od dnia otrzymania środków, o których mowa w ust. 6, zwraca na rachunek FKSM odsetki wypłacone ze środków FKSM.
 
-8. W przypadku braku potwierdzenia przez kredytobiorcę kontynuowania studiów, o których mowa w art. 103a ust. 1, w terminie do końca miesiąca następującego po zakończeniu danego semestru, bank wzywa kredytobiorcę do przekazania potwierdzenia kontynuowania studiów lub udzielenia informacji, o której mowa w ust. 4, w terminie nie krótszym niż 14 dni od dnia doręczenia wezwania, z pouczeniem, że nieprzekazanie potwierdzenia lub nieudzielenie informacji w tym terminie spowoduje wypowiedzenie umowy kredytu na studia medyczne przez bank oraz będzie skutkować żądaniem jego spłaty z dniem upływu terminu wypowiedzenia.
+8. W przypadku braku potwierdzenia przez kredytobiorcę kontynuowania studiów, o których mowa w art. 103a ust. 1, w terminie do końca miesiąca następującego po zakończeniu danego semestru, bank wzywa kredytobiorcę do przekazania potwierdzenia kontynuowania studiów lub udzielenia informacji, o której mowa w ust. 4, w terminie niekrótszym niż 14 dni od dnia doręczenia wezwania, z pouczeniem, że nieprzekazanie potwierdzenia lub nieudzielenie informacji w tym terminie spowoduje wypowiedzenie umowy kredytu na studia medyczne przez bank oraz będzie skutkować żądaniem jego spłaty z dniem upływu terminu wypowiedzenia.
 
 9. Bank wypowiada umowę kredytu na studia medyczne i żąda jego spłaty z dniem upływu terminu wypowiedzenia w przypadku powzięcia informacji o zaistnieniu okoliczności, o których mowa w ust. 2 pkt 1–3, lub niedopełnienia przez kredytobiorcę obowiązku, o którym mowa w ust. 8, w wyznaczonym terminie.
 
-10. W uzasadnionych przypadkach bank może zwrócić się do rektora z wnioskiem o udzielenie niezbędnych informacji w zakresie przyczyn zawieszenia wypłaty semestralnych transz kredytu na studia medyczne, o których mowa w ust. 3, oraz ich ustania. Rektor udziela odpowiedzi niezwłocznie, jednak nie później niż w terminie 14 dni od dnia otrzymania wniosku.
+10. W uzasadnionych przypadkach bank może zwrócić się do rektora z wnioskiem o udzielenie niezbędnych informacji w zakresie przyczyn zawieszenia wypłaty semestralnych transz kredytu na studia medyczne, o których mowa w ust. 3, oraz ich ustania. Rektor udziela odpowiedzi niezwłocznie, jednak niepóźniej niż w terminie 14 dni od dnia otrzymania wniosku.
 
 **Art. 103c.**
 
 1. W przypadku niespełniania warunków, o których mowa w art. 103d ust. 1, spłata kredytu na studia medyczne jest dokonywana w równych miesięcznych ratach i rozpoczyna się w miesiącu następującym po upływie 12 kolejnych lat liczonych od dnia ukończenia studiów, chyba że kredytobiorca wystąpił do banku z wnioskiem o wcześniejsze rozpoczęcie spłaty kredytu na studia medyczne albo wydłużenie okresu spłaty, zgodnie z ust. 8 i 9.
 
-2. Bank informuje kredytobiorcę w formie określonej w umowie kredytu na studia medyczne, nie później niż na 60 dni przed dniem rozpoczęcia spłaty kredytu na studia medyczne, o nadchodzącym terminie rozpoczęcia jego spłaty.
+2. Bank informuje kredytobiorcę w formie określonej w umowie kredytu na studia medyczne, niepóźniej niż na 60 dni przed dniem rozpoczęcia spłaty kredytu na studia medyczne, o nadchodzącym terminie rozpoczęcia jego spłaty.
 
 3. Okres spłaty kredytu na studia medyczne wynosi 12 lat, chyba że kredytobiorca wystąpi z wnioskiem o zmniejszenie liczby rat.
 
 4. Wysokość oprocentowania kredytu na studia medyczne jest równa sumie marży banku oraz 1,2 stopy redyskontowej weksli Narodowego Banku Polskiego.
 
-5. Marża banku jest stała w okresie kredytowania i wynosi nie więcej niż 2 punkty procentowe.
+5. Marża banku jest stała w okresie kredytowania i wynosi niewięcej niż 2 punkty procentowe.
 
 6. Wysokość oprocentowania kredytu na studia medyczne spłacanego przez kredytobiorcę wynosi:
 
@@ -1795,7 +1799,7 @@ source: pdf
 
 8. Na wniosek kredytobiorcy wysokość miesięcznej raty może być zmniejszona przez bank do 20 % jego średniego miesięcznego dochodu. Zmniejszenie wysokości raty powoduje wydłużenie okresu spłaty ustalonego zgodnie z ust. 3.
 
-9. Na wniosek kredytobiorcy spłata kredytu na studia medyczne może zostać zawieszona przez bank na okres nie dłuższy niż 12 miesięcy, jeżeli kredytobiorca znalazł się w trudnej sytuacji życiowej. Zawieszenie spłaty kredytu na studia medyczne powoduje wydłużenie okresu spłaty ustalonego zgodnie z ust. 3.
+9. Na wniosek kredytobiorcy spłata kredytu na studia medyczne może zostać zawieszona przez bank na okres niedłuższy niż 12 miesięcy, jeżeli kredytobiorca znalazł się w trudnej sytuacji życiowej. Zawieszenie spłaty kredytu na studia medyczne powoduje wydłużenie okresu spłaty ustalonego zgodnie z ust. 3.
 
 10. Kredytobiorca do wniosku, o którym mowa w ust. 9, dołącza dokumenty potwierdzające wystąpienie okoliczności, które spowodowały jego trudną sytuację życiową.
 
@@ -1806,7 +1810,7 @@ source: pdf
 1. Kredyt na studia medyczne umarza się w całości, w przypadku gdy kredytobiorca po ukończeniu studiów:
 
 - **1)** wykonywał zawód lekarza na terytorium Rzeczypospolitej Polskiej, w ramach praktyki zawodowej lub w podmiocie leczniczym udzielających świadczeń opieki zdrowotnej finansowanych ze środków publicznych, przez 10 lat w okresie 12 kolejnych lat liczonych od dnia ukończenia studiów, w łącznym wymiarze czasu pracy odpowiadającym co najmniej równoważnikowi jednego etatu oraz
-- **2)** w okresie, o którym mowa w pkt 1, uzyskał tytuł specjalisty w dziedzinie medycyny uznanej za priorytetową w dniu rozpoczęcia przez niego szkolenia specjalizacyjnego, w rozumieniu przepisów wydanych na podstawie art. 16g ust. 4 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287).
+- **2)** w okresie, o którym mowa w pkt 1, uzyskał tytuł specjalisty w dziedzinie medycyny uznanej za priorytetową w dniu rozpoczęcia przez niego szkolenia specjalizacyjnego, w rozumieniu przepisów wydanych na podstawie art. 16g ust. 4 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791).
 
 2. Kredyt na studia medyczne może być także umorzony:
 
@@ -1835,7 +1839,7 @@ source: pdf
 - **1)** bank – w przypadkach, o których mowa w ust. 2 pkt 2 lit. b i c, w terminie 14 dni odpowiednio od dnia stwierdzenia wyczerpania środków prawnych dochodzenia roszczeń albo od dnia otrzymania aktu zgonu, albo
 - **2)** minister właściwy do spraw zdrowia – w przypadkach, o których mowa w ust. 1, ust. 2 pkt 1 i pkt 2 lit. a oraz ust. 3, w terminie 30 dni od dnia otrzymania wniosku, o którym mowa w ust. 5, wraz z dokumentacją.
 
-5. W przypadkach, o których mowa w ust. 2 pkt 1 lub pkt 2 lit. a oraz ust. 3, kredyt na studia medyczne może zostać umorzony na wniosek kredytobiorcy złożony nie wcześniej niż 30 dni przed dniem rozpoczęcia spłaty kredytu na studia medyczne.
+5. W przypadkach, o których mowa w ust. 2 pkt 1 lub pkt 2 lit. a oraz ust. 3, kredyt na studia medyczne może zostać umorzony na wniosek kredytobiorcy złożony niewcześniej niż 30 dni przed dniem rozpoczęcia spłaty kredytu na studia medyczne.
 
 6. Umorzeniu kredytu na studia medyczne podlega należność pozostała do spłaty na dzień umorzenia.
 
@@ -1867,7 +1871,7 @@ source: pdf
 
 2. Akcję protestacyjną lub strajk może podjąć samorząd studencki, PSRP lub stowarzyszenie o zasięgu ogólnokrajowym zrzeszające wyłącznie studentów.
 
-3. Uchwałę o akcji protestacyjnej i jej formie podejmuje bezwzględną większością głosów organ samorządu studenckiego, PSRP lub stowarzyszenia, o którym mowa w ust. 2. O uchwale właściwy organ zawiadamia rektora nie później niż 3 dni przed rozpoczęciem akcji protestacyjnej.
+3. Uchwałę o akcji protestacyjnej i jej formie podejmuje bezwzględną większością głosów organ samorządu studenckiego, PSRP lub stowarzyszenia, o którym mowa w ust. 2. O uchwale właściwy organ zawiadamia rektora niepóźniej niż 3 dni przed rozpoczęciem akcji protestacyjnej.
 
 4. W ramach akcji protestacyjnej są prowadzone negocjacje z rektorem.
 
@@ -1921,7 +1925,7 @@ source: pdf
 
 4. Samorząd studencki prowadzi w uczelni działalność w zakresie spraw studenckich, w tym socjalno-bytowych i kulturalnych.
 
-5. Samorząd studencki decyduje w sprawach rozdziału środków finansowych przeznaczonych przez uczelnię na sprawy studenckie. Samorząd studencki sporządza sprawozdanie z rozdziału środków finansowych i rozliczenie tych środków nie rzadziej niż raz w roku akademickim i udostępnia je w BIP na stronie podmiotowej uczelni.
+5. Samorząd studencki decyduje w sprawach rozdziału środków finansowych przeznaczonych przez uczelnię na sprawy studenckie. Samorząd studencki sporządza sprawozdanie z rozdziału środków finansowych i rozliczenie tych środków nierzadziej niż raz w roku akademickim i udostępnia je w BIP na stronie podmiotowej uczelni.
 
 6. Organ uchwałodawczy samorządu studenckiego uchwala regulamin określający organizację i sposób działania samorządu oraz sposób powoływania przedstawicieli do organów uczelni, a w przypadku uczelni publicznej także do kolegium elektorów.
 
@@ -2010,7 +2014,7 @@ source: pdf
 
 6. Obowiązki nauczyciela akademickiego mogą być wykonywane również poza uczelnią na zasadach oraz w jednostkach określonych w regulaminie pracy.
 
-7. Wykonywanie obowiązków nauczyciela akademickiego stanowi działalność twórczą o indywidualnym charakterze, o której mowa w art. 1 ust. 1 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2022 r. poz. 2509 oraz z 2024 r. poz. 1222 i 1254).
+7. Wykonywanie obowiązków nauczyciela akademickiego stanowi działalność twórczą o indywidualnym charakterze, o której mowa w art. 1 ust. 1 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24).
 
 **Art. 117.**
 
@@ -2075,7 +2079,7 @@ source: pdf
 
 1. Rektor, na wniosek nauczyciela akademickiego, wydaje mu legitymację służbową.
 
-2. Uczelnia pobiera opłatę za wydanie legitymacji służbowej w wysokości nie większej niż koszt jej wytworzenia.
+2. Uczelnia pobiera opłatę za wydanie legitymacji służbowej w wysokości niewiększej niż koszt jej wytworzenia.
 
 3. Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, wzór legitymacji służbowej oraz sposób potwierdzania jej ważności, mając na uwadze potrzebę poświadczenia zatrudnienia nauczyciela akademickiego.
 
@@ -2107,9 +2111,9 @@ source: pdf
 3. Przepisu ust. 1 nie stosuje się do nauczycieli akademickich podejmujących zatrudnienie:
 
 - **1)** w podmiotach, z którymi uczelnia nawiązała współpracę na podstawie umowy lub porozumienia albo dla których jest organem prowadzącym, założycielem albo udziałowcem;
-- **2)** w urzędach, o których mowa w art. 1 ust. 1 i ust. 2 pkt 1, 2 i 4a ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917);
+- **2)** w urzędach, o których mowa w art. 1 ust. 1 i ust. 2 pkt 1, 2 i 4a ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160);
 - **3)** w instytucjach kultury;
-- **4)** w jednostkach, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737 i 854);
+- **4)** w jednostkach, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123);
 - **5)** w Centralnej Komisji Egzaminacyjnej lub okręgowej komisji egzaminacyjnej, o których mowa w przepisach o systemie oświaty.
 
 4. Wykonywanie dodatkowego zajęcia zarobkowego przez rektora uczelni publicznej wymaga uzyskania zgody rady uczelni. Zgoda jest wydawana na okres kadencji.
@@ -2160,7 +2164,7 @@ source: pdf
 
 1. Nauczyciel akademicki, z wyjątkiem rektora, podlega ocenie okresowej, w szczególności w zakresie wykonywania obowiązków, o których mowa w art. 115, oraz przestrzegania przepisów o prawie autorskim i prawach pokrewnych, a także o własności przemysłowej. Ocena okresowa może być pozytywna albo negatywna.
 
-2. Ocena okresowa jest dokonywana nie rzadziej niż raz na 4 lata lub na wniosek rektora. W przypadku nieobecności nauczyciela akademickiego w pracy, wynikającej z:
+2. Ocena okresowa jest dokonywana nierzadziej niż raz na 4 lata lub na wniosek rektora. W przypadku nieobecności nauczyciela akademickiego w pracy, wynikającej z:
 
 - **1)** przebywania na:
     - **a)** urlopie związanym z rodzicielstwem, określonym w przepisach działu ósmego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
@@ -2175,7 +2179,7 @@ source: pdf
     - **a)** zasiłku chorobowego nieprzerwanie przez okres co najmniej 3 miesięcy,
     - **b)** świadczenia rehabilitacyjnego w związku z niezdolnością do pracy, w tym spowodowaną chorobą wymagającą rehabilitacji leczniczej – termin dokonania oceny okresowej ulega przedłużeniu o czas tej nieobecności.
 
-3. Kryteria oceny okresowej dla poszczególnych grup pracowników i rodzajów stanowisk oraz tryb i podmiot dokonujący oceny okresowej określa rektor po zasięgnięciu opinii senatu, związków zawodowych, samorządu studenckiego oraz samorządu doktorantów. Opinia jest przedstawiana w terminie wskazanym we wniosku o jej wyrażenie, nie krótszym niż 30 dni. W przypadku bezskutecznego upływu tego terminu, wymóg zasięgnięcia opinii uważa się za spełniony. Kryteria nie mogą dotyczyć obowiązku uzyskania stopnia doktora, stopnia doktora habilitowanego lub tytułu profesora. Kryteria przedstawia się nauczycielowi akademickiemu przed rozpoczęciem okresu podlegającego ocenie.
+3. Kryteria oceny okresowej dla poszczególnych grup pracowników i rodzajów stanowisk oraz tryb i podmiot dokonujący oceny okresowej określa rektor po zasięgnięciu opinii senatu, związków zawodowych, samorządu studenckiego oraz samorządu doktorantów. Opinia jest przedstawiana w terminie wskazanym we wniosku o jej wyrażenie, niekrótszym niż 30 dni. W przypadku bezskutecznego upływu tego terminu, wymóg zasięgnięcia opinii uważa się za spełniony. Kryteria nie mogą dotyczyć obowiązku uzyskania stopnia doktora, stopnia doktora habilitowanego lub tytułu profesora. Kryteria przedstawia się nauczycielowi akademickiemu przed rozpoczęciem okresu podlegającego ocenie.
 
 4. Uczelnia umożliwia studentom i doktorantom dokonanie co najmniej raz w roku akademickim oceny nauczyciela akademickiego w zakresie wypełniania przez niego obowiązków związanych z kształceniem.
 
@@ -2185,7 +2189,7 @@ source: pdf
 
 7. Od wyniku oceny okresowej przysługuje odwołanie do rektora.
 
-8. W przypadku oceny negatywnej, kolejna ocena okresowa jest dokonywana nie wcześniej niż po upływie 12 miesięcy od dnia zakończenia poprzedniej oceny.
+8. W przypadku oceny negatywnej, kolejna ocena okresowa jest dokonywana niewcześniej niż po upływie 12 miesięcy od dnia zakończenia poprzedniej oceny.
 
 **Art. 129.**
 
@@ -2210,13 +2214,13 @@ source: pdf
 
 2. Urlopu dla poratowania zdrowia udziela się w celu przeprowadzenia zaleconego leczenia, jeżeli stan zdrowia wymaga powstrzymania się od pracy.
 
-3. Kolejny urlop dla poratowania zdrowia może być udzielony nie wcześniej niż po upływie 3 lat od dnia zakończenia poprzedniego urlopu. Łączny wymiar urlopu dla poratowania zdrowia w okresie całego zatrudnienia nie może przekraczać 3 lat.
+3. Kolejny urlop dla poratowania zdrowia może być udzielony niewcześniej niż po upływie 3 lat od dnia zakończenia poprzedniego urlopu. Łączny wymiar urlopu dla poratowania zdrowia w okresie całego zatrudnienia nie może przekraczać 3 lat.
 
 4. W czasie urlopu dla poratowania zdrowia nie można wykonywać zajęcia zarobkowego.
 
 5. Urlopu dla poratowania zdrowia udziela się na podstawie orzeczenia lekarskiego stwierdzającego, że stan zdrowia wymaga powstrzymania się od pracy, oraz określającego zalecone leczenie i czas potrzebny na jego przeprowadzenie.
 
-6. Orzeczenie lekarskie wydaje lekarz posiadający uprawnienia do wykonywania badań profilaktycznych zgodnie z przepisami wydanymi na podstawie art. 229 § 8 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wykonujący działalność w jednostce służby medycyny pracy, z którą uczelnia zawarła umowę, o której mowa w art. 12 ustawy z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437).
+6. Orzeczenie lekarskie wydaje lekarz posiadający uprawnienia do wykonywania badań profilaktycznych zgodnie z przepisami wydanymi na podstawie art. 229 § 8 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wykonujący działalność w jednostce służby medycyny pracy, z którą uczelnia zawarła umowę, o której mowa w art. 12 ustawy z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437 oraz z 2026 r. poz. 187).
 
 7. Lekarz przeprowadza badanie lekarskie na podstawie skierowania wydanego przez rektora na wniosek nauczyciela akademickiego.
 
@@ -2232,7 +2236,7 @@ source: pdf
 
 5. Orzeczenie lekarskie wydane w trybie odwoławczym jest ostateczne.
 
-**Art. 133.** Koszty badań lekarskich, o których mowa w art. 131 ust. 7 oraz w art. 132 ust. 4, ponosi, nie częściej niż raz na 3 lata, uczelnia.
+**Art. 133.** Koszty badań lekarskich, o których mowa w art. 131 ust. 7 oraz w art. 132 ust. 4, ponosi, nieczęściej niż raz na 3 lata, uczelnia.
 
 **Art. 134.** Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia:
 
@@ -2270,8 +2274,8 @@ source: pdf
 
 1. Wysokość miesięcznego wynagrodzenia zasadniczego w uczelni publicznej dla nauczyciela akademickiego nie może być niższa niż 50 % wynagrodzenia profesora, z tym że dla:
 
-- **1)** profesora uczelni – wynosi nie mniej niż 83 %,
-- **2)** adiunkta – wynosi nie mniej niż 73 % – wynagrodzenia profesora.
+- **1)** profesora uczelni – wynosi niemniej niż 83 %,
+- **2)** adiunkta – wynosi niemniej niż 73 % – wynagrodzenia profesora.
 
 2. Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, wysokość wynagrodzenia profesora, mając na uwadze adekwatność wynagrodzenia do kwalifikacji niezbędnych do zatrudnienia na tym stanowisku.
 
@@ -2279,11 +2283,11 @@ source: pdf
 
 1. Dodatek za staż pracy przysługuje w wysokości 1 % wynagrodzenia zasadniczego za każdy rok zatrudnienia. Dodatek jest wypłacany w okresach miesięcznych, poczynając od czwartego roku zatrudnienia, z tym że wysokość tego dodatku nie może przekroczyć 20 % wynagrodzenia zasadniczego.
 
-2. Dodatek funkcyjny przysługuje z tytułu kierowania zespołem, w skład którego wchodzi nie mniej niż 5 osób, w tym osoba kierująca. Wysokość dodatku funkcyjnego nie może przekroczyć 67 % wynagrodzenia profesora i jest uzależniona od liczby członków zespołu oraz stopnia złożoności zadań.
+2. Dodatek funkcyjny przysługuje z tytułu kierowania zespołem, w skład którego wchodzi niemniej niż 5 osób, w tym osoba kierująca. Wysokość dodatku funkcyjnego nie może przekroczyć 67 % wynagrodzenia profesora i jest uzależniona od liczby członków zespołu oraz stopnia złożoności zadań.
 
 3. Dodatek zadaniowy może być przyznany z tytułu czasowego zwiększenia obowiązków służbowych lub czasowego powierzenia dodatkowych zadań albo ze względu na charakter pracy lub warunki jej wykonywania. Wysokość dodatku zadaniowego nie może przekroczyć 80 % sumy wynagrodzenia zasadniczego i dodatku funkcyjnego pracownika.
 
-4. Dodatek funkcyjny i dodatek zadaniowy przysługuje w czasie usprawiedliwionej nieobecności w pracy, nie dłużej jednak niż przez okres 3 miesięcy.
+4. Dodatek funkcyjny i dodatek zadaniowy przysługuje w czasie usprawiedliwionej nieobecności w pracy, niedłużej jednak niż przez okres 3 miesięcy.
 
 **Art. 139.** Wynagrodzenie, o którym mowa w art. 136 ust. 1 oraz ust. 2 pkt 1 i 2, jest wypłacane nauczycielowi akademickiemu miesięcznie z góry. Prawo to wygasa z ostatnim dniem miesiąca, w którym ustał stosunek pracy, z tym że pracownik zachowuje wypłacone za ten miesiąc wynagrodzenie.
 
@@ -2332,13 +2336,13 @@ source: pdf
 
 2. W uczelni publicznej mogą być tworzone pracownicze programy emerytalne wykorzystujące zakładowy fundusz świadczeń socjalnych do wysokości 30 %.
 
-3. Odpis na zakładowy fundusz świadczeń socjalnych na jednego byłego pracownika uczelni publicznej będącego emerytem lub rencistą wynosi za dany rok kalendarzowy 10 % rocznej sumy najniższej emerytury lub renty z roku poprzedniego, ustalonej zgodnie z art. 94 ust. 2 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834, 858 i 1243).
+3. Odpis na zakładowy fundusz świadczeń socjalnych na jednego byłego pracownika uczelni publicznej będącego emerytem lub rencistą wynosi za dany rok kalendarzowy 10 % rocznej sumy najniższej emerytury lub renty z roku poprzedniego, ustalonej zgodnie z art. 94 ust. 2 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.
 
 4. Odpisy, o których mowa w ust. 1 i 3, stanowią w uczelni publicznej jeden fundusz.
 
 5. Z zakładowego żłobka i klubu dziecięcego może korzystać dziecko pracownika uczelni, studenta lub doktoranta.
 
-6. Opłaty, o których mowa w art. 58 ust. 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), zwiększają zakładowy fundusz świadczeń socjalnych.
+6. Opłaty, o których mowa w art. 58 ust. 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), zwiększają zakładowy fundusz świadczeń socjalnych.
 
 7. W sprawach nieuregulowanych w ust. 1, 3 i 4 stosuje się przepisy o zakładowym funduszu świadczeń socjalnych.
 
@@ -2454,16 +2458,16 @@ source: pdf
 - **1)** zachowania poufności wyników działalności naukowej oraz know-how związanego z tymi wynikami,
 - **2)** przekazania uczelni wszystkich posiadanych przez niego informacji, utworów wraz z własnością nośników, na których utwory te utrwalono, i doświadczeń technicznych potrzebnych do komercjalizacji,
 - **3)** powstrzymania się od prowadzenia jakichkolwiek działań zmierzających do wdrażania wyników,
-- **4)** współdziałania w procesie komercjalizacji, w tym w postępowaniach zmierzających do uzyskania praw wyłącznych – nie dłużej niż przez okres przysługiwania praw uczelni.
+- **4)** współdziałania w procesie komercjalizacji, w tym w postępowaniach zmierzających do uzyskania praw wyłącznych – niedłużej niż przez okres przysługiwania praw uczelni.
 
 **Art. 155.**
 
-1. W przypadku komercjalizacji pracownikowi przysługuje od uczelni publicznej nie mniej niż:
+1. W przypadku komercjalizacji pracownikowi przysługuje od uczelni publicznej niemniej niż:
 
-- **1)** 50 % wartości środków uzyskanych przez uczelnię z komercjalizacji bezpośredniej, obniżonych o nie więcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez uczelnię lub spółkę celową;
-- **2)** 50 % wartości środków uzyskanych przez spółkę celową w następstwie danej komercjalizacji pośredniej, obniżonych o nie więcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez uczelnię lub spółkę celową.
+- **1)** 50 % wartości środków uzyskanych przez uczelnię z komercjalizacji bezpośredniej, obniżonych o niewięcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez uczelnię lub spółkę celową;
+- **2)** 50 % wartości środków uzyskanych przez spółkę celową w następstwie danej komercjalizacji pośredniej, obniżonych o niewięcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez uczelnię lub spółkę celową.
 
-2. W przypadku komercjalizacji dokonanej przez pracownika, uczelni publicznej przysługuje 25 % wartości środków uzyskanych przez pracownika z komercjalizacji, obniżonych o nie więcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez pracownika.
+2. W przypadku komercjalizacji dokonanej przez pracownika, uczelni publicznej przysługuje 25 % wartości środków uzyskanych przez pracownika z komercjalizacji, obniżonych o niewięcej niż 25 % kosztów bezpośrednio związanych z tą komercjalizacją, które zostały poniesione przez pracownika.
 
 3. Przez koszty związane bezpośrednio z komercjalizacją rozumie się koszty zewnętrzne, w szczególności koszty ochrony prawnej, ekspertyz, wyceny wartości przedmiotu komercjalizacji i opłat urzędowych. Do kosztów tych nie wlicza się kosztów poniesionych przed podjęciem decyzji o komercjalizacji oraz wynagrodzenia, o którym mowa w art. 154 ust. 3.
 
@@ -2480,7 +2484,7 @@ source: pdf
 
 **Art. 157.** Po otrzymaniu od pracownika informacji o wynikach działalności naukowej oraz o know-how związanym z tymi wynikami, o których mowa w art. 153, uczelnia publiczna oraz pracownik mogą, w sposób odmienny niż stanowi ustawa, określić w drodze umowy prawa do tych wyników lub sposób komercjalizacji tych wyników.
 
-**Art. 158.** W sprawach nieuregulowanych ustawą stosuje się przepisy ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych, ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170) oraz ustawy z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin (Dz. U. z 2021 r. poz. 213).
+**Art. 158.** W sprawach nieuregulowanych ustawą stosuje się przepisy ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych, ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170) oraz ustawy z dnia 26 czerwca 2003 r. o ochronie prawnej odmian roślin (Dz. U. z 2021 r. poz. 213 oraz z 2025 r. poz. 1709).
 
 **Art. 159.**
 
@@ -2497,7 +2501,7 @@ source: pdf
 
 5. Dokonanie czynności, o której mowa w ust. 3, może nastąpić, jeżeli minister nie wniósł sprzeciwu w terminie. Zgłoszona czynność niedokonana w ciągu roku od dnia doręczenia zgłoszenia wymaga nowego zgłoszenia.
 
-6. Podmiot inny niż uczelnia publiczna, instytut badawczy, instytut PAN, Centrum Łukasiewicz lub instytut Sieci Łukasiewicz może posiadać w spółce, o której mowa w ust. 1, której wspólnikiem lub akcjonariuszem jest uczelnia publiczna, akcje lub udziały stanowiące łącznie nie więcej niż 25 % kapitału zakładowego, a w przypadku prostej spółki akcyjnej – 25 % ogólnej liczby akcji lub ogólnej liczby głosów.
+6. Podmiot inny niż uczelnia publiczna, instytut badawczy, instytut PAN, Centrum Łukasiewicz lub instytut Sieci Łukasiewicz może posiadać w spółce, o której mowa w ust. 1, której wspólnikiem lub akcjonariuszem jest uczelnia publiczna, akcje lub udziały stanowiące łącznie niewięcej niż 25 % kapitału zakładowego, a w przypadku prostej spółki akcyjnej – 25 % ogólnej liczby akcji lub ogólnej liczby głosów.
 
 **Art. 159a.** Przepisy art. 148–159 w zakresie, w jakim dotyczą uczelni publicznych, ich pracowników i doktorantów, stosuje się odpowiednio do CMKP, jego pracowników i doktorantów.
 
@@ -2505,7 +2509,7 @@ source: pdf
 
 **Art. 160.**
 
-1. Studia podyplomowe trwają nie krócej niż 2 semestry i umożliwiają uzyskanie kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK.
+1. Studia podyplomowe trwają niekrócej niż 2 semestry i umożliwiają uzyskanie kwalifikacji cząstkowych na poziomie 6, 7 albo 8 PRK.
 
 2. Program studiów podyplomowych określa efekty uczenia się dla kwalifikacji cząstkowych uwzględniające charakterystyki drugiego stopnia PRK na poziomie 6, 7 albo 8 PRK określone w przepisach wydanych na podstawie art. 7 ust. 3 i 4 ustawy z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji oraz umożliwia uzyskanie co najmniej 30 punktów ECTS.
 
@@ -2515,7 +2519,7 @@ source: pdf
 
 **Art. 161.**
 
-1. Kształcenie specjalistyczne trwa nie krócej niż 3 semestry i umożliwia uzyskanie kwalifikacji pełnej na poziomie 5 PRK.
+1. Kształcenie specjalistyczne trwa niekrócej niż 3 semestry i umożliwia uzyskanie kwalifikacji pełnej na poziomie 5 PRK.
 
 2. Program kształcenia specjalistycznego określa efekty uczenia się z uwzględnieniem uniwersalnych charakterystyk pierwszego stopnia określonych w ustawie z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji oraz charakterystyk drugiego stopnia określonych w przepisach wydanych na podstawie art. 7 ust. 2 tej ustawy. Program przewiduje zajęcia kształtujące umiejętności praktyczne.
 
@@ -2560,14 +2564,13 @@ source: pdf
 - **1)** publiczna uczelnia akademicka z publiczną uczelnią akademicką, instytutem badawczym, instytutem PAN lub instytutem międzynarodowym;
 - **2)** niepubliczna uczelnia akademicka z niepubliczną uczelnią akademicką.
 
-2. Federację tworzy się w celu wspólnej realizacji zadań podmiotów, o których mowa w ust. 1, zwanych dalej „jednostkami uczestniczącymi”, w zakresie:
+2. Federację tworzy się w celu wspólnego prowadzenia działalności naukowej przez podmioty, o których mowa w ust. 1, zwane dalej „jednostkami uczestniczącymi”.
 
-- **1)** prowadzenia działalności naukowej;
-- **2)** kształcenia doktorantów;
-- **3)** nadawania stopni naukowych lub stopni w zakresie sztuki;
-- **4)** komercjalizacji wyników działalności naukowej oraz know-how związanego z tymi wynikami.
+3. Jednostki uczestniczące mogą powierzyć federacji realizowanie innych zadań określonych w statucie federacji, w szczególności:
 
-3. Jednostki uczestniczące mogą powierzyć federacji realizowanie innych zadań określonych w statucie federacji, z wyłączeniem prowadzenia kształcenia na studiach.
+- **1)** kształcenie doktorantów,
+- **2)** nadawanie stopni naukowych i stopni w zakresie sztuki,
+- **3)** komercjalizację wyników działalności naukowej oraz know-how związanego z tymi wynikami – z wyłączeniem kształcenia na studiach, na studiach podyplomowych i kształcenia w innych formach.
 
 4. Jednostki uczestniczące zapewniają środki finansowe na realizację zadań, o których mowa w ust. 2 i 3, oraz na pokrycie kosztów funkcjonowania federacji.
 
@@ -2589,13 +2592,19 @@ source: pdf
 
 - **1)** nazwę i siedzibę federacji;
 - **2)** jednostki uczestniczące;
-- **3)** zadania federacji;
+- **3)** zasady wspólnej realizacji zadań federacji, o których mowa w art. 165 ust. 2 i 3;
 - **4)** sposób powoływania i odwoływania, zakres zadań i sposób działania organów federacji;
 - **5)** liczbę członków zgromadzenia federacji;
 - **6)** zasady korzystania z obiektów i urządzeń federacji lub jednostek uczestniczących;
-- **7)** jednostkę uczestniczącą uprawnioną do otrzymania środków finansowych na kształcenie w szkole doktorskiej;
+- **7)** jednostkę uczestniczącą uprawnioną do otrzymania środków finansowych na kształcenie doktorantów – jeżeli jest ono prowadzone przez federację;
 - **8)** zasady udziału w pokrywaniu kosztów działalności federacji;
 - **9)** obowiązki jednostek uczestniczących w przypadku likwidacji federacji, w tym udział w kosztach likwidacji oraz zasady wstąpienia jednostek uczestniczących w prawa i obowiązki federacji, w tym prawa i obowiązki wynikające z decyzji administracyjnych.
+
+4a. Projekt zmiany statutu federacji podlega uzgodnieniu z ministrem, a w przypadku gdy jednostka uczestnicząca jest nadzorowana przez inny organ – wymaga również uprzedniego zasięgnięcia opinii tego organu. Uzgodniony projekt zmiany statutu federacji wymaga zatwierdzenia przez organy jednostek uczestniczących właściwe do uchwalenia ich statutów, a następnie uchwalenia przez zgromadzenie federacji.
+
+4b. Projekt zmiany statutu federacji składa się do ministra niepóźniej niż 6 miesięcy przed planowanym wejściem zmiany w życie.
+
+4c. Federacja udostępnia statut w BIP na swojej stronie podmiotowej.
 
 5. Federację tworzy, likwiduje, zmienia jej skład lub nazwę minister, w drodze decyzji administracyjnej.
 
@@ -2681,13 +2690,15 @@ source: pdf
 
 **Art. 173.**
 
-1. W przypadku utworzenia federacji ewaluację jakości działalności naukowej przeprowadza się wyłącznie dla federacji.
+1. Jakość działalności naukowej prowadzonej przez federację podlega ewaluacji po upływie dwóch pełnych okresów objętych ewaluacją, licząc od dnia utworzenia federacji, chyba że statut federacji zawiera postanowienia przewidujące wcześniejsze przeprowadzenie ewaluacji w stosunku do federacji.
 
-2. Ewaluację przeprowadza się w ramach dyscypliny w federacji, której jednostki uczestniczące zatrudniały łącznie według stanu na dzień 31 grudnia roku poprzedzającego rok przeprowadzenia ewaluacji co najmniej 12 pracowników prowadzących działalność naukową w danej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem działalności naukowej w tej dyscyplinie.
+1a. Do dnia przeprowadzenia po raz pierwszy ewaluacji jakości działalności naukowej prowadzonej przez federację ewaluację przeprowadza się w stosunku do jednostek uczestniczących na zasadach obowiązujących je przed dniem utworzenia federacji.
 
-3. Pracownik jednostki uczestniczącej prowadzący działalność naukową składa oświadczenie upoważniające federację do zaliczenia go do liczby pracowników, o których mowa w ust. 2. Oświadczenie można złożyć tylko w jednej jednostce uczestniczącej i w nie więcej niż 2 dyscyplinach, o których mowa w art. 343 ust. 7.
+2. Ewaluację jakości działalności naukowej prowadzonej przez federację przeprowadza się w ramach dyscypliny, jeżeli jednostki uczestniczące zatrudniały łącznie według stanu na dzień 31 grudnia roku poprzedzającego rok przeprowadzenia ewaluacji co najmniej 12 pracowników prowadzących działalność naukową w danej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem tej działalności.
 
-4. Kategorie naukowe, o których mowa w art. 269, przyznaje się federacji.
+3. Na potrzeby ewaluacji jakości działalności naukowej prowadzonej przez federację uwzględnia się oświadczenia pracowników jednostek uczestniczących, prowadzących działalność naukową w danej dyscyplinie upoważniające daną jednostkę uczestniczącą do zaliczenia danego pracownika do liczby pracowników, o których mowa w art. 265 ust. 4, złożone niepóźniej niż do dnia 31 grudnia roku poprzedzającego rok przeprowadzenia ewaluacji. Oświadczenie można złożyć tylko w jednej jednostce uczestniczącej i w niewięcej niż 2 dyscyplinach, o których mowa w art. 343 ust. 7.
+
+4. W przypadku ewaluacji jakości działalności naukowej prowadzonej przez federację kategorie naukowe, o których mowa w art. 269 ust. 1, przyznaje się federacji.
 
 5. Federacja jest podmiotem uprawnień związanych z posiadaniem kategorii naukowej w zakresie:
 
@@ -2700,7 +2711,7 @@ source: pdf
 - **1)** nadawania stopni naukowych lub stopni w zakresie sztuki;
 - **2)** kształcenia doktorantów.
 
-6. Od dnia utworzenia federacji do dnia uzyskania przez nią kategorii naukowej, federacja jest podmiotem uprawnień związanych z posiadaniem przez jednostki uczestniczące kategorii naukowych w zakresie, o którym mowa w ust. 5. W przypadku gdy jednostki uczestniczące posiadają kategorie naukowe w tych samych dyscyplinach, federacja jest podmiotem uprawnień wynikających z najwyższej z tych kategorii.
+6. Od dnia utworzenia federacji do dnia uzyskania przez nią kategorii naukowej federacja jest podmiotem uprawnień związanych z posiadaniem przez jednostki uczestniczące kategorii naukowych w zakresie, o którym mowa w ust. 5 pkt 1 i 2. W przypadku gdy jednostki uczestniczące posiadają kategorie naukowe w tych samych dyscyplinach, federacja jest podmiotem uprawnień wynikających z najwyższej z tych kategorii.
 
 7. Jednostka uczestnicząca będąca uczelnią jest podmiotem uprawnień związanych z posiadaniem przez federację kategorii naukowej w zakresie:
 
@@ -2709,9 +2720,9 @@ source: pdf
 
 8. Na potrzeby algorytmów, o których mowa w art. 368, przyjmuje się, że jednostka uczestnicząca posiada kategorię naukową w danej dyscyplinie przyznaną federacji, o ile zatrudniała łącznie według stanu na dzień 31 grudnia roku poprzedzającego rok, w którym dokonywany jest podział środków finansowych, co najmniej 12 pracowników prowadzących działalność naukową w tej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem działalności naukowej w tej dyscyplinie.
 
-9. W przypadku likwidacji federacji przed upływem 4 lat od dnia jej powstania, jednostka uczestnicząca traci kategorię naukową albo uprawnienie nadane w trybie określonym w art. 226a ust. 1 w dyscyplinie, chyba że na dzień 31 grudnia roku poprzedzającego rok likwidacji zatrudniała co najmniej 12 pracowników prowadzących działalność naukową w tej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem działalności naukowej w tej dyscyplinie.
+9. W przypadku likwidacji federacji po uzyskaniu przez nią kategorii naukowej w danej dyscyplinie jednostka uczestnicząca zachowuje tę kategorię naukową albo uprawnienie nadane federacji w trybie określonym w art. 226a ust. 1 w tej dyscyplinie, jeżeli na dzień 31 grudnia roku poprzedzającego rok likwidacji federacji zatrudniała co najmniej 12 pracowników prowadzących działalność naukową w tej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem działalności naukowej w tej dyscyplinie. Do zachowania kategorii naukowej przez jednostkę uczestniczącą stosuje się przepis art. 269 ust. 2.
 
-**Art. 174.** Minister likwiduje federację w przypadku nieuzyskania przez nią kategorii naukowej A+, A albo B+ w co najmniej 1 dyscyplinie.
+**Art. 174.** Minister likwiduje federację w przypadku: nieuzyskania przez nią kategorii naukowej A+, A albo B+ w co najmniej 1 dyscyplinie albo nieprzystąpienia przez nią do ewaluacji jakości działalności naukowej w terminie, o którym mowa w art. 173 ust. 1.
 
 **Art. 175.**
 
@@ -2736,7 +2747,7 @@ source: pdf
     - **c)** prawa i obowiązki federacji przejmuje jednostka uczestnicząca wskazana w statucie;
 
 - **3)** art. 148–152, z tym że federacja może utworzyć tylko jedną spółkę celową, oraz art. 159;
-- **4)** art. 387–399, z tym że środki finansowe otrzymane w ramach programów uczelnia przekazuje federacji;
+- **4)** art. 387–399 i art. 463 – w przypadku ewaluacji jakości działalności naukowej prowadzonej przez federację, z tym że środki finansowe otrzymane w ramach programów uczelnia przekazuje federacji;
 - **5)** wydane na podstawie art. 181, art. 263, art. 267 ust. 2, art. 353 i art. 363.
 
 ### DZIAŁ V Stopnie i tytuł w systemie szkolnictwa wyższego i nauki
@@ -2779,7 +2790,11 @@ source: pdf
 
 3. W postępowaniach w sprawie nadania stopnia doktora oraz w sprawie nadania stopnia doktora habilitowanego, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy Kpa.
 
-4. Tytuł profesora nadaje Prezydent Rzeczypospolitej Polskiej. < Art. 179. 1. W terminie 30 dni od dnia nadania stopnia podmiot systemu szkolnictwa wyższego i nauki wydaje dla osoby, której nadano stopień, nieodpłatnie w postaci elektronicznej dyplom doktorski albo dyplom habilitacyjny.
+4. Tytuł profesora nadaje Prezydent Rzeczypospolitej Polskiej.
+
+**Art. 179.**
+
+1. W terminie 30 dni od dnia nadania stopnia podmiot systemu szkolnictwa wyższego i nauki wydaje dla osoby, której nadano stopień, nieodpłatnie w postaci elektronicznej dyplom doktorski albo dyplom habilitacyjny.
 
 2. Osoba ubiegająca się o nadanie stopnia albo osoba, której nadano stopień, może złożyć wniosek o wydanie odpisu dyplomu doktorskiego albo dyplomu habilitacyjnego w postaci elektronicznej w każdym z następujących języków obcych: angielskim, francuskim, hiszpańskim, niemieckim i łacinie.
 
@@ -2845,7 +2860,7 @@ source: pdf
 
 5. W uzasadnionych przypadkach rektor, dyrektor instytutu PAN, dyrektor instytutu badawczego lub dyrektor instytutu międzynarodowego może zwolnić z opłaty w całości lub w części.
 
-6. W przypadku nauczyciela akademickiego albo pracownika naukowego, koszty postępowania ponosi zatrudniająca go uczelnia, instytut PAN, instytut badawczy, instytut międzynarodowy lub CMKP.
+6. W przypadku nauczyciela akademickiego albo pracownika naukowego, koszty postępowania ponosi zatrudniająca go uczelnia, instytut PAN, instytut badawczy, instytut międzynarodowy lub CMKP .
 
 7. W przypadku nauczyciela akademickiego albo pracownika naukowego zatrudnionego w więcej niż jednym podmiocie, o którym mowa w ust. 6, koszty postępowania:
 
@@ -2917,7 +2932,7 @@ source: pdf
 
 **Art. 188.**
 
-1. Podmiot doktoryzujący udostępnia w BIP na swojej stronie podmiotowej, nie później niż w terminie:
+1. Podmiot doktoryzujący udostępnia w BIP na swojej stronie podmiotowej, niepóźniej niż w terminie:
 
 - **1)** 30 dni przed wyznaczonym terminem obrony rozprawy doktorskiej:
     - **a)** rozprawę doktorską będącą pracą pisemną wraz z jej streszczeniem albo opis rozprawy doktorskiej niebędącej pracą pisemną,
@@ -2991,7 +3006,7 @@ source: pdf
 
 3. Organ, o którym mowa w art. 178 ust. 1, przekazuje odwołanie RDN wraz ze swoją opinią i aktami sprawy w terminie 3 miesięcy od dnia złożenia odwołania.
 
-4. Po rozpatrzeniu odwołania, w terminie nie dłuższym niż 6 miesięcy, RDN utrzymuje w mocy zaskarżoną decyzję albo uchyla ją i przekazuje sprawę do ponownego rozpatrzenia organowi, o którym mowa w art. 178 ust. 1, tego samego albo innego podmiotu doktoryzującego.
+4. Po rozpatrzeniu odwołania, w terminie niedłuższym niż 6 miesięcy, RDN utrzymuje w mocy zaskarżoną decyzję albo uchyla ją i przekazuje sprawę do ponownego rozpatrzenia organowi, o którym mowa w art. 178 ust. 1, tego samego albo innego podmiotu doktoryzującego.
 
 5. W przypadku niedopuszczenia do obrony rozprawy doktorskiej albo wydania decyzji o odmowie nadania stopnia doktora, ta sama rozprawa nie może być podstawą do ponownego ubiegania się o nadanie stopnia doktora.
 
@@ -3029,11 +3044,11 @@ source: pdf
 
 4. Szkoła doktorska może być prowadzona przez uczelnię akademicką, która prowadzi działalność naukową wyłącznie w 1 dyscyplinie, która jest dyscypliną w zakresie teologii albo kultury fizycznej, albo dyscypliną artystyczną, i posiada w niej kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1.
 
-5. Szkoła doktorska może być prowadzona wspólnie przez uczelnie akademickie, instytuty PAN, instytuty badawcze, instytuty międzynarodowe lub CMKP z których każde posiada kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1 w co najmniej 1 dyscyplinie. Szczegółowy podział zadań związanych z prowadzeniem szkoły doktorskiej oraz sposób ich finansowania określa umowa zawarta w formie pisemnej, która wskazuje również podmiot odpowiedzialny za wprowadzanie danych do systemu, o którym mowa w art. 342 ust. 1, i uprawniony do otrzymania środków finansowych na wspólne kształcenie w szkole doktorskiej.
+5. Szkoła doktorska może być prowadzona wspólnie przez uczelnie akademickie, instytuty PAN, instytuty badawcze, instytuty międzynarodowe lub CMKP, z których każde posiada kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1 w co najmniej 1 dyscyplinie. Szczegółowy podział zadań związanych z prowadzeniem szkoły doktorskiej oraz sposób ich finansowania określa umowa zawarta w formie pisemnej, która wskazuje również podmiot odpowiedzialny za wprowadzanie danych do systemu, o którym mowa w art. 342 ust. 1, i uprawniony do otrzymania środków finansowych na wspólne kształcenie w szkole doktorskiej.
 
 6. Kształcenie doktorantów może być prowadzone we współpracy z innym podmiotem, w szczególności przedsiębiorcą lub zagraniczną uczelnią lub instytucją naukową.
 
-7. Podmiot prowadzący szkołę doktorską może prowadzić nie więcej niż 3 szkoły doktorskie w danej dyscyplinie.
+7. Podmiot prowadzący szkołę doktorską może prowadzić niewięcej niż 3 szkoły doktorskie w danej dyscyplinie.
 
 8. Za kształcenie doktorantów nie pobiera się opłat.
 
@@ -3055,7 +3070,7 @@ source: pdf
 
 2. Rekrutacja do szkoły doktorskiej odbywa się w drodze konkursu na zasadach określonych przez senat albo radę naukową.
 
-3. Zasady, o których mowa w ust. 2, oraz program kształcenia, o którym mowa w art. 201 ust. 3, podmiot prowadzący szkołę doktorską udostępnia nie później niż 5 miesięcy przed rozpoczęciem rekrutacji.
+3. Zasady, o których mowa w ust. 2, oraz program kształcenia, o którym mowa w art. 201 ust. 3, podmiot prowadzący szkołę doktorską udostępnia niepóźniej niż 5 miesięcy przed rozpoczęciem rekrutacji.
 
 4. Przyjęcie do szkoły doktorskiej następuje w drodze wpisu na listę doktorantów.
 
@@ -3102,7 +3117,7 @@ source: pdf
 - **5)** naruszenia zakazu, o którym mowa w art. 200 ust. 7;
 - **6)** ukarania karą dyscyplinarną wydalenia ze szkoły doktorskiej.
 
-1a. W postępowaniu w sprawie skreślenia doktoranta z listy doktorantów, w przypadku naruszenia zakazu, o którym mowa w art. 200 ust. 7, wzywa się doktoranta do złożenia, w terminie nie krótszym niż 30 dni od dnia doręczenia wezwania, rezygnacji z kształcenia w innej szkole doktorskiej.
+1a. W postępowaniu w sprawie skreślenia doktoranta z listy doktorantów, w przypadku naruszenia zakazu, o którym mowa w art. 200 ust. 7, wzywa się doktoranta do złożenia, w terminie niekrótszym niż 30 dni od dnia doręczenia wezwania, rezygnacji z kształcenia w innej szkole doktorskiej.
 
 2. Doktorant może być skreślony z listy doktorantów w przypadku:
 
@@ -3115,7 +3130,7 @@ source: pdf
 
 1. Kształcenie doktoranta kończy się złożeniem rozprawy doktorskiej wraz z pozytywną opinią promotora lub promotorów.
 
-2. Indywidualny plan badawczy określa termin złożenia rozprawy doktorskiej. Termin ten może być przedłużony, nie dłużej jednak niż o 2 lata, na zasadach określonych w regulaminie szkoły doktorskiej.
+2. Indywidualny plan badawczy określa termin złożenia rozprawy doktorskiej. Termin ten może być przedłużony, niedłużej jednak niż o 2 lata, na zasadach określonych w regulaminie szkoły doktorskiej.
 
 3. Kształcenie, na wniosek doktoranta, jest zawieszane na okres odpowiadający czasowi trwania urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, urlopu ojcowskiego oraz urlopu rodzicielskiego, określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
@@ -3159,16 +3174,18 @@ source: pdf
 
 1. Doktorantowi przysługuje prawo do przerw wypoczynkowych w wymiarze nieprzekraczającym 8 tygodni w roku.
 
-2. Doktorantowi, który uzyskał stopień doktora w wyniku ukończenia szkoły doktorskiej, okres kształcenia w tej szkole, nie dłuższy niż 4 lata, zalicza się do okresu pracy, od którego zależą uprawnienia pracownicze.
+2. Doktorantowi, który uzyskał stopień doktora w wyniku ukończenia szkoły doktorskiej, okres kształcenia w tej szkole, niedłuższy niż 4 lata, zalicza się do okresu pracy, od którego zależą uprawnienia pracownicze.
 
 3. Doktorantowi, który nie ukończył kształcenia w szkole doktorskiej z powodu:
 
 - **1)** podjęcia zatrudnienia w charakterze nauczyciela akademickiego lub pracownika naukowego,
-- **2)** zaprzestania kształcenia doktorantów w danej dyscyplinie – okres kształcenia w tej szkole, nie dłuższy niż 4 lata, zalicza się do okresu pracy, od którego zależą uprawnienia pracownicze, o ile uzyskał stopień doktora.
+- **2)** zaprzestania kształcenia doktorantów w danej dyscyplinie – okres kształcenia w tej szkole, niedłuższy niż 4 lata, zalicza się do okresu pracy, od którego zależą uprawnienia pracownicze, o ile uzyskał stopień doktora.
 
 4. Podmiot prowadzący szkołę doktorską wydaje doktorantowi legitymację doktoranta.
 
-5. Podmiot prowadzący szkołę doktorską, w której doktorant zagranicznej uczelni lub instytucji naukowej odbywa część kształcenia, wydaje temu doktorantowi, na jego wniosek, legitymację doktoranta. <6. Legitymacja doktoranta jest wydawana w postaci:
+5. Podmiot prowadzący szkołę doktorską, w której doktorant zagranicznej uczelni lub instytucji naukowej odbywa część kształcenia, wydaje temu doktorantowi, na jego wniosek, legitymację doktoranta.
+
+6. Legitymacja doktoranta jest wydawana w postaci:
 
 - **1)** dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, po uwierzytelnieniu doktoranta przy użyciu certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel;
 - **2)** elektronicznej karty procesorowej:
@@ -3199,7 +3216,7 @@ source: pdf
 
 7. Doktorant posiadający orzeczenie o niepełnosprawności, orzeczenie o stopniu niepełnosprawności albo orzeczenie, o którym mowa w art. 5 oraz art. 62 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, otrzymuje stypendium doktoranckie w wysokości zwiększonej o 30 % kwoty wskazanej w ust. 4 pkt 1.
 
-8. Doktorant, który złożył rozprawę doktorską w terminie wcześniejszym niż termin ukończenia kształcenia przewidziany w programie kształcenia, otrzymuje stypendium doktoranckie do dnia, w którym upływa termin ukończenia kształcenia, jednak nie dłużej niż przez 6 miesięcy. Przepis ust. 2 stosuje się.
+8. Doktorant, który złożył rozprawę doktorską w terminie wcześniejszym niż termin ukończenia kształcenia przewidziany w programie kształcenia, otrzymuje stypendium doktoranckie do dnia, w którym upływa termin ukończenia kształcenia, jednak niedłużej niż przez 6 miesięcy. Przepis ust. 2 stosuje się.
 
 9. Stypendium doktoranckie wypłaca podmiot prowadzący szkołę doktorską.
 
@@ -3214,7 +3231,7 @@ source: pdf
 **Art. 210.** Doktorant może ubiegać się o kredyt studencki. Przepisy o kredytach studenckich stosuje się odpowiednio, z tym że:
 
 - **1)** kredyt może otrzymać doktorant, który nie ukończył 35. roku życia;
-- **2)** kredyt jest udzielany na okres kształcenia w szkole doktorskiej tylko raz, nie dłużej niż na 4 lata.
+- **2)** kredyt jest udzielany na okres kształcenia w szkole doktorskiej tylko raz, niedłużej niż na 4 lata.
 
 **Art. 211.** Doktorant może ubiegać się o:
 
@@ -3350,7 +3367,7 @@ source: pdf
 - **5)** uchwałę zawierającą opinię w sprawie nadania stopnia doktora habilitowanego wraz z uzasadnieniem;
 - **6)** decyzję o nadaniu stopnia doktora habilitowanego albo o odmowie jego nadania.
 
-1a. Informację, o której mowa w ust. 1 pkt 4, podmiot habilitujący udostępnia nie później niż w terminie 10 dni przed wyznaczonym terminem przeprowadzenia kolokwium habilitacyjnego.
+1a. Informację, o której mowa w ust. 1 pkt 4, podmiot habilitujący udostępnia niepóźniej niż w terminie 10 dni przed wyznaczonym terminem przeprowadzenia kolokwium habilitacyjnego.
 
 2. Wniosek osoby ubiegającej się o stopień doktora habilitowanego, informację o składzie komisji habilitacyjnej oraz recenzje niezwłocznie po ich udostępnieniu zamieszcza się w systemie, o którym mowa w art. 342 ust. 1.
 
@@ -3379,7 +3396,7 @@ source: pdf
 2. Decyzję w sprawie nabycia uprawnień wydaje w stosunku do osoby zatrudnionej w:
 
 - **1)** uczelni – rektor;
-- **2)** instytucie PAN, instytucie badawczym albo instytucie międzynarodowym – dyrektor instytutu<
+- **2)** instytucie PAN, instytucie badawczym albo instytucie międzynarodowym – dyrektor instytutu;
 - **3)** CMKP – dyrektor CMKP.
 
 3. Organ, o którym mowa w ust. 2, przekazuje RDN decyzję wraz z opisem kariery zawodowej i wykazem osiągnięć danej osoby.
@@ -3499,7 +3516,7 @@ source: pdf
 
 2a. RDN jest organem wyższego stopnia w rozumieniu przepisów Kpa w stosunku do podmiotów doktoryzujących i podmiotów habilitujących w sprawach nadawania stopni naukowych i stopni w zakresie sztuki.
 
-3. RDN podlega kontroli ministra w trybie i na zasadach określonych w ustawie z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224).
+3. RDN podlega kontroli ministra w trybie i na zasadach określonych w ustawie z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2026 r. poz. 158).
 
 **Art. 233.**
 
@@ -3528,7 +3545,7 @@ source: pdf
 - **6)** dyrektor instytutu badawczego;
 - **7)** dyrektor instytutu międzynarodowego.
 
-3. Ta sama osoba może pełnić funkcję członka RDN nie dłużej niż przez 2 następujące po sobie kadencje.
+3. Ta sama osoba może pełnić funkcję członka RDN niedłużej niż przez 2 następujące po sobie kadencje.
 
 4. W skład RDN wchodzi po 3 przedstawicieli każdej dyscypliny. W przypadku gdy zakres danej dziedziny obejmuje tylko 1 dyscyplinę, w skład RDN wchodzi 5 przedstawicieli tej dyscypliny.
 
@@ -3537,7 +3554,7 @@ source: pdf
 - **1)** wyodrębnieniu nowej dyscypliny,
 - **2)** włączeniu dyscypliny do innej dyscypliny albo do innych dyscyplin – RDN działa w dotychczasowym składzie do końca kadencji, w trakcie której wyodrębnienie albo włączenie nastąpiło.
 
-5. Kandydata na członka RDN reprezentującego daną dyscyplinę może zgłosić uczelnia, instytut PAN, instytut badawczy, instytut międzynarodowy lub CMKP które w tej dyscyplinie posiadają kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1. Kandydat, który nie jest zatrudniony w podmiocie zgłaszającym, składa do RDN oświadczenie o dyscyplinie, którą reprezentuje.
+5. Kandydata na członka RDN reprezentującego daną dyscyplinę może zgłosić uczelnia, instytut PAN, instytut badawczy, instytut międzynarodowy lub CMKP, które w tej dyscyplinie posiadają kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1. Kandydat, który nie jest zatrudniony w podmiocie zgłaszającym, składa do RDN oświadczenie o dyscyplinie, którą reprezentuje.
 
 6. Członek RDN jest wybierany przez osoby posiadające stopień doktora habilitowanego lub tytuł profesora reprezentujące dyscyplinę, którą reprezentuje kandydat. Osoba, która nie jest zatrudniona w podmiocie, o którym mowa w ust. 5, składa do RDN oświadczenie o dyscyplinie, którą reprezentuje.
 
@@ -3742,7 +3759,7 @@ source: pdf
 
 2. W skład PKA wchodzi:
 
-- **1)** nie więcej niż 100 członków;
+- **1)** niewięcej niż 100 członków;
 - **2)** przewodniczący PSRP.
 
 3. Członków PKA powołuje minister.
@@ -3865,7 +3882,7 @@ source: pdf
 
 1. Jakość kształcenia w szkole doktorskiej podlega ewaluacji przeprowadzanej przez KEN.
 
-2. Ewaluacja odbywa się nie rzadziej niż co 6 lat według harmonogramu ustalonego przez KEN.
+2. Ewaluacja odbywa się nierzadziej niż co 6 lat według harmonogramu ustalonego przez KEN.
 
 3. Ewaluacja może być przeprowadzona w innym terminie na wniosek ministra.
 
@@ -3921,7 +3938,7 @@ source: pdf
 
 4. Ewaluację przeprowadza się w ramach dyscypliny w podmiocie zatrudniającym według stanu na dzień 31 grudnia roku poprzedzającego rok przeprowadzenia ewaluacji co najmniej 12 pracowników prowadzących działalność naukową w danej dyscyplinie, w przeliczeniu na pełny wymiar czasu pracy związanej z prowadzeniem działalności naukowej w tej dyscyplinie.
 
-5. Pracownik prowadzący działalność naukową, w terminie 14 dni od dnia zatrudnienia, nie później niż do dnia 31 grudnia roku, w którym został zatrudniony, składa oświadczenie upoważniające zatrudniający go podmiot do zaliczenia go do liczby pracowników, o których mowa w ust. 4. W przypadku zmiany dyscypliny oświadczenie składa się niezwłocznie. Oświadczenie można złożyć tylko w jednym podmiocie i w nie więcej niż 2 dyscyplinach, o których mowa w art. 343 ust. 7 i 8.
+5. Pracownik prowadzący działalność naukową, w terminie 14 dni od dnia zatrudnienia, niepóźniej niż do dnia 31 grudnia roku, w którym został zatrudniony, składa oświadczenie upoważniające zatrudniający go podmiot do zaliczenia go do liczby pracowników, o których mowa w ust. 4. W przypadku zmiany dyscypliny oświadczenie składa się niezwłocznie. Oświadczenie można złożyć tylko w jednym podmiocie i w niewięcej niż 2 dyscyplinach, o których mowa w art. 343 ust. 7 i 8.
 
 6. Ewaluacją obejmuje się osiągnięcia, które powstały w związku z zatrudnieniem lub odbywaniem kształcenia w podmiocie.
 
@@ -3940,7 +3957,7 @@ source: pdf
 
 11. Monografie naukowe i artykuły naukowe uwzględnia się w ewaluacji, jeżeli informacje o nich są umieszczone w bazie danych dostępnej za pośrednictwem elektronicznego identyfikatora naukowca zgodnego z międzynarodowymi standardami określonego na podstawie przepisów wydanych na podstawie art. 353 pkt 1. Informacje wprowadzają do bazy danych osoby prowadzące działalność naukową.
 
-12. Na potrzeby ewaluacji osiągnięcia jednej osoby mogą być wykazywane w ramach nie więcej niż 2 dyscyplin, przy czym dane osiągnięcie może być wykazane przez osobę będącą jego autorem tylko raz i tylko w ramach jednej dyscypliny.
+12. Na potrzeby ewaluacji osiągnięcia jednej osoby mogą być wykazywane w ramach niewięcej niż 2 dyscyplin, przy czym dane osiągnięcie może być wykazane przez osobę będącą jego autorem tylko raz i tylko w ramach jednej dyscypliny.
 
 13. Osoba, której osiągnięcia są wykazywane na potrzeby ewaluacji, składa oświadczenie upoważniające dany podmiot do wykazania tych osiągnięć w ramach poszczególnych dyscyplin, o których mowa w art. 343 ust. 7 i 8, a w przypadku doktoranta:
 
@@ -4019,7 +4036,7 @@ source: pdf
 - **1)** co najmniej w 1 dyscyplinie w danej dziedzinie posiadają kategorię naukową A+, A albo B+ albo uprawnienie nadane w trybie określonym w art. 226a ust. 1 oraz
 - **2)** nie posiadają kategorii naukowej C.
 
-5. Kadencja KEN trwa 4 lata i rozpoczyna się w dniu 1 stycznia. Ta sama osoba może być członkiem KEN nie dłużej niż przez 2 kolejne kadencje.
+5. Kadencja KEN trwa 4 lata i rozpoczyna się w dniu 1 stycznia. Ta sama osoba może być członkiem KEN niedłużej niż przez 2 kolejne kadencje.
 
 5a. W przypadku zmiany w klasyfikacji dziedzin i dyscyplin polegającej na:
 
@@ -4207,7 +4224,7 @@ source: pdf
 - **1)** uchyla postanowienie o poleceniu rozpoczęcia prowadzenia sprawy – w przypadku gdy sprawa objęta tym postanowieniem dotyczy wyrażania przekonań religijnych, światopoglądowych lub filozoficznych;
 - **2)** utrzymuje w mocy postanowienie o poleceniu rozpoczęcia prowadzenia sprawy – w pozostałych przypadkach.
 
-6. Na postanowienie komisji dyscyplinarnej przy ministrze, o którym mowa w ust. 5, rektorowi i osobie, której czynu dotyczy zawiadomienie lub informacja, o których mowa w art. 282, przysługuje zażalenie do Sądu Apelacyjnego w Warszawie – Sądu Pracy i Ubezpieczeń Społecznych w terminie 7 dni od dnia jego doręczenia. Do zażalenia stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) dotyczące zażalenia. Na postanowienie sądu apelacyjnego nie służy skarga kasacyjna.
+6. Na postanowienie komisji dyscyplinarnej przy ministrze, o którym mowa w ust. 5, rektorowi i osobie, której czynu dotyczy zawiadomienie lub informacja, o których mowa w art. 282, przysługuje zażalenie do Sądu Apelacyjnego w Warszawie – Sądu Pracy i Ubezpieczeń Społecznych w terminie 7 dni od dnia jego doręczenia. Do zażalenia stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) dotyczące zażalenia. Na postanowienie sądu apelacyjnego nie służy skarga kasacyjna.
 
 7. Wniesienie zażalenia, o którym mowa w ust. 6, nie wstrzymuje prowadzenia sprawy.
 
@@ -4240,7 +4257,7 @@ source: pdf
 
 **Art. 287.**
 
-1. Rzecznik dyscyplinarny wszczyna postępowanie wyjaśniające niezwłocznie, nie później niż w terminie 3 miesięcy od dnia otrzymania polecenia organu, który go powołał, lub powzięcia w inny sposób informacji o popełnieniu czynu mającego znamiona przewinienia dyscyplinarnego.
+1. Rzecznik dyscyplinarny wszczyna postępowanie wyjaśniające niezwłocznie, niepóźniej niż w terminie 3 miesięcy od dnia otrzymania polecenia organu, który go powołał, lub powzięcia w inny sposób informacji o popełnieniu czynu mającego znamiona przewinienia dyscyplinarnego.
 
 1a. W przypadku, o którym mowa w art. 284a, termin, o którym mowa w ust. 1, biegnie odpowiednio od dnia:
 
@@ -4301,7 +4318,7 @@ source: pdf
 
 2. W składzie orzekającym komisji dyscyplinarnej przy ministrze co najmniej 1 z członków posiada co najmniej stopień doktora w zakresie nauk prawnych.
 
-3. Przewodniczącym składu orzekającego jest nauczyciel akademicki posiadający stopień naukowy albo stopień w zakresie sztuki nie niższy niż stopień obwinionego, a w przypadku gdy obwiniony posiada tytuł profesora – nauczyciel akademicki posiadający tytuł profesora.
+3. Przewodniczącym składu orzekającego jest nauczyciel akademicki posiadający stopień naukowy albo stopień w zakresie sztuki nieniższy niż stopień obwinionego, a w przypadku gdy obwiniony posiada tytuł profesora – nauczyciel akademicki posiadający tytuł profesora.
 
 **Art. 292.**
 
@@ -4391,7 +4408,7 @@ source: pdf
 - **2)** pkt 4–7 – ulegają zatarciu po upływie 5 lat,
 - **3)** pkt 8 – ulegają zatarciu po upływie 15 lat – od dnia ich wykonania, jeżeli w tym okresie osoba ukarana nie została ponownie ukarana dyscyplinarnie albo skazana przez sąd za umyślne przestępstwo lub umyślne przestępstwo skarbowe.
 
-2. Komisja dyscyplinarna, która orzekła karę dyscyplinarną, na wniosek ukaranego złożony nie wcześniej niż po upływie 2 lat od dnia wykonania kary może postanowić o jej zatarciu.
+2. Komisja dyscyplinarna, która orzekła karę dyscyplinarną, na wniosek ukaranego złożony niewcześniej niż po upływie 2 lat od dnia wykonania kary może postanowić o jej zatarciu.
 
 **Art. 301.** W sprawach przewinień dyscyplinarnych, które mogą stanowić naruszenie zasad etyki w nauce, komisja dyscyplinarna może zwrócić się o wydanie opinii do komisji do spraw etyki w nauce PAN. Opinia wiąże w zakresie ustalenia, czy czyn ma znamiona czynu, o którym mowa w art. 287 ust. 2 pkt 1–5.
 
@@ -4407,13 +4424,13 @@ source: pdf
 
 **Art. 303.**
 
-1. Wynagrodzenie zasadnicze nauczyciela akademickiego w okresie zawieszenia w pełnieniu obowiązków może ulec obniżeniu nie więcej niż o 50 %, a tymczasowo aresztowanego ulega obniżeniu nie więcej niż o 50 %, począwszy od pierwszego dnia miesiąca kalendarzowego następującego po miesiącu, w którym nastąpiło zawieszenie. W okresie zawieszenia w pełnieniu obowiązków nie przysługują zmienne składniki wynagrodzenia, o których mowa w art. 136 ust. 2.
+1. Wynagrodzenie zasadnicze nauczyciela akademickiego w okresie zawieszenia w pełnieniu obowiązków może ulec obniżeniu niewięcej niż o 50 %, a tymczasowo aresztowanego ulega obniżeniu niewięcej niż o 50 %, począwszy od pierwszego dnia miesiąca kalendarzowego następującego po miesiącu, w którym nastąpiło zawieszenie. W okresie zawieszenia w pełnieniu obowiązków nie przysługują zmienne składniki wynagrodzenia, o których mowa w art. 136 ust. 2.
 
 2. Jeżeli postępowanie dyscyplinarne lub karne zakończy się umorzeniem z powodu braku dowodów winy albo orzeczeniem lub wyrokiem uniewinniającym, nauczycielowi akademickiemu wypłaca się część wynagrodzenia, o którą zostało ono obniżone.
 
 **Art. 304.** Uczelnia oraz minister mogą zapewnić osobom powołanym albo wybranym do pełnienia funkcji rzecznika dyscyplinarnego oraz członka komisji dyscyplinarnej ubezpieczenie od odpowiedzialności cywilnej z tytułu wykonywania ich zadań.
 
-**Art. 305.** Do postępowań w sprawach odpowiedzialności dyscyplinarnej nauczycieli akademickich, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2024 r. poz. 37, 1222 i 1248), z wyłączeniem art. 82.
+**Art. 305.** Do postępowań w sprawach odpowiedzialności dyscyplinarnej nauczycieli akademickich, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), z wyłączeniem art. 82.
 
 **Art. 306.** Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, szczegółowy tryb prowadzenia mediacji, postępowania wyjaśniającego i postępowania dyscyplinarnego w sprawach odpowiedzialności dyscyplinarnej nauczycieli akademickich, a także sposób wykonywania kar dyscyplinarnych i ich zatarcia, mając na uwadze konieczność zapewnienia rzetelności, obiektywności, przejrzystości i sprawności prowadzenia postępowań.
 
@@ -4513,7 +4530,7 @@ source: pdf
 
 1. Zatarcie kary dyscyplinarnej następuje po upływie 3 lat od uprawomocnienia się orzeczenia o ukaraniu.
 
-2. Organ, który orzekł karę dyscyplinarną, może orzec o jej zatarciu na wniosek ukaranego, złożony nie wcześniej niż po upływie roku od uprawomocnienia się orzeczenia o ukaraniu.
+2. Organ, który orzekł karę dyscyplinarną, może orzec o jej zatarciu na wniosek ukaranego, złożony niewcześniej niż po upływie roku od uprawomocnienia się orzeczenia o ukaraniu.
 
 **Art. 320.** Do postępowania wyjaśniającego i postępowania dyscyplinarnego wobec studentów w sprawach nieuregulowanych w ustawie stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego, z wyłączeniem art. 82.
 
@@ -4540,7 +4557,7 @@ source: pdf
 - **5)** decyzji dyrektora NCN o przyznaniu środków finansowych na realizację badań podstawowych w formie projektu badawczego, stażu lub stypendium, zakwalifikowanych do finansowania w drodze konkursu;
 - **6)** decyzji administracyjnej rektora, dyrektora instytutu PAN, dyrektora instytutu badawczego lub dyrektora instytutu międzynarodowego.
 
-1a. W stosunku do cudzoziemca niebędącego obywatelem UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegającego się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2.
+1a. W stosunku do cudzoziemca niebędącego obywatelem UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegającego się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 1b. W stosunku do cudzoziemca ubiegającego się o przyjęcie na studia pierwszego stopnia lub jednolite studia magisterskie na podstawie wydanego za granicą dokumentu, który nie jest dokumentem potwierdzającym uprawnienie do ubiegania się o przyjęcie na studia, o którym mowa w art. 326a ust. 1, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten:
 
@@ -4548,15 +4565,15 @@ source: pdf
     - **a)** dokument wydany za granicą przez szkołę lub instytucję edukacyjną uznawaną przez państwo, na którego terytorium lub w którego systemie edukacji działa, wraz z pisemną informacją o tym dokumencie wydaną przez dyrektora NAWA potwierdzającą uprawnienie do ubiegania się o przyjęcie na studia albo
     - **b)** pisemną informację o tym dokumencie wydaną przez dyrektora NAWA potwierdzającą uprawnienie do ubiegania się o przyjęcie na studia – w przypadkach, o których mowa w art. 93a ustawy z dnia 7 września 1991 r. o systemie oświaty;
 
-- **2)** przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2;
+- **2)** przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2;
 - **3)** złożył z wynikiem pozytywnym egzamin wstępny, o którym mowa w art. 70 ust. 5b pkt 3.
 
-1c. W stosunku do cudzoziemca niebędącego obywatelem UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegającego się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, albo został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2.
+1c. W stosunku do cudzoziemca niebędącego obywatelem UE w rozumieniu art. 2 pkt 3 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin, ubiegającego się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, albo został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 1d. W stosunku do cudzoziemca ubiegającego się o przyjęcie na studia drugiego stopnia na podstawie wydanego za granicą dyplomu ukończenia studiów, który nie jest dyplomem uprawniającym do kontynuacji kształcenia na studiach drugiego stopnia, o którym mowa w art. 326 ust. 1, a także nie został uznany za dyplom równoważny odpowiedniemu polskiemu dyplomowi na podstawie umowy międzynarodowej, o której mowa w art. 327 ust. 1, albo w drodze postępowania nostryfikacyjnego, decyzję administracyjną, o której mowa w ust. 1 pkt 6, wydaje się, jeżeli cudzoziemiec ten:
 
 - **1)** przedstawił w toku rekrutacji dyplom ukończenia studiów wydany za granicą przez uczelnię uznawaną przez państwo, na którego terytorium lub w którego systemie szkolnictwa wyższego działa, wraz z pisemną informacją o tym dyplomie wydaną przez dyrektora NAWA potwierdzającą uprawnienie do ubiegania się o przyjęcie na studia;
-- **2)** przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nie niższym niż B2.
+- **2)** przedstawił w toku rekrutacji dokument poświadczający znajomość języka, w którym odbywa się kształcenie na studiach na określonym kierunku, poziomie i profilu, o którym mowa w przepisach wydanych na podstawie art. 70 ust. 5f, na ustalonym przez uczelnię poziomie biegłości językowej, nieniższym niż B2.
 
 2. Minister może przyznać cudzoziemcowi stypendium, finansowanie lub dofinansowanie do kosztów opłat za usługi edukacyjne oraz ryczałt na koszty podróży, utrzymania i zakwaterowania. Środki finansowe są wypłacane za pośrednictwem NAWA.
 
@@ -4584,9 +4601,9 @@ source: pdf
 - **1)** cudzoziemca – obywatela państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym i członków ich rodzin, mieszkających na terytorium Rzeczypospolitej Polskiej;
 - **1a)** cudzoziemca – obywatela Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej, o którym mowa w art. 10 ust. 1 lit. b lub d Umowy o wystąpieniu Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej z Unii Europejskiej i Europejskiej Wspólnoty Energii Atomowej (Dz. Urz. UE L 29 z 31.01.2020, str. 7, z późn. zm. ), oraz członków jego rodziny, mieszkających na terytorium Rzeczypospolitej Polskiej;
 - **2)** cudzoziemca, któremu udzielono zezwolenia na pobyt stały, lub rezydenta długoterminowego Unii Europejskiej;
-- **3)** cudzoziemca, któremu udzielono zezwolenia na pobyt czasowy w związku z okolicznościami, o których mowa w art. 127, art. 137a, art. 159 ust. 1 lub art. 186 ust. 1 pkt 3 lub 4 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619);
+- **3)** cudzoziemca, któremu udzielono zezwolenia na pobyt czasowy w związku z okolicznościami, o których mowa w art. 127, art. 137a, art. 159 ust. 1 lub art. 186 ust. 1 pkt 3 lub 4 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203);
 - **4)** cudzoziemca, który posiada status uchodźcy nadany w Rzeczypospolitej Polskiej albo korzysta z ochrony czasowej albo ochrony uzupełniającej na terytorium Rzeczypospolitej Polskiej;
-- **5)** cudzoziemca – posiadacza certyfikatu poświadczającego znajomość języka polskiego jako obcego, o którym mowa w art. 11a ust. 2 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2021 r. poz. 672 oraz z 2023 r. poz. 1672), co najmniej na poziomie biegłości językowej C1;
+- **5)** cudzoziemca – posiadacza certyfikatu poświadczającego znajomość języka polskiego jako obcego, o którym mowa w art. 11a ust. 2 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81 i 676), co najmniej na poziomie biegłości językowej C1;
 - **6)** posiadacza Karty Polaka lub osoby, której wydano decyzję w sprawie stwierdzenia polskiego pochodzenia;
 - **7)** cudzoziemca będącego małżonkiem, wstępnym lub zstępnym obywatela Rzeczypospolitej Polskiej, mieszkającym na terytorium Rzeczypospolitej Polskiej;
 - **8)** cudzoziemca, któremu udzielono zezwolenia na pobyt czasowy w związku z okolicznościami, o których mowa w art. 151 ust. 1 lub art. 151b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, lub przebywającego na terytorium Rzeczypospolitej Polskiej w związku z korzystaniem z mobilności krótkoterminowej naukowca na warunkach określonych w art. 156b ust. 1 tej ustawy lub posiadającego wizę krajową w celu prowadzenia badań naukowych lub prac rozwojowych.
@@ -4778,7 +4795,7 @@ source: pdf
 
 1. Kadencja RGNiSW rozpoczyna się w dniu 1 stycznia i trwa 4 lata. Przedstawiciele studentów i doktorantów są powoływani na członków RGNiSW na okres określony odpowiednio w statucie PSRP i KRD.
 
-2. Ta sama osoba może pełnić funkcję członka RGNiSW nie dłużej niż przez 2 następujące po sobie kadencje.
+2. Ta sama osoba może pełnić funkcję członka RGNiSW niedłużej niż przez 2 następujące po sobie kadencje.
 
 **Art. 334.**
 
@@ -4814,7 +4831,7 @@ source: pdf
 
 5. Konferencje posiadają osobowość prawną.
 
-6. Do konferencji stosuje się odpowiednio przepisy art. 10 ust. 1, art. 10a ust. 1 i 2, art. 11, art. 25, art. 28, art. 29 oraz art. 33–39 ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261).
+6. Do konferencji stosuje się odpowiednio przepisy art. 10 ust. 1, art. 10a ust. 1 i 2, art. 11, art. 25, art. 28, art. 29 oraz art. 33–39 ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261 oraz z 2026 r. poz. 316 i 346).
 
 7. Organem nadzorującym konferencje jest minister.
 
@@ -4862,7 +4879,7 @@ source: pdf
 
 3. W skład KPN wchodzi 12 członków, powołanych przez ministra.
 
-4. Kadencja KPN trwa 5 lat. Ta sama osoba może pełnić funkcję członka KPN nie dłużej niż przez 2 kolejne kadencje.
+4. Kadencja KPN trwa 5 lat. Ta sama osoba może pełnić funkcję członka KPN niedłużej niż przez 2 kolejne kadencje.
 
 5. Pracami KPN kieruje przewodniczący, wybierany przez KPN spośród jego członków.
 
@@ -4874,7 +4891,7 @@ source: pdf
 
 1. Minister prowadzi Zintegrowany System Informacji o Szkolnictwie Wyższym i Nauce POL-on, zwany dalej „Systemem POL-on”.
 
-2. System POL-on jest systemem teleinformatycznym w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307 i 1222).
+2. System POL-on jest systemem teleinformatycznym w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 3. System POL-on obejmuje następujące bazy danych:
 
@@ -4916,7 +4933,7 @@ source: pdf
 - **17)** informacje o kompetencjach i doświadczeniu pozwalających na prawidłową realizację zajęć w ramach programu studiów – w przypadku innych osób prowadzących zajęcia;
 - **18)** informacje o szkole doktorskiej, w której dana osoba prowadzi kształcenie;
 - **19)** informacje o pełnionych funkcjach kierowniczych w uczelni;
-- **20)** informacje o prawomocnym orzeczeniu kary dyscyplinarnej, o której mowa w art. 276 ust. 1 pkt 4–8, oraz o prawomocnym orzeczeniu, o którym mowa w art. 180 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2024 r. poz. 706);
+- **20)** informacje o prawomocnym orzeczeniu kary dyscyplinarnej, o której mowa w art. 276 ust. 1 pkt 4–8, oraz o prawomocnym orzeczeniu, o którym mowa w art. 180 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911 i 1423);
 - **21)** informacje o osiągnięciach naukowych i artystycznych.
 
 2. Dane, o których mowa w ust. 1 oraz w przepisach wydanych na podstawie art. 353 w tym zakresie, wprowadzają do Systemu POL-on:
@@ -4944,7 +4961,7 @@ source: pdf
 
 6. W celu upowszechniania wyników działalności naukowej dane, o których mowa w ust. 1 pkt 1, 3, 8, 10, 13, 18, 19, 20 w zakresie informacji o prawomocnym orzeczeniu kary dyscyplinarnej i pkt 21, są powszechnie dostępne.
 
-7. Osoba prowadząca działalność naukową i osoba biorąca udział w prowadzeniu działalności naukowej nie częściej niż raz na 2 lata składa rektorowi, dyrektorowi instytutu PAN, dyrektorowi instytutu badawczego, dyrektorowi instytutu międzynarodowego, dyrektorowi CMKP lub osobie kierującej podmiotem, o którym mowa w art. 7 ust. 1 pkt 8, oświadczenie o dziedzinie i dyscyplinie, którą reprezentuje.
+7. Osoba prowadząca działalność naukową i osoba biorąca udział w prowadzeniu działalności naukowej nieczęściej niż raz na 2 lata składa rektorowi, dyrektorowi instytutu PAN, dyrektorowi instytutu badawczego, dyrektorowi instytutu międzynarodowego, dyrektorowi CMKP lub osobie kierującej podmiotem, o którym mowa w art. 7 ust. 1 pkt 8, oświadczenie o dziedzinie i dyscyplinie, którą reprezentuje.
 
 7a. W przypadku:
 
@@ -4955,14 +4972,14 @@ source: pdf
 - **2)** wyodrębnienia w klasyfikacji dziedzin i dyscyplin nowej dyscypliny osoba prowadząca działalność naukową i osoba biorąca udział w prowadzeniu działalności naukowej może złożyć oświadczenie, o którym mowa w ust. 7, bez zachowania terminu określonego w tym przepisie;
 - **3)** włączenia dyscypliny do innej dyscypliny albo do innych dyscyplin osoba prowadząca działalność naukową i osoba biorąca udział w prowadzeniu działalności naukowej składa oświadczenie, o którym mowa w ust. 7, w którym wskazuje dyscyplinę albo 1 z dyscyplin wskazanych przez RDN zgodnie z art. 5 ust. 4 pkt 3, w terminie 30 dni od dnia wejścia w życie przepisów wydanych na podstawie art. 5 ust. 3, na mocy których dyscyplina została włączona do innej dyscypliny albo do innych dyscyplin.
 
-8. Osoba, o której mowa w ust. 7, może reprezentować łącznie nie więcej niż 2 dyscypliny we wszystkich podmiotach, w których jest zatrudniona.
+8. Osoba, o której mowa w ust. 7, może reprezentować łącznie niewięcej niż 2 dyscypliny we wszystkich podmiotach, w których jest zatrudniona.
 
 9. Oświadczenie, o którym mowa w ust. 7, składa się, biorąc pod uwagę:
 
 - **1)** ostatnio uzyskany stopień naukowy, stopień w zakresie sztuki lub tytuł profesora lub
 - **2)** aktualny dorobek naukowy lub artystyczny.
 
-10. Nowo zatrudniony pracownik składa oświadczenie, o którym mowa w ust. 7, w terminie 14 dni od dnia zatrudnienia, jednak nie później niż do dnia 31 grudnia roku, w którym został zatrudniony.
+10. Nowo zatrudniony pracownik składa oświadczenie, o którym mowa w ust. 7, w terminie 14 dni od dnia zatrudnienia, jednak niepóźniej niż do dnia 31 grudnia roku, w którym został zatrudniony.
 
 11. (uchylony)
 
@@ -4995,7 +5012,7 @@ source: pdf
 - **3)** ministrowi właściwemu do spraw zagranicznych oraz konsulom – w celu prowadzenia postępowań w sprawie wydania, cofnięcia lub unieważnienia wizy krajowej wydanej w celu odbycia studiów pierwszego stopnia, studiów drugiego stopnia lub jednolitych studiów magisterskich albo kształcenia się w szkole doktorskiej, z adnotacją „student”;
 - **4)** wojewodom – w celu prowadzenia postępowań w sprawie udzielenia lub cofnięcia zezwolenia na pobyt czasowy;
 - **5)** Szefowi Urzędu do Spraw Cudzoziemców – w celu prowadzenia postępowań w sprawie udzielenia lub cofnięcia zezwolenia na pobyt czasowy, w sprawie sprzeciwu, w przypadku, o którym mowa w art. 149b ust. 1 pkt 5 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, i konsultacji zgodnie z art. 68–71 tej ustawy;
-- **6)** Komendantowi Głównemu Straży Granicznej oraz komendantom oddziałów Straży Granicznej i komendantom placówek Straży Granicznej – w celu realizacji ich zadań, w szczególności określonych w art. 1 ust. 2 pkt 2a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm. );
+- **6)** Komendantowi Głównemu Straży Granicznej oraz komendantom oddziałów Straży Granicznej i komendantom placówek Straży Granicznej – w celu realizacji ich zadań, w szczególności określonych w art. 1 ust. 2 pkt 2a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864 i 1123);
 - **7)** innym podmiotom, jeżeli inne ustawy tak stanowią;
 - **8)** osobom, których dane gromadzone w wykazie cudzoziemców dotyczą – w zakresie danych na temat własnej osoby.
 
@@ -5032,7 +5049,7 @@ source: pdf
 - **1)** ministrowi, ministrom nadzorującym uczelnie, PKA oraz NAWA;
 - **2)** rektorom oraz rektorom uczelni prowadzonych przez kościoły i inne związki wyznaniowe otrzymujących subwencje, dotacje i inne środki z budżetu państwa – w zakresie danych dotyczących studentów kształcących się w kierowanych przez nich uczelniach;
 - **2a)** ministrowi właściwemu do spraw zagranicznych oraz konsulom – w celu prowadzenia postępowań w sprawie wydania, cofnięcia lub unieważnienia wizy krajowej wydanej w celu odbycia studiów pierwszego stopnia, studiów drugiego stopnia lub jednolitych studiów magisterskich, z adnotacją „student” – w zakresie danych, o których mowa w ust. 1;
-- **3)** ministrowi właściwemu do spraw rodziny w celu: o pomocy osobom uprawnionym do alimentów (Dz. U. z 2023 r. poz. 1993),
+- **3)** ministrowi właściwemu do spraw rodziny w celu: o pomocy osobom uprawnionym do alimentów (Dz. U. z 2026 r. poz. 79),
     - **a)** umożliwienia organom właściwym i wojewodom weryfikacji prawa do świadczeń rodzinnych, o których mowa w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, świadczeń z funduszu alimentacyjnego, o których mowa w ustawie z dnia 7 września 2007 r.
     - **b)** monitorowania sposobu realizacji świadczeń rodzinnych oraz świadczeń z funduszu alimentacyjnego przez organy właściwe lub wojewodów – w zakresie danych, o których mowa w ust. 1 pkt 1, 2 i 13;
 
@@ -5219,7 +5236,7 @@ source: pdf
 - **3)** dyrektorowi NAWA – w celu uwierzytelniania dokumentów, o których mowa w ust. 1 pkt 1, wydanych przez uczelnie;
 - **4)** Prezesowi PAN – w celu uwierzytelniania dyplomów doktorskich i dyplomów habilitacyjnych oraz ich odpisów w językach obcych, wydanych przez instytuty PAN i instytuty międzynarodowe;
 - **5)** ministrom nadzorującym instytuty badawcze – w celu uwierzytelniania dyplomów doktorskich i dyplomów habilitacyjnych oraz ich odpisów w językach obcych, wydanych przez te instytuty;
-- **6)** ministrowi właściwemu do spraw pracy – w celu umożliwienia powiatowym urzędom pracy realizacji zadania, o którym mowa w art. 38 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794), po udostępnieniu przez absolwenta albo osobę, której nadano stopień, danych dotyczących wydanego dyplomu.
+- **6)** ministrowi właściwemu do spraw pracy – w celu umożliwienia powiatowym urzędom pracy realizacji zadania, o którym mowa w art. 38 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm. ), po udostępnieniu przez absolwenta albo osobę, której nadano stopień, danych dotyczących wydanego dyplomu.
 
 13. Dostęp do zgromadzonych w repozytorium dyplomów elektronicznych informacji o dyplomach ukończenia studiów, suplementach do tych dyplomów, dyplomach doktorskich i dyplomach habilitacyjnych przysługuje:
 
@@ -5270,7 +5287,8 @@ source: pdf
 1. Baza osób upoważnionych do podpisywania dokumentów, o których mowa w art. 78 ust. 3 i 4, art. 163 ust. 4 oraz art. 180 ust. 1 i 1a, obejmuje:
 
 - **1)** imiona i nazwisko;
-- **1a)** stopień albo tytuł profesora; 1b) zakres upoważnienia;
+- **1a)** stopień albo tytuł profesora;
+- **1b)** zakres upoważnienia;
 - **2)** informacje o funkcji pełnionej w uczelni, instytucie PAN, instytucie badawczym, instytucie międzynarodowym lub CMKP;
 - **3)** odwzorowanie cyfrowe wzoru podpisu i parafy;
 - **3a)** dane certyfikatu kwalifikowanego podpisu elektronicznego;
@@ -5390,13 +5408,18 @@ source: pdf
 - **2)** adres do korespondencji;
 - **3)** adres poczty elektronicznej.
 
-16. Uczelnia przetwarza dane, o których mowa w ust. 15, przez okres nie dłuższy niż 10 lat od dnia ukończenia studiów przez absolwenta.
+16. Uczelnia przetwarza dane, o których mowa w ust. 15, przez okres niedłuższy niż 10 lat od dnia ukończenia studiów przez absolwenta.
 
-**Art. 353.** Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia: [1) szczegółowy zakres danych, o których mowa w art. 343 ust. 1 pkt 3, 8, 9 i 11–21, art. 344 ust. 1 pkt 4 i 8–10, art. 345 ust. 1 pkt 3, 6, 7 i 13–16, art. 346 ust. 1 pkt 1, 3, 5–9 i 11–17 oraz w art. 349 ust. 1 pkt 2–5, zamieszczanych w bazach danych,]
+**Art. 353.** Minister właściwy do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia:
 
-- **1)** szczegółowy zakres danych, o których mowa w art. 343 ust. 1 pkt 3, 8, 9 i 11–21, art. 344 ust. 1 pkt 4 i 8–10, art. 345 ust. 1 pkt 3, 6, 7 i 13–16, art. 346 ust. 1 pkt 1, 3, 5–9 i 11–17 oraz w art. 349 ust. 1 pkt 1b–3, 4 i 5, zamieszczanych w bazach danych,
-- **2)** tryb i terminy wprowadzania danych do baz danych oraz aktualizowania, archiwizowania i usuwania tych danych, 3) sposób wprowadzania prac dyplomowych do repozytorium oraz specyfikację formatu tych prac,
-- **3a)** szczegółowe wymagania techniczne dotyczące dyplomów ukończenia studiów, suplementów do dyplomów, dyplomów doktorskich i dyplomów habilitacyjnych oraz odpisów tych dokumentów w językach obcych w postaci elektronicznej, a także sposób ich wydawania i weryfikacji oraz specyfikację formatu tych dokumentów, 3b) zakres dodatkowych elementów: a) dyplomu ukończenia studiów, które mogą być wprowadzone do repozytorium dyplomów elektronicznych zgodnie z art. 347a ust. 4, b) dyplomu doktorskiego i dyplomu habilitacyjnego, które mogą być wprowadzone do repozytorium dyplomów elektronicznych zgodnie z art. 347a ust. 6, 3c) zakres danych umożliwiających dostęp do: a) repozytorium dyplomów elektronicznych – na podstawie art. 347a ust. 12 pkt 6, b) informacji o dyplomach ukończenia studiów, suplementach do tych dyplomów, dyplomach doktorskich i dyplomach habilitacyjnych, zgromadzonych w repozytorium dyplomów elektronicznych – na podstawie art. 347a ust. 13 pkt 2,
+- **1)** szczegółowy zakres danych, o których mowa w art. 343 ust. 1 pkt 3, 8, 9 i 11– 21, art. 344 ust. 1 pkt 4 i 8–10, art. 345 ust. 1 pkt 3, 6, 7 i 13–16, art. 346 ust. 1 pkt 1, 3, 5–9 i 11–17 oraz w art. 349 ust. 1 pkt 1b–3, 4 i 5, zamieszczanych w bazach danych,
+- **2)** tryb i terminy wprowadzania danych do baz danych oraz aktualizowania, archiwizowania i usuwania tych danych,
+- **3)** sposób wprowadzania prac dyplomowych do repozytorium oraz specyfikację formatu tych prac, 3a) szczegółowe wymagania techniczne dotyczące dyplomów ukończenia studiów, suplementów do dyplomów, dyplomów doktorskich i dyplomów habilitacyjnych oraz odpisów tych dokumentów w językach obcych w postaci elektronicznej, a także sposób ich wydawania i weryfikacji oraz specyfikację formatu tych dokumentów, 3b) zakres dodatkowych elementów:
+    - **a)** dyplomu ukończenia studiów, które mogą być wprowadzone do repozytorium dyplomów elektronicznych zgodnie z art. 347a ust. 4,
+    - **b)** dyplomu doktorskiego i dyplomu habilitacyjnego, które mogą być wprowadzone do repozytorium dyplomów elektronicznych zgodnie z art. 347a ust. 6, 3c) zakres danych umożliwiających dostęp do:
+    - **a)** repozytorium dyplomów elektronicznych – na podstawie art. 347a ust. 12 pkt 6,
+    - **b)** informacji o dyplomach ukończenia studiów, suplementach do tych dyplomów, dyplomach doktorskich i dyplomach habilitacyjnych, zgromadzonych w repozytorium dyplomów elektronicznych – na podstawie art. 347a ust. 13 pkt 2,
+
 - **4)** tryb i sposób udostępniania danych – mając na uwadze potrzebę zapewnienia kompletności i aktualności zgromadzonych w bazach danych służących właściwej realizacji polityki naukowej państwa i zadań z zakresu szkolnictwa wyższego i nauki oraz odpowiedniego poziomu ochrony przetwarzanych danych.
 
 **Art. 354.**
@@ -5407,13 +5430,13 @@ source: pdf
 
 3. W przypadku wprowadzenia do Systemu POL-on danych nieprawidłowych, nierzetelnych lub ich nieterminowego wprowadzenia, minister może wstrzymać przekazywanie środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c, pkt 2 lit. a–d i pkt 2a, do czasu usunięcia tych nieprawidłowości.
 
-4. Osoba kierująca podmiotem składa w Systemie POL-on oświadczenie potwierdzające, że dane wprowadzone przez nią do baz danych, o których mowa w art. 342 ust. 3, są zgodne ze stanem faktycznym. [Oświadczenie dotyczące baz danych, o których mowa w art. 342 ust. 3 pkt 1–7, składa się do dnia 31 stycznia według stanu na dzień 31 grudnia.] <Oświadczenie dotyczące baz danych, o których mowa w art. 342 ust. 3 pkt 1–7 i 9, składa się do dnia 31 stycznia według stanu na dzień 31 grudnia roku poprzedniego.>
+4. Osoba kierująca podmiotem składa w Systemie POL-on oświadczenie potwierdzające, że dane wprowadzone przez nią do baz danych, o których mowa w art. 342 ust. 3, są zgodne ze stanem faktycznym. [Oświadczenie dotyczące baz danych, o których mowa w art. 342 ust. 3 pkt 1–7, składa się do dnia 31 stycznia według stanu na dzień 31 grudnia.]<Oświadczenie dotyczące baz danych, o których mowa w art. 342 ust. 3 pkt 1–7 i 9, składa się do dnia 31 stycznia według stanu na dzień 31 grudnia roku poprzedniego.>
 
 5. Dostęp do danych zawartych w Systemie POL-on, o których mowa w art. 342 ust. 3 pkt 1–3 i 8, przysługuje Prezesowi Głównego Urzędu Statystycznego w zakresie wynikającym z przepisów o statystyce publicznej.
 
 **Art. 355.**
 
-1. Rektorzy, dyrektorzy instytutów PAN, dyrektorzy instytutów badawczych, dyrektorzy instytutów międzynarodowych, Prezes Centrum Łukasiewicz, dyrektorzy instytutów Sieci Łukasiewicz i dyrektor CMKP realizują obowiązek, o którym mowa w art. 30 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792), za pośrednictwem Systemu POL-on.
+1. Rektorzy, dyrektorzy instytutów PAN, dyrektorzy instytutów badawczych, dyrektorzy instytutów międzynarodowych, Prezes Centrum Łukasiewicz, dyrektorzy instytutów Sieci Łukasiewicz i dyrektor CMKP realizują obowiązek, o którym mowa w art. 30 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851), za pośrednictwem Systemu POL-on.
 
 2. Na potrzeby statystyki publicznej są wykorzystywane dane zawarte w Systemie POL-on.
 
@@ -5421,7 +5444,7 @@ source: pdf
 
 4. Formularze opracowuje minister w porozumieniu z Prezesem Głównego Urzędu Statystycznego.
 
-5. Minister ustala terminy przekazywania danych, o których mowa w ust. 3, nie krótsze niż 21 dni, i podaje do wiadomości zainteresowanych podmiotów.
+5. Minister ustala terminy przekazywania danych, o których mowa w ust. 3, niekrótsze niż 21 dni, i podaje do wiadomości zainteresowanych podmiotów.
 
 6. Dostęp do danych, o których mowa w ust. 2 i 3, przysługuje:
 
@@ -5490,7 +5513,7 @@ source: pdf
 
 1. W celu umożliwienia wnoszenia i doręczania pism utrwalonych w postaci elektronicznej, w tym decyzji administracyjnych, w sprawach, o których mowa w art. 72 ust. 2–4, art. 86 ust. 1 pkt 1–4, art. 108 ust. 3, art. 178 ust. 1 pkt 1, art. 200 ust. 4 i 5, art. 203 ust. 3, art. 323 ust. 1 pkt 6 i art. 324 ust. 1 pkt 1, uczelnia może używać systemu teleinformatycznego, spełniającego warunki techniczne i organizacyjne, o których mowa w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
-2. W przypadku, o którym mowa w ust. 1, wnoszenie i doręczanie pism następuje z zachowaniem zasad przewidzianych w przepisach Kpa. Wnoszenie i doręczanie pism przy wykorzystaniu systemu, o którym mowa w ust. 1, nie wyłącza stosowania przepisów ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045). W przypadku doręczenia pisma przy wykorzystaniu systemu, o którym mowa w ust. 1, pisma nie doręcza się na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 tej ustawy.
+2. W przypadku, o którym mowa w ust. 1, wnoszenie i doręczanie pism następuje z zachowaniem zasad przewidzianych w przepisach Kpa. Wnoszenie i doręczanie pism przy wykorzystaniu systemu, o którym mowa w ust. 1, nie wyłącza stosowania przepisów ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507). W przypadku doręczenia pisma przy wykorzystaniu systemu, o którym mowa w ust. 1, pisma nie doręcza się na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 tej ustawy.
 
 3. System, o którym mowa w ust. 1, zapewnia możliwość wygenerowania potwierdzenia wniesienia i doręczenia pisma w sprawach, o których mowa w art. 72 ust. 2–4, art. 86 ust. 1 pkt 1–4, art. 108 ust. 3, art. 178 ust. 1 pkt 1, art. 200 ust. 4 i 5, art. 203 ust. 3, art. 323 ust. 1 pkt 6 i art. 324 ust. 1 pkt 1, zawierającego dane odpowiadające danym zawartym w dokumentach potwierdzających wnoszenie i doręczanie pism zgodnie z przepisami Kpa.
 
@@ -5533,7 +5556,7 @@ source: pdf
 
 - **2)** osoby kierującej podmiotem, o którym mowa w art. 7 ust. 1, zatrudniającym młodego naukowca.
 
-5. Stypendium jest przyznawane na okres nie dłuższy niż 3 lata. Do tego okresu nie wlicza się przerwy w działalności naukowej związanej z urlopem związanym z rodzicielstwem, określonym w przepisach działu ósmego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, albo pobieraniem zasiłku chorobowego lub świadczenia rehabilitacyjnego w związku z niezdolnością do pracy, w tym spowodowaną chorobą wymagającą rehabilitacji leczniczej. W tym okresie wypłata stypendium jest zawieszona.
+5. Stypendium jest przyznawane na okres niedłuższy niż 3 lata. Do tego okresu nie wlicza się przerwy w działalności naukowej związanej z urlopem związanym z rodzicielstwem, określonym w przepisach działu ósmego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, albo pobieraniem zasiłku chorobowego lub świadczenia rehabilitacyjnego w związku z niezdolnością do pracy, w tym spowodowaną chorobą wymagającą rehabilitacji leczniczej. W tym okresie wypłata stypendium jest zawieszona.
 
 6. Podmiot prowadzący szkołę doktorską, podmiot zatrudniający albo podmiot doktoryzujący przekazuje młodemu naukowcowi środki finansowe w ramach stypendium na podstawie umowy.
 
@@ -5602,7 +5625,7 @@ source: pdf
 
 9. W przypadku zniszczenia lub utraty odznaki Medalu lub legitymacji potwierdzającej nadanie Medalu minister, na wniosek podmiotu, któremu nadano Medal, wydaje za opłatą odznakę Medalu lub duplikat legitymacji.
 
-10. Opłata, o której mowa w ust. 9, jest ustalana w wysokości kosztów ponownego wydania odznaki Medalu lub duplikatu legitymacji potwierdzającej nadanie Medalu, z tym że jej wysokość nie może przekraczać 5 % minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2020 r. poz. 2207 oraz z 2023 r. poz. 1667), obowiązującego w danym roku kalendarzowym. Opłata stanowi dochód budżetu państwa.
+10. Opłata, o której mowa w ust. 9, jest ustalana w wysokości kosztów ponownego wydania odznaki Medalu lub duplikatu legitymacji potwierdzającej nadanie Medalu, z tym że jej wysokość nie może przekraczać 5 % minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę, obowiązującego w danym roku kalendarzowym. Opłata stanowi dochód budżetu państwa.
 
 11. Okres przechowywania danych osób fizycznych, którym nadano Medal, wynosi 80 lat.
 
@@ -5685,7 +5708,7 @@ source: pdf
 - **5a)** pkt 2a, pkt 4 lit. b, pkt 5, 7 i 9 – instytutowi Sieci Łukasiewicz;
 - **6)** pkt 2 lit. a i b oraz pkt 7 – PAU;
 - **7)** pkt 5, 7 i 9 – podmiotowi, o którym mowa w art. 7 ust. 1 pkt 8, będącemu organizacją prowadzącą badania i upowszechniającą wiedzę w rozumieniu art. 2 pkt 83 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm. );
-- **7a)** pkt 4 lit. b w zakresie aparatury naukowo-badawczej oraz infrastruktury informatycznej, o wartości przekraczającej 500 000 zł, a także pkt 5, 7 i 9 – CMKP, zwanemu dalej „CMKP”;
+- **7a)** pkt 4 lit. b w zakresie aparatury naukowo-badawczej oraz infrastruktury informatycznej, o wartości przekraczającej 500 000 zł, a także pkt 5, 7 i 9 – CMKP;
 - **8)** pkt 7 i 9 – innej jednostce organizacyjnej działającej na rzecz upowszechniania nauki.
 
 2. Środki finansowe, o których mowa w art. 365 pkt 1 i 2, dla publicznych uczelni akademickich są przyznawane w ramach jednej subwencji.
@@ -5826,7 +5849,7 @@ source: pdf
 
 2. W przypadku braku możliwości przeznaczenia środków finansowych w wysokości określonej w ust. 1 na finansowanie infrastruktury wpisanej na Mapę, nierozdysponowane środki przeznacza się na pozostałe zadania realizowane ze środków finansowych, o których mowa w art. 365 pkt 4 lit. b.
 
-3. Nabór wniosków o wpisanie infrastruktury na Mapę jest przeprowadzany nie rzadziej niż raz na 4 lata. Do naboru stosuje się odpowiednio przepisy art. 376.
+3. Nabór wniosków o wpisanie infrastruktury na Mapę jest przeprowadzany nierzadziej niż raz na 4 lata. Do naboru stosuje się odpowiednio przepisy art. 376.
 
 4. Wniosek o wpisanie infrastruktury na Mapę składa publiczna uczelnia akademicka, instytut PAN, instytut badawczy, instytut Sieci Łukasiewicz, Centrum Łukasiewicz, instytut międzynarodowy lub CMKP.
 
@@ -5844,7 +5867,7 @@ source: pdf
 
 7. Minister udostępnia Mapę w BIP na swojej stronie podmiotowej.
 
-8. Minister przeprowadza przegląd Mapy nie rzadziej niż raz na 4 lata.
+8. Minister przeprowadza przegląd Mapy nierzadziej niż raz na 4 lata.
 
 9. W ramach przeglądu dokonuje się oceny funkcjonowania istniejącej infrastruktury oraz stopnia przygotowania planowanej infrastruktury.
 
@@ -5860,7 +5883,7 @@ source: pdf
 
 **Art. 375.**
 
-1. Minister przyznaje środki finansowe, o których mowa w art. 365 pkt 5, na okres nie dłuższy niż 3 lata, określając wysokość tych środków w kolejnych latach.
+1. Minister przyznaje środki finansowe, o których mowa w art. 365 pkt 5, na okres niedłuższy niż 3 lata, określając wysokość tych środków w kolejnych latach.
 
 2. Przy przyznawaniu środków finansowych, o których mowa w art. 365 pkt 5, uwzględnia się w szczególności:
 
@@ -5971,7 +5994,7 @@ source: pdf
 - **1)** dłużnik został wykreślony z właściwego rejestru, a odpowiedzialność za długi nie przeszła na osoby trzecie;
 - **2)** zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się sumy wyższej od kosztów egzekucyjnych lub postępowanie egzekucyjne okazało się nieskuteczne;
 - **3)** zostało zastosowane umorzenie w ramach zawartego układu z wierzycielami dłużnika;
-- **4)** sąd oddalił wniosek o ogłoszenie upadłości dłużnika lub umorzył postępowanie upadłościowe z przyczyn, o których mowa w art. 13 oraz w art. 361 ust. 1 pkt 1 i 2 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2024 r. poz. 794 i 1222).
+- **4)** sąd oddalił wniosek o ogłoszenie upadłości dłużnika lub umorzył postępowanie upadłościowe z przyczyn, o których mowa w art. 13 oraz w art. 361 ust. 1 pkt 1 i 2 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913).
 
 2. Do umorzenia należności finansowej, o której mowa w ust. 1, stosuje się odpowiednio przepisy o pomocy publicznej lub pomocy de minimis.
 
@@ -5988,7 +6011,7 @@ source: pdf
 
 1. Minister, w BIP na swojej stronie podmiotowej, ogłasza cyklicznie komunikat o konkursie w ramach programu „Inicjatywa doskonałości – uczelnia badawcza”, którego celem jest podniesienie międzynarodowego znaczenia działalności uczelni. Przepisy art. 376 ust. 2 pkt 1 i ust. 3 pkt 3–5 stosuje się odpowiednio.
 
-2. W ramach konkursu środki finansowe może otrzymywać nie więcej niż 10 uczelni akademickich.
+2. W ramach konkursu środki finansowe może otrzymywać niewięcej niż 10 uczelni akademickich.
 
 3. Środki finansowe otrzymywane w danym roku przez uczelnię w ramach konkursu stanowią zwiększenie subwencji ze środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c i pkt 2 lit. a–d, przyznanej w roku, w którym został ogłoszony konkurs. Kwota zwiększenia nie może być mniejsza niż 10 % tej subwencji ustalonej na podstawie algorytmów, o których mowa w art. 368 ust. 2 i 3. Środki finansowe są wypłacane przez okres 6 lat.
 
@@ -6055,7 +6078,7 @@ source: pdf
 
 **Art. 393.**
 
-1. W ostatnim roku okresu, o którym mowa w art. 387 ust. 3, jednak nie później niż do 30 czerwca tego roku, uczelnia może przedstawić plan obejmujący cele w zakresie podniesienia poziomu jakości działalności naukowej i poziomu jakości kształcenia oraz opis działań zmierzających do ich osiągnięcia w okresie kolejnych 5 lat. Plan przedstawia się w językach polskim i angielskim.
+1. W ostatnim roku okresu, o którym mowa w art. 387 ust. 3, jednak niepóźniej niż do 30 czerwca tego roku, uczelnia może przedstawić plan obejmujący cele w zakresie podniesienia poziomu jakości działalności naukowej i poziomu jakości kształcenia oraz opis działań zmierzających do ich osiągnięcia w okresie kolejnych 5 lat. Plan przedstawia się w językach polskim i angielskim.
 
 2. Plan podlega ocenie. Do oceny planu stosuje się odpowiednio przepisy art. 388 ust. 4–7.
 
@@ -6088,11 +6111,11 @@ source: pdf
 2. W komunikacie określa się także:
 
 - **1)** podział na regiony, w których ogłaszany jest konkurs;
-- **2)** nie więcej niż 3 dyscypliny lub grupy dyscyplin, dla których w danym regionie ogłaszany jest konkurs.
+- **2)** niewięcej niż 3 dyscypliny lub grupy dyscyplin, dla których w danym regionie ogłaszany jest konkurs.
 
 3. W konkursie w danym regionie może brać udział uczelnia mająca siedzibę w tym regionie.
 
-4. W każdej z dyscyplin lub grup dyscyplin, o których mowa w ust. 2 pkt 2, środki finansowe może otrzymywać nie więcej niż jedna uczelnia. Ta sama uczelnia może otrzymywać środki finansowe w nie więcej niż 2 dyscyplinach lub grupach dyscyplin.
+4. W każdej z dyscyplin lub grup dyscyplin, o których mowa w ust. 2 pkt 2, środki finansowe może otrzymywać niewięcej niż jedna uczelnia. Ta sama uczelnia może otrzymywać środki finansowe w niewięcej niż 2 dyscyplinach lub grupach dyscyplin.
 
 5. Środki finansowe otrzymywane w danym roku przez uczelnię w ramach konkursu w dyscyplinie lub grupie dyscyplin, o których mowa w ust. 2 pkt 2, stanowią zwiększenie subwencji ze środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c i pkt 2 lit. a–d, przyznanej w roku, w którym został ogłoszony konkurs. Kwota zwiększenia nie może przekroczyć 2 % tej subwencji ustalonej na podstawie algorytmów, o których mowa w art. 368 ust. 2 i 3. Środki finansowe są wypłacane przez okres 4 lat.
 
@@ -6158,7 +6181,7 @@ source: pdf
 
 - **2)** wysokość środków finansowych, które zostaną przekazane w danym roku uczelniom wyłonionym w ramach przedsięwzięcia.
 
-3. Określając warunki, o których mowa w ust. 2 pkt 1, minister uwzględnia możliwość przekazania w danym roku środków finansowych nie więcej niż 15 uczelniom.
+3. Określając warunki, o których mowa w ust. 2 pkt 1, minister uwzględnia możliwość przekazania w danym roku środków finansowych niewięcej niż 15 uczelniom.
 
 4. Minister ogłasza w BIP na swojej stronie podmiotowej listę uczelni wyłonionych w ramach przedsięwzięcia.
 
@@ -6172,10 +6195,10 @@ source: pdf
 
 2. Do programu mogą przystąpić wydawcy polskich czasopism naukowych o wysokim poziomie naukowym, nieujętych w bazach, o których mowa w art. 265 ust. 9 pkt 2 lit. a.
 
-3. Minister ogłasza komunikat w BIP na swojej stronie podmiotowej o konkursie w ramach programu nie częściej niż co 2 lata. W komunikacie określa się:
+3. Minister ogłasza komunikat w BIP na swojej stronie podmiotowej o konkursie w ramach programu nieczęściej niż co 2 lata. W komunikacie określa się:
 
 - **1)** dziedziny, dla których ogłaszany jest konkurs;
-- **2)** maksymalną liczbę czasopism naukowych będących przedmiotem projektów finansowanych w ramach programu, jednakże nie większą niż 500;
+- **2)** maksymalną liczbę czasopism naukowych będących przedmiotem projektów finansowanych w ramach programu, jednakże niewiększą niż 500;
 - **3)** minimalną liczbę czasopism naukowych będących przedmiotem projektów finansowanych w ramach programu publikujących artykuły naukowe w poszczególnych dziedzinach;
 - **4)** termin składania wniosków.
 
@@ -6244,7 +6267,7 @@ source: pdf
 
 5. Minister może zlecić instytucji przedstawicielskiej środowiska szkolnictwa wyższego i nauki wykonanie określonego zadania w zakresie jej działalności statutowej. Minister może zapewnić odpowiednie środki na realizację tego zadania.
 
-**Art. 405.** Minister może prowadzić działania na rzecz podniesienia poziomu wiedzy w zakresie szkolnictwa wyższego i nauki, w tym realizując projekty, o których mowa w ustawie z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) i w ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021– 2027 (Dz. U. poz. 1079).
+**Art. 405.** Minister może prowadzić działania na rzecz podniesienia poziomu wiedzy w zakresie szkolnictwa wyższego i nauki, w tym realizując projekty, o których mowa w ustawie z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) i w ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021– 2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912).
 
 **Art. 406.** Przychodami uczelni publicznej są w szczególności środki finansowe, o których mowa w art. 365 pkt 1, 2 i 5.
 
@@ -6298,13 +6321,15 @@ source: pdf
 
 3. Środki funduszu stypendialnego wydatkowane niezgodnie z przeznaczeniem lub z naruszeniem art. 91 ust. 3 lub art. 414 ust. 3 podlegają zwrotowi do funduszu ze środków finansowych uczelni innych niż pochodzące z subwencji lub dotacji z budżetu państwa.
 
-**Art. 413.** Uczelnia niepubliczna może przeznaczyć w danym roku budżetowym nie więcej niż 0,2 % dotacji przyznanych ze środków finansowych, o których mowa w art. 365 pkt 3, na pokrywanie kosztów realizacji zadań związanych z przyznawaniem i wypłacaniem świadczeń, o których mowa w art. 86 ust. 1 pkt 1–4.
+**Art. 413.** Uczelnia niepubliczna może przeznaczyć w danym roku budżetowym niewięcej niż 0,2 % dotacji przyznanych ze środków finansowych, o których mowa w art. 365 pkt 3, na pokrywanie kosztów realizacji zadań związanych z przyznawaniem i wypłacaniem świadczeń, o których mowa w art. 86 ust. 1 pkt 1–4.
 
 **Art. 414.**
 
 1. Rektor w porozumieniu z samorządem studenckim dokonuje podziału dotacji ze środków finansowych, o których mowa w art. 365 pkt 3.
 
-2. W nowo utworzonej uczelni podziału dotacji, o której mowa w ust. 1, dokonuje na okres roku rektor. [3. Dotacja, o której mowa w ust. 1, wydatkowana w danym roku na stypendia rektora stanowi nie więcej niż 60 % środków wydatkowanych łącznie w danym roku na stypendia rektora, stypendia socjalne oraz zapomogi.] <3. Uczelnia może wydatkować w danym roku na stypendia rektora nie więcej niż 45 % środków funduszu stypendialnego pochodzących ze środków, o których mowa w art. 365 pkt 3.>
+2. W nowo utworzonej uczelni podziału dotacji, o której mowa w ust. 1, dokonuje na okres roku rektor.
+
+3. Uczelnia może wydatkować w danym roku na stypendia rektora niewięcej niż 45 % środków funduszu stypendialnego pochodzących ze środków, o których mowa w art. 365 pkt 3.
 
 **Art. 415.**
 
@@ -6339,12 +6364,12 @@ source: pdf
 
 **Art. 418.**
 
-1. Uczelnia publiczna, w której suma strat netto w okresie nie dłuższym niż 5 ostatnich lat przekracza 20 % kwoty subwencji oraz dotacji otrzymanych w roku poprzedzającym bieżący rok budżetowy ze środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c, pkt 2 lit. a–d, pkt 5 i 6, opracowuje program naprawczy.
+1. Uczelnia publiczna, w której suma strat netto w okresie niedłuższym niż 5 ostatnich lat przekracza 20 % kwoty subwencji oraz dotacji otrzymanych w roku poprzedzającym bieżący rok budżetowy ze środków finansowych, o których mowa w art. 365 pkt 1 lit. a–c, pkt 2 lit. a–d, pkt 5 i 6, opracowuje program naprawczy.
 
 2. Program naprawczy obejmuje działania mające na celu:
 
 - **1)** odzyskanie równowagi finansowej przez zrównoważenie kosztów działalności z przychodami,
-- **2)** redukcję zadłużenia, tak aby suma zobowiązań krótkoterminowych i krótkoterminowych rozliczeń międzyokresowych ujmowanych w pasywach nie przekraczała sumy aktywów obrotowych i środków trwałych w budowie, wynikających z bilansu – w okresie nie dłuższym niż do końca roku, w którym upływają 3 lata od dnia uchwalenia programu naprawczego.
+- **2)** redukcję zadłużenia, tak aby suma zobowiązań krótkoterminowych i krótkoterminowych rozliczeń międzyokresowych ujmowanych w pasywach nie przekraczała sumy aktywów obrotowych i środków trwałych w budowie, wynikających z bilansu – w okresie niedłuższym niż do końca roku, w którym upływają 3 lata od dnia uchwalenia programu naprawczego.
 
 3. Rada uczelni uchwala program naprawczy ze szczegółowym harmonogramem wdrażania i przedkłada go ministrowi w terminie 6 miesięcy od dnia stwierdzenia straty, o której mowa w ust. 1. Za dzień stwierdzenia straty przyjmuje się dzień zatwierdzenia sprawozdania finansowego przez radę uczelni.
 
@@ -6361,7 +6386,7 @@ source: pdf
 - **1)** uczelnia publiczna nie wprowadzi programu naprawczego w trybie określonym w ust. 2 i 3 lub
 - **2)** ocena rezultatów programu naprawczego przedstawianych w sprawozdaniach, o których mowa w ust. 6, wskazuje, że nie zostaną osiągnięte jego cele, lub
 - **3)** w ostatnim roku realizacji programu naprawczego wystąpił warunek opracowania kolejnego programu naprawczego, o którym mowa w ust. 1, lub
-- **4)** ocena rezultatów programu naprawczego przedstawionych w sprawozdaniu, o którym mowa w ust. 6, złożonym po zakończeniu ostatniego roku realizacji programu naprawczego, wskazuje, że nie zostały osiągnięte jego cele – minister powołuje, na okres nie dłuższy niż 3 lata, osobę pełniącą obowiązki rektora, powierzając jej zadania dotyczące opracowania i wdrożenia kolejnego programu naprawczego.
+- **4)** ocena rezultatów programu naprawczego przedstawionych w sprawozdaniu, o którym mowa w ust. 6, złożonym po zakończeniu ostatniego roku realizacji programu naprawczego, wskazuje, że nie zostały osiągnięte jego cele – minister powołuje, na okres niedłuższy niż 3 lata, osobę pełniącą obowiązki rektora, powierzając jej zadania dotyczące opracowania i wdrożenia kolejnego programu naprawczego.
 
 9. Z dniem powołania osoby pełniącej obowiązki rektora:
 
@@ -6442,7 +6467,7 @@ source: pdf
 
 4. BGK sporządza dla Funduszu Kredytów Studenckich odrębny bilans oraz rachunek zysków i strat.
 
-4a. BGK przekazuje ministrowi oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Funduszu Kredytów Studenckich, narastająco za kolejne miesiące roku budżetowego, w szczegółowości nie mniejszej niż wynikająca z tego planu.
+4a. BGK przekazuje ministrowi oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Funduszu Kredytów Studenckich, narastająco za kolejne miesiące roku budżetowego, w szczegółowości niemniejszej niż wynikająca z tego planu.
 
 5. BGK przedstawia ministrowi oraz ministrowi właściwemu do spraw finansów publicznych:
 
@@ -6512,19 +6537,19 @@ source: pdf
 
 - **2)** do dnia 15 czerwca danego roku – projekt rocznego planu finansowego FKSM na następny rok.
 
-6. BGK przekazuje ministrowi właściwemu do spraw zdrowia oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego FKSM, narastająco za kolejne miesiące roku budżetowego, w szczegółowości nie mniejszej niż wynikająca z tego planu.
+6. BGK przekazuje ministrowi właściwemu do spraw zdrowia oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego FKSM, narastająco za kolejne miesiące roku budżetowego, w szczegółowości niemniejszej niż wynikająca z tego planu.
 
 7. Projekt rocznego planu finansowego FKSM na następny rok zatwierdza minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw finansów publicznych do dnia 31 lipca danego roku.
 
 **Art. 423.**
 
-1. Skarb Państwa oraz jednostki samorządu terytorialnego mogą przekazywać uczelniom nieruchomości na zasadach i w trybie określonych w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145 i 1222).
+1. Skarb Państwa oraz jednostki samorządu terytorialnego mogą przekazywać uczelniom nieruchomości na zasadach i w trybie określonych w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 2. Na zasadach określonych w art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym dokonanie przez uczelnię publiczną czynności prawnej w zakresie rozporządzenia składnikami aktywów trwałych, w rozumieniu przepisów o rachunkowości, oraz dokonanie przez uczelnię publiczną czynności prawnej w zakresie oddania tych składników do korzystania innemu podmiotowi, na okres dłuższy niż 180 dni w roku kalendarzowym, wymaga zgody Prezesa Prokuratorii Generalnej Rzeczypospolitej Polskiej, w przypadkach gdy wartość rynkowa tych składników albo wartość rynkowa przedmiotu czynności prawnej przekracza kwotę 2 000 000 zł. Do wniosku o wyrażenie zgody dołącza się zgodę rady uczelni.
 
 **Art. 424.** Uczelnia jest zwolniona z opłat z tytułu użytkowania wieczystego nieruchomości Skarbu Państwa, z wyjątkiem opłat określonych w przepisach o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa.
 
-**Art. 425.** Wykonywanie przez uczelnię zadań, o których mowa w art. 11, oraz prowadzenie działalności sportowej, rehabilitacyjnej lub diagnostycznej nie stanowi działalności gospodarczej w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236 i 1222).
+**Art. 425.** Wykonywanie przez uczelnię zadań, o których mowa w art. 11, oraz prowadzenie działalności sportowej, rehabilitacyjnej lub diagnostycznej nie stanowi działalności gospodarczej w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 ### DZIAŁ XIII Nadzór nad systemem szkolnictwa wyższego i nauki
 
@@ -6655,7 +6680,7 @@ source: pdf
 
 **Art. 434.**
 
-1. Uczelnia wojskowa jest jednocześnie jednostką wojskową w rozumieniu przepisów ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, 834, 1089, 1222 i 1248).
+1. Uczelnia wojskowa jest jednocześnie jednostką wojskową w rozumieniu przepisów ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ).
 
 2. Uczelnię wojskową będącą uczelnią zawodową tworzy, likwiduje lub zmienia jej nazwę minister właściwy do spraw szkolnictwa wyższego i nauki, w drodze rozporządzenia, na wniosek Ministra Obrony Narodowej, mając na uwadze potrzeby obronności i bezpieczeństwa państwa.
 
@@ -6670,7 +6695,7 @@ source: pdf
 1. Przez ministra wskazanego w art. 24 ust. 4 i ust. 9 pkt 1, art. 35 ust. 8, art. 36 ust. 3, 4, 7, 8, 13, 14 i 17, art. 50 ust. 7 pkt 2, art. 140 ust. 1, art. 159 ust. 3–5, art. 293 ust. 5, art. 299 ust. 1, art. 323 ust. 1 pkt 3, ust. 2 i 3, art. 324 ust. 1 pkt 2, art. 359 ust. 1 i 2, art. 404 ust. 1, art. 418 ust. 3, 6 i 8, art. 419 ust. 4 oraz:
 
 - **1)** art. 368 ust. 8–10 i art. 369 ust. 1 – w zakresie dokonywanych zwiększeń,
-- **2)** art. 380 ust. 1, art. 384 ust. 1 i art. 385 – w zakresie przyznawanych środków finansowych – w odniesieniu do uczelni wojskowej, uczelni służb państwowych, uczelni artystycznej, uczelni medycznej i uczelni morskiej należy rozumieć ministra nadzorującego uczelnię a w odniesieniu do CMKP – ministra właściwego do spraw zdrowia.
+- **2)** art. 380 ust. 1, art. 384 ust. 1 i art. 385 – w zakresie przyznawanych środków finansowych – w odniesieniu do uczelni wojskowej, uczelni służb państwowych, uczelni artystycznej, uczelni medycznej i uczelni morskiej należy rozumieć ministra nadzorującego uczelnię, a w odniesieniu do CMKP – ministra właściwego do spraw zdrowia.
 
 2. Przez ministra wskazanego w art. 159 ust. 3–5 w zakresie tworzenia spółek, o których mowa w art. 159 ust. 1, wspólnie z instytutem badawczym lub instytutem PAN w odniesieniu do tych instytutów należy rozumieć odpowiednio ministra nadzorującego instytut badawczy lub Prezesa PAN.
 
@@ -6707,7 +6732,7 @@ source: pdf
 
 6. Rektora uczelni służb państwowych i osobę, o której mowa w ust. 4, może odwołać minister właściwy do spraw wewnętrznych.
 
-7. W odniesieniu do uczelni służb państwowych nadzorowanej przez Ministra Sprawiedliwości w sprawach, o których mowa w ust. 1–6, stosuje się przepisy ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2023 r. poz. 1683 i 1860 oraz z 2024 r. poz. 1222).
+7. W odniesieniu do uczelni służb państwowych nadzorowanej przez Ministra Sprawiedliwości w sprawach, o których mowa w ust. 1–6, stosuje się przepisy ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2025 r. poz. 1750 i 1823 oraz z 2026 r. poz. 1123).
 
 **Art. 440.** Rektor uczelni wojskowej oraz uczelni służb państwowych jest jednocześnie komendantem uczelni w rozumieniu przepisów odpowiednio o służbie wojskowej albo o właściwej służbie państwowej.
 
@@ -6725,9 +6750,11 @@ source: pdf
 
 1. Rekrutacja na studia na kierunkach lekarskim i lekarsko-dentystycznym albo przyjęcia na studia kandydatów na żołnierzy zawodowych, strażaków i funkcjonariuszy Służby Więziennej w służbie kandydackiej oraz strażaków i funkcjonariuszy Służby Więziennej w służbie stałej skierowanych na studia przez właściwego przełożonego odbywają się w ramach limitów przyjęć.
 
-2. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, limit przyjęć na studia na kierunkach lekarskim i lekarsko-dentystycznym w poszczególnych uczelniach, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.
+2. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki określi, w drodze rozporządzenia, limit przyjęć na studia na kierunkach lekarskim i lekarsko-dentystycznym w poszczególnych uczelniach, z wyłączeniem Wojskowej Akademii Medycznej, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.
 
-3. Minister Obrony Narodowej określi, w drodze rozporządzenia, limit przyjęć na studia na określonym kierunku dla kandydatów na żołnierzy zawodowych w poszczególnych uczelniach wojskowych, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.
+3. Minister Obrony Narodowej określi, w drodze rozporządzenia, limit przyjęć na studia na określonym kierunku dla kandydatów na żołnierzy zawodowych w poszczególnych uczelniach wojskowych, z wyłączeniem studiów prowadzonych na kierunkach lekarskim i lekarsko-dentystycznym w Wojskowej Akademii Medycznej, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.
+
+3a. Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, limit przyjęć na studia na kierunkach lekarskim i lekarsko-dentystycznym w Wojskowej Akademii Medycznej, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów w Siłach Zbrojnych Rzeczypospolitej Polskiej.
 
 4. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, limit przyjęć na studia na określonym kierunku dla strażaków w służbie kandydackiej oraz dla strażaków w służbie stałej skierowanych na studia przez właściwego przełożonego, uwzględniając możliwości dydaktyczne uczelni oraz zapotrzebowanie na absolwentów tych studiów.
 
@@ -6735,9 +6762,8 @@ source: pdf
 
 6. W uczelni służb państwowych do liczby studentów studiujących na studiach niestacjonarnych, o której mowa w art. 63 ust. 3, nie wlicza się:
 
-- **1)** strażaków w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 32 ust. 1 pkt 1–3, 5, 6 i 8 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 127 i
-- **1089)** ;
-- **2)** policjantów w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 32 ust. 1 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2024 r. poz. 145, 1006, 1089, 1222 i 1248);
+- **1)** strażaków w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 32 ust. 1 pkt 1–3, 5, 6 i 8 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646, 821 i 1123);
+- **2)** policjantów w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 32 ust. 1 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm. );
 - **3)** funkcjonariuszy Służby Więziennej w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 32 ust. 1 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej;
 - **4)** funkcjonariuszy Straży Granicznej w służbie stałej skierowanych na te studia przez właściwego przełożonego, o którym mowa w art. 36 ust. 1 ustawy z dnia 12 października 1990 r. o Straży Granicznej.
 
@@ -6766,7 +6792,7 @@ source: pdf
 
 4. W uczelni służb państwowych na stanowisku profesora uczelni może być zatrudniona osoba niespełniająca wymagań, o których mowa w art. 116 ust. 2 pkt 2, posiadająca stopień we właściwej służbie odpowiadający co najmniej stopniowi generała brygady.
 
-5. W uczelni morskiej na stanowisku profesora uczelni może być zatrudniona także osoba posiadająca co najmniej stopień doktora oraz najwyższe kwalifikacje potwierdzone dyplomem, o którym mowa w art. 63 pkt 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2024 r. poz. 1068).
+5. W uczelni morskiej na stanowisku profesora uczelni może być zatrudniona także osoba posiadająca co najmniej stopień doktora oraz najwyższe kwalifikacje potwierdzone dyplomem, o którym mowa w art. 63 pkt 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529).
 
 **Art. 452.** W uczelni wojskowej nauczyciela akademickiego będącego żołnierzem zawodowym zwalnia się ze stanowiska na zasadach i w trybie określonych w przepisach o służbie wojskowej żołnierzy zawodowych.
 
@@ -6908,11 +6934,11 @@ source: pdf
 
 **Art. 468.** (uchylony)
 
-**Art. 469.** W przypadku udzielania zamówień, o których mowa w art. 11 ust. 5 pkt 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2023 r. poz. 1605 i 1720), jeżeli ich wartość jest równa lub przekracza progi unijne, o których mowa w art. 3 ust. 1 tej ustawy, podmiot, o którym mowa w art. 4, art. 5 ust. 1 i art. 6 tej ustawy, do którego stosuje się przepisy niniejszej ustawy:
+**Art. 469.** W przypadku udzielania zamówień, o których mowa w art. 11 ust. 5 pkt 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793), jeżeli ich wartość jest równa lub przekracza progi unijne, o których mowa w art. 3 ust. 1 tej ustawy, podmiot, o którym mowa w art. 4, art. 5 ust. 1 i art. 6 tej ustawy, do którego stosuje się przepisy niniejszej ustawy:
 
 - **1)** zamieszcza ogłoszenie o zamówieniu w BIP na jego stronie podmiotowej;
 - **2)** działa w sposób zapewniający przejrzystość, równe traktowanie podmiotów zainteresowanych wykonaniem zamówienia oraz z uwzględnieniem okoliczności mogących mieć wpływ na jego udzielenie;
-- **3)** nie udostępnia informacji związanych z zamówieniem stanowiących tajemnicę przedsiębiorstwa w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji, jeżeli podmiot zainteresowany wykonaniem zamówienia, nie później niż przed zawarciem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być one udostępniane;
+- **3)** nie udostępnia informacji związanych z zamówieniem stanowiących tajemnicę przedsiębiorstwa w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji, jeżeli podmiot zainteresowany wykonaniem zamówienia, niepóźniej niż przed zawarciem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być one udostępniane;
 - **4)** zamieszcza niezwłocznie w BIP na jego stronie podmiotowej informację o udzieleniu zamówienia, podając nazwę albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.
 
 ### DZIAŁ XIVA Przetwarzanie danych osobowych

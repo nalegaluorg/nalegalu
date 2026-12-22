@@ -24,12 +24,12 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1983-07-14 |
 | Data wydania | 1983-07-19 |
-| Ostatnia zmiana | 2026-02-06 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19830380173) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1983/173/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
 
-**Art. 1.** Materiałami archiwalnymi wchodzącymi do narodowego zasobu archiwalnego, zwanymi dalej „materiałami archiwalnymi”, są wszelkiego rodzaju akta i dokumenty, korespondencja, dokumentacja finansowa, techniczna i statystyczna, mapy i plany, fotografie, filmy i mikrofilmy, nagrania dźwiękowe i wideofonowe, dokumenty elektroniczne w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2019 r. poz. 700, 730, 848, 1590 i 2294) oraz inna dokumentacja, bez względu na sposób jej wytworzenia, mająca znaczenie jako źródło informacji o wartości historycznej o działalności Państwa Polskiego, jego poszczególnych organów i innych państwowych jednostek organizacyjnych oraz o jego stosunkach z innymi państwami, o rozwoju życia społecznego i gospodarczego, o działalności organizacji o charakterze politycznym, społecznym i gospodarczym, zawodowym i wyznaniowym, o organizacji i rozwoju nauki, kultury i sztuki, a także o działalności jednostek samorządu terytorialnego i innych samorządowych jednostek organizacyjnych – powstała w przeszłości i powstająca współcześnie.
+**Art. 1.** Materiałami archiwalnymi wchodzącymi do narodowego zasobu archiwalnego, zwanymi dalej „materiałami archiwalnymi”, są wszelkiego rodzaju akta i dokumenty, korespondencja, dokumentacja finansowa, techniczna i statystyczna, mapy i plany, fotografie, filmy i mikrofilmy, nagrania dźwiękowe i wideofonowe, dokumenty elektroniczne w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241) oraz inna dokumentacja, bez względu na sposób jej wytworzenia, mająca znaczenie jako źródło informacji o wartości historycznej o działalności Państwa Polskiego, jego poszczególnych organów i innych państwowych jednostek organizacyjnych oraz o jego stosunkach z innymi państwami, o rozwoju życia społecznego i gospodarczego, o działalności organizacji o charakterze politycznym, społecznym i gospodarczym, zawodowym i wyznaniowym, o organizacji i rozwoju nauki, kultury i sztuki, a także o działalności jednostek samorządu terytorialnego i innych samorządowych jednostek organizacyjnych – powstała w przeszłości i powstająca współcześnie.
 
 **Art. 2.**
 
@@ -260,7 +260,7 @@ source: pdf
 
 - **3)** ze względu na potrzebę zachowania integralności składników państwowego zasobu archiwalnego zagrożonego uszkodzeniem, zniszczeniem lub utratą.
 
-2. Materiały archiwalne podlegają udostępnianiu nie wcześniej niż w przypadku:
+2. Materiały archiwalne podlegają udostępnianiu niewcześniej niż w przypadku:
 
 - **1)** aktów stanu cywilnego lub ksiąg stanu cywilnego, od końca roku kalendarzowego, w którym nastąpiło odpowiednio sporządzenie aktu lub zamknięcie księgi, dotyczących:
     - **a)** urodzeń – po 100 latach,
@@ -324,7 +324,7 @@ source: pdf
     - **a)** o którym mowa w art. 16b ust. 3 pkt 1,
     - **b)** gdy nie zachodzą ograniczenia dostępu do materiałów archiwalnych.
 
-3. Do postępowania w sprawie odmowy dostępu do materiałów archiwalnych stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2018 r. poz. 2096 oraz z 2019 r. poz. 60, 730 i 1133), z tym że decyzje wydaje się nie później niż w terminie 14 dni od dnia otrzymania zgłoszenia.
+3. Do postępowania w sprawie odmowy dostępu do materiałów archiwalnych stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), z tym że decyzje wydaje się niepóźniej niż w terminie 14 dni od dnia otrzymania zgłoszenia.
 
 **Art. 17.**
 
@@ -396,7 +396,7 @@ source: pdf
 
 4. Członek zespołu oraz osoba, o której mowa w ust. 3, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-5. W toku naboru zespół wyłania nie więcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego.
+5. W toku naboru zespół wyłania niewięcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego.
 
 **Art. 18d.**
 
@@ -404,7 +404,7 @@ source: pdf
 
 - **1)** nazwę i adres urzędu;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata;
 - **6)** skład zespołu.
@@ -481,7 +481,7 @@ source: pdf
 
 **Art. 21a.**
 
-1. Naczelny Dyrektor Archiwów Państwowych zawiadamia kierownika kontrolowanej jednostki organizacyjnej, zwanej dalej „jednostką kontrolowaną”, o kontroli, o której mowa w art. 21 ust. 2, nie później niż w terminie 7 dni przed dniem rozpoczęcia kontroli; od zawiadomienia można odstąpić w przypadku zagrożenia dokumentacji zniszczeniem, uszkodzeniem lub utratą.
+1. Naczelny Dyrektor Archiwów Państwowych zawiadamia kierownika kontrolowanej jednostki organizacyjnej, zwanej dalej „jednostką kontrolowaną”, o kontroli, o której mowa w art. 21 ust. 2, niepóźniej niż w terminie 7 dni przed dniem rozpoczęcia kontroli; od zawiadomienia można odstąpić w przypadku zagrożenia dokumentacji zniszczeniem, uszkodzeniem lub utratą.
 
 2. Kontrolę przeprowadza wyznaczony przez Naczelnego Dyrektora Archiwów Państwowych pracownik Naczelnej Dyrekcji Archiwów Państwowych lub archiwum państwowego, zwany dalej „kontrolerem”, na podstawie imiennego upoważnienia do przeprowadzenia kontroli, po okazaniu dokumentu potwierdzającego tożsamość oraz, w razie potrzeby, odpowiedniego poświadczenia bezpieczeństwa.
 
@@ -647,11 +647,11 @@ source: pdf
 
 **Art. 23.** Działalność archiwalna obejmuje gromadzenie, ewidencjonowanie, przechowywanie, opracowanie, zabezpieczenie i udostępnianie materiałów archiwalnych oraz prowadzenie działalności informacyjnej.
 
-**Art. 23a.** Podmiot prowadzący działalność archiwalną, udzielając zamówienia, o którym mowa w art. 11 ust. 5 pkt 2 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. poz. 2019), którego wartość jest równa lub przekracza kwotę 170 000 zł, zamieszcza ogłoszenie o zamówieniu na swojej stronie podmiotowej w Biuletynie Informacji Publicznej.
+**Art. 23a.** Podmiot prowadzący działalność archiwalną, udzielając zamówienia, o którym mowa w art. 11 ust. 5 pkt 2 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793 i 1347), którego wartość jest równa lub przekracza kwotę 170 000 zł, zamieszcza ogłoszenie o zamówieniu na swojej stronie podmiotowej w Biuletynie Informacji Publicznej.
 
 **Art. 23b.** Zamówienie, o którym mowa w art. 23a, jest udzielane w sposób zapewniający przejrzystość, równe traktowanie podmiotów zainteresowanych wykonaniem zamówienia oraz z uwzględnieniem okoliczności mogących mieć wpływ na jego udzielenie.
 
-**Art. 23c.** Podmiot prowadzący działalność archiwalną nie udostępnia informacji związanych z zamówieniem, o którym mowa w art. 23a, stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2019 r. poz. 1010 i 1649), jeżeli podmiot zainteresowany wykonaniem zamówienia, nie później niż przed podpisaniem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być one udostępniane.
+**Art. 23c.** Podmiot prowadzący działalność archiwalną nie udostępnia informacji związanych z zamówieniem, o którym mowa w art. 23a, stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85), jeżeli podmiot zainteresowany wykonaniem zamówienia, niepóźniej niż przed podpisaniem umowy o wykonanie tego zamówienia, zastrzegł, że nie mogą być one udostępniane.
 
 **Art. 23d.** Podmiot prowadzący działalność archiwalną zamieszcza niezwłocznie na swojej stronie podmiotowej Biuletynu Informacji Publicznej informację o udzieleniu zamówienia, o którym mowa w art. 23a, podając nazwę albo imię i nazwisko podmiotu, z którym zawarł umowę o wykonanie zamówienia, albo informację o nieudzieleniu tego zamówienia.
 
@@ -713,7 +713,7 @@ source: pdf
 - **6)** archiwa:
     - **a)** urzędu obsługującego Ministra Obrony Narodowej oraz organów i jednostek organizacyjnych podległych i nadzorowanych przez tego Ministra – w zakresie działu administracji rządowej obrona narodowa,
     - **b)** urzędów obsługujących ministra właściwego do spraw wewnętrznych i ministra właściwego do spraw zagranicznych oraz organów i jednostek organizacyjnych podległych i nadzorowanych przez tych ministrów – w zakresie działów administracji rządowej sprawy wewnętrzne i sprawy zagraniczne,
-    - **c)** wyodrębnionych komórek organizacyjnych urzędu obsługującego ministra właściwego do spraw finansów publicznych i urzędów celnoskarbowych, w których funkcjonariusze Służby Celno-Skarbowej wykonują czynności operacyjno-rozpoznawcze – w zakresie tych czynności,
+    - **c)** wyodrębnionych komórek organizacyjnych urzędu obsługującego ministra właściwego do spraw finansów publicznych i urzędów celno-skarbowych, w których funkcjonariusze Służby Celno-Skarbowej wykonują czynności operacyjno-rozpoznawcze – w zakresie tych czynności,
     - **d)** (uchylona)
     - **e)** wyodrębnionej komórki organizacyjnej w urzędzie obsługującym ministra właściwego do spraw finansów publicznych wykonującej zadania w zakresie przeciwdziałania praniu pieniędzy i finansowaniu terroryzmu – w zakresie tych zadań;
 
@@ -750,11 +750,11 @@ source: pdf
 
 2. Zasób archiwalny archiwum wyodrębnionego, podległego ministrowi właściwemu do spraw zagranicznych, obejmuje również dokumenty przesyłane i składane przez obce podmioty prawa międzynarodowego.
 
-3. Zasób archiwalny archiwum wyodrębnionego, podległego Prezesowi Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, stanowią materiały archiwalne określone w ustawie z dnia 18 grudnia 1998 r. o Instytucie Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (Dz. U. z 2019 r. poz. 1882), a także powstałe w toku działalności tego Instytutu.
+3. Zasób archiwalny archiwum wyodrębnionego, podległego Prezesowi Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, stanowią materiały archiwalne określone w ustawie z dnia 18 grudnia 1998 r. o Instytucie Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (Dz. U. z 2023 r. poz. 102), a także powstałe w toku działalności tego Instytutu.
 
 **Art. 32.**
 
-1. Archiwa wyodrębnione przekazują do archiwów państwowych o charakterze centralnym materiały archiwalne, znajdujące się dotychczas w ich zasobie, po ustaniu okoliczności uzasadniających ich przechowywanie w archiwach wyodrębnionych, nie później jednak niż po upływie 50 lat od daty ich wytworzenia, o ile nie narusza to prawnie chronionych interesów Państwa i obywateli.
+1. Archiwa wyodrębnione przekazują do archiwów państwowych o charakterze centralnym materiały archiwalne, znajdujące się dotychczas w ich zasobie, po ustaniu okoliczności uzasadniających ich przechowywanie w archiwach wyodrębnionych, niepóźniej jednak niż po upływie 50 lat od daty ich wytworzenia, o ile nie narusza to prawnie chronionych interesów Państwa i obywateli.
 
 2. (uchylony)
 
@@ -820,9 +820,9 @@ source: pdf
 
 **Art. 40.**
 
-1. Prawa i obowiązki pracowników Naczelnej Dyrekcji Archiwów Państwowych i archiwów państwowych, do których nie mają zastosowania przepisy ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2018 r. poz. 1559 oraz z 2019 r. poz. 730 i 2020), określają przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2018 r. poz. 1915 oraz z 2019 r. poz. 1043 i 1820).
+1. Prawa i obowiązki pracowników Naczelnej Dyrekcji Archiwów Państwowych i archiwów państwowych, do których nie mają zastosowania przepisy ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2026 r. poz. 590), określają przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
 
-2. W Naczelnej Dyrekcji Archiwów Państwowych i archiwach państwowych można zatrudniać pracowników naukowych. Do pracowników naukowych stosuje się przepisy art. 39 ust. 2, art. 41, art. 42, art. 43 ust. 1 pkt 1, 2, 4 i 5 oraz ust. 2, 3, 5 i 6, art. 44 ust. 1 i ust. 5 pkt 1–4 i 6, art. 47 ust. 5, art. 59 i art. 60 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2019 r. poz. 1350 i 2227), a w zakresie zasad wynagradzania – przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych, z wyjątkiem art. 11 i art. 12 tej ustawy.
+2. W Naczelnej Dyrekcji Archiwów Państwowych i archiwach państwowych można zatrudniać pracowników naukowych. Do pracowników naukowych stosuje się przepisy art. 39 ust. 2, art. 41, art. 42 , art. 43 ust. 1 pkt 1, 2, 4 i 5 oraz ust. 2, 3, 5 i 6, art. 44 ust. 1 i ust. 5 pkt 1–4 i 6, art. 47 ust. 5, art. 59 i art. 60 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741), a w zakresie zasad wynagradzania – przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych, z wyjątkiem art. 11 i art. 12 tej ustawy.
 
 #### Rozdział 4 Niepaństwowy zasób archiwalny
 
@@ -852,7 +852,7 @@ source: pdf
 
 3. (uchylony)
 
-**Art. 43a.** Na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2019 r. poz. 688, 1570 i 2020) Naczelny Dyrektor Archiwów Państwowych może zlecać realizację zadań publicznych w zakresie ewidencjonowania, przechowywania, opracowania, udostępniania lub zabezpieczenia materiałów archiwalnych, o których mowa w art. 42.
+**Art. 43a.** Na zasadach określonych w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) Naczelny Dyrektor Archiwów Państwowych może zlecać realizację zadań publicznych w zakresie ewidencjonowania, przechowywania, opracowania, udostępniania lub zabezpieczenia materiałów archiwalnych, o których mowa w art. 42.
 
 **Art. 44.**
 
@@ -905,7 +905,7 @@ source: pdf
 
 **Art. 51a.**
 
-1. Działalność gospodarcza w zakresie przechowywania dokumentacji osobowej i płacowej pracodawców o czasowym okresie przechowywania, zwanej dalej „dokumentacją”, jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2019 r. poz. 1292 i 1495), wykonywaną przez przedsiębiorcę, i wymaga uzyskania wpisu do rejestru przechowawców akt osobowych i płacowych, zwanego dalej „rejestrem”.
+1. Działalność gospodarcza w zakresie przechowywania dokumentacji osobowej i płacowej pracodawców o czasowym okresie przechowywania, zwanej dalej „dokumentacją”, jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), wykonywaną przez przedsiębiorcę, i wymaga uzyskania wpisu do rejestru przechowawców akt osobowych i płacowych, zwanego dalej „rejestrem”.
 
 2. Działalność, o której mowa w ust. 1, może być wykonywana także przez:
 
@@ -916,7 +916,7 @@ source: pdf
 
 **Art. 51aa.** (uchylony)
 
-**Art. 51ab.** Związki rewizyjne zrzeszające spółdzielnie oraz Krajowa Rada Spółdzielcza przechowują dokumentację wytworzoną przez zlikwidowane spółdzielnie i organizacje spółdzielcze w sposób określony w przepisach wydanych na podstawie art. 129 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2018 r. poz. 1285 oraz z 2019 r. poz. 730, 1080 i 1100).
+**Art. 51ab.** Związki rewizyjne zrzeszające spółdzielnie oraz Krajowa Rada Spółdzielcza przechowują dokumentację wytworzoną przez zlikwidowane spółdzielnie i organizacje spółdzielcze w sposób określony w przepisach wydanych na podstawie art. 129 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521).
 
 **Art. 51b.** Organem prowadzącym rejestr jest marszałek województwa właściwy ze względu na miejsce wykonywania działalności objętej wpisem. Rejestr może być prowadzony w systemie informatycznym.
 
@@ -952,7 +952,7 @@ source: pdf
 
 1. Marszałek województwa jest obowiązany dokonać wpisu przedsiębiorcy do rejestru w terminie 7 dni od dnia wpływu wniosku o wpis wraz z oświadczeniem, o którym mowa w art. 51c ust. 2.
 
-2. Jeżeli marszałek województwa nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy marszałek województwa wezwał przedsiębiorcę do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+2. Jeżeli marszałek województwa nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy marszałek województwa wezwał przedsiębiorcę do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
 
 **Art. 51d.**
 
@@ -964,7 +964,7 @@ source: pdf
 
 2. W skład zarządu przedsiębiorcy nie mogą wchodzić osoby, które były karane za przestępstwa przeciwko wiarygodności dokumentów lub mieniu.
 
-**Art. 51e.** Wpisowi do rejestru podlegają dane określone w art. 51c ust. 1 pkt 1–6 oraz informacja o postawieniu przedsiębiorcy w stan likwidacji lub ogłoszeniu jego upadłości.
+**Art. 51e.** Wpisowi do rejestru podlegają dane określone w art. 51c ust. 1 pkt 1– 6 oraz informacja o postawieniu przedsiębiorcy w stan likwidacji lub ogłoszeniu jego upadłości.
 
 **Art. 51ea.** Marszałek województwa prostuje z urzędu wpis do rejestru zawierający oczywiste błędy lub niezgodności ze stanem faktycznym.
 
@@ -1036,7 +1036,7 @@ source: pdf
 
 **Art. 51ha.**
 
-1. Przedsiębiorca, którego wykreślono z rejestru, może uzyskać ponowny wpis do rejestru w tym samym zakresie działalności gospodarczej nie wcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 51ga ust. 1.
+1. Przedsiębiorca, którego wykreślono z rejestru, może uzyskać ponowny wpis do rejestru w tym samym zakresie działalności gospodarczej niewcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 51ga ust. 1.
 
 2. Przepis ust. 1 stosuje się odpowiednio do przedsiębiorcy, który wykonywał działalność gospodarczą bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w art. 51ca ust. 2.
 
@@ -1053,7 +1053,7 @@ source: pdf
 
 2. Do przeprowadzania kontroli działalności przedsiębiorcy wpisanego do rejestru marszałek województwa może upoważnić inny organ państwowy lub państwową jednostkę organizacyjną wyspecjalizowaną w kontroli danego rodzaju działalności, zawierając z takim organem lub jednostką porozumienie określające zasady przeprowadzenia kontroli, w tym zasady jej finansowania.
 
-3. Pierwszą kontrolę przedsiębiorcy wpisanego do rejestru przeprowadza się nie później niż przed upływem roku od dnia dokonania wpisu.
+3. Pierwszą kontrolę przedsiębiorcy wpisanego do rejestru przeprowadza się niepóźniej niż przed upływem roku od dnia dokonania wpisu.
 
 **Art. 51k.**
 
@@ -1070,9 +1070,7 @@ source: pdf
 
 2. Regulamin, o którym mowa w ust. 1, przedsiębiorca udostępnia w lokalu, w którym przyjmowani są interesanci.
 
-**Art. 51l.** Do wykonywania działalności objętej wpisem do rejestru stosuje się przepisy Kodeksu cywilnego dotyczące przechowania, z wyłączeniem art. 844
-
-§ 2
+**Art. 51l.** Do wykonywania działalności objętej wpisem do rejestru stosuje się przepisy Kodeksu cywilnego dotyczące przechowania, z wyłączeniem art. 844 § 2.
 
 **Art. 51m.**
 
@@ -1116,7 +1114,7 @@ source: pdf
 
 6. (uchylony)
 
-7. Do środków na pokrycie kosztów przechowywania dokumentacji przez archiwum państwowe, które przejęło ją w trybie określonym w ust. 3, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2019 r. poz. 900, z późn. zm. ), z tym że uprawnienia organu podatkowego, przewidziane w tych przepisach, przysługują dyrektorowi archiwum państwowego. Jeżeli egzekucja kosztów przechowywania dokumentacji przejętej przez archiwum państwowe okaże się bezskuteczna, wówczas koszty te są pokrywane ze środków będących w dyspozycji Naczelnego Dyrektora Archiwów Państwowych.
+7. Do środków na pokrycie kosztów przechowywania dokumentacji przez archiwum państwowe, które przejęło ją w trybie określonym w ust. 3, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), z tym że uprawnienia organu podatkowego, przewidziane w tych przepisach, przysługują dyrektorowi archiwum państwowego. Jeżeli egzekucja kosztów przechowywania dokumentacji przejętej przez archiwum państwowe okaże się bezskuteczna, wówczas koszty te są pokrywane ze środków będących w dyspozycji Naczelnego Dyrektora Archiwów Państwowych.
 
 8. Wysokość środków finansowych na pokrycie kosztów, o których mowa w ust. 7, ustala dyrektor archiwum państwowego, w drodze decyzji, uwzględniając konieczne wydatki związane z przechowywaniem dokumentacji.
 
@@ -1164,7 +1162,7 @@ source: pdf
 
 3. Decyzji, o której mowa w ust. 1, nadaje się rygor natychmiastowej wykonalności.
 
-4. Do wykonania przez Naczelnego Dyrektora Archiwów Państwowych czynności związanych z oceną, o której mowa w ust. 2, stosuje się odpowiednio przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2019 r. poz. 1438, z późn. zm. ), dotyczące zabezpieczenia wykonania obowiązków o charakterze niepieniężnym.
+4. Do wykonania przez Naczelnego Dyrektora Archiwów Państwowych czynności związanych z oceną, o której mowa w ust. 2, stosuje się odpowiednio przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311), dotyczące zabezpieczenia wykonania obowiązków o charakterze niepieniężnym.
 
 5. Koszty przejęcia, zewidencjonowania, przechowania i konserwacji dokumentacji przez archiwa państwowe ponoszą solidarnie osoby zarządzające lub pełniące funkcje organu zarządzającego pracodawcy w dniu jego wykreślenia z Krajowego Rejestru Sądowego lub Centralnej Ewidencji i Informacji o Działalności Gospodarczej.
 

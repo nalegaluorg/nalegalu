@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-10-09 |
 | Data wydania | 2015-11-20 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001925) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1925/text.pdf) |
 
 **Art. 1.**
@@ -45,8 +45,8 @@ source: pdf
 - **1)** dochód – dochód w rozumieniu przepisów ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283);
 - **2)** dom jednorodzinny – budynek mieszkalny jednorodzinny w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i 1222), w którym znajduje się nie więcej niż jeden lokal mieszkalny;
 - **3)** gospodarstwo domowe – gospodarstwo prowadzone przez kredytobiorcę ubiegającego się o wsparcie lub pożyczkę na spłatę zadłużenia, samodzielnie zajmującego lokal mieszkalny lub dom jednorodzinny, albo gospodarstwo prowadzone przez kredytobiorcę wspólnie z innymi osobami stale z nim zamieszkującymi i gospodarującymi, które swoje prawa do zamieszkiwania w lokalu mieszkalnym lub domu jednorodzinnym wywodzą z prawa kredytobiorcy;
-- **4)** kredytobiorca – osobę lub osoby, pozostające w gospodarstwie domowym, zobowiązane do spłaty kredytu mieszkaniowego;
-- **5)** kredytodawca – bank krajowy, oddział instytucji kredytowej, oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879), albo spółdzielczą kasę oszczędnościowo-kredytową, które udzieliły kredytu mieszkaniowego;
+- **4)** kredytobiorca – osobę lub osoby, pozostające w gospodarstwie domowym, zobowiązane do spłaty kredytu mieszkaniowego; [5) kredytodawca – bank krajowy, oddział instytucji kredytowej, oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879), albo spółdzielczą kasę oszczędnościowo-kredytową, które udzieliły kredytu mieszkaniowego;]
+- **5)** kredytodawca – bank krajowy, oddział instytucji kredytowej oraz oddział z państwa trzeciego w rozumieniu odpowiednio art. 4 ust. 1 pkt 1, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), a także spółdzielczą kasę oszczędnościowo-kredytową, które udzieliły kredytu mieszkaniowego;
 - **6)** lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu przepisu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa takie lokale;
 - **7)** wskaźnik RdD – stosunek wydatków kredytobiorcy związanych z obsługą miesięcznej raty kapitałowej i odsetkowej kredytu mieszkaniowego do miesięcznego dochodu gospodarstwa domowego kredytobiorcy.
 

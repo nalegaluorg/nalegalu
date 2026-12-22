@@ -11,7 +11,7 @@ domain: null
 source: pdf
 ---
 
-# RZECZYPOSPOLITEJ POLSKIEJ Poz. 889 OBWIESZCZENIE MARSZAŁKA SEJMU RZECZYPOSPOLITEJ POLSKIEJ z dnia 12 czerwca 2026 r.
+# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o spółdzielniach mieszkaniowych
 
 | Pole | Wartość |
 |---|---|
@@ -22,18 +22,26 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-12 |
 | Data wydania | 2026-07-02 |
-| Ostatnia zmiana | 2026-07-03 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000889) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/889/text.pdf) |
 
-w sprawie ogłoszenia jednolitego tekstu ustawy o spółdzielniach mieszkaniowych
 1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558), z uwzględnieniem stanu prawnego na dzień 10 czerwca 2026 r. oraz zmian wprowadzonych:
 1) ustawą z dnia 25 lipca 2025 r. o zmianie ustawy o społecznych formach rozwoju mieszkalnictwa oraz niektórych innych ustaw (Dz. U. poz. 1077);
 2) ustawą z dnia 4 grudnia 2025 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 39).
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 14 i art. 28 ustawy z dnia 25 lipca 2025 r. o zmianie ustawy o społecznych formach rozwoju mieszkalnictwa oraz niektórych innych ustaw (Dz. U. poz. 1077), które stanowią: „ Art. 14. Do lokali mieszkalnych wybudowanych przy wykorzystaniu finansowania zwrotnego, o którym mowa w art. 15a ust. 1 ustawy zmienianej w art. 1: 1) udzielonego na podstawie wniosków złożonych przed dniem wejścia w życie niniejszej ustawy lub 2) utworzonych w ramach przedsięwzięcia inwestycyjno-budowlanego, na którego pokrycie części kosztów udzielono finansowego wsparcia, o którym mowa w art. 5 ust. 1 pkt 1 ustawy zmienianej w art. 5, na podstawie wniosku złożonego przed dniem wejścia w życie niniejszej ustawy – stosuje się przepisy art. 33dk i art. 33ea ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, a także przepisy art. 33db i art. 33dc ustawy zmienianej w art. 1 oraz przepisy art. 9 i art. 54 ustawy zmienianej w art. 3 w brzmieniu dotychczasowym.” „Art. 28. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 5 pkt 15 lit. a w zakresie ust. 3a pkt 1 i lit. b, art. 8, art. 9, art. 13 pkt 11 i 12 oraz art. 19, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 2 pkt 1 w zakresie art. 192 ust. 4 i 5, który wchodzi w życie z dniem określonym w komunikacie, o którym mowa w art. 18 ust. 1; 3) art. 2 pkt 1 w zakresie art. 192 ust. 3 i 6 oraz pkt 2, który wchodzi w życie po upływie 90 dni od dnia ogłoszenia; 4) art. 5 pkt 1 lit. a, pkt 2 lit. a i lit. b tiret drugie, pkt 3, 7, 9, pkt 10 lit. a–f, pkt 12, pkt 15 lit. a w zakresie ust. 3a pkt 2, pkt 16, 17, pkt 18 lit. a tiret drugie pierwsze podwójne tiret i lit. d, pkt 19 lit. a, pkt 20, 21, pkt 22 lit. a i c, pkt 23 lit. b i c, pkt 24, pkt 25 lit. a tiret drugie i pkt 26, art. 13 pkt 1–10 oraz art. 24, które wchodzą w życie z dniem 1 stycznia 2026 r.”;
-2) art. 6–8 ustawy z dnia 4 grudnia 2025 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 39), które stanowią: „ Art. 6. 1. Do spraw sądowych dotyczących pełnomocnictw, o których mowa w art. 8 ust. 1 ustawy zmienianej w art. 1, oraz walnych zgromadzeń spółdzielni mieszkaniowych zwołanych w trybie art. 15zzzr ustawy zmienianej w art. 5 wszczętych i niezakończonych prawomocnym orzeczeniem przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe. 2. Do spraw sądowych, o których mowa w art. 49 i art. 49 ustawy zmienianej w art. 1, wszczętych i niezakończonych prawomocnym orzeczeniem przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy art. 49 i art. 49 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą. Art. 7. Do walnych zgromadzeń spółdzielni mieszkaniowych zwołanych w trybie art. 15zzzr ustawy zmienianej w art. 5 i nieprzeprowadzonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepis art. 15zzzr zdanie pierwsze ustawy zmienianej w art. 5 w brzmieniu nadanym niniejszą ustawą. Art. 8. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 15 grudnia 2000 r.
-o spółdzielniach mieszkaniowych
+1) art. 14 i art. 28 ustawy z dnia 25 lipca 2025 r. o zmianie ustawy o społecznych formach rozwoju mieszkalnictwa oraz niektórych innych ustaw (Dz. U. poz. 1077), które stanowią: „Art. 14. Do lokali mieszkalnych wybudowanych przy wykorzystaniu finansowania zwrotnego, o którym mowa w art. 15a ust. 1 ustawy zmienianej w art. 1:
+1) udzielonego na podstawie wniosków złożonych przed dniem wejścia w życie niniejszej ustawy lub
+2) utworzonych w ramach przedsięwzięcia inwestycyjno-budowlanego, na którego pokrycie części kosztów udzielono finansowego wsparcia, o którym mowa w art. 5 ust. 1 pkt 1 ustawy zmienianej w art. 5, na podstawie wniosku złożonego przed dniem wejścia w życie niniejszej ustawy – stosuje się przepisy art. 33dk i art. 33ea ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, a także przepisy art. 33db i art. 33dc ustawy zmienianej w art. 1 oraz przepisy art. 9 i art. 54 ustawy zmienianej w art. 3 w brzmieniu dotychczasowym.” „Art. 28. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem:
+1) art. 5 pkt 15 lit. a w zakresie ust. 3a pkt 1 i lit. b, art. 8, art. 9, art. 13 pkt 11 i 12 oraz art. 19, które wchodzą w życie z dniem następującym po dniu ogłoszenia;
+2) art. 2 pkt 1 w zakresie art. 192 ust. 4 i 5, który wchodzi w życie z dniem określonym w komunikacie, o którym mowa w art. 18 ust. 1;
+3) art. 2 pkt 1 w zakresie art. 192 ust. 3 i 6 oraz pkt 2, który wchodzi w życie po upływie 90 dni od dnia ogłoszenia;
+4) art. 5 pkt 1 lit. a, pkt 2 lit. a i lit. b tiret drugie, pkt 3, 7, 9, pkt 10 lit. a–f, pkt 12, pkt 15 lit. a w zakresie ust. 3a pkt 2, pkt 16, 17, pkt 18 lit. a tiret drugie pierwsze podwójne tiret i lit. d, pkt 19 lit. a, pkt 20, 21, pkt 22 lit. a i c, pkt 23 lit. b i c, pkt 24, pkt 25 lit. a tiret drugie i pkt 26, art. 13 pkt 1–10 oraz art. 24, które wchodzą w życie z dniem 1 stycznia 2026 r.”;
+2) art. 6–8 ustawy z dnia 4 grudnia 2025 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 39), które stanowią: „Art. 6. 1. Do spraw sądowych dotyczących pełnomocnictw, o których mowa w art. 8 ust. 1 ustawy zmienianej w art. 1, oraz walnych zgromadzeń spółdzielni mieszkaniowych zwołanych w trybie art. 15zzzr ustawy zmienianej w art. 5 wszczętych i niezakończonych prawomocnym orzeczeniem przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe.
+2. Do spraw sądowych, o których mowa w art. 49 i art. 49 ustawy zmienianej w art. 1, wszczętych i niezakończonych prawomocnym orzeczeniem przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy art. 49 i art. 49 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą.
+
+**Art. 7.** Do walnych zgromadzeń spółdzielni mieszkaniowych zwołanych w trybie art. 15zzzr ustawy zmienianej w art. 5 i nieprzeprowadzonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepis art. 15zzzr zdanie pierwsze ustawy zmienianej w art. 5 w brzmieniu nadanym niniejszą ustawą.
+
+**Art. 8.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty USTAWA z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych
 
 #### Rozdział 1 Przepisy ogólne
 

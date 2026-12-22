@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1994-02-04 |
 | Data wydania | 1994-02-23 |
-| Ostatnia zmiana | 2026-05-12 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940240083) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1994/83/text.pdf) |
 
 #### Rozdział 1 Przedmiot prawa autorskiego
@@ -147,9 +147,9 @@ source: pdf
 
 **Art. 6³.**
 
-1. Strony, ustalając wysokość wynagrodzenia za korzystanie z praw, do których mają zastosowanie przepisy art. 6 ust. 1 i 2 oraz art. 6 ust. 1, uwzględniają wszystkie aspekty nadania lub świadczenia dodatkowej usługi online, takie jak liczba lub rodzaj odbiorców oraz dostępne wersje językowe i cechy nadania lub usługi, w tym czas dostępności online programów udostępnianych w ramach tej usługi. Nie wyklucza to możliwości ustalenia wysokości wynagrodzenia na podstawie przychodów organizacji radiowej lub telewizyjnej.
+1. Strony, ustalając wysokość wynagrodzenia za korzystanie z praw, do których mają zastosowanie przepisy art. 6¹ ust. 1 i 2 oraz art. 6² ust. 1, uwzględniają wszystkie aspekty nadania lub świadczenia dodatkowej usługi online, takie jak liczba lub rodzaj odbiorców oraz dostępne wersje językowe i cechy nadania lub usługi, w tym czas dostępności online programów udostępnianych w ramach tej usługi. Nie wyklucza to możliwości ustalenia wysokości wynagrodzenia na podstawie przychodów organizacji radiowej lub telewizyjnej.
 
-2. Przepisy art. 6 ust. 1 i 2 oraz art. 6 ust. 1 nie ograniczają uprawnionym oraz organizacjom radiowym i telewizyjnym możliwości uzgodnienia zakresu, miejsca i czasu korzystania z utworu.
+2. Przepisy art. 6¹ ust. 1 i 2 oraz art. 6² ust. 1 nie ograniczają uprawnionym oraz organizacjom radiowym i telewizyjnym możliwości uzgodnienia zakresu, miejsca i czasu korzystania z utworu.
 
 **Art. 7.** Jeżeli umowy międzynarodowe, których Rzeczpospolita Polska jest stroną, przewidują dalej idącą ochronę, niż to wynika z ustawy, do nieopublikowanych utworów obywateli polskich albo do utworów opublikowanych po raz pierwszy na terytorium Rzeczypospolitej Polskiej lub równocześnie na terytorium Rzeczypospolitej Polskiej albo opublikowanych po raz pierwszy w języku polskim – stosuje się postanowienia tych umów.
 
@@ -229,7 +229,7 @@ source: pdf
 
 2. Po śmierci twórcy, spadkobiercy mogą sprzeciwić się egzekucji z prawa autorskiego do utworu nieopublikowanego, chyba że sprzeciw byłby niezgodny z ujawnioną wolą twórcy co do rozpowszechniania utworu.
 
-3. Prawo do wynagrodzenia, o którym mowa w art. 19 ust. 1, art. 19 1 , art. 20 ust. 2–4, art. 20 1 , art. 21 4 , art. 70 ust. 2 i art. 86 1 , nie podlega zrzeczeniu się, zbyciu ani egzekucji. Nie dotyczy to wymagalnych wierzytelności.
+3. Prawo do wynagrodzenia, o którym mowa w art. 19 ust. 1, art. 19¹, art. 20 ust. 2–4, art. 20¹, art. 21⁴, art. 70 ust. 2 i art. 86¹, nie podlega zrzeczeniu się, zbyciu ani egzekucji. Nie dotyczy to wymagalnych wierzytelności.
 
 4. Prawo do wynagrodzenia, o którym mowa w art. 28 ust. 4, przysługujące podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, nie podlega zbyciu ani egzekucji. Nie dotyczy to wymagalnych wierzytelności.
 
@@ -254,21 +254,21 @@ source: pdf
 
 **Art. 19².**
 
-1. Odsprzedażą w rozumieniu art. 19 ust. 1 i art. 19 jest każda sprzedaż następująca po pierwszym rozporządzeniu egzemplarzem przez twórcę.
+1. Odsprzedażą w rozumieniu art. 19 ust. 1 i art. 19¹ jest każda sprzedaż następująca po pierwszym rozporządzeniu egzemplarzem przez twórcę.
 
-2. Zawodową odsprzedażą w rozumieniu art. 19 ust. 1 i art. 19 są wszystkie czynności o charakterze odsprzedaży dokonywane, w ramach prowadzonej działalności, przez sprzedawców, kupujących, pośredników oraz inne podmioty zawodowo zajmujące się handlem dziełami sztuki lub rękopisami utworów literackich i muzycznych.
+2. Zawodową odsprzedażą w rozumieniu art. 19 ust. 1 i art. 19¹ są wszystkie czynności o charakterze odsprzedaży dokonywane, w ramach prowadzonej działalności, przez sprzedawców, kupujących, pośredników oraz inne podmioty zawodowo zajmujące się handlem dziełami sztuki lub rękopisami utworów literackich i muzycznych.
 
 **Art. 19³.**
 
-1. Do zapłaty wynagrodzenia, o którym mowa w art. 19 ust. 1 i art. 19 1 , jest obowiązany sprzedawca, o którym mowa w art. 19 ust. 2, a gdy działa na rzecz osoby trzeciej, zawodowo zajmującej się handlem dziełami sztuki lub rękopisami utworów literackich i muzycznych, odpowiada z nią solidarnie.
+1. Do zapłaty wynagrodzenia, o którym mowa w art. 19 ust. 1 i art. 19¹, jest obowiązany sprzedawca, o którym mowa w art. 19² ust. 2, a gdy działa na rzecz osoby trzeciej, zawodowo zajmującej się handlem dziełami sztuki lub rękopisami utworów literackich i muzycznych, odpowiada z nią solidarnie.
 
 2. Sprzedawca jest obowiązany do ujawnienia osoby trzeciej, o której mowa w ust. 1. Z obowiązku tego może się zwolnić płacąc należne wynagrodzenie.
 
-3. Twórca utworu, o którym mowa w art. 19 ust. 1 i art. 19 1 , oraz jego spadkobiercy mogą domagać się od osób wymienionych w ust. 1 udzielenia informacji oraz udostępnienia dokumentów niezbędnych do określenia należnego wynagrodzenia z tytułu odsprzedaży oryginalnego egzemplarza lub rękopisu utworu przez okres 3 lat od dnia dokonania odsprzedaży.
+3. Twórca utworu, o którym mowa w art. 19 ust. 1 i art. 19¹, oraz jego spadkobiercy mogą domagać się od osób wymienionych w ust. 1 udzielenia informacji oraz udostępnienia dokumentów niezbędnych do określenia należnego wynagrodzenia z tytułu odsprzedaży oryginalnego egzemplarza lub rękopisu utworu przez okres 3 lat od dnia dokonania odsprzedaży.
 
-**Art. 19⁴.** Ceny sprzedaży określone w art. 19 ust. 1 i art. 19 są cenami po odliczeniu podatku od towarów i usług należnego z tytułu dokonanej odsprzedaży oryginalnego egzemplarza lub rękopisu utworu.
+**Art. 19⁴.** Ceny sprzedaży określone w art. 19 ust. 1 i art. 19¹ są cenami po odliczeniu podatku od towarów i usług należnego z tytułu dokonanej odsprzedaży oryginalnego egzemplarza lub rękopisu utworu.
 
-**Art. 19⁵.** Przepisy art. 19–19 stosuje się także do oryginalnych egzemplarzy i rękopisów utworów innych niż wymienione w art. 5, których twórcy w dniu dokonania odsprzedaży mają miejsce stałego pobytu na terytorium Rzeczypospolitej Polskiej.
+**Art. 19⁵.** Przepisy art. 19–19⁴ stosuje się także do oryginalnych egzemplarzy i rękopisów utworów innych niż wymienione w art. 5, których twórcy w dniu dokonania odsprzedaży mają miejsce stałego pobytu na terytorium Rzeczypospolitej Polskiej.
 
 **Art. 20.**
 
@@ -349,7 +349,7 @@ source: pdf
 
 2. Zgoda uprawnionego na publiczne udostępnienie utworu przez dostawcę usług udostępniania treści online obejmuje również zgodę na publiczne udostępnienie tego utworu przez usługobiorcę za pośrednictwem tego dostawcy, jeżeli nie jest dokonywane przez usługobiorcę w celach zarobkowych lub nie przynosi mu znaczących przychodów.
 
-3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.
+3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).
 
 **Art. 22².**
 
@@ -365,20 +365,20 @@ source: pdf
 
 **Art. 22³.**
 
-1. Współpraca między dostawcą usług udostępniania treści online a uprawnionym w zakresie stosowania przepisów art. 22 ust. 1 i 2 nie może prowadzić do niedostępności utworów zamieszczanych przez usługobiorcę zgodnie z prawem, w szczególności na podstawie przepisów o dozwolonym użytku.
+1. Współpraca między dostawcą usług udostępniania treści online a uprawnionym w zakresie stosowania przepisów art. 22² ust. 1 i 2 nie może prowadzić do niedostępności utworów zamieszczanych przez usługobiorcę zgodnie z prawem, w szczególności na podstawie przepisów o dozwolonym użytku.
 
 2. Dostawca usług udostępniania treści online niezwłocznie informuje usługobiorcę o każdym przypadku uniemożliwienia dostępu do zamieszczonego przez niego utworu, zablokowania dostępu lub usunięcia utworu.
 
 **Art. 22⁴.** Dostawca usług udostępniania treści online udostępnia uprawnionemu, na jego żądanie:
 
-- **1)** informacje na temat stosowanej przez niego praktyki w zakresie współpracy z uprawnionymi, o której mowa w art. 22 3 ;
+- **1)** informacje na temat stosowanej przez niego praktyki w zakresie współpracy z uprawnionymi, o której mowa w art. 22³;
 - **2)** informacje na temat wykorzystywania utworów, co do których uzyskał zgodę uprawnionego na ich publiczne udostępnienie, niezbędne do określenia wysokości wynagrodzenia należnego uprawnionemu od dostawcy usług udostępniania treści online.
 
 **Art. 22⁵.**
 
 1. Dostawca usług udostępniania treści online umożliwia usługobiorcy składanie skarg, przy wykorzystaniu środków komunikacji elektronicznej, w przypadku uniemożliwienia dostępu do utworu zamieszczonego przez usługobiorcę, zablokowania dostępu do tego utworu lub jego usunięcia.
 
-2. Skarga nie podlega opłacie i jest rozpatrywana bez zbędnej zwłoki, wyłącznie na podstawie zamieszczonych w niej informacji i załączonych do niej dokumentów oraz informacji i żądań uprawnionego, o których mowa w art. 22 ust. 1 pkt 2 i 3.
+2. Skarga nie podlega opłacie i jest rozpatrywana bez zbędnej zwłoki, wyłącznie na podstawie zamieszczonych w niej informacji i załączonych do niej dokumentów oraz informacji i żądań uprawnionego, o których mowa w art. 22² ust. 1 pkt 2 i 3.
 
 3. W przypadku uznania skargi za uzasadnioną dostawca usług udostępniania treści online niezwłocznie umożliwia dostęp do utworu, odblokowuje dostęp do utworu lub przywraca usunięty utwór oraz niezwłocznie informuje usługobiorcę o pozytywnym rozpatrzeniu skargi. Skargę uważa się za uzasadnioną w szczególności wtedy, gdy zamieszczenie utworu nastąpiło za zgodą uprawnionego lub na podstawie przepisów o dozwolonym użytku.
 
@@ -388,13 +388,13 @@ source: pdf
 
 **Art. 22⁶.**
 
-1. Działania dostawcy usług udostępniania treści online oraz uprawnionego, o których mowa w art. 22 1 –22 , nie mogą prowadzić do identyfikacji indywidualnych usługobiorców ani do przetwarzania ich danych osobowych, chyba że przepisy odrębne stanowią inaczej.
+1. Działania dostawcy usług udostępniania treści online oraz uprawnionego, o których mowa w art. 22¹ –22 , nie mogą prowadzić do identyfikacji indywidualnych usługobiorców ani do przetwarzania ich danych osobowych, chyba że przepisy odrębne stanowią inaczej.
 
 2. Dostawca usług udostępniania treści online informuje usługobiorcę o warunkach korzystania ze swoich usług, w tym o możliwości korzystania z utworów na podstawie przepisów o dozwolonym użytku.
 
 **Art. 22⁷.** Przepisy niniejszego oddziału nie nakładają na dostawcę usług udostępniania treści online ogólnego obowiązku monitorowania, czy publiczne udostępnienie utworu zamieszczonego przez usługobiorcę następuje zgodnie z prawem.
 
-**Art. 22⁸.** Wyłączeń od odpowiedzialności za publiczne udostępnienie utworów bez zgody uprawnionego, o których mowa w art. 22 2 , nie stosuje się do dostawców usług udostępniania treści online, których głównym celem jest podejmowanie lub ułatwianie działań naruszających prawa autorskie.
+**Art. 22⁸.** Wyłączeń od odpowiedzialności za publiczne udostępnienie utworów bez zgody uprawnionego, o których mowa w art. 22², nie stosuje się do dostawców usług udostępniania treści online, których głównym celem jest podejmowanie lub ułatwianie działań naruszających prawa autorskie.
 
 ##### Oddział 3 Dozwolony użytek chronionych utworów
 
@@ -493,7 +493,7 @@ source: pdf
 
 4. Z tytułu użyczania egzemplarzy utworów wyrażonych słowem, powstałych lub opublikowanych w języku polskim w formie drukowanej, przez biblioteki publiczne w rozumieniu ustawy z dnia 27 czerwca 1997 r. o bibliotekach (Dz. U. z 2022 r. poz. 2393), zwane dalej „bibliotekami publicznymi”, przysługuje wynagrodzenie określane i wypłacane na zasadach określonych w oddziale 4.
 
-5. Wynagrodzenie, o którym mowa w ust. 4, przysługuje po spełnieniu warunku, o którym mowa w art. 35 ust. 1:
+5. Wynagrodzenie, o którym mowa w ust. 4, przysługuje po spełnieniu warunku, o którym mowa w art. 35² ust. 1:
 
 - **1)** twórcy utworu wyrażonego słowem, powstałego i opublikowanego w języku polskim;
 - **2)** tłumaczowi na język polski utworu wyrażonego słowem, powstałego w języku obcym i opublikowanego w języku polskim;
@@ -512,7 +512,7 @@ source: pdf
 
 **Art. 30.** (uchylony)
 
-**Art. 30¹.** Do baz danych spełniających cechy utworu nie stosuje się art. 27 i art. 28.
+**Art. 30¹.** Do baz danych spełniających cechy utworu nie stosuje się art. 27¹ i art. 28.
 
 **Art. 31.**
 
@@ -621,7 +621,7 @@ source: pdf
 
 6. Dofinansowanie na wypłatę wynagrodzenia za użyczanie należnego podmiotom, o których mowa w art. 28 ust. 5, przeznacza się na wypłatę wynagrodzenia za użyczanie oraz na pokrycie uzasadnionych i udokumentowanych kosztów określenia wysokości wynagrodzenia za użyczanie i jego wypłaty.
 
-7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 5 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
+7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 10 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
 
 8. Dofinansowanie na wypłatę wynagrodzenia za użyczanie jest przekazywane na podstawie umowy zawieranej co roku między ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego a organizacją zbiorowego zarządzania, o której mowa w ust. 1.
 
@@ -641,31 +641,31 @@ source: pdf
 
 1. Wynagrodzenie za użyczanie przysługuje po złożeniu przez podmiot, o którym mowa w art. 28 ust. 5, pisemnego oświadczenia o woli otrzymywania wynagrodzenia za użyczanie, zwanego dalej „oświadczeniem”.
 
-2. Oświadczenie składa się organizacji zbiorowego zarządzania, o której mowa w art. 35 ust. 1. Oświadczenie wywołuje skutki w danym roku, jeżeli zostanie złożone w terminie do dnia 31 sierpnia danego roku. Złożone oświadczenie wywołuje skutki w latach następnych do momentu jego cofnięcia.
+2. Oświadczenie składa się organizacji zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1. Oświadczenie wywołuje skutki w danym roku, jeżeli zostanie złożone w terminie do dnia 31 sierpnia danego roku. Złożone oświadczenie wywołuje skutki w latach następnych do momentu jego cofnięcia.
 
-3. W terminie 14 dni od dnia podpisania umowy, o której mowa w art. 35 ust. 8, organizacja zbiorowego zarządzania, o której mowa w art. 35 ust. 1, na swojej stronie internetowej oraz minister właściwy do spraw kultury i ochrony dziedzictwa narodowego na swojej stronie podmiotowej w Biuletynie Informacji Publicznej, ogłaszają informację o możliwości składania oświadczeń.
+3. W terminie 14 dni od dnia podpisania umowy, o której mowa w art. 35¹ ust. 8, organizacja zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1, na swojej stronie internetowej oraz minister właściwy do spraw kultury i ochrony dziedzictwa narodowego na swojej stronie podmiotowej w Biuletynie Informacji Publicznej, ogłaszają informację o możliwości składania oświadczeń.
 
-4. Wysokość wynagrodzenia za użyczanie należnego w danym roku kalendarzowym poszczególnym podmiotom, o których mowa w art. 28 ust. 5, jest określana przez organizację zbiorowego zarządzania, o której mowa w art. 35 ust. 1, proporcjonalnie do liczby użyczeń egzemplarzy utworów tych podmiotów przez biblioteki publiczne w roku poprzednim, oraz w oparciu o oświadczenia złożone przez te podmioty w terminie do dnia 31 sierpnia danego roku kalendarzowego i latach poprzednich.
+4. Wysokość wynagrodzenia za użyczanie należnego w danym roku kalendarzowym poszczególnym podmiotom, o których mowa w art. 28 ust. 5, jest określana przez organizację zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1, proporcjonalnie do liczby użyczeń egzemplarzy utworów tych podmiotów przez biblioteki publiczne w roku poprzednim, oraz w oparciu o oświadczenia złożone przez te podmioty w terminie do dnia 31 sierpnia danego roku kalendarzowego i latach poprzednich.
 
 5. Wysokość wynagrodzenia za użyczanie należnego podmiotowi, o którym mowa w art. 28 ust. 5 pkt 2, w danym roku kalendarzowym jest równoważna 30 % wysokości wynagrodzenia należnego twórcy utworu wyrażonego słowem, powstałego i opublikowanego w języku polskim.
 
 6. Maksymalna wysokość sumy wynagrodzenia za użyczanie należnego podmiotowi, o którym mowa w art. 28 ust. 5, za użyczanie w danym roku kalendarzowym egzemplarzy wszystkich jego utworów wskazanych w oświadczeniu wynosi pięciokrotność przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw, włącznie z wypłatami z zysku, za ostatni kwartał poprzedniego roku kalendarzowego, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego.
 
-7. Wynagrodzenie za użyczanie nie przysługuje podmiotowi, o którym mowa w art. 28 ust. 5, w danym roku kalendarzowym, jeżeli po dokonaniu podziału kwoty, o której mowa w art. 35 ust. 2, wysokość sumy należnego mu wynagrodzenia za użyczanie przez biblioteki publiczne egzemplarzy wszystkich jego utworów jest niższa niż jedna dwusetna przeciętnego miesięcznego wynagrodzenia, o którym mowa w ust. 6.
+7. Wynagrodzenie za użyczanie nie przysługuje podmiotowi, o którym mowa w art. 28 ust. 5, w danym roku kalendarzowym, jeżeli po dokonaniu podziału kwoty, o której mowa w art. 35³ ust. 2, wysokość sumy należnego mu wynagrodzenia za użyczanie przez biblioteki publiczne egzemplarzy wszystkich jego utworów jest niższa niż jedna dwusetna przeciętnego miesięcznego wynagrodzenia, o którym mowa w ust. 6.
 
 **Art. 35³.**
 
-1. Podstawę do obliczenia wysokości wynagrodzenia za użyczanie, które przypada poszczególnym podmiotom, o których mowa w art. 28 ust. 5, stanowią informacje dotyczące użyczeń egzemplarzy utworów w danym roku kalendarzowym, przekazywane przez biblioteki publiczne ujęte w wykazie, o którym mowa w art. 35 pkt 2, organizacji zbiorowego zarządzania, o której mowa w art. 35 ust. 1, oraz ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego, w terminie 3 miesięcy od zakończenia roku kalendarzowego, za który następuje wypłata wynagrodzenia za użyczanie.
+1. Podstawę do obliczenia wysokości wynagrodzenia za użyczanie, które przypada poszczególnym podmiotom, o których mowa w art. 28 ust. 5, stanowią informacje dotyczące użyczeń egzemplarzy utworów w danym roku kalendarzowym, przekazywane przez biblioteki publiczne ujęte w wykazie, o którym mowa w art. 35⁴ pkt 2, organizacji zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1, oraz ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego, w terminie 3 miesięcy od zakończenia roku kalendarzowego, za który następuje wypłata wynagrodzenia za użyczanie.
 
-2. Na podstawie informacji, o których mowa w ust. 1, organizacja zbiorowego zarządzania, o której mowa w art. 35 ust. 1, dokonuje proporcjonalnego podziału kwoty przekazanej na wynagrodzenie za użyczanie należne poszczególnym podmiotom, o których mowa w art. 28 ust. 5, a następnie, nie później niż do końca danego roku kalendarzowego dokonuje jego wypłaty.
+2. Na podstawie informacji, o których mowa w ust. 1, organizacja zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1, dokonuje proporcjonalnego podziału kwoty przekazanej na wynagrodzenie za użyczanie należne poszczególnym podmiotom, o których mowa w art. 28 ust. 5, a następnie, nie później niż do końca danego roku kalendarzowego dokonuje jego wypłaty.
 
 **Art. 35⁴.** Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, po zasięgnięciu opinii organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi, stowarzyszeń twórców, organizacji zrzeszających biblioteki publiczne oraz właściwych izb gospodarczych, określi, w drodze rozporządzenia:
 
-- **1)** procedurę podziału i wypłaty wynagrodzenia za użyczanie, mając na uwadze liczbę użyczeń egzemplarzy utworów pozostających w zbiorach bibliotek publicznych oraz rodzaje kosztów, o których mowa w art. 35 ust. 9, a także konieczność zapewnienia, aby koszty te były uzasadnione i udokumentowane a wydatki dokonywane w sposób efektywny i przejrzysty;
-- **2)** zakres informacji, o których mowa w art. 35 ust. 1, oraz wykaz bibliotek publicznych obowiązanych do ich przekazywania, mając na uwadze konieczność szacunkowego określenia liczby użyczeń egzemplarzy utworów pozostających w zbiorach bibliotek publicznych z uwzględnieniem wpływu kryterium geograficznego, w tym wielkości miejscowości, w których działają wskazane biblioteki publiczne, na zróżnicowanie tej liczby;
-- **3)** wymagany zakres informacji, zawartych w oświadczeniu, o którym mowa w art. 35 ust. 1, mając na uwadze konieczność przekazania organizacji zbiorowego zarządzania, o której mowa w art. 35 ust. 1, danych umożliwiających wypłatę wynagrodzenia za użyczanie, w tym imienia i nazwiska lub pseudonimu twórcy lub nazwy innego podmiotu, o którym mowa w art. 28 ust. 5, oraz numeru rachunku bankowego, na który ma zostać wypłacone to wynagrodzenie;
-- **4)** wymagany zakres informacji umieszczanych w ogłoszeniu o konkursie, o którym mowa w art. 35 ust. 2, mając na uwadze, że minimalny zakres tych informacji ma obejmować co najmniej warunki uczestnictwa w konkursie, termin składania ofert i kryteria ich oceny;
-- **5)** zakres dokumentacji konkursowej, mając na uwadze, że zakres tej dokumentacji ma co najmniej określać warunki uczestnictwa w konkursie, o którym mowa w art. 35 ust. 2, wymagania, jakim ma odpowiadać oferta i kryteria oceny ofert;
+- **1)** procedurę podziału i wypłaty wynagrodzenia za użyczanie, mając na uwadze liczbę użyczeń egzemplarzy utworów pozostających w zbiorach bibliotek publicznych oraz rodzaje kosztów, o których mowa w art. 35¹ ust. 9, a także konieczność zapewnienia, aby koszty te były uzasadnione i udokumentowane a wydatki dokonywane w sposób efektywny i przejrzysty;
+- **2)** zakres informacji, o których mowa w art. 35³ ust. 1, oraz wykaz bibliotek publicznych obowiązanych do ich przekazywania, mając na uwadze konieczność szacunkowego określenia liczby użyczeń egzemplarzy utworów pozostających w zbiorach bibliotek publicznych z uwzględnieniem wpływu kryterium geograficznego, w tym wielkości miejscowości, w których działają wskazane biblioteki publiczne, na zróżnicowanie tej liczby;
+- **3)** wymagany zakres informacji, zawartych w oświadczeniu, o którym mowa w art. 35² ust. 1, mając na uwadze konieczność przekazania organizacji zbiorowego zarządzania, o której mowa w art. 35¹ ust. 1, danych umożliwiających wypłatę wynagrodzenia za użyczanie, w tym imienia i nazwiska lub pseudonimu twórcy lub nazwy innego podmiotu, o którym mowa w art. 28 ust. 5, oraz numeru rachunku bankowego, na który ma zostać wypłacone to wynagrodzenie;
+- **4)** wymagany zakres informacji umieszczanych w ogłoszeniu o konkursie, o którym mowa w art. 35¹ ust. 2, mając na uwadze, że minimalny zakres tych informacji ma obejmować co najmniej warunki uczestnictwa w konkursie, termin składania ofert i kryteria ich oceny;
+- **5)** zakres dokumentacji konkursowej, mając na uwadze, że zakres tej dokumentacji ma co najmniej określać warunki uczestnictwa w konkursie, o którym mowa w art. 35¹ ust. 2, wymagania, jakim ma odpowiadać oferta i kryteria oceny ofert;
 - **6)** tryb postępowania konkursowego, mając na uwadze jego przejrzystość, rzetelność i obiektywność.
 
 ##### Oddział 5 Dozwolony użytek utworów osieroconych
@@ -676,7 +676,7 @@ source: pdf
 
 - **1)** utwory opublikowane w książkach, dziennikach, czasopismach lub innych formach publikacji drukiem,
 - **2)** utwory audiowizualne, a także utwory zamówione lub włączone do utworów audiowizualnych lub utrwalone na wideogramach, w zakresie korzystania z utworu audiowizualnego lub wideogramu jako całości,
-- **3)** utwory utrwalone na fonogramach – znajdujące się w zbiorach podmiotów, o których mowa w ust. 2, jeżeli uprawnieni, którym przysługują autorskie prawa majątkowe do tych utworów w zakresie pól eksploatacji wymienionych w ust. 2, nie zostali ustaleni lub odnalezieni pomimo przeprowadzenia poszukiwań, o których mowa w art. 35 6 .
+- **3)** utwory utrwalone na fonogramach – znajdujące się w zbiorach podmiotów, o których mowa w ust. 2, jeżeli uprawnieni, którym przysługują autorskie prawa majątkowe do tych utworów w zakresie pól eksploatacji wymienionych w ust. 2, nie zostali ustaleni lub odnalezieni pomimo przeprowadzenia poszukiwań, o których mowa w art. 35⁶.
 
 2. Archiwa, instytucje oświatowe, uczelnie, instytuty badawcze prowadzące działalność, o której mowa w art. 2 ust. 3 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych, instytuty naukowe Polskiej Akademii Nauk prowadzące działalność, o której mowa w art. 50 ust. 4 ustawy z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk, biblioteki i muzea, a także instytucje kultury, których statutowym zadaniem jest gromadzenie, ochrona i upowszechnianie zbiorów dziedzictwa filmowego lub fonograficznego, oraz publiczne organizacje radiowe i telewizyjne mogą zwielokrotniać utwory osierocone opublikowane, a w przypadku braku publikacji – nadane po raz pierwszy na terytorium Unii Europejskiej lub Europejskiego Obszaru Gospodarczego oraz udostępniać je publicznie w taki sposób, aby każdy mógł mieć do nich dostęp w miejscu i czasie przez siebie wybranym.
 
@@ -684,7 +684,7 @@ source: pdf
 
 4. Wolno korzystać, zgodnie z ust. 2, także z utworów osieroconych, które nie zostały opublikowane albo nadane, jeżeli za zezwoleniem uprawnionych, którym przysługiwały autorskie prawa majątkowe do tych utworów w zakresie pól eksploatacji wymienionych w ust. 2, utwory te zostały publicznie udostępnione przez jeden z podmiotów wymienionych w ust. 2, o ile można zakładać, że uprawnieni nie sprzeciwiliby się takiemu korzystaniu.
 
-5. Jeżeli uprawnionych, którym przysługują autorskie prawa majątkowe do utworu osieroconego, w zakresie pól eksploatacji wymienionych w ust. 2, jest więcej niż jeden, utwór ten uważa się za osierocony w odniesieniu do praw uprawnionych, którzy nie zostali ustaleni lub odnalezieni mimo przeprowadzenia poszukiwań, o których mowa w art. 35 6 . Korzystanie z takiego utworu na podstawie ust. 2 jest dozwolone pod warunkiem uzyskania zgody pozostałych znanych i odnalezionych uprawnionych, którym przysługują autorskie prawa majątkowe do tego utworu w zakresie pól eksploatacji, o których mowa w ust. 2.
+5. Jeżeli uprawnionych, którym przysługują autorskie prawa majątkowe do utworu osieroconego, w zakresie pól eksploatacji wymienionych w ust. 2, jest więcej niż jeden, utwór ten uważa się za osierocony w odniesieniu do praw uprawnionych, którzy nie zostali ustaleni lub odnalezieni mimo przeprowadzenia poszukiwań, o których mowa w art. 35⁶. Korzystanie z takiego utworu na podstawie ust. 2 jest dozwolone pod warunkiem uzyskania zgody pozostałych znanych i odnalezionych uprawnionych, którym przysługują autorskie prawa majątkowe do tego utworu w zakresie pól eksploatacji, o których mowa w ust. 2.
 
 6. W przypadku publicznych organizacji radiowych i telewizyjnych przepisy niniejszego oddziału stosuje się do utworów, o których mowa w ust. 1 pkt 2 i 3, które zostały wytworzone przez te organizacje, na ich zamówienie lub zlecenie, albo w koprodukcji z nimi, przed dniem 1 stycznia 2003 r., w celu nabycia przez te organizacje praw wyłącznych.
 
@@ -692,53 +692,53 @@ source: pdf
 
 **Art. 35⁶.**
 
-1. Podmioty wymienione w art. 35 ust. 2, przed korzystaniem z utworu, który może być uznany za osierocony, przeprowadzają w sposób staranny i w dobrej wierze poszukiwania każdego z uprawnionych, którym przysługują autorskie prawa majątkowe do tego utworu w zakresie pól eksploatacji wymienionych w art. 35 ust. 2, polegające na sprawdzeniu informacji na temat tych uprawnionych w źródłach odpowiednich dla poszczególnych kategorii utworów, zwane dalej „starannymi poszukiwaniami”.
+1. Podmioty wymienione w art. 35⁵ ust. 2, przed korzystaniem z utworu, który może być uznany za osierocony, przeprowadzają w sposób staranny i w dobrej wierze poszukiwania każdego z uprawnionych, którym przysługują autorskie prawa majątkowe do tego utworu w zakresie pól eksploatacji wymienionych w art. 35⁵ ust. 2, polegające na sprawdzeniu informacji na temat tych uprawnionych w źródłach odpowiednich dla poszczególnych kategorii utworów, zwane dalej „starannymi poszukiwaniami”.
 
 2. Staranne poszukiwania przeprowadza się w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym utwór został po raz pierwszy opublikowany, a w przypadku braku publikacji – nadany po raz pierwszy.
 
 3. W przypadku utworu audiowizualnego staranne poszukiwania przeprowadza się w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym producent ma siedzibę lub miejsce zwykłego pobytu.
 
-4. W przypadku utworów, o których mowa w art. 35 ust. 4, staranne poszukiwania przeprowadza się w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym siedzibę ma podmiot, który udostępnił utwór publicznie.
+4. W przypadku utworów, o których mowa w art. 35⁵ ust. 4, staranne poszukiwania przeprowadza się w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym siedzibę ma podmiot, który udostępnił utwór publicznie.
 
 5. Jeżeli w toku starannych poszukiwań stało się prawdopodobne, że informacje na temat uprawnionych, o których mowa w ust. 1, mogą znajdować się w innych państwach niż określone w ust. 2–4, należy sprawdzić te informacje w odpowiednich źródłach w tych państwach.
 
-6. Podmioty wymienione w art. 35 ust. 2 mogą zlecić przeprowadzenie starannych poszukiwań osobie trzeciej, w tym organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
+6. Podmioty wymienione w art. 35⁵ ust. 2 mogą zlecić przeprowadzenie starannych poszukiwań osobie trzeciej, w tym organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
 
-7. Staranne poszukiwania uważa się za przeprowadzone wobec utworów, które zostały wpisane jako utwory osierocone do bazy danych, o której mowa w art. 35 ust. 1.
+7. Staranne poszukiwania uważa się za przeprowadzone wobec utworów, które zostały wpisane jako utwory osierocone do bazy danych, o której mowa w art. 35⁷ ust. 1.
 
-8. Podmioty wymienione w art. 35 ust. 2 przechowują dokumentację potwierdzającą przeprowadzenie starannych poszukiwań.
+8. Podmioty wymienione w art. 35⁵ ust. 2 przechowują dokumentację potwierdzającą przeprowadzenie starannych poszukiwań.
 
-9. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, po zasięgnięciu opinii organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi, stowarzyszeń twórców, artystów wykonawców i producentów oraz organizacji o zasięgu ogólnopolskim zrzeszających podmioty wymienione w art. 35 ust. 2, określi, w drodze rozporządzenia:
+9. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, po zasięgnięciu opinii organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi, stowarzyszeń twórców, artystów wykonawców i producentów oraz organizacji o zasięgu ogólnopolskim zrzeszających podmioty wymienione w art. 35⁵ ust. 2, określi, w drodze rozporządzenia:
 
 - **1)** wykaz źródeł, których sprawdzenie jest wymagane w ramach starannych poszukiwań, obejmujący co najmniej źródła wymienione w załączniku do dyrektywy Parlamentu Europejskiego i Rady 2012/28/UE z dnia 25 października 2012 r. w sprawie niektórych dozwolonych sposobów korzystania z utworów osieroconych (Dz. Urz. UE L 299 z 27.10.2012, s. 5), uwzględniając konieczność rzetelnego przeprowadzenia starannych poszukiwań oraz dostępność informacji na temat uprawnionych w poszczególnych źródłach;
-- **2)** sposób dokumentowania informacji o wynikach starannych poszukiwań przez podmioty wymienione w art. 35 ust. 2, uwzględniając konieczność zapewnienia jednolitego standardu dokumentowania starannych poszukiwań.
+- **2)** sposób dokumentowania informacji o wynikach starannych poszukiwań przez podmioty wymienione w art. 35⁵ ust. 2, uwzględniając konieczność zapewnienia jednolitego standardu dokumentowania starannych poszukiwań.
 
 **Art. 35⁷.**
 
-1. Na wniosek podmiotu wymienionego w art. 35 ust. 2, złożony przed rozpoczęciem korzystania z utworu osieroconego, minister właściwy do spraw kultury i ochrony dziedzictwa narodowego dokonuje rejestracji tego podmiotu w bazie utworów osieroconych prowadzonej przez Urząd Harmonizacji Rynku Wewnętrznego w ramach europejskiego obserwatorium do spraw naruszeń praw własności intelektualnej.
+1. Na wniosek podmiotu wymienionego w art. 35⁵ ust. 2, złożony przed rozpoczęciem korzystania z utworu osieroconego, minister właściwy do spraw kultury i ochrony dziedzictwa narodowego dokonuje rejestracji tego podmiotu w bazie utworów osieroconych prowadzonej przez Urząd Harmonizacji Rynku Wewnętrznego w ramach europejskiego obserwatorium do spraw naruszeń praw własności intelektualnej.
 
-2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, w drodze decyzji, stwierdza, że wnioskodawca nie jest jednym z podmiotów wymienionych w art. 35 ust. 2, które są upoważnione do korzystania z utworu osieroconego.
+2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, w drodze decyzji, stwierdza, że wnioskodawca nie jest jednym z podmiotów wymienionych w art. 35⁵ ust. 2, które są upoważnione do korzystania z utworu osieroconego.
 
-3. Podmioty wymienione w art. 35 ust. 2, zarejestrowane w bazie danych, o której mowa w ust. 1, przekazują ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego oraz zamieszczają w tej bazie informacje na temat:
+3. Podmioty wymienione w art. 35⁵ ust. 2, zarejestrowane w bazie danych, o której mowa w ust. 1, przekazują ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego oraz zamieszczają w tej bazie informacje na temat:
 
 - **1)** wyników przeprowadzonych przez te podmioty starannych poszukiwań;
 - **2)** sposobów korzystania przez te podmioty z utworów osieroconych;
-- **3)** zmian statusu utworu osieroconego, zgodnie z art. 35 8 ;
+- **3)** zmian statusu utworu osieroconego, zgodnie z art. 35⁸;
 - **4)** swoich danych kontaktowych.
 
 4. Wnioski i informacje, o których mowa w ust. 1 i 3, są przekazywane przy wykorzystaniu systemu teleinformatycznego służącego do obsługi bazy danych, o której mowa w ust. 1.
 
 **Art. 35⁸.**
 
-1. Uprawniony, któremu w zakresie pól eksploatacji wymienionych w art. 35 ust. 2 przysługują autorskie prawa majątkowe do utworu uznanego za osierocony, może żądać od podmiotu, który wpisał ten utwór do bazy danych, o której mowa w art. 35 ust. 1, albo od jego następcy prawnego, stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie, w jakim wykaże przysługujące mu prawa do tego utworu.
+1. Uprawniony, któremu w zakresie pól eksploatacji wymienionych w art. 35⁵ ust. 2 przysługują autorskie prawa majątkowe do utworu uznanego za osierocony, może żądać od podmiotu, który wpisał ten utwór do bazy danych, o której mowa w art. 35⁷ ust. 1, albo od jego następcy prawnego, stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie, w jakim wykaże przysługujące mu prawa do tego utworu.
 
-2. Dopuszczalność korzystania z utworu osieroconego na podstawie art. 35 ust. 2 ustaje w razie stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie praw danego uprawnionego oraz zamieszczenia informacji na ten temat w bazie danych, o której mowa w art. 35 ust. 1.
+2. Dopuszczalność korzystania z utworu osieroconego na podstawie art. 35⁵ ust. 2 ustaje w razie stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie praw danego uprawnionego oraz zamieszczenia informacji na ten temat w bazie danych, o której mowa w art. 35⁷ ust. 1.
 
 3. Jeżeli żądanie uprawnionego, o którym mowa w ust. 1, który wykazał przysługujące mu prawa do utworu osieroconego nie zostanie uwzględnione w terminie miesiąca od dnia jego doręczenia, dopuszczalność korzystania z utworu osieroconego przez podmiot, do którego skierowano to żądanie, ustaje z dniem upływu tego terminu.
 
-4. Jeżeli podmiot, który wpisał utwór do bazy danych, o której mowa w art. 35 ust. 1, nie istnieje i nie ma następcy prawnego, uprawniony, o którym mowa w ust. 1, może wystąpić z żądaniem stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie, w jakim wykaże przysługujące mu prawa do tego utworu do ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego. Odmowa stwierdzenia wygaśnięcia statusu utworu osieroconego następuje w drodze decyzji. Przepisu ust. 3 nie stosuje się.
+4. Jeżeli podmiot, który wpisał utwór do bazy danych, o której mowa w art. 35⁷ ust. 1, nie istnieje i nie ma następcy prawnego, uprawniony, o którym mowa w ust. 1, może wystąpić z żądaniem stwierdzenia wygaśnięcia statusu utworu osieroconego w zakresie, w jakim wykaże przysługujące mu prawa do tego utworu do ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego. Odmowa stwierdzenia wygaśnięcia statusu utworu osieroconego następuje w drodze decyzji. Przepisu ust. 3 nie stosuje się.
 
-5. Uprawniony, o którym mowa w ust. 1, może żądać od podmiotu wymienionego w art. 35 ust. 2 zapłaty godziwej rekompensaty za korzystanie z jego utworu jako utworu osieroconego. Wysokość rekompensaty uwzględnia charakter i zakres korzystania z tego utworu, wysokość przychodów uzyskanych na podstawie art. 35 ust. 3 zdanie drugie oraz szkodę, jaka została wyrządzona uprawnionemu w związku z tym korzystaniem.
+5. Uprawniony, o którym mowa w ust. 1, może żądać od podmiotu wymienionego w art. 35⁵ ust. 2 zapłaty godziwej rekompensaty za korzystanie z jego utworu jako utworu osieroconego. Wysokość rekompensaty uwzględnia charakter i zakres korzystania z tego utworu, wysokość przychodów uzyskanych na podstawie art. 35⁵ ust. 3 zdanie drugie oraz szkodę, jaka została wyrządzona uprawnionemu w związku z tym korzystaniem.
 
 **Art. 35⁹.** Przepisów oddziału 5 nie stosuje się w przypadku, o którym mowa w art. 8 ust. 3.
 
@@ -752,17 +752,17 @@ source: pdf
 
 2. Uznanie utworu za niedostępny w handlu może nastąpić nie wcześniej niż po upływie dwudziestu lat od daty pierwszego rozpowszechnienia tego utworu.
 
-**Art. 35¹².** W odniesieniu do zbioru utworów działania, o których mowa w art. 35 10 , mogą polegać na wyrywkowym badaniu dostępności w handlu wybranych utworów należących do zbioru, chyba że za badaniem dostępności poszczególnych utworów przemawia znaczące prawdopodobieństwo ich dostępności.
+**Art. 35¹².** W odniesieniu do zbioru utworów działania, o których mowa w art. 35¹⁰, mogą polegać na wyrywkowym badaniu dostępności w handlu wybranych utworów należących do zbioru, chyba że za badaniem dostępności poszczególnych utworów przemawia znaczące prawdopodobieństwo ich dostępności.
 
-**Art. 35¹³.** Jeżeli zachodzi prawdopodobieństwo, że pierwsze rozpowszechnienie utworu w danej wersji językowej miało miejsce na terytorium innego państwa, działania, o których mowa w art. 35 10 , polegają również na zbadaniu dostępności utworu w handlu w tym państwie.
+**Art. 35¹³.** Jeżeli zachodzi prawdopodobieństwo, że pierwsze rozpowszechnienie utworu w danej wersji językowej miało miejsce na terytorium innego państwa, działania, o których mowa w art. 35¹⁰, polegają również na zbadaniu dostępności utworu w handlu w tym państwie.
 
-**Art. 35¹⁴.** Przepisy oddziałów 6 i 6 nie mają zastosowania do zbioru utworów, co do którego w wyniku działań, o których mowa w art. 35 10 , stwierdzono, że składa się w głównej mierze z:
+**Art. 35¹⁴.** Przepisy oddziałów 6 i 6 nie mają zastosowania do zbioru utworów, co do którego w wyniku działań, o których mowa w art. 35¹⁰, stwierdzono, że składa się w głównej mierze z:
 
 - **1)** utworów audiowizualnych, których producenci mają siedzibę albo miejsce stałego pobytu w państwie innym niż państwo członkowskie Unii Europejskiej lub państwo członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strona umowy o Europejskim Obszarze Gospodarczym,
 - **2)** utworów innych niż utwory audiowizualne, opublikowanych po raz pierwszy albo – w przypadku braku publikacji – nadanych po raz pierwszy w państwie, o którym mowa w pkt 1,
-- **3)** utworów, do których autorskie prawa majątkowe przysługują obywatelom państwa, o którym mowa w pkt 1, jeżeli mimo podjęcia działań, o których mowa w art. 35 10 , nie można było ustalić tego państwa zgodnie z pkt 1 i 2 – chyba że istnieje organizacja zbiorowego zarządzania reprezentatywna w odniesieniu do utworów, pól eksploatacji oraz kategorii uprawnionych tego państwa.
+- **3)** utworów, do których autorskie prawa majątkowe przysługują obywatelom państwa, o którym mowa w pkt 1, jeżeli mimo podjęcia działań, o których mowa w art. 35¹⁰, nie można było ustalić tego państwa zgodnie z pkt 1 i 2 – chyba że istnieje organizacja zbiorowego zarządzania reprezentatywna w odniesieniu do utworów, pól eksploatacji oraz kategorii uprawnionych tego państwa.
 
-**Art. 35¹⁵.** Korzystanie, o którym mowa w art. 35 i art. 35 ust. 1, jest dozwolone, jeżeli nie odbywa się w celu osiągnięcia bezpośredniej lub pośredniej korzyści majątkowej. Instytucje dziedzictwa kulturowego mogą uzyskiwać przychody z takiego korzystania, o ile zostaną one przeznaczone na pokrycie bezpośrednich kosztów digitalizacji, rozpowszechniania utworów uznanych za niedostępne w handlu lub kosztów uzyskania licencji na korzystanie z tych utworów.
+**Art. 35¹⁵.** Korzystanie, o którym mowa w art. 35¹⁹ i art. 35²² ust. 1, jest dozwolone, jeżeli nie odbywa się w celu osiągnięcia bezpośredniej lub pośredniej korzyści majątkowej. Instytucje dziedzictwa kulturowego mogą uzyskiwać przychody z takiego korzystania, o ile zostaną one przeznaczone na pokrycie bezpośrednich kosztów digitalizacji, rozpowszechniania utworów uznanych za niedostępne w handlu lub kosztów uzyskania licencji na korzystanie z tych utworów.
 
 **Art. 35¹⁶.**
 
@@ -777,9 +777,9 @@ source: pdf
 
 **Art. 35¹⁷.**
 
-1. Uprawniony może żądać powstrzymania się od korzystania, o którym mowa w art. 35 i art. 35 ust. 1, przy wykorzystaniu systemu teleinformatycznego służącego do obsługi portalu.
+1. Uprawniony może żądać powstrzymania się od korzystania, o którym mowa w art. 35¹⁹ i art. 35²² ust. 1, przy wykorzystaniu systemu teleinformatycznego służącego do obsługi portalu.
 
-2. Organizacja zbiorowego zarządzania, która otrzymała informację o złożeniu żądania przez uprawnionego, o którym mowa w ust. 1, zaprzestaje zawierania umów, o których mowa w art. 35 19 , oraz zamieszczania danych, o których mowa w art. 35 20 , w zakresie objętym tym żądaniem.
+2. Organizacja zbiorowego zarządzania, która otrzymała informację o złożeniu żądania przez uprawnionego, o którym mowa w ust. 1, zaprzestaje zawierania umów, o których mowa w art. 35¹⁹, oraz zamieszczania danych, o których mowa w art. 35²⁰, w zakresie objętym tym żądaniem.
 
 3. Instytucja dziedzictwa kulturowego, która otrzymała informację o złożeniu żądania przez uprawnionego, o którym mowa w ust. 1:
 
@@ -797,9 +797,9 @@ source: pdf
 1. Instytucja dziedzictwa kulturowego korzystająca z utworu niedostępnego w handlu oraz organizacja zbiorowego zarządzania zawierająca umowę licencji niewyłącznej, o której mowa w art. 67 ust. 2, uprawniającą do takiego korzystania zamieszczają na swoich stronach internetowych:
 
 - **1)** odesłanie do strony internetowej portalu;
-- **2)** informację o dostępnych sposobach złożenia żądania, o którym mowa w art. 35 17 .
+- **2)** informację o dostępnych sposobach złożenia żądania, o którym mowa w art. 35¹⁷.
 
-2. Jeżeli pierwsze rozpowszechnienie utworu miało miejsce na terytorium innego państwa oraz zaistnieje konieczność zwiększenia świadomości uprawnionych w tym państwie w zakresie możliwości żądania powstrzymania się od korzystania, o którym mowa w art. 35 i art. 35 ust. 1, podmioty, o których mowa w ust. 1, podejmują dodatkowe działania informacyjne na terytorium tego państwa.
+2. Jeżeli pierwsze rozpowszechnienie utworu miało miejsce na terytorium innego państwa oraz zaistnieje konieczność zwiększenia świadomości uprawnionych w tym państwie w zakresie możliwości żądania powstrzymania się od korzystania, o którym mowa w art. 35¹⁹ i art. 35²² ust. 1, podmioty, o których mowa w ust. 1, podejmują dodatkowe działania informacyjne na terytorium tego państwa.
 
 ##### Oddział 6 Korzystanie z utworów niedostępnych w handlu na podstawie umowy licencji niewyłącznej zawartej z reprezentatywną organizacją zbiorowego zarządzania
 
@@ -807,22 +807,22 @@ source: pdf
 
 **Art. 35²⁰.**
 
-1. Organizacja zbiorowego zarządzania zarejestrowana w portalu, przed rozpoczęciem korzystania z utworu niedostępnego w handlu i na sześć miesięcy przed jego rozpowszechnieniem na podstawie art. 35 19 , zamieszcza w tym portalu następujące dane:
+1. Organizacja zbiorowego zarządzania zarejestrowana w portalu, przed rozpoczęciem korzystania z utworu niedostępnego w handlu i na sześć miesięcy przed jego rozpowszechnieniem na podstawie art. 35¹⁹, zamieszcza w tym portalu następujące dane:
 
 - **1)** imię i nazwisko oraz pseudonim twórcy albo wzmiankę o anonimowości – o ile są dostępne;
-- **2)** imię i nazwisko albo nazwę uprawnionego, któremu w zakresie pól eksploatacji objętych umową licencji niewyłącznej, o której mowa w art. 35 19 , przysługują autorskie prawa majątkowe do utworu – o ile są dostępne;
+- **2)** imię i nazwisko albo nazwę uprawnionego, któremu w zakresie pól eksploatacji objętych umową licencji niewyłącznej, o której mowa w art. 35¹⁹, przysługują autorskie prawa majątkowe do utworu – o ile są dostępne;
 - **3)** tytuł utworu, a w przypadku jego braku – inne informacje umożliwiające jego identyfikację – o ile są dostępne;
 - **4)** imię i nazwisko albo nazwę producenta lub wydawcy utworu – o ile są dostępne;
-- **5)** informację o zakresie korzystania, do którego uprawnia umowa licencji niewyłącznej, o której mowa w art. 35 19 , zawarta z instytucją dziedzictwa kulturowego i objętych nią terytoriach;
-- **6)** nazwy, siedziby, adresy oraz adresy poczty elektronicznej stron umowy licencji niewyłącznej, o której mowa w art. 35 19 .
+- **5)** informację o zakresie korzystania, do którego uprawnia umowa licencji niewyłącznej, o której mowa w art. 35¹⁹, zawarta z instytucją dziedzictwa kulturowego i objętych nią terytoriach;
+- **6)** nazwy, siedziby, adresy oraz adresy poczty elektronicznej stron umowy licencji niewyłącznej, o której mowa w art. 35¹⁹.
 
-2. W przypadku zawarcia przez organizację zbiorowego zarządzania kolejnej umowy licencji niewyłącznej, o której mowa w art. 35 19 , dotyczącej tego samego utworu i uprawnionego organizacja zbiorowego zarządzania uzupełnia wpis w portalu o dane, o których mowa w ust. 1 pkt 5 i 6, dotyczące tej umowy. Rozpowszechnianie na podstawie tej umowy można rozpocząć po upływie sześciu miesięcy od dnia uzupełnienia wpisu w portalu.
+2. W przypadku zawarcia przez organizację zbiorowego zarządzania kolejnej umowy licencji niewyłącznej, o której mowa w art. 35¹⁹, dotyczącej tego samego utworu i uprawnionego organizacja zbiorowego zarządzania uzupełnia wpis w portalu o dane, o których mowa w ust. 1 pkt 5 i 6, dotyczące tej umowy. Rozpowszechnianie na podstawie tej umowy można rozpocząć po upływie sześciu miesięcy od dnia uzupełnienia wpisu w portalu.
 
 **Art. 35²¹.**
 
-1. Korzystanie, o którym mowa w art. 35 19 , na terytorium Rzeczypospolitej Polskiej przez instytucję dziedzictwa kulturowego z siedzibą w innym państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym może odbywać się na podstawie umowy zawartej z zagraniczną organizacją zbiorowego zarządzania w rozumieniu art. 3 pkt 3 ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi, która jest reprezentatywna zgodnie z przepisami tego państwa członkowskiego.
+1. Korzystanie, o którym mowa w art. 35¹⁹, na terytorium Rzeczypospolitej Polskiej przez instytucję dziedzictwa kulturowego z siedzibą w innym państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym może odbywać się na podstawie umowy zawartej z zagraniczną organizacją zbiorowego zarządzania w rozumieniu art. 3 pkt 3 ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi, która jest reprezentatywna zgodnie z przepisami tego państwa członkowskiego.
 
-2. Umowa licencji niewyłącznej, o której mowa w art. 35 19 , może obejmować terytorium innego państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym.
+2. Umowa licencji niewyłącznej, o której mowa w art. 35¹⁹, może obejmować terytorium innego państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym.
 
 ##### Oddział 6 Dozwolony użytek utworów niedostępnych w handlu
 
@@ -832,16 +832,16 @@ source: pdf
 
 2. Przepis ust. 1 stosuje się wyłącznie, jeżeli korzystanie na podstawie przepisów oddziału 6 nie jest możliwe ze względu na brak reprezentatywnej organizacji zbiorowego zarządzania, o której mowa w art. 5 ust. 2a ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi, oraz uprawniony, któremu w zakresie pól eksploatacji wymienionych w ust. 1 przysługują autorskie prawa majątkowe do utworu, nie jest reprezentowany przez żadną organizację zbiorowego zarządzania na podstawie umowy o zbiorowe zarządzanie prawami autorskimi albo umowy o reprezentacji w rozumieniu ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi.
 
-**Art. 35²³.** Instytucja dziedzictwa kulturowego zarejestrowana w portalu przed rozpoczęciem zwielokrotniania utworu niedostępnego w handlu i na sześć miesięcy przed dniem jego publicznego udostępnienia na podstawie art. 35 ust. 1 zamieszcza w tym portalu następujące dane:
+**Art. 35²³.** Instytucja dziedzictwa kulturowego zarejestrowana w portalu przed rozpoczęciem zwielokrotniania utworu niedostępnego w handlu i na sześć miesięcy przed dniem jego publicznego udostępnienia na podstawie art. 35²² ust. 1 zamieszcza w tym portalu następujące dane:
 
 - **1)** imię i nazwisko oraz pseudonim twórcy albo wzmiankę o anonimowości – o ile są dostępne;
-- **2)** imię i nazwisko albo nazwę uprawnionego, któremu w zakresie pól eksploatacji wymienionych w art. 35 ust. 1 przysługują autorskie prawa majątkowe do utworu – o ile są dostępne;
+- **2)** imię i nazwisko albo nazwę uprawnionego, któremu w zakresie pól eksploatacji wymienionych w art. 35²² ust. 1 przysługują autorskie prawa majątkowe do utworu – o ile są dostępne;
 - **3)** tytuł utworu, a w przypadku jego braku – inne informacje umożliwiające jego identyfikację – o ile są dostępne;
 - **4)** imię i nazwisko albo nazwę producenta lub wydawcy utworu – o ile są dostępne;
 - **5)** informację o zakresie korzystania z utworu niedostępnego w handlu i terytoriach objętych tym korzystaniem;
 - **6)** swój adres i siedzibę oraz adres poczty elektronicznej.
 
-**Art. 35²⁴.** Uznaje się, że korzystanie, o którym mowa w art. 35 ust. 1, ma miejsce wyłącznie w państwie członkowskim Unii Europejskiej albo państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym korzystająca instytucja dziedzictwa kulturowego ma siedzibę.
+**Art. 35²⁴.** Uznaje się, że korzystanie, o którym mowa w art. 35²² ust. 1, ma miejsce wyłącznie w państwie członkowskim Unii Europejskiej albo państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym korzystająca instytucja dziedzictwa kulturowego ma siedzibę.
 
 **Art. 35²⁵.** Do korzystania, o którym mowa w niniejszym oddziale, stosuje się przepisy art. 34 i art. 35.
 
@@ -902,7 +902,7 @@ source: pdf
 
 **Art. 47.** Jeżeli wynagrodzenie twórcy zależy od wysokości przychodów z korzystania z utworu, twórca ma prawo do:
 
-- **1)** otrzymania informacji mającej istotne znaczenie dla określenia wysokości tego wynagrodzenia w przypadkach, w których nie stosuje się przepisu art. 47 1 ;
+- **1)** otrzymania informacji mającej istotne znaczenie dla określenia wysokości tego wynagrodzenia w przypadkach, w których nie stosuje się przepisu art. 47¹;
 - **2)** wglądu w niezbędnym zakresie do dokumentacji mającej istotne znaczenie dla określenia wysokości tego wynagrodzenia.
 
 **Art. 47¹.**
@@ -1129,9 +1129,9 @@ source: pdf
 
 **Art. 77.**
 
-1. Do programów komputerowych nie stosuje się przepisów art. 16 pkt 3–5, art. 20, art. 23, art. 23 1 , art. 26 2 , art. 33 2 –33 , art. 43, art. 44, art. 47 1 , art. 49 ust. 2, art. 56, art. 57, art. 60 i art. 62.
+1. Do programów komputerowych nie stosuje się przepisów art. 16 pkt 3–5, art. 20, art. 23, art. 23¹, art. 26², art. 33² –33 , art. 43, art. 44, art. 47¹, art. 49 ust. 2, art. 56, art. 57, art. 60 i art. 62.
 
-2. Do programów komputerowych przepis art. 33 stosuje się wyłącznie w zakresie, o którym mowa w art. 33 ust. 2.
+2. Do programów komputerowych przepis art. 33¹ stosuje się wyłącznie w zakresie, o którym mowa w art. 33¹ ust. 2.
 
 **Art. 77¹.** Uprawniony może domagać się od użytkownika programu komputerowego zniszczenia posiadanych przez niego środków technicznych (w tym programów komputerowych), których jedynym przeznaczeniem jest ułatwianie niedozwolonego usuwania lub obchodzenia technicznych zabezpieczeń programu.
 
@@ -1257,9 +1257,9 @@ source: pdf
 
 **Art. 91.** Domniemywa się, że kierownik zespołu jest umocowany do reprezentowania praw do zespołowego artystycznego wykonania. Domniemanie to stosuje się odpowiednio do części artystycznego wykonania mających samodzielne znaczenie.
 
-**Art. 92.** Do artystycznych wykonań stosuje się odpowiednio przepisy art. 8–10, art. 12, art. 18, art. 21–21 , art. 41–45, art. 47–49, art. 52–55, art. 57–59, art. 62–68, art. 71 i art.78.
+**Art. 92.** Do artystycznych wykonań stosuje się odpowiednio przepisy art. 8–10, art. 12, art. 18, art. 21–21³, art. 41–45, art. 47–49, art. 52–55, art. 57–59, art. 62–68, art. 71 i art.78.
 
-**Art. 93.** Do prawa do artystycznego wykonania stosuje się odpowiednio przepisy art. 33 pkt 10 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809) i art. 15 1 .
+**Art. 93.** Do prawa do artystycznego wykonania stosuje się odpowiednio przepisy art. 33 pkt 10 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809) i art. 15¹.
 
 ##### Oddział 2 Prawa do fonogramów i wideogramów
 
@@ -1294,7 +1294,7 @@ source: pdf
 
 1. Do fonogramów stosuje się odpowiednio przepis art. 21 ust. 1, chyba że nadawanie odbywa się na podstawie umowy z uprawnionym.
 
-2. Do fonogramów i wideogramów stosuje się odpowiednio przepisy art. 21 1 – 21 .
+2. Do fonogramów i wideogramów stosuje się odpowiednio przepisy art. 21¹ – 21 .
 
 **Art. 95².**
 
@@ -1373,9 +1373,9 @@ source: pdf
 
 **Art. 99².** Temu, kto po upływie czasu ochrony prawa autorskiego do utworu przygotował jego wydanie krytyczne lub naukowe, niebędące utworem, przysługuje wyłączne prawo do rozporządzania takim wydaniem i korzystania z niego w zakresie, o którym mowa w art. 50 pkt 1 i 2, przez okres trzydziestu lat od daty publikacji.
 
-**Art. 99³.** Przepisy art. 99 i art. 99 stosuje się odpowiednio do utworów i tekstów, które ze względu na czas ich powstania lub charakter nigdy nie były objęte ochroną prawa autorskiego.
+**Art. 99³.** Przepisy art. 99¹ i art. 99² stosuje się odpowiednio do utworów i tekstów, które ze względu na czas ich powstania lub charakter nigdy nie były objęte ochroną prawa autorskiego.
 
-**Art. 99⁴.** Przy wyznaczaniu czasu ochrony, o którym mowa w art. 99 i w art. 99 2 , stosuje się odpowiednio przepisy art. 37 i art. 39.
+**Art. 99⁴.** Przy wyznaczaniu czasu ochrony, o którym mowa w art. 99¹ i w art. 99², stosuje się odpowiednio przepisy art. 37 i art. 39.
 
 **Art. 99⁵.**
 
@@ -1414,11 +1414,11 @@ source: pdf
 
 4. Przepis ust. 2 nie upoważnia do zakazywania korzystania z utworu lub przedmiotu prawa pokrewnego zamieszczonych w publikacji prasowej na podstawie licencji niewyłącznej, jeżeli korzystanie to odbywa się za zgodą uprawnionego.
 
-**Art. 99⁸.** Prawo, o którym mowa w art. 99 ust. 2, wygasa z upływem dwóch lat następujących po roku, w którym publikacja prasowa została rozpowszechniona po raz pierwszy.
+**Art. 99⁸.** Prawo, o którym mowa w art. 99⁷ ust. 2, wygasa z upływem dwóch lat następujących po roku, w którym publikacja prasowa została rozpowszechniona po raz pierwszy.
 
 **Art. 99⁹.**
 
-1. Twórcy utworów zamieszczonych w publikacji prasowej mają prawo do 50 % wynagrodzenia należnego wydawcy z tytułu korzystania z prawa, o którym mowa w art. 99 ust. 2.
+1. Twórcy utworów zamieszczonych w publikacji prasowej mają prawo do 50 % wynagrodzenia należnego wydawcy z tytułu korzystania z prawa, o którym mowa w art. 99⁷ ust. 2.
 
 2. Wynagrodzenie, o którym mowa w ust. 1, wydawca wypłaca twórcy nie później niż w terminie 30 dni od dnia otrzymania tego wynagrodzenia przez wydawcę.
 
@@ -1429,23 +1429,23 @@ source: pdf
 1. Wydawca ma prawo do:
 
 - **1)** otrzymywania od usługodawcy aktualnej informacji,
-- **2)** wglądu w niezbędnym zakresie do dokumentacji usługodawcy – mającej istotne znaczenie dla określenia wysokości wynagrodzenia należnego wydawcy z tytułu korzystania z prawa, o którym mowa w art. 99 ust. 2.
+- **2)** wglądu w niezbędnym zakresie do dokumentacji usługodawcy – mającej istotne znaczenie dla określenia wysokości wynagrodzenia należnego wydawcy z tytułu korzystania z prawa, o którym mowa w art. 99⁷ ust. 2.
 
 2. Informacje i dane uzyskane przez wydawcę na podstawie ust. 1 są przetwarzane wyłącznie w celu określenia wysokości należnego mu wynagrodzenia.
 
 **Art. 99¹².**
 
-1. Strony, określając wysokość wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, uwzględniają wszystkie istotne okoliczności, w szczególności następujące informacje i dane:
+1. Strony, określając wysokość wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, uwzględniają wszystkie istotne okoliczności, w szczególności następujące informacje i dane:
 
 - **1)** przychody uzyskiwane pośrednio lub bezpośrednio przez usługodawcę z tytułu zwielokrotniania lub publicznego udostępniania publikacji prasowych wydawcy, w szczególności przychody uzyskiwane z reklamy, w ostatnich dwóch pełnych latach obrotowych poprzedzających dzień złożenia oferty przez jedną ze stron, a jeżeli okres ten jest krótszy – w tym okresie;
 - **2)** rodzaj zwielokrotnianych lub publicznie udostępnianych publikacji prasowych;
-- **3)** okres korzystania przez usługodawcę z prawa, o którym mowa w art. 99 ust. 2.
+- **3)** okres korzystania przez usługodawcę z prawa, o którym mowa w art. 99⁷ ust. 2.
 
-2. Jeżeli w terminie 3 miesięcy od dnia złożenia przez jedną ze stron oferty zawarcia umowy na korzystanie z prawa, o którym mowa w art. 99 ust. 2, strony nie osiągną porozumienia, każda ze stron może wystąpić do Prezesa Urzędu Komunikacji Elektronicznej, zwanego dalej „Prezesem UKE”, z wnioskiem o przeprowadzenie mediacji w przedmiocie określenia wynagrodzenia.
+2. Jeżeli w terminie 3 miesięcy od dnia złożenia przez jedną ze stron oferty zawarcia umowy na korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, strony nie osiągną porozumienia, każda ze stron może wystąpić do Prezesa Urzędu Komunikacji Elektronicznej, zwanego dalej „Prezesem UKE”, z wnioskiem o przeprowadzenie mediacji w przedmiocie określenia wynagrodzenia.
 
 3. Wydawcy mogą złożyć wspólny wniosek o przeprowadzenie mediacji.
 
-4. Wniosek o przeprowadzenie mediacji zawiera oznaczenie stron, ze wskazaniem ich miejsc zamieszkania albo siedzib, adresów, pełnomocnika do doręczeń, jeśli został ustanowiony, proponowanej wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, lub proponowanego sposobu ustalenia wysokości tego wynagrodzenia wraz z uzasadnieniem oraz opis stanu faktycznego, a także informacje i dane, o których mowa w ust. 1, o ile strona je posiada.
+4. Wniosek o przeprowadzenie mediacji zawiera oznaczenie stron, ze wskazaniem ich miejsc zamieszkania albo siedzib, adresów, pełnomocnika do doręczeń, jeśli został ustanowiony, proponowanej wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, lub proponowanego sposobu ustalenia wysokości tego wynagrodzenia wraz z uzasadnieniem oraz opis stanu faktycznego, a także informacje i dane, o których mowa w ust. 1, o ile strona je posiada.
 
 **Art. 99¹³.**
 
@@ -1465,31 +1465,31 @@ source: pdf
 
 **Art. 99¹⁴.**
 
-1. Strona ma prawo złożenia do sądu wniosku o zatwierdzenie ugody zawartej przed mediatorem i nadanie jej klauzuli wykonalności zgodnie z art. 183 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Do wniosku strona dołącza protokół z przeprowadzonej mediacji.
+1. Strona ma prawo złożenia do sądu wniosku o zatwierdzenie ugody zawartej przed mediatorem i nadanie jej klauzuli wykonalności zgodnie z art. 183¹⁴ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Do wniosku strona dołącza protokół z przeprowadzonej mediacji.
 
-2. Do ugody zatwierdzonej przez sąd stosuje się art. 183 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
+2. Do ugody zatwierdzonej przez sąd stosuje się art. 183¹⁵ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
 
 **Art. 99¹⁵.**
 
-1. W przypadku niezawarcia ugody, każda ze stron mediacji może złożyć do Prezesa UKE, w terminie 30 dni od dnia doręczenia protokołu z przeprowadzonej mediacji, wniosek o wydanie orzeczenia o wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, lub o sposobie ustalenia wysokości tego wynagrodzenia.
+1. W przypadku niezawarcia ugody, każda ze stron mediacji może złożyć do Prezesa UKE, w terminie 30 dni od dnia doręczenia protokołu z przeprowadzonej mediacji, wniosek o wydanie orzeczenia o wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, lub o sposobie ustalenia wysokości tego wynagrodzenia.
 
-2. Wniosek o wydanie orzeczenia zawiera informacje i dane, o których mowa w art. 99 ust. 4, oraz określa zakres żądania. Wniosek zawiera również inne, będące w posiadaniu strony, dane i informacje niezbędne do wydania orzeczenia.
+2. Wniosek o wydanie orzeczenia zawiera informacje i dane, o których mowa w art. 99¹² ust. 4, oraz określa zakres żądania. Wniosek zawiera również inne, będące w posiadaniu strony, dane i informacje niezbędne do wydania orzeczenia.
 
-3. Orzeczenie o wysokości wynagrodzenia obejmuje okres od dnia rozpoczęcia korzystania przez usługodawcę z publikacji prasowej w zakresie objętym prawem, o którym mowa w art. 99 ust. 2, do dnia wydania orzeczenia.
+3. Orzeczenie o wysokości wynagrodzenia obejmuje okres od dnia rozpoczęcia korzystania przez usługodawcę z publikacji prasowej w zakresie objętym prawem, o którym mowa w art. 99⁷ ust. 2, do dnia wydania orzeczenia.
 
-4. W przypadku gdy strona nie przystąpi do mediacji lub strony nie zawrą umowy bez przeprowadzania mediacji, Prezes UKE może, na wniosek strony, wydać orzeczenie o wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, lub o sposobie ustalenia wysokości tego wynagrodzenia bez przeprowadzenia mediacji.
+4. W przypadku gdy strona nie przystąpi do mediacji lub strony nie zawrą umowy bez przeprowadzania mediacji, Prezes UKE może, na wniosek strony, wydać orzeczenie o wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, lub o sposobie ustalenia wysokości tego wynagrodzenia bez przeprowadzenia mediacji.
 
-5. W celu określenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, lub sposobu ustalenia wysokości tego wynagrodzenia Prezes UKE może powołać biegłego.
+5. W celu określenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, lub sposobu ustalenia wysokości tego wynagrodzenia Prezes UKE może powołać biegłego.
 
-6. Wydając orzeczenie Prezes UKE bierze pod uwagę w szczególności okoliczności, o których mowa w art. 99 ust. 1.
+6. Wydając orzeczenie Prezes UKE bierze pod uwagę w szczególności okoliczności, o których mowa w art. 99¹² ust. 1.
 
 7. Na żądanie Prezesa UKE, w wyznaczonym terminie, strona przedstawia dokumenty, informacje lub dane niezbędne do wydania orzeczenia.
 
 8. Strona może wnosić do Prezesa UKE o przeprowadzenie dowodu.
 
-9. W przypadku nieprzedstawienia przez stronę dokumentów, informacji lub danych wskazujących istotne okoliczności, w tym okoliczności, o których mowa w art. 99 ust. 1, Prezes UKE orzeka na podstawie zgromadzonego w sprawie materiału dowodowego. Nieprzedstawienie przez stronę dokumentów, informacji lub danych nie jest przeszkodą do wydania orzeczenia.
+9. W przypadku nieprzedstawienia przez stronę dokumentów, informacji lub danych wskazujących istotne okoliczności, w tym okoliczności, o których mowa w art. 99¹² ust. 1, Prezes UKE orzeka na podstawie zgromadzonego w sprawie materiału dowodowego. Nieprzedstawienie przez stronę dokumentów, informacji lub danych nie jest przeszkodą do wydania orzeczenia.
 
-10. W orzeczeniu, które wskazuje sposób ustalenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, określa się również wysokość wynagrodzenia w okresie 12 miesięcy, liczonym od dnia rozpoczęcia korzystania przez usługodawcę z publikacji prasowej w zakresie objętym prawem, o którym mowa w art. 99 ust. 2. W przypadku, w którym korzystanie z prawa trwa krócej niż 12 miesięcy, wynagrodzenie określa się proporcjonalnie do okresu korzystania z prawa.
+10. W orzeczeniu, które wskazuje sposób ustalenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, określa się również wysokość wynagrodzenia w okresie 12 miesięcy, liczonym od dnia rozpoczęcia korzystania przez usługodawcę z publikacji prasowej w zakresie objętym prawem, o którym mowa w art. 99⁷ ust. 2. W przypadku, w którym korzystanie z prawa trwa krócej niż 12 miesięcy, wynagrodzenie określa się proporcjonalnie do okresu korzystania z prawa.
 
 11. Orzeczenie zawiera również rozstrzygnięcie o kosztach.
 
@@ -1500,11 +1500,11 @@ source: pdf
 
 **Art. 99¹⁶.**
 
-1. Do postępowania, o którym mowa w art. 99 15 , stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) o wyłączeniu pracownika oraz organu, załatwianiu spraw, doręczeniach, wezwaniach, opłatach i kosztach, terminach i postępowaniu, z wyjątkiem przepisów dotyczących odwołań i zażaleń.
+1. Do postępowania, o którym mowa w art. 99¹⁵, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) o wyłączeniu pracownika oraz organu, załatwianiu spraw, doręczeniach, wezwaniach, opłatach i kosztach, terminach i postępowaniu, z wyjątkiem przepisów dotyczących odwołań i zażaleń.
 
 2. Orzeczenie jest ostateczne i podlega wykonaniu w drodze egzekucji sądowej, o ile wynagrodzenie jest wymagalne.
 
-3. Wskazany w orzeczeniu sposób ustalenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99 ust. 2, uwzględnia się w umowie o korzystanie z tego prawa.
+3. Wskazany w orzeczeniu sposób ustalenia wysokości wynagrodzenia za korzystanie z prawa, o którym mowa w art. 99⁷ ust. 2, uwzględnia się w umowie o korzystanie z tego prawa.
 
 **Art. 99¹⁷.**
 
@@ -1532,7 +1532,7 @@ source: pdf
 
 **Art. 100.** Wykonywanie praw pokrewnych podlega odpowiednio ograniczeniom wynikającym z przepisów art. 23–35.
 
-**Art. 101.** Do przedmiotów praw pokrewnych stosuje się odpowiednio przepisy art. 1 ust. 4, art. 6–6 , art. 8 ust. 2, art. 15, art. 22 1 –22 , art. 35 5 –35 , art. 35a–35e, art. 39, art. 51 ust. 3, art. 79 i art. 80.
+**Art. 101.** Do przedmiotów praw pokrewnych stosuje się odpowiednio przepisy art. 1 ust. 4, art. 6–6³, art. 8 ust. 2, art. 15, art. 22¹ –22 , art. 35⁵ –35 , art. 35a–35e, art. 39, art. 51 ust. 3, art. 79 i art. 80.
 
 **Art. 102.**
 
@@ -1558,7 +1558,7 @@ source: pdf
 
 2. Tej samej karze podlega, kto rozpowszechnia bez podania nazwiska lub pseudonimu twórcy cudzy utwór w wersji oryginalnej albo w postaci opracowania, artystyczne wykonanie albo publicznie zniekształca taki utwór, artystyczne wykonanie, fonogram, wideogram lub nadanie.
 
-3. Kto w celu osiągnięcia korzyści majątkowej w inny sposób niż określony w ust. 1 lub 2 narusza cudze prawa autorskie lub prawa pokrewne określone w art. 16, art. 17, art. 18, art. 19 ust. 1, art. 19 1 , art. 86, art. 94 ust. 4 lub art. 97, albo nie wykonuje obowiązków określonych w art. 19 ust. 2 lub art. 20 ust. 1–4, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.
+3. Kto w celu osiągnięcia korzyści majątkowej w inny sposób niż określony w ust. 1 lub 2 narusza cudze prawa autorskie lub prawa pokrewne określone w art. 16, art. 17, art. 18, art. 19 ust. 1, art. 19¹, art. 86, art. 94 ust. 4 lub art. 97, albo nie wykonuje obowiązków określonych w art. 19³ ust. 2 lub art. 20 ust. 1–4, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.
 
 **Art. 116.**
 
@@ -1600,7 +1600,7 @@ source: pdf
 
 2. W wypadku skazania za czyn określony w art. 115, 116, 117 lub 118, sąd może orzec przepadek przedmiotów służących do popełnienia przestępstwa, chociażby nie były własnością sprawcy.
 
-**Art. 122.** Ściganie przestępstw określonych w art. 116 ust. 1, 2 i 4, art. 117 ust. 1, art. 118 ust. 1, art. 118 oraz art. 119 następuje na wniosek pokrzywdzonego.
+**Art. 122.** Ściganie przestępstw określonych w art. 116 ust. 1, 2 i 4, art. 117 ust. 1, art. 118 ust. 1, art. 118¹ oraz art. 119 następuje na wniosek pokrzywdzonego.
 
 **Art. 122¹.** W sprawach o przestępstwa określone w art. 115– 119 pokrzywdzonym jest również właściwa organizacja zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
 
@@ -1652,6 +1652,25 @@ source: pdf
 4. Umowy zawarte przed dniem wejścia w życie niniejszej ustawy nie obejmują praw pokrewnych, chyba że strony postanowiły inaczej.
 
 **Art. 127¹.** Prezes Rady Ministrów, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w drodze zarządzenia, utworzy zespół do spraw przeciwdziałania naruszeniom prawa autorskiego i praw pokrewnych oraz określi jego skład, zadania i tryb działania.
+
+**Art. 127².**
+
+1. W latach 2026–2035 maksymalny limit wydatków z tytułu wypłacanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego ze środków Funduszu Promocji Kultury dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczanego zgodnie z art. 35¹ ust. 7, wynosi 124 336 000 zł, z tego:
+
+- **1)** w 2026 r. – 11 096 000 zł;
+- **2)** w 2027 r. – 11 384 000 zł;
+- **3)** w 2028 r. – 11 669 000 zł;
+- **4)** w 2029 r. – 11 949 000 zł;
+- **5)** w 2030 r. – 12 248 000 zł;
+- **6)** w 2031 r. – 12 554 000 zł;
+- **7)** w 2032 r. – 12 868 000 zł;
+- **8)** w 2033 r. – 13 190 000 zł;
+- **9)** w 2034 r. – 13 520 000 zł;
+- **10)** w 2035 r. – 13 858 000 zł.
+
+2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego monitoruje wykorzystanie rocznych limitów wydatków, o których mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
+
+3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczona w danym roku zgodnie z art. 35¹ ust. 7, wyniesie więcej niż limit na dany rok określony w ust. 1, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.
 
 **Art. 128.** Traci moc ustawa z dnia 10 lipca 1952 r. o prawie autorskim (Dz. U. poz. 234, z 1975 r. poz. 184 oraz z 1989 r. poz. 192).
 

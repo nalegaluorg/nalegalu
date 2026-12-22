@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1982-07-06 |
 | Data wydania | 1982-07-16 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19820190145) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1982/145/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -49,11 +49,7 @@ source: pdf
 
 5. Radca prawny nie może być zwolniony z obowiązku zachowania tajemnicy zawodowej co do faktów, o których dowiedział się udzielając pomocy prawnej lub prowadząc sprawę.
 
-6. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji:
-
-- **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
-- **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i
-- **2760)** – w zakresie określonym tymi przepisami.
+6. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu w zakresie określonym tymi przepisami.
 
 **Art. 4.** Wykonywanie zawodu radcy prawnego polega na świadczeniu pomocy prawnej.
 
@@ -274,7 +270,7 @@ source: pdf
 
 7. W terminie 14 dni od dnia udostępnienia radcom prawnym informacji, o której mowa w ust. 5, albo w terminie 14 dni od dnia uzyskania prawa wykonywania zawodu radcy prawnego radca prawny może złożyć dziekanowi właściwej ze względu na miejsce zamieszkania radcy prawnego rady okręgowej izby radców prawnych oświadczenie o rezygnacji z objęcia umową, o której mowa w ust. 3, wraz z dowodem zawarcia przez radcę prawnego umowy ubezpieczenia w zakresie spełniającym wymogi określone w przepisach wydanych na podstawie art. 22[8].
 
-8. Jeżeli niepóźniej niż 14 dni przed końcem okresu objętego umową ubezpieczenia zawartą przez radcę prawnego radca prawny nie złoży oświadczenia wraz z dowodem zawarcia umowy ubezpieczenia w zakresie spełniającym wymogi określone w przepisach wydanych na podstawie art. 22 , na kolejny okres, radcę prawnego obejmuje się z dniem następującym po upływie okresu objętego umową ubezpieczenia zawartą przez radcę prawnego umową, o której mowa w ust. 3.
+8. Jeżeli niepóźniej niż 14 dni przed końcem okresu objętego umową ubezpieczenia zawartą przez radcę prawnego radca prawny nie złoży oświadczenia wraz z dowodem zawarcia umowy ubezpieczenia w zakresie spełniającym wymogi określone w przepisach wydanych na podstawie art. 22⁸, na kolejny okres, radcę prawnego obejmuje się z dniem następującym po upływie okresu objętego umową ubezpieczenia zawartą przez radcę prawnego umową, o której mowa w ust. 3.
 
 9. Dziekani rad okręgowych izb radców prawnych przekazują – na podstawie list radców prawnych prowadzonych przez te izby, w terminach i na zasadach określonych przez Krajową Radę Radców Prawnych – dane radców prawnych objętych umową, o której mowa w ust. 3, odpowiednio ubezpieczającemu, agentowi ubezpieczeniowemu lub brokerowi ubezpieczeniowemu.
 
@@ -282,7 +278,7 @@ source: pdf
 
 11. Minister Sprawiedliwości nadzoruje wykonywanie przez rady okręgowe izb radców prawnych zadań określonych w ust. 10. Dziekani rad okręgowych izb radców prawnych obowiązani są do składania Ministrowi Sprawiedliwości raz w roku, w terminie do dnia 15 marca, sprawozdań z kontroli przeprowadzonych w poprzednim roku kalendarzowym.
 
-**Art. 22⁸.** Minister właściwy do spraw instytucji finansowych, w porozumieniu z Ministrem Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Radców Prawnych oraz Polskiej Izby Ubezpieczeń, określi, w drodze rozporządzenia, szczegółowy zakres ubezpieczenia obowiązkowego, o którym mowa w art. 22 ust. 1, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną, biorąc w szczególności pod uwagę specyfikę wykonywanego zawodu oraz zakres realizowanych zadań.
+**Art. 22⁸.** Minister właściwy do spraw instytucji finansowych, w porozumieniu z Ministrem Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Radców Prawnych oraz Polskiej Izby Ubezpieczeń, określi, w drodze rozporządzenia, szczegółowy zakres ubezpieczenia obowiązkowego, o którym mowa w art. 22⁷ ust. 1, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną, biorąc w szczególności pod uwagę specyfikę wykonywanego zawodu oraz zakres realizowanych zadań.
 
 **Art. 22⁹.**
 
@@ -298,7 +294,7 @@ source: pdf
 
 1. Radca prawny wykonujący zawód jest obowiązany posiadać adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285, 1860 i 2699), wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
 
-2. Dziekan rady okręgowej izby radców prawnych występuje do ministra właściwego do spraw informatyzacji o wykreślenie adresu do doręczeń elektronicznych z bazy adresów elektronicznych w przypadkach, o których mowa w art. 22 2 , art. 28 ust. 1 pkt 2 i 3, ust. 1a i 2, art. 29 oraz art. 65 2 .
+2. Dziekan rady okręgowej izby radców prawnych występuje do ministra właściwego do spraw informatyzacji o wykreślenie adresu do doręczeń elektronicznych z bazy adresów elektronicznych w przypadkach, o których mowa w art. 22², art. 28 ust. 1 pkt 2 i 3, ust. 1a i 2, art. 29 oraz art. 65².
 
 **Art. 22¹¹.**
 
@@ -368,7 +364,7 @@ source: pdf
 
 1a. W okresie zajmowania stanowiska, wykonywania czynności lub zatrudnienia, o których mowa w ust. 1 pkt 5, nie jest wymagane posiadanie stopnia naukowego doktora nauk prawnych.
 
-2. Do egzaminu radcowskiego składanego przed komisją, o której mowa w art. 36 1 , bez odbycia aplikacji radcowskiej mogą przystąpić:
+2. Do egzaminu radcowskiego składanego przed komisją, o której mowa w art. 36¹, bez odbycia aplikacji radcowskiej mogą przystąpić:
 
 - **1)** doktorzy nauk prawnych;
 - **2)** osoby, które przez okres co najmniej 4 lat w okresie nie dłuższym niż 6 lat przed złożeniem wniosku o dopuszczenie do egzaminu były zatrudnione na stanowisku referendarza sądowego, starszego referendarza sądowego, asystenta prokuratora, asystenta sędziego, starszego asystenta sędziego lub były zatrudnione w Sądzie Najwyższym, Trybunale Konstytucyjnym lub w międzynarodowym organie sądowym, w szczególności w Trybunale Sprawiedliwości Unii Europejskiej lub Europejskim Trybunale Praw Człowieka i wykonywały zadania odpowiadające czynnościom asystenta sędziego;
@@ -377,8 +373,8 @@ source: pdf
 - **4a)** osoby, które po ukończeniu aplikacji legislacyjnej przez okres co najmniej 4 lat w okresie nie dłuższym niż 6 lat przed złożeniem wniosku o dopuszczenie do egzaminu były zatrudnione w urzędach organów władzy publicznej lub w państwowych jednostkach organizacyjnych i wykonywały wymagające wiedzy prawniczej czynności bezpośrednio związane z tworzeniem projektów ustaw, rozporządzeń lub aktów prawa miejscowego;
 - **5)** osoby, które zdały egzamin sędziowski, prokuratorski, notarialny lub komorniczy;
 - **6)** osoby, które zajmują stanowisko radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej;
-- **7)** osoby, które w terminie określonym w art. 24 nie złożyły wniosku o wpis na listę radców prawnych;
-- **8)** osoby, o których mowa w art. 29 ust. 2.
+- **7)** osoby, które w terminie określonym w art. 24¹ nie złożyły wniosku o wpis na listę radców prawnych;
+- **8)** osoby, o których mowa w art. 29² ust. 2.
 
 3. Osoby, o których mowa w ust. 2, muszą spełniać wymagania przewidziane w art. 24 ust. 1 pkt 1, 3–5.
 
@@ -463,7 +459,7 @@ source: pdf
 
 **Art. 31².**
 
-1. Wpis na listę radców prawnych lub aplikantów radcowskich uważa się za dokonany, jeżeli Minister Sprawiedliwości nie podpisze sprzeciwu od wpisu w terminie 30 dni od dnia doręczenia uchwały wraz z aktami osobowymi kandydata. W przypadku, o którym mowa w art. 31 ust. 2, bieg tego terminu liczy się wówczas od dnia ponownego doręczenia uchwały wraz z aktami osobowymi. Minister Sprawiedliwości wyraża sprzeciw w formie decyzji administracyjnej.
+1. Wpis na listę radców prawnych lub aplikantów radcowskich uważa się za dokonany, jeżeli Minister Sprawiedliwości nie podpisze sprzeciwu od wpisu w terminie 30 dni od dnia doręczenia uchwały wraz z aktami osobowymi kandydata. W przypadku, o którym mowa w art. 31¹ ust. 2, bieg tego terminu liczy się wówczas od dnia ponownego doręczenia uchwały wraz z aktami osobowymi. Minister Sprawiedliwości wyraża sprzeciw w formie decyzji administracyjnej.
 
 2. Decyzja Ministra Sprawiedliwości może być zaskarżona do sądu administracyjnego przez zainteresowanego lub organ samorządu w terminie 30 dni od dnia doręczenia tej decyzji.
 
@@ -501,11 +497,11 @@ source: pdf
 
 2. Aplikantem radcowskim może być osoba, która spełnia warunki określone w art. 24 ust. 1 pkt 1 i 3–5 i uzyskała pozytywną ocenę z egzaminu wstępnego.
 
-3. Wpis na listę aplikantów radcowskich następuje na podstawie uchwały rady okręgowej izby radców prawnych właściwej ze względu na miejsce złożenia zgłoszenia, o którym mowa w art. 33 ust. 2. Uzyskanie przez kandydata pozytywnego wyniku z egzaminu wstępnego uprawnia go do złożenia wniosku o wpis na listę aplikantów radcowskich w ciągu 2 lat od dnia doręczenia uchwały o wyniku egzaminu wstępnego.
+3. Wpis na listę aplikantów radcowskich następuje na podstawie uchwały rady okręgowej izby radców prawnych właściwej ze względu na miejsce złożenia zgłoszenia, o którym mowa w art. 33³ ust. 2. Uzyskanie przez kandydata pozytywnego wyniku z egzaminu wstępnego uprawnia go do złożenia wniosku o wpis na listę aplikantów radcowskich w ciągu 2 lat od dnia doręczenia uchwały o wyniku egzaminu wstępnego.
 
 4. Nie można odmówić wpisu osobie spełniającej warunki, o których mowa w ust. 2 i 3.
 
-5. Do aplikantów radcowskich oraz do postępowania o wpis na listę aplikantów radcowskich przepisy art. 3 ust. 3–5, art. 11, art. 12 ust. 1, art. 23, art. 24 ust. 1 pkt 1, 3–5, ust. 2a pkt 1 i ust. 2c oraz art. 31 stosuje się odpowiednio.
+5. Do aplikantów radcowskich oraz do postępowania o wpis na listę aplikantów radcowskich przepisy art. 3 ust. 3–5, art. 11, art. 12 ust. 1, art. 23, art. 24 ust. 1 pkt 1, 3–5, ust. 2a pkt 1 i ust. 2c oraz art. 31¹ stosuje się odpowiednio.
 
 6. Rada okręgowej izby radców prawnych podejmuje uchwałę w sprawie wpisu na listę aplikantów radcowskich w terminie 30 dni od dnia złożenia wniosku.
 
@@ -519,7 +515,7 @@ source: pdf
 
 1. Egzamin wstępny przeprowadzają komisje egzaminacyjne do spraw aplikacji radcowskiej przy Ministrze Sprawiedliwości, powołane w drodze zarządzenia, zwane dalej „komisjami kwalifikacyjnymi”. Właściwość komisji kwalifikacyjnej obejmuje obszar właściwości jednej lub kilku okręgowych izb radców prawnych.
 
-1a. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości okręgowej izby radców prawnych więcej niż jedną komisję kwalifikacyjną do przeprowadzenia egzaminu, jeżeli przemawiają za tym względy organizacyjne, a w szczególności duża liczba kandydatów przystępujących do egzaminu. Przepisu art. 33 ust. 5 nie stosuje się.
+1a. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości okręgowej izby radców prawnych więcej niż jedną komisję kwalifikacyjną do przeprowadzenia egzaminu, jeżeli przemawiają za tym względy organizacyjne, a w szczególności duża liczba kandydatów przystępujących do egzaminu. Przepisu art. 33⁵ ust. 5 nie stosuje się.
 
 2. Minister Sprawiedliwości jest organem wyższego stopnia w stosunku do komisji kwalifikacyjnej.
 
@@ -538,7 +534,7 @@ source: pdf
 - **1)** termin złożenia zgłoszenia o przystąpieniu do egzaminu wstępnego na aplikację radcowską, zwanego dalej „zgłoszeniem”;
 - **2)** właściwość miejscową każdej z komisji kwalifikacyjnych i adres jej siedziby;
 - **3)** termin przeprowadzenia egzaminu wstępnego;
-- **4)** wysokość opłaty za egzamin wstępny, o której mowa w art. 33 ust. 1.
+- **4)** wysokość opłaty za egzamin wstępny, o której mowa w art. 33⁴ ust. 1.
 
 2. Zgłoszenie, o którym mowa w ust. 1 pkt 1, powinno zawierać:
 
@@ -621,8 +617,8 @@ source: pdf
 
 - **1)** złożenia rezygnacji;
 - **2)** choroby trwale uniemożliwiającej sprawowanie przez niego funkcji członka komisji kwalifikacyjnej;
-- **3)** niespełnienia warunków, o których mowa w art. 33 ust. 2;
-- **4)** niewykonywania lub nienależytego wykonywania obowiązków, z tym że odwołanie członka komisji kwalifikacyjnej, o którym mowa w art. 33 ust. 2 pkt 2, następuje za zgodą Krajowej Rady Radców Prawnych;
+- **3)** niespełnienia warunków, o których mowa w art. 33⁵ ust. 2;
+- **4)** niewykonywania lub nienależytego wykonywania obowiązków, z tym że odwołanie członka komisji kwalifikacyjnej, o którym mowa w art. 33⁵ ust. 2 pkt 2, następuje za zgodą Krajowej Rady Radców Prawnych;
 - **5)** skazania prawomocnym wyrokiem sądu za przestępstwo umyślne ścigane z oskarżenia publicznego.
 
 3. Minister Sprawiedliwości może odwołać członka komisji kwalifikacyjnej w przypadku wszczęcia przeciwko niemu postępowania karnego w związku z podejrzeniem o popełnienie przez niego przestępstwa umyślnego ściganego z oskarżenia publicznego.
@@ -720,7 +716,7 @@ source: pdf
 
 1. Po sześciu miesiącach aplikacji radcowskiej aplikant radcowski może zastępować radcę prawnego przed sądami, organami ścigania, organami państwowymi, samorządowymi i innymi instytucjami, z wyjątkiem Sądu Najwyższego, Naczelnego Sądu Administracyjnego, Trybunału Konstytucyjnego i Trybunału Stanu.
 
-2. Przez okres roku od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej aplikant radcowski może zastępować radcę prawnego w zakresie, o którym mowa w ust. 1. W przypadku podjęcia uchwały, o której mowa w art. 37 1 , wydłużającej okres, o którym mowa w art. 37 ust. 1 pkt 4, aplikant radcowski może zastępować radcę prawnego przez okres dwóch lat od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej.
+2. Przez okres roku od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej aplikant radcowski może zastępować radcę prawnego w zakresie, o którym mowa w ust. 1. W przypadku podjęcia uchwały, o której mowa w art. 37¹, wydłużającej okres, o którym mowa w art. 37 ust. 1 pkt 4, aplikant radcowski może zastępować radcę prawnego przez okres dwóch lat od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej.
 
 3. Uprawnienia, o których mowa w ust. 1, dotyczą również spraw objętych świadczeniem pomocy prawnej z urzędu.
 
@@ -753,12 +749,12 @@ source: pdf
 
 10. Ostateczną treść zadań wraz z opisami istotnych zagadnień ustala zespół większością głosów w obecności co najmniej 5 członków zespołu. W razie równej liczby głosów rozstrzyga głos przewodniczącego zespołu.
 
-11. Do wydrukowania i doręczenia zadań wraz z opisami istotnych zagadnień poszczególnym komisjom egzaminacyjnym, o których mowa w art. 36 ust. 2, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2023 r. poz. 1605 i 1720), jeżeli wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 tej ustawy.
+11. Do wydrukowania i doręczenia zadań wraz z opisami istotnych zagadnień poszczególnym komisjom egzaminacyjnym, o których mowa w art. 36¹ ust. 2, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2023 r. poz. 1605 i 1720), jeżeli wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 tej ustawy.
 
 12. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Radców Prawnych, określi, w drodze rozporządzenia:
 
 - **1)** tryb i sposób działania zespołu,
-- **2)** tryb i sposób zgłaszania propozycji zadań wraz z opisami istotnych zagadnień, ich przygotowania, przechowywania oraz przekazywania komisjom egzaminacyjnym, o których mowa w art. 36 ust. 2, zadań na egzamin radcowski – uwzględniając konieczność prawidłowego i efektywnego przeprowadzenia egzaminu radcowskiego, w szczególności konieczność zabezpieczenia zadań przed ich nieuprawnionym ujawnieniem;
+- **2)** tryb i sposób zgłaszania propozycji zadań wraz z opisami istotnych zagadnień, ich przygotowania, przechowywania oraz przekazywania komisjom egzaminacyjnym, o których mowa w art. 36¹ ust. 2, zadań na egzamin radcowski – uwzględniając konieczność prawidłowego i efektywnego przeprowadzenia egzaminu radcowskiego, w szczególności konieczność zabezpieczenia zadań przed ich nieuprawnionym ujawnieniem;
 - **3)** wysokość wynagrodzenia przewodniczącego i członków zespołu, uwzględniając nakład ich pracy i zakres obowiązków.
 
 13. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb i sposób udzielenia zamówienia, o którym mowa w ust. 11, mając na uwadze konieczność zachowania zasad uczciwej konkurencji oraz równego traktowania wykonawców i zabezpieczenia zadań oraz opisów istotnych zagadnień przed ich nieuprawnionym ujawnieniem.
@@ -767,7 +763,7 @@ source: pdf
 
 1. Do egzaminu radcowskiego może przystąpić osoba, która odbyła aplikację radcowską i otrzymała zaświadczenie o jej odbyciu oraz osoba, o której mowa w art. 25 ust. 2.
 
-2. Egzamin radcowski przeprowadzają komisje egzaminacyjne do przeprowadzenia egzaminu radcowskiego, zwane dalej „komisjami egzaminacyjnymi”, w składzie 8 członków, powoływane na obszarze właściwości jednej lub kilku okręgowych izb radców prawnych. Przepisy art. 33 ust. 1a oraz art. 33 ust. 5 stosuje się odpowiednio.
+2. Egzamin radcowski przeprowadzają komisje egzaminacyjne do przeprowadzenia egzaminu radcowskiego, zwane dalej „komisjami egzaminacyjnymi”, w składzie 8 członków, powoływane na obszarze właściwości jednej lub kilku okręgowych izb radców prawnych. Przepisy art. 33¹ ust. 1a oraz art. 33⁵ ust. 5 stosuje się odpowiednio.
 
 3. Członków komisji egzaminacyjnych powołuje się spośród specjalistów z dziedzin prawa objętych egzaminem, których wiedza i doświadczenie dają rękojmię prawidłowego przebiegu egzaminu.
 
@@ -777,9 +773,9 @@ source: pdf
 
 6. Komisja egzaminacyjna czuwa nad prawidłowym przebiegiem egzaminu radcowskiego. Przewodniczący komisji egzaminacyjnej kieruje jej pracami i reprezentuje ją na zewnątrz.
 
-7. Do wygaśnięcia członkostwa lub odwołania członka komisji egzaminacyjnej przepisy art. 33 stosuje się odpowiednio.
+7. Do wygaśnięcia członkostwa lub odwołania członka komisji egzaminacyjnej przepisy art. 33⁶ stosuje się odpowiednio.
 
-8. Członkowie komisji egzaminacyjnych składają oświadczenia, o których mowa w art. 33 ust. 3, w terminie 7 dni od dnia upływu terminu do złożenia wniosku o dopuszczenie do egzaminu radcowskiego. W przypadku wystąpienia okoliczności, o których mowa w art. 33 ust. 1, przewodniczący komisji egzaminacyjnej zawiadamia o tym niezwłocznie Ministra Sprawiedliwości. Minister Sprawiedliwości odwołuje członka komisji egzaminacyjnej z przyczyn określonych w art. 33 ust. 1. Przepis art. 33 ust. 2 stosuje się.
+8. Członkowie komisji egzaminacyjnych składają oświadczenia, o których mowa w art. 33⁷ ust. 3, w terminie 7 dni od dnia upływu terminu do złożenia wniosku o dopuszczenie do egzaminu radcowskiego. W przypadku wystąpienia okoliczności, o których mowa w art. 33⁷ ust. 1, przewodniczący komisji egzaminacyjnej zawiadamia o tym niezwłocznie Ministra Sprawiedliwości. Minister Sprawiedliwości odwołuje członka komisji egzaminacyjnej z przyczyn określonych w art. 33⁷ ust. 1. Przepis art. 33⁷ ust. 2 stosuje się.
 
 9. Egzamin radcowski przeprowadza się raz w roku w terminie wyznaczonym przez Ministra Sprawiedliwości w porozumieniu z Krajową Radą Radców Prawnych.
 
@@ -798,7 +794,7 @@ source: pdf
 16. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Radców Prawnych, określi w drodze rozporządzenia:
 
 - **1)** tryb i termin zgłaszania kandydatów na członków komisji egzaminacyjnej oraz powoływania i odwoływania członków komisji egzaminacyjnej,
-- **2)** rodzaj dokumentów, o których mowa w art. 36 ust. 4 pkt 3 i 5–9,
+- **2)** rodzaj dokumentów, o których mowa w art. 36² ust. 4 pkt 3 i 5–9,
 - **3)** wysokość wynagrodzenia przewodniczącego i członków komisji egzaminacyjnej, uwzględniając liczbę osób przystępujących do egzaminu, zakres i nakład ich pracy w zorganizowaniu i w przebiegu egzaminu radcowskiego oraz tryb wypłacania tego wynagrodzenia,
 - **4)** szczegółowy tryb i sposób przeprowadzania egzaminu radcowskiego, w szczególności:
     - **a)** sposób działania komisji egzaminacyjnej,
@@ -836,7 +832,7 @@ source: pdf
 5. Osoby, o których mowa w:
 
 - **1)** ust. 3 – składają wniosek najpóźniej w terminie 21 dni,
-- **2)** ust. 4 – składają wniosek najpóźniej w terminie 45 dni – przed dniem rozpoczęcia egzaminu radcowskiego. Przepisy art. 33 ust. 4– 9 stosuje się odpowiednio.
+- **2)** ust. 4 – składają wniosek najpóźniej w terminie 45 dni – przed dniem rozpoczęcia egzaminu radcowskiego. Przepisy art. 33³ ust. 4– 9 stosuje się odpowiednio.
 
 **Art. 36³.**
 
@@ -882,7 +878,7 @@ source: pdf
 
 12. W trakcie egzaminu radcowskiego zdający może korzystać z tekstów aktów prawnych i komentarzy oraz orzecznictwa.
 
-13. Przepisy art. 33 ust. 1, 2 i 4–6 stosuje się odpowiednio.
+13. Przepisy art. 33⁸ ust. 1, 2 i 4–6 stosuje się odpowiednio.
 
 **Art. 36⁵.**
 
@@ -905,9 +901,9 @@ source: pdf
 5. W przypadku gdy przynajmniej dwie oceny cząstkowe z prac pisemnych zdającego dotyczących zadań z różnych części egzaminu radcowskiego są negatywne, a średnia arytmetyczna, o której mowa w ust. 4, wskazuje na pozytywną ostateczną ocenę tych prac, komisja egzaminacyjna:
 
 - **1)** odstępuje od wystawienia ostatecznych ocen z tych prac oraz
-- **2)** przekazuje komisji egzaminacyjnej II stopnia przy Ministrze Sprawiedliwości, o której mowa w art. 36 8 , prace pisemne zdającego oraz ich oceny cząstkowe wraz z uzasadnieniami, w celu ustalenia ostatecznych ocen tych prac.
+- **2)** przekazuje komisji egzaminacyjnej II stopnia przy Ministrze Sprawiedliwości, o której mowa w art. 36⁸, prace pisemne zdającego oraz ich oceny cząstkowe wraz z uzasadnieniami, w celu ustalenia ostatecznych ocen tych prac.
 
-6. W przypadku, o którym mowa w ust. 5, komisja egzaminacyjna II stopnia przy Ministrze Sprawiedliwości stosuje odpowiednio przepisy art. 36 ust. 1 i 2 oraz art. 36 ust. 11.
+6. W przypadku, o którym mowa w ust. 5, komisja egzaminacyjna II stopnia przy Ministrze Sprawiedliwości stosuje odpowiednio przepisy art. 36⁶ ust. 1 i 2 oraz art. 36⁸ ust. 11.
 
 **Art. 36⁶.**
 
@@ -925,11 +921,11 @@ source: pdf
 
 **Art. 36⁸.**
 
-1. Od uchwały o wyniku egzaminu radcowskiego zdającemu przysługuje odwołanie do komisji egzaminacyjnej II stopnia przy Ministrze Sprawiedliwości w terminie 14 dni od dnia otrzymania uchwały, o której mowa w art. 36 ust. 2.
+1. Od uchwały o wyniku egzaminu radcowskiego zdającemu przysługuje odwołanie do komisji egzaminacyjnej II stopnia przy Ministrze Sprawiedliwości w terminie 14 dni od dnia otrzymania uchwały, o której mowa w art. 36⁶ ust. 2.
 
 2. Minister Sprawiedliwości powołuje, w drodze zarządzenia, komisję egzaminacyjną II stopnia przy Ministrze Sprawiedliwości, zwaną dalej „komisją odwoławczą”, w składzie 9 członków.
 
-2a. W przypadku, kiedy przemawiają za tym względy organizacyjne, a w szczególności duża liczba odwołań od uchwał o wynikach egzaminu radcowskiego, Minister Sprawiedliwości może powołać więcej niż jedną komisję odwoławczą do rozpoznania odwołań od uchwał o wynikach danego egzaminu radcowskiego, wskazując ich właściwość terytorialną. Przepisu art. 33 ust. 5 nie stosuje się.
+2a. W przypadku, kiedy przemawiają za tym względy organizacyjne, a w szczególności duża liczba odwołań od uchwał o wynikach egzaminu radcowskiego, Minister Sprawiedliwości może powołać więcej niż jedną komisję odwoławczą do rozpoznania odwołań od uchwał o wynikach danego egzaminu radcowskiego, wskazując ich właściwość terytorialną. Przepisu art. 33⁵ ust. 5 nie stosuje się.
 
 3. Do składu komisji odwoławczej kandydatów na członków wskazują:
 
@@ -938,13 +934,13 @@ source: pdf
 
 4. Przewodniczącemu i członkom komisji odwoławczej za udział w jej pracach przysługuje wynagrodzenie.
 
-5. Przepisy art. 33 ust. 5, 7 i 11, art. 33 ust. 1, ust. 2 pkt 1, 2, 4, 5, ust. 3 stosuje się odpowiednio.
+5. Przepisy art. 33⁵ ust. 5, 7 i 11, art. 33⁶ ust. 1, ust. 2 pkt 1, 2, 4, 5, ust. 3 stosuje się odpowiednio.
 
 6. W przypadku wygaśnięcia członkostwa w komisji odwoławczej lub odwołania członka z komisji odwoławczej, Minister Sprawiedliwości niezwłocznie powołuje nowego członka komisji odwoławczej. W przypadku członka, o którym mowa w ust. 3 pkt 2, Krajowa Rada Radców Prawnych w terminie określonym przez Ministra Sprawiedliwości wskazuje nowego kandydata na członka komisji odwoławczej.
 
-7. Członek komisji odwoławczej podlega wyłączeniu od udziału w postępowaniu w sprawie z przyczyn wskazanych w art. 33 ust. 1. Przepis art. 33 ust. 2 stosuje się.
+7. Członek komisji odwoławczej podlega wyłączeniu od udziału w postępowaniu w sprawie z przyczyn wskazanych w art. 33⁷ ust. 1. Przepis art. 33⁷ ust. 2 stosuje się.
 
-8. Członkowie komisji odwoławczej przed przystąpieniem do rozpatrywania sprawy składają pisemne oświadczenia, iż nie pozostają z osobą, której dotyczy sprawa, w stosunku, o którym mowa w art. 33 ust. 1.
+8. Członkowie komisji odwoławczej przed przystąpieniem do rozpatrywania sprawy składają pisemne oświadczenia, iż nie pozostają z osobą, której dotyczy sprawa, w stosunku, o którym mowa w art. 33⁷ ust. 1.
 
 9. Do zadań komisji odwoławczej należy rozpatrywanie odwołań od wyników egzaminu radcowskiego.
 
@@ -970,12 +966,12 @@ source: pdf
 
 1. Aplikanta radcowskiego skreśla się z listy aplikantów radcowskich w wypadku:
 
-- **1)** o którym mowa w art. 29 pkt 1 lub 3–5 albo art. 29 3 , stosowanych odpowiednio;
+- **1)** o którym mowa w art. 29 pkt 1 lub 3–5 albo art. 29³, stosowanych odpowiednio;
 - **1a)** o którym mowa w art. 29 pkt 6, stosowanym odpowiednio;
 - **2)** niezakończenia przez niego bez usprawiedliwionej przyczyny aplikacji radcowskiej w terminie, o którym mowa w art. 32 ust. 2;
 - **3)** uzyskania prawa wykonywania zawodu radcy prawnego zgodnie z art. 23;
 - **4)** upływu roku od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej;
-- **5)** podjęcia uchwały, o której mowa w art. 37 1 , wydłużającej okres, o którym mowa w pkt 4, po upływie dwóch lat od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej.
+- **5)** podjęcia uchwały, o której mowa w art. 37¹, wydłużającej okres, o którym mowa w pkt 4, po upływie dwóch lat od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji radcowskiej.
 
 2. Rada okręgowej izby radców prawnych może skreślić aplikanta radcowskiego z listy aplikantów radcowskich, jeżeli stwierdzi jego nieprzydatność do wykonywania zawodu radcy prawnego.
 
@@ -1221,7 +1217,7 @@ source: pdf
 
 **Art. 60¹.**
 
-1. Krajowa Rada Radców Prawnych zapewnia sądom, Ministrowi Sprawiedliwości, Prokuratorowi Generalnemu, prokuratorom powszechnych i wojskowych jednostek organizacyjnych prokuratury oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu dostęp do list, o których mowa w art. 52 ust. 4 i 5, za pośrednictwem systemu teleinformatycznego, w zakresie imienia i nazwiska radcy prawnego, aplikanta radcowskiego lub prawnika zagranicznego, numeru PESEL o ile radca prawny, aplikant radcowski lub prawnik zagraniczny go posiada, daty uchwały o wpisie na listę i numer wpisu na listę, daty uchwały o skreśleniu z listy, w przypadku radców prawnych i prawników zagranicznych – informacji o zawieszeniu prawa do wykonywania zawodu radcy prawnego, formy wykonywania zawodu i adresu do doręczeń, a w przypadku aplikantów radcowskich – informacji o zawieszeniu w prawach aplikanta radcowskiego oraz informacji o prawie określonym w art. 35 ust. 1 i 2.
+1. Krajowa Rada Radców Prawnych zapewnia sądom, Ministrowi Sprawiedliwości, Prokuratorowi Generalnemu, prokuratorom powszechnych i wojskowych jednostek organizacyjnych prokuratury oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu dostęp do list, o których mowa w art. 52 ust. 4 i 5, za pośrednictwem systemu teleinformatycznego, w zakresie imienia i nazwiska radcy prawnego, aplikanta radcowskiego lub prawnika zagranicznego, numeru PESEL o ile radca prawny, aplikant radcowski lub prawnik zagraniczny go posiada, daty uchwały o wpisie na listę i numer wpisu na listę, daty uchwały o skreśleniu z listy, w przypadku radców prawnych i prawników zagranicznych – informacji o zawieszeniu prawa do wykonywania zawodu radcy prawnego, formy wykonywania zawodu i adresu do doręczeń, a w przypadku aplikantów radcowskich – informacji o zawieszeniu w prawach aplikanta radcowskiego oraz informacji o prawie określonym w art. 35¹ ust. 1 i 2.
 
 2. Krajowa Rada Radców Prawnych udostępnia na stronie internetowej Krajowej Izby Radców Prawnych informacje o radcach prawnych, aplikantach radcowskich i prawnikach zagranicznych obejmujące imię i nazwisko radcy prawnego, aplikanta radcowskiego lub prawnika zagranicznego oraz numer wpisu na listę.
 
@@ -1255,7 +1251,7 @@ source: pdf
 
 **Art. 62⁵.**
 
-1. Od kasacji, o której mowa w art. 62 ust. 1, nie uiszcza się opłaty sądowej.
+1. Od kasacji, o której mowa w art. 62² ust. 1, nie uiszcza się opłaty sądowej.
 
 2. (uchylony)
 
@@ -1274,9 +1270,9 @@ source: pdf
 
 1. Radcowie prawni i aplikanci radcowscy podlegają odpowiedzialności dyscyplinarnej za postępowanie sprzeczne z prawem, zasadami etyki lub godnością zawodu bądź za naruszenie swych obowiązków zawodowych.
 
-1a. Radcowie prawni objęci umową, o której mowa w art. 22 ust. 3, podlegają odpowiedzialności dyscyplinarnej za nieopłacanie w terminie przypadającej na radcę prawnego części składki z tytułu zawartej umowy ubezpieczenia.
+1a. Radcowie prawni objęci umową, o której mowa w art. 22⁷ ust. 3, podlegają odpowiedzialności dyscyplinarnej za nieopłacanie w terminie przypadającej na radcę prawnego części składki z tytułu zawartej umowy ubezpieczenia.
 
-1b. Radcowie prawni, którzy złożyli oświadczenie o rezygnacji z objęcia umową, o której mowa w art. 22 ust. 3, podlegają odpowiedzialności dyscyplinarnej za niespełnienie obowiązku zawarcia umowy ubezpieczenia, o którym mowa w art. 22 ust. 1, zgodnie z przepisami wydanymi na podstawie art. 22 .
+1b. Radcowie prawni, którzy złożyli oświadczenie o rezygnacji z objęcia umową, o której mowa w art. 22⁷ ust. 3, podlegają odpowiedzialności dyscyplinarnej za niespełnienie obowiązku zawarcia umowy ubezpieczenia, o którym mowa w art. 22⁷ ust. 1, zgodnie z przepisami wydanymi na podstawie art. 22⁸.
 
 2. Od odpowiedzialności dyscyplinarnej wyłączone są czyny naruszające przepisy dotyczące porządku i dyscypliny pracy, określone w Kodeksie pracy.
 

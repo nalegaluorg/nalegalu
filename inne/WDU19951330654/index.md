@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1995-10-26 |
 | Data wydania | 1995-11-27 |
-| Ostatnia zmiana | 2026-04-28 |
+| Ostatnia zmiana | 2026-11-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19951330654) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1995/654/text.pdf) |
 
 **Art. 1.** Ustawa określa zasady gromadzenia oszczędności, finansowania przez Bank Gospodarstwa Krajowego niektórych przedsięwzięć inwestycyjno-budowlanych mających na celu budowę lokali mieszkalnych, zasady działania społecznych agencji najmu oraz zasady działania społecznej inicjatywy mieszkaniowej.
@@ -60,7 +60,7 @@ source: pdf
 
 2. Środki zgromadzone na imiennych rachunkach oszczędnościowo-kredytowych w kasach mieszkaniowych nie mogą być przeznaczone na finansowanie innych zobowiązań banków niż związane z działalnością kas mieszkaniowych.
 
-3. Od środków gromadzonych na rachunkach oszczędnościowo-kredytowych kas mieszkaniowych nie jest odprowadzana rezerwa obowiązkowa, o której mowa w art. 38 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025).
+3. Od środków gromadzonych na rachunkach oszczędnościowo-kredytowych kas mieszkaniowych nie jest odprowadzana rezerwa obowiązkowa, o której mowa w art. 38 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340 i 1098).
 
 **Art. 5.**
 
@@ -69,8 +69,8 @@ source: pdf
 - **1)** odsetki i prowizje od udzielonych kredytów kontraktowych;
 - **2)** opłaty manipulacyjne od wpłat dokonywanych na rachunki oszczędnościowo-kredytowe;
 - **3)** odsetki od lokat środków kasy na rachunkach terminowych w bankach;
-- **4)** wpływy z inwestycji kasy w papiery wartościowe emitowane przez Skarb Państwa lub Narodowy Bank Polski bądź poręczone lub gwarantowane przez Skarb Państwa oraz w listy zastawne emitowane na podstawie ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110);
-- **5)** wpływy z inwestycji kasy w jednostki uczestnictwa funduszy rynku pieniężnego, o których mowa w art. 178 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034, z późn. zm. ).
+- **4)** wpływy z inwestycji kasy w papiery wartościowe emitowane przez Skarb Państwa lub Narodowy Bank Polski bądź poręczone lub gwarantowane przez Skarb Państwa oraz w listy zastawne emitowane na podstawie ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110 oraz z 2026 r. poz. 644);
+- **5)** wpływy z inwestycji kasy w jednostki uczestnictwa funduszy rynku pieniężnego, o których mowa w art. 178 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, z późn. zm. ).
 
 2. Suma lokat, o których mowa w ust. 1 pkt 3, w jednym banku lub w grupie banków, powiązanych ze sobą kapitałowo lub organizacyjnie, nie może przekroczyć 15 % sumy środków zgromadzonych na rachunkach oszczędnościowo-kredytowych w kasie mieszkaniowej.
 
@@ -141,13 +141,13 @@ source: pdf
 
 1. Określony w umowie okres systematycznego oszczędzania nie może być, z zastrzeżeniem ust. 2, krótszy niż 36 miesięcy, licząc od dnia pierwszej wpłaty na rachunek oszczędnościowo-kredytowy w kasie mieszkaniowej.
 
-2. Jeżeli, zgodnie z umową, oszczędzający wykaże, że na realizację celu mieszkaniowego przeznaczył wkład oszczędnościowy zgromadzony na książeczce mieszkaniowej wraz z premią gwarancyjną udzieloną na podstawie odrębnych przepisów, okres oszczędzania może być skrócony, jednak nie więcej niż o 12 miesięcy.
+2. Jeżeli, zgodnie z umową, oszczędzający wykaże, że na realizację celu mieszkaniowego przeznaczył wkład oszczędnościowy zgromadzony na książeczce mieszkaniowej wraz z premią gwarancyjną udzieloną na podstawie odrębnych przepisów, okres oszczędzania może być skrócony, jednak niewięcej niż o 12 miesięcy.
 
 **Art. 11.**
 
-1. Oszczędności gromadzone na rachunku oszczędnościowo-kredytowym w kasie mieszkaniowej są oprocentowane w wysokości co najmniej 0,25 stopy redyskonta w Narodowym Banku Polskim, jednak w wysokości nie mniejszej niż 2 % w stosunku rocznym.
+1. Oszczędności gromadzone na rachunku oszczędnościowo-kredytowym w kasie mieszkaniowej są oprocentowane w wysokości co najmniej 0,25 stopy redyskonta w Narodowym Banku Polskim, jednak w wysokości niemniejszej niż 2 % w stosunku rocznym.
 
-2. Kredyty kontraktowe są oprocentowane w wysokości nie większej niż 0,50 stopy redyskonta w Narodowym Banku Polskim, jednak w wysokości nie mniejszej niż 4 % w stosunku rocznym.
+2. Kredyty kontraktowe są oprocentowane w wysokości niewiększej niż 0,50 stopy redyskonta w Narodowym Banku Polskim, jednak w wysokości niemniejszej niż 4 % w stosunku rocznym.
 
 3. Kwota kredytu kontraktowego nie może być wyższa niż 150 % zgromadzonych oszczędności powiększonych o naliczone odsetki.
 
@@ -173,8 +173,8 @@ source: pdf
 
 **Art. 14.** Posiadacz rachunku, przed udzieleniem kredytu, może w każdym czasie rozwiązać umowę, żądając wypłacenia zgromadzonych oszczędności i należnych odsetek, z tym że:
 
-- **1)** jeżeli rozwiązanie umowy nastąpi przed upływem umownego terminu oszczędzania, kasa mieszkaniowa jest zobowiązana wypłacić oszczędności i odsetki w wysokości określonej w umowie, w terminie nie dłuższym niż 3 miesiące od dnia zgłoszenia żądania;
-- **2)** jeżeli rozwiązanie umowy nastąpiło po nabyciu uprawnień do otrzymania kredytu, kasa mieszkaniowa wypłaca oszczędności i odsetki naliczone za cały okres oszczędzania w wysokości 50 % stosowanego przez bank prowadzący kasę mieszkaniową oprocentowania rocznego depozytu, w terminie określonym w umowie, a gdy nie jest określony – w terminie nie dłuższym niż 3 miesiące od dnia zgłoszenia żądania.
+- **1)** jeżeli rozwiązanie umowy nastąpi przed upływem umownego terminu oszczędzania, kasa mieszkaniowa jest zobowiązana wypłacić oszczędności i odsetki w wysokości określonej w umowie, w terminie niedłuższym niż 3 miesiące od dnia zgłoszenia żądania;
+- **2)** jeżeli rozwiązanie umowy nastąpiło po nabyciu uprawnień do otrzymania kredytu, kasa mieszkaniowa wypłaca oszczędności i odsetki naliczone za cały okres oszczędzania w wysokości 50 % stosowanego przez bank prowadzący kasę mieszkaniową oprocentowania rocznego depozytu, w terminie określonym w umowie, a gdy nie jest określony – w terminie niedłuższym niż 3 miesiące od dnia zgłoszenia żądania.
 
 **Art. 15.**
 
@@ -196,18 +196,18 @@ source: pdf
 - **2)** spółdzielniom mieszkaniowym,
 - **3)** spółkom z ograniczoną odpowiedzialnością lub spółkom akcyjnym, w których gmina lub gminy dysponują odpowiednio ponad 50 % głosów na zgromadzeniu wspólników lub na walnym zgromadzeniu, niedziałającym w formie społecznej inicjatywy mieszkaniowej, zwanym dalej „spółkami gminnymi” – na przedsięwzięcia inwestycyjno-budowlane mające na celu budowę lokali mieszkalnych na wynajem lub budowę lokali mieszkalnych, do których ustanowione zostanie spółdzielcze lokatorskie prawo do lokalu mieszkalnego.
 
-2a. Jeżeli finansowanie zwrotne jest udzielane podmiotowi, o którym mowa w ust. 2 pkt 1–3, zwanemu dalej „kredytobiorcą”, na przedsięwzięcia inwestycyjno-budowlane mające na celu budowę lokali mieszkalnych, których docelową grupę najemców będą stanowić również osoby starsze w rozumieniu art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834), finansowanie zwrotne jest udzielane także na budowę dodatkowych powierzchni użytkowych przeznaczonych na zaspokajanie potrzeb tych osób.
+2a. Jeżeli finansowanie zwrotne jest udzielane podmiotowi, o którym mowa w ust. 2 pkt 1–3, zwanemu dalej „kredytobiorcą”, na przedsięwzięcia inwestycyjno-budowlane mające na celu budowę lokali mieszkalnych, których docelową grupę najemców będą stanowić również osoby starsze w rozumieniu art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986), finansowanie zwrotne jest udzielane także na budowę dodatkowych powierzchni użytkowych przeznaczonych na zaspokajanie potrzeb tych osób.
 
 2b. Koszty związane z utrzymaniem dodatkowych powierzchni użytkowych ponoszą najemcy w częściach równych, z uwzględnieniem art. 28 ust. 2 pkt 2, ust. 2a i 2b.
 
-2c. Uchwałę w sprawie wystąpienia przez spółdzielnię mieszkaniową z wnioskiem o udzielenie finansowania zwrotnego podejmuje zarząd tej spółdzielni. Przepisu art. 38 § 1 pkt 7 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593) nie stosuje się.
+2c. Uchwałę w sprawie wystąpienia przez spółdzielnię mieszkaniową z wnioskiem o udzielenie finansowania zwrotnego podejmuje zarząd tej spółdzielni. Przepisu art. 38 § 1 pkt 7 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521) nie stosuje się.
 
 3. Warunkiem udzielenia finansowania zwrotnego społecznym inicjatywom mieszkaniowym, w których gmina lub gminy dysponują odpowiednio ponad 50 % głosów na zgromadzeniu wspólników lub na walnym zgromadzeniu, oraz spółkom gminnym jest zawarcie umowy z gminą właściwą miejscowo dla planowanego przedsięwzięcia inwestycyjno-budowlanego, określającej:
 
 - **1)** przewidywane formy partycypacji finansowej gminy w kosztach realizacji przedsięwzięcia inwestycyjno-budowlanego;
 - **2)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których najemcami będą osoby wskazane przez gminę, w tym osoby będące aktualnie najemcami lokali mieszkalnych wchodzących w skład mieszkaniowego zasobu gminy;
 - **3)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby wychowujące przynajmniej jedno własne lub przysposobione dziecko, o którym mowa w art. 7 ust. 1a ustawy z dnia 27 września 2013 r. o pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi (Dz. U. z 2022 r. poz. 2628);
-- **4)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby starsze w rozumieniu art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych.
+- **4)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby starsze w rozumieniu art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej.
 
 4. (uchylony) 4a. (uchylony)
 
@@ -217,13 +217,13 @@ source: pdf
 
 1. Bank Gospodarstwa Krajowego udziela finansowania zwrotnego we własnym imieniu i na własny rachunek.
 
-2. Bank Gospodarstwa Krajowego udziela finansowania zwrotnego do wysokości nie większej niż 80 % kosztów przedsięwzięcia inwestycyjno-budowlanego.
+2. Bank Gospodarstwa Krajowego udziela finansowania zwrotnego do wysokości niewiększej niż 80 % kosztów przedsięwzięcia inwestycyjno-budowlanego.
 
-2a. Finansowanie zwrotne może być udzielone na przedsięwzięcia realizowane z wykorzystaniem finansowego wsparcia udzielonego gminie albo związkowi międzygminnemu w przypadku, gdy z realizacją przedsięwzięcia było związane zawarcie umowy, o której mowa w art. 5 ust. 2 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2024 r. poz. 304 oraz z 2025 r. poz. 680 i 1077), jeżeli łączna kwota środków publicznych przekazanych na realizację tego przedsięwzięcia nie przekracza dopuszczalnej wysokości rekompensaty z tytułu świadczenia usługi publicznej w ogólnym interesie gospodarczym ustalonej zgodnie z przepisami wykonawczymi wydanymi na podstawie ust. 5.
+2a. Finansowanie zwrotne może być udzielone na przedsięwzięcia realizowane z wykorzystaniem finansowego wsparcia udzielonego gminie albo związkowi międzygminnemu w przypadku, gdy z realizacją przedsięwzięcia było związane zawarcie umowy, o której mowa w art. 5 ust. 2 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r. poz. 511 i 986), jeżeli łączna kwota środków publicznych przekazanych na realizację tego przedsięwzięcia nie przekracza dopuszczalnej wysokości rekompensaty z tytułu świadczenia usługi publicznej w ogólnym interesie gospodarczym ustalonej zgodnie z przepisami wykonawczymi wydanymi na podstawie ust. 5.
 
 2b. W przypadku, o którym mowa w ust. 2a, w zakresie kryteriów przeznaczania i zasad najmu lokali mieszkalnych stosuje się przepisy art. 7a–7f ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych.
 
-3. Finansowanie zwrotne jest udzielane na okres nie dłuższy niż 30 lat. Do okresu kredytowania wlicza się okres karencji w spłacie kapitału.
+3. Finansowanie zwrotne jest udzielane na okres niedłuższy niż 30 lat. Do okresu kredytowania wlicza się okres karencji w spłacie kapitału.
 
 4. Bank Gospodarstwa Krajowego może odmówić udzielenia finansowania zwrotnego lub żądać, w całości lub w części, zwrotu udzielonego finansowania zwrotnego, w przypadku naruszenia przez kredytobiorcę warunków, na jakich jest udzielane finansowanie, w szczególności:
 
@@ -242,16 +242,16 @@ source: pdf
 
 **Art. 15c.**
 
-1. Wysokość oprocentowania kredytu w ramach realizacji rządowego programu popierania budownictwa mieszkaniowego jest równa preferencyjnej stopie procentowej, będącej podstawą ustalenia wysokości odsetek spłacanych przez kredytobiorcę, równej stopie WIBOR trzymiesięczny w rozumieniu art. 2 pkt 4 ustawy z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224), obliczanej jako średnia arytmetyczna notowań w kwartale kalendarzowym, bez dni wolnych, mająca zastosowanie od pierwszego dnia kalendarzowego następnego kwartału, nie mniejszej niż 0,0 % w skali roku.
+1. Wysokość oprocentowania kredytu w ramach realizacji rządowego programu popierania budownictwa mieszkaniowego jest równa preferencyjnej stopie procentowej, będącej podstawą ustalenia wysokości odsetek spłacanych przez kredytobiorcę, równej stopie WIBOR trzymiesięczny w rozumieniu art. 2 pkt 4 ustawy z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224 oraz z 2026 r. poz. 635), obliczanej jako średnia arytmetyczna notowań w kwartale kalendarzowym, bez dni wolnych, mająca zastosowanie od pierwszego dnia kalendarzowego następnego kwartału, niemniejszej niż 0,0 % w skali roku.
 
 2. Bank Gospodarstwa Krajowego otrzymuje do oprocentowania kredytu dopłatę:
 
-- **1)** w kwocie stanowiącej różnicę między częścią odsetkową 60 pierwszych miesięcznych rat tego kredytu, w tym rat obejmujących wyłącznie spłatę odsetek w okresie karencji w spłacie kapitału, obliczoną zgodnie ze stopą procentową określoną w ust. 1, a częścią odsetkową tych rat, obliczoną zgodnie z oprocentowaniem tego kredytu wynoszącym 2 %, jednak nie wyższą niż część odsetkowa tych rat obliczona zgodnie ze stopą procentową wynoszącą 7 %, oraz
+- **1)** w kwocie stanowiącej różnicę między częścią odsetkową 60 pierwszych miesięcznych rat tego kredytu, w tym rat obejmujących wyłącznie spłatę odsetek w okresie karencji w spłacie kapitału, obliczoną zgodnie ze stopą procentową określoną w ust. 1, a częścią odsetkową tych rat, obliczoną zgodnie z oprocentowaniem tego kredytu wynoszącym 2 %, jednak niewyższą niż część odsetkowa tych rat obliczona zgodnie ze stopą procentową wynoszącą 7 %, oraz
 - **2)** wynoszącą 1,3 punktu procentowego powyżej stopy określonej w ust. 1 – naliczaną i płatną na warunkach i w terminach wynikających z umowy, o której mowa w ust. 4.
 
-2a. Bank Gospodarstwa Krajowego obniża kwoty 60 pierwszych rat kredytu objętego dopłatą, o której mowa w ust. 2 pkt 1, o kwotę stanowiącą różnicę między częścią odsetkową tych rat, w tym rat obejmujących wyłącznie spłatę odsetek w okresie karencji w spłacie kapitału, obliczoną zgodnie ze stopą procentową określoną w ust. 1, a częścią odsetkową tych rat, obliczoną zgodnie z oprocentowaniem tego kredytu wynoszącym 2 %, jednak nie wyższą niż część odsetkowa tych rat obliczona zgodnie ze stopą procentową wynoszącą 7 %.
+2a. Bank Gospodarstwa Krajowego obniża kwoty 60 pierwszych rat kredytu objętego dopłatą, o której mowa w ust. 2 pkt 1, o kwotę stanowiącą różnicę między częścią odsetkową tych rat, w tym rat obejmujących wyłącznie spłatę odsetek w okresie karencji w spłacie kapitału, obliczoną zgodnie ze stopą procentową określoną w ust. 1, a częścią odsetkową tych rat, obliczoną zgodnie z oprocentowaniem tego kredytu wynoszącym 2 %, jednak niewyższą niż część odsetkowa tych rat obliczona zgodnie ze stopą procentową wynoszącą 7 %.
 
-2b. Do kredytów objętych dopłatą, o której mowa w ust. 2 pkt 1, nie stosuje się przepisu art. 76 ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (Dz. U. z 2024 r. poz. 984 i 1863).
+2b. Do kredytów objętych dopłatą, o której mowa w ust. 2 pkt 1, nie stosuje się przepisu art. 76 ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (Dz. U. z 2025 r. poz. 1900 oraz z 2026 r. poz. 1074).
 
 3. Źródłem finansowania dopłat, o których mowa w ust. 2, jest Fundusz Dopłat.
 
@@ -267,7 +267,7 @@ source: pdf
 
 3. (uchylony)
 
-4. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego ustanowionego dla lokalu mieszkalnego wybudowanego przy wykorzystaniu finansowania zwrotnego spółdzielnia mieszkaniowa może ustanowić spółdzielcze lokatorskie prawo do lokalu mieszkalnego wyłącznie na rzecz osób spełniających warunki, o których mowa w art. 30 ust. 1. Przepisów art. 11 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558 oraz z 2025 r. poz. 1077) nie stosuje się.
+4. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego ustanowionego dla lokalu mieszkalnego wybudowanego przy wykorzystaniu finansowania zwrotnego spółdzielnia mieszkaniowa może ustanowić spółdzielcze lokatorskie prawo do lokalu mieszkalnego wyłącznie na rzecz osób spełniających warunki, o których mowa w art. 30 ust. 1. Przepisów art. 11 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889) nie stosuje się.
 
 **Art. 15f.**
 
@@ -295,7 +295,7 @@ source: pdf
 2. Jako SAN może działać:
 
 - **1)** spółka z ograniczoną odpowiedzialnością lub spółka akcyjna, w których gmina lub gminy dysponują odpowiednio ponad 50 % głosów na zgromadzeniu wspólników lub na walnym zgromadzeniu;
-- **2)** podmiot, o którym mowa w art. 3 ust. 2 lub 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940);
+- **2)** podmiot, o którym mowa w art. 3 ust. 2 lub 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040);
 - **3)** spółdzielnia mieszkaniowa.
 
 3. Dochody z działalności, o której mowa w ust. 1 i 1a, SAN przeznacza w całości na tę działalność.
@@ -320,7 +320,7 @@ source: pdf
 
 6. Umowa o współpracy z SAN, o której mowa w art. 22a ust. 2 pkt 2, jest zawierana w trybie określonym w dziale II rozdziale 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie jako umowa o wsparcie realizacji zadania publicznego lub jako umowa o powierzenie realizacji zadania publicznego.
 
-7. W umowie zawieranej z SAN gmina może powierzyć SAN realizację innych usług społecznych, w tym usług, o których mowa w art. 2 ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818 oraz z 2025 r. poz. 620), na rzecz najemców SAN.
+7. W umowie zawieranej z SAN gmina może powierzyć SAN realizację innych usług społecznych, w tym usług, o których mowa w art. 2 ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165 i 912), na rzecz najemców SAN.
 
 **Art. 22c.**
 
@@ -339,10 +339,10 @@ source: pdf
 
 6. Do umowy dzierżawy dołącza się oświadczenie właściciela lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego, że znane są mu zasady dotyczące stosowania przepisów o pomocy publicznej, w tym wymóg spełnienia warunków udzielenia pomocy de minimis oraz związane z ubieganiem się o pomoc de minimis obowiązki, powstające w związku ze wsparciem udzielanym w wyniku zawarcia umowy dzierżawy na podstawie:
 
-- **1)** art. 21 ust. 1 pkt 131a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. );
-- **2)** art. 17 ust. 1 pkt 61 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, z późn. zm. );
-- **3)** art. 10 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. z 2025 r. poz. 843);
-- **4)** art. 43 ust. 1 pkt 36 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203).
+- **1)** art. 21 ust. 1 pkt 131a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123);
+- **2)** art. 17 ust. 1 pkt 61 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123);
+- **3)** art. 10 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. z 2025 r. poz. 843 oraz z 2026 r. poz. 779 i 1098);
+- **4)** art. 43 ust. 1 pkt 36 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ).
 
 **Art. 22d.**
 
@@ -402,7 +402,7 @@ source: pdf
 
 3. Przepisy ust. 1 i 2 stosuje się z uwzględnieniem przepisów o pomocy publicznej.
 
-**Art. 22j.** W sprawach nieuregulowanych w niniejszym rozdziale stosuje się odpowiednio przepisy ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego dotyczące najmu oraz przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172) dotyczące dzierżawy oraz najmu.
+**Art. 22j.** W sprawach nieuregulowanych w niniejszym rozdziale stosuje się odpowiednio przepisy ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego dotyczące najmu oraz przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) dotyczące dzierżawy oraz najmu.
 
 #### Rozdział 4 Społeczne inicjatywy mieszkaniowe
 
@@ -475,7 +475,7 @@ source: pdf
 2. Czynsz, o którym mowa w ust. 1, w skali roku nie może przekraczać:
 
 - **1)** 4 % wartości odtworzeniowej lokalu, obliczonej według przepisów ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego – w przypadku lokali mieszkalnych wybudowanych przy wykorzystaniu kredytu udzielonego przez Bank Gospodarstwa Krajowego na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r.;
-- **2)** 5 % wartości odtworzeniowej, o której mowa w pkt 1 – w przypadku lokali mieszkalnych wybudowanych przy wykorzystaniu finansowania zwrotnego lub lokali mieszkalnych znajdujących się w zasobach mieszkaniowych SIM utworzonej z udziałem Skarbu Państwa reprezentowanego przez Krajowy Zasób Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834), zwany dalej „KZN”.
+- **2)** 5 % wartości odtworzeniowej, o której mowa w pkt 1 – w przypadku lokali mieszkalnych wybudowanych przy wykorzystaniu finansowania zwrotnego lub lokali mieszkalnych znajdujących się w zasobach mieszkaniowych SIM utworzonej z udziałem Skarbu Państwa reprezentowanego przez Krajowy Zasób Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986), zwany dalej „KZN”.
 
 2a. Dla gmin graniczących z miastami będącymi siedzibami wojewodów lub sejmików wojewódzkich wskaźnik wartości odtworzeniowej, o którym mowa w ust. 2 pkt 2, określa się przez wyznaczenie średniej arytmetycznej wskaźników dla tych miast oraz pozostałych miejscowości w województwie.
 
@@ -484,9 +484,9 @@ source: pdf
 3. Do czynszu, o którym mowa w ust. 1, nie wlicza się:
 
 - **1)** spłaty zobowiązania związanego z umową, o której mowa w art. 29 ust. 2b;
-- **2)** niepodlegających zwrotowi lub refundacji kosztów ponoszonych przez SIM w związku z: o rewitalizacji (Dz. U. z 2024 r. poz. 278), lub przedsięwzięcia rewitalizacyjnego zgodnego z charakterystyką, o której mowa w art. 15 ust. 1 pkt 5 lit. b tej ustawy, i realizowanego na obszarze rewitalizacji – oraz kosztów zaciągniętego na te cele kredytu.
+- **2)** niepodlegających zwrotowi lub refundacji kosztów ponoszonych przez SIM w związku z: o rewitalizacji (Dz. U. z 2024 r. poz. 278 oraz z 2026 r. poz. 912), lub przedsięwzięcia rewitalizacyjnego zgodnego z charakterystyką, o której mowa w art. 15 ust. 1 pkt 5 lit. b tej ustawy, i realizowanego na obszarze rewitalizacji – oraz kosztów zaciągniętego na te cele kredytu.
     - **a)** instalacją i konserwacją instalacji odnawialnych źródeł energii,
-    - **b)** realizacją przedsięwzięcia termomodernizacyjnego w rozumieniu art. 2 pkt 2 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2024 r. poz. 1446, z późn. zm. ),
+    - **b)** realizacją przedsięwzięcia termomodernizacyjnego w rozumieniu art. 2 pkt 2 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2026 r. poz. 920),
     - **c)** realizacją inwestycji, której celem jest zapewnienie dostępności osobom ze szczególnymi potrzebami lub jej poprawy, w rozumieniu ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami (Dz. U. z 2024 r. poz. 1411),
     - **d)** realizacją przedsięwzięcia rewitalizacyjnego wpisanego na listę, o której mowa w art. 15 ust. 1 pkt 5 lit. a ustawy z dnia 9 października 2015 r.
 
@@ -524,7 +524,7 @@ source: pdf
 
 5a. W przypadku gdy przeniesienie praw i obowiązków wynikających z umowy, o której mowa w ust. 1, jest dokonywane na osobę:
 
-- **1)** zaliczaną do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 i 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 1837 oraz z 2025 r. poz. 769 i 1064), oraz
+- **1)** zaliczaną do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 i 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2026 r. poz. 478 i 775), oraz
 - **2)** spełniającą warunki określone w art. 30 ust. 1 – przepisu ust. 5 nie stosuje się, chyba że osoba ta jest najemcą tego lokalu.
 
 5b. W przypadku gdy SIM odmówiła wyrażenia zgody, o której mowa w ust. 5, po zakończeniu umowy najmu i opróżnieniu lokalu mieszkalnego, kwota partycypacji podlega zwrotowi na zasadach, o których mowa w art. 29a ust. 3 i 4, chyba że zakończenie umowy tego najmu nastąpiło po upływie 3 miesięcy od dnia tej odmowy.
@@ -541,9 +541,9 @@ source: pdf
 
 2b. W przypadku gdy kwota partycypacji stanowi co najmniej 10 % kosztów budowy lokalu, umowę najmu zawiera się na czas nieoznaczony albo jako umowę najmu instytucjonalnego z dojściem do własności, o której mowa w art. 19k ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego.
 
-3. W przypadku zakończenia najmu i opróżnienia lokalu mieszkalnego wybudowanego przy wykorzystaniu kredytu udzielonego przez Bank Gospodarstwa Krajowego na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r. lub przy wykorzystaniu finansowania zwrotnego, kwota partycypacji, o której mowa w ust. 1, podlega zwrotowi najemcy nie później niż w terminie 12 miesięcy od dnia opróżnienia lokalu. Kwotę zwracanej partycypacji, ustaloną według stanu na dzień opróżnienia lokalu, oblicza się według wzoru: C ∗(100 %−0,75 %∗n/4) P = P ∗ C gdzie poszczególne symbole oznaczają: P – kwota zwracanej partycypacji, P – kwota wpłaconej partycypacji, C – średnia arytmetyczna czterech kolejnych wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonych przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774) dla kwartałów poprzedzających kwartał, w którym nastąpiło opróżnienie lokalu, C – średnia arytmetyczna wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonych przez Prezesa Głównego Urzędu Statystycznego dla kwartału, w którym nastąpiło zawarcie umowy w sprawie partycypacji w kosztach budowy lokalu mieszkalnego, oraz dla trzech poprzedzających ten kwartał okresów kwartalnych, n – liczba pełnych kwartałów przypadających w okresie od dnia zawarcia umowy najmu lokalu do dnia, w którym nastąpiło opróżnienie lokalu.
+3. W przypadku zakończenia najmu i opróżnienia lokalu mieszkalnego wybudowanego przy wykorzystaniu kredytu udzielonego przez Bank Gospodarstwa Krajowego na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r. lub przy wykorzystaniu finansowania zwrotnego, kwota partycypacji, o której mowa w ust. 1, podlega zwrotowi najemcy niepóźniej niż w terminie 12 miesięcy od dnia opróżnienia lokalu. Kwotę zwracanej partycypacji, ustaloną według stanu na dzień opróżnienia lokalu, oblicza się według wzoru: 𝐶 ∗(100 %−0,75 %∗n/4) 𝑃 = 𝑃 ∗ 𝐶 gdzie poszczególne symbole oznaczają: P – kwota zwracanej partycypacji, P – kwota wpłaconej partycypacji, C – średnia arytmetyczna czterech kolejnych wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonych przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774) dla kwartałów poprzedzających kwartał, w którym nastąpiło opróżnienie lokalu, C – średnia arytmetyczna wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonych przez Prezesa Głównego Urzędu Statystycznego dla kwartału, w którym nastąpiło zawarcie umowy w sprawie partycypacji w kosztach budowy lokalu mieszkalnego, oraz dla trzech poprzedzających ten kwartał okresów kwartalnych, n – liczba pełnych kwartałów przypadających w okresie od dnia zawarcia umowy najmu lokalu do dnia, w którym nastąpiło opróżnienie lokalu.
 
-4. W przypadku gdy umowa najmu uzależnia termin zwrotu kwoty partycypacji od zawarcia umowy najmu danego lokalu z następnym najemcą, zwrot kwoty partycypacji następuje z dniem zawarcia tej umowy, jednak nie później niż w terminie, o którym mowa w ust. 3.
+4. W przypadku gdy umowa najmu uzależnia termin zwrotu kwoty partycypacji od zawarcia umowy najmu danego lokalu z następnym najemcą, zwrot kwoty partycypacji następuje z dniem zawarcia tej umowy, jednak niepóźniej niż w terminie, o którym mowa w ust. 3.
 
 5. SIM może uzależnić zawarcie umowy najmu opróżnionego lokalu mieszkalnego od wniesienia przez nowego najemcę kwoty partycypacji w wysokości wypłaconej poprzedniemu najemcy.
 
@@ -600,12 +600,12 @@ source: pdf
 
 - **1)** podnajmowania tego lokalu osobie fizycznej lub
 - **2)** prowadzenia w nim mieszkania treningowego lub wspomaganego, o którym mowa w przepisach o pomocy społecznej, lub
-- **3)** ulokowania w nim placówki opiekuńczo-wychowawczej dla nie więcej niż czternaściorga dzieci.
+- **3)** ulokowania w nim placówki opiekuńczo-wychowawczej dla niewięcej niż czternaściorga dzieci.
 
 2. SIM może wynająć lokal mieszkalny podmiotowi, o którym mowa w art. 3 ust. 2 lub 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, w celu:
 
 - **1)** prowadzenia w nim mieszkania treningowego lub wspomaganego, o którym mowa w przepisach o pomocy społecznej, lub
-- **2)** ulokowania w nim placówki opiekuńczo-wychowawczej dla nie więcej niż czternaściorga dzieci, lub
+- **2)** ulokowania w nim placówki opiekuńczo-wychowawczej dla niewięcej niż czternaściorga dzieci, lub
 - **3)** udostępniania tego lokalu mieszkalnego osobie fizycznej w celu zaspokojenia potrzeb mieszkaniowych w ramach działalności prowadzonej przez tę organizację pożytku publicznego w zakresie zadań publicznych, o których mowa w art. 4 ust. 1 pkt 1, 1a, 2, 5a, 7, 24, 28, 31 i 32 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
 
 3. SIM może wynająć lokal mieszkalny pracodawcy niebędącemu osobą fizyczną działającemu w celu udostępnienia tego lokalu swojemu pracownikowi. Z tytułu udostępnienia lokalu mieszkalnego wynajętego od SIM pracodawca może pobierać od pracownika wyłącznie opłaty pokrywające koszty tego najmu.
@@ -631,7 +631,7 @@ source: pdf
 
 1. Umowa najmu może przewidywać obowiązek wpłacenia przez najemcę kaucji zabezpieczającej pokrycie należności z tytułu najmu, istniejących w dniu opróżnienia lokalu.
 
-2. Zwrot zwaloryzowanej kaucji w przypadku wypowiedzenia przez SIM umowy w części dotyczącej czynszu na podstawie art. 30 ust. 5 pkt 4 następuje w kwocie równej iloczynowi kwoty miesięcznego czynszu obowiązującego w dniu zwrotu kaucji i krotności czynszu przyjętej przy pobieraniu kaucji, jednak w kwocie nie niższej niż kaucja pobrana i nie wyższej niż 150 % kaucji pobranej.
+2. Zwrot zwaloryzowanej kaucji w przypadku wypowiedzenia przez SIM umowy w części dotyczącej czynszu na podstawie art. 30 ust. 5 pkt 4 następuje w kwocie równej iloczynowi kwoty miesięcznego czynszu obowiązującego w dniu zwrotu kaucji i krotności czynszu przyjętej przy pobieraniu kaucji, jednak w kwocie nieniższej niż kaucja pobrana i niewyższej niż 150 % kaucji pobranej.
 
 **Art. 32a.** W przypadku lokali mieszkalnych w zasobach SIM wybudowanych bez udziału kredytu udzielonego przez Bank Gospodarstwa Krajowego na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r. lub finansowania zwrotnego SIM może zdecydować, że do najmu tych lokali będą stosowane odpowiednio przepisy art. 30 ust. 3, 3a, 5 i 7, jeżeli lokale te służą zaspokojeniu potrzeb mieszkaniowych wspólnoty samorządowej i zostały wybudowane z udziałem gminy.
 
@@ -650,7 +650,7 @@ source: pdf
 - **1)** o którym mowa w art. 15a ust. 1 albo
 - **2)** udzielonego przez Bank Gospodarstwa Krajowego na podstawie wniosku złożonego do dnia 30 września 2009 r. – podlega rozliczeniu.
 
-2. Rozliczenie partycypacji następuje na wniosek najemcy złożony nie wcześniej niż po dniu całkowitej spłaty kredytu przy wykorzystaniu którego wybudowano lokal mieszkalny.
+2. Rozliczenie partycypacji następuje na wniosek najemcy złożony niewcześniej niż po dniu całkowitej spłaty kredytu przy wykorzystaniu którego wybudowano lokal mieszkalny.
 
 2a. SIM informuje najemcę będącego przez co najmniej 5 lat stroną obowiązującej umowy w sprawie partycypacji w kosztach budowy lokalu mieszkalnego o spłacie kredytu, przy wykorzystaniu którego wybudowano ten lokal mieszkalny, na piśmie, w terminie 30 dni od dnia tej spłaty.
 
@@ -670,13 +670,13 @@ source: pdf
 - **2)** niezalegający w okresie co najmniej 5 lat poprzedzających złożenie wniosku z:
     - **a)** zapłatą czynszu, o którym mowa w art. 28 ust. 1,
     - **b)** opłatami z tytułu kosztów, o których mowa w art. 28 ust. 3 pkt 2,
-    - **c)** opłatami niezależnymi od SIM a przez nie pobieranymi – za miesiąc przez łączny okres nie dłuższy niż 3 miesiące.
+    - **c)** opłatami niezależnymi od SIM a przez nie pobieranymi – za miesiąc przez łączny okres niedłuższy niż 3 miesiące.
 
-2. W terminie 30 dni od dnia otrzymania wniosku SIM przedstawia najemcy na piśmie warunki umowy najmu uwzględniającej rozliczenie partycypacji i wyznacza mu termin, nie krótszy niż 30 dni od dnia otrzymania tych warunków, na ich przyjęcie albo zgłoszenie uwag.
+2. W terminie 30 dni od dnia otrzymania wniosku SIM przedstawia najemcy na piśmie warunki umowy najmu uwzględniającej rozliczenie partycypacji i wyznacza mu termin, niekrótszy niż 30 dni od dnia otrzymania tych warunków, na ich przyjęcie albo zgłoszenie uwag.
 
-3. Uwagi najemcy zgłoszone do warunków umowy najmu uwzględniającej rozliczenie partycypacji SIM rozpatruje w terminie 14 dni od dnia ich otrzymania, a następnie informuje najemcę na piśmie o sposobie ich rozpatrzenia wyznaczając mu termin, nie krótszy niż 14 dni od dnia otrzymania tej informacji, na przyjęcie warunków. Brak oświadczenia najemcy w wyznaczonym terminie o przyjęciu warunków umowy najmu uwzględniającej rozliczenie partycypacji jest równoznaczny z nieprzyjęciem tych warunków.
+3. Uwagi najemcy zgłoszone do warunków umowy najmu uwzględniającej rozliczenie partycypacji SIM rozpatruje w terminie 14 dni od dnia ich otrzymania, a następnie informuje najemcę na piśmie o sposobie ich rozpatrzenia wyznaczając mu termin, niekrótszy niż 14 dni od dnia otrzymania tej informacji, na przyjęcie warunków. Brak oświadczenia najemcy w wyznaczonym terminie o przyjęciu warunków umowy najmu uwzględniającej rozliczenie partycypacji jest równoznaczny z nieprzyjęciem tych warunków.
 
-4. Nieprzyjęcie przez najemcę warunków umowy najmu uwzględniającej rozliczenie partycypacji w wyznaczonym terminie oznacza wycofanie wniosku. Z ponownym wnioskiem najemca może wystąpić nie wcześniej niż po upływie 12 miesięcy od dnia wycofania wniosku.
+4. Nieprzyjęcie przez najemcę warunków umowy najmu uwzględniającej rozliczenie partycypacji w wyznaczonym terminie oznacza wycofanie wniosku. Z ponownym wnioskiem najemca może wystąpić niewcześniej niż po upływie 12 miesięcy od dnia wycofania wniosku.
 
 **Art. 33dc.** Wniosek o zmianę dotychczasowej umowy najmu na umowę, o której mowa w art. 33da ust. 3 pkt 1 lub 2, SIM może odrzucić, jeżeli przez okres co najmniej 5 lat poprzedzających dzień spłaty kredytu udzielonego na realizację przedsięwzięcia inwestycyjno-budowlanego pobierało od najemcy czynsz nieprzekraczający w skali roku:
 
@@ -692,8 +692,8 @@ source: pdf
 
 2. W przedstawionych warunkach umowy najmu uwzględniającej okresowe rozliczenie partycypacji SIM wskazuje:
 
-- **1)** proponowaną wysokość części zaliczanej na poczet czynszu miesięcznego najemcy, nie niższą niż ustalona według stanu na dzień złożenia wniosku kwota obliczona według wzoru: 0,5∗R , jeżeli < 0,3∗ C P = { 0,3∗ C , w pozostałych przypadkach, gdzie poszczególne symbole oznaczają: P – część partycypacji, zaliczaną przez SIM na poczet czynszu miesięcznego najemcy w okresie użytkowania lokalu na postawie umowy najmu uwzględniającej okresowe rozliczenie partycypacji, R – średnią miesięczną wysokość raty spłaty kredytu udzielonego na realizację przedsięwzięcia inwestycyjno-budowlanego w okresie ostatnich 12 miesięcy spłaty tego kredytu, przypadającą na lokal, którego dotyczy rozliczenie partycypacji, C – średni miesięczny czynsz za najem lokalu, którego dotyczy rozliczenie partycypacji, w okresie ostatnich 60 miesięcy;
-- **2)** proponowany okres rozliczania partycypacji w ramach umowy najmu uwzględniającej okresowe rozliczenie partycypacji, nie dłuższy niż 180 miesięcy;
+- **1)** proponowaną wysokość części zaliczanej na poczet czynszu miesięcznego najemcy, nieniższą niż ustalona według stanu na dzień złożenia wniosku kwota obliczona według wzoru: 0,5∗R , jeżeli < 0,3∗ C P = { 0,3∗ C , w pozostałych przypadkach, gdzie poszczególne symbole oznaczają: P – część partycypacji, zaliczaną przez SIM na poczet czynszu miesięcznego najemcy w okresie użytkowania lokalu na postawie umowy najmu uwzględniającej okresowe rozliczenie partycypacji, R – średnią miesięczną wysokość raty spłaty kredytu udzielonego na realizację przedsięwzięcia inwestycyjno-budowlanego w okresie ostatnich 12 miesięcy spłaty tego kredytu, przypadającą na lokal, którego dotyczy rozliczenie partycypacji, C – średni miesięczny czynsz za najem lokalu, którego dotyczy rozliczenie partycypacji, w okresie ostatnich 60 miesięcy;
+- **2)** proponowany okres rozliczania partycypacji w ramach umowy najmu uwzględniającej okresowe rozliczenie partycypacji, niedłuższy niż 180 miesięcy;
 - **3)** proponowaną kwotę partycypacji w kosztach budowy lokalu mieszkalnego po upływie okresu rozliczania partycypacji zgodnie z propozycjami określonymi w pkt 1 i 2, obliczoną według wzoru: P ∗C ∗(100 %−0,75 %∗ ) P = − P ∗k, C gdzie poszczególne symbole oznaczają: P – nową kwotę partycypacji najemcy w kosztach budowy lokalu mieszkalnego po zakończeniu okresu rozliczania w ramach umowy najmu uwzględniającej okresowe rozliczenie partycypacji, P – kwotę wpłaconej partycypacji, C – średnią arytmetyczną czterech kolejnych wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonych przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych dla kwartałów poprzedzających kwartał, w którym najemca złożył wniosek o zmianę dotychczasowej umowy najmu na umowę najmu uwzględniającą okresowe rozliczenie partycypacji, C – średnią arytmetyczną wartości wskaźnika ceny 1 m powierzchni użytkowej budynku mieszkalnego, ogłoszonego przez Prezesa Głównego Urzędu Statystycznego dla kwartału, w którym nastąpiło zawarcie umowy w sprawie partycypacji w kosztach budowy lokalu mieszkalnego, oraz dla trzech poprzedzających ten kwartał okresów kwartalnych, n – liczbę pełnych kwartałów przypadających w okresie od dnia zawarcia umowy najmu lokalu do dnia, w którym najemca złożył wniosek o zmianę dotychczasowej umowy najmu na umowę najmu uwzględniającą okresowe rozliczenie partycypacji, P – proponowaną miesięczną kwotę partycypacji, zaliczaną przez SIM na poczet czynszu miesięcznego najemcy w okresie użytkowania lokalu na podstawie umowy najmu uwzględniającej okresowe rozliczenie partycypacji, k – liczbę miesięcy w proponowanym okresie rozliczania partycypacji.
 
 **Art. 33de.** Kwota partycypacji określona w umowie najmu uwzględniającej okresowe rozliczenie partycypacji obliczana jest według wzoru, o którym mowa w art. 33dd ust. 2 pkt 3, na podstawie określonych w tej umowie:
@@ -703,23 +703,23 @@ source: pdf
 
 **Art. 33df.**
 
-1. W przypadku rozwiązania przez najemcę umowy najmu uwzględniającej okresowe rozliczenie partycypacji i opróżnienia lokalu po upływie okresu rozliczania partycypacji, kwota partycypacji, o której mowa w art. 33dd ust. 2 pkt 3, podlega zwrotowi najemcy nie później niż w terminie 12 miesięcy od dnia opróżnienia lokalu.
+1. W przypadku rozwiązania przez najemcę umowy najmu uwzględniającej okresowe rozliczenie partycypacji i opróżnienia lokalu po upływie okresu rozliczania partycypacji, kwota partycypacji, o której mowa w art. 33dd ust. 2 pkt 3, podlega zwrotowi najemcy niepóźniej niż w terminie 12 miesięcy od dnia opróżnienia lokalu.
 
 2. W przypadku rozwiązania przez najemcę umowy najmu uwzględniającej okresowe rozliczenie partycypacji i opróżnienia lokalu przed upływem okresu rozliczania partycypacji, kwotę zwracanej najemcy partycypacji SIM powiększa o łączną kwotę miesięcznych kwot partycypacji, jakie miały być zaliczane na poczet czynszu miesięcznego najemcy w pozostałych miesiącach okresu rozliczeniowego zgodnie z tą umową.
 
-3. SIM może pobrać od nowego najemcy lokalu mieszkalnego opróżnionego w sposób, o którym mowa w ust. 1 albo 2, kwotę partycypacji w wysokości nie większej niż kwota wypłacona poprzedniemu najemcy.
+3. SIM może pobrać od nowego najemcy lokalu mieszkalnego opróżnionego w sposób, o którym mowa w ust. 1 albo 2, kwotę partycypacji w wysokości niewiększej niż kwota wypłacona poprzedniemu najemcy.
 
 **Art. 33dg.** Osoby wstępujące w stosunek najmu po śmierci najemcy będącego stroną umowy najmu uwzględniającej okresowe rozliczenie partycypacji wstępują w ten stosunek na zasadach określonych w tej umowie.
 
 ##### Oddział 3 Umowa najmu lokalu mieszkalnego uwzględniająca całkowite rozliczenie partycypacji
 
-**Art. 33dh.** Z wnioskiem o zmianę dotychczasowej umowy najmu na umowę najmu uwzględniającą całkowite rozliczenie partycypacji może wystąpić do SIM najemca, który poza spełnieniem warunków, o których mowa w art. 33db ust. 1, osiągnął wiek emerytalny, o którym mowa w art. 24 ust. 1 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i 1159).
+**Art. 33dh.** Z wnioskiem o zmianę dotychczasowej umowy najmu na umowę najmu uwzględniającą całkowite rozliczenie partycypacji może wystąpić do SIM najemca, który poza spełnieniem warunków, o których mowa w art. 33db ust. 1, osiągnął wiek emerytalny, o którym mowa w art. 24 ust. 1 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 **Art. 33di.**
 
 1. Rozliczenie partycypacji w ramach umowy najmu uwzględniającej całkowite rozliczenie partycypacji następuje w częściach zaliczanych na poczet czynszu miesięcznego najemcy do dnia wygaśnięcia jego praw jako strony umowy najmu, z uwzględnieniem art. 33dj ust. 4.
 
-2. W przedstawionych warunkach umowy najmu uwzględniającej całkowite rozliczenie partycypacji SIM wskazuje proponowaną wysokość części zaliczanej na poczet czynszu miesięcznego najemcy, nie niższą niż 80 % ustalonej według stanu na dzień złożenia wniosku kwoty obliczonej zgodnie z wzorem, o którym mowa w art. 33dd ust. 2 pkt 1.
+2. W przedstawionych warunkach umowy najmu uwzględniającej całkowite rozliczenie partycypacji SIM wskazuje proponowaną wysokość części zaliczanej na poczet czynszu miesięcznego najemcy, nieniższą niż 80 % ustalonej według stanu na dzień złożenia wniosku kwoty obliczonej zgodnie z wzorem, o którym mowa w art. 33dd ust. 2 pkt 1.
 
 **Art. 33dj.**
 
@@ -752,7 +752,7 @@ source: pdf
 
 1. Rozliczenie partycypacji w ramach najmu instytucjonalnego z dojściem do własności następuje w częściach zaliczanych na poczet comiesięcznych rat, o których mowa w art. 19l ust. 4 pkt 4 ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego. Rozliczenia partycypacji dokonuje się z dniem, w którym łączna, zaliczona w tym trybie na poczet rat kwota, osiągnie równowartość kwoty tej partycypacji.
 
-2. W przypadku zmiany umowy najmu na umowę najmu instytucjonalnego z dojściem do własności cenę lokalu mieszkalnego stanowi wartość rynkowa tego lokalu ustalona zgodnie z przepisami ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080), jednak nie wyższa niż obliczona według wzoru: C = Pz / u, gdzie poszczególne symbole oznaczają: C – cenę lokalu mieszkalnego, Pz – kwotę zwracanej partycypacji, ustaloną według stanu na dzień złożenia wniosku i obliczoną według wzoru określonego w art. 29a ust. 3, u – udział kwoty partycypacji w kosztach budowy lokalu mieszkalnego.
+2. W przypadku zmiany umowy najmu na umowę najmu instytucjonalnego z dojściem do własności cenę lokalu mieszkalnego stanowi wartość rynkowa tego lokalu ustalona zgodnie z przepisami ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912), jednak niewyższa niż obliczona według wzoru: C = Pz / u, gdzie poszczególne symbole oznaczają: C – cenę lokalu mieszkalnego, Pz – kwotę zwracanej partycypacji, ustaloną według stanu na dzień złożenia wniosku i obliczoną według wzoru określonego w art. 29a ust. 3, u – udział kwoty partycypacji w kosztach budowy lokalu mieszkalnego.
 
 3. Określony w zawieranej umowie najmu instytucjonalnego z dojściem do własności termin dojścia do własności może upływać wcześniej niż 10 lat od dnia zawarcia umowy wyłącznie z inicjatywy wnioskodawcy.
 
@@ -780,7 +780,8 @@ source: pdf
 
 1. (uchylony) 1a. Lokale mieszkalne, o których mowa w art. 33ea ust. 1, nie mogą być wyodrębniane na własność przed:
 
-- **1)** upływem 15 lat, licząc od dnia przekazania do użytkowania obiektu budowlanego, w którym znajdują się te lokale, zgodnie z przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080) oraz
+- **1)** upływem 15 lat, licząc od dnia przekazania do użytkowania obiektu budowlanego, w którym znajdują się te lokale, zgodnie z przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i
+- **646)** oraz
 - **2)** dniem całkowitej spłaty kredytu udzielonego w przypadku lokalu mieszkalnego wybudowanego w ramach przedsięwzięcia, na które Bank Gospodarstwa Krajowego udzielił kredytu na podstawie wniosku złożonego do dnia 30 września 2009 r.
 
 1b. W przypadku lokalu mieszkalnego wybudowanego w ramach przedsięwzięcia inwestycyjno-budowlanego, na którego pokrycie części kosztów udzielono finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, z wnioskiem o przeniesienie własności lokalu najemca może wystąpić po upływie 15 lat od dnia rozliczenia kosztów przedsięwzięcia.
@@ -795,7 +796,7 @@ source: pdf
 
 4. (uchylony)
 
-5. Kwotę partycypacji w kosztach budowy lokalu, która odpowiada kwocie stanowiącej odsetek aktualnej wartości rynkowej lokalu równy udziałowi wniesionej kwoty partycypacji w kosztach budowy lokalu, nie mniejszej jednak niż wartość nominalna wpłaconej partycypacji, zalicza się na poczet ceny sprzedaży lokalu mieszkalnego.
+5. Kwotę partycypacji w kosztach budowy lokalu, która odpowiada kwocie stanowiącej odsetek aktualnej wartości rynkowej lokalu równy udziałowi wniesionej kwoty partycypacji w kosztach budowy lokalu, niemniejszej jednak niż wartość nominalna wpłaconej partycypacji, zalicza się na poczet ceny sprzedaży lokalu mieszkalnego.
 
 6. (uchylony)
 
@@ -809,7 +810,7 @@ source: pdf
 
 - **1)** podlegających zgodnie z ust. 1 spłacie do Funduszu Dopłat,
 - **2)** z tytułu spłaty zadłużenia przypadającego na wyodrębniany na własność lokal,
-- **3)** z tytułu spłaty przypadającej na ten lokal części umorzenia – dokonywana przez osobę fizyczną, o której mowa w art. 33ea ust. 2, następuje na będący w posiadaniu SIM rachunek powierniczy, prowadzony zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ).
+- **3)** z tytułu spłaty przypadającej na ten lokal części umorzenia – dokonywana przez osobę fizyczną, o której mowa w art. 33ea ust. 2, następuje na będący w posiadaniu SIM rachunek powierniczy, prowadzony zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846).
 
 3. SIM w terminie 7 dni od dnia otrzymania środków, o których mowa w ust. 2, przekazuje środki z tytułu spłaty zadłużenia przypadającego na wyodrębniany na własność lokal na rachunek Banku Gospodarstwa Krajowego, a środki podlegające, zgodnie z ust. 1, spłacie do Funduszu Dopłat oraz środki z tytułu spłaty przypadającej na ten lokal części umorzenia na rachunek Funduszu Dopłat.
 
@@ -823,7 +824,7 @@ source: pdf
 
 **Art. 33j.**
 
-1. Zarząd nieruchomością wspólną stanowiącą współwłasność SIM jest wykonywany przez SIM jak zarząd powierzony, o którym mowa w art. 18 ust. 1 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688).
+1. Zarząd nieruchomością wspólną stanowiącą współwłasność SIM jest wykonywany przez SIM jak zarząd powierzony, o którym mowa w art. 18 ust. 1 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232).
 
 2. Większość właścicieli lokali wyodrębnionych na własność w budynku lub budynkach położonych w obrębie danej nieruchomości, obliczana według wielkości udziałów w nieruchomości wspólnej, może dokonać zmiany, ustalonego w trybie ust. 1, sposobu zarządu nieruchomością wspólną. Art. 18 ust. 2a ustawy z dnia 24 czerwca 1994 r. o własności lokali stosuje się odpowiednio.
 
@@ -837,7 +838,7 @@ source: pdf
 
 2. W przypadku, o którym mowa w ust. 1, bonifikata, o której mowa w art. 68 ust. 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami, może być udzielona do wysokości odpowiadającej iloczynowi ceny sprzedaży oraz wskaźnika, o którym mowa w art. 33h ust. 1.
 
-#### Rozdział 4c (uchylony)
+#### Rozdział 4c
 
 #### Rozdział 5 Zmiany w przepisach obowiązujących
 

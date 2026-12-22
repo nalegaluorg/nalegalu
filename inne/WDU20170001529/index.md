@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-07-20 |
 | Data wydania | 2017-08-11 |
-| Ostatnia zmiana | 2026-04-07 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001529) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/1529/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -45,7 +45,7 @@ source: pdf
 
 3. Przepisów ustawy nie stosuje się do nieruchomości oddanych w trwały zarząd na cele obronności i bezpieczeństwa państwa.
 
-4. Przepisów ustawy, z wyjątkiem przepisu art. 30, nie stosuje się do nieruchomości, o których mowa w art. 98 ust. 1 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747).
+4. Przepisów ustawy, z wyjątkiem przepisu art. 30, nie stosuje się do nieruchomości, o których mowa w art. 98 ust. 1 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531).
 
 **Art. 2.**
 
@@ -57,7 +57,9 @@ source: pdf
 
 4. KZN jest obowiązany do gospodarowania nieruchomościami wchodzącymi w skład Zasobu z zachowaniem szczególnej staranności oraz zgodnie z zasadami prawidłowej gospodarki.
 
-5. W celu realizacji zadań określonych w art. 5 ust. 1 KZN uprawniony jest do bezpłatnego wykorzystywania danych zgromadzonych w systemie ewidencji gruntów i budynków, o którym mowa w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824), oraz danych znajdujących się w zasobach Agencji Restrukturyzacji i Modernizacji Rolnictwa.
+5. W celu realizacji zadań określonych w art. 5 ust. 1 KZN uprawniony jest do bezpłatnego wykorzystywania danych zgromadzonych w systemie ewidencji gruntów i budynków, o którym mowa w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i
+
+- **1792)** , oraz danych znajdujących się w zasobach Agencji Restrukturyzacji i Modernizacji Rolnictwa.
 
 **Art. 3.**
 
@@ -65,7 +67,7 @@ source: pdf
 
 - **1)** (uchylony) 1a) cena nieruchomości – cenę nieruchomości ustaloną na podstawie wartości rynkowej określonej w operacie szacunkowym sporządzonym przez rzeczoznawcę majątkowego;
 - **2)** inwestycja mieszkaniowa – przedsięwzięcie, w wyniku którego powstanie budynek mieszkalny, w którym zostanie wyodrębnione przynajmniej jedno mieszkanie;
-- **3)** mieszkanie – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), znajdujący się w budynku mieszkalnym wielorodzinnym lub budynku mieszkalnym jednorodzinnym, albo budynek mieszkalny jednorodzinny w rozumieniu art. 3 pkt 2a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418), w którym nie wydzielono lokali mieszkalnych;
+- **3)** mieszkanie – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), znajdujący się w budynku mieszkalnym wielorodzinnym lub budynku mieszkalnym jednorodzinnym, albo budynek mieszkalny jednorodzinny w rozumieniu art. 3 pkt 2a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161), w którym nie wydzielono lokali mieszkalnych;
 - **4)** mieszkanie na wynajem – mieszkanie zrealizowane na nieruchomości pochodzącej z Zasobu, przeznaczone na wynajem na podstawie umowy najmu instytucjonalnego lub najmu instytucjonalnego z dojściem do własności albo będące przedmiotem spółdzielczego lokatorskiego prawa do lokalu mieszkalnego;
 - **5)** (uchylony)
 - **6)** (uchylony)
@@ -93,7 +95,7 @@ source: pdf
 
 **Art. 4.**
 
-1. KZN jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+1. KZN jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 2. Siedzibą KZN jest miasto stołeczne Warszawa.
 
@@ -143,15 +145,15 @@ source: pdf
 
 3. (uchylony)
 
-4. Do lokali mieszkalnych na wynajem utworzonych przez spółkę celową przy udziale finansowego wsparcia na podstawie ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2024 r. poz. 304 oraz z 2025 r. poz. 680), w zakresie kryteriów przeznaczania i zasad gospodarowania lokalami mieszkalnymi, stosuje się przepisy tej ustawy obowiązujące dla danego typu przedsięwzięcia, na które udzielane jest finansowe wsparcie.
+4. Do lokali mieszkalnych na wynajem utworzonych przez spółkę celową przy udziale finansowego wsparcia na podstawie ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r. poz. 511 i 986), w zakresie kryteriów przeznaczania i zasad gospodarowania lokalami mieszkalnymi, stosuje się przepisy tej ustawy obowiązujące dla danego typu przedsięwzięcia, na które udzielane jest finansowe wsparcie.
 
 5. W stosunku do lokali mieszkalnych na wynajem wchodzących w skład mieszkaniowego zasobu gminy utworzonych przez spółkę celową przy udziale finansowego wsparcia, o którym mowa w ust. 4, uprawnienia wynajmującego określone w ustawie z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725) przysługują gminie.
 
-6. KZN może podejmować współpracę z organizacją pozarządową lub podmiotami wymienionymi w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940), w celu tworzenia wspólnych przedsięwzięć, w szczególności o charakterze społecznym lub z zakresu ochrony środowiska naturalnego, społecznej odpowiedzialności biznesu i ładu korporacyjnego.
+6. KZN może podejmować współpracę z organizacją pozarządową lub podmiotami wymienionymi w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040), w celu tworzenia wspólnych przedsięwzięć, w szczególności o charakterze społecznym lub z zakresu ochrony środowiska naturalnego, społecznej odpowiedzialności biznesu i ładu korporacyjnego.
 
 **Art. 7a.**
 
-1. KZN, za zgodą ministra właściwego do spraw rozwoju regionalnego, może tworzyć społeczne inicjatywy mieszkaniowe, w formach, o których mowa w art. 23 ust. 1 pkt 1 i 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440 i 1635), albo przystępować do społecznych inicjatyw mieszkaniowych lub towarzystw budownictwa społecznego działających w tych formach.
+1. KZN, za zgodą ministra właściwego do spraw rozwoju regionalnego, może tworzyć społeczne inicjatywy mieszkaniowe, w formach, o których mowa w art. 23 ust. 1 pkt 1 i 2 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273 oraz z 2026 r. poz. 39 i 986), albo przystępować do społecznych inicjatyw mieszkaniowych lub towarzystw budownictwa społecznego działających w tych formach.
 
 2. Koszty związane z wynagrodzeniem reprezentującego KZN członka Rady Nadzorczej społecznej inicjatywy mieszkaniowej lub towarzystwa budownictwa społecznego ponosi KZN.
 
@@ -174,7 +176,7 @@ source: pdf
 - **1)** zajętych przez pas drogowy;
 - **2)** pokrytych śródlądowymi powierzchniowymi wodami płynącymi lub powierzchniowymi wodami stojącymi;
 - **3)** zajętych na prowadzenie działalności statutowej przez Pocztę Polską S.A., wykorzystywanych na świadczenie usług powszechnych;
-- **4)** zajętych pod infrastrukturę kolejową w rozumieniu art. 4 pkt 1 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731);
+- **4)** zajętych pod infrastrukturę kolejową w rozumieniu art. 4 pkt 1 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41, 815 i 912);
 - **5)** zajętych pod dworce kolejowe w rozumieniu art. 4 pkt 8a ustawy z dnia 28 marca 2003 r. o transporcie kolejowym.
 
 2. Wykazy nieruchomości, o których mowa w ust. 1, zawierają informacje o:
@@ -184,14 +186,12 @@ source: pdf
 - **3)** powierzchni nieruchomości według ewidencji gruntów i budynków;
 - **4)** przeznaczeniu nieruchomości ustalonym w miejscowym planie zagospodarowania przestrzennego, a w razie jego braku – w profilu funkcjonalnym strefy planistycznej obejmującej nieruchomość w planie ogólnym gminy;
 - **4a)** wydanych decyzjach o warunkach zabudowy i zagospodarowania terenu;
-- **5)** stanie prawnym nieruchomości, w szczególności o: z 2024 r. poz. 1112, 1881 i 1940), – ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2024 r. poz. 1464) i dotyczących zezwolenia na realizację inwestycji w zakresie lotniska użytku publicznego, – ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2024 r. poz. 1286 i 1881) i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej, – ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2025 r. poz. 311) i dotyczących lokalizacji regionalnej sieci szerokopasmowej, – ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2024 r. poz. 274 oraz z 2025 r. poz. 680) i dotyczących pozwolenia na realizację takich inwestycji, – ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2024 r. poz. 1410 i 1572 oraz z 2025 r. poz.
+- **5)** stanie prawnym nieruchomości, w szczególności o: z 2026 r. poz. 670, 875, 1097 i 1157), – ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2024 r. poz. 1464) i dotyczących zezwolenia na realizację inwestycji w zakresie lotniska użytku publicznego, – ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2025 r. poz. 1222) i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej, – ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562 i 815) i dotyczących lokalizacji regionalnej sieci szerokopasmowej, – ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2026 r. poz. 104 i 436) i dotyczących pozwolenia na realizację takich inwestycji, – ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156 oraz z 2026 r. poz. 1097) i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej, – ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199) i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, – ustawy z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską (Dz. U. z 2024 r. poz. 285) i realizacji inwestycji w zakresie budowy tej drogi wodnej, – ustawy z dnia 7 kwietnia 2017 r. o inwestycjach w zakresie budowy lub przebudowy toru wodnego Świnoujście – Szczecin do głębokości 12,5 metra (Dz. U. poz. 990) i realizacji inwestycji w zakresie toru wodnego Świnoujście – Szczecin, – ustawy z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie (Dz. U. z 2024 r. poz. 578 oraz z 2026 r. poz. 781), – ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących, – ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym (Dz. U. z 2024 r. poz. 1839),
     - **a)** ograniczonych prawach rzeczowych ustanowionych na nieruchomości, w tym hipotekach,
     - **b)** użytkowaniu wieczystym,
     - **c)** umowach i porozumieniach dotyczących nieruchomości lub jej części, w tym umowach zawartych przez właściwy organ,
     - **d)** zgłoszonych roszczeniach wobec nieruchomości lub jej części, w których właściwy organ reprezentuje Skarb Państwa jako stronę lub jest świadkiem, lub posiada o nich informacje,
-    - **e)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach administracyjnych, w tym prowadzonych na podstawie przepisów: – ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, – ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311) i dotyczących zezwolenia na realizację inwestycji drogowej, – ustawy z dnia 28 marca 2003 r. o transporcie kolejowym i dotyczących lokalizacji linii kolejowej, – ustawy z dnia 7 września 2007 r. o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 (Dz. U. z 2020 r. poz. 2008) i dotyczących lokalizacji przedsięwzięć Euro 2012, – ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U.
-
-- **393)** i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej, – ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199) i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, – ustawy z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską (Dz. U. z 2024 r. poz. 285) i realizacji inwestycji w zakresie budowy tej drogi wodnej, – ustawy z dnia 7 kwietnia 2017 r. o inwestycjach w zakresie budowy lub przebudowy toru wodnego Świnoujście – Szczecin do głębokości 12,5 metra (Dz. U. poz. 990) i realizacji inwestycji w zakresie toru wodnego Świnoujście – Szczecin, – ustawy z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie (Dz. U. z 2024 r. poz. 578), – ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących, – ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym (Dz. U. z 2024 r. poz. 1839),
+    - **e)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach administracyjnych, w tym prowadzonych na podstawie przepisów: – ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, – ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311) i dotyczących zezwolenia na realizację inwestycji drogowej, – ustawy z dnia 28 marca 2003 r. o transporcie kolejowym i dotyczących lokalizacji linii kolejowej, – ustawy z dnia 7 września 2007 r. o przygotowaniu finałowego turnieju Mistrzostw Europy w Piłce Nożnej UEFA EURO 2012 (Dz. U. z 2020 r. poz. 2008 oraz z 2026 r. poz. 160) i dotyczących lokalizacji przedsięwzięć Euro 2012, – ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U.
     - **f)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach sądowych, w których właściwy organ reprezentuje Skarb Państwa jako stronę lub jest świadkiem, lub posiada o nich informacje,
     - **g)** podstawie prawnej nabycia nieruchomości, o ile jest znana;
 
@@ -209,10 +209,9 @@ source: pdf
 - **5)** jest położona:
     - **a)** na obszarach szczególnego zagrożenia powodzią,
     - **b)** na terenach osuwisk oraz terenach zagrożonych ruchami masowymi ziemi,
-    - **c)** w odległości od elektrowni wiatrowej, innej niż mikroinstalacja odnawialnego źródła energii, mniejszej niż dziesięcio-krotność całkowitej wysokości tej elektrowni, w rozumieniu przepisów dotyczących lokalizacji i realizacji elektrowni wiatrowych,
+    - **c)** w odległości od elektrowni wiatrowej, innej niż mikroinstalacja odnawialnego źródła energii, mniejszej niż dziesięciokrotność całkowitej wysokości tej elektrowni, w rozumieniu przepisów dotyczących lokalizacji i realizacji elektrowni wiatrowych,
     - **d)** na obszarze parku narodowego, rezerwatu przyrody, parku krajobrazowego, na obszarze chronionego krajobrazu lub na terenie obszaru Natura 2000,
-    - **e)** na obszarze rewitalizacji lub w jego sąsiedztwie,
-    - **f)** na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,
+    - **e)** na obszarze rewitalizacji lub w jego sąsiedztwie, [f) na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,]
     - **g)** w odległości mniejszej niż bezpieczna odległość od zakładu stwarzającego zagrożenie wystąpienia poważnej awarii przemysłowej.
 
 4. Wykazy nieruchomości, o których mowa w ust. 1, zawierają również informacje o tym, czy korzystanie z nieruchomości wiąże się z korzystaniem z pomocy finansowej pochodzącej ze środków finansowych Unii Europejskiej, o ile dane takie są dostępne dla właściwego organu sporządzającego wykaz.
@@ -269,7 +268,7 @@ source: pdf
 
 **Art. 13a.** W odniesieniu do nieruchomości, o których mowa w art. 11, którymi gospodaruje starosta, Prezes KZN występuje do wojewody właściwego ze względu na miejsce położenia nieruchomości, zwanego dalej „wojewodą”, z wnioskiem o rozstrzygnięcie sprawy przekazania nieruchomości do Zasobu. Rozstrzygnięcie wojewody przekazywane jest Prezesowi KZN oraz właściwemu organowi. W przypadku rozstrzygnięcia nakazującego przekazanie nieruchomości, KZN sporządza protokół zdawczo-odbiorczy, który stanowi podstawę przekazania nieruchomości do Zasobu. W tym przypadku protokół zdawczo-odbiorczy podpisuje wojewoda w zastępstwie właściwego organu. Przepis ust. 2 stosuje się odpowiednio.
 
-**Art. 14.** Do przedstawienia stanowiska, o którym mowa w art. 11, sporządzenia opinii, o której mowa w art. 12 ust. 1, i wydania rozstrzygnięć, o których mowa w art. 13 ust. 3 i art. 13a, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) oraz ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685).
+**Art. 14.** Do przedstawienia stanowiska, o którym mowa w art. 11, sporządzenia opinii, o której mowa w art. 12 ust. 1, i wydania rozstrzygnięć, o których mowa w art. 13 ust. 3 i art. 13a, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) oraz ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 **Art. 15.** (uchylony)
 
@@ -380,7 +379,7 @@ source: pdf
 
 **Art. 22b.**
 
-1. Przekazanie nieruchomości do Zasobu przez spółkę Skarbu Państwa następuje na podstawie protokołu przekazania nieruchomości spisanego na wniosek KZN i zawierającego oświadczenie przedstawiciela KZN o przyjęciu nieruchomości do Zasobu. Protokół przekazania nieruchomości spisuje się w formie aktu notarialnego. Przepisy art. 92 § 4 i 4 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2024 r. poz. 1001 oraz z 2025 r. poz. 479) stosuje się odpowiednio.
+1. Przekazanie nieruchomości do Zasobu przez spółkę Skarbu Państwa następuje na podstawie protokołu przekazania nieruchomości spisanego na wniosek KZN i zawierającego oświadczenie przedstawiciela KZN o przyjęciu nieruchomości do Zasobu. Protokół przekazania nieruchomości spisuje się w formie aktu notarialnego. Przepisy art. 92 § 4 i 4 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i 1099) stosuje się odpowiednio.
 
 2. Protokół przekazania nieruchomości zawiera w szczególności oznaczenie nieruchomości według numeru księgi wieczystej i oznaczenie stron, zgodnie z treścią protokołu zdawczo-odbiorczego oraz postanowienia w zakresie przekazania prawa własności i innych praw rzeczowych na rzecz Skarbu Państwa i powierzenia wykonywania tych praw KZN.
 
@@ -486,7 +485,7 @@ source: pdf
 
 **Art. 30a.**
 
-1. KZN przysługuje prawo pierwokupu na rzecz Skarbu Państwa nieruchomości stanowiącej własność lub przedmiot użytkowania wieczystego państwowej osoby prawnej, o której mowa w art. 3 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940).
+1. KZN przysługuje prawo pierwokupu na rzecz Skarbu Państwa nieruchomości stanowiącej własność lub przedmiot użytkowania wieczystego państwowej osoby prawnej, o której mowa w art. 3 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
 2. Prawo pierwokupu, o którym mowa w ust. 1, nie przysługuje w przypadku sprzedaży:
 
@@ -529,7 +528,7 @@ source: pdf
 - **1)** udostępnienia przez KZN dokumentów związanych z działalnością KZN, w tym gospodarowaniem nieruchomościami wchodzącymi w skład Zasobu, lub ich kopii;
 - **2)** przekazania wszelkich informacji i wyjaśnień dotyczących działalności Prezesa KZN i Rady Nadzorczej oraz pracowników Biura.
 
-5. Minister właściwy do spraw rozwoju regionalnego, przedstawiając żądanie, o którym mowa w ust. 4, wskazuje termin jego wykonania, nie krótszy niż 14 dni od dnia otrzymania żądania.
+5. Minister właściwy do spraw rozwoju regionalnego, przedstawiając żądanie, o którym mowa w ust. 4, wskazuje termin jego wykonania, niekrótszy niż 14 dni od dnia otrzymania żądania.
 
 6. (uchylony)
 
@@ -563,7 +562,7 @@ source: pdf
 
 8. Minister właściwy do spraw rozwoju regionalnego określi, w drodze rozporządzenia, wysokość wynagrodzenia członków Rady Nadzorczej za udział w jej pracach, mając na względzie zapewnienie proporcjonalności wysokości tego wynagrodzenia do zakresu i charakteru powierzonych obowiązków oraz efektywność prac Rady Nadzorczej, z uwzględnieniem przepisów o wynagrodzeniu członków rad nadzorczych spółek Skarbu Państwa.
 
-9. Członkom Rady Nadzorczej zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277).
+9. Członkom Rady Nadzorczej zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 10. Członkowie Rady Nadzorczej pobierają wynagrodzenie na zasadach określonych w art. 8 pkt 8 ustawy z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi (Dz. U. z 2019 r. poz. 2136), z tym że wysokość wynagrodzenia ustala minister, o którym mowa w ust. 4.
 
@@ -610,7 +609,7 @@ source: pdf
 - **4)** ustanawianie hipotek, w celu zabezpieczenia zobowiązań finansowych KZN, na nieruchomościach wchodzących w skład Zasobu, gdy wartość nieruchomości przekracza 4 000 000 zł;
 - **5)** nabywanie nieruchomości przez KZN na rzecz Skarbu Państwa;
 - **6)** nabywanie nieruchomości na własność KZN z przeznaczeniem na siedzibę KZN;
-- **7)** tworzenie przez KZN spółek celowych, w tym spółek tworzonych na podstawie ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637);
+- **7)** tworzenie przez KZN spółek celowych, w tym spółek tworzonych na podstawie ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426);
 - **8)** wnoszenie nieruchomości jako aportu do spółek, o których mowa w art. 7 ust. 1;
 - **9)** tworzenie przez KZN społecznych inicjatyw mieszkaniowych;
 - **10)** obejmowanie przez KZN udziałów lub akcji w społecznych inicjatywach mieszkaniowych lub towarzystwach budownictwa społecznego;
@@ -660,12 +659,12 @@ source: pdf
 
 7. Członek Rady Nadzorczej oraz osoba, o której mowa w ust. 6, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-8. W toku naboru Rada Nadzorcza wyłania nie więcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw rozwoju regionalnego w celu dokonania wyboru jednego kandydata.
+8. W toku naboru Rada Nadzorcza wyłania niewięcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw rozwoju regionalnego w celu dokonania wyboru jednego kandydata.
 
 9. Z przeprowadzonego naboru Rada Nadzorcza sporządza protokół zawierający:
 
 - **1)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **2)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w informacji o naborze;
+- **2)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w informacji o naborze;
 - **3)** informację o sposobach oceny kandydatów;
 - **4)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata.
 
@@ -675,11 +674,11 @@ source: pdf
 
 - **1)** nazwę i adres KZN;
 - **2)** określenie stanowiska, na które był prowadzony nabór;
-- **3)** imiona i nazwiska wybranych kandydatów oraz ich miejsca zamieszkania w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237) albo informację o niewyłonieniu kandydata.
+- **3)** imiona i nazwiska wybranych kandydatów oraz ich miejsca zamieszkania w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) albo informację o niewyłonieniu kandydata.
 
 12. Umieszczenie w Biuletynie Informacji Publicznej urzędu obsługującego ministra właściwego do spraw rozwoju regionalnego ogłoszenia o naborze oraz informacji o wyniku naboru jest bezpłatne.
 
-13. Do Prezesa KZN stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499) dotyczące pracowników agencji państwowych zajmujących stanowiska prezesa, wiceprezesa, dyrektora zespołu, dyrektora oddziału terenowego i jego zastępcy lub stanowiska równorzędne.
+13. Do Prezesa KZN stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499 oraz z 2026 r. poz. 160, 177 i 1003) dotyczące pracowników agencji państwowych zajmujących stanowiska prezesa, wiceprezesa, dyrektora zespołu, dyrektora oddziału terenowego i jego zastępcy lub stanowiska równorzędne.
 
 14. Funkcji Prezesa KZN nie można łączyć z zatrudnieniem w administracji rządowej albo samorządowej, a także z mandatem posła, senatora albo radnego jednostki samorządu terytorialnego.
 
@@ -714,8 +713,8 @@ source: pdf
 - **13)** podejmowanie czynności w zakresie opracowywania analiz i ocen efektywności funkcjonowania KZN;
 - **14)** podejmowanie czynności w zakresie prowadzenia, we współpracy z instytutami naukowymi nadzorowanymi przez ministra właściwego do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, działań analitycznych i popularyzujących innowacyjne rozwiązania w zakresie mieszkalnictwa, gospodarki nieruchomościami, budownictwa, planowania i zagospodarowania przestrzennego oraz rewitalizacji, w tym również na zlecenie ministra właściwego do spraw rozwoju regionalnego;
 - **15)** kierowanie wniosków w sprawach dotyczących rozstrzygnięć, o których mowa w art. 13 ust. 1 i w art. 27 ust. 2;
-- **16)** przedstawianie Radzie Nadzorczej do zatwierdzenia kwartalnych sprawozdań z wykonanych czynności kontrolnych nie później niż po upływie 45 dni po kwartale, którego dotyczy sprawozdanie;
-- **17)** przedstawianie ministrowi właściwemu do spraw rozwoju regionalnego kwartalnych sprawozdań z wykonanych czynności kontrolnych, zatwierdzonych przez Radę Nadzorczą, nie później niż po upływie 60 dni po kwartale, którego dotyczy sprawozdanie;
+- **16)** przedstawianie Radzie Nadzorczej do zatwierdzenia kwartalnych sprawozdań z wykonanych czynności kontrolnych niepóźniej niż po upływie 45 dni po kwartale, którego dotyczy sprawozdanie;
+- **17)** przedstawianie ministrowi właściwemu do spraw rozwoju regionalnego kwartalnych sprawozdań z wykonanych czynności kontrolnych, zatwierdzonych przez Radę Nadzorczą, niepóźniej niż po upływie 60 dni po kwartale, którego dotyczy sprawozdanie;
 - **18)** zamieszczanie w Biuletynie Informacji Publicznej KZN informacji o nabyciu i zbyciu nieruchomości wchodzących w skład Zasobu;
 - **19)** określanie i przedstawienie Prezesowi Urzędu Komunikacji Elektronicznej warunków zapewnienia dostępu, o którym mowa w art. 30 ust. 1 i 3 ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych, oraz umieszczania na nieruchomości obiektów i urządzeń, o którym mowa w art. 33 ust. 1 tej ustawy.
 
@@ -731,7 +730,7 @@ source: pdf
 
 1. Prezes KZN reprezentuje KZN na zewnątrz.
 
-2. Prezes KZN działa przy pomocy zastępców Prezesa KZN w liczbie nie większej niż dwóch. Zastępców Prezesa KZN powołuje i odwołuje minister właściwy do spraw rozwoju regionalnego.
+2. Prezes KZN działa przy pomocy zastępców Prezesa KZN w liczbie niewiększej niż dwóch. Zastępców Prezesa KZN powołuje i odwołuje minister właściwy do spraw rozwoju regionalnego.
 
 3. Powołanie, o którym mowa w ust. 2, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
@@ -782,7 +781,7 @@ source: pdf
 
 8. Protokół, o którym mowa w ust. 7, zawiera w szczególności:
 
-- **1)** określenie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy nie więcej niż 5 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **1)** określenie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy niewięcej niż 5 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **2)** informację o zastosowanych metodach i technikach naboru;
 - **3)** uzasadnienie dokonanego wyboru.
 
@@ -861,7 +860,7 @@ source: pdf
 
 **Art. 45.**
 
-1. Roczne sprawozdanie finansowe KZN opracowane przez Prezesa KZN podlega badaniu przez firmę audytorską, zgodnie z wymogami przeprowadzania badań określonymi w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863) i ustawie z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2024 r. poz. 1035 i 1863).
+1. Roczne sprawozdanie finansowe KZN opracowane przez Prezesa KZN podlega badaniu przez firmę audytorską, zgodnie z wymogami przeprowadzania badań określonymi w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644) i ustawie z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640 i 644).
 
 2. Prezes KZN przedstawia ministrowi, o którym mowa w art. 31 ust. 3:
 
@@ -958,9 +957,8 @@ source: pdf
     - **b)** podnoszenie walorów gospodarczych nieruchomości wchodzących w skład Zasobu, w tym podejmowanie działań, których wynikiem będzie przygotowanie nieruchomości do zabudowy, w szczególności przez podział nieruchomości lub scalenie i podział nieruchomości adekwatny do jej przyszłej funkcji lub realizację uzbrojenia technicznego, ba) pokrycie kosztów tworzenia spółek, o których mowa w art. 7 ust. 1, oraz tworzenia społecznych inicjatyw mieszkaniowych i przystępowania do społecznych inicjatyw mieszkaniowych lub towarzystw budownictwa społecznego,
     - **c)** pokrycie kosztów realizacji uzbrojenia technicznego nieruchomości przekazanych do KZN lub nabytych przez KZN na rzecz Skarbu Państwa,
     - **d)** finansowanie lub współfinansowanie realizacji uzbrojenia technicznego służącego nieruchomościom przeznaczonym na cele mieszkaniowego zasobu gminy lub budownictwa czynszowego,
-    - **e)** dofinansowanie Funduszu Dopłat, o którym mowa w ustawie z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2024 r. poz. 1368 i
+    - **e)** dofinansowanie Funduszu Dopłat, o którym mowa w ustawie z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224 oraz z 2026 r. poz. 635), oraz Funduszu Termomodernizacji i Remontów, o którym mowa w ustawie z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2026 r. poz. 920) – z tym że środki gromadzone na Funduszu Społecznej Inicjatywy Mieszkaniowej KZN przeznacza się wyłącznie na realizację zadań, o których mowa w art. 5 ust. 1 pkt 5;
 
-- **1473)** , oraz Funduszu Termomodernizacji i Remontów, o którym mowa w ustawie z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2024 r. poz. 1446, 1473, 1572, 1635 i 1940 oraz z 2025 r. poz. 680) – z tym że środki gromadzone na Funduszu Społecznej Inicjatywy Mieszkaniowej KZN przeznacza się wyłącznie na realizację zadań, o których mowa w art. 5 ust. 1 pkt 5;
 - **2)** pokrycie kosztów funkcjonowania KZN.
 
 2. Przeznaczając środki KZN na finansowanie lub współfinansowanie realizacji uzbrojenia technicznego służącego nieruchomościom przeznaczonym na cele mieszkaniowego zasobu gminy lub budownictwa czynszowego, uwzględnia się przyczynienie się tej realizacji do istotnego, na danym obszarze, zwiększenia liczby mieszkań wchodzących w skład mieszkaniowego zasobu gminy lub realizowanych w ramach budownictwa czynszowego lub do istotnego zmniejszenia się liczby mieszkań wchodzących w skład mieszkaniowego zasobu gminy lub realizowanych w ramach budownictwa czynszowego o poziomie wyposażenia nieodpowiadającemu warunkom technicznym dla pomieszczeń mieszkalnych, przyczynienie się do zwiększenia efektywności realizacji programów rewitalizacji w danej gminie, a także występujące na danym obszarze istotne trudności w uzyskaniu mieszkania z mieszkaniowego zasobu gminy, w szczególności, gdy prognozowany czas oczekiwania na mieszkanie z mieszkaniowego zasobu gminy przekracza 5 lat.
@@ -972,7 +970,7 @@ source: pdf
 - **1)** w celu realizacji inwestycji mieszkaniowej, w wyniku której powstaną lokale wchodzące w skład mieszkaniowego zasobu gminy;
 - **2)** w celu realizacji działań rewitalizacyjnych;
 - **3)** na cele związane z realizacją inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych;
-- **4)** w celu umożliwienia realizacji miejscowego planu odbudowy, o którym mowa w ustawie z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2024 r. poz. 1190, 1473 i 1717 oraz z 2025 r. poz. 680);
+- **4)** w celu umożliwienia realizacji miejscowego planu odbudowy, o którym mowa w ustawie z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2025 r. poz. 1094);
 - **5)** w celu finansowania lub współfinansowania realizacji uzbrojenia technicznego, w tym uzbrojenia technicznego służącego nieruchomościom przeznaczonym na cele mieszkaniowego zasobu gminy lub budownictwa czynszowego;
 - **6)** w celu realizacji zadań, o których mowa w art. 5 ust. 1, w szczególności w celu realizacji inwestycji mieszkaniowej.
 
@@ -1068,14 +1066,14 @@ source: pdf
 - **4)** w celu umożliwienia realizacji miejscowego planu odbudowy, o którym mowa w ustawie z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu;
 - **5)** jeżeli są przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele związane z realizacją inwestycji infrastrukturalnych służących wykonywaniu zadań własnych w zakresie wodociągów i zaopatrzenia w wodę, kanalizacji, usuwania i oczyszczania ścieków komunalnych, utrzymania czystości i porządku oraz urządzeń sanitarnych, wysypisk i unieszkodliwiania odpadów komunalnych, ochrony zdrowia, pomocy społecznej, edukacji publicznej, kultury i kultury fizycznej, zakładania lub rozszerzania cmentarzy komunalnych albo jeżeli położony jest na nich cmentarz;
 - **6)** jeżeli są przeznaczone w miejscowym planie zagospodarowania przestrzennego pod drogi gminne, powiatowe i wojewódzkie oraz zajęte na te cele;
-- **7)** w celu realizacji zadań, o których mowa w art. 7 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2024 r. poz. 1465, 1572, 1907 i 1940), art. 4 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2024 r. poz. 107 i 1907) oraz art. 14 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2025 r. poz. 581).
+- **7)** w celu realizacji zadań, o których mowa w art. 7 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 4 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912) oraz art. 14 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720).
 - **8)** (uchylony)
 
 2. Nieruchomości wchodzące w skład Zasobu mogą być również przedmiotem umowy o nieodpłatnym przekazaniu nieruchomości jednostce samorządu terytorialnego lub związkowi jednostek samorządu terytorialnego w celu realizacji na tej nieruchomości:
 
 - **1)** przedsięwzięcia mającego na celu utworzenie mieszkań treningowych lub wspomaganych, noclegowni, schroniska dla bezdomnych lub ogrzewalni;
 - **2)** obiektów infrastruktury technicznej lub infrastruktury społecznej, rozumianej jako obiekty budowlane służące realizacji celów publicznych w zakresie pomocy społecznej, edukacji i wychowania, kultury, zdrowia i sportu oraz tereny zieleni publicznej – wraz z terenami, obiektami i urządzeniami niezbędnymi do ich funkcjonowania;
-- **3)** inwestycji uzupełniającej, o której mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680).
+- **3)** inwestycji uzupełniającej, o której mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912).
 
 3. W przypadku zbycia lub przeznaczenia nieruchomości na inny cel, niż określony w umowie, przed upływem 10 lat od dnia jej nieodpłatnego przekazania, KZN występuje do jednostki samorządu terytorialnego, związku jednostek samorządu terytorialnego lub spółki celowej z wyłącznym udziałem jednostki samorządu terytorialnego z żądaniem zwrotu wartości rynkowej nieruchomości, określonej na dzień żądania. KZN może odstąpić od żądania zwrotu, jeżeli nieruchomość zostanie zbyta lub przeznaczona na cele publiczne.
 
@@ -1112,7 +1110,7 @@ source: pdf
 - **1)** oznaczenie nieruchomości wnoszonej przez KZN jako wkład niepieniężny w celu pokrycia całości albo części udziałów lub akcji lub określenie wysokości przeznaczonych na ten cel środków Funduszu;
 - **2)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego;
 - **3)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby wychowujące przynajmniej jedno własne lub przysposobione dziecko, o którym mowa w art. 7 ust. 1a ustawy z dnia 27 września 2013 r. o pomocy państwa w nabyciu pierwszego mieszkania przez młodych ludzi (Dz. U. z 2022 r. poz. 2628);
-- **4)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby starsze w rozumieniu art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834);
+- **4)** planowaną liczbę lokali mieszkalnych, które zostaną utworzone w wyniku realizacji przedsięwzięcia inwestycyjno-budowlanego, których pierwszymi najemcami będą osoby starsze w rozumieniu art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986);
 - **5)** zobowiązanie społecznej inicjatywy mieszkaniowej lub towarzystwa budownictwa społecznego do wykorzystania nieruchomości wniesionej przez KZN jako wkład niepieniężny, w celu związanym z realizacją inwestycji mieszkaniowej, w której co najmniej 80 % powierzchni użytkowej mieszkań będą stanowiły mieszkania na wynajem;
 - **6)** termin realizacji inwestycji mieszkaniowej lub uzbrojenia technicznego;
 - **7)** postanowienia przewidujące ograniczenia w zbyciu nieruchomości wnoszonej jako aport do społecznych inicjatyw mieszkaniowych lub towarzystw budownictwa społecznego, w tym okres, w którym nie można zbyć nieruchomości oraz dokonać zmiany przeznaczenia nieruchomości.
@@ -1192,9 +1190,9 @@ source: pdf
 
 4. Ogłoszenie o przetargu, o którym mowa w art. 53, zawiera również informacje o wydanych decyzjach o warunkach zabudowy i zagospodarowania terenu oraz decyzjach o pozwoleniu na budowę.
 
-5. Cenę nieruchomości ustala się w wysokości nie niższej niż wartość nieruchomości określona przez rzeczoznawcę majątkowego.
+5. Cenę nieruchomości ustala się w wysokości nieniższej niż wartość nieruchomości określona przez rzeczoznawcę majątkowego.
 
-6. Wysokość wadium ustala Prezes KZN w wysokości nie niższej niż 5 % ceny wywoławczej i nie wyższej niż 10 % tej ceny.
+6. Wysokość wadium ustala Prezes KZN w wysokości nieniższej niż 5 % ceny wywoławczej i niewyższej niż 10 % tej ceny.
 
 7. Wadium nie podlega zwrotowi:
 
@@ -1220,7 +1218,7 @@ source: pdf
 - **1)** pracownicy Biura.
 - **2)** (uchylony)
 
-3. W skład komisji przetargowej wchodzą nie mniej niż 3 osoby.
+3. W skład komisji przetargowej wchodzą niemniej niż 3 osoby.
 
 4. Do każdego przetargu powołuje się odrębną komisję przetargową.
 
@@ -1252,9 +1250,9 @@ source: pdf
 
 3. Złożone oferty są sprawdzane pod względem spełnienia wymogów, o których mowa w ust. 1 i 2.
 
-4. Jeżeli pierwszy przetarg zakończył się wynikiem negatywnym, w okresie nie krótszym niż 30 dni, ale nie dłuższym niż 2 miesiące, licząc od dnia jego zamknięcia, Prezes KZN ogłasza drugi przetarg.
+4. Jeżeli pierwszy przetarg zakończył się wynikiem negatywnym, w okresie niekrótszym niż 30 dni, ale niedłuższym niż 2 miesiące, licząc od dnia jego zamknięcia, Prezes KZN ogłasza drugi przetarg.
 
-5. Jeżeli drugi przetarg zakończył się wynikiem negatywnym, Prezes KZN w okresie nie krótszym niż 30 dni, ale nie dłuższym niż 2 miesiące, licząc od dnia jego zamknięcia, może ogłaszać kolejne przetargi.
+5. Jeżeli drugi przetarg zakończył się wynikiem negatywnym, Prezes KZN w okresie niekrótszym niż 30 dni, ale niedłuższym niż 2 miesiące, licząc od dnia jego zamknięcia, może ogłaszać kolejne przetargi.
 
 6. Organizując kolejne przetargi, KZN może obniżyć cenę wywoławczą nieruchomości ustaloną przy ogłoszeniu pierwszego przetargu, lecz cena ta nie może być niższa niż 70 % wartości nieruchomości.
 
@@ -1283,7 +1281,7 @@ source: pdf
     - **c)** obowiązek przedkładania KZN informacji, o których mowa w art. 101,
     - **d)** obowiązki informacyjne wobec przyszłych najemców związane z planowanym przedsięwzięciem;
 
-- **11)** kary umowne za niewykonanie lub nienależyte wykonanie umowy w wysokości nie niższej niż 10 % wartości nieruchomości stanowiącej przedmiot umowy;
+- **11)** kary umowne za niewykonanie lub nienależyte wykonanie umowy w wysokości nieniższej niż 10 % wartości nieruchomości stanowiącej przedmiot umowy;
 - **12)** okres, na jaki zawierana jest umowa.
 
 2. (uchylony)
@@ -1358,7 +1356,7 @@ source: pdf
 
 3. Sumy hipotek, o których mowa w ust. 2, nie mogą łącznie przekroczyć kwoty 350 000 000 zł.
 
-#### Rozdział 6
+#### Rozdział 6 (uchylony)
 
 #### Rozdział 7 (uchylony)
 
@@ -1451,11 +1449,11 @@ source: pdf
 
 **Art. 107.**
 
-1. Prezes KZN przedstawia Radzie Nadzorczej do zatwierdzenia kwartalne sprawozdania z wykonanych czynności kontrolnych nie później niż po upływie 45 dni po kwartale, którego dotyczy sprawozdanie.
+1. Prezes KZN przedstawia Radzie Nadzorczej do zatwierdzenia kwartalne sprawozdania z wykonanych czynności kontrolnych niepóźniej niż po upływie 45 dni po kwartale, którego dotyczy sprawozdanie.
 
-2. Prezes KZN przedstawia ministrowi właściwemu do spraw rozwoju regionalnego kwartalne sprawozdania z wykonanych czynności kontrolnych, zatwierdzone przez Radę Nadzorczą, nie później niż po upływie 60 dni po kwartale, którego dotyczy sprawozdanie.
+2. Prezes KZN przedstawia ministrowi właściwemu do spraw rozwoju regionalnego kwartalne sprawozdania z wykonanych czynności kontrolnych, zatwierdzone przez Radę Nadzorczą, niepóźniej niż po upływie 60 dni po kwartale, którego dotyczy sprawozdanie.
 
-#### Rozdział 9
+#### Rozdział 9 (uchylony)
 
 #### Rozdział 10 Zmiany w przepisach obowiązujących
 
@@ -1493,7 +1491,7 @@ source: pdf
 
 **Art. 134.** Pełnomocnik w terminie miesiąca od dnia wejścia w życie niniejszego artykułu sporządza i przedstawia do zatwierdzenia ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa projekt planu finansowego KZN na okres od dnia wejścia w życie ustawy do dnia 31 grudnia 2017 r.
 
-**Art. 135.** Prezes KZN, nie później niż w terminie 2 miesięcy od dnia powołania, przedstawia Radzie Nadzorczej do uchwalenia pierwszy, po utworzeniu KZN, program gospodarowania nieruchomościami wchodzącymi w skład Zasobu, uzgodniony z ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
+**Art. 135.** Prezes KZN, niepóźniej niż w terminie 2 miesięcy od dnia powołania, przedstawia Radzie Nadzorczej do uchwalenia pierwszy, po utworzeniu KZN, program gospodarowania nieruchomościami wchodzącymi w skład Zasobu, uzgodniony z ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
 
 **Art. 136.**
 

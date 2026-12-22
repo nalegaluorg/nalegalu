@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-12-02 |
 | Data wydania | 2021-12-17 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-10-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210002333) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/2333/text.pdf) |
 
 **Art. 1.** Ustawa określa zasady:
@@ -44,10 +44,10 @@ source: pdf
 
 4. Przychodami Funduszu są:
 
-- **1)** wpływy z kar pieniężnych, o których mowa w art. 73–73c ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20 i 252);
+- **1)** wpływy z kar pieniężnych, o których mowa w art. 73–73c ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252, 815, 1003 i 1206);
 - **1a)** wpływy z kar pieniężnych, o których mowa w art. 33 ustawy z dnia 25 czerwca 2025 r. o krajowym systemie certyfikacji cyberbezpieczeństwa (Dz. U. poz. 1017);
-- **1b)** wpływy z kar pieniężnych, o których mowa w art. 101 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. z 2019 r. poz. 1781 oraz z 2026 r. poz. 252);
-- **1c)** wpływy z kar pieniężnych, o których mowa w art. 6zzr ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574 i 815);
+- **1b)** wpływy z kar pieniężnych, o których mowa w art. 101 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. z 2019 r. poz. 1781 oraz z 2026 r. poz. 252, 548 i 1003);
+- **1c)** wpływy z kar pieniężnych, o których mowa w art. 6zzr ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574, 815 i 1206);
 - **2)** środki, o których mowa w ust. 6 i 8;
 - **3)** dotacje z budżetu państwa;
 - **4)** inne przychody.
@@ -58,7 +58,7 @@ source: pdf
 
 7. Koszty obsługi Funduszu są finansowane z budżetu państwa, z części, której dysponentem jest minister właściwy do spraw informatyzacji.
 
-8. Minister właściwy do spraw informatyzacji może przekazać, w drodze decyzji, część środków z Funduszu Szerokopasmowego, o którym mowa w art. 16a ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2024 r. poz. 604, 834 i 1222), do Funduszu, informując o tym ministra właściwego do spraw finansów publicznych. Decyzja, o której mowa w zdaniu pierwszym, nie jest decyzją administracyjną w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+8. Minister właściwy do spraw informatyzacji może przekazać, w drodze decyzji, część środków z Funduszu Szerokopasmowego, o którym mowa w art. 16a ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562 i 815), do Funduszu, informując o tym ministra właściwego do spraw finansów publicznych. Decyzja, o której mowa w zdaniu pierwszym, nie jest decyzją administracyjną w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 9. Warunkiem ubiegania się o wsparcie ze środków Funduszu na wypłatę świadczenia teleinformatycznego jest realizacja przez osoby, o których mowa w art. 5, zadań zmierzających do zapewnienia bezpieczeństwa systemów teleinformatycznych przed cyberzagrożeniami.
 
@@ -104,7 +104,7 @@ source: pdf
 
 1. Minister właściwy do spraw informatyzacji przekazuje spełniający wymagania formalne wniosek, o którym mowa w art. 3 ust. 1, do Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa.
 
-2. Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa, nie później niż do dnia 31 grudnia roku poprzedzającego wypłatę świadczenia teleinformatycznego, o którym mowa w art. 5, wydaje opinię w przedmiocie wniosku w zakresie maksymalnej kwoty prognozowanych kosztów związanych z przyznaniem świadczenia teleinformatycznego.
+2. Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa, niepóźniej niż do dnia 31 grudnia roku poprzedzającego wypłatę świadczenia teleinformatycznego, o którym mowa w art. 5, wydaje opinię w przedmiocie wniosku w zakresie maksymalnej kwoty prognozowanych kosztów związanych z przyznaniem świadczenia teleinformatycznego.
 
 3. Minister właściwy do spraw informatyzacji przekazuje z Funduszu środki na wypłatę świadczenia teleinformatycznego, o którym mowa w art. 5, na dany rok kalendarzowy w terminie wskazanym przez wnioskodawcę we wniosku, po uzyskaniu pozytywnej opinii Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa.
 
@@ -119,7 +119,7 @@ source: pdf
 **Art. 5.** Dodatek do wynagrodzenia za pracę, a w przypadku funkcjonariuszy i żołnierzy zawodowych świadczenie pieniężne, zwane dalej „świadczeniem teleinformatycznym”, może być przyznane osobom realizującym zadania:
 
 - **1)** w CSIRT MON, CSIRT NASK, CSIRT GOV, CSIRT sektorowych, organach właściwych do spraw cyberbezpieczeństwa lub w urzędzie obsługującym Pełnomocnika Rządu do Spraw Cyberbezpieczeństwa, o których mowa odpowiednio w art. 26, art. 41, art. 44 lub art. 60 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa,
-- **2)** w zakresie zapewnienia cyberbezpieczeństwa w: o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i 1863),
+- **2)** w zakresie zapewnienia cyberbezpieczeństwa w:
     - **a)** Agencji Bezpieczeństwa Wewnętrznego,
     - **b)** Agencji Wywiadu,
     - **c)** Centralnym Biurze Antykorupcyjnym,
@@ -140,14 +140,14 @@ source: pdf
     - **r)** Instytucie Kolejnictwa w Warszawie,
     - **s)** Instytucie Meteorologii i Gospodarki Wodnej – Państwowym Instytucie Badawczym,
     - **t)** Instytucie Transportu Samochodowego w Warszawie,
-    - **u)** jednostkach organizacyjnych Krajowej Administracji Skarbowej, o których mowa w art. 36 ust. 1 pkt 3 i 5 ustawy z dnia 16 listopada 2016 r.
+    - **u)** jednostkach organizacyjnych Krajowej Administracji Skarbowej, o których mowa w art. 36 ust. 1 pkt 3 i 5 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ),
     - **v)** Państwowej Straży Pożarnej,
     - **w)** Państwowym Gospodarstwie Wodnym Wody Polskie,
     - **x)** sądach powszechnych,
     - **y)** Transportowym Dozorze Technicznym,
     - **z)** Urzędzie do Spraw Cudzoziemców, za) Urzędzie Lotnictwa Cywilnego, zb) Urzędzie Morskim w Gdyni, zc) Urzędzie Morskim w Szczecinie, zd) Urzędzie Ochrony Danych Osobowych, ze) Urzędzie Żeglugi Śródlądowej w Bydgoszczy, zf) Urzędzie Żeglugi Śródlądowej w Szczecinie, zg) Urzędzie Żeglugi Śródlądowej we Wrocławiu – zwane dalej „zadaniami z zakresu cyberbezpieczeństwa”.
 
-**Art. 6.** Osoby realizujące zadania z zakresu cyberbezpieczeństwa korzystają z ochrony przewidzianej w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17 i 1228) dla funkcjonariuszy publicznych.
+**Art. 6.** Osoby realizujące zadania z zakresu cyberbezpieczeństwa korzystają z ochrony przewidzianej w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) dla funkcjonariuszy publicznych.
 
 **Art. 7.**
 
@@ -182,7 +182,7 @@ source: pdf
 
 9. W zakresie nieuregulowanym w ustawie stosuje się przepisy dotyczące zatrudnienia albo pełnienia służby stosowane w podmiotach, w których osoby realizujące zadania z zakresu cyberbezpieczeństwa są zatrudnione albo pełnią służbę.
 
-10. Świadczenia teleinformatycznego nie wlicza się do ustalania wysokości wynagrodzenia na potrzeby obliczenia wysokości nagrody jubileuszowej lub odprawy emerytalnej lub rentowej, a także nie uwzględnia się przy ustalaniu wysokości wynagrodzenia rocznego, o której mowa w art. 4 ust. 1 ustawy z dnia 12 grudnia 1997 r. o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej (Dz. U. z 2023 r. poz. 1690).
+10. Świadczenia teleinformatycznego nie wlicza się do ustalania wysokości wynagrodzenia na potrzeby obliczenia wysokości nagrody jubileuszowej lub odprawy emerytalnej lub rentowej, a także nie uwzględnia się przy ustalaniu wysokości wynagrodzenia rocznego, o której mowa w art. 4 ust. 1 ustawy z dnia 12 grudnia 1997 r. o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej (Dz. U. z 2025 r. poz. 560).
 
 **Art. 8.**
 
@@ -220,7 +220,7 @@ source: pdf
 
 1. Wniosek, o którym mowa w art. 3 ust. 1, składany w celu sfinansowania świadczenia teleinformatycznego w 2022 r., kierownik podmiotu, o którym mowa w art. 5, składa w terminie do dnia 21 stycznia 2022 r.
 
-2. Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy zmienianej w art. 21 , wydaje opinię, o której mowa w art. 4 ust. 2, nie później niż do dnia 14 lutego 2022 r.
+2. Kolegium do Spraw Cyberbezpieczeństwa, o którym mowa w art. 64 ustawy zmienianej w art. 21 , wydaje opinię, o której mowa w art. 4 ust. 2, niepóźniej niż do dnia 14 lutego 2022 r.
 
 3. Świadczenie teleinformatyczne jest wypłacane od dnia 1 marca 2022 r.
 

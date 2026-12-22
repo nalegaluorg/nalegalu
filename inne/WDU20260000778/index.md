@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 29 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rzecznikach patentowych
 
+*USTAWA z dnia 11 kwietnia 2001 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 778 |
@@ -22,20 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-29 |
 | Data wydania | 2026-06-15 |
-| Ostatnia zmiana | 2026-06-17 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000778) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/778/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 11 kwietnia 2001 r. o rzecznikach patentowych (Dz. U. z 2024 r. poz. 749), z uwzględnieniem stanu prawnego na dzień 27 maja 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw (Dz. U. poz. 1172);
-2) ustawą z dnia 17 października 2025 r. o zmianie ustawy o rzecznikach patentowych (Dz. U. poz. 1679);
-3) ustawą z dnia 23 stycznia 2026 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U.
-poz. 176).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 16 ustawy z dnia 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw (Dz. U. poz. 1172), który stanowi: „ Art. 16. Ustawa wchodzi w życie z dniem 1 marca 2026 r., z wyjątkiem: 1) art. 1 pkt 5 w zakresie art. 125 § 2, który wchodzi w życie z dniem 1 marca 2027 r.; 2) art. 1 pkt 9, 10, pkt 11 lit. c, pkt 14, 16–18, 21–23 i 35, art. 7, art. 10 oraz art. 14 ust. 3 i 4, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 3) art. 1 pkt 11 lit. a i b, które wchodzą w życie z dniem 1 czerwca 2026 r.; 4) art. 2, art. 9 i art. 13, które wchodzą w życie po upływie 3 miesięcy od dnia ogłoszenia.”;
-2) art. 2 i art. 3 ustawy z dnia 17 października 2025 r. o zmianie ustawy o rzecznikach patentowych (Dz. U. poz. 1679), które stanowią: „ Art. 2. 1. Rzecznik patentowy wpisany na listę rzeczników patentowych, o której mowa w art. 18 ust. 2 ustawy zmienianej w art. 1, informuje pisemnie Urząd Patentowy Rzeczypospolitej Polskiej o posiadanym numerze PESEL w terminie 30 dni od dnia wejścia w życie niniejszej ustawy. 2. Aplikant rzecznikowski wpisany na listę aplikantów rzecznikowskich, o której mowa w art. 51a ust. 1 pkt 3 ustawy zmienianej w art. 1, informuje pisemnie Prezesa Polskiej Izby Rzeczników Patentowych o posiadanym numerze PESEL w terminie 30 dni od dnia wejścia w życie niniejszej ustawy. 3. Urząd Patentowy Rzeczypospolitej Polskiej oraz Prezes Polskiej Izby Rzeczników Patentowych uzupełniają dane w systemach teleinformatycznych, w których prowadzone są listy, o których mowa w ust. 1 i 2, o numer PESEL niezwłocznie po uzyskaniu informacji, o której mowa w ust. 1 albo 2. Art. 3. Ustawa wchodzi w życie po upływie 2 miesięcy od dnia ogłoszenia.”;
-3) art. 35 ustawy z dnia 23 stycznia 2026 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U. poz. 176), który stanowi: „ Art. 35. Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 11 kwietnia 2001 r.
-o rzecznikach patentowych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -56,10 +46,10 @@ o rzecznikach patentowych
     - **b)** zwalczanie nieuczciwej konkurencji;
 
 - **2)** państwach członkowskich – rozumie się przez to państwa członkowskie Unii Europejskiej, Konfederację Szwajcarską oraz państwa członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym;
-- **3)** obywatelach państw członkowskich – rozumie się przez to: o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164 i 1794),
-    - **a)** obywateli państw członkowskich oraz członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r.
+- **3)** obywatelach państw członkowskich – rozumie się przez to: 1079 i 1794 oraz z 2026 r. poz. 203),
+    - **a)** obywateli państw członkowskich oraz członków ich rodzin w rozumieniu przepisów ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164 i 1794),
     - **b)** obywateli państw trzecich, jeżeli przysługuje im prawo podjęcia zatrudnienia lub samozatrudnienia na terytorium Rzeczypospolitej Polskiej,
-    - **c)** cudzoziemców posiadających zezwolenie na pobyt czasowy udzielone w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203),
+    - **c)** cudzoziemców posiadających zezwolenie na pobyt czasowy udzielone w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz.
     - **d)** cudzoziemców, którym w Rzeczypospolitej Polskiej nadano status uchodźcy lub udzielono ochrony uzupełniającej;
 
 - **4)** usługach transgranicznych – rozumie się przez to tymczasowe i okazjonalne wykonywanie czynności z zakresu pomocy w sprawach własności przemysłowej przez osoby, o których mowa w pkt 3, uprawnione do wykonywania tych czynności w państwie członkowskim;
@@ -101,9 +91,7 @@ o rzecznikach patentowych
 - **5)** jako spółka z ograniczoną odpowiedzialnością lub spółka akcyjna spełniająca następujące warunki:
     - **a)** większość udziałów (akcji) posiadają rzecznicy patentowi,
     - **b)** większość głosów w zgromadzeniu wspólników (walnym zgromadzeniu) oraz w organach nadzoru przysługuje rzecznikom patentowym,
-    - **c)** większość członków zarządu stanowią rzecznicy patentowi,
-    - **d)** w spółce akcyjnej wydawane są wyłącznie akcje imienne,
-    - **d)** (uchylona)
+    - **c)** większość członków zarządu stanowią rzecznicy patentowi, [d) w spółce akcyjnej wydawane są wyłącznie akcje imienne,]
     - **e)** zbycie udziałów lub akcji albo ustanowienie na nich zastawu wymaga zezwolenia udzielonego przez zarząd spółki.
 
 2. Kancelaria patentowa może być utworzona i prowadzona, gdy co najmniej połowę wspólników w spółce cywilnej lub jawnej, partnerów w spółce partnerskiej lub komplementariuszy w spółce komandytowej lub komandytowo-akcyjnej stanowią rzecznicy patentowi.
@@ -197,10 +185,7 @@ o rzecznikach patentowych
 
 1. Rzecznik patentowy jest obowiązany zachować w tajemnicy wszelkie informacje, które uzyskał w związku z wykonywaniem czynności zawodowych. Rzecznika patentowego nie można zwolnić z obowiązku zachowania tajemnicy zawodowej co do faktów, o których dowiedział się, udzielając pomocy w sprawach własności przemysłowej.
 
-2. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji:
-
-- **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
-- **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) – w zakresie określonym tymi przepisami.
+2. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu w zakresie określonym tymi przepisami.
 
 **Art. 14a.**
 

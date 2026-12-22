@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-07-13T16:03:09Z",
+  "generated_at": "2026-12-22T08:52:13Z",
   "acts": {
-    "published": 20278,
-    "rejected": 6118,
-    "total_in_db": 27226
+    "published": 20734,
+    "rejected": 5951,
+    "total_in_db": 32827
   },
   "content": {
-    "total_body_chars": 596913885,
-    "total_articles": 201529,
-    "avg_body_chars": 29436,
-    "avg_articles": 9.9
+    "total_body_chars": 608265492,
+    "total_articles": 202526,
+    "avg_body_chars": 29336,
+    "avg_articles": 9.8
   },
   "sources": {
-    "pdf": 20089,
-    "eli-html": 189
+    "pdf": 20549,
+    "eli-html": 185
   },
   "act_types": {
-    "Rozporządzenie": 11249,
-    "Ustawa": 4708,
-    "Obwieszczenie": 2582,
-    "Orzeczenie": 1319,
-    "Umowa międzynarodowa": 358,
+    "Rozporządzenie": 11470,
+    "Ustawa": 4818,
+    "Obwieszczenie": 2676,
+    "Orzeczenie": 1338,
+    "Umowa międzynarodowa": 369,
     "Protokół": 18,
     "Dekret": 10,
     "Konwencja": 8,
@@ -28,28 +28,28 @@
     "Postanowienie": 6,
     "Uchwała": 5,
     "Oświadczenie rządowe": 4,
-    "Traktat": 1,
+    "Traktat": 2,
     "Decyzja": 1,
     "Oświadczenie": 1
   },
   "statuses": {
-    "obowiązujący": 13103,
-    "akt objęty tekstem jednolitym": 5284,
-    "akt posiada tekst jednolity": 1891
+    "obowiązujący": 13568,
+    "akt objęty tekstem jednolitym": 5285,
+    "akt posiada tekst jednolity": 1881
   },
   "domains": {
-    "inne": 19411,
-    "prawo-podatkowe": 195,
-    "prawo-karne": 159,
-    "prawo-cywilne": 138,
-    "prawo-administracyjne": 64,
-    "prawo-ochrony-srodowiska": 63,
+    "inne": 19835,
+    "prawo-podatkowe": 208,
+    "prawo-karne": 163,
+    "prawo-cywilne": 140,
+    "prawo-ochrony-srodowiska": 67,
+    "prawo-administracyjne": 66,
     "prawo-pracy": 62,
-    "prawo-budowlane": 43,
-    "prawo-energetyczne": 35,
-    "prawo-bankowe": 28,
-    "prawo-handlowe": 25,
-    "prawo-zamowien": 17,
+    "prawo-budowlane": 45,
+    "prawo-energetyczne": 36,
+    "prawo-bankowe": 30,
+    "prawo-handlowe": 26,
+    "prawo-zamowien": 18,
     "prawo-upadlosciowe": 15,
     "prawo-ochrony-danych": 8,
     "prawo-morskie": 7,
@@ -57,12 +57,12 @@
     "prawo-konstytucyjne": 2
   },
   "quality": {
-    "quality_gate_blocked": 709,
-    "original_pdf_for_unified_skipped": 1042,
-    "consolidated_article_coverage_checked": 717,
-    "consolidated_article_coverage_with_gaps": 489,
-    "consolidated_article_coverage_unexplained_gaps": 11015,
-    "rejected_scans": 5,
-    "rejected_other": 6113
+    "quality_gate_blocked": 5797,
+    "original_pdf_for_unified_skipped": 0,
+    "consolidated_article_coverage_checked": 691,
+    "consolidated_article_coverage_with_gaps": 486,
+    "consolidated_article_coverage_unexplained_gaps": 18267,
+    "rejected_scans": 5446,
+    "rejected_other": 505
   }
 }

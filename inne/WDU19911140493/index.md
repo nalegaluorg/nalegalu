@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-10-25 |
 | Data wydania | 1991-12-12 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19911140493) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/493/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -590,6 +590,8 @@ source: pdf
 - **3)** celowej na realizację wskazanych zadań i programów.
 
 4. Instytucja kultury, o której mowa w art. 14b ust. 1, może otrzymać dotacje celowe z budżetu państwa również na zadania polegające na finansowaniu lub dofinansowaniu działalności podmiotu zależnego w zakresie realizacji zadań statutowych tej instytucji kultury, o których mowa w art. 14b ust. 1, z wyłączeniem finansowania jego działalności gospodarczej.
+
+5. Instytucja kultury może otrzymać z budżetu związku metropolitalnego dotacje celowe na finansowanie lub dofinansowanie kosztów realizacji inwestycji lub na realizację zadań i programów ważnych z punktu widzenia polityki rozwoju kultury oraz ochrony dziedzictwa kulturowego obszaru związku metropolitalnego.
 
 **Art. 28a.**
 

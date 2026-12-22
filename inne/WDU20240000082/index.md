@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 stycznia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie gruntów rolnych i leśnych
 
+*USTAWA z dnia 3 lutego 1995 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2024 poz. 82 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-01-16 |
 | Data wydania | 2024-01-24 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-09-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000082) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/82/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2022 r. poz. 2409), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 7 lipca 2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw (Dz. U. poz. 1688),
-2) ustawą z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu (Dz. U. poz. 1597) oraz zmian wynikających z przepisów ogłoszonych przed dniem 16 stycznia 2024 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 78 ustawy z dnia 7 lipca 2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw (Dz. U. poz. 1688), który stanowi: „ Art. 78. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 62 lit. e w zakresie ust. 3b oraz art. 67 ust. 3 pkt 3, które wchodzą w życie z dniem 1 stycznia 2025 r.; 2) art. 1 pkt 10 w zakresie art. 8f i art. 8g ust. 3 i 4, pkt 12 w zakresie art. 13b pkt 1 i art. 13i ust. 3 pkt 4, 7 i 11, pkt 17 lit. d, g i lit. k w zakresie pkt 13c, pkt 25 w zakresie art. 27b ust. 4 pkt 3 i 7, pkt 29 lit. b, pkt 38 lit. b tiret drugie, tiret trzecie w zakresie pkt 7b i tiret piąte w zakresie pkt 11, pkt 39 w zakresie art. 37eb ust. 4 pkt 1 i art. 37ec ust. 2 pkt 3 i 8, pkt 45 lit. a tiret drugie, trzecie i tiret szóste w zakresie pkt 7, pkt 47 lit. a tiret czwarte i szóste, pkt 53 i 60, pkt 62 lit. b i f, pkt 63 i 64, art. 6 pkt 1 lit. a i b, art. 11–13, art. 14 pkt 2 lit. b, art. 16 pkt 3, art. 22 pkt 1 i 3, art. 27 pkt 4–9, art. 37 pkt 2 lit. d w zakresie ust. 8 i 9, art. 39 pkt 2, art. 41 pkt 1 w zakresie pkt 4a, art. 43 pkt 1, 3, 5, 10, pkt 11 lit. b i pkt 13 lit. a w zakresie ust. 1, art. 54, art. 56 ust. 2, art. 62, art. 67 ust. 3 pkt 3 i art. 75–77, które wchodzą w życie z dniem 1 stycznia 2026 r.”;
-2) art. 25 i art. 30 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu (Dz. U. poz. 1597), które stanowią: „ Art. 25. 1. Do postępowań o wyłączenie z produkcji użytków rolnych przeznaczonych pod realizację inwestycji w zakresie biogazowni rolniczych, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 10, w brzmieniu dotychczasowym, a jeżeli podmiot, który złożył wniosek o wszczęcie tego postępowania, złoży organowi, przed którym toczy się to postępowanie, oświadczenie, o którym mowa w art. 5 ust. 1 pkt 2, wraz z wnioskiem o stosowanie w toczącym się postępowaniu przepisów dotyczących inwestycji w zakresie biogazowni rolniczych spełniających warunki określone w art. 4 ust. 1 – stosuje się przepisy niniejszej ustawy oraz ustawy zmienianej w art. 10, w brzmieniu nadanym niniejszą ustawą. 2. Na wniosek właściciela gruntu rolnego wyłączonego z produkcji rolniczej pod biogazownię rolniczą zlokalizowaną na nieruchomości, do której tytuł prawny posiada podmiot uprawniony prowadzący gospodarstwo rolne, który jest gruntem określonym w art. 2 ust. 1 pkt 3a ustawy zmienianej w art. 10, w brzmieniu nadanym niniejszą ustawą, organ, który wydał w pierwszej instancji decyzję zezwalającą na wyłączenie tego gruntu z produkcji, stwierdza jej wygaśnięcie. Uiszczona należność i opłaty roczne nie podlegają zwrotowi. 3. W przypadku stwierdzenia wygaśnięcia decyzji zezwalającej na wyłączenie gruntu z produkcji na podstawie ust. 2 organ, o którym mowa w ust. 2, przekazuje decyzję stwierdzającą wygaśnięcie tej decyzji: 1) właściwemu staroście, który dokonuje w ewidencji gruntów i budynków zmiany: a) oznaczenia użytku gruntowego z terenów przemysłowych na grunty rolne zabudowane, b) rodzaju budynków z przemysłowych lub magazynowych na budynki produkcyjne, usługowe i gospodarcze dla rolnictwa – jeżeli powierzchnia użytku gruntowego, stanowiącego tereny przemysłowe, w dniu wejścia w życie niniejszej ustawy nie przekraczała w ewidencji gruntów i budynków 1 ha (10 000 m ); 2) Dyrektorowi Generalnemu KOWR, który aktualizuje dane zawarte w rejestrze rejestru wytwórców wykonujących działalność gospodarczą w zakresie biogazu rolniczego. 4. Wykazanie w ewidencji gruntów i budynków zmian, o których mowa w ust. 3, następuje na podstawie wniosku właściciela gruntu rolnego, o którym mowa w ust. 2, oraz przyjętej do państwowego zasobu geodezyjnego i kartograficznego dokumentacji geodezyjnej zawierającej wykaz zmian danych ewidencyjnych sporządzony przez osobę posiadającą uprawnienia zawodowe, o których mowa w art. 43 pkt 2 lub 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne. 5. Ujawnienie na gruntach, o których mowa w ust. 1, gruntów rolnych zabudowanych nie wymaga przeprowadzenia postępowania w sprawie ustalenia klasy bonitacyjnej gruntów. Podstawę klasyfikacji tych gruntów stanowi obowiązująca przed wybudowaniem biogazowni rolniczej mapa klasyfikacyjna.” „Art. 30. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem art. 14, który wchodzi w życie z dniem 1 stycznia 2024 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 3 lutego 1995 r.
-o ochronie gruntów rolnych i leśnych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -152,9 +145,7 @@ o ochronie gruntów rolnych i leśnych
 
 2a. Nie wymaga uzyskania zgody ministra właściwego do spraw rozwoju wsi przeznaczenie na cele nierolnicze i nieleśne gruntów rolnych stanowiących użytki rolne klas I–III położonych na obszarze uzupełnienia zabudowy w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym.
 
-3. Wyrażenie zgody, o której mowa w ust. 2 pkt 1, 2 i 5, następuje na wniosek wójta (burmistrza, prezydenta miasta). Do wniosku dotyczącego gruntów leśnych stanowiących własność Skarbu Państwa wójt (burmistrz, prezydent miasta) dołącza opinię dyrektora regionalnej dyrekcji Lasów Państwowych, a w odniesieniu do gruntów parków narodowych – opinię dyrektora parku. Termin na wyrażenie zgody wynosi 60 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.
-
-3a. Stroną w postępowaniu, o którym mowa w ust. 2, jest wójt (burmistrz, prezydent miasta).
+3. Wyrażenie zgody, o której mowa w ust. 2 pkt 1, 2 i 5, następuje na wniosek wójta (burmistrza, prezydenta miasta). Do wniosku dotyczącego gruntów leśnych stanowiących własność Skarbu Państwa wójt (burmistrz, prezydent miasta) dołącza opinię dyrektora regionalnej dyrekcji Lasów Państwowych, a w odniesieniu do gruntów parków narodowych – opinię dyrektora parku. <Termin na wyrażenie zgody wynosi 120 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.> 3a. Stroną w postępowaniu, o którym mowa w ust. 2, jest wójt (burmistrz, prezydent miasta).
 
 4. Do wniosku dotyczącego gruntów, o których mowa w ust. 2 pkt 1 i 2, marszałek województwa dołącza swoją opinię i przekazuje wniosek odpowiedniemu ministrowi w terminie do 30 dni od chwili złożenia wniosku przez wójta (burmistrza, prezydenta miasta).
 
@@ -240,7 +231,7 @@ o ochronie gruntów rolnych i leśnych
 
 6. Należność pomniejsza się o wartość gruntu, ustaloną według cen rynkowych stosowanych w danej miejscowości w obrocie gruntami, w dniu faktycznego wyłączenia tego gruntu z produkcji.
 
-7. Należność za wyłączenie z produkcji 1 ha gruntów rolnych wymienionych w art. 2 ust. 1 pkt 1, 3 i 5 wynosi: Grunty orne i sady, pod budynkami i urządzeniami Łąki i pastwiska trwałe, pod budynkami wchodzącymi w skład gospodarstw rolnych oraz pod i urządzeniami wchodzącymi w skład gospodarstw zadrzewieniami i zakrzewieniami śródpolnymi, w tym rolnych oraz pod zadrzewieniami i zakrzewieniami pod pasami przeciwwietrznymi i urządzeniami śródpolnymi, w tym pod pasami przeciwwietrznymi przeciwerozyjnymi i urządzeniami przeciwerozyjnymi klasa należność (w zł) klasa należność (w zł) wytworzone z gleb pochodzenia mineralnego i organicznego I 437 175 Ł i Ps I 437 175 II 378 885 Ł i Ps II 361 398 IIIa 320 595 Ł i Ps III 291 450 IIIb 262 305 wytworzone z gleb pochodzenia organicznego IVa 204 015 Ł i Ps IV 174 870 IVb 145 725 Ł V 145 725 V 116 580 Ps V 116 580 VI 87 435 Ł i Ps VI 87 435
+7. Należność za wyłączenie z produkcji 1 ha gruntów rolnych wymienionych w art. 2 ust. 1 pkt 1, 3 i 5 wynosi:
 
 8. (uchylony)
 
@@ -248,7 +239,7 @@ o ochronie gruntów rolnych i leśnych
 
 10. Należność za wyłączenie z produkcji 1 ha gruntów pod stawami rybnymi oraz za grunty wymienione w art. 2 ust. 1 pkt 6–9 wynosi 233 160 zł.
 
-11. Należność za wyłączenie z produkcji 1 ha gruntu leśnego bez drzewostanu wynosi: Równowartość ceny 1 m drewna w wysokości Lp. Typy siedliskowe lasów ogłaszanej przez Główny Urząd Statystyczny 1 Lasy: świeży, wilgotny, łęgowy i górski oraz 2000 ols jesionowy i ols górski 2 Lasy mieszane: świeży, wilgotny i bagienny, 1500 wyżynny, górski i ols 3 Bory mieszane: świeży, wilgotny, bagienny, 1150 wyżynny i górski 4 Bory: świeży, wilgotny, górski 600 5 Bory: suchy i bagienny 250
+11. Należność za wyłączenie z produkcji 1 ha gruntu leśnego bez drzewostanu wynosi:
 
 12. Należność i opłaty roczne za wyłączenie z produkcji gruntów leśnych w lasach ochronnych są wyższe o 50% od należności i opłat, o których mowa w ust. 11.
 
@@ -373,7 +364,7 @@ o ochronie gruntów rolnych i leśnych
 
 1. Osoba powodująca utratę albo ograniczenie wartości użytkowej gruntów jest obowiązana do ich rekultywacji na własny koszt.
 
-2. Rekultywacji na cele rolnicze gruntów rolnych, zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków budżetu województwa, o których mowa w art. 22b ust. 1, a rekultywacji gruntów leśnych i gruntów przeznaczonych do zalesienia – przy wykorzystaniu środków pochodzących z budżetu państwa, na zasadach określonych w przepisach o lasach.
+2. Rekultywacji na cele rolnicze gruntów rolnych, zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków budżetu województwa, o których mowa w art. 22b ust. 1, lub środków pochodzących z budżetu państwa z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków, a rekultywacji gruntów leśnych i gruntów przeznaczonych do zalesienia – przy wykorzystaniu środków pochodzących z budżetu państwa, na zasadach określonych w przepisach o lasach.
 
 2a. Rekultywacji na cele inne niż wymienione w ust. 2 pozostałych gruntów zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków pochodzących z budżetu państwa lub środków osób zainteresowanych prowadzeniem działalności na zrekultywowanych gruntach.
 
@@ -385,24 +376,58 @@ o ochronie gruntów rolnych i leśnych
 
 6. W przypadku zmiany osoby zobowiązanej do rekultywacji gruntów, w drodze decyzji właściwego organu wymienionego w art. 5, następuje przekazanie praw i obowiązków wynikających z wcześniej wydanych decyzji.
 
+7. W przypadku gruntów zdewastowanych lub gruntów zdegradowanych w wyniku klęsk żywiołowych lub ruchów masowych ziemi rekultywacji tych gruntów może dokonać właściciel tych gruntów, zgodnie z decyzją, o której mowa w art. 22 ust. 1, w której określa się również zakres rzeczowy i kosztorys prac rekultywacyjnych.
+
+8. Właściciel gruntów, który dokonuje rekultywacji na podstawie ust. 7, zgłasza staroście zakończenie rekultywacji w terminie 30 dni od dnia jej zakończenia.
+
+9. Decyzja o uznaniu rekultywacji za zakończoną stanowi podstawę przeprowadzenia gleboznawczej klasyfikacji gruntów.
+
+10. W przypadku niedokonania rekultywacji w terminie określonym w decyzji, o której mowa w art. 22 ust. 1, lub wykorzystania środków niezgodnie z przeznaczeniem, pobrania ich nienależnie albo pobrania ich w nadmiernej wysokości, starosta, w drodze decyzji, określa kwotę środków podlegających zwrotowi oraz termin ich zwrotu.
+
+11. Do zwrotu środków, o którym mowa w ust. 10, w tym do ustalania kwoty środków wykorzystanych niezgodnie z przeznaczeniem, pobranych nienależnie albo pobranych w nadmiernej wysokości oraz naliczania odsetek, stosuje się odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ) dotyczące zwrotu dotacji.
+
 **Art. 21.** Na terenach przewidywanego osiadania gruntów na skutek działalności górniczej zakład przemysłowy, na wniosek właściciela, rozpoczyna rekultywację przed wystąpieniem degradacji gruntów.
 
 **Art. 22.**
 
-1. Decyzje w sprawach rekultywacji i zagospodarowania określają:
+1. Decyzja o ustaleniu kierunku rekultywacji zawiera:
 
-- **1)** stopień ograniczenia lub utraty wartości użytkowej gruntów, ustalony na podstawie opinii, o których mowa w art. 28 ust. 5;
-- **2)** osobę obowiązaną do rekultywacji gruntów;
-- **3)** kierunek i termin wykonania rekultywacji gruntów;
-- **4)** uznanie rekultywacji gruntów za zakończoną.
+- **1)** imię i nazwisko albo nazwę podmiotu obowiązanego do przeprowadzenia rekultywacji;
+- **2)** wskazanie granic obszaru wymagającego podjęcia rekultywacji przez podanie:
+    - **a)** identyfikatora lub numeru działki ewidencyjnej lub działek ewidencyjnych, na których obszarze jest wymagane podjęcie rekultywacji, wraz z podaniem nazwy i numeru obrębu ewidencyjnego i nazwy miejscowości,
+    - **b)** powierzchni wymagającej podjęcia rekultywacji dla każdej działki ewidencyjnej lub działek ewidencyjnych;
 
-2. W sprawach, o których mowa w ust. 1, decyzje wydaje starosta, po zasięgnięciu opinii:
+- **3)** ustalenie kierunku i harmonogramu wykonania rekultywacji gruntów, biorąc pod uwagę przedłożoną dokumentację rekultywacji gruntów;
+- **4)** wskazanie sposobu przeprowadzenia rekultywacji wraz ze wskazaniem stopnia ograniczenia lub utraty wartości użytkowej gruntów, ustalonego na podstawie opinii, o których mowa w art. 28 ust. 5.
+
+2. Decyzja o uznaniu rekultywacji za zakończoną zawiera:
+
+- **1)** ocenę przeprowadzenia rekultywacji na podstawie przedłożonej dokumentacji rekultywacji gruntów;
+- **2)** wskazanie granic obszaru, na którym została zakończona rekultywacja, przez podanie:
+    - **a)** identyfikatora lub numeru działki ewidencyjnej lub działek ewidencyjnych, na których obszarze została zakończona rekultywacja, wraz z podaniem nazwy i numeru obrębu ewidencyjnego i nazwy miejscowości,
+    - **b)** powierzchni, na której została zakończona rekultywacja, dla każdej działki ewidencyjnej lub działek ewidencyjnych;
+
+- **3)** stwierdzenie, czy rekultywacja została przeprowadzona w kierunku zgodnym z ustaleniami zawartymi w decyzji o ustaleniu kierunku rekultywacji;
+- **4)** datę uznania rekultywacji za zakończoną oraz wskazanie, czy została ona przeprowadzona przez podmiot wskazany w decyzji o ustaleniu kierunku rekultywacji;
+- **5)** potwierdzenie odtworzenia warstwy gleby o właściwym składzie chemicznym i fizycznym, a w przypadku rekultywacji w kierunku leśnym – także wykonania nasadzeń gatunkami lasotwórczymi, zgodnie z przedłożoną dokumentacją rekultywacji gruntów.
+
+3. Wskazanie granic obszaru wymagającego podjęcia rekultywacji i obszaru, na którym została zakończona rekultywacja, następuje na mapie sytuacyjno-wysokościowej, z oznaczeniem terenu objętego rekultywacją i wskazaniem poszczególnych kierunków rekultywacji.
+
+4. Decyzje, o których mowa w ust. 1 i 2, wydaje starosta, po zasięgnięciu opinii:
 
 - **1)** dyrektora właściwego terenowo okręgowego urzędu górniczego – w odniesieniu do działalności górniczej;
-- **2)** dyrektora regionalnej dyrekcji Lasów Państwowych lub dyrektora parku narodowego – w odniesieniu do gruntów o projektowanym leśnym kierunku rekultywacji;
+- **2)** dyrektora regionalnej dyrekcji Lasów Państwowych lub dyrektora parku narodowego – w odniesieniu do rekultywacji prowadzonej na gruntach leśnych wyłączonych z produkcji lub na gruntach o projektowanym leśnym kierunku rekultywacji;
 - **3)** wójta (burmistrza, prezydenta miasta).
 
-3. Osoby obowiązane do rekultywacji gruntów zawiadamiają organ, o którym mowa w ust. 2, w terminie do dnia 28 lutego każdego roku o powstałych w ubiegłym roku zmianach w zakresie gruntów podlegających rekultywacji.
+5. Wydanie opinii, o której mowa w ust. 4, następuje w drodze postanowienia, na które służy stronie zażalenie.
+
+6. Niewydanie przez organy, o których mowa w ust. 4, opinii w terminie 30 dni od dnia wpłynięcia wniosku o jej wydanie traktuje się jako brak zastrzeżeń.
+
+7. Podmioty obowiązane do rekultywacji gruntów zawiadamiają organy, o których mowa w ust. 4, w terminie do dnia 28 lutego każdego roku, o powstałych w ubiegłym roku zmianach w zakresie gruntów podlegających rekultywacji.
+
+8. Podmioty obowiązane do rekultywacji gruntów sporządzają dokumentację rekultywacji gruntów na potrzeby wydania decyzji, o których mowa w ust. 1 i 2.
+
+9. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw rozwoju wsi oraz ministrem właściwym do spraw klimatu określi, w drodze rozporządzenia, elementy dokumentacji rekultywacji gruntów, mając na względzie zapewnienie, aby ta dokumentacja zawierała elementy niezbędne do właściwego określenia kierunku, zakresu i sposobu przeprowadzenia rekultywacji.
 
 **Art. 22a.**
 
@@ -465,7 +490,8 @@ o ochronie gruntów rolnych i leśnych
 - **2)** wglądu do dokumentów oraz żądania sporządzenia ich odpisów;
 - **3)** sprawdzania tożsamości osób w związku z prowadzoną kontrolą;
 - **4)** żądania wyjaśnień i zasięgania informacji;
-- **5)** pobierania próbek gleby lub roślin do analizy.
+- **5)** pobierania próbek gleby lub roślin do analizy;
+- **6)** wykonywania pomiarów geodezyjnych oraz dokumentowania stanu faktycznego.
 
 3. Kontrolę stosowania przepisów ustawy w odniesieniu do gruntów użytkowanych na cele obronności lub bezpieczeństwa państwa można przeprowadzać po uprzednim uzgodnieniu jej zakresu z jednostką nadrzędną użytkownika tych gruntów.
 
@@ -502,11 +528,13 @@ o ochronie gruntów rolnych i leśnych
 - **1)** w art. 12 ust. 7 w odniesieniu do gruntów rolnych klas I–IV;
 - **2)** w art. 12 ust. 11 w odniesieniu do gruntów leśnych. Opłaty te uiszcza się do czasu wykonania obowiązku rekultywacji.
 
-5. Rozmiar ograniczenia wartości użytkowej gruntów ustala się na podstawie dwóch odrębnych opinii rzeczoznawców.
+5. Stopień ograniczenia wartości użytkowej gruntów ustala się na podstawie dwóch odrębnych opinii rzeczoznawców posiadających wiedzę i doświadczenie z zakresu gleboznawstwa, klasyfikacji gruntów oraz bonitacji gleb.
+
+5a. W przypadku gruntów zdewastowanych lub gruntów zdegradowanych w wyniku klęsk żywiołowych lub ruchów masowych ziemi stopień ograniczenia lub utraty wartości użytkowej gruntów ustala się na podstawie jednej opinii, o której mowa w ust. 5.
 
 6. W razie ograniczenia wartości użytkowej gruntów w wyniku zasadzenia drzew przydrożnych, nie pobiera się opłat, o których mowa w ust. 4.
 
-7. Przepisy ust. 1–5 stosuje się odpowiednio w odniesieniu do gruntów leśnych, z tym że decyzję wydaje dyrektor regionalnej dyrekcji Lasów Państwowych, a w parkach narodowych dyrektor parku.
+7. Przepisy ust. 1–5a stosuje się odpowiednio w odniesieniu do gruntów leśnych, z tym że decyzję wydaje dyrektor regionalnej dyrekcji Lasów Państwowych, a w parkach narodowych dyrektor parku.
 
 8. Opłaty, o których mowa w ust. 1–4, stosuje się niezależnie od kar przewidzianych w przepisach o ochronie środowiska oraz innych obowiązujących przepisach.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-10-03 |
 | Data wydania | 2018-10-22 |
-| Ostatnia zmiana | 2026-01-20 |
+| Ostatnia zmiana | 2026-12-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180002017) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/2017/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -54,7 +54,7 @@ source: pdf
 2. Umowa zastawnicza powinna określać co najmniej:
 
 - **1)** datę zawarcia umowy;
-- **2)** imię i nazwisko (nazwę) oraz miejsce zamieszkania (siedzibę) i adres zastawnika, zastawcy oraz dłużnika, jeżeli nie jest on zastawcą;
+- **2)** imię (imiona) i nazwisko (nazwę) oraz miejsce zamieszkania (siedzibę) i adres zastawnika, zastawcy oraz dłużnika, jeżeli nie jest on zastawcą;
 - **3)** przedmiot zastawu w sposób odpowiadający jego właściwościom;
 - **4)** wierzytelność zabezpieczoną zastawem – przez oznaczenie stosunku prawnego, z którego ta wierzytelność wynika lub może wynikać, oraz najwyższej sumy zabezpieczenia.
 
@@ -183,15 +183,9 @@ source: pdf
 
 4. W przypadku określonym w ust. 3, wniosek o wykreślenie zastawu może złożyć zastawnik lub zastawca, który dołącza do wniosku pisemne oświadczenie zastawnika o wyrażeniu zgody na wykreślenie zastawu.
 
-**Art. 18a.** Zastaw rejestrowy wygasa i podlega wykreśleniu z rejestru zastawów po upływie dwudziestu lat od chwili wpisu, chyba że strony postanowią o utrzymaniu zastawu na czas dalszy, nie dłuższy niż dziesięć lat, i do rejestru zastawów zostanie złożona zmiana umowy zastawniczej. Sąd dokonuje wykreślenia z urzędu.
+**Art. 18a.** Zastaw rejestrowy wygasa i uznaje się go za wykreślony po upływie dwudziestu lat od chwili wpisu, chyba że strony postanowią o utrzymaniu zastawu na czas dalszy, niedłuższy niż dziesięć lat, i do rejestru zastawów zostanie złożona zmiana umowy zastawniczej.
 
-**Art. 19.**
-
-1. W przypadku wygaśnięcia zastawu rejestrowego podlega on wykreśleniu z rejestru zastawów.
-
-2. Wykreślenie zastawu rejestrowego z rejestru zastawów powoduje wygaśnięcie zastawu, o ile zastaw nie wygasł wcześniej.
-
-3. Zastaw rejestrowy podlega wykreśleniu z rejestru zastawów na wniosek:
+**Art. 19.** [1. W przypadku wygaśnięcia zastawu rejestrowego podlega on wykreśleniu z rejestru zastawów.] <1. W przypadku wygaśnięcia zastawu rejestrowego podlega on wykreśleniu z rejestru zastawów, z zastrzeżeniem art. 41 ust. 2aa.> 2. Wykreślenie zastawu rejestrowego z rejestru zastawów powoduje wygaśnięcie zastawu, o ile zastaw nie wygasł wcześniej. 3. Zastaw rejestrowy podlega wykreśleniu z rejestru zastawów na wniosek:
 
 - **1)** zastawnika;
 - **2)** zastawcy, który dołącza do wniosku pisemne oświadczenie zastawnika o wygaśnięciu wierzytelności zabezpieczonej zastawem rejestrowym lub zrzeczeniu się tego zabezpieczenia albo prawomocny wyrok sądu ustalający wygaśnięcie zastawu rejestrowego;
@@ -272,19 +266,15 @@ source: pdf
 
 1. Rejestr zastawów służy do dokonywania wpisów przewidzianych przez niniejszą ustawę.
 
-1a. W sprawach o wpis do rejestru zastawów według przepisów ustawy jurysdykcja krajowa jest wyłączna.
+1a. W sprawach o wpis do rejestru zastawów według przepisów ustawy jurysdykcja krajowa jest wyłączna. [2. Rejestr zastawów prowadzą sądy rejonowe (sądy gospodarcze).] <2. Rejestr zastawów prowadzą w systemie teleinformatycznym sądy rejonowe (sądy gospodarcze).>
 
-2. Rejestr zastawów prowadzą sądy rejonowe (sądy gospodarcze).
-
-3. Sądem miejscowo właściwym dla dokonania wpisu jest sąd, w którego okręgu znajduje się miejsce zamieszkania (siedziba) zastawcy.
-
-4. Sąd, który dokonał wpisu zastawu rejestrowego do rejestru zastawów, pozostaje właściwy dla dokonania dalszych wpisów dotyczących tego zastawu.
+3. Sądem miejscowo właściwym dla dokonania wpisu jest sąd, w którego okręgu znajduje się miejsce zamieszkania (siedziba) zastawcy. [4. Sąd, który dokonał wpisu zastawu rejestrowego do rejestru zastawów, pozostaje właściwy dla dokonania dalszych wpisów dotyczących tego zastawu.] <4. Sąd, który dokonał wpisu zastawu rejestrowego do rejestru zastawów, pozostaje właściwy dla dokonania dalszych wpisów dotyczących tego zastawu aż do chwili wykreślenia zastawu rejestrowego z rejestru zastawów albo uznania go za wykreślony na podstawie art. 18a.>
 
 5. Sądy współpracują z Szefem Krajowego Centrum Informacji Kryminalnych w zakresie niezbędnym do realizacji jego zadań ustawowych.
 
 **Art. 37.**
 
-1. Rejestr zastawów, wraz z dokumentami złożonymi do rejestru, jest jawny.
+1. Rejestr zastawów, wraz z dokumentami złożonymi do rejestru, jest jawny. <1a. Dla każdego zastawu rejestrowego prowadzi się odrębne akta rejestrowe, które obejmują dokumenty stanowiące podstawę wpisu do rejestru zastawów, inne dokumenty złożone w toku postępowania rejestrowego dotyczącego tego zastawu, dokumenty wytworzone w tym postępowaniu oraz odpis z tego rejestru.>
 
 2. Odpisy z rejestru zastawów, stanowiące dowód wpisu, a także zaświadczenia o braku wpisu zastawcy lub zastawcy i przedmiotu zastawu wydawane są na wniosek każdego, kto tego zażąda.
 
@@ -302,7 +292,9 @@ source: pdf
 
 2. Wniosek o wpis do rejestru składa się na urzędowym formularzu.
 
-2a. Wnioski składane za pośrednictwem systemu teleinformatycznego opatruje się kwalifikowanym podpisem elektronicznym. W aktach przechowuje się wydruk tych wniosków i załączniki dokumentów wraz ze wskazaniem osób, które je podpisały.
+2a. Wnioski składane za pośrednictwem systemu teleinformatycznego opatruje się kwalifikowanym podpisem elektronicznym. W aktach przechowuje się wydruk tych wniosków i załączniki dokumentów wraz ze wskazaniem osób, które je podpisały. <2b. W przypadku wniosku i dokumentów złożonych za pośrednictwem systemu teleinformatycznego sąd sporządza ich odpisy w postaci wydruków wraz ze wskazaniem osób, które je podpisały, celem ich doręczenia uczestnikom postępowania.
+
+2c. Sąd bada, czy dane wskazane we wniosku o wpis do rejestru zastawów są zgodne z danymi wynikającymi z rejestru PESEL lub rejestru REGON.
 
 3. Wniosek nieopłacony podlega zwróceniu.
 
@@ -315,7 +307,7 @@ source: pdf
 1. Wpis zastawu rejestrowego do rejestru zastawów obejmuje:
 
 - **1)** datę złożenia wniosku o wpis;
-- **2)** imię i nazwisko (nazwę), właściwy powszechny numer identyfikacyjny oraz miejsce zamieszkania (siedzibę) i adres zastawcy, zastawnika oraz dłużnika niebędącego zastawcą; w przypadku gdy zastawca, zastawnik lub dłużnik posiada miejsce zamieszkania (siedzibę) poza granicami Rzeczypospolitej Polskiej, wpisuje się ponadto adres dla doręczeń w Polsce;
+- **2)** dane zastawcy, zastawnika oraz dłużnika, jeżeli nie jest on zastawcą, obejmujące w przypadku osoby fizycznej imię (imiona) i nazwisko oraz numer PESEL, a w przypadku innego podmiotu nazwę (firmę) oraz numer identyfikacyjny REGON, a także ich miejsca zamieszkania (siedziby) i adresy; w przypadku gdy zastawca, zastawnik lub dłużnik, jeżeli nie jest on zastawcą, posiada miejsce zamieszkania (siedzibę) poza granicami Rzeczypospolitej Polskiej, wpis zastawu rejestrowego do rejestru zastawów obejmuje ponadto adres do doręczeń w Rzeczypospolitej Polskiej;
 - **3)** oznaczenie przedmiotu zastawu rejestrowego oraz, jeżeli umowa zastawnicza to przewiduje, sposób jego oznakowania;
 - **4)** oznaczenie najwyższej sumy zabezpieczenia i waluty, w której jest wyrażona;
 - **5)** określony umową zastawniczą sposób zaspokojenia zastawnika, jeżeli jest przewidziany przepisami niniejszej ustawy;
@@ -331,9 +323,7 @@ source: pdf
 
 2. Wpis do rejestru zastawów polega na wprowadzeniu do rejestru danych zawartych w postanowieniu sądu niezwłocznie po jego wydaniu. Jednak wykreślenie zastawu rejestrowego następuje po uprawomocnieniu się postanowienia, chyba że wniosek o wykreślenie złożył zastawnik.
 
-2a. W przypadku określonym w art. 18 ust. 2 lub w razie złożenia umowy ustanawiającej administratora zastawu lub innych umów i dokumentów niezwiązanych ze zmianą danych w rejestrze – sąd rejestrowy na podstawie postanowienia załącza umowy i dokumenty do właściwych akt.
-
-2b. Postanowienie w przedmiocie wpisu sąd doręcza na adres zamieszkania (siedziby) lub adres dla doręczeń ujawniony w rejestrze. O zmianie adresu należy zawiadomić sąd. W razie braku powiadomienia sądu o zmianie adresu, o którym mowa w art. 40 ust. 1 pkt 2, doręczenie dokonane w sposób określony w zdaniu pierwszym uważa się za skuteczne, o czym sąd poucza przy pierwszym doręczeniu.
+2a. W przypadku określonym w art. 18 ust. 2 lub w razie złożenia umowy ustanawiającej administratora zastawu lub innych umów i dokumentów niezwiązanych ze zmianą danych w rejestrze – sąd rejestrowy na podstawie postanowienia załącza umowy i dokumenty do właściwych akt. <2aa. W przypadku wygaśnięcia zastawu i uznania go za wykreślony na podstawie art. 18a nie wydaje się postanowienia ani nie dokonuje się wpisu w rejestrze zastawów, a w systemie teleinformatycznym, w którym prowadzony jest rejestr zastawów, zarządza się zamieszczenie adnotacji, że zastaw wygasł i uznaje się go za wykreślony na podstawie art. 18a. 2ab. W przypadku złożenia wniosku o wykreślenie zastawu rejestrowego z rejestru zastawów po wydaniu zarządzenia o zamieszczeniu adnotacji, o której mowa w ust. 2aa, sąd umarza postępowanie.
 
 3. Postanowienie niezgodne z wnioskiem sąd uzasadnia z urzędu, jeżeli zostało wydane na posiedzeniu niejawnym.
 
@@ -343,19 +333,16 @@ source: pdf
 
 6. Od postanowień innych niż określone w ust. 5 przysługuje zażalenie.
 
-**Art. 41a.** W razie dokonania wpisu zastawu rejestrowego na cywilnym statku powietrznym lub prawach własności przemysłowej, sąd niezwłocznie przesyła do organu prowadzącego rejestr cywilnych statków powietrznych lub organu prowadzącego rejestr danego prawa własności przemysłowej odpis postanowienia o wpisie zastawu rejestrowego wraz z nadanym numerem pozycji rejestru zastawów, celem ujawnienia tego zastawu we właściwym rejestrze.
+**Art. 41a.** <1.>W razie dokonania wpisu zastawu rejestrowego na cywilnym statku powietrznym lub prawach własności przemysłowej, sąd niezwłocznie przesyła do organu prowadzącego rejestr cywilnych statków powietrznych lub organu prowadzącego rejestr danego prawa własności przemysłowej odpis postanowienia o wpisie zastawu rejestrowego wraz z nadanym numerem pozycji rejestru zastawów, celem ujawnienia tego zastawu we właściwym rejestrze. <2. W przypadku wygaśnięcia zastawu rejestrowego na cywilnym statku powietrznym lub prawach własności przemysłowej i uznania go za wykreślony na podstawie art. 18a, sąd niezwłocznie informuje o zamieszczeniu adnotacji, o której mowa w art. 41 ust. 2aa, organ prowadzący rejestr cywilnych statków powietrznych lub organ prowadzący rejestr danego prawa własności przemysłowej i dołącza wydruk z systemu teleinformatycznego, w którym prowadzony jest rejestr zastawów, zawierający informację o zamieszczeniu tej adnotacji, celem ujawnienia wygaśnięcia tego zastawu we właściwym rejestrze.>
 
 **Art. 42.**
 
-1. Minister Sprawiedliwości utworzy centralną informację o zastawach rejestrowych.
+1. Minister Sprawiedliwości utworzy centralną informację o zastawach rejestrowych. [2. Zadaniem centralnej informacji o zastawach rejestrowych jest: utworzenie i eksploatacja połączeń rejestru zastawów w systemie informatycznym, prowadzenie zbioru informacji z rejestru zastawów oraz udzielanie informacji, wydawanie odpisów i zaświadczeń z rejestru zastawów.] <2. Zadaniami centralnej informacji o zastawach rejestrowych są:
 
-2. Zadaniem centralnej informacji o zastawach rejestrowych jest: utworzenie i eksploatacja połączeń rejestru zastawów w systemie informatycznym, prowadzenie zbioru informacji z rejestru zastawów oraz udzielanie informacji, wydawanie odpisów i zaświadczeń z rejestru zastawów.
-
-2a. Centralna informacja o zastawach rejestrowych może również udzielać informacji, wydawać odpisy i zaświadczenia z rejestru zastawów za pośrednictwem systemu teleinformatycznego.
-
-3. Odpisy i zaświadczenia wydane w formie papierowej przez centralną informację o zastawach rejestrowych mają moc dokumentów urzędowych.
-
-3a. Odpisy i zaświadczenia wydane za pośrednictwem systemu teleinformatycznego przez centralną informację o zastawach rejestrowych opatrzone kwalifikowanym podpisem elektronicznym, mają moc dokumentów urzędowych.
+- **1)** utworzenie i eksploatacja połączeń rejestru zastawów w systemie teleinformatycznym;
+- **2)** prowadzenie zbioru informacji z rejestru zastawów, a w przypadku zastawów wygasłych i uznanych za wykreślone na podstawie art. 18a – także na podstawie adnotacji zamieszczonych w systemie teleinformatycznym, w którym prowadzony jest ten rejestr;
+- **3)** udzielanie informacji oraz wydawanie odpisów i zaświadczeń z rejestru zastawów, a w przypadku zastawów wygasłych i uznanych za wykreślone na podstawie art. 18a – także na podstawie adnotacji zamieszczonych w systemie teleinformatycznym, w którym prowadzony jest ten rejestr;
+- **4)** prowadzenie ewidencji wniosków o udzielenie informacji oraz wydanie odpisów i zaświadczeń.> [2a. Centralna informacja o zastawach rejestrowych może również udzielać informacji, wydawać odpisy i zaświadczenia z rejestru zastawów za pośrednictwem systemu teleinformatycznego.] <2a. Na wniosek złożony na urzędowym formularzu centralna informacja o zastawach rejestrowych udziela informacji oraz wydaje odpisy i zaświadczenia z rejestru zastawów, a w przypadku zastawów wygasłych i uznanych za wykreślone na podstawie art. 18a – także na podstawie adnotacji zamieszczonych w systemie teleinformatycznym, w którym prowadzony jest ten rejestr.> <2b. Na wniosek złożony za pośrednictwem systemu teleinformatycznego centralna informacja o zastawach rejestrowych udziela za pośrednictwem systemu teleinformatycznego informacji oraz wydaje odpisy i zaświadczenia z rejestru zastawów, a w przypadku zastawów wygasłych i uznanych za wykreślone na podstawie art. 18a – także na podstawie adnotacji zamieszczonych w systemie teleinformatycznym, w którym prowadzony jest ten rejestr.> [3. Odpisy i zaświadczenia wydane w formie papierowej przez centralną informację o zastawach rejestrowych mają moc dokumentów urzędowych.] <3. Odpisy i zaświadczenia wydane w postaci papierowej przez centralną informację o zastawach rejestrowych mają moc dokumentów urzędowych.> 3a. Odpisy i zaświadczenia wydane za pośrednictwem systemu teleinformatycznego przez centralną informację o zastawach rejestrowych opatrzone kwalifikowanym podpisem elektronicznym, mają moc dokumentów urzędowych.
 
 4. Centralna informacja o zastawach rejestrowych pobiera opłaty za udzielanie informacji oraz wydawanie odpisów i zaświadczeń. Opłaty te stanowią dochód budżetu państwa.
 
@@ -363,16 +350,14 @@ source: pdf
 
 5. (uchylony)
 
-6. (uchylony)
+6. (uchylony) 7. (uchylony)
 
-7. (uchylony)
+**Art. 43.** Minister Sprawiedliwości:
 
-**Art. 43.** Minister Sprawiedliwości określa:
-
-- **1)** w drodze rozporządzenia, szczegółową organizację i sposób prowadzenia rejestru zastawów;
-- **2)** w drodze rozporządzenia, ustrój i organizację centralnej informacji o zastawach rejestrowych oraz szczegółowe zasady udzielania informacji oraz wydawania odpisów i zaświadczeń;
-- **3)** w porozumieniu z Ministrem Finansów , w drodze rozporządzenia, wysokość opłat za udzielanie informacji oraz wydawanie odpisów i zaświadczeń przez centralną informację o zastawach rejestrowych;
-- **4)** w drodze zarządzenia, sposób i tryb przekazywania przez sądy danych do centralnej informacji o zastawach rejestrowych.
+- **1)** określi, w drodze rozporządzenia, szczegółową organizację i sposób prowadzenia rejestru zastawów, uwzględniając konieczność zapewnienia kompletności danych zawartych w rejestrze zastawów i jego przejrzystości;
+- **2)** określi, w drodze rozporządzenia, strukturę organizacyjną centralnej informacji o zastawach rejestrowych, zakres udzielanych informacji, treść wydawanych odpisów i zaświadczeń, tryb i sposób udzielania informacji oraz wydawania odpisów i zaświadczeń, sposób prowadzenia ewidencji wniosków o udzielenie informacji oraz wydanie odpisów i zaświadczeń oraz wzory urzędowych formularzy wniosków stosowanych w tych sprawach, uwzględniając zadania centralnej informacji o zastawach rejestrowych w zakresie zapewnienia dostępu do informacji o zastawach wpisanych do rejestru zastawów;
+- **3)** w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość opłat za udzielanie informacji oraz wydawanie odpisów i zaświadczeń przez centralną informację o zastawach rejestrowych oraz sposób wnoszenia tych opłat, uwzględniając potrzebę sprawnego działania centralnej informacji o zastawach rejestrowych oraz pokrycia kosztów administracyjnych funkcjonowania rejestru zastawów i centralnej informacji o zastawach rejestrowych, a jednocześnie konieczność zapewnienia powszechnego dostępu do informacji o zastawach wpisanych do tego rejestru;
+- **4)** określi, w drodze zarządzenia, sposób i tryb przekazywania przez sądy danych do centralnej informacji o zastawach rejestrowych.
 
 **Art. 43a.** Minister Sprawiedliwości określi, w drodze rozporządzenia, warunki organizacyjno-techniczne dotyczące formy wniosków i dokumentów oraz ich składania do sądów prowadzących rejestr zastawów i do centralnej informacji o zastawach rejestrowych za pośrednictwem systemu teleinformatycznego, a także orzeczeń, odpisów, zaświadczeń i informacji doręczanych wnioskodawcom przez sądy oraz centralną informację za pośrednictwem systemu teleinformatycznego, kierując się potrzebą ułatwienia i upowszechnienia dostępu do rejestru zastawów.
 

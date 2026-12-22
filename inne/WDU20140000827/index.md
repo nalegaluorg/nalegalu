@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2014-05-30 |
 | Data wydania | 2014-06-24 |
-| Ostatnia zmiana | 2026-03-10 |
+| Ostatnia zmiana | 2026-10-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2014/827/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -66,15 +66,15 @@ source: pdf
 - **5d)** integracja – połączenie treści cyfrowej lub usługi cyfrowej z elementami środowiska cyfrowego konsumenta i włączenie ich do tych elementów w celu zapewnienia zgodności z umową o dostarczanie treści cyfrowej lub usługi cyfrowej;
 - **5e)** kompatybilność – współdziałanie treści cyfrowej, usługi cyfrowej, lub towaru ze sprzętem komputerowym lub oprogramowaniem, które są zazwyczaj używane do korzystania z treści cyfrowej, usługi cyfrowej, lub towaru tego samego rodzaju, bez konieczności ich przekształcania;
 - **5f)** funkcjonalność – zdolność treści cyfrowej, usługi cyfrowej lub towaru do pełnienia swoich funkcji z uwzględnieniem ich przeznaczenia;
-- **5g)** interoperacyjność – zdolność treści cyfrowej, usługi cyfrowej lub towaru do współdziałania ze sprzętem komputerowym lub oprogramowaniem innymi niż te zazwyczaj używane do korzystania z treści cyfrowej, usługi cyfrowej lub towaru tego samego rodzaju;
-- **5h)** cena – wartość wyrażoną w jednostkach pieniężnych, którą konsument jest obowiązany zapłacić przedsiębiorcy za treść cyfrową, usługę cyfrową lub towar, a w odniesieniu do treści cyfrowej lub usługi cyfrowej – także cyfrowe odwzorowanie wartości;
+- **5g)** interoperacyjność – zdolność treści cyfrowej, usługi cyfrowej lub towaru do współdziałania ze sprzętem komputerowym lub oprogramowaniem innymi niż te zazwyczaj używane do korzystania z treści cyfrowej, usługi cyfrowej lub towaru tego samego rodzaju; <5ga) aktualizacja oprogramowania – bezpłatną aktualizację, w tym aktualizację zabezpieczeń, niezbędną do zapewnienia zgodności z umową towarów z elementami cyfrowymi, treści cyfrowych i usług cyfrowych zgodnie z przepisami ustawy;> 5h) cena – wartość wyrażoną w jednostkach pieniężnych, którą konsument jest obowiązany zapłacić przedsiębiorcy za treść cyfrową, usługę cyfrową lub towar, a w odniesieniu do treści cyfrowej lub usługi cyfrowej – także cyfrowe odwzorowanie wartości;
 - **6)** aukcja publiczna – sposób zawarcia umowy polegający na składaniu organizatorowi aukcji w ramach przejrzystej procedury konkurencyjnych ofert przez konsumentów, którzy w niej fizycznie uczestniczą lub mogą uczestniczyć, i w której zwycięski oferent jest zobowiązany do zawarcia umowy;
 - **7)** dane osobowe – dane osobowe w rozumieniu art. 4 pkt 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2016/679”;
 - **8)** internetowa platforma handlowa – usługę korzystającą z oprogramowania, w tym ze strony internetowej, z części strony internetowej lub aplikacji, obsługiwanego przez przedsiębiorcę lub w jego imieniu, w ramach której umożliwia się:
     - **a)** konsumentom zawieranie z innymi przedsiębiorcami umów na odległość lub
     - **b)** osobom fizycznym niebędącym przedsiębiorcami zawieranie umów na odległość z innymi osobami fizycznymi niebędącymi przedsiębiorcami;
 
-- **9)** dostawca internetowej platformy handlowej – przedsiębiorcę, który obsługuje internetową platformę handlową, dostarcza podmiotom, o których mowa w pkt 8, internetową platformę handlową lub umożliwia korzystanie z tej platformy.
+- **9)** dostawca internetowej platformy handlowej – przedsiębiorcę, który obsługuje internetową platformę handlową, dostarcza podmiotom, o których mowa w pkt 8, internetową platformę handlową lub umożliwia korzystanie z tej platformy;
+- **10)** gwarancja trwałości – udzieloną przez producenta gwarancję co do trwałości towaru, zgodnie z którą przez cały okres jej obowiązywania producent jest zobowiązany do wymiany lub naprawy towaru zgodnie z art. 43d, w przypadku gdy towar nie zachowuje trwałości; 11) producent – wytwórcę towarów, importera towarów na terytorium Unii Europejskiej lub osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej, którzy określają się jako producenci przez umieszczenie na towarze swojej nazwy, firmy, znaku towarowego lub innego znaku wyróżniającego; 12) zharmonizowana informacja dotycząca zgodności towaru z umową – informację o zasadach przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność towaru z umową, w tym o okresie trwania tej odpowiedzialności wynoszącym co najmniej dwa lata, której wzór i treść są określone w załączniku I do rozporządzenia wykonawczego Komisji (UE) 2025/1960 z dnia 25 września 2025 r. w sprawie wzoru i treści zharmonizowanej informacji o prawnym obowiązku zapewnienia zgodności z umową oraz zharmonizowanego oznakowania na potrzeby handlowej gwarancji trwałości (Dz. Urz. UE L 2025/1960 z 02.10.2025); 13) zharmonizowane oznakowanie dotyczące gwarancji trwałości – oznakowanie informujące o gwarancji trwałości udzielonej przez producenta bez dodatkowych kosztów, która obejmuje cały towar i obowiązuje dłużej niż dwa lata, oraz o okresie jej obowiązywania wraz z przypomnieniem o istnieniu prawnego obowiązku zapewnienia zgodności towaru z umową, którego wzór i treść są określone w załączniku II do rozporządzenia wykonawczego Komisji (UE) 2025/1960 z dnia 25 września 2025 r. w sprawie wzoru i treści zharmonizowanej informacji o prawnym obowiązku zapewnienia zgodności z umową oraz zharmonizowanego oznakowania na potrzeby handlowej gwarancji trwałości; 14) punktowa ocena możliwości naprawy – ocenę możliwości dokonania naprawy towaru wyrażoną za pomocą punktacji, na podstawie zharmonizowanych wymogów ustanowionych w aktach prawnych Unii Europejskiej.
 
 **Art. 3.**
 
@@ -85,9 +85,9 @@ source: pdf
 - **3)** zawieranych z przedsiębiorcą dokonującym częstych i regularnych objazdów, podczas których przedsiębiorca dostarcza środki spożywcze, napoje i inne artykuły, przeznaczone do bieżącego spożycia w gospodarstwach domowych, do miejsca zamieszkania, pobytu lub pracy konsumenta, z wyjątkiem art. 7a;
 - **4)** dotyczących przewozu osób, z wyjątkiem art. 7a, art. 10, art. 11 i art. 17;
 - **5)** zawieranych za pomocą automatów sprzedających lub zautomatyzowanych punktów sprzedaży;
-- **6)** zawieranych z dostawcą usług telekomunikacyjnych, o którym mowa w art. 2 pkt 40 lit. a ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221) za pomocą aparatu publicznego w celu skorzystania z takiego aparatu lub zawieranych w celu wykonania jednorazowego połączenia telefonicznego, internetowego lub faksowego przez konsumenta;
+- **6)** zawieranych z dostawcą usług telekomunikacyjnych, o którym mowa w art. 2 pkt 40 lit. a ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815) za pomocą aparatu publicznego w celu skorzystania z takiego aparatu lub zawieranych w celu wykonania jednorazowego połączenia telefonicznego, internetowego lub faksowego przez konsumenta;
 - **7)** (uchylony)
-- **8)** o udział w imprezie turystycznej, o której mowa w ustawie z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2023 r. poz. 2211), z wyjątkiem art. 10, art. 11, art. 12 ust. 1 pkt 1, 5, 16 i 17, art. 17 oraz art. 20 ust. 2;
+- **8)** o udział w imprezie turystycznej, o której mowa w ustawie z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2026 r. poz. 925 i 1006), z wyjątkiem art. 10, art. 11, art. 12 ust. 1 pkt 1, 5, 16 i 17, art. 17 oraz art. 20 ust. 2;
 - **9)** o których mowa w art. 1 ust. 1 ustawy z dnia 16 września 2011 r. o timeshare (Dz. U. poz. 1370);
 - **10)** zawieranych poza lokalem przedsiębiorstwa, jeżeli konsument jest zobowiązany do zapłaty kwoty nieprzekraczającej pięćdziesięciu złotych, z wyjątkiem art. 7a;
 - **11)** o dostarczanie treści cyfrowej lub usługi cyfrowej, jeżeli konsument nie jest zobowiązany do świadczeń innych niż dostarczanie danych osobowych, a dane te są przetwarzane przez przedsiębiorcę wyłącznie w celu wykonania umowy lub obowiązku ustawowego.
@@ -98,9 +98,9 @@ source: pdf
 
 1. Przepisów ustawy nie stosuje się do umów dotyczących usług zdrowotnych, które są świadczone przez pracowników służby zdrowia pacjentom w celu oceny, utrzymania lub poprawy ich stanu zdrowia, łącznie z przepisywaniem, wydawaniem i udostępnianiem produktów leczniczych oraz wyrobów medycznych, bez względu na to, czy są one oferowane za pośrednictwem placówek opieki zdrowotnej.
 
-2. Do umów dotyczących usług zdrowotnych, o których mowa w ust. 1, zawieranych poza lokalem przedsiębiorstwa lub na odległość stosuje się przepisy art. 12 ust. 1 pkt 1–12 i ust. 2, art. 13, art. 14, art. 15 ust. 1 i 3, art. 19, art. 21–24, art. 26– 37 oraz art. 38 pkt 1, 3–6 i 8.
+2. Do umów dotyczących usług zdrowotnych, o których mowa w ust. 1, zawieranych poza lokalem przedsiębiorstwa lub na odległość stosuje się przepisy art. 12 ust. 1 pkt 1–12 i ust. 2, art. 13, art. 14, art. 15 ust. 1 i 3, art. 19, art. 21–24, art. 26–37 oraz art. 38 pkt 1, 3–6 i 8.
 
-3. W odniesieniu do umów dotyczących usług zdrowotnych, o których mowa w ust. 1, zawieranych poza lokalem przedsiębiorstwa lub na odległość, których przedmiotem są produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne wydane z apteki, do których stosuje się przepis art. 96 ust. 7 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2024 r. poz. 686), nie przysługuje prawo odstąpienia od umowy.
+3. W odniesieniu do umów dotyczących usług zdrowotnych, o których mowa w ust. 1, zawieranych poza lokalem przedsiębiorstwa lub na odległość, których przedmiotem są produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne wydane z apteki, do których stosuje się przepis art. 96 ust. 7 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079), nie przysługuje prawo odstąpienia od umowy.
 
 **Art. 4.**
 
@@ -110,7 +110,7 @@ source: pdf
 
 **Art. 4a.**
 
-1. Administrator będący przedsiębiorcą, o którym mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236 i 1222), wykonuje obowiązki, o których mowa w art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), w zakresie umów, o których mowa w rozdziałach 2 i 3, przez wywieszenie w widocznym miejscu w lokalu przedsiębiorstwa lub udostępnienie na swojej stronie internetowej stosownych informacji.
+1. Administrator będący przedsiębiorcą, o którym mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), wykonuje obowiązki, o których mowa w art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), w zakresie umów, o których mowa w rozdziałach 2 i 3, przez wywieszenie w widocznym miejscu w lokalu przedsiębiorstwa lub udostępnienie na swojej stronie internetowej stosownych informacji.
 
 2. Przepisu ust. 1 nie stosuje się, jeżeli osoba, której dane dotyczą, nie ma możliwości zapoznania się z informacjami, o których mowa w art. 13 rozporządzenia 2016/679.
 
@@ -161,19 +161,23 @@ source: pdf
 
 4. Umowa dotycząca usług finansowych zawarta niezgodnie z przepisami ust. 1 i 2 jest nieważna.
 
+**Art. 7ac.** Zharmonizowanym oznakowaniem dotyczącym gwarancji trwałości może posługiwać się producent, który udziela gwarancji trwałości bez dodatkowych kosztów, obejmującej cały towar i obowiązującej przez okres dłuższy niż dwa lata.
+
 #### Rozdział 2 Obowiązki przedsiębiorcy w umowach, innych niż umowy zawierane poza lokalem przedsiębiorstwa lub na odległość
 
-**Art. 8.** Najpóźniej w chwili wyrażenia przez konsumenta woli związania się umową przedsiębiorca ma obowiązek poinformować konsumenta, o ile informacje te nie wynikają już z okoliczności, w sposób jasny i zrozumiały o:
+**Art. 8.** <1.> Najpóźniej w chwili wyrażenia przez konsumenta woli związania się umową przedsiębiorca ma obowiązek poinformować konsumenta, o ile informacje te nie wynikają już z okoliczności, w sposób jasny i zrozumiały o:
 
 - **1)** głównych cechach świadczenia, z uwzględnieniem przedmiotu świadczenia oraz sposobu porozumiewania się z konsumentem;
 - **2)** swoich danych identyfikujących, w szczególności o firmie, organie, który zarejestrował działalność gospodarczą, i numerze, pod którym został zarejestrowany, adresie, pod którym prowadzi przedsiębiorstwo, i numerze telefonu przedsiębiorstwa;
 - **3)** łącznej cenie lub wynagrodzeniu za świadczenie wraz z podatkami, a gdy charakter przedmiotu świadczenia nie pozwala, rozsądnie oceniając, na wcześniejsze obliczenie ich wysokości – sposobie, w jaki będą one obliczane, a także opłatach za dostarczenie, usługi pocztowe oraz jakichkolwiek innych kosztach, a gdy nie można ustalić wysokości tych opłat – o obowiązku ich uiszczenia; w razie zawarcia umowy na czas nieoznaczony lub umowy obejmującej prenumeratę przedsiębiorca ma obowiązek podania łącznej ceny lub wynagrodzenia obejmującego wszystkie płatności za okres rozliczeniowy, a także wszystkich kosztów, które konsument jest zobowiązany ponieść;
 - **4)** sposobie i terminie spełnienia świadczenia przez przedsiębiorcę oraz stosowanej przez przedsiębiorcę procedurze rozpatrywania reklamacji;
-- **5)** przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność świadczenia z umową;
-- **6)** treści usług posprzedażnych i gwarancji;
+- **6a)** gwarancji trwałości udzielonej przez producenta bez dodatkowych kosztów, która obejmuje cały towar i obowiązuje przez okres dłuższy niż dwa lata, w widoczny sposób, z wykorzystaniem zharmonizowanego oznakowania dotyczącego gwarancji trwałości i w sposób bezpośrednio wskazujący na towar, na który producent udzielił takiej gwarancji;
 - **7)** czasie trwania umowy lub – gdy umowa zawarta jest na czas nieoznaczony lub ma ulegać automatycznemu przedłużeniu – o sposobie i przesłankach wypowiedzenia umowy;
 - **8)** funkcjonalności towarów z elementami cyfrowymi, treści cyfrowych lub usług cyfrowych oraz mających zastosowanie technicznych środkach ich ochrony;
-- **9)** mających znaczenie kompatybilności i interoperacyjności towarów z elementami cyfrowymi, treści cyfrowych lub usług cyfrowych.
+- **9)** mających znaczenie kompatybilności i interoperacyjności towarów z elementami cyfrowymi, treści cyfrowych lub usług cyfrowych;
+- **10)** w odniesieniu do towarów z elementami cyfrowymi, treści cyfrowych oraz usług cyfrowych – minimalnym okresie, w którym producent lub przedsiębiorca zobowiązany do dostarczenia treści cyfrowej lub usługi cyfrowej zapewnia aktualizacje oprogramowania, przy czym okres ten może być wyrażony przez wskazanie przedziału czasu albo przez podanie daty końcowej; 11) punktowej ocenie możliwości naprawy towaru, jeżeli taka ocena jest określona w zharmonizowanych wymogach ustanowionych w aktach prawnych Unii Europejskiej; 12) dostępności, szacunkowym koszcie i procedurze zamawiania części zamiennych niezbędnych do utrzymania zgodności towarów z umową, o dostępności instrukcji naprawy i konserwacji, a także o ograniczeniach dotyczących napraw w razie braku punktowej oceny możliwości naprawy towaru. <2. Przedsiębiorca przekazuje konsumentowi informacje, o których mowa w:
+- **1)** ust. 1 pkt 6a lub 12, jeżeli udostępni mu je producent;
+- **2)** ust. 1 pkt 10, jeżeli udostępni mu je producent lub przedsiębiorca zobowiązany do dostarczenia treści cyfrowej lub usługi cyfrowej.
 
 **Art. 9.** Do drobnych umów życia codziennego wykonywanych natychmiast po ich zawarciu przepisu art. 8 nie stosuje się.
 
@@ -205,23 +209,30 @@ source: pdf
 - **6)** kosztach korzystania ze środka porozumiewania się na odległość w celu zawarcia umowy, w przypadku gdy są wyższe niż stosowane zwykle za korzystanie z tego środka porozumiewania się;
 - **7)** sposobie i terminie zapłaty;
 - **8)** sposobie i terminie spełnienia świadczenia przez przedsiębiorcę oraz stosowanej przez przedsiębiorcę procedurze rozpatrywania reklamacji;
+- **8a)** przyjaznych dla środowiska opcjach dostarczenia towaru, o ile są dostępne;
 - **9)** sposobie i terminie wykonania prawa odstąpienia od umowy na podstawie art. 27, a także wzorze formularza odstąpienia od umowy, zawartym w załączniku nr 2 do ustawy;
 - **10)** kosztach zwrotu towarów w przypadku odstąpienia od umowy, które ponosi konsument; w odniesieniu do umów zawieranych na odległość – kosztach zwrotu towarów, jeżeli ze względu na swój charakter towary te nie mogą zostać w zwykłym trybie odesłane pocztą;
 - **11)** obowiązku zapłaty przez konsumenta poniesionych przez przedsiębiorcę uzasadnionych kosztów zgodnie z art. 35, jeżeli konsument odstąpi od umowy po zgłoszeniu żądania zgodnie z art. 15 ust. 3 i art. 21 ust. 2;
 - **12)** braku prawa odstąpienia od umowy na podstawie art. 38 lub okolicznościach, w których konsument traci prawo odstąpienia od umowy;
-- **13)** przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność świadczenia z umową;
-- **14)** istnieniu i treści gwarancji i usług posprzedażnych oraz sposobie ich realizacji;
+- **13)** przewidzianej przez prawo odpowiedzialności przedsiębiorcy za zgodność świadczenia z umową, a w przypadku gdy przedmiotem świadczenia jest towar – także o głównych warunkach tej odpowiedzialności, w tym o okresie jej trwania wynoszącym co najmniej dwa lata, w widoczny sposób, z wykorzystaniem zharmonizowanej informacji dotyczącej zgodności towaru z umową;
+- **14)** istnieniu [i treści] <warunkach gwarancji> gwarancji i usług posprzedażnych oraz sposobie ich realizacji;
+- **14a)** gwarancji trwałości udzielonej przez producenta bez dodatkowych kosztów, która obejmuje cały towar i obowiązuje przez okres dłuższy niż dwa lata, w widoczny sposób, z wykorzystaniem zharmonizowanego oznakowania dotyczącego gwarancji trwałości i w sposób bezpośrednio wskazujący na towar, na który producent udzielił takiej gwarancji;
 - **15)** kodeksie dobrych praktyk, o którym mowa w art. 2 pkt 5 ustawy z dnia 23 sierpnia 2007 r. o przeciwdziałaniu nieuczciwym praktykom rynkowym oraz sposobie zapoznania się z nim;
 - **16)** czasie trwania umowy lub o sposobie i przesłankach wypowiedzenia umowy – jeżeli umowa jest zawarta na czas nieoznaczony lub jeżeli ma ulegać automatycznemu przedłużeniu;
 - **17)** minimalnym czasie trwania zobowiązań konsumenta wynikających z umowy;
 - **18)** wysokości i sposobie złożenia kaucji lub udzielenia innych gwarancji finansowych, które konsument jest zobowiązany spełnić na żądanie przedsiębiorcy;
 - **19)** funkcjonalności towarów z elementami cyfrowymi, treści cyfrowych lub usług cyfrowych oraz mających zastosowanie technicznych środkach ich ochrony;
 - **20)** mających znaczenie kompatybilności i interoperacyjności towarów z elementami cyfrowymi, treści cyfrowych lub usług cyfrowych;
-- **21)** możliwości skorzystania z pozasądowych sposobów rozpatrywania reklamacji i dochodzenia roszczeń oraz zasadach dostępu do tych procedur.
+- **20a)** w odniesieniu do towarów z elementami cyfrowymi, treści cyfrowych oraz usług cyfrowych – minimalnym okresie, w którym producent lub przedsiębiorca zobowiązany do dostarczenia treści cyfrowej lub usługi cyfrowej zapewnia aktualizacje oprogramowania, przy czym okres ten może być wyrażony przez wskazanie przedziału czasu albo przez podanie daty końcowej;
+- **21)** możliwości skorzystania z pozasądowych sposobów rozpatrywania reklamacji i dochodzenia roszczeń oraz zasadach dostępu do tych procedur;
+- **22)** punktowej ocenie możliwości naprawy towaru, jeżeli taka ocena jest określona w zharmonizowanych wymogach ustanowionych w aktach prawnych Unii Europejskiej; 23) dostępności, szacunkowym koszcie i procedurze zamawiania części zamiennych niezbędnych do utrzymania zgodności towarów z umową, o dostępności instrukcji naprawy i konserwacji, a także o ograniczeniach dotyczących napraw w razie braku punktowej oceny możliwości naprawy.
 
 2. Jeżeli umowa jest zawierana w imieniu innego przedsiębiorcy, należy podać dane, o których mowa w ust. 1 pkt 2–4, identyfikujące tego przedsiębiorcę.
 
-3. W przypadku aukcji publicznej informacje, o których mowa w ust. 1 pkt 2–4, mogą być zastąpione informacjami dotyczącymi organizatora aukcji.
+3. W przypadku aukcji publicznej informacje, o których mowa w ust. 1 pkt 2– 4, mogą być zastąpione informacjami dotyczącymi organizatora aukcji. <4. Przedsiębiorca przekazuje konsumentowi informacje, o których mowa w:
+
+- **1)** ust. 1 pkt 14a lub 23, jeżeli udostępni mu je producent;
+- **2)** ust. 1 pkt 20a, jeżeli udostępni mu je producent lub przedsiębiorca zobowiązany do dostarczenia treści cyfrowej lub usługi cyfrowej.
 
 **Art. 12a.** Najpóźniej w chwili wyrażenia przez konsumenta woli związania się umową na odległość dostawca internetowej platformy handlowej ma obowiązek poinformować konsumenta, w sposób jasny i zrozumiały oraz odpowiadający rodzajowi użytego środka porozumiewania się na odległość, o:
 
@@ -261,7 +272,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Jeżeli umowa zawierana na odległość, przy użyciu środków komunikacji elektronicznej, nakłada na konsumenta obowiązek zapłaty, przedsiębiorca ma obowiązek dostarczyć konsumentowi w sposób jasny i widoczny, bezpośrednio przed złożeniem przez konsumenta zamówienia, informacji, o których mowa w art. 12 ust. 1 pkt 1, 5, 16 i 17.
+1. Jeżeli umowa zawierana na odległość, przy użyciu środków komunikacji elektronicznej, nakłada na konsumenta obowiązek zapłaty, przedsiębiorca ma obowiązek dostarczyć konsumentowi w sposób jasny i widoczny, bezpośrednio przed złożeniem przez konsumenta zamówienia, informacji, o których mowa [w art. 12 ust. 1 pkt 1, 5, 16 i 17] <w art. 12 ust. 1 pkt 1, 5, 14a, 16 i 17>.
 
 2. Przedsiębiorca zapewnia, aby konsument w momencie składania zamówienia wyraźnie potwierdził, że wie, że zamówienie pociąga za sobą obowiązek zapłaty.
 
@@ -301,7 +312,7 @@ source: pdf
 
 **Art. 25.** Do umów zawieranych poza lokalem przedsiębiorstwa lub na odległość stosuje się przepisy art. 10 i art. 11.
 
-**Art. 26.** W przypadku sprzeczności między przepisami art. 12–23 a przepisami ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2022 r. poz. 470 oraz z 2024 r. poz. 1222) oraz ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513) stosuje się przepisy niniejszej ustawy.
+**Art. 26.** W przypadku sprzeczności między przepisami art. 12–23 a przepisami ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i 1794 oraz z 2026 r. poz. 507) oraz ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513) stosuje się przepisy niniejszej ustawy.
 
 #### Rozdział 4 Prawo odstąpienia od umowy zawartej na odległość lub poza lokalem przedsiębiorstwa
 
@@ -346,7 +357,7 @@ source: pdf
 
 **Art. 32.**
 
-1. Przedsiębiorca ma obowiązek niezwłocznie, nie później niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o odstąpieniu od umowy, zwrócić konsumentowi wszystkie dokonane przez niego płatności, w tym koszty dostarczenia towaru.
+1. Przedsiębiorca ma obowiązek niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o odstąpieniu od umowy, zwrócić konsumentowi wszystkie dokonane przez niego płatności, w tym koszty dostarczenia towaru.
 
 2. Przedsiębiorca dokonuje zwrotu płatności przy użyciu takiego samego sposobu zapłaty, jakiego użył konsument, chyba że konsument wyraźnie zgodził się na inny sposób zwrotu, który nie wiąże się dla niego z żadnymi kosztami.
 
@@ -371,7 +382,7 @@ source: pdf
 
 **Art. 34.**
 
-1. Konsument ma obowiązek zwrócić towar przedsiębiorcy lub przekazać go osobie upoważnionej przez przedsiębiorcę do odbioru niezwłocznie, jednak nie później niż 14 dni od dnia, w którym odstąpił od umowy, chyba że przedsiębiorca zaproponował, że sam odbierze towar. Do zachowania terminu wystarczy odesłanie towaru przed jego upływem.
+1. Konsument ma obowiązek zwrócić towar przedsiębiorcy lub przekazać go osobie upoważnionej przez przedsiębiorcę do odbioru niezwłocznie, jednak niepóźniej niż 14 dni od dnia, w którym odstąpił od umowy, chyba że przedsiębiorca zaproponował, że sam odbierze towar. Do zachowania terminu wystarczy odesłanie towaru przed jego upływem.
 
 1a. W przypadku odstąpienia od umowy o dostarczanie treści cyfrowej lub usługi cyfrowej, konsument jest zobowiązany zaprzestać korzystania z tej treści cyfrowej lub usługi cyfrowej i udostępniania ich osobom trzecim.
 
@@ -393,10 +404,10 @@ source: pdf
     - **a)** przedsiębiorca nie poinformował konsumenta o prawie odstąpienia od umowy i skutkach jego wykonania zgodnie z art. 12 ust. 1 pkt 9 lub
     - **b)** konsument nie żądał spełniania świadczenia przed upływem terminu do odstąpienia od umowy zgodnie z art. 15 ust. 3 i art. 21 ust. 2;
 
-- **2)** dostarczania treści cyfrowych, które nie są zapisane na nośniku materialnym, jeżeli:
+- **2)** dostarczania treści cyfrowych, które nie są zapisane na nośniku materialnym, jeżeli: 21 ust. 1.
     - **a)** konsument nie wyraził zgody na spełnienie świadczenia przed upływem terminu, o którym mowa w art. 27 ust. 1 albo 2, lub
     - **b)** konsument nie został poinformowany o utracie przysługującego mu prawa odstąpienia od umowy w chwili udzielania takiej zgody, lub
-    - **c)** przedsiębiorca nie dostarczył potwierdzenia zgodnie z art. 15 ust. 1 i art. 21 ust. 1.
+    - **c)** przedsiębiorca nie dostarczył potwierdzenia zgodnie z art. 15 ust. 1 i art.
 
 **Art. 37.**
 
@@ -454,7 +465,7 @@ source: pdf
 - **19)** sądzie właściwym do rozstrzygania sporów związanych z wykonywaniem umowy.
 - **20)** (uchylony)
 
-2. W wypadku przekazywania konsumentowi informacji w formie głosowych komunikatów telefonicznych nie stosuje się przepisów ust. 1 pkt 6–8 oraz pkt 10–20, jeżeli konsument udzieli na to wyraźnej zgody. Przedsiębiorca jest obowiązany zamieścić w komunikacie informacje o prawie konsumenta do żądania przedstawienia informacji, o których mowa w tych przepisach oraz sposobie ich uzyskania.
+2. W wypadku przekazywania konsumentowi informacji w formie głosowych komunikatów telefonicznych nie stosuje się przepisów ust. 1 pkt 6–8 oraz pkt 10– 20 , jeżeli konsument udzieli na to wyraźnej zgody. Przedsiębiorca jest obowiązany zamieścić w komunikacie informacje o prawie konsumenta do żądania przedstawienia informacji, o których mowa w tych przepisach oraz sposobie ich uzyskania.
 
 3. Przedsiębiorca jest obowiązany do przekazania konsumentowi informacji, o których mowa w ust. 1, utrwalonych na papierze lub innym trwałym nośniku dostępnym dla konsumenta, przed zawarciem umowy, a gdy umowa jest na życzenie konsumenta zawierana z zastosowaniem środka porozumiewania się na odległość, który na to nie pozwala – niezwłocznie po jej zawarciu.
 
@@ -464,11 +475,9 @@ source: pdf
 
 6. Obowiązek określony w ust. 1 nie dotyczy poszczególnych czynności (umów szczegółowych) wynikających z umowy (umowy ramowej).
 
-7. W wypadku wykonywania poszczególnych czynności o tym samym charakterze pomiędzy tymi samymi stronami, jeżeli czynności te nie wynikają z wcześniej zawartej umowy (umowy ramowej), obowiązek określony w ust. 1 dotyczy tylko pierwszej z tych czynności. Jeżeli w ciągu roku od dnia wykonania pierwszej czynności nie wykonano żadnej czynności o tym samym charakterze pomiędzy tymi samymi stronami, to do pierwszej czynności wykonanej po tym czasie stosuje się ust.
+7. W wypadku wykonywania poszczególnych czynności o tym samym charakterze pomiędzy tymi samymi stronami, jeżeli czynności te nie wynikają z wcześniej zawartej umowy (umowy ramowej), obowiązek określony w ust. 1 dotyczy tylko pierwszej z tych czynności. Jeżeli w ciągu roku od dnia wykonania pierwszej czynności nie wykonano żadnej czynności o tym samym charakterze pomiędzy tymi samymi stronami, to do pierwszej czynności wykonanej po tym czasie stosuje się ust. 1.
 
-1.
-
-8. Obowiązek określony w ust. 1 uważa się za spełniony, jeżeli przedsiębiorca przekazał konsumentowi informacje zgodnie ze wzorem określonym w formularzu informacyjnym, o którym mowa odpowiednio w art. 14 lub art. 19 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2024 r. poz. 1497).
+8. Obowiązek określony w ust. 1 uważa się za spełniony, jeżeli przedsiębiorca przekazał konsumentowi informacje zgodnie ze wzorem określonym w formularzu informacyjnym, o którym mowa odpowiednio w art. 14 lub art. 19 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362).
 
 **Art. 40.**
 
@@ -499,19 +508,19 @@ source: pdf
 
 **Art. 43.**
 
-1. Przepisów niniejszego rozdziału nie stosuje się do usług polegających na gromadzeniu środków pieniężnych i ich lokowaniu, z przeznaczeniem na wypłatę członkom otwartego funduszu emerytalnego lub uczestnikom pracowniczego funduszu emerytalnego po osiągnięciu przez nich wieku emerytalnego w rozumieniu przepisów ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113) i przepisów ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2024 r. poz. 556).
+1. Przepisów niniejszego rozdziału nie stosuje się do usług polegających na gromadzeniu środków pieniężnych i ich lokowaniu, z przeznaczeniem na wypłatę członkom otwartego funduszu emerytalnego lub uczestnikom pracowniczego funduszu emerytalnego po osiągnięciu przez nich wieku emerytalnego w rozumieniu przepisów ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2026 r. poz. 1070 i 1098) i przepisów ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2026 r. poz. 777).
 
 2. Przepisów niniejszego rozdziału nie stosuje się do odstąpienia od umowy o kredyt konsumencki zawartej na odległość lub poza lokalem przedsiębiorstwa.
 
-2a. Przepisów niniejszego rozdziału nie stosuje się do umowy konsumenckiej pożyczki lombardowej zawieranej na odległość, o której mowa w ustawie z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej (Dz. U. z 2024 r. poz. 1111).
+2a. Przepisów niniejszego rozdziału nie stosuje się do umowy konsumenckiej pożyczki lombardowej zawieranej na odległość, o której mowa w ustawie z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej (Dz. U. z 2024 r. poz. 1111 oraz z 2026 r. poz. 875).
 
-3. Przepisów art. 39 ust. 1 pkt 1–4, 12–15, 17 i 19 nie stosuje się do usług płatniczych, o których mowa w art. 3 ust. 1 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2024 r. poz. 30, 731 i 1222).
+3. Przepisów art. 39 ust. 1 pkt 1–4, 12–15, 17 i 19 nie stosuje się do usług płatniczych, o których mowa w art. 3 ust. 1 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875 i 1074).
 
 #### Rozdział 5a Umowy zobowiązujące do przeniesienia własności towaru na konsumenta
 
 **Art. 43a.**
 
-1. W razie braku zgodności towaru z umową konsumentowi przysługują uprawnienia określone w niniejszym rozdziale. Do umów zobowiązujących do przeniesienia własności towaru na konsumenta, w tym w szczególności umów sprzedaży, umów dostawy oraz umów o dzieło będące towarem, nie stosuje się przepisów księgi trzeciej tytułu XI działu II ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237).
+1. W razie braku zgodności towaru z umową konsumentowi przysługują uprawnienia określone w niniejszym rozdziale. Do umów zobowiązujących do przeniesienia własności towaru na konsumenta, w tym w szczególności umów sprzedaży, umów dostawy oraz umów o dzieło będące towarem, nie stosuje się przepisów księgi trzeciej tytułu XI działu II ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 2. Przepisów niniejszego rozdziału nie stosuje się do towaru, który służy wyłącznie jako nośnik treści cyfrowej.
 
@@ -578,13 +587,13 @@ source: pdf
 
 2. Obniżona cena musi pozostawać w takiej proporcji do ceny wynikającej z umowy, w jakiej wartość towaru niezgodnego z umową pozostaje do wartości towaru zgodnego z umową.
 
-3. Przedsiębiorca zwraca konsumentowi kwoty należne wskutek skorzystania z prawa obniżenia ceny niezwłocznie, nie później niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o obniżeniu ceny.
+3. Przedsiębiorca zwraca konsumentowi kwoty należne wskutek skorzystania z prawa obniżenia ceny niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o obniżeniu ceny.
 
 4. Konsument nie może odstąpić od umowy, jeżeli brak zgodności towaru z umową jest nieistotny. Domniemywa się, że brak zgodności towaru z umową jest istotny.
 
 5. Jeżeli brak zgodności z umową dotyczy jedynie niektórych towarów dostarczonych na podstawie umowy konsument może odstąpić od umowy jedynie w odniesieniu do tych towarów, a także w odniesieniu do innych towarów nabytych przez konsumenta wraz z towarami niezgodnymi z umową, jeżeli nie można rozsądnie oczekiwać, aby konsument zgodził się zatrzymać wyłącznie towary zgodne z umową.
 
-6. W razie odstąpienia od umowy konsument niezwłocznie zwraca towar przedsiębiorcy na jego koszt. Przedsiębiorca zwraca konsumentowi cenę niezwłocznie, nie później niż w terminie 14 dni od dnia otrzymania towaru lub dowodu jego odesłania.
+6. W razie odstąpienia od umowy konsument niezwłocznie zwraca towar przedsiębiorcy na jego koszt. Przedsiębiorca zwraca konsumentowi cenę niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania towaru lub dowodu jego odesłania.
 
 7. Przedsiębiorca dokonuje zwrotu ceny przy użyciu takiego samego sposobu zapłaty, jakiego użył konsument, chyba że konsument wyraźnie zgodził się na inny sposób zwrotu, który nie wiąże się dla niego z żadnymi kosztami.
 
@@ -725,7 +734,7 @@ source: pdf
 
 5. Przedsiębiorca jest zobowiązany do zwrotu ceny jedynie w części odpowiadającej treści lub usłudze cyfrowej niezgodnej z umową oraz treści cyfrowej lub usłudze cyfrowej, których obowiązek dostarczenia odpadł wskutek odstąpienia od umowy.
 
-6. Przedsiębiorca ma obowiązek dokonać zwrotu konsumentowi ceny należnej wskutek skorzystania z prawa odstąpienia od umowy lub obniżenia ceny niezwłocznie, nie później niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o odstąpieniu od umowy lub obniżeniu ceny.
+6. Przedsiębiorca ma obowiązek dokonać zwrotu konsumentowi ceny należnej wskutek skorzystania z prawa odstąpienia od umowy lub obniżenia ceny niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania oświadczenia konsumenta o odstąpieniu od umowy lub obniżeniu ceny.
 
 7. Przedsiębiorca dokonuje zwrotu ceny przy użyciu takiego samego sposobu zapłaty, jakiego użył konsument, chyba że konsument wyraźnie zgodził się na inny sposób zwrotu, który nie wiąże się dla niego z żadnymi kosztami.
 
@@ -763,30 +772,4 @@ source: pdf
 **Art. 54.** (pominięty)
 
 **Art. 55.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia .
-
-## Załączniki do ustawy z dnia 30 maja 2014 r. (Dz.
-
-U. z 2024 r. poz. 1796) Załącznik nr 1 INFORMACJE DOTYCZĄCE KORZYSTANIA Z PRAWA ODSTĄPIENIA OD UMOWY / WZÓR POUCZENIA O ODSTĄPIENIU OD UMOWY Prawo odstąpienia od umowy Mają Państwo prawo odstąpić od niniejszej umowy w terminie 14 dni bez podania jakiejkolwiek przyczyny, a w przypadku umowy zawartej podczas nieumówionej wizyty w miejscu zamieszkania lub zwykłego pobytu konsumenta albo wycieczki – w terminie 30 dni.
-Termin do odstąpienia od umowy wygasa po upływie 14 dni od dnia [1], a w przypadku umowy zawartej podczas nieumówionej wizyty w miejscu zamieszkania lub zwykłego pobytu konsumenta albo wycieczki – po upływie 30 dni od dnia [1].
-Aby skorzystać z prawa odstąpienia od umowy, muszą Państwo poinformować nas [2] o swojej decyzji o odstąpieniu od niniejszej umowy w drodze jednoznacznego oświadczenia (na przykład pismo wysłane pocztą lub pocztą elektroniczną).
-Mogą Państwo skorzystać z wzoru formularza odstąpienia od umowy, jednak nie jest to obowiązkowe. [3] Aby zachować termin do odstąpienia od umowy, wystarczy, aby wysłali Państwo informację dotyczącą wykonania przysługującego Państwu prawa odstąpienia od umowy przed upływem terminu do odstąpienia od umowy.
-Skutki odstąpienia od umowy W przypadku odstąpienia od niniejszej umowy zwracamy Państwu wszystkie otrzymane od Państwa płatności, w tym koszty dostarczenia towaru (z wyjątkiem dodatkowych kosztów wynikających z wybranego przez Państwa sposobu dostarczenia innego niż najtańszy zwykły sposób dostarczenia oferowany przez nas), niezwłocznie, a w każdym przypadku nie później niż 14 dni od dnia, w którym zostaliśmy poinformowani o Państwa decyzji o wykonaniu prawa odstąpienia od niniejszej umowy. Zwrotu płatności dokonamy przy użyciu takich samych sposobów płatności, jakie zostały przez Państwa użyte w pierwotnej transakcji, chyba że wyraźnie zgodziliście się Państwo na inne rozwiązanie; w każdym przypadku nie poniosą Państwo żadnych opłat w związku z tym zwrotem. [4] [5] [6] Instrukcja wypełniania: [1] Proszę wpisać jeden z następujących fragmentów tekstu w cudzysłowie: w przypadku umów o świadczenie usług lub umów, których przedmiotem jest dostarczanie wody, gazu lub energii elektrycznej, w przypadku gdy nie są one dostarczane w ograniczonej objętości lub w ustalonej ilości, dostarczanie energii cieplnej lub dostarczanie treści cyfrowych, które nie są dostarczane na nośniku materialnym: „zawarcia umowy.”;
-w przypadku umowy zobowiązującej do przeniesienia własności towaru (np. umowy sprzedaży, umowy dostawy lub umowy o dzieło będące towarem): „w którym weszli Państwo w posiadanie towaru lub w którym osoba trzecia inna niż przewoźnik i wskazana przez Państwa weszła w posiadanie towaru.”;
-w przypadku umowy zobowiązującej do przeniesienia własności wielu towarów, które są dostarczane osobno: „w którym weszli Państwo w posiadanie ostatniego z towarów lub w którym osoba trzecia inna niż przewoźnik i wskazana przez Państwa weszła w posiadanie ostatniego z towarów.”;
-w przypadku umowy zobowiązującej do przeniesienia własności towarów dostarczanych partiami lub w częściach: „w którym weszli Państwo w posiadanie ostatniej partii lub części lub w którym osoba trzecia inna niż przewoźnik i wskazana przez Państwa weszła w posiadanie ostatniej partii lub części.”;
-w przypadku umów o regularne dostarczanie towarów przez czas oznaczony: „w którym weszli Państwo w posiadanie pierwszego z towarów lub w którym osoba trzecia inna niż przewoźnik i wskazana przez Państwa weszła w posiadanie pierwszego z towarów.”.
-[2] Proszę wpisać Państwa nazwisko, pełny adres pocztowy oraz, o ile są dostępne, numer telefonu i adres e-mail.
-[3] Jeżeli umożliwiają Państwo konsumentowi wypełnienie i przesłanie informacji o odstąpieniu od umowy drogą elektroniczną na Państwa stronie internetowej, proszę wpisać, co następuje: „Mogą Państwo również wypełnić i przesłać formularz odstąpienia od umowy lub jakiekolwiek inne jednoznaczne oświadczenie drogą elektroniczną na naszej stronie internetowej [proszę wstawić adres strony internetowej]. Jeżeli skorzystają Państwo z tej możliwości, prześlemy Państwu niezwłocznie potwierdzenie otrzymania informacji o odstąpieniu od umowy na trwałym nośniku (np. pocztą elektroniczną).”.
-[4] W przypadku umów zobowiązujących do przeniesienia własności towarów, w których nie zaproponowali Państwo, że odbiorą towary w przypadku odstąpienia od umowy, proszę wpisać, co następuje: „Możemy wstrzymać się ze zwrotem płatności do czasu otrzymania towaru lub do czasu dostarczenia nam dowodu jego odesłania, w zależności od tego, które zdarzenie nastąpi wcześniej.”.
-[5] Jeżeli konsument otrzymał towary w związku z umową:
-a) proszę wpisać: – „Odbierzemy towar”; lub – „Proszę odesłać lub przekazać nam towar lub ... [proszę tutaj wpisać nazwę i pełny adres pocztowy, w przypadku gdy ma to zastosowanie, osoby upoważnionej przez Państwa do odbioru towaru], niezwłocznie, a w każdym razie nie później niż 14 dni od dnia, w którym poinformowali nas Państwo o odstąpieniu od niniejszej umowy.
-Termin jest zachowany, jeżeli odeślą Państwo towar przed upływem terminu 14 dni.”;
-b) proszę wpisać: – „Ponosimy koszty zwrotu towarów.”;
-– „Będą Państwo musieli ponieść bezpośrednie koszty zwrotu towarów.”;
-– Jeżeli w przypadku umowy zawieranej na odległość nie oferują Państwo ponoszenia kosztów zwrotu towarów, a towar ze względu na swój charakter nie może zostać w zwykły sposób odesłany pocztą: „Będą Państwo musieli ponieść bezpośrednie koszty zwrotu towarów: ... PLN [proszę wpisać kwotę]”; lub jeżeli nie można, rozsądnie oceniając, wcześniej obliczyć kosztów zwrotu towarów: „Będą Państwo musieli ponieść bezpośrednie koszty zwrotu towarów. Wysokość tych kosztów szacowana jest maksymalnie na kwotę około ... PLN [proszę wpisać kwotę].”;
-lub – Jeżeli, w przypadku umów zawieranych poza lokalem przedsiębiorstwa, towar ze względu na swój charakter nie może zostać w zwykły sposób odesłany pocztą, a dostarczono go do miejsca zamieszkania konsumenta w chwili zawarcia umowy: „Odbioru towaru dokonamy na nasz koszt”; oraz
-c) proszę wpisać: „Odpowiadają Państwo tylko za zmniejszenie wartości towaru wynikające z korzystania z niego w sposób inny niż było to konieczne do stwierdzenia charakteru, cech i funkcjonowania towaru.”.
-[6] W przypadku umów dotyczących świadczenia usług lub dostarczania wody, gazu lub energii elektrycznej, w przypadku gdy nie są one dostarczane w ograniczonej objętości lub w ustalonej ilości, lub dostarczania energii cieplnej, proszę wpisać, co następuje: „Jeżeli zażądali Państwo rozpoczęcia świadczenia usług lub dostarczania wody/gazu/energii elektrycznej/energii cieplnej [niepotrzebne skreślić] przed upływem terminu do odstąpienia od umowy, zapłacą nam Państwo kwotę proporcjonalną do zakresu świadczeń spełnionych do chwili, w której poinformowali nas Państwo o odstąpieniu od niniejszej umowy.”.
-
-## Załącznik nr 2 — WZÓR FORMULARZA ODSTĄPIENIA OD UMOWY
 

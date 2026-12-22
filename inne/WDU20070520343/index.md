@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2007-02-16 |
 | Data wydania | 2007-03-23 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20070520343) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2007/343/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -1965,13 +1965,16 @@ source: pdf
 
 1b. W terminie do dnia 30 września 2025 r., w odniesieniu do okresu, o którym mowa w ust. 2 pkt 5, przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu gazem ziemnym z zagranicą i podmiot dokonujący przywozu gazu ziemnego, z wyjątkiem przedsiębiorstw lub podmiotów, które zleciły w całości utrzymywanie zapasów obowiązkowych gazu ziemnego innemu podmiotowi na podstawie art. 24b, mogą zlecić Agencji, na podstawie umowy, wykonywanie zadań w zakresie utrzymywania zapasów obowiązkowych gazu ziemnego. Przepisy art. 24b ust. 1a–5 i 9–11 stosuje się odpowiednio.
 
+1c. W terminie do dnia 30 września 2026 r., w odniesieniu do okresu, o którym mowa w ust. 2 pkt 6, przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu gazem ziemnym z zagranicą i podmiot dokonujący przywozu gazu ziemnego, z wyjątkiem przedsiębiorstw lub podmiotów, które zleciły w całości utrzymywanie zapasów obowiązkowych gazu ziemnego innemu podmiotowi na podstawie art. 24b, mogą zlecić Agencji, na podstawie umowy, wykonywanie zadań w zakresie utrzymywania zapasów obowiązkowych gazu ziemnego. Przepisy art. 24b ust. 1a–5 i 9–11 stosuje się odpowiednio.
+
 2. Przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu gazem ziemnym z zagranicą i podmiot dokonujący przywozu gazu ziemnego mogą wystąpić do Agencji o zawarcie umowy, o której mowa w ust. 1, dotyczącej okresu:
 
 - **1)** do dnia 30 września 2022 r. – w terminie do dnia 28 lutego 2022 r., a umowa powinna zostać zawarta do dnia 15 marca tego roku;
 - **2)** od dnia 1 października 2022 r. do dnia 30 września 2023 r. – w terminie do dnia 1 sierpnia 2022 r., a umowa powinna zostać zawarta do dnia 15 września tego roku;
 - **3)** od dnia 1 października 2023 r. do dnia 30 września 2024 r. – w terminie do dnia 1 sierpnia 2023 r., a umowa powinna zostać zawarta do dnia 15 września tego roku;
 - **4)** od dnia 1 października 2024 r. do dnia 30 września 2025 r. – w terminie do dnia 1 sierpnia 2024 r., a umowa powinna zostać zawarta do dnia 15 września tego roku;
-- **5)** od dnia 1 października 2025 r. do dnia 30 września 2026 r. – w terminie do dnia 29 września 2025 r., a umowa powinna zostać zawarta do dnia 30 września tego roku.
+- **5)** od dnia 1 października 2025 r. do dnia 30 września 2026 r. – w terminie do dnia 29 września 2025 r., a umowa powinna zostać zawarta do dnia 30 września tego roku;
+- **6)** od dnia 1 października 2026 r. do dnia 30 września 2027 r. – w terminie do dnia 1 września 2026 r., a umowa powinna zostać zawarta do dnia 15 września tego roku.
 
 3. Z chwilą zawarcia umowy, o której mowa w ust. 1, w przypadku, o którym mowa w ust. 2 pkt 1, Agencja:
 
@@ -1982,7 +1985,7 @@ source: pdf
 
 5. Wykonywanie przez Agencję zadań, o których mowa w ust. 1, jest finansowane ze środków Funduszu Przeciwdziałania COVID-19, o którym mowa w art. 65 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm. ).
 
-6. Do działań podejmowanych przez Agencję w celu wykonania umów, o których mowa w ust. 1–1b, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ).
+6. Do działań podejmowanych przez Agencję w celu wykonania umów, o których mowa w ust. 1–1c, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ).
 
 **Art. 70d.** W terminie do dnia 30 września 2025 r. okres, o którym mowa w art. 24 ust. 2 pkt 2 i ust. 3b zdanie drugie, art. 24a ust. 1 oraz art. 24b ust. 8 pkt 2, wynosi 50 dni.
 

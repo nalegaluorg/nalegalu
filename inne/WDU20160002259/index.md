@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-12-16 |
 | Data wydania | 2016-12-30 |
-| Ostatnia zmiana | 2026-06-18 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002259) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/2259/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -43,7 +43,7 @@ source: pdf
 - **6)** członku organu nadzorczego – należy przez to rozumieć członka rady nadzorczej spółki, członka komisji rewizyjnej spółki, członka rady administrującej nieuprawnionego do prowadzenia spraw spółki europejskiej, członka niewykonawczego rady dyrektorów lub członka organu nadzorczego spółki działającej zgodnie z przepisami prawa obcego, a także członka organu nadzorczego państwowej osoby prawnej;
 - **6a)** pełnomocniku wspólnika – należy przez to rozumieć pełnomocnika wspólnika, o którym mowa w art. 11 ust. 2 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2025 r. poz. 1478 i 1840);
 - **7)** kierowniku jednostki – należy przez to rozumieć dyrektora generalnego urzędu, kierownika urzędu – w urzędach, w których nie tworzy się stanowiska dyrektora generalnego urzędu, lub osobę, która na podstawie przepisów odrębnych jest odpowiedzialna za gospodarowanie mieniem Skarbu Państwa powierzonym jednostce budżetowej;
-- **8)** spółce realizującej misję publiczną – należy przez to rozumieć: o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176), – spółkę będącą zarządzającym specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), – zarządcę infrastruktury w rozumieniu art. 4 pkt 7 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41), – Zarządcę Rozliczeń Spółka Akcyjna, o której mowa w ustawie z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311 oraz z 2026 r. poz. 176), – Korporację Ubezpieczeń Kredytów Eksportowych Spółka Akcyjna, o której mowa w ustawie z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa (Dz. U. z 2026 r. poz. 146), – podmiot zarządzający portem morskim w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176), – drogową spółkę specjalnego przeznaczenia, utworzoną na podstawie ustawy z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia (Dz. U. z 2021 r. poz. 1469 oraz z 2026 r. poz. 176),
+- **8)** spółce realizującej misję publiczną – należy przez to rozumieć: o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176), [– spółkę będącą zarządzającym specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173),] <– spółkę będącą zarządzającym obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542),> – zarządcę infrastruktury w rozumieniu art. 4 pkt 7 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41), – Zarządcę Rozliczeń Spółka Akcyjna, o której mowa w ustawie z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311 oraz z 2026 r. poz. 176), – Korporację Ubezpieczeń Kredytów Eksportowych Spółka Akcyjna, o której mowa w ustawie z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa (Dz. U. z 2026 r. poz. 146), – podmiot zarządzający portem morskim w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176), – drogową spółkę specjalnego przeznaczenia, utworzoną na podstawie ustawy z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia (Dz. U. z 2021 r. poz. 1469 oraz z 2026 r. poz. 176),
     - **a)** spółkę, której przedmiot działalności albo cel działania został określony ustawą, w szczególności: – jednostkę publicznej radiofonii i telewizji, – spółkę zarządzającą lotniskiem użytku publicznego w rozumieniu art. 54 ust. 2 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176), – operatora systemu przesyłowego, operatora systemu dystrybucyjnego, operatora systemu magazynowania, operatora systemu skraplania gazu ziemnego, operatora systemu połączonego oraz operatora sieci transportowej dwutlenku węgla w rozumieniu art. 3 pkt 24–28a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43), – spółkę, o której mowa w art. 5 ust. 2 ustawy z dnia 19 listopada 2009 r.
     - **b)** Polski Fundusz Rozwoju Spółka Akcyjna z siedzibą w Warszawie,
     - **c)** Agencję Rozwoju Przemysłu Spółka Akcyjna z siedzibą w Warszawie,
@@ -257,7 +257,7 @@ source: pdf
 
 2. Objęcie przez Skarb Państwa akcji w celach określonych w ust. 1 pkt 1 i 2 może nastąpić, jeżeli jest dokonywane na warunkach akceptowalnych dla inwestora prywatnego, chyba że jest ono dokonywane w ramach udzielania dozwolonej pomocy publicznej.
 
-**Art. 10.** Do akcji należących do Skarbu Państwa nie stosuje się przepisów art. 21 , art. 199, art. 300 44 , art. 300 i art. 359, w zakresie dotyczącym umorzenia przymusowego oraz art. 418 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych.
+**Art. 10.** Do akcji należących do Skarbu Państwa nie stosuje się przepisów art. 21¹¹, art. 199, art. 300⁴⁴, art. 300⁴⁵ i art. 359, w zakresie dotyczącym umorzenia przymusowego oraz art. 418 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych.
 
 **Art. 11.**
 
@@ -740,9 +740,8 @@ source: pdf
 - **13)** wydobywanie lub przerób rud metali wykorzystywanych do wytwarzania materiałów wybuchowych, broni lub amunicji oraz wyrobów lub technologii o przeznaczeniu wojskowym lub policyjnym, lub
 - **14)** wydobywanie węgla kamiennego, gazu ziemnego lub ropy naftowej, lub
 - **15)** wydobywanie i przerób rudy miedzi, lub
-- **16)** działalność finansowa lub ubezpieczeniowa, lub
-- **17)** działalność związana z obsługą rynku nieruchomości, lub
-- **18)** zarządzanie specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, lub
+- **16)** działalność finansowa lub ubezpieczeniowa, lub 17) działalność związana z obsługą rynku nieruchomości, lub [18) zarządzanie specjalną strefą ekonomiczną, o której mowa w ustawie z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych, lub]
+- **18)** zarządzanie obszarem w rozumieniu art. 2 pkt 2 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji, lub
 - **19)** produkcja artykułów spożywczych, lub
 - **20)** działalność holdingów finansowych, lub
 - **21)** działalność w zakresie transportu lądowego, wodnego, w tym morskiego, lub lotniczego, lub
@@ -851,7 +850,7 @@ source: pdf
 
 1. Jeżeli z przepisów odrębnych nie wynika, której państwowej osobie prawnej przysługują prawa majątkowe do składnika mienia państwowego, prawa te przysługują Skarbowi Państwa.
 
-2. Prezes Rady Ministrów wykonuje w imieniu Skarbu Państwa uprawnienia określone w przepisach odrębnych oraz uprawnienia przysługujące Skarbowi Państwa względem państwowych osób prawnych, o których mowa w art. 44 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, chyba że z przepisów odrębnych wynika właściwość innego organu jednostki organizacyjnej Skarbu Państwa lub państwowej osoby prawnej.
+2. Prezes Rady Ministrów wykonuje w imieniu Skarbu Państwa uprawnienia określone w przepisach odrębnych oraz uprawnienia przysługujące Skarbowi Państwa względem państwowych osób prawnych, o których mowa w art. 44¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, chyba że z przepisów odrębnych wynika właściwość innego organu jednostki organizacyjnej Skarbu Państwa lub państwowej osoby prawnej.
 
 3. Minister właściwy do spraw finansów publicznych wykonuje w imieniu Skarbu Państwa uprawnienia przysługujące Skarbowi Państwa do składnika mienia państwowego, chyba że z przepisów odrębnych lub czynności prawnej wynika właściwość innego organu lub jednostki organizacyjnej Skarbu Państwa.
 

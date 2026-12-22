@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1990-10-12 |
 | Data wydania | 1990-11-19 |
-| Ostatnia zmiana | 2026-02-27 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19900780461) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1990/461/text.pdf) |
 
 #### Rozdział 1 Granica państwowa
@@ -111,7 +111,7 @@ source: pdf
 
 4. Wojewoda może zlecać innym podmiotom utrzymanie urządzeń lub budowli, o których mowa w ust. 1 i 2, w tym ich obsługę techniczną obejmującą naprawę, remont i wymianę.
 
-5. Starosta, wykonujący zadanie z zakresu administracji rządowej, może ograniczyć, w drodze decyzji, sposób korzystania z nieruchomości, o której mowa w ust. 1 i 2, przez udzielenie zezwolenia na wykonanie urządzeń lub budowli służących zapobieganiu lub zwalczaniu chorób zakaźnych zwierząt, jeżeli właściciel nieruchomości nie wyraża na to zgody. Przepisy art. 124 ust. 1a–8 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881) stosuje się.
+5. Starosta, wykonujący zadanie z zakresu administracji rządowej, może ograniczyć, w drodze decyzji, sposób korzystania z nieruchomości, o której mowa w ust. 1 i 2, przez udzielenie zezwolenia na wykonanie urządzeń lub budowli służących zapobieganiu lub zwalczaniu chorób zakaźnych zwierząt, jeżeli właściciel nieruchomości nie wyraża na to zgody. Przepisy art. 124 ust. 1a–8 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399) stosuje się.
 
 **Art. 11.**
 
@@ -158,7 +158,7 @@ source: pdf
 4. Zakazu, o którym mowa w art. 12a ust. 1, nie stosuje się do:
 
 - **1)** załóg przemieszczających się pojazdami ratownictwa medycznego i innych służb interwencyjnych oraz osób przewożonych w tych pojazdach w związku z prowadzoną przez te załogi lub służby działalnością;
-- **2)** osób przemieszczających się bezpośrednio do podmiotów wykonujących działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799 i 1897) w celu skorzystania ze świadczeń zdrowotnych;
+- **2)** osób przemieszczających się bezpośrednio do podmiotów wykonujących działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156) w celu skorzystania ze świadczeń zdrowotnych;
 - **3)** funkcjonariuszy i pracowników służb państwowych oraz żołnierzy i pracowników Sił Zbrojnych Rzeczypospolitej Polskiej wykonujących zadania służbowe.
 
 5. W przypadku wprowadzenia zakazu, o którym mowa w art. 12a ust. 1, ograniczenia wynikające z wprowadzenia na podstawie art. 9 ust. 3 zakazu przebywania na niektórych odcinkach pasa drogi granicznej stosuje się.
@@ -196,7 +196,7 @@ source: pdf
 
 3. W razie istnienia uzasadnionego podejrzenia popełnienia czynu zabronionego pod groźbą kary, osoba, o której mowa w ust. 1, jest obowiązana do udostępnienia do przejrzenia przedmioty, bagaże i środki transportu.
 
-3a. Funkcjonariusze Straży Granicznej dokonają kontroli osobistej osoby, o której mowa w ust. 1, na zasadach określonych w art. 11aa ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm. ).
+3a. Funkcjonariusze Straży Granicznej dokonają kontroli osobistej osoby, o której mowa w ust. 1, na zasadach określonych w art. 11aa ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, 646 i 815).
 
 4. Kontrola graniczna, o której mowa w ust. 1 i 3, może odbywać się z zastosowaniem urządzeń technicznych oraz psów służbowych.
 
@@ -213,7 +213,7 @@ source: pdf
 
 3a. Minister właściwy do spraw wewnętrznych w porozumieniu z Ministrem Obrony Narodowej oraz ministrami właściwymi do spraw gospodarki morskiej, żeglugi śródlądowej i transportu określi, w drodze rozporządzenia, sposób ustalania zasięgu terytorialnego przejść granicznych oraz podmioty właściwe w tych sprawach, a także szczegółowe obowiązki podmiotów uczestniczących w prowadzeniu komunikacji międzynarodowej wobec organów działających w przejściach granicznych, uwzględniając możliwość ograniczenia tych obowiązków w sytuacjach szczególnych.
 
-3b. Minister właściwy do spraw wewnętrznych może wydać decyzję o czasowym, nie dłuższym niż 7 dni, zawieszeniu lub ograniczeniu ruchu na określonych przejściach granicznych, w przypadku wprowadzenia drugiego lub wyższego stopnia alarmowego, o którym mowa w art. 15 ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2024 r. poz. 92, 1248 i 1684). Decyzji nadaje się rygor natychmiastowej wykonalności.
+3b. Minister właściwy do spraw wewnętrznych może wydać decyzję o czasowym, niedłuższym niż 7 dni, zawieszeniu lub ograniczeniu ruchu na określonych przejściach granicznych, w przypadku wprowadzenia drugiego lub wyższego stopnia alarmowego, o którym mowa w art. 15 ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2025 r. poz. 194 oraz z 2026 r. poz. 815). Decyzji nadaje się rygor natychmiastowej wykonalności.
 
 4. Minister właściwy do spraw wewnętrznych ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przejścia graniczne, rodzaj ruchu dozwolonego w tych przejściach oraz czas ich otwarcia.
 
@@ -223,10 +223,8 @@ source: pdf
 
 1. W przypadku zarządzenia przez ministra właściwego do spraw wewnętrznych czasowego zawieszenia ruchu na przejściu granicznym:
 
-- **1)** płatnikowi składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497, 863, 1243 i
-- **1615)** , niebędącemu jednostką budżetową lub samorządowym zakładem budżetowym, prowadzącemu działalność gospodarczą w zakresie gastronomii, wymiany walut, sprzedaży detalicznej towarów w sklepach, na straganach i targowiskach, świadczenia usług hotelarskich w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych (Dz. U. z 2023 r. poz. 1944), lub działalności agenta celnego, zwanemu dalej „płatnikiem składek”, oraz
-- **2)** rolnikowi w rozumieniu art. 6 pkt 1 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2024 r. poz. 90, 1243, 1674 i
-- **1871)** świadczącemu usługi hotelarskie w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych, zwanemu dalej „rolnikiem” – którzy prowadzą działalność gospodarczą w tym zakresie lub świadczą te usługi hotelarskie na obszarze gminy, w której położone jest to przejście graniczne, i którzy spełniają warunki określone w ust. 3 i 4, przysługuje rekompensata z budżetu państwa, zwana dalej „rekompensatą”.
+- **1)** płatnikowi składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734), niebędącemu jednostką budżetową lub samorządowym zakładem budżetowym, prowadzącemu działalność gospodarczą w zakresie gastronomii, wymiany walut, sprzedaży detalicznej towarów w sklepach, na straganach i targowiskach, świadczenia usług hotelarskich w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych (Dz. U. z 2023 r. poz. 1944), lub działalności agenta celnego, zwanemu dalej „płatnikiem składek”, oraz
+- **2)** rolnikowi w rozumieniu art. 6 pkt 1 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770) świadczącemu usługi hotelarskie w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych, zwanemu dalej „rolnikiem” – którzy prowadzą działalność gospodarczą w tym zakresie lub świadczą te usługi hotelarskie na obszarze gminy, w której położone jest to przejście graniczne, i którzy spełniają warunki określone w ust. 3 i 4, przysługuje rekompensata z budżetu państwa, zwana dalej „rekompensatą”.
 
 2. W akcie prawa miejscowego wojewoda może określić także inne niż określone w ust. 1 pkt 1 zakresy działalności gospodarczej, których prowadzenie na obszarze gminy, w której położone jest przejście graniczne, o którym mowa w ust. 1, uprawnia do ubiegania się przez płatnika składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, niebędącemu jednostką budżetową lub samorządowym zakładem budżetowym, o przyznanie rekompensaty, uwzględniając specyfikę ruchu, który zawieszono na tym przejściu granicznym i jego wpływ na sytuację ekonomiczną płatników składek prowadzących działalność gospodarczą na tym obszarze.
 
@@ -258,7 +256,7 @@ source: pdf
 
 9. W akcie prawa miejscowego wojewoda może przyznać prawo do ubiegania się o rekompensatę w wymiarze wyższym, niż określony w ust. 7, dla wszystkich rolników, o których mowa w ust. 1, oraz płatników składek, o których mowa w ust. 1 i 2, lub dla ich określonych grup, mając na względzie okres obowiązywania zawieszenia ruchu na przejściu granicznym i jego wpływ na sytuację ekonomiczną płatników składek i rolników.
 
-10. Rekompensata jest udzielana na wniosek płatnika składek lub rolnika składany do wojewody właściwego ze względu na miejsce prowadzenia działalności gospodarczej lub świadczenia usług, o którym mowa w ust. 1, nie później niż w terminie 6 miesięcy od dnia, w którym upłynął ostatni dzień miesiąca kalendarzowego, za który przysługuje rekompensata.
+10. Rekompensata jest udzielana na wniosek płatnika składek lub rolnika składany do wojewody właściwego ze względu na miejsce prowadzenia działalności gospodarczej lub świadczenia usług, o którym mowa w ust. 1, niepóźniej niż w terminie 6 miesięcy od dnia, w którym upłynął ostatni dzień miesiąca kalendarzowego, za który przysługuje rekompensata.
 
 11. Wniosek o rekompensatę zawiera:
 
@@ -281,21 +279,21 @@ source: pdf
     - **b)** uzyskaniu spadku przychodów, o którym mowa w ust. 4 pkt 1 albo 2,
     - **c)** spełnieniu warunku, o którym mowa w ust. 5 pkt 1 albo 2,
     - **d)** spełnieniu warunku, o którym mowa w ust. 6, w zakresie podlegania ubezpieczeniu osób, za które przysługuje rekompensata,
-    - **e)** wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635),
+    - **e)** wysokości przyznanej pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie, jaką płatnik lub rolnik otrzymał w okresie wskazanym odpowiednio w art. 37 ust. 1 pkt 1 albo ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500),
     - **f)** spełnieniu warunku, o którym mowa w ust. 6 pkt 2 lit. a, w zakresie wykonywania przez ubezpieczonego umowy będącej podstawą zgłoszenia do ubezpieczenia na terenie gminy, w której położone jest przejście graniczne, na którym czasowo zawieszono ruch – w przypadku płatnika składek,
     - **g)** wysokości średniego miesięcznego przychodu płatnika składek lub rolnika, uzyskanego z prowadzonej działalności, o której mowa w ust. 1, na obszarze gminy, w której położone jest przejście graniczne, na którym czasowo zawieszono ruch, w okresie wybranych 3 z 6 miesięcy kalendarzowych bezpośrednio poprzedzających zawieszenie tego ruchu – w przypadku wniosku o rekompensatę w wysokości, o której mowa w ust. 6 pkt 1.
 
 13. Oświadczenia, o których mowa w ust. 12 pkt 5 lit. a–g, są składane pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
-14. Wojewoda wydaje decyzję w sprawie rekompensaty niezwłocznie, nie później jednak niż w terminie 14 dni od dnia złożenia wniosku. Decyzja jest ostateczna.
+14. Wojewoda wydaje decyzję w sprawie rekompensaty niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia złożenia wniosku. Decyzja jest ostateczna.
 
 15. Rekompensata przekazywana jest w terminie 30 dni od dnia wydania decyzji, o której mowa w ust. 14, na rachunek wskazany we wniosku o rekompensatę.
 
-16. W celu weryfikacji danych zawartych we wniosku wojewoda może przeprowadzać kontrole lub zlecać ich przeprowadzenie. Do przeprowadzania kontroli nie stosuje się przepisów art. 54 ust. 1 i art. 55 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871). Jeżeli kwota rekompensaty, o której mowa w ust. 6 pkt 1, przekracza 65 000 zł albo kwota rekompensaty, o której mowa w ust. 6 pkt 2, przekracza kwotę 20 000 zł, przeprowadzenie kontroli ma charakter obligatoryjny.
+16. W celu weryfikacji danych zawartych we wniosku wojewoda może przeprowadzać kontrole lub zlecać ich przeprowadzenie. Do przeprowadzania kontroli nie stosuje się przepisów art. 54 ust. 1 i art. 55 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507). Jeżeli kwota rekompensaty, o której mowa w ust. 6 pkt 1, przekracza 65 000 zł albo kwota rekompensaty, o której mowa w ust. 6 pkt 2, przekracza kwotę 20 000 zł, przeprowadzenie kontroli ma charakter obligatoryjny.
 
 17. Wojewoda ma prawo wystąpić do Zakładu Ubezpieczeń Społecznych oraz Kasy Rolniczego Ubezpieczenia Społecznego o informacje dotyczące spełnienia przez płatnika składek i rolnika warunku, o którym mowa w ust. 5 pkt 1 i 2, w zakresie podlegania ubezpieczeniu osób, za które przysługuje rekompensata.
 
-18. Jeżeli w wyniku weryfikacji danych zawartych we wniosku wojewoda ustali, że kwota wypłaconej rekompensaty była nienależna, wydaje decyzję o obowiązku zwrotu tej kwoty wraz z odsetkami, ustalając termin na jej zwrot nie dłuższy niż 3 miesiące od dnia, w którym decyzja stała się ostateczna.
+18. Jeżeli w wyniku weryfikacji danych zawartych we wniosku wojewoda ustali, że kwota wypłaconej rekompensaty była nienależna, wydaje decyzję o obowiązku zwrotu tej kwoty wraz z odsetkami, ustalając termin na jej zwrot niedłuższy niż 3 miesiące od dnia, w którym decyzja stała się ostateczna.
 
 19. Wojewoda, w szczególnie uzasadnionych przypadkach, może przyznać rekompensatę również płatnikom składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, niebędącym jednostką budżetową lub samorządowym zakładem budżetowym, oraz rolnikom w rozumieniu art. 6 pkt 1 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników, którzy nie spełniają wymagań wskazanych w ust. 1, 2 i 4 i którzy prowadzą działalność na obszarze powiatu, w którym położone jest przejście graniczne, o którym mowa w ust. 1, gdy okoliczności mające związek z czasowym zawieszeniem ruchu na przejściu granicznym, a zwłaszcza poziom strat, utraconych korzyści lub ciężkie położenie materialne, wskazują, że wymagają tego względy słuszności. Do wniosku stosuje się odpowiednio przepisy ust. 10–18.
 
@@ -315,10 +313,10 @@ source: pdf
 
 - **1)** szczegółowy opis zadania, w tym cel na jaki dotacja celowa została przyznana, i termin jego wykonania;
 - **2)** wysokość dotacji celowej udzielanej na wykonanie zadania i tryb płatności;
-- **3)** termin wykorzystania dotacji celowej, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **3)** termin wykorzystania dotacji celowej, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **4)** tryb kontroli wykonywania zadania;
 - **5)** termin i sposób rozliczenia udzielonej dotacji celowej;
-- **6)** termin zwrotu niewykorzystanej części dotacji celowej, nie dłuższy niż 15 dni, licząc od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni, licząc od określonego w umowie dnia jego wykonania.
+- **6)** termin zwrotu niewykorzystanej części dotacji celowej, niedłuższy niż 15 dni, licząc od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni, licząc od określonego w umowie dnia jego wykonania.
 
 2b. Wojewoda nie ponosi kosztów utrzymania pomieszczeń, miejsc i powierzchni niezwiązanych z przeprowadzaniem kontroli, o których mowa w ust. 1 i 1a, w lotniczych, kolejowych, morskich i rzecznych przejściach granicznych.
 
@@ -348,7 +346,7 @@ source: pdf
 - **2)** uwzględnienia przy budowie lub przebudowie drogi przecinającej granicę państwową warunków umożliwiających prowadzenie kontroli granicznej w przypadku tymczasowego przywrócenia kontroli granicznej;
 - **3)** wprowadzenia na przejściach granicznych, z dniem tymczasowego przywrócenia kontroli granicznej, organizacji ruchu zgodnej z projektami, o których mowa w pkt 1, zatwierdzonymi przez właściwy organ zarządzający ruchem na drodze, na wniosek właściwego komendanta oddziału Straży Granicznej.
 
-2. Skierowanie wniosku, o którym mowa w ust. 1 pkt 3, powinno nastąpić nie później niż z chwilą tymczasowego przywrócenia kontroli granicznej.
+2. Skierowanie wniosku, o którym mowa w ust. 1 pkt 3, powinno nastąpić niepóźniej niż z chwilą tymczasowego przywrócenia kontroli granicznej.
 
 **Art. 17ac.**
 
@@ -375,7 +373,7 @@ source: pdf
 
 **Art. 17g.** Komendant Główny Straży Granicznej wykonuje zadania Krajowego Ośrodka Koordynacji do Spraw Eurosur na zasadach określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1052/2013 z dnia 22 października 2013 r. ustanawiającym europejski system nadzorowania granic (EUROSUR) (Dz. Urz. UE L 295 z 06.11.2013, str. 11).
 
-**Art. 18.** Warunki przekraczania granicy państwowej oraz wykonywania lotów w przestrzeni powietrznej Rzeczypospolitej Polskiej przez własne i obce cywilne statki powietrzne określają przepisy ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z 2024 r. poz. 731 i 1222 oraz z 2025 r. poz. 31) oraz umowy międzynarodowe, którymi Rzeczpospolita Polska jest związana.
+**Art. 18.** Warunki przekraczania granicy państwowej oraz wykonywania lotów w przestrzeni powietrznej Rzeczypospolitej Polskiej przez własne i obce cywilne statki powietrzne określają przepisy ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176 i 607) oraz umowy międzynarodowe, którymi Rzeczpospolita Polska jest związana.
 
 **Art. 18a.**
 
@@ -464,7 +462,7 @@ source: pdf
     - **a)** przechwycony i rozpoznany obcy cywilny statek powietrzny nie wykonuje poleceń dowódcy statku przechwytującego, państwowego organu zarządzania ruchem lotniczym oraz Dyżurnego Dowódcy Obrony Powietrznej,
     - **b)** posiadane informacje potwierdzają bez żadnych wątpliwości, że obcy cywilny statek powietrzny ma być użyty jako środek ataku o charakterze terrorystycznym.
 
-4. Atakiem o charakterze terrorystycznym jest czyn zabroniony, o którym mowa w art. 115 § 20 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17, 1228, 1907 i 1965).
+4. Atakiem o charakterze terrorystycznym jest czyn zabroniony, o którym mowa w art. 115 § 20 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872).
 
 **Art. 18bc.**
 
@@ -523,7 +521,7 @@ source: pdf
 
 7. W analizie sytuacji powietrznej Dyżurny Dowódca Obrony Powietrznej uwzględnia również informacje otrzymywane od właściwych organów Organizacji Traktatu Północnoatlantyckiego i innych organów międzynarodowych lub innych państw.
 
-8. W przypadku zakwalifikowania obcego cywilnego statku powietrznego znajdującego się w przestrzeni powietrznej Rzeczypospolitej Polskiej do odpowiedniej kategorii RENEGADE Dyżurny Dowódca Obrony Powietrznej może wnioskować do właściwego organu Zintegrowanego Systemu Obrony Powietrznej Organizacji Traktatu Północnoatlantyckiego o przekazanie uprawnień do dowodzenia siłami obrony powietrznej Rzeczypospolitej Polskiej wydzielonymi do Systemu Zintegrowanej Obrony Powietrznej i Przeciwrakietowej Organizacji Traktatu Północnoatlantyckiego oraz powiadamia Dowódcę Operacyjnego Rodzajów Sił Zbrojnych.
+8. W przypadku zakwalifikowania obcego cywilnego statku powietrznego znajdującego się w przestrzeni powietrznej Rzeczypospolitej Polskiej do odpowiedniej kategorii RENEGADE Dyżurny Dowódca Obrony Powietrznej może wnioskować do właściwego organu Systemu Zintegrowanej Obrony Powietrznej i Przeciwrakietowej Organizacji Traktatu Północnoatlantyckiego o przekazanie uprawnień do dowodzenia siłami obrony powietrznej Rzeczypospolitej Polskiej wydzielonymi do Systemu Zintegrowanej Obrony Powietrznej i Przeciwrakietowej Organizacji Traktatu Północnoatlantyckiego oraz powiadamia Dowódcę Operacyjnego Rodzajów Sił Zbrojnych.
 
 9. W przypadku wykrycia obcego wojskowego statku powietrznego naruszającego przestrzeń powietrzną Rzeczypospolitej Polskiej właściwy organ dowodzenia obroną powietrzną Organizacji Traktatu Północnoatlantyckiego, w uzgodnieniu z Dyżurnym Dowódcą Obrony Powietrznej, może zdecydować o użyciu sił i środków wydzielonych do Systemu Zintegrowanej Obrony Powietrznej i Przeciwrakietowej Organizacji Traktatu Północnoatlantyckiego tylko do działań określonych w art. 18b ust. 2.
 

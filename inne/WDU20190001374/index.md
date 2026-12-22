@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lipca 2019 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Państwowej Komisji Badania Wypadków Morskich
 
+*USTAWA z dnia 31 sierpnia 2012 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2019 poz. 1374 |
@@ -22,18 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-07-05 |
 | Data wydania | 2019-07-24 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001374) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/1374/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2017 r. poz. 1523 oraz z 2018 r. poz. 2243) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 31 sierpnia 2012 r. o Państwowej Komisji Badania Wypadków Morskich (Dz. U. z 2018 r. poz. 925), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U.
-poz. 1669),
-2) ustawą z dnia 21 lutego 2019 r. o zmianie niektórych ustaw w związku z zapewnieniem stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. U. poz. 730) oraz zmian wynikających z przepisów ogłoszonych przed dniem 3 lipca 2019 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 350 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669), który stanowi: „ Art. 350. Ustawa wchodzi w życie z dniem 1 października 2018 r., z wyjątkiem: 1) art. 1 pkt 1, art. 42 pkt 2 lit. b oraz art. 334 ust. 2, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 19 pkt 3 lit. b w zakresie dodawanego w art. 21 w ust. 1 pkt 39c, art. 120 pkt 1, art. 127 pkt 33–36 i 39 oraz art. 167, które wchodzą w życie z dniem 1 stycznia 2019 r.”;
-2) odnośnika nr 1 oraz art. 173 ustawy z dnia 21 lutego 2019 r. o zmianie niektórych ustaw w związku z zapewnieniem stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. U. poz. 730), które stanowią: „ Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1 oraz Dz. Urz. UE L 127 z 23.05.2018, str. 2).” „Art. 173. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 87 pkt 1, który wchodzi w życie po upływie 90 dni od dnia ogłoszenia; 2) art. 107 pkt 7 i 8, które wchodzą w życie z dniem 1 maja 2019 r.; 3) art. 157 pkt 2, który wchodzi w życie z dniem 13 października 2019 r.”. Marszałek Sejmu: M. Kuchciński
-USTAWA z dnia 31 sierpnia 2012 r.
-o Państwowej Komisji Badania Wypadków Morskich
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -232,15 +224,15 @@ o Państwowej Komisji Badania Wypadków Morskich
 
 2. Badanie obejmuje zbieranie i analizowanie dowodów oraz określenie czynników, które miały wpływ na zaistnienie wypadku lub incydentu morskiego, a także gdy jest to wskazane, przygotowanie zaleceń dotyczących bezpieczeństwa, o których mowa w art. 43 ust. 1.
 
+2a. W ramach wykonywania zadań, o których mowa w ust. 2, Komisja bada przyczyny i rejestruje informacje o zgonach marynarzy, którzy ponieśli śmierć na statkach, o których mowa w art. 15 ust. 1 pkt 1 lit. a.
+
 3. Czynności badawcze, w ramach badania, prowadzi zespół wyznaczony przez przewodniczącego Komisji, składający się z członków Komisji oraz, w razie potrzeby, z ekspertów biorących udział w pracach Komisji.
 
 4. Zespół prowadzący czynności badawcze składa się co najmniej z dwóch osób, w tym co najmniej jednego członka Komisji.
 
 **Art. 18.**
 
-1. W pracach Komisji, w tym w pracach zespołu prowadzącego czynności badawcze, nie może brać udziału członek Komisji lub ekspert, który podlega wyłączeniu. Do wyłączenia stosuje się odpowiednio przepis art. 24 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2018 r. poz. 2096 oraz z 2019 r. poz. 60, 730 i
-
-- **1133)** .
+1. W pracach Komisji, w tym w pracach zespołu prowadzącego czynności badawcze, nie może brać udziału członek Komisji lub ekspert, który podlega wyłączeniu. Do wyłączenia stosuje się odpowiednio przepis art. 24 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2018 r. poz. 2096 oraz z 2019 r. poz. 60, 730 i 1133).
 
 2. Członka Komisji lub eksperta, który podlega wyłączeniu z prac Komisji, w tym z prac zespołu prowadzącego czynności badawcze, wyłącza przewodniczący Komisji.
 
@@ -416,13 +408,15 @@ o Państwowej Komisji Badania Wypadków Morskich
 
 **Art. 34.** W przypadku gdy do badania wypadku lub incydentu morskiego konieczne jest podjęcie przez Komisję współpracy z innym działającym na terytorium Rzeczypospolitej Polskiej organem badającym wypadki lub incydenty morskie, w tym z Państwową Komisją Badania Wypadków Lotniczych, zakres i tryb współpracy uzgadniają przewodniczący tych organów.
 
-**Art. 34a.**
-
-- **5)** Komisja wykonuje obowiązek, o którym mowa w art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ), przy pierwszej czynności skierowanej do osoby, której dane dotyczą, chyba że posiada ona te informacje, a ich zakres lub treść nie uległy zmianie.
+**Art. 34a.** Komisja wykonuje obowiązek, o którym mowa w art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ), przy pierwszej czynności skierowanej do osoby, której dane dotyczą, chyba że posiada ona te informacje, a ich zakres lub treść nie uległy zmianie.
 
 #### Rozdział 4 Raporty i zalecenia
 
-**Art. 35.** Komisja sporządza i ogłasza raporty: końcowy lub tymczasowy, albo uproszczony.
+**Art. 35.**
+
+1. Komisja sporządza i ogłasza raporty: końcowy lub tymczasowy, albo uproszczony.
+
+2. Komisja sporządza i przekazuje do dnia 31 marca raport na temat liczby i przyczyn zgonów marynarzy na statkach o polskiej przynależności w poprzednim roku kalendarzowym i przekazuje go Dyrektorowi Generalnemu Międzynarodowego Biura Pracy.
 
 **Art. 36.**
 
@@ -482,6 +476,18 @@ o Państwowej Komisji Badania Wypadków Morskich
 - **2)** wypadku morskiego innego niż określony w pkt 1, lub incydentu morskiego, w którym zawarte są informacje mogące zapobiec lub zmniejszyć skutki wypadków lub incydentów morskich w przyszłości – za pośrednictwem Światowego Zintegrowanego Systemu Informacji Żeglugowej (GISIS), stanowiącego bazę informacji w zakresie bezpieczeństwa, ochrony żeglugi i środowiska morskiego, prowadzoną przez Międzynarodową Organizację Morską (IMO).
 
 4. Przewodniczący Komisji niezwłocznie przekazuje Prezesowi Wyższego Urzędu Górniczego kopię raportu, o którym mowa w ust. 1, jeżeli dotyczy on zdarzenia związanego z działalnością polegającą na poszukiwaniu, rozpoznawaniu lub wydobywaniu węglowodorów ze złóż w granicach obszarów morskich Rzeczypospolitej Polskiej.
+
+**Art. 41a.** Informacje w raporcie, o którym mowa w art. 35 ust. 2:
+
+- **1)** są przedstawione w formacie określonym przez Międzynarodowe Biuro Pracy i z wykorzystaniem klasyfikacji przez nie określonych;
+- **2)** zawierają:
+    - **a)** informację o rodzaju (klasyfikacji) zgonu,
+    - **b)** typie statku i tonażu brutto,
+    - **c)** miejscu zgonu (na morzu, w porcie, na kotwicowisku),
+    - **d)** płci marynarza,
+    - **e)** wieku marynarza,
+    - **f)** stanowisku, na którym był zatrudniony marynarz,
+    - **g)** dziale, w którym był zatrudniony marynarz.
 
 **Art. 42.**
 

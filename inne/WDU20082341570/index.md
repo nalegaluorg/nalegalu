@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2008-12-05 |
 | Data wydania | 2008-12-30 |
-| Ostatnia zmiana | 2026-07-02 |
+| Ostatnia zmiana | 2026-12-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20082341570) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/1570/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -1288,6 +1288,8 @@ source: pdf
 4. Leczenie poekspozycyjne osób, które miały styczność z ludzkim wirusem niedoboru odporności (HIV), jest finansowane na zasadach określonych w art. 40 ust. 4 i 5.
 
 5. Profilaktyczne leczenie poekspozycyjne ze styczności z ludzkim wirusem niedoboru odporności (HIV), do której doszło w wyniku wypadku w trakcie wykonywania czynności zawodowych, jest finansowane przez pracodawcę albo zlecającego prace.
+
+6. Koszty świadczeń opieki zdrowotnej związanych przyczynowo z realizacją zadań, o których mowa w ust. 3, innych niż określone w ust. 4 i 5, udzielonych osobom nieposiadającym uprawnień z tytułu ubezpieczenia zdrowotnego są finansowane z budżetu państwa z części, której dysponentem jest minister właściwy do spraw zdrowia.
 
 #### Rozdział 7 Działania administracji publicznej w zakresie zapobiegania i zwalczania zakażeń i chorób zakaźnych
 

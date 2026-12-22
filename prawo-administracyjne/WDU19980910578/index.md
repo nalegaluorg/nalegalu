@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1998-06-05 |
 | Data wydania | 1998-07-24 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19980910578) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1998/578/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -296,7 +296,7 @@ source: pdf
 
 **Art. 6b.**
 
-1. Wspólną obsługę mogą prowadzić starostwo powiatowe, inna jednostka organizacyjna powiatu, jednostka organizacyjna związku powiatów, jednostka organizacyjna związku powiatowo-gminnego albo spółka, o której mowa w art. 9 ust. 1 ustawy z dnia 20 grudnia 1996 r. o gospodarce komunalnej, w tym spółka prawa handlowego powołana w celu prowadzenia wspólnej obsługi, zwane dalej „jednostkami obsługującymi”.
+1. Wspólną obsługę mogą prowadzić starostwo powiatowe, inna jednostka organizacyjna powiatu, jednostka organizacyjna związku powiatów, jednostka organizacyjna związku powiatowo-gminnego albo spółka, o której mowa w art. 9 ust. 1 ustawy z dnia 20 grudnia 1996 r. o gospodarce komunalnej, w tym spółka prawa handlowego powołana w celu prowadzenia wspólnej obsługi, a w przypadku powiatów wchodzących w skład związku metropolitalnego – jednostka organizacyjna związku metropolitalnego, zwane dalej „jednostkami obsługującymi”.
 
 2. Rada powiatu w odniesieniu do jednostek obsługiwanych, o których mowa w art. 6a pkt 1, określa, w drodze uchwały, w szczególności:
 

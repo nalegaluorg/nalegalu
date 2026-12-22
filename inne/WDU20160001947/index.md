@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-11-16 |
 | Data wydania | 2016-12-02 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160001947) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/1947/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -42,7 +42,7 @@ source: pdf
 
 3. W ramach KAS wyodrębnia się Służbę Celno-Skarbową, będącą jednolitą i umundurowaną formacją, którą tworzą funkcjonariusze.
 
-4. Ilekroć w ustawie jest mowa o „osobach zatrudnionych w jednostkach organizacyjnych KAS”, rozumie się przez to pracowników jednostek organizacyjnych, o których mowa w art. 36 ust. 1 pkt 2, 3, 6 i 7, oraz pracowników zatrudnionych w urzędzie obsługującym ministra właściwego do spraw finansów publicznych wykonujących zadania KAS w komórkach organizacyjnych tego urzędu.
+4. Ilekroć w ustawie jest mowa o „osobach zatrudnionych w jednostkach organizacyjnych KAS”, rozumie się przez to pracowników jednostek organizacyjnych, o których mowa w art. 36 ust. 1 pkt 2, 3, 6 i 7 , oraz pracowników zatrudnionych w urzędzie obsługującym ministra właściwego do spraw finansów publicznych wykonujących zadania KAS w komórkach organizacyjnych tego urzędu.
 
 **Art. 2.**
 
@@ -61,26 +61,26 @@ source: pdf
 - **10)** prowadzenie działalności analitycznej, prognostycznej i badawczej dotyczącej zjawisk występujących we właściwości KAS oraz analizy ryzyka;
 - **11)** (uchylony) 11a) wykonywanie zadań określonych w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2018/1672 z dnia 23 października 2018 r. w sprawie kontroli środków pieniężnych wwożonych do Unii lub wywożonych z Unii oraz uchylającym rozporządzenie (WE) nr 1889/2005 (Dz. Urz. UE L 284 z 12.11.2018, str. 6, z późn. zm. ), zwanym dalej „rozporządzeniem 2018/1672”;
 - **12)** badanie przestrzegania przez rezydentów i nierezydentów ograniczeń i obowiązków określonych w przepisach prawa dewizowego oraz warunków udzielonych na ich podstawie zezwoleń dewizowych, a także warunków wykonywania działalności kantorowej;
-- **12a)** przeciwdziałanie wykorzystywaniu działalności banków w rozumieniu art. 119zg pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, 497, 621, 622, 769 i 820), zwanej dalej „Ordynacją podatkową”, i spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej oraz nadzór nad wykonywaniem przez izbę rozliczeniową w rozumieniu art. 119zg pkt 3 Ordynacji podatkowej obowiązków, o których mowa w dziale IIIB Ordynacji podatkowej;
+- **12a)** przeciwdziałanie wykorzystywaniu działalności banków w rozumieniu art. 119zg pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), zwanej dalej „Ordynacją podatkową”, i spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej oraz nadzór nad wykonywaniem przez izbę rozliczeniową w rozumieniu art. 119zg pkt 3 Ordynacji podatkowej obowiązków, o których mowa w dziale IIIB Ordynacji podatkowej;
 - **13)** rozpoznawanie, wykrywanie i zwalczanie przestępstw skarbowych i wykroczeń skarbowych, zapobieganie tym przestępstwom i wykroczeniom oraz ściganie ich sprawców;
 - **14)** rozpoznawanie, wykrywanie i zwalczanie przestępstw i wykroczeń związanych z naruszeniem przepisów dotyczących towarów, którymi obrót podlega zakazom lub ograniczeniom na mocy przepisów prawa polskiego, przepisów prawa Unii Europejskiej lub umów międzynarodowych, zapobieganie tym przestępstwom i wykroczeniom oraz ściganie ich sprawców, jeżeli zostały ujawnione przez Służbę Celno-Skarbową;
-- **15)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w art. 258, art. 270, art. 270a, art. 271, art. 271a, art. 273, art. 277a, art. 286 § 1 oraz art. 299 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), zwanej dalej „Kodeksem karnym”, w związku z którymi nastąpiło uszczuplenie lub narażenie na uszczuplenie należności publicznoprawnej, zapobieganie tym przestępstwom oraz ściganie ich sprawców, jeżeli zostały ujawnione przez KAS;
+- **15)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w art. 258, art. 270, art. 270a, art. 271, art. 271a, art. 273, art. 277a, art. 286 § 1 oraz art. 299 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342), zwanej dalej „Kodeksem karnym”, w związku z którymi nastąpiło uszczuplenie lub narażenie na uszczuplenie należności publicznoprawnej, zapobieganie tym przestępstwom oraz ściganie ich sprawców, jeżeli zostały ujawnione przez KAS;
 - **16)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w:
     - **a)** art. 228–231 Kodeksu karnego, popełnionych przez osoby zatrudnione w jednostkach organizacyjnych KAS albo funkcjonariuszy, w związku z wykonywaniem czynności służbowych,
     - **b)** art. 229–230a Kodeksu karnego, popełnionych przez osoby niezatrudnione w jednostkach organizacyjnych KAS albo niebędące funkcjonariuszami, w związku z wykonywaniem czynności służbowych przez osoby zatrudnione w jednostkach organizacyjnych KAS albo funkcjonariuszy,
     - **c)** art. 190, art. 222, art. 223, art. 226, art. 235, art. 236 i art. 238 Kodeksu karnego, skierowanych przeciwko osobom zatrudnionym w jednostkach organizacyjnych KAS albo funkcjonariuszom podczas pełnienia obowiązków służbowych lub w związku z ich pełnieniem,
     - **d)** art. 239 Kodeksu karnego – w przypadku osób pomagających sprawcom przestępstw określonych w lit. a–c – oraz zapobieganie tym przestępstwom i ściganie ich sprawców;
 
-- **16a)** ujawnianie i odzyskiwanie mienia zagrożonego przepadkiem w związku z przestępstwami, o których mowa w pkt 13–16 albo art. 33 § 2 ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633), zwanej dalej „Kodeksem karnym skarbowym”;
+- **16a)** ujawnianie i odzyskiwanie mienia zagrożonego przepadkiem w związku z przestępstwami, o których mowa w pkt 13–16 albo art. 33 § 2 ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633 oraz z 2026 r. poz. 347, 421, 846 i 901), zwanej dalej „Kodeksem karnym skarbowym”;
 - **16b)** wykonywanie zadań wynikających z ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi (Dz. U. z 2024 r. poz. 1218);
 - **16c)** wykonywanie zadań określonych w dziale III w rozdziale 11a Ordynacji podatkowej dotyczących informacji o schematach podatkowych, w tym weryfikacja realizacji obowiązków wynikających z tych przepisów przez podmioty obowiązane;
-- **16d)** pobór opłaty elektronicznej na zasadach określonych w ustawie z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889);
+- **16d)** pobór opłaty elektronicznej na zasadach określonych w ustawie z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982);
 - **16e)** (uchylony) 16f) podejmowanie działań mających na celu wprowadzenie systemów elektronicznego poboru opłat i szerokiego zastosowania tych systemów;
 - **17)** wykonywanie zadań wynikających z przepisów prawa Unii Europejskiej regulujących statystykę dotyczącą obrotu towarowego pomiędzy państwami członkowskimi Unii Europejskiej (INTRASTAT) oraz obrotu towarowego państw członkowskich Unii Europejskiej z pozostałymi państwami (EXTRASTAT) oraz prowadzenie postępowań w zakresie INTRASTAT;
-- **17a)** wykonywanie zadań określonych w: w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających (Dz. Urz. UE L 78 z 17.03.2014, str. 6, z późn. zm. ), zwanego dalej „rozporządzeniem 269/2014”, zm. ), zwanego dalej „rozporządzeniem 833/2014” – zwanych dalej „zwalnianiem zamrożonych środków finansowych lub zasobów gospodarczych lub udostępnianiem środków finansowych lub zasobów gospodarczych”;
+- **17a)** wykonywanie zadań określonych w:
     - **a)** art. 1ja ust. 2, art. 1k ust. 3, art. 1sa ust. 6, art. 1v ust. 1, art. 1w ust. 1, art. 3 ust. 1 i 2, art. 3a ust. 1 i art. 4a–4c rozporządzenia Rady (WE) nr 765/2006 z dnia 18 maja 2006 r. dotyczącego środków ograniczających w związku z sytuacją na Białorusi i udziałem Białorusi w agresji Rosji wobec Ukrainy (Dz. Urz. UE L 134 z 20.05.2006, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 765/2006”,
-    - **b)** art. 2a ust. 2, art. 4 ust. 1, art. 5 ust. 1, art. 5a ust. 1, art. 5b ust. 1, art. 6 ust. 1, art. 6a ust. 1, art. 6b ust. 1–5i, art. 6d ust. 1 i art. 6e ust. 1 i 1a rozporządzenia Rady (UE) nr 269/2014 z dnia 17 marca 2014 r.
-    - **c)** art. 2e ust. 4, art. 5a ust. 5, art. 5c ust. 1 i art. 5d ust. 1 rozporządzenia Rady (UE) nr 833/2014 z dnia 31 lipca 2014 r. dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie (Dz. Urz. UE L 229 z 31.07.2014, str. 1, z późn.
+    - **b)** art. 2a ust. 2, art. 4 ust. 1, art. 5 ust. 1, art. 5a ust. 1, art. 5b ust. 1, art. 6 ust. 1, art. 6a ust. 1, art. 6b ust. 1–5i, art. 6d ust. 1 i art. 6e ust. 1 i 1a rozporządzenia Rady (UE) nr 269/2014 z dnia 17 marca 2014 r. w sprawie środków ograniczających w odniesieniu do działań podważających integralność terytorialną, suwerenność i niezależność Ukrainy lub im zagrażających (Dz. Urz. UE L 78 z 17.03.2014, str. 6, z późn. zm. ), zwanego dalej „rozporządzeniem 269/2014”,
+    - **c)** art. 2e ust. 4, art. 5a ust. 5, art. 5c ust. 1 i art. 5d ust. 1 rozporządzenia Rady (UE) nr 833/2014 z dnia 31 lipca 2014 r. dotyczącego środków ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie (Dz. Urz. UE L 229 z 31.07.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 833/2014” – zwanych dalej „zwalnianiem zamrożonych środków finansowych lub zasobów gospodarczych lub udostępnianiem środków finansowych lub zasobów gospodarczych”;
 
 - **17b)** wykonywanie zadań określonych w art. 3a ust. 3 i 3a, art. 5aa ust. 1c–1e i 3a oraz art. 5t ust. 3 rozporządzenia 833/2014;
 - **18)** wykonywanie zadań wynikających z zakazów i ograniczeń w obrocie towarowym z zagranicą ustanowionych w szczególności ze względu na ochronę życia i zdrowia ludzi i zwierząt, roślin, środowiska, zdrowia i bezpieczeństwa publicznego, ochronę konsumentów, bezpieczeństwa międzynarodowego, dziedzictwa narodowego, praw własności intelektualnej i środków polityki handlowej;
@@ -88,19 +88,21 @@ source: pdf
 - **19)** współdziałanie przy realizacji Wspólnej Polityki Rolnej;
 - **20)** współpraca z właściwymi organami innych państw oraz organizacjami międzynarodowymi i instytucjami międzynarodowymi;
 - **20a)** współdziałanie, o którym mowa w dziale IIB Ordynacji podatkowej;
-- **20b)** wykonywanie zadań związanych z rejestrem przejściowym CBAM i rejestrem CBAM oraz statusem upoważnionego zgłaszającego CBAM, o których mowa w przepisach rozdziału 9a ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2022 r. poz. 673, z 2024 r. poz. 834 i 1940 oraz z 2025 r. poz. 1863);
+- **20b)** wykonywanie zadań związanych z rejestrem przejściowym CBAM i rejestrem CBAM oraz statusem upoważnionego zgłaszającego CBAM, o których mowa w przepisach rozdziału 9a ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526 i
+- **1157)** ;
+- **20c)** wydawanie opinii, o której mowa w art. 15a ust. 1 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542);
 - **21)** wykonywanie innych zadań określonych w odrębnych przepisach.
 
-2. Kontrolę celno-skarbową w zakresie, o którym mowa w art. 54 ust. 1 pkt 2, wykonywaną w oddziałach celnych urzędów celno-skarbowych, art. 54 ust. 2 pkt 1 i 6–8, art. 62 ust. 5 pkt 1 lit. a–c, e–g, art. 64 ust. 2 oraz art. 94y ust. 1, czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5, oraz:
+2. Kontrolę celno-skarbową w zakresie, o którym mowa w art. 54 ust. 1 pkt 2, wykonywaną w oddziałach celnych urzędów celno-skarbowych, art. 54 ust. 2 pkt 1 i 6–8, art. 62 ust. 5 pkt 1 lit. a–c, e–g, art. 64 ust. 2 oraz art. 94y ust. 1, czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1– 6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5, oraz:
 
 - **1)** wymiar należności celnych i podatkowych oraz innych opłat związanych z przywozem i wywozem towarów w oddziałach celnych urzędów celno-skarbowych,
 - **2)** obejmowanie towarów procedurami celnymi i regulowanie sytuacji towarów związanych z przywozem i wywozem towarów w oddziałach celnych urzędów celno-skarbowych,
-- **3)** zadania wynikające z zakazu obejmowania procedurą celną dopuszczenia do obrotu paliw stałych, o którym mowa w art. 7 ust. 8 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2024 r. poz. 1209, 1940 i 1946 oraz z 2025 r. poz. 303);
+- **3)** zadania wynikające z zakazu obejmowania procedurą celną dopuszczenia do obrotu paliw stałych, o którym mowa w art. 7 ust. 8 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2025 r. poz. 1529);
 - **4)** zadania określone w ust. 1 pkt 14, 16–16b w zakresie kontroli przewozu towarów, oraz w art. 14 ust. 1 pkt 19 i art. 33 ust. 1 pkt 15 – wykonują wyłącznie funkcjonariusze.
 
 2a. Zadania określone w ust. 1 pkt 14−16a wykonują również funkcjonariusze Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego lub Straży Granicznej oddelegowani na podstawie odrębnych przepisów do wykonywania zadań służbowych w jednostkach organizacyjnych KAS.
 
-3. W zakresie zadań określonych w ust. 1 pkt 14–16 organy KAS prowadzą postępowania przygotowawcze zgodnie z przepisami ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46 i 304), zwanej dalej „Kodeksem postępowania karnego”, albo czynności wyjaśniające zgodnie z przepisami ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860).
+3. W zakresie zadań określonych w ust. 1 pkt 14–16 organy KAS prowadzą postępowania przygotowawcze zgodnie z przepisami ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), zwanej dalej „Kodeksem postępowania karnego”, albo czynności wyjaśniające zgodnie z przepisami ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).
 
 4. Minister właściwy do spraw finansów publicznych, w przypadku wprowadzenia stanu klęski żywiołowej, ogłoszenia stanu zagrożenia epidemicznego albo stanu epidemii, których rozmiar przekracza możliwość wykonywania zadań przez funkcjonariuszy, może, w drodze rozporządzenia, określić zadania KAS, które nie wymagają wykonywania wyłącznie przez funkcjonariuszy, oraz okres ich wykonywania, mając na względzie zapewnienie właściwego wykonywania zadań przez KAS.
 
@@ -194,7 +196,7 @@ source: pdf
 
 **Art. 10a.**
 
-1. Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), nie stosuje się:
+1. Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), nie stosuje się:
 
 - **1)** w sprawach osobowych funkcjonariuszy Służby Celno-Skarbowej;
 - **2)** w sprawach osobowych byłych funkcjonariuszy Służby Celno-Skarbowej;
@@ -223,7 +225,7 @@ source: pdf
 
 5. Minister właściwy do spraw finansów publicznych, w porozumieniu z ministrem właściwym do spraw administracji publicznej, określi, w drodze rozporządzenia, terytorialny zasięg działania oraz siedziby dyrektorów izb administracji skarbowej, naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych, a także siedzibę dyrektora Krajowej Informacji Skarbowej, uwzględniając potrzebę właściwej organizacji wykonywania zadań.
 
-5a. Minister właściwy do spraw finansów publicznych może, w drodze rozporządzenia, określić niektóre zadania KAS, które mogą być wykonywane na obszarze całego kraju lub jego części przez odpowiednio dyrektorów izb administracji skarbowej, naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych, niezależnie od terytorialnego zasięgu ich działania, o którym mowa w ust. 5, uwzględniając potrzebę właściwej organizacji wykonywania zadań.
+5a. Minister właściwy do spraw finansów publicznych może, w drodze rozporządzenia, określić niektóre zadania KAS, które mogą być wykonywane na obszarze całego kraju lub jego części przez odpowiednio dyrektorów izb administracji skarbowej, naczelników urzędów skarbowych, naczelników urzędów celnoskarbowych, niezależnie od terytorialnego zasięgu ich działania, o którym mowa w ust. 5, uwzględniając potrzebę właściwej organizacji wykonywania zadań.
 
 6. Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia:
 
@@ -261,7 +263,7 @@ source: pdf
 
 3. Upoważnienie, o którym mowa w ust. 1, pozostaje bez wpływu na określoną na podstawie odrębnych przepisów właściwość Szefa Krajowej Administracji Skarbowej do załatwienia sprawy.
 
-4. Upoważnienie, o którym mowa w ust. 1, uprawnia upoważniony organ KAS do udzielania dalszych upoważnień osobom zatrudnionym w jednostce organizacyjnej KAS i funkcjonariuszom, obsługującym ten organ, przy czym przepisy art. 11a ust. 3–6 stosuje się odpowiednio.
+4. Upoważnienie, o którym mowa w ust. 1, uprawnia upoważniony organ KAS do udzielania dalszych upoważnień osobom zatrudnionym w jednostce organizacyjnej KAS i funkcjonariuszom, obsługującym ten organ, przy czym przepisy art. 11a ust. 3– 6 stosuje się odpowiednio.
 
 **Art. 12.** Minister właściwy do spraw finansów publicznych koordynuje i współdziała w kształtowaniu polityki państwa w zakresie zadań KAS.
 
@@ -346,7 +348,7 @@ source: pdf
     - **c)** operacji krajowych i regionalnych programów operacyjnych, krajowych programów i regionalnych programów oraz wspólnej polityki rolnej;
 
 - **10b)** koordynowanie audytu, o którym mowa w art. 95 ust. 1 pkt 2–7;
-- **10c)** audyt gospodarowania środkami w ramach planu rozwojowego, o którym mowa w art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198);
+- **10c)** audyt gospodarowania środkami w ramach planu rozwojowego, o którym mowa w art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2026 r. poz. 1366);
 - **10d)** audyt gospodarowania środkami w ramach pobrexitowej rezerwy dostosowawczej, o której mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/1755 z dnia 6 października 2021 r. ustanawiającego pobrexitową rezerwę dostosowawczą (Dz. Urz. UE L 357 z 08.10.2021, str. 1);
 - **10e)** audyt gospodarowania środkami w ramach programu Erasmus+, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/817 z dnia 20 maja 2021 r. ustanawiającym „Erasmus+”: unijny program na rzecz kształcenia i szkolenia, młodzieży i sportu oraz uchylającym rozporządzenie (UE) nr 1288/2013 (Dz. Urz. UE L 189 z 28.05.2021, str. 1–33);
 - **10f)** audyt gospodarowania środkami w ramach programu Europejski Korpus Solidarności, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/888 z dnia 20 maja 2021 r. ustanawiającym program „Europejski Korpus Solidarności” oraz uchylającym rozporządzenia (UE) 2018/1475 i (UE) nr 375/2014 (Dz. Urz. UE L 202 z 08.06.2021, str. 32–54);
@@ -370,6 +372,7 @@ source: pdf
 - **20a)** współdziałanie, o którym mowa w dziale IIB Ordynacji podatkowej;
 - **20b)** pobór opłaty elektronicznej na zasadach określonych w ustawie z dnia 21 marca 1985 r. o drogach publicznych;
 - **20c)** (uchylony) 20d) podejmowanie działań mających na celu wprowadzenie systemów elektronicznego poboru opłat i szerokiego zastosowania tych systemów;
+- **20e)** wydawanie opinii, o której mowa w art. 15a ust. 1 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji;
 - **21)** wykonywanie innych zadań określonych w odrębnych przepisach.
 
 2. Szef Krajowej Administracji Skarbowej jest organem wyższego stopnia w stosunku do dyrektorów izb administracji skarbowej.
@@ -424,9 +427,7 @@ source: pdf
 
 7. Dyrektor izby administracji skarbowej rozpatruje zastrzeżenia lub wyjaśnienia, o których mowa w ust. 6, i zawiadamia podmiot, o którym mowa w ust. 4, o sposobie ich załatwienia w terminie 14 dni od dnia ich otrzymania.
 
-8. Dyrektor izby administracji skarbowej przekazuje agencji płatniczej, o której mowa w art. 9 rozporządzenia 2021/2116, oraz Szefowi Krajowej Administracji Skarbowej protokół, o którym mowa w ust. 4, wraz z dokumentacją dotyczącą kontroli transakcji, o których mowa w tytule V rozdziale III rozporządzenia (UE) nr 1306/2013 oraz w tytule IV rozdziale III rozporządzenia 2021/2116, w terminie 60 dni od dnia doręczenia protokołu, o którym mowa w ust.
-
-4.
+8. Dyrektor izby administracji skarbowej przekazuje agencji płatniczej, o której mowa w art. 9 rozporządzenia 2021/2116, oraz Szefowi Krajowej Administracji Skarbowej protokół, o którym mowa w ust. 4, wraz z dokumentacją dotyczącą kontroli transakcji, o których mowa w tytule V rozdziale III rozporządzenia (UE) nr 1306/2013 oraz w tytule IV rozdziale III rozporządzenia 2021/2116, w terminie 60 dni od dnia doręczenia protokołu, o którym mowa w ust. 4.
 
 **Art. 16b.** W zakresie nieuregulowanym w art. 16 i art. 16a oraz w rozporządzeniu (UE) nr 1306/2013 i rozporządzeniu 2021/2116 do przeprowadzania kontroli transakcji, o których mowa w tytule V rozdziale III rozporządzenia (UE) nr 1306/2013 oraz w tytule IV rozdziale III rozporządzenia 2021/2116, stosuje się odpowiednio przepisy:
 
@@ -437,7 +438,7 @@ source: pdf
 
 **Art. 18.** Szef Krajowej Administracji Skarbowej wykonuje zadania przy pomocy zastępców Szefa Krajowej Administracji Skarbowej, dyrektora Krajowej Informacji Skarbowej, dyrektorów izb administracji skarbowej, naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych, dyrektora Szkoły oraz dyrektorów komórek organizacyjnych urzędu obsługującego ministra.
 
-**Art. 19.** Zastępców Szefa Krajowej Administracji Skarbowej – podsekretarzy stanu w urzędzie obsługującym ministra właściwego do spraw finansów publicznych – powołuje, w liczbie nie większej niż trzech, Prezes Rady Ministrów, na wniosek ministra właściwego do spraw finansów publicznych.
+**Art. 19.** Zastępców Szefa Krajowej Administracji Skarbowej – podsekretarzy stanu w urzędzie obsługującym ministra właściwego do spraw finansów publicznych – powołuje, w liczbie niewiększej niż trzech, Prezes Rady Ministrów, na wniosek ministra właściwego do spraw finansów publicznych.
 
 **Art. 20.**
 
@@ -464,9 +465,9 @@ source: pdf
 
 4. (uchylony)
 
-5. Dyrektorem Krajowej Informacji Skarbowej można być nie dłużej niż 5 lat.
+5. Dyrektorem Krajowej Informacji Skarbowej można być niedłużej niż 5 lat.
 
-6. Minister właściwy do spraw finansów publicznych na wniosek Szefa Krajowej Administracji Skarbowej może przedłużyć termin, o którym mowa w ust. 5, nie dłużej jednak niż o kolejne 5 lat.
+6. Minister właściwy do spraw finansów publicznych na wniosek Szefa Krajowej Administracji Skarbowej może przedłużyć termin, o którym mowa w ust. 5, niedłużej jednak niż o kolejne 5 lat.
 
 7. (uchylony)
 
@@ -512,9 +513,9 @@ source: pdf
 
 4. W przypadku funkcjonariusza powołanie albo odwołanie następuje odpowiednio z dniem wskazanym w akcie powołania albo odwołania.
 
-5. Dyrektorem izby administracji skarbowej w tej samej jednostce organizacyjnej można być nie dłużej niż 5 lat.
+5. Dyrektorem izby administracji skarbowej w tej samej jednostce organizacyjnej można być niedłużej niż 5 lat.
 
-6. Minister właściwy do spraw finansów publicznych, na wniosek Szefa Krajowej Administracji Skarbowej, może przedłużyć termin, o którym mowa w ust. 5, nie dłużej jednak niż o kolejne 5 lat.
+6. Minister właściwy do spraw finansów publicznych, na wniosek Szefa Krajowej Administracji Skarbowej, może przedłużyć termin, o którym mowa w ust. 5, niedłużej jednak niż o kolejne 5 lat.
 
 7. W przypadku odwołania funkcjonariusza ze stanowiska dyrektora izby administracji skarbowej funkcjonariusz zachowuje prawo do dotychczasowego uposażenia, z wyjątkiem dodatku funkcyjnego, przez okres 3 miesięcy, jeżeli jest ono wyższe od przysługującego na nowym stanowisku służby w KAS.
 
@@ -522,7 +523,7 @@ source: pdf
 
 1. Do zadań dyrektora izby administracji skarbowej należy:
 
-- **1)** nadzór nad działalnością naczelników urzędów skarbowych i naczelników urzędów celno-skarbowych, z wyłączeniem zastrzeżonego dla Szefa Krajowej Administracji Skarbowej nadzoru nad czynnościami, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133;
+- **1)** nadzór nad działalnością naczelników urzędów skarbowych i naczelników urzędów celno-skarbowych, z wyłączeniem zastrzeżonego dla Szefa Krajowej Administracji Skarbowej nadzoru nad czynnościami, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122– 126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133;
 - **2)** rozstrzyganie w drugiej instancji w sprawach należących w pierwszej instancji do naczelników urzędów skarbowych lub naczelników urzędów celno-skarbowych;
 - **3)** rozstrzyganie w pierwszej instancji w sprawach określonych w odrębnych przepisach;
 - **4)** wykonywanie czynności audytowych;
@@ -574,8 +575,8 @@ source: pdf
 - **8)** współpraca w zakresie wymiany informacji podatkowych i finansowych z państwami członkowskimi Unii Europejskiej oraz z państwami trzecimi określonych przepisami prawa międzynarodowego;
 - **9)** realizacja zadań związanych z udzielaniem pomocy państwom członkowskim Unii Europejskiej oraz państwom trzecim przy dochodzeniu podatków, należności celnych i innych należności pieniężnych oraz korzystaniem z pomocy tych państw;
 - **10)** rozpoznawanie, wykrywanie i zwalczanie przestępstw skarbowych i wykroczeń skarbowych, zapobieganie tym przestępstwom i wykroczeniom oraz ściganie ich sprawców, w zakresie określonym w Kodeksie karnym skarbowym;
-- **11)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863), zapobieganie tym przestępstwom oraz ściganie ich sprawców;
-- **12)** wykonywanie kar i środków karnych oraz wykonywanie zabezpieczania kar i środków karnych, w zakresie określonym w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911) oraz w Kodeksie karnym skarbowym;
+- **11)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206), zapobieganie tym przestępstwom oraz ściganie ich sprawców;
+- **12)** wykonywanie kar i środków karnych oraz wykonywanie zabezpieczania kar i środków karnych, w zakresie określonym w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2026 r. poz. 1307) oraz w Kodeksie karnym skarbowym;
 - **12a)** współdziałanie z Szefem Krajowej Administracji Skarbowej przy realizacji zadań w ramach współdziałania, o którym mowa w dziale IIB Ordynacji podatkowej;
 - **13)** wykonywanie innych zadań określonych w odrębnych przepisach.
 
@@ -606,7 +607,9 @@ source: pdf
 
 2. Powierzenie prowadzenia spraw następuje na podstawie porozumienia naczelnika urzędu skarbowego z jednostką samorządu terytorialnego lub związkiem takich jednostek.
 
-3. Do porozumienia stosuje się odpowiednio przepisy art. 8 ust. 2b–5 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2024 r. poz. 1465, 1572, 1907 i 1940).
+3. Do porozumienia stosuje się odpowiednio przepisy art. 8 ust. 2b–5 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662, 912 i
+
+- **1273)** .
 
 4. Porozumienie może stanowić, że powierzenie prowadzenia spraw następuje bez przekazania środków finansowych na ich realizację.
 
@@ -641,20 +644,20 @@ source: pdf
 - **7)** prowadzenie w pierwszej instancji postępowań w sprawach celnych przewidzianych przepisami prawa celnego oraz w sprawach podatkowych związanych z przywozem lub wywozem towarów;
 - **8)** rozpoznawanie, wykrywanie i zwalczanie przestępstw skarbowych i wykroczeń skarbowych, zapobieganie tym przestępstwom i wykroczeniom oraz ściganie ich sprawców, w zakresie określonym w Kodeksie karnym skarbowym;
 - **9)** rozpoznawanie, wykrywanie i zwalczanie przestępstw określonych w ustawie z dnia 29 września 1994 r. o rachunkowości, zapobieganie tym przestępstwom oraz ściganie ich sprawców;
-- **10)** rozpoznawanie, wykrywanie i zwalczanie przestępstw i wykroczeń określonych w: z 2022 r. poz. 385), z 2024 r. poz. 262 oraz z 2025 r. poz. 769), poz. 1168 i 1673 oraz z 2026 r. poz. 483), o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939),
-    - **a)** art. 53 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164),
-    - **b)** art. 116–118 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24), ba) art. 34a ust. 1 ustawy z dnia 21 listopada 1996 r. o muzeach (Dz. U.
+- **10)** rozpoznawanie, wykrywanie i zwalczanie przestępstw i wykroczeń określonych w: o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939 oraz z 2026 r. poz. 1004),
+    - **a)** art. 53 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173),
+    - **b)** art. 116–118 ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24 oraz z 2026 r. poz. 1296), ba) art. 34a ust. 1 ustawy z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2022 r. poz. 385),
     - **c)** art. 183 § 2 i 4–6, w przypadku czynów, o których mowa w art. 183 § 2, 4 i 5 Kodeksu karnego,
     - **d)** art. 244 Kodeksu karnego, w zakresie niestosowania się do zakazu wstępu do ośrodków gier i uczestnictwa w grach hazardowych, da) art. 29a ust. 1 ustawy z dnia 27 czerwca 1997 r. o bibliotekach (Dz. U. z 2022 r. poz. 2393),
-    - **e)** art. 305 ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170),
-    - **f)** art. 33 ust. 1, 2 i 3 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2023 r. poz. 1582),
-    - **g)** art. 12a, art. 13 i art. 14 ustawy z dnia 2 marca 2001 r. o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych (Dz. U.
-    - **h)** art. 108a–109 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r.
-    - **i)** art. 128, art. 131 pkt 4 w zakresie, o którym mowa w art. 73 ust. 1 pkt 2, oraz art. 131 pkt 14 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884),
+    - **e)** art. 305 ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170 oraz z 2026 r. poz. 1296),
+    - **f)** art. 33 ust. 1, 2 i 3 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2023 r. poz. 1582 oraz z 2026 r. poz. 471),
+    - **g)** art. 12a, art. 13 i art. 14 ustawy z dnia 2 marca 2001 r. o wyrobie alkoholu etylowego oraz wytwarzaniu wyrobów tytoniowych (Dz. U. z 2025 r. poz. 1893),
+    - **h)** art. 108a–109 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875),
+    - **i)** art. 128, art. 131 pkt 4 w zakresie, o którym mowa w art. 73 ust. 1 pkt 2, oraz art. 131 pkt 14 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315),
     - **j)** art. 55, art. 57, art. 61 i art. 66 ustawy z dnia 29 lipca 2005 r.
-    - **k)** art. 43a i art. 44 ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych (Dz. U. z 2023 r. poz. 1584 oraz z 2025 r. poz. 769),
+    - **k)** art. 43a i art. 44 ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych (Dz. U. z 2025 r. poz. 1756),
     - **l)** art. 12 ustawy z dnia 13 kwietnia 2016 r. o bezpieczeństwie obrotu prekursorami materiałów wybuchowych (Dz. U. z 2019 r. poz. 994),
-    - **m)** art. 34 ust. 1 pkt 2 i 3 oraz art. 35 ust. 1 pkt 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589) – oraz zapobieganie tym przestępstwom i wykroczeniom, a także ściganie ich sprawców, jeżeli zostały ujawnione przez Służbę Celno-Skarbową;
+    - **m)** art. 34 ust. 1 pkt 2 i 3 oraz art. 35 ust. 1 pkt 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589 oraz z 2025 r. poz. 1795) – oraz zapobieganie tym przestępstwom i wykroczeniom, a także ściganie ich sprawców, jeżeli zostały ujawnione przez Służbę Celno-Skarbową;
 
 - **10a)** wykonywanie środków karnych i zabezpieczających w zakresie określonym w Kodeksie karnym skarbowym;
 - **10b)** wykonywanie orzeczeń o przepadku towarów nieunijnych;
@@ -706,14 +709,14 @@ source: pdf
 
 3. Przez CRDP rozumie się system teleinformatyczny służący do:
 
-- **1)** gromadzenia, analizy oraz przetwarzania danych wynikających z: 775, 894 i 896),
+- **1)** gromadzenia, analizy oraz przetwarzania danych wynikających z: o podatku od towarów i usług,
     - **a)** deklaracji składanych przez podatników, płatników i ich następców prawnych,
     - **b)** decyzji, postanowień oraz innych dokumentów związanych z obowiązkami wynikającymi z przepisów prawa podatkowego i celnego,
     - **c)** tytułów wykonawczych i innych dokumentów przekazanych naczelnikowi urzędu skarbowego w celu realizacji jego zadań, o których mowa w art. 28 ust. 1 pkt 4, ca) wyników analizy ryzyka, o której mowa w art. 119zn § 1 Ordynacji podatkowej, a także danych oraz dokumentów z nimi związanych, o których mowa w dziale IIIB Ordynacji podatkowej,
     - **d)** innych dokumentów i informacji przekazanych organom KAS w celu realizacji zadań ustawowych,
-    - **e)** ewidencji, o których mowa w art. 109 ust. 3 i ust. 11g ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz.
+    - **e)** ewidencji, o których mowa w art. 109 ust. 3 i ust. 11g ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263 i 1270),
     - **f)** Krajowego Systemu e-Faktur, o którym mowa w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług,
-    - **g)** ewidencji, o której mowa w art. 110b ust. 1 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług,
+    - **g)** ewidencji, o której mowa w art. 110b ust. 1 ustawy z dnia 11 marca 2004 r.
     - **h)** pism w sprawie korzystania przez podatnika ze zwolnienia od podatku od towarów i usług, o którym mowa w art. 113b ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług;
 
 - **2)** przetwarzania danych zgromadzonych w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników, a także danych pozyskanych z baz, rejestrów, ewidencji, zbiorów i systemów informatycznych udostępnionych organom KAS w celu realizacji ustawowych zadań.
@@ -721,6 +724,8 @@ source: pdf
 4. Szef Krajowej Administracji Skarbowej, dyrektor Krajowej Informacji Skarbowej, dyrektor izby administracji skarbowej, naczelnik urzędu skarbowego oraz naczelnik urzędu celno-skarbowego wprowadzają do CRDP dane, o których mowa w ust. 3 pkt 1.
 
 5. Do danych zgromadzonych oraz przetwarzanych w CRDP w związku z realizacją zadań związanych z rozpoznawaniem, zapobieganiem, wykrywaniem i zwalczaniem czynów zabronionych stosuje się przepisy ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2023 r. poz. 1206).
+
+6. W przypadku składania pism do organów KAS oraz doręczania pism przez organy KAS przez konto w systemie teleinformatycznym organu, o którym mowa w art. 144 § 1a i art. 168 § 1 i 3a Ordynacji podatkowej, art. 39 § 1 i art. 63 § 1 i 3a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) oraz art. 17c § 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311), rozumie się konto na PUESC i konto w e-Urzędzie Skarbowym.
 
 **Art. 35a.**
 
@@ -755,15 +760,21 @@ source: pdf
     - **a)** pism w sprawach dotyczących wydawania przez organy KAS wiążących informacji stawkowych, interpretacji ogólnych, interpretacji indywidualnych i opinii w sprawie opodatkowania wyrównawczego, w tym w zakresie określonym w art. 35a ust. 1,
     - **b)** innych niż wymienione w lit. a pism pomiędzy organami KAS a osobami fizycznymi i jednostkami organizacyjnymi, z wyjątkiem pism w sprawach, o których mowa w art. 35a ust. 1.
 
-2. W e-Urzędzie Skarbowym są udostępniane konta:
+2. W e-Urzędzie Skarbowym są udostępniane:
 
-- **1)** osób fizycznych będących użytkownikami tych kont – z urzędu;
-- **2)** jednostek organizacyjnych innych niż określone w pkt 3 – na wniosek tych jednostek wskazujący użytkowników tych kont będących osobami fizycznymi;
-- **3)** organów władzy publicznej, urzędów obsługujących te organy lub kancelarii – na wniosek lub z urzędu.
+- **1)** konto osoby fizycznej będącej użytkownikiem tego konta, służące do podejmowania czynności niezwiązanych z wykonywaniem przez tę osobę władzy publicznej – z urzędu;
+- **2)** konto jednostki organizacyjnej służące do podejmowania czynności niezwiązanych z wykonywaniem przez tę jednostkę władzy publicznej – na wniosek tej jednostki wskazujący użytkowników tego konta będących osobami fizycznymi;
+- **3)** konta służące organom władzy publicznej do podejmowania czynności związanych z wykonywaniem przez te organy władzy publicznej – z urzędu.
 
-2a. Czynności podejmowane przez użytkownika na koncie jednostki organizacyjnej innym niż określone w ust. 2 pkt 3 uznaje się za czynności podejmowane przez tę jednostkę.
+2a. Czynności podejmowane przez użytkownika na koncie jednostki organizacyjnej uznaje się za czynności podejmowane przez tę jednostkę.
 
-3. Konta w e-Urzędzie Skarbowym są dostępne przez okres niezbędny do wykonywania zadań lub obowiązków przez organy KAS, nie krócej jednak niż do dnia:
+2b. Konto jednostki organizacyjnej może być udostępniane:
+
+- **1)** osobom prawnym, w tym jednostkom samorządu terytorialnego,
+- **2)** jednostkom organizacyjnym niebędącym osobami prawnymi,
+- **3)** organom władzy publicznej i urzędom obsługującym te organy – jeżeli posiadają numer identyfikacji podatkowej (NIP).
+
+3. Konta w e-Urzędzie Skarbowym są dostępne przez okres niezbędny do wykonywania zadań lub obowiązków przez organy KAS, niekrócej jednak niż do dnia:
 
 - **1)** śmierci użytkownika tego konta – w przypadku kont osób fizycznych;
 - **2)** utraty bytu prawnego przez jednostkę organizacyjną – w przypadku kont jednostek organizacyjnych.
@@ -777,8 +788,8 @@ source: pdf
 - **1)** szczegółowy zakres danych przekazywanych we wniosku o udostępnienie konta w e-Urzędzie Skarbowym,
 - **2)** sposób i tryb składania wniosku o udostępnienie konta w e-Urzędzie Skarbowym oraz organ właściwy do rozpatrzenia tego wniosku,
 - **3)** warunki korzystania z e-Urzędu Skarbowego, w tym sposób uwierzytelniania w e-Urzędzie Skarbowym użytkowników konta w e-Urzędzie Skarbowym,
-- **4)** zakres korzystania z e-Urzędu Skarbowego, w tym rodzaje kont, o których mowa w ust. 2 pkt 3, i uprawnienia użytkownika konta w e-Urzędzie Skarbowym,
-- **5)** rodzaje spraw, które są załatwiane w e-Urzędzie Skarbowym – mając na względzie sprawną obsługę wniosków, potrzebę upowszechniania elektronicznej formy kontaktów z organami KAS, zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności przekazywanych danych oraz potrzebę ich ochrony przed nieuprawnionym dostępem.
+- **4)** zakres korzystania z e-Urzędu Skarbowego, w tym rodzaje kont, o których mowa w ust. 2 pkt 3, i uprawnienia użytkownika konta w e-Urzędzie Skarbowym, 5) rodzaje spraw, które są załatwiane w e-Urzędzie Skarbowym,
+- **6)** rodzaje pism udostępnianych na koncie w e-Urzędzie Skarbowym zgodnie z art. 35ca ust. 1, 7) zakres danych będących w posiadaniu Szefa Krajowej Administracji Skarbowej, wykorzystywanych do wypełnienia pism zgodnie z art. 35ca ust. 2, 8) rodzaje pism podlegających automatycznej akceptacji zgodnie z art. 35ca ust. 4 i inne niż określone w art. 35ca ust. 6 przypadki, w których taka automatyczna akceptacja nie wystąpi – mając na względzie sprawną obsługę wniosków, potrzebę upowszechniania elektronicznej formy kontaktów z organami KAS, zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności przekazywanych danych oraz potrzebę ich ochrony przed nieuprawnionym dostępem.
 
 **Art. 35c.**
 
@@ -791,6 +802,38 @@ source: pdf
 4. Załatwienie sprawy w e-Urzędzie Skarbowym jest równoznaczne z załatwieniem sprawy przez organ KAS właściwy do jej załatwienia.
 
 5. W przypadku awarii e-Urzędu Skarbowego Szef Krajowej Administracji Skarbowej informuje o jej wystąpieniu i usunięciu w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych. Do terminu załatwienia sprawy podlegającej załatwieniu w e-Urzędzie Skarbowym nie wlicza się dni, w których wystąpiła awaria e-Urzędu Skarbowego.
+
+**Art. 35ca.**
+
+1. Na koncie w e-Urzędzie Skarbowym mogą być udostępniane automatycznie pisma, do których składania, na podstawie odrębnych przepisów, są obowiązani podatnicy.
+
+2. Pisma podlegające udostępnieniu na koncie w e-Urzędzie Skarbowym są wypełniane automatycznie danymi będącymi w posiadaniu Szefa Krajowej Administracji Skarbowej, jeżeli znajdują się w CRDP.
+
+3. Udostępnienie pisma następuje z dniem rozpoczęcia biegu terminu jego złożenia, przy czym w przypadku aktualizacji danych będących w posiadaniu Szefa Krajowej Administracji Skarbowej pismo przed jego akceptacją może podlegać aktualizacji.
+
+4. Pisma wypełnione danymi umożliwiającymi obliczenie podatku należnego lub realizację celu złożenia pisma podlegają automatycznej akceptacji z upływem terminu jego złożenia, o ile nie zostały uprzednio zatwierdzone przez podatnika.
+
+5. Zatwierdzenie przez podatnika pisma udostępnionego na koncie w e-Urzędzie Skarbowym oraz automatyczna akceptacja takiego pisma są równoznaczne ze złożeniem pisma przez podatnika.
+
+6. Przepisów o automatycznej akceptacji nie stosuje się, jeżeli przepisy prawa podatkowego dopuszczają złożenie pisma lub dokonanie rozliczenia poza e-Urzędem Skarbowym i podatnik złożył pismo lub został rozliczony w taki sposób. W takim przypadku podatnik może odrzucić pismo udostępnione na koncie w e-Urzędzie Skarbowym.
+
+7. W przypadku zmiany danych określonych w ust. 2 po akceptacji pisma, do którego złożenia podatnik jest obowiązany wyłącznie za pośrednictwem konta w e-Urzędzie Skarbowym, na tym koncie jest udostępniana również korekta tego pisma.
+
+**Art. 35cb.**
+
+1. W przypadku stwierdzenia przez właściwy organ podatkowy, że złożone pismo, o którym mowa w art. 35ca ust. 1, zawiera błędy lub oczywiste omyłki powstałe z przyczyn leżących po stronie organu podatkowego, organ podatkowy koryguje to pismo, dokonując stosownych poprawek lub uzupełnień. Przepisy art. 274 § 2–4 i 6 Ordynacji podatkowej stosuje się odpowiednio.
+
+2. Od zaległości związanych z korektą pisma, o której mowa w ust. 1, nie nalicza się odsetek za zwłokę za okres od dnia następującego po dniu upływu terminu płatności podatku do dnia upływu terminu wniesienia sprzeciwu, o którym mowa w art. 274 § 3 Ordynacji podatkowej.
+
+3. W przypadku gdy przed dokonaniem korekty pisma przez organ podatkowy podatnik skoryguje zeznanie w zakresie, o którym mowa w ust. 1, od zaległości związanych z korektą pisma nie nalicza się odsetek za zwłokę za okres od dnia następującego po dniu upływu terminu płatności podatku do dnia złożenia korekty.
+
+**Art. 35cc.**
+
+1. W przypadku braku wpłaty podatku wynikającego z pisma zaakceptowanego automatycznie na koncie w e-Urzędzie Skarbowym właściwy organ podatkowy w terminie miesiąca po dniu upływu terminu płatności informuje podatnika o obowiązku wpłaty podatku w terminie 7 dni od dnia doręczenia tej informacji.
+
+2. Informacja, o której mowa w ust. 1, może zamiast podpisu osoby upoważnionej do jej wydania zawierać podpis mechanicznie odtwarzany tej osoby lub nadruk imienia i nazwiska wraz ze wskazaniem stanowiska służbowego osoby upoważnionej do jej wydania.
+
+3. W przypadku dokonania wpłaty podatku w okresie od dnia upływu terminu złożenia pisma do dnia upływu 7-dniowego terminu na dokonanie wpłaty, o którym mowa w ust. 1, nie nalicza się odsetek za zwłokę za okres od dnia następującego po dniu upływu terminu płatności podatku.
 
 **Art. 35d.**
 
@@ -852,7 +895,7 @@ source: pdf
 
 **Art. 35f.**
 
-1. Usługi dostępne w e-Urzędzie Skarbowym mogą być również udostępniane przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
+1. Usługi dostępne w e-Urzędzie Skarbowym mogą być również udostępniane przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).
 
 2. Dokonanie czynności w zakresie usług udostępnionych w e-Urzędzie Skarbowym, w tym:
 
@@ -929,7 +972,7 @@ source: pdf
 
 4. Naczelnicy urzędów celno-skarbowych mogą wykonywać czynności, o których mowa w ust. 1, także poza terytorialnym zasięgiem ich działania.
 
-5. Obowiązek udostępnienia dokumentów i informacji, o którym mowa w ust. 1, dotyczy również dokumentów elektronicznych, o których mowa w art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006 i 1019).
+5. Obowiązek udostępnienia dokumentów i informacji, o którym mowa w ust. 1, dotyczy również dokumentów elektronicznych, o których mowa w art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241).
 
 6. Na postanowienie, o którym mowa w ust. 3, przysługuje zażalenie. W zakresie nieuregulowanym stosuje się odpowiednio przepisy Ordynacji podatkowej.
 
@@ -988,7 +1031,7 @@ source: pdf
 - **1)** informacje dostarczane tym organom, w tym na podstawie przepisów odrębnych;
 - **2)** dane zgromadzone w bazach, rejestrach, ewidencjach, zbiorach i systemach informatycznych udostępnionych organom KAS w celu realizacji ustawowych zadań.
 
-5. Uprawnienie, o którym mowa w ust. 1, dotyczy w szczególności danych dotyczących podróżnych w rozumieniu art. 1 pkt 40 rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz. Urz. UE L 343 z 29.12.2015, str. 1), osób dokonujących przemieszczania towarów, o którym mowa w art. 5 ustawy z dnia 19 marca 2004 r. – Prawo celne (Dz. U. z 2024 r. poz. 1373), oraz danych zawartych w rejestrach publicznych, o których mowa w art. 3 pkt 5 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w tym również danych na piśmie utrwalonym w postaci elektronicznej. Dane na piśmie utrwalonym w postaci elektronicznej przekazuje się na informatycznym nośniku danych lub przy użyciu systemów teleinformatycznych, o których mowa w art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
+5. Uprawnienie, o którym mowa w ust. 1, dotyczy w szczególności danych dotyczących podróżnych w rozumieniu art. 1 pkt 40 rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz. Urz. UE L 343 z 29.12.2015, str. 1), osób dokonujących przemieszczania towarów, o którym mowa w art. 5 ustawy z dnia 19 marca 2004 r. – Prawo celne (Dz. U. z 2024 r. poz. 1373), oraz danych zawartych w rejestrach publicznych, o których mowa w art. 3 pkt 5 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w tym również danych na piśmie utrwalonym w postaci elektronicznej. Dane na piśmie utrwalonym w postaci elektronicznej przekazuje się na informatycznym nośniku danych lub przy użyciu systemów teleinformatycznych, o których mowa w art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513 oraz z 2026 r. poz. 1296).
 
 6. W przypadkach, o których mowa w ust. 1 i 4, organy władzy publicznej oraz podmioty prowadzące rejestry, o których mowa w ust. 5, mogą wyrazić zgodę na udostępnianie za pomocą środków komunikacji elektronicznej informacji zgromadzonych w tych rejestrach organom KAS, bez konieczności składania sporządzonych na piśmie wniosków, jeżeli jest to uzasadnione rodzajem lub zakresem wykonywanych zadań albo prowadzonej działalności oraz jeżeli organy KAS posiadają:
 
@@ -1082,11 +1125,11 @@ source: pdf
 
 - **1)** dane identyfikacyjne posiadacza tego rachunku bankowego, jeżeli są dostępne, zawierające:
     - **a)** firmę, nazwę albo imię i nazwisko,
-    - **b)** numer powszechnego elektronicznego systemu ewidencji ludności (PESEL), numer identyfikacyjny w Krajowym Rejestrze Urzędowym Podmiotów Gospodarki Narodowej (REGON) oraz numer identyfikacji podatkowej (NIP), a w przypadku posiadacza mającego miejsce zamieszkania, siedzibę lub zarząd w państwie lub na terytorium spoza Unii Europejskiej – EURONIP lub inny numer identyfikacji podatkowej,
+    - **b)** numer powszechnego elektronicznego systemu ewidencji ludności (PESEL), numer identyfikacyjny w Krajowym Rejestrze Urzędowym Podmiotów Gospodarki Narodowej (REGON) oraz NIP, a w przypadku posiadacza mającego miejsce zamieszkania, siedzibę lub zarząd w państwie lub na terytorium spoza Unii Europejskiej – EURONIP lub inny numer identyfikacji podatkowej,
     - **c)** dane adresowe siedziby oraz adres korespondencyjny posiadacza rachunku bankowego zawierający kod kraju, kod pocztowy, miejscowość, ulicę, numer domu i lokalu,
     - **d)** numer telefonu i adres poczty elektronicznej posiadacza rachunku bankowego;
 
-- **2)** dane identyfikacyjne pełnomocnika do tego rachunku i reprezentanta posiadacza rachunku bankowego, a także jego beneficjenta rzeczywistego w rozumieniu art. 2 ust. 2 pkt 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644), jeżeli są dostępne, zawierające:
+- **2)** dane identyfikacyjne pełnomocnika do tego rachunku i reprezentanta posiadacza rachunku bankowego, a także jego beneficjenta rzeczywistego w rozumieniu art. 2 ust. 2 pkt 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644 i 1669 oraz z 2026 r. poz. 875 i 1206), jeżeli są dostępne, zawierające:
     - **a)** imię i nazwisko,
     - **b)** numer PESEL oraz rodzaj, serię i numer dokumentu tożsamości,
     - **c)** datę i kraj urodzenia oraz obywatelstwo,
@@ -1099,7 +1142,7 @@ source: pdf
 
 **Art. 49aa.**
 
-1. Jeżeli naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego w związku z prowadzonymi czynnościami analitycznymi posiada uprawdopodobnione informacje o możliwości naruszenia przepisów prawa, których przestrzeganie podlega kontroli celno-skarbowej, może żądać przekazania przez agenta rozliczeniowego w rozumieniu art. 2 pkt 1a ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611), zwanego dalej „agentem rozliczeniowym”, informacji o transakcjach płatniczych akceptanta w rozumieniu art. 2 pkt 1b tej ustawy, zwanego dalej „akceptantem”, wykonywanych przy użyciu terminala płatniczego, oprogramowania lub systemu teleinformatycznego, wskazując akceptanta i okres, którego ma dotyczyć ta informacja.
+1. Jeżeli naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego w związku z prowadzonymi czynnościami analitycznymi posiada uprawdopodobnione informacje o możliwości naruszenia przepisów prawa, których przestrzeganie podlega kontroli celno-skarbowej, może żądać przekazania przez agenta rozliczeniowego w rozumieniu art. 2 pkt 1a ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206), zwanego dalej „agentem rozliczeniowym”, informacji o transakcjach płatniczych akceptanta w rozumieniu art. 2 pkt 1b tej ustawy, zwanego dalej „akceptantem”, wykonywanych przy użyciu terminala płatniczego, oprogramowania lub systemu teleinformatycznego, wskazując akceptanta i okres, którego ma dotyczyć ta informacja.
 
 2. Informacja, o której mowa w ust. 1, zawiera:
 
@@ -1174,7 +1217,7 @@ source: pdf
 - **1)** w art. 49aa ust. 1, są przechowywane przez agentów rozliczeniowych, naczelników urzędów skarbowych i naczelników urzędów celno-skarbowych,
 - **2)** w art. 49aaa ust. 1, są przechowywane przez agentów rozliczeniowych i Szefa Krajowej Administracji Skarbowej – przez 5 lat, licząc od pierwszego dnia roku następującego po roku, w którym dane zostały przekazane do naczelnika urzędu skarbowego lub naczelnika urzędu celno-skarbowego albo Szefa Krajowej Administracji Skarbowej.
 
-2. Jeżeli w okresie, o którym mowa w ust. 1, nie upłynął termin przedawnienia zobowiązania podatkowego, zwrotu nadpłaty lub zwrotu podatku, w związku z którym przechowywane dane mogłyby stanowić dowód w postępowaniu, dane te mogą być przechowywane przez naczelnika urzędu skarbowego lub naczelnika urzędu celno-skarbowego albo Szefa Krajowej Administracji Skarbowej po upływie okresu, o którym mowa w ust. 1, jednak nie dłużej niż do upływu terminu przedawnienia.
+2. Jeżeli w okresie, o którym mowa w ust. 1, nie upłynął termin przedawnienia zobowiązania podatkowego, zwrotu nadpłaty lub zwrotu podatku, w związku z którym przechowywane dane mogłyby stanowić dowód w postępowaniu, dane te mogą być przechowywane przez naczelnika urzędu skarbowego lub naczelnika urzędu celno-skarbowego albo Szefa Krajowej Administracji Skarbowej po upływie okresu, o którym mowa w ust. 1, jednak niedłużej niż do upływu terminu przedawnienia.
 
 **Art. 49ac.** Dane zawarte w informacjach, o których mowa w art. 49aa ust. 1 oraz art. 49aaa ust. 1, są udostępniane wyłącznie:
 
@@ -1193,13 +1236,13 @@ source: pdf
 
 4. W zakresie nieuregulowanym w ust. 2 i 3 do postępowania w sprawie nałożenia kary pieniężnej stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej.
 
-5. Do nakładania kary pieniężnej, o której mowa w ust. 1, nie stosuje się przepisów art. 21a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ).
+5. Do nakładania kary pieniężnej, o której mowa w ust. 1, nie stosuje się przepisów art. 21a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 **Art. 50.**
 
-1. Dane uzyskane w wyniku wykonywania zadań, o których mowa w art. 2 ust. 1 pkt 17, mogą być udostępnione odbiorcom innym niż uprawnieni na podstawie odrębnych przepisów, o ile ich udostępnienie nie będzie stanowiło naruszenia przepisów prawa lub prawnie chronionych interesów podmiotów i osób, których informacje te dotyczą. Udostępnianie danych powinno nastąpić z zachowaniem zasad wynikających z art. 38 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+1. Dane uzyskane w wyniku wykonywania zadań, o których mowa w art. 2 ust. 1 pkt 17, mogą być udostępnione odbiorcom innym niż uprawnieni na podstawie odrębnych przepisów, o ile ich udostępnienie nie będzie stanowiło naruszenia przepisów prawa lub prawnie chronionych interesów podmiotów i osób, których informacje te dotyczą. Udostępnianie danych powinno nastąpić z zachowaniem zasad wynikających z art. 38 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
-2. Za przetwarzanie danych, o których mowa w ust. 1, w zakresie niezbędnym dla ich udostępnienia, mogą być pobierane opłaty, w wysokości nie niższej niż wysokość kosztów poniesionych na ich wygenerowanie i przetworzenie.
+2. Za przetwarzanie danych, o których mowa w ust. 1, w zakresie niezbędnym dla ich udostępnienia, mogą być pobierane opłaty, w wysokości nieniższej niż wysokość kosztów poniesionych na ich wygenerowanie i przetworzenie.
 
 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
 
@@ -1208,7 +1251,7 @@ source: pdf
 
 **Art. 51.**
 
-1. Dostęp do uzyskanych informacji, o których mowa w art. 48– 49aa, przysługuje funkcjonariuszowi lub osobie zatrudnionej w jednostce organizacyjnej KAS prowadzącym kontrolę celno-skarbową, kontrolę podatkową, załatwiającemu sprawę, oraz jego przełożonym, a także nadzorującemu sprawę lub kontrolę naczelnikowi urzędu skarbowego, naczelnikowi urzędu celno-skarbowego, dyrektorowi izby administracji skarbowej, Szefowi Krajowej Administracji Skarbowej oraz ministrowi właściwemu do spraw finansów publicznych.
+1. Dostęp do uzyskanych informacji, o których mowa w art. 48–49aa, przysługuje funkcjonariuszowi lub osobie zatrudnionej w jednostce organizacyjnej KAS prowadzącym kontrolę celno-skarbową, kontrolę podatkową, załatwiającemu sprawę, oraz jego przełożonym, a także nadzorującemu sprawę lub kontrolę naczelnikowi urzędu skarbowego, naczelnikowi urzędu celno-skarbowego, dyrektorowi izby administracji skarbowej, Szefowi Krajowej Administracji Skarbowej oraz ministrowi właściwemu do spraw finansów publicznych.
 
 2. Uzyskane informacje, o których mowa w art. 48–49aa, należy przechowywać zgodnie z przepisami o ochronie informacji niejawnych zawierających informacje o klauzuli „zastrzeżone”.
 
@@ -1261,7 +1304,9 @@ source: pdf
     - **e)** kwoty nadpłaty,
     - **f)** liczbę osób, za które płatnik przekazuje zaliczki,
     - **g)** informacje o okresach, za które zostały złożone deklaracje podatkowe,
-    - **h)** kwoty przychodów w podziale na źródła przychodów, koszty ich uzyskania oraz dochody, w tym kwoty rocznego przychodu i rocznego dochodu uzyskanego przez podatnika będącego ubezpieczonym, o którym mowa w art. 18c ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, 620, 622, 769 i 820),
+    - **h)** kwoty przychodów w podziale na źródła przychodów, koszty ich uzyskania oraz dochody, w tym kwoty rocznego przychodu i rocznego dochodu uzyskanego przez podatnika będącego ubezpieczonym, o którym mowa w art. 18c ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i
+
+- **734)** ,
     - **i)** wysokość podstawy opodatkowania,
     - **j)** kwoty podatku należnego i podatku do zapłaty,
     - **k)** kwoty składek na ubezpieczenia społeczne i na ubezpieczenie zdrowotne wykazanych w deklaracjach podatkowych,
@@ -1292,6 +1337,8 @@ source: pdf
 
 **Art. 52c.** Organy KAS mogą przetwarzać dane osobowe bez wiedzy i zgody osób, których dane dotyczą.
 
+**Art. 52d.** Przepisy art. 299k Ordynacji podatkowej stosuje się odpowiednio do podmiotów świadczących usługi informatyczne na rzecz organów KAS oraz osób działających w imieniu tych podmiotów.
+
 **Art. 53.** W zakresie nieuregulowanym do spraw, o których mowa w niniejszym dziale, stosuje się odpowiednio przepisy działu VII Ordynacji podatkowej.
 
 ### DZIAŁ V Kontrola celno-skarbowa, nabycie sprawdzające, tymczasowe zajęcie ruchomości, kontrola ex post, audyt, czynności audytowe, urzędowe sprawdzenie oraz szczególne uprawnienia organów Krajowej Administracji Skarbowej oraz funkcjonariuszy Służby Celno-Skarbowej
@@ -1304,13 +1351,13 @@ source: pdf
 
 - **1)** prawa podatkowego w rozumieniu art. 3 pkt 2 Ordynacji podatkowej;
 - **2)** prawa celnego oraz innych przepisów związanych z przywozem i wywozem towarów w obrocie między obszarem celnym Unii Europejskiej a państwami trzecimi, w szczególności przepisów dotyczących towarów objętych ograniczeniami lub zakazami;
-- **3)** regulujących urządzanie i prowadzenie gier hazardowych, o których mowa w ustawie z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595), a także zgodność tej działalności ze zgłoszeniem, udzieloną koncesją lub zezwoleniem oraz zatwierdzonym regulaminem;
+- **3)** regulujących urządzanie i prowadzenie gier hazardowych, o których mowa w ustawie z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176, 1040 i 1206), a także zgodność tej działalności ze zgłoszeniem, udzieloną koncesją lub zezwoleniem oraz zatwierdzonym regulaminem;
 - **3a)** w zakresie posiadania automatów do gier hazardowych;
 - **4)** prawa dewizowego w zakresie ograniczeń i obowiązków określonych dla rezydentów i nierezydentów oraz warunków udzielonych na ich podstawie zezwoleń dewizowych, a także warunków wykonywania działalności kantorowej;
 - **5)** o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
 - **6)** art. 1a ust. 1, art. 1b ust. 1, art. 1ba, art. 1bb ust. 1–3, art. 1c ust. 1, art. 1d ust. 1, art. 1e ust. 1–2, art. 1f ust. 1–2, art. 1fd ust. 1 i 2, art. 1g ust. 1 i 1a, art. 1ga ust. 1 i 2, art. 1gb ust. 1, art. 1gc ust. 1 i 2, art. 1h ust. 1 i 2, art. 1i ust. 1 i 1a, art. 1j, art. 1ja ust. 1, art. 1jc ust. 1–5, art. 1k ust. 1, art. 1l ust. 1, art. 1m, art. 1o ust. 1, art. 1p ust. 1, art. 1q ust. 1, art. 1r ust. 1, art. 1ra ust. 1 i 2, art. 1rb ust. 1–4, art. 1rc ust. 1–3, art. 1s ust. 1 i 1a, art. 1sa ust. 1–4, art. 1t ust. 1, art. 1u ust. 1, art. 1x ust. 1, art. 1y ust. 1, art. 1z, art. 1za ust. 1, art. 1zb ust. 1, art. 2, art. 4 ust. 2, art. 5 i art. 8j ust. 1 rozporządzenia 765/2006;
 - **7)** art. 2, art. 7 i art. 8 ust. 1 rozporządzenia 269/2014;
-- **8)** art. 2 ust. 1–2, art. 2a ust. 1–2, art. 2aa, art. 2e ust. 1 i 3, art. 3 ust. 1 i 2, art. 3a ust. 1 i 2, art. 3b ust. 1 i 2, art. 3c ust. 1–4, art. 3f ust. 1 i 2, art. 3g ust. 1, art. 3h ust. 1 i 2, art. 3i ust. 1 i 2, art. 3k ust. 1–2, art. 3m ust. 1, 2 i 8, art. 3n ust. 1 i 4, art. 3o ust. 1–4, art. 3p ust. 1–5, art. 3q ust. 1, art. 3r ust. 1 i 2, art. 3t ust. 1 i 2, art. 3u ust. 1 i 2, art. 3v ust. 1 i 2, art. 4 ust. 1, art. 5 ust. 1–6, art. 5a ust. 1, 2 i 4–4b, art. 5aa ust. 1–1b, art. 5ab ust. 1, art. 5ac ust. 1 i 2, art. 5ad ust. 1, art. 5b ust. 1–2a, art. 5f ust. 1, art. 5g, art. 5h ust. 1, art. 5i ust. 1, art. 5j ust. 1 i 2, art. 5l ust. 1, art. 5m ust. 1 i 2, art. 5n ust. 1–2b i 3a, art. 5o ust. 1, art. 5r ust. 1 i 2, art. 5t ust. 1, art. 6b ust. 1, art. 12, art. 12f ust. 1 i 2 i art. 12g ust. 1 rozporządzenia 833/2014;
+- **8)** art. 2 ust. 1–2, art. 2a ust. 1–2, art. 2aa, art. 2e ust. 1 i 3, art. 3 ust. 1 i 2, art. 3a ust. 1 i 2, art. 3b ust. 1 i 2, art. 3c ust. 1–4, art. 3f ust. 1 i 2, art. 3g ust. 1, art. 3h ust. 1 i 2, art. 3i ust. 1 i 2, art. 3k ust. 1–2, art. 3m ust. 1, 2 i 8, art. 3n ust. 1 i 4, art. 3o ust. 1–4, art. 3p ust. 1–5, art. 3q ust. 1, art. 3r ust. 1 i 2, art. 3t ust. 1 i 2, art. 3u ust. 1 i 2, art. 3v ust. 1 i 2, art. 4 ust. 1, art. 5 ust. 1–6, art. 5a ust. 1, 2 i 4– 4b, art. 5aa ust. 1–1b, art. 5ab ust. 1, art. 5ac ust. 1 i 2, art. 5ad ust. 1, art. 5b ust. 1–2a, art. 5f ust. 1, art. 5g, art. 5h ust. 1, art. 5i ust. 1, art. 5j ust. 1 i 2, art. 5l ust. 1, art. 5m ust. 1 i 2, art. 5n ust. 1–2b i 3a, art. 5o ust. 1, art. 5r ust. 1 i 2, art. 5t ust. 1, art. 6b ust. 1, art. 12, art. 12f ust. 1 i 2 i art. 12g ust. 1 rozporządzenia 833/2014;
 - **9)** ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego (Dz. U. z 2025 r. poz. 514).
 
 2. Kontroli celno-skarbowej podlega również:
@@ -1321,23 +1368,23 @@ source: pdf
 - **3)** stosowanie receptur, o których mowa w pkt 2, oraz prawidłowość deklaracji dotyczących surowców wykorzystywanych przy produkcji towarów wywożonych z refundacją wywozową;
 - **4)** działalność zakładów produkcyjnych i przetwórczych w zakresie prawidłowości deklaracji dotyczących surowców wykorzystywanych przy produkcji towarów wywożonych z wnioskiem o refundację wywozową;
 - **5)** prawidłowość wypłaty refundacji wywozowych przyznawanych w przypadku wywozu produktów rolnych do państw trzecich, realizowanych w ramach finansowania wspólnej polityki rolnej, zgodnie z przepisami rozporządzenia (UE) nr 1306/2013 i na zasadach określonych w tytule V rozdziale III tego rozporządzenia;
-- **6)** ruch drogowy w trybie i przypadkach określonych w ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251 oraz z 2025 r. poz. 820 i 1006);
+- **6)** ruch drogowy w trybie i przypadkach określonych w ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. );
 - **7)** transport drogowy na zasadach określonych w przepisach odrębnych;
 - **7a)** prawidłowość uiszczenia opłaty elektronicznej, o której mowa w ustawie z dnia 21 marca 1985 r. o drogach publicznych, w tym używanego w pojeździe urządzenia, o którym mowa w art. 13i ust. 3 i 3a oraz art. 16l ust. 1 tej ustawy;
 - **7b)** (uchylony)
 - **8)** przestrzeganie przepisów z zakresu ochrony zdrowia zwierząt oraz bezpieczeństwa produktów pochodzenia zwierzęcego, ochrony roślin, środków ochrony roślin oraz jakości handlowej artykułów rolno-spożywczych, w zakresie należącym do właściwości Inspekcji Weterynaryjnej, Państwowej Inspekcji Ochrony Roślin i Nasiennictwa oraz Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych, określonym w przepisach wydanych na podstawie ust. 4;
 - **9)** prawidłowość i prawdziwość oświadczeń o stanie majątkowym składanych przez osoby zatrudnione w jednostkach organizacyjnych KAS oraz funkcjonariuszy;
-- **10)** przesyłka pocztowa w rozumieniu art. 3 pkt 21 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366 i 820);
+- **10)** przesyłka pocztowa w rozumieniu art. 3 pkt 21 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558);
 - **11)** wywóz i przywóz na terytorium Rzeczypospolitej Polskiej towarów podlegających ograniczeniom lub zakazom;
-- **11a)** przestrzeganie przepisów wydanych na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897) w zakresie ograniczeń lub zakazów obrotu i używania określonych przedmiotów lub produktów spożywczych, o których mowa w art. 46 ust. 4 pkt 2 tej ustawy;
-- **12)** spełnianie obowiązków, o których mowa w art. 23r ust. 3 i 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ), w zakresie paliw ciekłych;
+- **11a)** przestrzeganie przepisów wydanych na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791) w zakresie ograniczeń lub zakazów obrotu i używania określonych przedmiotów lub produktów spożywczych, o których mowa w art. 46 ust. 4 pkt 2 tej ustawy;
+- **12)** spełnianie obowiązków, o których mowa w art. 23r ust. 3 i 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607, 900, 1347 i 1348), w zakresie paliw ciekłych;
 - **12a)** zgodność wpisów zawartych:
     - **a)** w ewidencji leżakowania, o której mowa w art. 12a ust. 1,
     - **b)** w karcie leżakowania, o której mowa w art. 12b ust. 1 – ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych, ze stanem faktycznym;
 
-- **12b)** wykonywanie obowiązków, o których mowa w art. 10 ustawy z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz. U. z 2023 r. poz. 180);
+- **12b)** wykonywanie obowiązków, o których mowa w art. 10 ustawy z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz. U. z 2023 r. poz. 180 oraz z 2026 r. poz. 1206);
 - **12c)** wwożenie do Unii Europejskiej oraz wywożenie z Unii Europejskiej środków pieniężnych w rozumieniu rozporządzenia 2018/1672;
-- **12d)** przestrzeganie przepisów w zakresie wypełniania obowiązku stosowania maksymalnej ceny za 1 litr paliw ciekłych w rozumieniu art. 2 ust. 1 pkt 4 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw ogłoszonej w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2024 r. poz. 1281, z 2025 r. poz. 1168 i 1303 oraz z 2026 r. poz. 415), lub oferowania do sprzedaży tych paliw ciekłych po cenie wyższej niż cena maksymalna ogłoszona w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym;
+- **12d)** przestrzeganie przepisów w zakresie wypełniania obowiązku stosowania maksymalnej ceny za 1 litr paliw ciekłych w rozumieniu art. 2 ust. 1 pkt 4 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw ogłoszonej w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2026 r. poz. 599 i 900), lub oferowania do sprzedaży tych paliw ciekłych po cenie wyższej niż cena maksymalna ogłoszona w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym;
 - **13)** wykonywanie innych obowiązków wynikających z przepisów odrębnych, których kontrola przestrzegania należy do zadań KAS.
 
 3. Minister właściwy do spraw finansów publicznych w porozumieniu z Ministrem Obrony Narodowej i ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, sposób i warunki wykonywania kontroli celno-skarbowej, o której mowa w ust. 1 pkt 2, w odniesieniu do okrętów wojennych i wojskowych statków powietrznych oraz wyposażenia i sprzętu jednostek wojskowych, a także wyposażenia i sprzętu jednostek organizacyjnych służb podległych ministrowi właściwemu do spraw wewnętrznych lub przez niego nadzorowanych, mając na uwadze uproszczenie czynności kontrolnych podejmowanych wobec tego rodzaju towarów oraz zapewnienie skuteczności kontroli.
@@ -1407,13 +1454,15 @@ source: pdf
 
 3. W przypadku podejrzenia, że nie są przestrzegane przepisy oraz okoliczności faktyczne uzasadniają niezwłoczne przeprowadzenie kontroli celno-skarbowej, jest ona wszczynana na podstawie okazywanej legitymacji służbowej.
 
-3a. W razie nieobecności kontrolowanego, reprezentanta kontrolowanego lub osoby upoważnionej do odbioru korespondencji kontrola celno-skarbowa może być wszczęta po okazaniu legitymacji służbowej pracownikowi kontrolowanego, który może być uznany za osobę, o której mowa w art. 97 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237 oraz z 2025 r. poz. 769), zwanej dalej „Kodeksem cywilnym”, lub w obecności przywołanego świadka, którym powinien być funkcjonariusz publiczny, który nie jest pracownikiem izby administracji skarbowej albo funkcjonariuszem.
+3a. W razie nieobecności kontrolowanego, reprezentanta kontrolowanego lub osoby upoważnionej do odbioru korespondencji kontrola celno-skarbowa może być wszczęta po okazaniu legitymacji służbowej pracownikowi kontrolowanego, który może być uznany za osobę, o której mowa w art. 97 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), zwanej dalej „Kodeksem cywilnym”, lub w obecności przywołanego świadka, którym powinien być funkcjonariusz publiczny, który nie jest pracownikiem izby administracji skarbowej albo funkcjonariuszem.
 
 3b. W przypadkach, o których mowa w ust. 3 i 3a, upoważnienie do przeprowadzenia kontroli celno-skarbowej doręcza się kontrolowanemu bez zbędnej zwłoki.
 
 4. W zakresie kontroli, o której mowa w art. 54 ust. 1 pkt 1, kontrolowanemu przysługuje uprawnienie do złożenia deklaracji lub korekty deklaracji w zakresie objętym tą kontrolą w terminie 14 dni od dnia doręczenia upoważnienia do przeprowadzenia kontroli celno-skarbowej. Deklaracja i korekta deklaracji złożone po upływie tego terminu, a przed zakończeniem kontroli celno-skarbowej nie wywołują skutków prawnych.
 
-4a. Naczelnik urzędu skarbowego właściwy dla kontrolowanego niezwłocznie informuje naczelnika urzędu celno-skarbowego prowadzącego kontrolę celnoskarbową o złożonej deklaracji lub korekcie deklaracji. Zawiadomienie o uwzględnieniu deklaracji lub korekty deklaracji przesyła się do właściwego dla kontrolowanego naczelnika urzędu skarbowego.
+4a. Naczelnik urzędu skarbowego właściwy dla kontrolowanego niezwłocznie informuje naczelnika urzędu celno-skarbowego prowadzącego kontrolę celnoskarbową o złożonej deklaracji lub korekcie deklaracji.
+
+4b. W przypadku gdy naczelnik urzędu celno-skarbowego uwzględnił złożoną przez kontrolowanego deklarację lub korektę deklaracji, kontrolowanemu doręcza się zawiadomienie o uwzględnieniu deklaracji lub korekty deklaracji. Zawiadomienie o uwzględnieniu deklaracji lub korekty deklaracji przesyła się do właściwego dla kontrolowanego naczelnika urzędu skarbowego.
 
 4c. Doręczenie kontrolowanemu zawiadomienia o uwzględnieniu deklaracji lub korekty deklaracji kończy kontrolę celno-skarbową. W tym przypadku przepisów art. 82 ust. 1–5 nie stosuje się.
 
@@ -1428,19 +1477,18 @@ source: pdf
     - **f)** wywozu i przywozu na terytorium Rzeczypospolitej Polskiej towarów podlegających ograniczeniom lub zakazom,
     - **g)** uiszczania opłat, o których mowa w art. 2 ust. 1 pkt 16d, 1a) przewozu towarów, o których mowa w art. 13 ust. 2 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi,
 
-- **2)** dokonywane poza punktem stałej lokalizacji sprzedaży (sprzedaż obwoźna i obnośna na targowiskach w rozumieniu art. 15 ust. 2 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2025 r. poz. 707),
+- **2)** dokonywane poza punktem stałej lokalizacji sprzedaży (sprzedaż obwoźna i obnośna na targowiskach w rozumieniu art. 15 ust. 2 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2025 r. poz. 707 oraz z 2026 r. poz. 1354),
 - **3)** w podmiotach obowiązanych do ewidencjonowania obrotu za pomocą kas rejestrujących w zakresie prawidłowości realizacji obowiązku ewidencjonowania,
 - **4)** w podmiotach, w których przeprowadzono urzędowe sprawdzenie, o którym mowa w art. 106,
 - **5)** w podmiotach innych niż określone w pkt 4, dotyczące zgłoszenia lub informacji przekazanych zgodnie z przepisami wydanymi na podstawie art. 90 lub art. 91 oraz gdy obowiązek ich przeprowadzenia w określonym czasie wynika z przepisów prawa,
 - **6)** stosowania znaków akcyzy i oznaczania nimi wyrobów akcyzowych,
-- **7)** w zakresie realizacji obowiązku znakowania i barwienia wyrobów energetycznych, o którym mowa w art. 90 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, 222 i 340), 7a) przestrzegania przepisów w zakresie wypełniania obowiązku stosowania maksymalnej ceny za 1 litr paliw ciekłych w rozumieniu art. 2 ust. 1 pkt 4 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw ogłoszonej w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym, lub oferowania do sprzedaży tych paliw ciekłych po cenie wyższej niż cena maksymalna ogłoszona w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym,
+- **7)** w zakresie realizacji obowiązku znakowania i barwienia wyrobów energetycznych, o którym mowa w art. 90 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r. poz. 412, 414, 846 i 1206), 7a) przestrzegania przepisów w zakresie wypełniania obowiązku stosowania maksymalnej ceny za 1 litr paliw ciekłych w rozumieniu art. 2 ust. 1 pkt 4 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw ogłoszonej w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym, lub oferowania do sprzedaży tych paliw ciekłych po cenie wyższej niż cena maksymalna ogłoszona w obwieszczeniu, o którym mowa w art. 34a ust. 5 ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym,
 - **8)** w zakresie posiadania automatów do gier hazardowych,
 - **9)** produkcji automatów do gier hazardowych i obrotu tymi automatami,
 - **10)** parametrów jakościowych, fizyko-chemicznych oraz tożsamości i jakości paliw silnikowych w celu ustalenia właściwej stawki podatku akcyzowego,
-- **11)** przestrzegania przepisów wydanych na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi w zakresie ograniczeń lub zakazów obrotu i używania określonych przedmiotów lub produktów spożywczych, o których mowa w art. 46 ust. 4 pkt 2 tej ustawy,
-- **12)** przestrzegania przepisów prawa podatkowego w zakresie obowiązków podatników i podatników podatku od wartości dodanej prowadzących magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, 12a) zgodności wpisów zawartych:
+- **11)** przestrzegania przepisów wydanych na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi w zakresie ograniczeń lub zakazów obrotu i używania określonych przedmiotów lub produktów spożywczych, o których mowa w art. 46 ust. 4 pkt 2 tej ustawy, [12) przestrzegania przepisów prawa podatkowego w zakresie obowiązków podatników i podatników podatku od wartości dodanej prowadzących magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług,] 12a) zgodności wpisów zawartych:
     - **a)** w ewidencji leżakowania, o której mowa w art. 12a ust. 1,
-    - **b)** w karcie leżakowania, o której mowa w art. 12b ust. 1 – ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych, ze stanem faktycznym;
+    - **b)** w karcie leżakowania, o której mowa w art. 12b ust. 1 – ustawy z dnia 18 października 2006 r. o wyrobie napojów spirytusowych, ze stanem faktycznym,
 
 - **13)** przestrzegania przepisów w zakresie zamrażania zasobów gospodarczych, o których mowa w art. 2 rozporządzenia 765/2006,
 - **14)** przestrzegania przepisów w zakresie zamrażania zasobów gospodarczych, o których mowa w art. 2 rozporządzenia 269/2014,
@@ -1478,7 +1526,7 @@ source: pdf
 
 **Art. 63.**
 
-1. Kontrola celno-skarbowa powinna być zakończona bez zbędnej zwłoki, jednak nie później niż w terminie 3 miesięcy od dnia jej wszczęcia.
+1. Kontrola celno-skarbowa powinna być zakończona bez zbędnej zwłoki, jednak niepóźniej niż w terminie 3 miesięcy od dnia jej wszczęcia.
 
 2. O każdym przypadku niezakończenia kontroli celno-skarbowej we właściwym terminie zawiadamia się na piśmie kontrolowanego, podając przyczyny przedłużenia terminu zakończenia kontroli celno-skarbowej i wskazując nowy termin jej zakończenia.
 
@@ -1516,7 +1564,7 @@ source: pdf
 - **3)** konwoju i strzeżenia towarów;
 - **4)** kontroli przesyłek pocztowych;
 - **5)** zatrzymywania pojazdów i wykonywania innych czynności z zakresu kontroli ruchu drogowego w trybie i przypadkach określonych w ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;
-- **6)** zatrzymywania i kontrolowania statków w rozumieniu ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309) i ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r. poz. 18);
+- **6)** zatrzymywania i kontrolowania statków w rozumieniu ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309 oraz z 2026 r. poz. 1004) i ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r. poz. 18);
 - **7)** przeprowadzenia kontroli rodzaju używanego paliwa przez pobranie próbek paliwa ze zbiornika środka przewozowego.
 
 3. Żądanie, o którym mowa w ust. 1 pkt 1, może dotyczyć akt, ksiąg i wszelkiego rodzaju dokumentów związanych z przedmiotem kontroli, także za okres inny niż okres objęty kontrolą, jeżeli nie upłynął jeszcze termin ich przechowywania przewidziany w odrębnych przepisach.
@@ -1772,7 +1820,7 @@ source: pdf
 2. Za kontrahentów kontrolowanego uważa się także:
 
 - **1)** podmioty prowadzące działalność gospodarczą w okresie objętym kontrolą celno-skarbową, uczestniczące w dostawie tego samego towaru lub tej samej usługi, będące zarówno dostawcami, jak i nabywcami biorącymi udział pośrednio lub bezpośrednio w dostawie towaru lub usługi;
-- **2)** przewoźników drogowych w rozumieniu art. 4 pkt 15 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855) realizujących przewóz towarów na rzecz kontrolowanego lub dostawców i nabywców biorących udział pośrednio lub bezpośrednio w dostawie tego samego towaru;
+- **2)** przewoźników drogowych w rozumieniu art. 4 pkt 15 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982) realizujących przewóz towarów na rzecz kontrolowanego lub dostawców i nabywców biorących udział pośrednio lub bezpośrednio w dostawie tego samego towaru;
 - **3)** podmioty prowadzące działalność gospodarczą w okresie objętym kontrolą celno-skarbową, uczestniczące w magazynowaniu, przepakowywaniu, przeładunku lub przesyłaniu tego samego towaru, działające zarówno w imieniu dostawców, jak i nabywców biorących udział pośrednio lub bezpośrednio w dostawie towaru.
 
 2a. Przepisu ust. 1 pkt 3 nie stosuje się do kontrahentów, o których mowa w ust. 2 pkt 2 i 3.
@@ -1787,7 +1835,7 @@ source: pdf
 
 **Art. 80.**
 
-1. W ramach wykonywanej kontroli celno-skarbowej naczelnik urzędu celno-skarbowego może, w drodze decyzji, dokonać zabezpieczenia zobowiązania podatkowego oraz należności celnych na majątku kontrolowanego. Przepisy art. 33–33g i art. 200 § 2 pkt 2 Ordynacji podatkowej stosuje się odpowiednio. Przepisów art. 165 § 2 i 4 Ordynacji podatkowej nie stosuje się.
+1. W ramach wykonywanej kontroli celno-skarbowej naczelnik urzędu celno-skarbowego może, w drodze decyzji, dokonać zabezpieczenia zobowiązania podatkowego oraz należności celnych na majątku kontrolowanego. Przepisy art. 33– 33g i art. 200 § 2 pkt 2 Ordynacji podatkowej stosuje się odpowiednio. Przepisów art. 165 § 2 i 4 Ordynacji podatkowej nie stosuje się.
 
 2. Decyzję, o której mowa w ust. 1, wykonuje naczelnik urzędu skarbowego właściwy dla kontrolowanego w dniu wydania decyzji.
 
@@ -1892,7 +1940,7 @@ source: pdf
 - **1)** w zakresie produkcji, przemieszczania i zużycia wyrobów akcyzowych, w szczególności ich wytwarzania, uszlachetniania, przerabiania, skażania, rozlewu, przyjmowania, magazynowania, wydawania, przewozu i niszczenia, oraz w zakresie stosowania znaków akcyzy i oznaczania nimi wyrobów akcyzowych,
 - **2)** w zakresie wydobycia urobku rudy miedzi, produkcji koncentratu, wydobycia gazu ziemnego lub ropy naftowej, o których mowa w ustawie z dnia 2 marca 2012 r. o podatku od wydobycia niektórych kopalin, 2a) w zakresie przestrzegania przepisów prawa podatkowego związanych z przywozem lub wywozem towarów w obrocie między obszarem celnym Unii Europejskiej a państwami trzecimi, jeżeli zakres kontroli celno-skarbowej nie obejmuje przestrzegania innych przepisów prawa podatkowego,
 - **3)** w zakresie, o którym mowa w art. 54 ust. 1 pkt 2–9 i ust. 2 pkt 1a–5, 9, 12c i 12d,
-- **4)** o której mowa w art. 62 ust. 5 pkt 1–3, 5–7a i 10–12a – kończy się protokołem.
+- **4)** o której mowa w art. 62 ust. 5 pkt 1–3, 5–7a [i 10–12a] <, 10, 11 i 12a> – kończy się protokołem.
 
 2. Protokół, o którym mowa w ust. 1, zawiera w szczególności:
 
@@ -1941,7 +1989,7 @@ source: pdf
 
 2. Minister właściwy do spraw finansów publicznych, występując do obcej władzy o przeprowadzenie kontroli jednoczesnej, podaje uzasadnienie wszczęcia takiej kontroli oraz czas jej przeprowadzenia.
 
-3. W przypadku gdy obca władza wystąpiła o przeprowadzenie kontroli jednoczesnej, minister właściwy do spraw finansów publicznych potwierdza przystąpienie do kontroli albo odmawia przeprowadzenia kontroli, uzasadniając przyczynę odmowy, nie później niż w terminie 60 dni od dnia otrzymania wniosku o przeprowadzenie takiej kontroli.
+3. W przypadku gdy obca władza wystąpiła o przeprowadzenie kontroli jednoczesnej, minister właściwy do spraw finansów publicznych potwierdza przystąpienie do kontroli albo odmawia przeprowadzenia kontroli, uzasadniając przyczynę odmowy, niepóźniej niż w terminie 60 dni od dnia otrzymania wniosku o przeprowadzenie takiej kontroli.
 
 **Art. 89.**
 
@@ -2001,7 +2049,7 @@ source: pdf
 
 1. W zakresie nieuregulowanym do kontroli celno-skarbowej przepisy:
 
-- **1)** art. 3e, art. 12, art. 102 § 3, art. 135, art. 138, art. 139 § 4, art. 140 § 2, art. 141–143, art. 165b, art. 165c, art. 175–177,
+- **1)** art. 3e , art. 12, art. 102 § 3, art. 135, art. 138, art. 139 § 4, art. 140 § 2, art. 141–143, art. 165b, art. 165c, art. 175–177,
 - **2)** działu IV rozdziałów 1, 2, 3a, 5, 6, 10, 11, z wyjątkiem art. 182–185, art. 189 § 3, art. 190 § 1, art. 193 § 6–8, art. 198 i art. 200, oraz rozdziałów 12, 14, 16, 22 i 23,
 - **3)** art. 281, art. 282a, art. 283 § 4 i 5, art. 284a § 5–6, art. 284ab § 1–3, art. 286 § 3, art. 286a § 1 i 2, art. 289, art. 290 § 4–6, art. 291a, art. 291d oraz działu VII – Ordynacji podatkowej stosuje się odpowiednio.
 
@@ -2293,7 +2341,7 @@ source: pdf
 
 **Art. 94y.**
 
-1. W celu zwiększenia efektywności egzekucji administracyjnej należności pieniężnych funkcjonariusz, w toku wykonywania kontroli celno-skarbowej, ma prawo do dokonania tymczasowego zajęcia ruchomości zobowiązanego, o którym mowa w art. 1a pkt 20 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620), w stosunku do którego organ egzekucyjny będący naczelnikiem urzędu skarbowego prowadzi egzekucję administracyjną na podstawie tytułów wykonawczych obejmujących należności pieniężne łącznie przekraczające 10 000 zł, zwanego dalej „zobowiązanym”. Kwota tych należności pieniężnych nie obejmuje odsetek z tytułu ich niezapłacenia w terminie, kosztów upomnienia i kosztów egzekucyjnych.
+1. W celu zwiększenia efektywności egzekucji administracyjnej należności pieniężnych funkcjonariusz, w toku wykonywania kontroli celno-skarbowej, ma prawo do dokonania tymczasowego zajęcia ruchomości zobowiązanego, o którym mowa w art. 1a pkt 20 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311), w stosunku do którego organ egzekucyjny będący naczelnikiem urzędu skarbowego prowadzi egzekucję administracyjną na podstawie tytułów wykonawczych obejmujących należności pieniężne łącznie przekraczające 10 000 zł, zwanego dalej „zobowiązanym”. Kwota tych należności pieniężnych nie obejmuje odsetek z tytułu ich niezapłacenia w terminie, kosztów upomnienia i kosztów egzekucyjnych.
 
 2. Tymczasowemu zajęciu ruchomości podlegają ruchomości zobowiązanego znajdujące się zarówno w jego władaniu, jak i we władaniu innej osoby.
 
@@ -2363,7 +2411,7 @@ source: pdf
 
 2. W przypadku gdy w toku kontroli ex post Szef Krajowej Administracji Skarbowej stwierdzi, że unijny importer nie naruszył przepisów art. 4– 7 rozporządzenia 2017/821 albo wdrożył działania naprawcze w terminie, o którym mowa w art. 94zf ust. 1 pkt 2, informuje pisemnie unijnego importera o zakończeniu tej kontroli.
 
-**Art. 94zh.** Zakończenie kontroli ex post następuje niezwłocznie, nie później niż w terminie 60 dni, licząc od dnia upływu terminu, o którym mowa w art. 94zf ust. 1 pkt 2.
+**Art. 94zh.** Zakończenie kontroli ex post następuje niezwłocznie, niepóźniej niż w terminie 60 dni, licząc od dnia upływu terminu, o którym mowa w art. 94zf ust. 1 pkt 2.
 
 **Art. 94zi.**
 
@@ -2393,7 +2441,7 @@ source: pdf
 
 **Art. 94zl.**
 
-1. W zakresie nieuregulowanym w niniejszym rozdziale do kary pieniężnej, o której mowa w art. 94zi ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769).
+1. W zakresie nieuregulowanym w niniejszym rozdziale do kary pieniężnej, o której mowa w art. 94zi ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 2. Do egzekucji kary pieniężnej, o której mowa w art. 94zi ust. 1, stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
 
@@ -2460,7 +2508,7 @@ source: pdf
 
 **Art. 97.**
 
-1. Z przeprowadzonego audytu, o którym mowa w art. 95 ust. 1 pkt 1–1c, Szef Krajowej Administracji Skarbowej sporządza:
+1. Z przeprowadzonego audytu, o którym mowa w art. 95 ust. 1 pkt 1– 1c, Szef Krajowej Administracji Skarbowej sporządza:
 
 - **1)** sprawozdanie;
 - **2)** opinię.
@@ -2480,7 +2528,7 @@ source: pdf
 
 **Art. 97a.**
 
-1. Z przeprowadzonego audytu, o którym mowa w art. 95 ust. 1 pkt 2–7, dyrektor izby administracji skarbowej sporządza sprawozdanie, które doręcza się audytowanemu.
+1. Z przeprowadzonego audytu, o którym mowa w art. 95 ust. 1 pkt 2– 7, dyrektor izby administracji skarbowej sporządza sprawozdanie, które doręcza się audytowanemu.
 
 2. Audytowany może w terminie 14 dni od dnia doręczenia sprawozdania sporządzonego po zakończeniu audytu, o którym mowa w art. 95 ust. 1 pkt 2–7, przedstawić zastrzeżenia lub wyjaśnienia, wskazując równocześnie wnioski dowodowe.
 
@@ -2494,7 +2542,7 @@ source: pdf
 
 **Art. 98.** W zakresie nieregulowanym w niniejszym rozdziale do audytu stosuje się odpowiednio:
 
-- **1)** przepisy art. 62 ust. 1–2b, 8 i 10, art. 64 ust. 1 pkt 1–5, 7–11 i 17, ust. 3, 4 i 8, art. 72 ust. 1 pkt 1–6 i 8–11 oraz ust. 2, art. 73, art. 76, art. 79, art. 81 ust. 1– 6, a w zakresie audytu, o którym mowa w art. 95 ust. 1 pkt 2–7 – również przepisy art. 63 ust. 1 i 2;
+- **1)** przepisy art. 62 ust. 1–2b, 8 i 10, art. 64 ust. 1 pkt 1–5, 7–11 i 17, ust. 3, 4 i 8, art. 72 ust. 1 pkt 1–6 i 8–11 oraz ust. 2, art. 73, art. 76, art. 79, art. 81 ust. 1–6, a w zakresie audytu, o którym mowa w art. 95 ust. 1 pkt 2–7 – również przepisy art. 63 ust. 1 i 2;
 - **2)** przepisy art. 12, art. 143, art. 180–181a, art. 193a–197, art. 199 oraz działu IV rozdziałów 2, 3a, 5, 6, 9, z wyjątkiem art. 171a, oraz rozdziałów 22 i 23 Ordynacji podatkowej, a w zakresie audytu, o którym mowa w art. 95 ust. 1 pkt 2–7 – również przepisy działu IV rozdziałów 14 i 16 Ordynacji podatkowej.
 
 #### Rozdział 2a Ocena wykorzystania środków budżetowych i mienia państwowego przeznaczonych na cele specjalne
@@ -2681,7 +2729,7 @@ source: pdf
 
 1. Czynności audytowe, o których mowa w art. 99a, prowadzi wyznaczony naczelnik urzędu celno-skarbowego. Czynności te są prowadzone z urzędu.
 
-2. Wyznaczony naczelnik urzędu celno-skarbowego zawiadamia przedsiębiorcę o zamiarze podjęcia czynności audytowych, o których mowa w art. 99a, nie później niż 7 dni przed ich podjęciem.
+2. Wyznaczony naczelnik urzędu celno-skarbowego zawiadamia przedsiębiorcę o zamiarze podjęcia czynności audytowych, o których mowa w art. 99a, niepóźniej niż 7 dni przed ich podjęciem.
 
 3. Zawiadomienie zawiera:
 
@@ -2700,7 +2748,7 @@ source: pdf
 - **6)** określenie zakresu przedmiotowego czynności audytowych;
 - **7)** imię, nazwisko oraz podpis osoby udzielającej upoważnienia z podaniem zajmowanego stanowiska lub pełnionej funkcji.
 
-5. Czynności audytowe, o których mowa w art. 99a, powinny być zakończone bez zbędnej zwłoki, jednak nie później niż w terminie miesiąca od dnia ich podjęcia.
+5. Czynności audytowe, o których mowa w art. 99a, powinny być zakończone bez zbędnej zwłoki, jednak niepóźniej niż w terminie miesiąca od dnia ich podjęcia.
 
 6. Minister właściwy do spraw finansów publicznych wyznaczy, w drodze rozporządzenia, naczelnika urzędu celno-skarbowego właściwego do prowadzenia czynności audytowych, o których mowa w art. 99a, uwzględniając przygotowanie techniczne urzędu obsługującego tego naczelnika.
 
@@ -2800,7 +2848,7 @@ source: pdf
 
 **Art. 113.**
 
-1. W celu wykonywania zadań, o których mowa w art. 2 ust. 1 pkt 1, 2, 13–16a i 16c oraz art. 14 ust. 1 pkt 7, oraz ścigania przestępstw na podstawie ratyfikowanych umów międzynarodowych właściwe organy KAS, na potrzeby realizacji czynności określonych w niniejszym przepisie, w art. 114– 117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 oraz art. 131 ust. 1, 2 i 5, z zachowaniem ograniczeń wynikających z art. 114–126, art. 127 ust. 1–5 i art. 127a ust. 1–12, mogą uzyskiwać, gromadzić, przetwarzać i wykorzystywać:
+1. W celu wykonywania zadań, o których mowa w art. 2 ust. 1 pkt 1, 2, 13–16a i 16c oraz art. 14 ust. 1 pkt 7, oraz ścigania przestępstw na podstawie ratyfikowanych umów międzynarodowych właściwe organy KAS, na potrzeby realizacji czynności określonych w niniejszym przepisie, w art. 114–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 oraz art. 131 ust. 1, 2 i 5, z zachowaniem ograniczeń wynikających z art. 114–126, art. 127 ust. 1–5 i art. 127a ust. 1–12, mogą uzyskiwać, gromadzić, przetwarzać i wykorzystywać:
 
 - **1)** informacje zawierające dane osobowe,
 - **2)** dane, o których mowa w art. 114 ust. 1 oraz w art. 115 ust. 1,
@@ -2817,7 +2865,7 @@ source: pdf
 
 1. W celu zapobiegania przestępstwom skarbowym lub przestępstwom, o których mowa w art. 2 ust. 1 pkt 14–16, lub wykrywania tych przestępstw oraz wykonania zadań, o których mowa w art. 2 ust. 1 pkt 16a, funkcjonariusze wykonujący czynności operacyjno-rozpoznawcze mogą uzyskiwać dane niestanowiące treści odpowiednio, komunikatu elektronicznego przesyłanego w ramach świadczonej publicznie dostępnej usługi telekomunikacyjnej, przesyłki pocztowej albo przekazu w ramach usługi świadczonej drogą elektroniczną, określone w:
 
-- **1)** art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i 820), zwane dalej „danymi telekomunikacyjnymi”,
+- **1)** art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252, 815 i 1296), zwane dalej „danymi telekomunikacyjnymi”,
 - **2)** art. 82 ust. 1 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, zwane dalej „danymi pocztowymi”,
 - **3)** art. 18 ust. 1–5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, zwane dalej „danymi internetowymi” – oraz mogą je przetwarzać bez wiedzy i zgody osoby, której dotyczą.
 
@@ -2888,7 +2936,7 @@ source: pdf
 - **8)** ściganych na mocy umów międzynarodowych ratyfikowanych za uprzednią zgodą wyrażoną w ustawie, określonych w polskiej ustawie karnej,
 - **9)** określonych w pkt 1–8 lub art. 33 § 2 Kodeksu karnego skarbowego – w celu ujawnienia mienia zagrożonego przepadkiem – jeżeli inne środki okazały się bezskuteczne albo będą nieprzydatne, Sąd Okręgowy w Warszawie, zwany dalej „Sądem”, na pisemny wniosek Szefa Krajowej Administracji Skarbowej, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-2. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+2. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub Sądu Szef Krajowej Administracji Skarbowej załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 3. W przypadkach niecierpiących zwłoki, gdy zachodzi obawa utraty informacji lub zatarcia albo zniszczenia dowodów przestępstwa, Szef Krajowej Administracji Skarbowej może zarządzić, po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, kontrolę operacyjną, zwracając się jednocześnie do Sądu z pisemnym wnioskiem o wydanie postanowienia w tej sprawie. W razie nieudzielenia przez Sąd zgody w terminie 5 dni od dnia zarządzenia kontroli operacyjnej, Szef Krajowej Administracji Skarbowej wstrzymuje kontrolę operacyjną oraz zarządza niezwłoczne protokolarne, komisyjne zniszczenie materiałów zgromadzonych podczas jej stosowania.
 
@@ -2908,11 +2956,11 @@ source: pdf
 - **4)** dane osoby lub inne dane, pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego stosowana będzie kontrola operacyjna, ze wskazaniem miejsca lub sposobu jej stosowania;
 - **5)** cel, czas i zakres kontroli operacyjnej.
 
-6. Kontrolę operacyjną zarządza się na okres nie dłuższy niż 3 miesiące. Sąd może, na pisemny wniosek Szefa Krajowej Administracji Skarbowej, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, wydać postanowienie o jednorazowym przedłużeniu kontroli operacyjnej, na okres nie dłuższy niż kolejne 3 miesiące, jeżeli nie ustały przyczyny zarządzenia tej kontroli.
+6. Kontrolę operacyjną zarządza się na okres niedłuższy niż 3 miesiące. Sąd może, na pisemny wniosek Szefa Krajowej Administracji Skarbowej, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, wydać postanowienie o jednorazowym przedłużeniu kontroli operacyjnej, na okres niedłuższy niż kolejne 3 miesiące, jeżeli nie ustały przyczyny zarządzenia tej kontroli.
 
 7. W uzasadnionych przypadkach, gdy podczas stosowania kontroli operacyjnej pojawią się nowe okoliczności istotne dla wykrycia przestępstwa lub przestępstwa skarbowego albo ustalenia sprawców i uzyskania dowodów takich przestępstw, Sąd, na pisemny wniosek Szefa Krajowej Administracji Skarbowej, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, również po upływie okresów, o których mowa w ust. 6, wydawać kolejne postanowienia o przedłużeniu kontroli operacyjnej na następujące po sobie okresy, których łączna długość nie może przekraczać 12 miesięcy.
 
-8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 2 i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 lub 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 2 i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 lub 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 6 i 7, Sąd uzasadnia.
 
 9. Wnioski, o których mowa w ust. 1, 3, 6 i 7, Sąd rozpoznaje na posiedzeniu, jednoosobowo, przy czym czynności Sądu związane z rozpoznawaniem tych wniosków są wykonywane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych. W posiedzeniu Sądu może wziąć udział wyłącznie Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy lub upoważniony przez niego prokurator oraz przedstawiciel Szefa Krajowej Administracji Skarbowej.
 
@@ -2922,16 +2970,15 @@ source: pdf
 
 12. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-13. Szef Krajowej Administracji Skarbowej informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie – również o przebiegu tej kontroli, przedstawiając zebrane w jej toku materiały.
+13. Szef Krajowej Administracji Skarbowej informuje Sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+13a. Sąd i Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 5 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie Sądu Szefowi Krajowej Administracji Skarbowej oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 14. Osobie, w stosunku do której była stosowana kontrola operacyjna, nie udostępnia się materiałów zgromadzonych podczas stosowania kontroli operacyjnej. Przepis nie narusza uprawnień wynikających z art. 321 Kodeksu postępowania karnego.
 
 15. Sąd, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy oraz Szef Krajowej Administracji Skarbowej prowadzą odpowiednio rejestry postanowień, pisemnych zgód, zarządzeń i wniosków dotyczących kontroli operacyjnej. Rejestry prowadzi się w formie elektronicznej. Do rejestrów stosuje się odpowiednio przepisy o ochronie informacji niejawnych.
 
-16. Na postanowienia Sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 6 i 7 – zażalenie przysługuje Szefowi Krajowej Administracji Skarbowej;
-- **2)** ust. 3 – zażalenie przysługuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu.
+16. Na postanowienia Sądu, o których mowa w ust. 1, 3, 6 i 7, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu i Szefowi Krajowej Administracji Skarbowej przysługuje zażalenie.
 
 17. Do czynności Sądu związanych z rozpoznaniem wniosków Szefa Krajowej Administracji Skarbowej w trybie określonym w ust. 9, a także do zażaleń, o których mowa w ust. 16, przepisy Kodeksu postępowania karnego stosuje się odpowiednio.
 
@@ -2947,7 +2994,7 @@ source: pdf
 
 4. Przed wydaniem pisemnej zgody Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy zapoznaje się z materiałami uzasadniającymi potrzebę przeprowadzenia czynności, o których mowa w ust. 1 i 2.
 
-5. Czynności, o których mowa w ust. 1 i 2, zarządza się na czas nie dłuższy niż 3 miesiące. Szef Krajowej Administracji Skarbowej może jednorazowo przedłużyć stosowanie czynności, o których mowa w ust. 1, za pisemną zgodą Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, na kolejne 3 miesiące, jeżeli nie ustały przyczyny ich zarządzenia.
+5. Czynności, o których mowa w ust. 1 i 2, zarządza się na czas niedłuższy niż 3 miesiące. Szef Krajowej Administracji Skarbowej może jednorazowo przedłużyć stosowanie czynności, o których mowa w ust. 1, za pisemną zgodą Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, na kolejne 3 miesiące, jeżeli nie ustały przyczyny ich zarządzenia.
 
 6. W uzasadnionych przypadkach, gdy podczas stosowania czynności, o których mowa w ust. 1 i 2, pojawią się nowe okoliczności istotne dla sprawdzenia uzyskanych wcześniej wiarygodnych informacji o przestępstwie oraz ustalenia sprawców i uzyskania dowodów przestępstwa, Szef Krajowej Administracji Skarbowej może, po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, zarządzić kontynuowanie czynności przez czas oznaczony również po upływie okresów, o których mowa w ust. 5. Przepis ust. 4 stosuje się odpowiednio.
 
@@ -2998,7 +3045,7 @@ source: pdf
 - **1)** stwierdzenie, które z przekazanych materiałów zawierają informacje, o których mowa w ust. 2 pkt 2;
 - **2)** dopuszczenie do wykorzystania w postępowaniu w sprawie o przestępstwo lub przestępstwo skarbowe materiałów zawierających informacje stanowiące tajemnice związane z wykonywaniem zawodu lub funkcji, o których mowa w art. 180 § 2 Kodeksu postępowania karnego, nieobjęte zakazami określonymi w art. 178a i art. 180 § 3 Kodeksu postępowania karnego, z wyłączeniem informacji o przestępstwach, o których mowa w art. 240 § 1 Kodeksu karnego.
 
-4. Sąd, niezwłocznie po złożeniu wniosku przez Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego, wydaje postanowienie o dopuszczeniu do wykorzystania w postępowaniu w sprawie o przestępstwo lub przestępstwo skarbowe materiałów, o których mowa w ust. 2 pkt 2, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu, a także zarządza niezwłoczne zniszczenie materiałów, których wykorzystanie w sprawie o przestępstwo lub przestępstwo skarbowe jest niedopuszczalne.
+4. Sąd, niezwłocznie po złożeniu wniosku przez Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego, wydaje postanowienie o dopuszczeniu do wykorzystania w postępowaniu w sprawie o przestępstwo lub przestępstwo skarbowe materiałów, o których mowa w ust. 2 pkt 2, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu, a także zarządza zniszczenie materiałów, których wykorzystanie w sprawie o przestępstwo lub przestępstwo skarbowe jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia Sądu. W szczególnie uzasadnionych przypadkach Szef Krajowej Administracji Skarbowej może ten termin przedłużyć o kolejne 3 miesiące.
 
 5. Na postanowienie Sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu w sprawie o przestępstwo lub przestępstwo skarbowe materiałów, o których mowa w ust. 2 pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia przepisy Kodeksu postępowania karnego stosuje się odpowiednio.
 
@@ -3008,12 +3055,16 @@ source: pdf
 
 1. Dane, o których mowa w art. 114 ust. 1 i art. 115 ust. 1, oraz materiały uzyskane na podstawie art. 117 ust. 1, art. 118 ust. 1 i 3, art. 119 ust. 1 i 2, art. 120 ust. 1 oraz art. 127a ust. 1 i 2, niezawierające dowodów pozwalających na wszczęcie postępowania w sprawie o przestępstwo lub przestępstwo skarbowe albo niemające znaczenia dla kontroli celno-skarbowej, postępowania podatkowego, postępowania w sprawach celnych, postępowania w sprawach o przestępstwo lub przestępstwo skarbowe lub dla ujawniania i odzyskiwania mienia zagrożonego przepadkiem w związku z przestępstwami, o których mowa w art. 2 ust. 1 pkt 13–16 albo art. 33 § 2 Kodeksu karnego skarbowego, a także materiały uzyskane w wyniku kontroli operacyjnej, o których mowa w art. 122 ust. 4, których zniszczenie zarządził Sąd, podlegają niezwłocznemu, komisyjnemu i protokolarnemu zniszczeniu.
 
+1a. Zniszczenia materiałów uzyskanych na podstawie art. 118 ust. 1 i 3 dokonuje się niezwłocznie, niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Szef Krajowej Administracji Skarbowej może ten termin przedłużyć o kolejne 3 miesiące.
+
 2. Zniszczenie, o którym mowa w ust. 1, z wyjątkiem materiałów, których zniszczenie zarządza Sąd, zarządza:
 
 - **1)** w odniesieniu do danych, o których mowa w art. 114 ust. 1 i art. 115 ust. 1, oraz materiałów uzyskanych na podstawie art. 117 ust. 1, art. 120 ust. 1 i art. 127a ust. 1 i 2 – odpowiednio Szef Krajowej Administracji Skarbowej albo naczelnik urzędu celno-skarbowego;
 - **2)** w odniesieniu do materiałów uzyskanych na podstawie art. 118 ust. 1 i 3 oraz art. 119 ust. 1 i 2 – Szef Krajowej Administracji Skarbowej.
 
-3. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów uzyskanych na podstawie art. 118 ust. 1 i 3, art. 119 ust. 1 i 2, art. 120 ust. 1 i art. 127a ust. 1 i 2, a także materiałów uzyskanych w wyniku kontroli operacyjnej, o których mowa w art. 122 ust. 4, których zniszczenie zarządził Sąd, odpowiednio Szef Krajowej Administracji Skarbowej albo naczelnik urzędu celno-skarbowego niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego albo prokuratora okręgowego właściwego ze względu na siedzibę naczelnika urzędu celno-skarbowego.
+3. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów uzyskanych na podstawie art. 118 ust. 1 i 3, a także materiałów uzyskanych w wyniku kontroli operacyjnej, o których mowa w art. 122 ust. 4, których zniszczenie zarządził Sąd, Szef Krajowej Administracji Skarbowej niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje Sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
+
+4. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów uzyskanych na podstawie art. 119 ust. 1 i 2, art. 120 ust. 1 i art. 127a ust. 1 i 2 odpowiednio Szef Krajowej Administracji Skarbowej albo naczelnik urzędu celnoskarbowego niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego albo prokuratora okręgowego właściwego ze względu na siedzibę naczelnika urzędu celno-skarbowego.
 
 **Art. 124.** Informacje uzyskane w toku czynności operacyjno-rozpoznawczych oraz dane, o których mowa w art. 114 ust. 1 i art. 115 ust. 1, udostępnia się organom, służbom i instytucjom państwowym uprawnionym do wykonywania czynności operacyjno-rozpoznawczych.
 
@@ -3047,21 +3098,21 @@ source: pdf
 
 4a. Podmioty, o których mowa w ust. 4, mogą odmówić przekazania informacji lub ograniczyć ich zakres, jeżeli mogłoby to uniemożliwić wykonywanie ich ustawowych zadań lub spowodować ujawnienie danych o osobie udzielającej pomocy tym podmiotom niebędącej ich funkcjonariuszem.
 
-5. Dane osobowe przechowuje się przez okres, w którym są niezbędne do realizacji ustawowych zadań wykonywanych przez organy KAS. Organy KAS dokonują weryfikacji tych danych nie rzadziej niż co 5 lat od dnia ich uzyskania, usuwając dane zbędne.
+5. Dane osobowe przechowuje się przez okres, w którym są niezbędne do realizacji ustawowych zadań wykonywanych przez organy KAS. Organy KAS dokonują weryfikacji tych danych nierzadziej niż co 5 lat od dnia ich uzyskania, usuwając dane zbędne.
 
 6. (uchylony)
 
 **Art. 127a.**
 
-1. Jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom skarbowym, przestępstwom, o których mowa w art. 2 ust. 1 pkt 14– 16, lub przestępstwom ściganym na podstawie ratyfikowanych umów międzynarodowych, lub ich wykrycia, ustalenia ich sprawców, uzyskania i utrwalenia dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z tych przestępstw albo ich równowartości, oraz wykonania zadań, o których mowa w art. 2 ust. 1 pkt 16a, Szef Krajowej Administracji Skarbowej oraz naczelnik urzędu celno-skarbowego mogą korzystać z przetwarzanych przez banki informacji stanowiących tajemnicę bankową oraz informacji dotyczących umów o rachunek papierów wartościowych, umów o rachunek pieniężny, umów ubezpieczenia lub innych umów dotyczących obrotu instrumentami finansowymi lub świadczenia usług finansowania społecznościowego dla przedsięwzięć gospodarczych, w szczególności z przetwarzanych przez uprawnione podmioty danych osób, które zawarły takie umowy.
+1. Jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom skarbowym, przestępstwom, o których mowa w art. 2 ust. 1 pkt 14–16, lub przestępstwom ściganym na podstawie ratyfikowanych umów międzynarodowych, lub ich wykrycia, ustalenia ich sprawców, uzyskania i utrwalenia dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z tych przestępstw albo ich równowartości, oraz wykonania zadań, o których mowa w art. 2 ust. 1 pkt 16a, Szef Krajowej Administracji Skarbowej oraz naczelnik urzędu celno-skarbowego mogą korzystać z przetwarzanych przez banki informacji stanowiących tajemnicę bankową oraz informacji dotyczących umów o rachunek papierów wartościowych, umów o rachunek pieniężny, umów ubezpieczenia lub innych umów dotyczących obrotu instrumentami finansowymi lub świadczenia usług finansowania społecznościowego dla przedsięwzięć gospodarczych, w szczególności z przetwarzanych przez uprawnione podmioty danych osób, które zawarły takie umowy.
 
 2. Przepis ust. 1 stosuje się odpowiednio do:
 
 - **1)** spółdzielczych kas oszczędnościowo-kredytowych;
-- **2)** instytucji rynku towarów giełdowych w rozumieniu art. 2 pkt 13 ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2024 r. poz. 910 i 1881 oraz z 2025 r. poz. 820);
+- **2)** instytucji rynku towarów giełdowych w rozumieniu art. 2 pkt 13 ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176, 516 i 1074);
 - **3)** zakładów ubezpieczeń;
 - **4)** funduszy inwestycyjnych oraz alternatywnych spółek inwestycyjnych;
-- **5)** podmiotów wykonujących działalność w zakresie obrotu papierami wartościowymi i innymi instrumentami finansowymi na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146, 820, 923 i 1014);
+- **5)** podmiotów wykonujących działalność w zakresie obrotu papierami wartościowymi i innymi instrumentami finansowymi na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
 - **6)** dostawców usług finansowania społecznościowego, o których mowa w art. 2 ust. 1 lit. e rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1503 z dnia 7 października 2020 r. w sprawie europejskich dostawców usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz zmieniającego rozporządzenie (UE) 2017/1129 i dyrektywę (UE) 2019/1937 (Dz. Urz. UE L 347 z 20.10.2020, str. 1).
 
 3. Informacje i dane, o których mowa w ust. 1, udostępnia się nieodpłatnie na podstawie postanowienia wydanego na pisemny wniosek Szefa Krajowej Administracji Skarbowej albo naczelnika urzędu celno-skarbowego przez sąd okręgowy właściwy miejscowo ze względu na siedzibę wnioskującego organu.
@@ -3117,7 +3168,7 @@ source: pdf
 
 1. Szef Krajowej Administracji Skarbowej zapewnia ochronę form, środków i metod wykonywania czynności operacyjno-rozpoznawczych, własnych obiektów i danych identyfikujących funkcjonariuszy wykonujących czynności operacyjno-rozpoznawcze. Udzielenie informacji dotyczących tych czynności może nastąpić wyłącznie na żądanie sądu lub prokuratora, skierowane z powodu uzasadnionego podejrzenia popełnienia, w związku z prowadzonymi czynnościami operacyjno-rozpoznawczymi, przestępstwa ściganego z oskarżenia publicznego. Przepisy o ochronie informacji niejawnych stosuje się odpowiednio.
 
-2. Funkcjonariusze wykonujący czynności operacyjno-rozpoznawcze przy wykonywaniu tych czynności mogą posługiwać się dokumentami publicznymi w rozumieniu ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i 1863) lub innymi dokumentami, które uniemożliwiają ustalenie danych ich identyfikujących oraz środków, którymi posługują się przy wykonywaniu zadań służbowych.
+2. Funkcjonariusze wykonujący czynności operacyjno-rozpoznawcze przy wykonywaniu tych czynności mogą posługiwać się dokumentami publicznymi w rozumieniu ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2026 r. poz. 1208) lub innymi dokumentami, które uniemożliwiają ustalenie danych ich identyfikujących oraz środków, którymi posługują się przy wykonywaniu zadań służbowych.
 
 2a. Funkcjonariusze wykonujący czynności operacyjno-rozpoznawcze przy wykonywaniu tych czynności mogą posługiwać się środkami identyfikacji elektronicznej zawierającymi dane inne niż dane identyfikujące funkcjonariusza.
 
@@ -3142,14 +3193,14 @@ source: pdf
 
 - **1)** składania wniosków, o których mowa w art. 118 ust. 1, 3, 6 i 7 oraz w art. 127a ust. 3 i 9, lub do zarządzenia kontroli operacyjnej w trybie określonym w art. 118 ust. 3;
 - **2)** zarządzania czynności, o których mowa w art. 119 ust. 1 i 2 i art. 120 ust. 1;
-- **3)** wykonywania innych czynności związanych z realizacją uprawnień określonych w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 i art. 131 ust. 1, 2 i 5.
+- **3)** wykonywania innych czynności związanych z realizacją uprawnień określonych w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122– 126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 i art. 131 ust. 1, 2 i 5.
 
 2. Szef Krajowej Administracji Skarbowej może upoważnić funkcjonariusza wykonującego czynności operacyjno-rozpoznawcze do zarządzania zniszczenia, o którym mowa w art. 123 ust. 1, w odniesieniu do danych, o których mowa w art. 114 ust. 1 i art. 115 ust. 1, oraz materiałów uzyskanych na podstawie art. 117 ust. 1.
 
 **Art. 132a.** Naczelnik urzędu celno-skarbowego może upoważnić swojego zastępcę do:
 
 - **1)** zarządzania czynności, o których mowa w art. 120 ust. 1;
-- **2)** wykonywania innych czynności związanych z realizacją uprawnień określonych w art. 113–117, art. 118 ust. 1–17, art. 120 ust. 2–6, art. 122– 126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 oraz art. 131 ust. 2 i 5.
+- **2)** wykonywania innych czynności związanych z realizacją uprawnień określonych w art. 113–117, art. 118 ust. 1–17, art. 120 ust. 2–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1 oraz art. 131 ust. 2 i 5.
 
 **Art. 133.**
 
@@ -3158,8 +3209,8 @@ source: pdf
 - **1)** zatrzymywania i przeszukiwania osób, zatrzymywania rzeczy oraz przeszukiwania lokali mieszkalnych, pomieszczeń i innych miejsc, bagażu, ładunku i środków przewozowych w trybie i przypadkach określonych w przepisach Kodeksu postępowania karnego;
 - **2)** zatrzymywania i przeszukiwania urządzeń zawierających dane informatyczne lub systemów informatycznych, w zakresie danych przechowywanych w tych urządzeniach lub systemach albo na nośnikach, w tym korespondencji przesyłanej pocztą elektroniczną w trybie i przypadkach określonych w przepisach Kodeksu postępowania karnego;
 - **3)** zatrzymywania osób wskutek pościgu, o którym mowa w art. 20 Konwencji sporządzonej na podstawie artykułu K.3 Traktatu o Unii Europejskiej w sprawie wzajemnej pomocy i współpracy między administracjami celnymi, sporządzonej w Brukseli dnia 18 grudnia 1997 r., w celu niezwłocznego przekazania ich funkcjonariuszom administracji celnej właściwego państwa członkowskiego Unii Europejskiej;
-- **4)** zatrzymywania osób i przedmiotów, których dane wprowadzone zostały do systemów, o których mowa w ustawie z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym (Dz. U. z 2023 r. poz. 1355 oraz z 2024 r. poz. 1688), w celu podjęcia wnioskowanych we wpisie działań albo do bezzwłocznego przekazania osoby lub przedmiotu uprawnionemu organowi;
-- **5)** konwoju, o którym mowa w art. 4 pkt 3 lit. a oraz c–g ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820);
+- **4)** zatrzymywania osób i przedmiotów, których dane wprowadzone zostały do systemów, o których mowa w ustawie z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym (Dz. U. z 2026 r. poz. 1061), w celu podjęcia wnioskowanych we wpisie działań albo do bezzwłocznego przekazania osoby lub przedmiotu uprawnionemu organowi;
+- **5)** konwoju, o którym mowa w art. 4 pkt 3 lit. a oraz c–g ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815);
 - **6)** nakładania grzywien w drodze mandatu karnego za wykroczenia i wykroczenia skarbowe, na zasadach określonych w ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia i Kodeksie karnym skarbowym;
 - **7)** zwracania się o niezbędną pomoc do innych jednostek organizacyjnych, przedsiębiorców i organizacji społecznych, jak również zwracania się w nagłych wypadkach do każdej osoby o udzielenie doraźnej pomocy, w ramach obowiązujących przepisów prawa.
 
@@ -3210,7 +3261,9 @@ source: pdf
 
 8. Jeżeli przed podjęciem czynności kontrolnych uzyskano wiarygodne informacje wskazujące na możliwość niezatrzymania się statku lub możliwość ostrzelania lub wystąpienia zagrożenia przejęcia jednostki pływającej, właściwy naczelnik urzędu celno-skarbowego może wystąpić z wnioskiem o przydzielenie jednostce pływającej asysty jednostki pływającej Straży Granicznej.
 
-9. Przepisów ust. 1–8 nie stosuje się do okrętów określonych w przepisach wydanych na podstawie art. 6 ust. 3 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409) oraz w przypadku czynności wykonywanych przez naczelnika urzędu celno-skarbowego, zgodnie z przepisami wydanymi na podstawie ust. 12.
+9. Przepisów ust. 1–8 nie stosuje się do okrętów określonych w przepisach wydanych na podstawie art. 6 ust. 3 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2026 r. poz.
+
+- **1305)** oraz w przypadku czynności wykonywanych przez naczelnika urzędu celno-skarbowego, zgodnie z przepisami wydanymi na podstawie ust. 12.
 
 10. Jednostki pływające w czasie wykonywania zadań podnoszą jako banderę flagę państwową z godłem Rzeczypospolitej Polskiej oraz, w celu identyfikacji, flagę KAS określoną w przepisach wydanych na podstawie art. 9 ust. 3 ustawy z dnia 31 stycznia 1980 r. o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych (Dz. U. z 2025 r. poz. 299).
 
@@ -3262,7 +3315,7 @@ source: pdf
 
 **Art. 143.** W zakresie nieuregulowanym do spraw, o których mowa w niniejszym rozdziale, stosuje się odpowiednio przepisy działu VII Ordynacji podatkowej.
 
-### Dział Va Zwalnianie zamrożonych środków finansowych lub zasobów gospodarczych lub udostępnianie środków finansowych lub zasobów gospodarczych
+### Dział VA Zwalnianie zamrożonych środków finansowych lub zasobów gospodarczych lub udostępnianie środków finansowych lub zasobów gospodarczych
 
 **Art. 143a.**
 
@@ -3298,9 +3351,9 @@ source: pdf
 **Art. 143d.** Osoba lub podmiot, które:
 
 - **1)** nie dopełniają obowiązku zamrożenia środków finansowych, funduszy lub zasobów gospodarczych lub zakazu udostępniania środków finansowych, funduszy lub zasobów gospodarczych, określonego w art. 2 rozporządzenia 765/2006 lub art. 2 rozporządzenia 269/2014,
-- **2)** naruszają zakaz, o którym mowa w art. 1a ust. 1, art. 1b ust. 1, art. 1ba, art. 1bb ust. 1–3, art. 1c ust. 1, art. 1d ust. 1, art. 1e ust. 1–2, art. 1f ust. 1–2, art. 1fd ust. 1 lub 2, art. 1g ust. 1 lub 1a, art. 1ga ust. 1 lub 2, art. 1gb ust. 1, art. 1gc ust. 1 lub 2, art. 1h ust. 1 i 2, art. 1i ust. 1 lub 1a, art. 1j, art. 1ja ust. 1, art. 1jb, art. 1jc ust. 1–5, art. 1k ust. 1, art. 1l ust. 1, art. 1o ust. 1, art. 1p ust. 1, art. 1q ust. 1, art. 1r ust. 1, art. 1ra ust. 1 lub 2, art. 1rb ust. 1–4, art. 1rc ust. 1– 3, art. 1s ust. 1 lub 1a, art. 1sa ust. 1–4, art. 1t ust. 1, art. 1u ust. 1, art. 1x ust. 1, art. 1y ust. 1, art. 1za ust. 1, art. 1zb ust. 1 lub art. 1zc ust. 1–1c rozporządzenia 765/2006 lub art. 2 ust. 1–2, art. 2a ust. 1–2, art. 2aa, art. 2e ust. 1 lub 3, art. 2f ust. 1 lub ust. 3, art. 3 ust. 1 lub 2, art. 3a ust. 1 lub 2, art. 3b ust. 1 lub 2, art. 3c ust. 1–4, art. 3d ust. 1, art. 3ea ust. 1 lub 1a, art. 3eb ust. 1, art. 3ec ust. 1, art. 3f ust. 1 lub 2, art. 3g ust. 1, art. 3h ust. 1 lub 2, art. 3i ust. 1 lub 2, art. 3k ust. 1–2, art. 3l ust. 1–1c, art. 3m ust. 1, 2 lub 8, art. 3n ust. 1 lub 4, art. 3o ust. 1–4, art. 3p ust. 1–5, art. 3q ust. 1, art. 3r ust. 1 lub 2, art. 3s ust. 1, art. 3t ust. 1 lub 2, art. 3u ust. 1 lub 2, art. 3v ust. 1 lub 2, art. 4 ust. 1, art. 5 ust. 1–6, art. 5a ust. 1, 2 lub 4, art. 5aa ust. 1–1b, art. 5ab ust. 1, art. 5ac ust. 1–2, art. 5ad ust. 1, art. 5b ust. 1–2a, art. 5e ust. 1, art. 5f ust. 1, art. 5h ust. 1, art. 5i ust. 1, art. 5j ust. 1 lub 2, art. 5k ust. 1, art. 5l ust. 1, art. 5m ust. 1 lub 2, art. 5n ust. 1–2b lub 3a, art. 5o ust. 1, art. 5p ust. 1, art. 5t ust. 1, art. 12f ust. 1 lub 2 lub art. 12g ust. 1 rozporządzenia 833/2014,
+- **2)** naruszają zakaz, o którym mowa w art. 1a ust. 1, art. 1b ust. 1, art. 1ba, art. 1bb ust. 1–3, art. 1c ust. 1, art. 1d ust. 1, art. 1e ust. 1–2, art. 1f ust. 1–2, art. 1fd ust. 1 lub 2, art. 1g ust. 1 lub 1a, art. 1ga ust. 1 lub 2, art. 1gb ust. 1, art. 1gc ust. 1 lub 2, art. 1h ust. 1 i 2, art. 1i ust. 1 lub 1a, art. 1j, art. 1ja ust. 1, art. 1jb, art. 1jc ust. 1–5, art. 1k ust. 1, art. 1l ust. 1, art. 1o ust. 1, art. 1p ust. 1, art. 1q ust. 1, art. 1r ust. 1, art. 1ra ust. 1 lub 2, art. 1rb ust. 1–4, art. 1rc ust. 1–3, art. 1s ust. 1 lub 1a, art. 1sa ust. 1–4, art. 1t ust. 1, art. 1u ust. 1, art. 1x ust. 1, art. 1y ust. 1, art. 1za ust. 1, art. 1zb ust. 1 lub art. 1zc ust. 1–1c rozporządzenia 765/2006 lub art. 2 ust. 1–2, art. 2a ust. 1–2, art. 2aa, art. 2e ust. 1 lub 3, art. 2f ust. 1 lub ust. 3, art. 3 ust. 1 lub 2, art. 3a ust. 1 lub 2, art. 3b ust. 1 lub 2, art. 3c ust. 1–4, art. 3d ust. 1, art. 3ea ust. 1 lub 1a, art. 3eb ust. 1, art. 3ec ust. 1, art. 3f ust. 1 lub 2, art. 3g ust. 1, art. 3h ust. 1 lub 2, art. 3i ust. 1 lub 2, art. 3k ust. 1–2, art. 3l ust. 1– 1c, art. 3m ust. 1, 2 lub 8, art. 3n ust. 1 lub 4, art. 3o ust. 1–4, art. 3p ust. 1–5, art. 3q ust. 1, art. 3r ust. 1 lub 2, art. 3s ust. 1, art. 3t ust. 1 lub 2, art. 3u ust. 1 lub 2, art. 3v ust. 1 lub 2, art. 4 ust. 1, art. 5 ust. 1–6, art. 5a ust. 1, 2 lub 4, art. 5aa ust. 1–1b, art. 5ab ust. 1, art. 5ac ust. 1–2, art. 5ad ust. 1, art. 5b ust. 1–2a, art. 5e ust. 1, art. 5f ust. 1, art. 5h ust. 1, art. 5i ust. 1, art. 5j ust. 1 lub 2, art. 5k ust. 1, art. 5l ust. 1, art. 5m ust. 1 lub 2, art. 5n ust. 1–2b lub 3a, art. 5o ust. 1, art. 5p ust. 1, art. 5t ust. 1, art. 12f ust. 1 lub 2 lub art. 12g ust. 1 rozporządzenia 833/2014,
 - **3)** nie dopełniają obowiązku niezwłocznego przekazywania informacji wymaganych na podstawie art. 1z, art. 5 lub art. 8j ust. 1 rozporządzenia 765/2006, art. 7, art. 8 lub art. 9 ust. 2 rozporządzenia 269/2014 lub art. 3d ust. 1a lub 5, art. 3l ust. 1d, art. 3m ust. 11, art. 5a ust. 4a lub 4b, art. 5g, art. 5r ust. 1 lub 2 lub art. 6b ust. 1 rozporządzenia 833/2014,
-- **4)** nie stosują się do zakazu świadomego i celowego udziału w działaniach, których celem lub skutkiem jest ominięcie stosowania art. 2 rozporządzenia 765/2006, art. 2 rozporządzenia 269/2014 oraz art. 2e ust. 1 lub 3, art. 3 ust. 1 lub 2, art. 3a ust. 1 lub 2, art. 3g ust. 1, art. 3h ust. 1, art. 3u ust. 1, art. 5 ust. 1– 6, art. 5a ust. 1, 2 lub 4, art. 5aa ust. 1, art. 5ab ust. 1, art. 5ad ust. 1, art. 5b ust. 1, art. 5f ust. 1, art. 5h, art. 5i ust. 1 lub art. 5j ust. 1 lub 2 rozporządzenia 833/2014 – podlegają karze pieniężnej.
+- **4)** nie stosują się do zakazu świadomego i celowego udziału w działaniach, których celem lub skutkiem jest ominięcie stosowania art. 2 rozporządzenia 765/2006, art. 2 rozporządzenia 269/2014 oraz art. 2e ust. 1 lub 3, art. 3 ust. 1 lub 2, art. 3a ust. 1 lub 2, art. 3g ust. 1, art. 3h ust. 1, art. 3u ust. 1, art. 5 ust. 1–6, art. 5a ust. 1, 2 lub 4, art. 5aa ust. 1, art. 5ab ust. 1, art. 5ad ust. 1, art. 5b ust. 1, art. 5f ust. 1, art. 5h, art. 5i ust. 1 lub art. 5j ust. 1 lub 2 rozporządzenia 833/2014 – podlegają karze pieniężnej.
 
 **Art. 143e.**
 
@@ -3324,13 +3377,13 @@ source: pdf
 
 **Art. 144.**
 
-1. W jednostkach organizacyjnych KAS może być zatrudniona albo pełnić służbę osoba, która nie pełniła służby zawodowej ani nie pracowała w organach bezpieczeństwa państwa wymienionych w art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940), ani nie była ich współpracownikiem.
+1. W jednostkach organizacyjnych KAS może być zatrudniona albo pełnić służbę osoba, która nie pełniła służby zawodowej ani nie pracowała w organach bezpieczeństwa państwa wymienionych w art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519), ani nie była ich współpracownikiem.
 
 2. Przy naborze do pracy albo przyjęciu do służby w jednostkach organizacyjnych KAS, kandydaci urodzeni przed dniem 1 sierpnia 1972 r. są obowiązani do złożenia kierownikowi jednostki organizacyjnej oświadczenia dotyczącego pracy lub służby w organach bezpieczeństwa państwa, o których mowa w ust. 1, lub współpracy z tymi organami.
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do Szefa Krajowej Administracji Skarbowej i jego zastępców.
 
-4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, tryb składania oświadczenia oraz wzór oświadczenia, o którym mowa w ust. 2, mając na względzie zapewnienie jednolitości składanych oświadczeń oraz zakres danych objętych oświadczeniem. <5. Przepisów wydanych na podstawie ust. 4 nie stosuje się do osób uczestniczących w naborze do działającego w jednostkach organizacyjnych KAS korpusu służby cywilnej, które składają oświadczenie, o którym mowa w ust. 2, zgodnie z przepisami ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2024 r. poz. 409 oraz z 2025 r. poz. 620).>
+4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, tryb składania oświadczenia oraz wzór oświadczenia, o którym mowa w ust. 2, mając na względzie zapewnienie jednolitości składanych oświadczeń oraz zakres danych objętych oświadczeniem. <5. Przepisów wydanych na podstawie ust. 4 nie stosuje się do osób uczestniczących w naborze do działającego w jednostkach organizacyjnych KAS korpusu służby cywilnej, które składają oświadczenie, o którym mowa w ust. 2, zgodnie z przepisami ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2026 r. poz. 590).
 
 **Art. 145.**
 
@@ -3349,7 +3402,7 @@ source: pdf
 
 3. Przetwarzanie danych osobowych, o których mowa w ust. 1, może być dokonywane na podstawie pisemnego upoważnienia do przetwarzania takich danych wydanego przez administratora. Osoby upoważnione do przetwarzania takich danych są obowiązane do zachowania ich w tajemnicy.
 
-4. W zakresie nieuregulowanym ustawą do spraw związanych z przetwarzaniem danych osobowych przepisy art. 22 i art. 22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807), zwanej dalej „Kodeksem pracy”, stosuje się odpowiednio.
+4. W zakresie nieuregulowanym ustawą do spraw związanych z przetwarzaniem danych osobowych przepisy art. 22² i art. 22³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245), zwanej dalej „Kodeksem pracy”, stosuje się odpowiednio.
 
 **Art. 146.**
 
@@ -3363,8 +3416,8 @@ source: pdf
 3. W przypadku, o którym mowa w ust. 1, w sprawach z zakresu pracy i służby jest wymagane uzyskanie stanowiska odpowiednio naczelnika urzędu skarbowego albo naczelnika urzędu celno-skarbowego, w przypadku:
 
 - **1)** zmiany warunków pracy albo służby oraz wynagrodzenia albo uposażenia;
-- **2)** rozwiązania stosunku pracy albo zwolnienia ze służby;
-- **3)** przeniesienia do innego urzędu w rozumieniu ustawy z dnia 21 listopada 2008 r. o służbie cywilnej oraz do Najwyższej Izby Kontroli w rozumieniu ustawy z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623);
+- **2)** rozwiązania stosunku pracy albo zwolnienia ze służby; [3) przeniesienia do innego urzędu w rozumieniu ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2026 r. poz. 590) oraz do Najwyższej Izby Kontroli w rozumieniu ustawy z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623 oraz z 2026 r. poz. 26);]
+- **3)** przeniesienia do innego urzędu w rozumieniu ustawy z dnia 21 listopada 2008 r. o służbie cywilnej oraz do Najwyższej Izby Kontroli w rozumieniu ustawy z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623 oraz z 2026 r. poz. 26);
 - **4)** przeniesienia funkcjonariusza do innej jednostki organizacyjnej KAS.
 
 4. (uchylony)
@@ -3387,17 +3440,17 @@ source: pdf
 
 1. Osobie zatrudnionej w jednostce organizacyjnej KAS oraz funkcjonariuszowi przysługują odpowiednio do wynagrodzenia albo uposażenia:
 
-- **1)** dodatek kontrolerski w wysokości do 50 % wynagrodzenia zasadniczego albo uposażenia zasadniczego za wykonywanie: 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1– 5;
+- **1)** dodatek kontrolerski w wysokości do 50 % wynagrodzenia zasadniczego albo uposażenia zasadniczego za wykonywanie: 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6– 12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5;
     - **a)** kontroli podatkowej,
     - **b)** kontroli celno-skarbowej, z wyłączeniem kontroli, o której mowa w art. 54 ust. 2 pkt 9,
     - **c)** (uchylona) ca) kontroli, o której mowa w art. 119zzf § 1 Ordynacji podatkowej,
     - **d)** audytu,
-    - **e)** czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art.
+    - **e)** czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust.
 
 - **2)** dodatek kontrolerski w wysokości do 20 % wynagrodzenia zasadniczego albo uposażenia zasadniczego dla kierownika komórki organizacyjnej, wykonującej kontrolę, audyt lub czynności, o których mowa w pkt 1, który dokonuje osobiście czynności w tym zakresie, w wymiarze co najmniej 20 % czasu pracy albo służby;
 - **3)** dodatek orzeczniczy w wysokości do 50 % wynagrodzenia zasadniczego osoby zatrudnionej w jednostce organizacyjnej KAS albo uposażenia zasadniczego funkcjonariusza na stanowisku radcy skarbowego za wykonywanie czynności organu, o których mowa w art. 13 § 2c Ordynacji podatkowej.
 
-2. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość dodatku kontrolerskiego, o którym mowa w ust. 1 pkt 1 i 2, warunki i tryb przyznawania, wypłaty, zmiany wysokości oraz utraty dodatku kontrolerskiego, uwzględniając potrzebę zwiększenia skuteczności kontroli podatkowej, kontroli celno-skarbowej, audytu lub czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122– 126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5, przez zapewnienie motywacji do ich sprawnego wykonywania.
+2. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość dodatku kontrolerskiego, o którym mowa w ust. 1 pkt 1 i 2, warunki i tryb przyznawania, wypłaty, zmiany wysokości oraz utraty dodatku kontrolerskiego, uwzględniając potrzebę zwiększenia skuteczności kontroli podatkowej, kontroli celno-skarbowej, audytu lub czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133 ust. 1 pkt 1–5, przez zapewnienie motywacji do ich sprawnego wykonywania.
 
 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość dodatku orzeczniczego, warunki i tryb przyznawania dodatku orzeczniczego, wypłaty, zmiany wysokości oraz utraty dodatku orzeczniczego, uwzględniając potrzebę zwiększenia skuteczności postępowań przez zapewnienie motywacji osób zatrudnionych w jednostkach organizacyjnych KAS oraz funkcjonariuszy do rzetelnego i sprawnego wykonywania czynności, o których mowa w ust. 1 pkt 3.
 
@@ -3417,7 +3470,7 @@ source: pdf
 
 6. Do dokonywania analizy oświadczeń osób, o których mowa w ust. 5, jest uprawniona komórka organizacyjna urzędu obsługującego ministra realizująca zadania w zakresie oświadczeń o stanie majątkowym.
 
-7. W zakresie nieuregulowanym do spraw oświadczeń o stanie majątkowym osób zatrudnionych w jednostkach organizacyjnych KAS stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499).
+7. W zakresie nieuregulowanym do spraw oświadczeń o stanie majątkowym osób zatrudnionych w jednostkach organizacyjnych KAS stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499 oraz z 2026 r. poz. 160, 177 i 1003).
 
 **Art. 150.**
 
@@ -3442,9 +3495,9 @@ source: pdf
 
 7. Dotychczasowy stosunek pracy członka korpusu służby cywilnej, który przyjął propozycję, o której mowa w ust. 1, przekształca się w stosunek służbowy na podstawie aktu mianowania.
 
-8. Członkowi korpusu służby cywilnej, który stał się funkcjonariuszem, okres stażu pracy w służbie cywilnej lub jednostkach organizacyjnych KAS wlicza się do okresu służby w Służbie Celno-Skarbowej, z zastrzeżeniem przepisów ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871).
+8. Członkowi korpusu służby cywilnej, który stał się funkcjonariuszem, okres stażu pracy w służbie cywilnej lub jednostkach organizacyjnych KAS wlicza się do okresu służby w Służbie Celno-Skarbowej, z zastrzeżeniem przepisów ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).
 
-8a. Okresy, o których mowa w ust. 8, nie są traktowane jako okresy służby ani okresy równorzędne ze służbą w rozumieniu ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin, chyba, że przepisy tej ustawy stanowią inaczej.
+8a. Okresy, o których mowa w ust. 8, nie są traktowane jako okresy służby ani okresy równorzędne ze służbą w rozumieniu ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin, chyba, że przepisy tej ustawy stanowią inaczej.
 
 9. W przypadku członka korpusu służby cywilnej, który stał się funkcjonariuszem, przepis art. 242 ust. 3 stosuje się odpowiednio.
 
@@ -3465,7 +3518,7 @@ source: pdf
 - **5)** ciesząca się nieposzlakowaną opinią;
 - **6)** której stan zdrowia pozwala na pełnienie służby na określonym stanowisku.
 
-2. Funkcjonariuszem wykonującym czynności, o których mowa w art. 113– 117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, może być osoba, która dodatkowo:
+2. Funkcjonariuszem wykonującym czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, może być osoba, która dodatkowo:
 
 - **1)** posiada wyłącznie obywatelstwo polskie;
 - **2)** nie była skazana prawomocnym wyrokiem sądu za przestępstwo lub przestępstwo skarbowe;
@@ -3491,7 +3544,7 @@ source: pdf
 - **7)** sprawdzenie w ewidencjach, rejestrach i kartotekach prawdziwości danych zawartych w kwestionariuszu osobowym kandydata do służby.
 - **8)** (uchylony)
 
-2. W przypadku kandydata do służby w Służbie Celno-Skarbowej w komórce, w której są wykonywane czynności określone w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, postępowanie kwalifikacyjne obejmuje dodatkowo badanie psychofizjologiczne.
+2. W przypadku kandydata do służby w Służbie Celno-Skarbowej w komórce, w której są wykonywane czynności określone w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6– 12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, postępowanie kwalifikacyjne obejmuje dodatkowo badanie psychofizjologiczne.
 
 3. Zdolność fizyczną i psychiczną, o której mowa w ust. 1 pkt 6, ustalają komisje lekarskie podległe ministrowi właściwemu do spraw wewnętrznych, o których mowa w art. 207 ust. 1.
 
@@ -3536,7 +3589,7 @@ source: pdf
 
 **Art. 156.**
 
-1. W okresie służby przygotowawczej funkcjonariusz podlega opiniowaniu okresowemu, nie rzadziej niż co 6 miesięcy. Opinię wydaje bezpośredni przełożony w porozumieniu z opiekunem funkcjonariusza.
+1. W okresie służby przygotowawczej funkcjonariusz podlega opiniowaniu okresowemu, nierzadziej niż co 6 miesięcy. Opinię wydaje bezpośredni przełożony w porozumieniu z opiekunem funkcjonariusza.
 
 2. Funkcjonariusza zapoznaje się z opinią okresową w terminie 14 dni od dnia jej sporządzenia. Funkcjonariusz może, w terminie 14 dni od dnia zapoznania się z opinią, wnieść odwołanie do kierownika jednostki organizacyjnej.
 
@@ -3558,7 +3611,7 @@ source: pdf
 
 4. Funkcjonariusz mianowany otrzymuje legitymację służbową.
 
-5. Kierownik jednostki organizacyjnej, w której funkcjonariusz pełni służbę, w terminie nie dłuższym niż 7 dni od dnia mianowania, mianuje funkcjonariusza na stopień służbowy oraz określa, w formie pisemnej, stanowisko służbowe, uposażenie oraz miejsce pełnienia służby. Przepisy art. 192 ust. 2–4 stosuje się odpowiednio.
+5. Kierownik jednostki organizacyjnej, w której funkcjonariusz pełni służbę, w terminie niedłuższym niż 7 dni od dnia mianowania, mianuje funkcjonariusza na stopień służbowy oraz określa, w formie pisemnej, stanowisko służbowe, uposażenie oraz miejsce pełnienia służby. Przepisy art. 192 ust. 2–4 stosuje się odpowiednio.
 
 **Art. 158a.**
 
@@ -3578,7 +3631,7 @@ source: pdf
 
 5. Informacje, o których mowa w ust. 1 i 2, są przekazywane w postaci elektronicznej, pod warunkiem że będą dostępne dla funkcjonariusza z możliwością ich wydrukowania oraz przechowywania; dowód ich przekazania lub otrzymania przez funkcjonariusza włącza się do akt osobowych.
 
-**Art. 158b.** Kierownik jednostki organizacyjnej informuje funkcjonariusza o zmianach warunków pełnienia służby niezwłocznie, jednak nie później niż w dniu, w którym taka zmiana staje się skuteczna. Przepisu nie stosuje się, w przypadku gdy zmiana warunków pełnienia służby wynika ze zmian w przepisach powszechnie obowiązujących. Przepisy art. 158a ust. 3–5 stosuje się odpowiednio.
+**Art. 158b.** Kierownik jednostki organizacyjnej informuje funkcjonariusza o zmianach warunków pełnienia służby niezwłocznie, jednak niepóźniej niż w dniu, w którym taka zmiana staje się skuteczna. Przepisu nie stosuje się, w przypadku gdy zmiana warunków pełnienia służby wynika ze zmian w przepisach powszechnie obowiązujących. Przepisy art. 158a ust. 3–5 stosuje się odpowiednio.
 
 **Art. 159.**
 
@@ -3606,9 +3659,9 @@ source: pdf
 
 5. Jeżeli wymagają tego potrzeby KAS, funkcjonariusza można przenieść czasowo, na okres do 6 miesięcy w roku kalendarzowym, w tej samej albo innej miejscowości do innej jednostki organizacyjnej KAS. W okresie 2 lat od dnia przeniesienia do pełnienia służby stałej w innej miejscowości funkcjonariusz może być, po raz kolejny, przeniesiony do pełnienia służby w następnej miejscowości, a jeżeli dojazd do miejsca zamieszkania z tej następnej miejscowości jest znacznie utrudniony – tylko za pisemną zgodą funkcjonariusza.
 
-5a. W przypadku wprowadzenia stanu klęski żywiołowej, ogłoszenia stanu zagrożenia epidemicznego albo stanu epidemii okres czasowego przeniesienia, o którym mowa w ust. 5, może zostać przedłużony po raz kolejny, jednak nie dłużej niż o 6 miesięcy.
+5a. W przypadku wprowadzenia stanu klęski żywiołowej, ogłoszenia stanu zagrożenia epidemicznego albo stanu epidemii okres czasowego przeniesienia, o którym mowa w ust. 5, może zostać przedłużony po raz kolejny, jednak niedłużej niż o 6 miesięcy.
 
-6. W przypadkach określonych w ust. 1, 2 i 5 funkcjonariuszowi przysługuje uposażenie stosownie do wykonywanych obowiązków służbowych, lecz nie niższe od dotychczas otrzymywanego.
+6. W przypadkach określonych w ust. 1, 2 i 5 funkcjonariuszowi przysługuje uposażenie stosownie do wykonywanych obowiązków służbowych, lecz nieniższe od dotychczas otrzymywanego.
 
 7. Przeniesień, o których mowa w ust. 2, 3 i 5, dokonuje kierownik jednostki organizacyjnej, a w sytuacji, gdy łączą się one z przeniesieniem do innych jednostek organizacyjnych KAS, o których mowa w art. 36 ust. 1 pkt 1–3, przeniesień tych dokonuje Szef Krajowej Administracji Skarbowej.
 
@@ -3627,7 +3680,7 @@ source: pdf
 
 1c. W czasie oddelegowania funkcjonariuszowi przysługuje prawo do urlopu na zasadach i w wymiarze określonych w ustawie.
 
-1d. Po upływie okresu oddelegowania albo po odwołaniu z oddelegowania kierownik jednostki organizacyjnej, w której funkcjonariusz pełnił służbę przed oddelegowaniem, wyznacza funkcjonariuszowi stanowisko służbowe nie niższe niż zajmowane przez niego przed oddelegowaniem.
+1d. Po upływie okresu oddelegowania albo po odwołaniu z oddelegowania kierownik jednostki organizacyjnej, w której funkcjonariusz pełnił służbę przed oddelegowaniem, wyznacza funkcjonariuszowi stanowisko służbowe nieniższe niż zajmowane przez niego przed oddelegowaniem.
 
 2. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
 
@@ -3654,11 +3707,11 @@ source: pdf
 
 1. Szef Krajowej Administracji Skarbowej może, za zgodą ministra właściwego do spraw finansów publicznych, oddelegować funkcjonariusza służby stałej do pełnienia funkcji przedstawiciela Szefa Krajowej Administracji Skarbowej w polskich placówkach dyplomatycznych. Przepisy art. 164 ust. 4 i 6 stosuje się odpowiednio.
 
-2. Uposażenie oraz inne świadczenia pieniężne wynikające z ustawy nie przysługują funkcjonariuszowi, o którym mowa w ust. 1, otrzymującemu wynagrodzenie na zasadach określonych w ustawie z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691 i 1840).
+2. Uposażenie oraz inne świadczenia pieniężne wynikające z ustawy nie przysługują funkcjonariuszowi, o którym mowa w ust. 1, otrzymującemu wynagrodzenie na zasadach określonych w ustawie z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788).
 
 **Art. 166.**
 
-1. Szef Krajowej Administracji Skarbowej, po uzyskaniu zgody ministra właściwego do spraw finansów publicznych, może oddelegować funkcjonariusza, na okres nie dłuższy niż 6 miesięcy, do pełnienia służby na terytorium innego państwa w celu wykonania określonych przez niego zadań zleconych. Przepis art. 167 stosuje się odpowiednio.
+1. Szef Krajowej Administracji Skarbowej, po uzyskaniu zgody ministra właściwego do spraw finansów publicznych, może oddelegować funkcjonariusza, na okres niedłuższy niż 6 miesięcy, do pełnienia służby na terytorium innego państwa w celu wykonania określonych przez niego zadań zleconych. Przepis art. 167 stosuje się odpowiednio.
 
 2. Funkcjonariuszowi oddelegowanemu do pełnienia służby na terytorium innego państwa w trakcie oddelegowania przysługują świadczenia wynikające z ustawy oraz:
 
@@ -3710,13 +3763,13 @@ source: pdf
 
 1. W przypadku reorganizacji jednostki organizacyjnej KAS funkcjonariusza można przenieść na inne lub równorzędne stanowisko służbowe, odpowiadające jego kwalifikacjom, jeżeli nie jest możliwe pełnienie służby na dotychczasowym stanowisku.
 
-2. Po przeniesieniu funkcjonariuszowi przysługuje przez okres 6 miesięcy uposażenie nie niższe od dotychczasowego.
+2. Po przeniesieniu funkcjonariuszowi przysługuje przez okres 6 miesięcy uposażenie nieniższe od dotychczasowego.
 
 **Art. 172.**
 
 1. W przypadku zniesienia jednostki organizacyjnej KAS kierownik jednostki organizacyjnej wstępujący w prawa i obowiązki kierownika znoszonej jednostki staje się stroną w dotychczasowych stosunkach służbowych.
 
-2. W terminie 30 dni od dnia zniesienia jednostki organizacyjnej KAS kierownik jednostki organizacyjnej, wstępujący w prawa i obowiązki kierownika znoszonej jednostki, proponuje funkcjonariuszowi warunki pełnienia służby, uwzględniające jego kwalifikacje i doświadczenie, oraz wskazuje termin – nie krótszy niż 14 dni – do którego funkcjonariusz może złożyć oświadczenie o przyjęciu albo odmowie przyjęcia proponowanych warunków.
+2. W terminie 30 dni od dnia zniesienia jednostki organizacyjnej KAS kierownik jednostki organizacyjnej, wstępujący w prawa i obowiązki kierownika znoszonej jednostki, proponuje funkcjonariuszowi warunki pełnienia służby, uwzględniające jego kwalifikacje i doświadczenie, oraz wskazuje termin – niekrótszy niż 14 dni – do którego funkcjonariusz może złożyć oświadczenie o przyjęciu albo odmowie przyjęcia proponowanych warunków.
 
 3. Niezłożenie oświadczenia, o którym mowa w ust. 2, we wskazanym terminie jest równoznaczne z odmową przyjęcia proponowanych warunków.
 
@@ -3725,7 +3778,7 @@ source: pdf
 - **1)** 2 tygodni – w przypadku funkcjonariuszy w służbie przygotowawczej,
 - **2)** 3 miesięcy – w przypadku funkcjonariuszy w służbie stałej – od dnia złożenia oświadczenia o odmowie przyjęcia proponowanych warunków.
 
-5. W przypadku złożenia oświadczenia o przyjęciu proponowanych warunków, w terminie 30 dni od dnia złożenia tego oświadczenia, kierownik jednostki organizacyjnej wydaje decyzję określającą warunki pełnienia służby, z tym że przez okres 6 miesięcy od dnia wydania decyzji funkcjonariuszowi przysługuje uposażenie nie niższe od dotychczasowego.
+5. W przypadku złożenia oświadczenia o przyjęciu proponowanych warunków, w terminie 30 dni od dnia złożenia tego oświadczenia, kierownik jednostki organizacyjnej wydaje decyzję określającą warunki pełnienia służby, z tym że przez okres 6 miesięcy od dnia wydania decyzji funkcjonariuszowi przysługuje uposażenie nieniższe od dotychczasowego.
 
 **Art. 173.**
 
@@ -3735,7 +3788,7 @@ source: pdf
 - **2)** likwidacji zajmowanego stanowiska służbowego, jeżeli nie ma możliwości przeniesienia funkcjonariusza na inne równorzędne stanowisko w tej samej jednostce organizacyjnej KAS;
 - **3)** pisemnego wniosku funkcjonariusza.
 
-2. W przypadku poddania funkcjonariusza rehabilitacji zdrowotnej lub przygotowaniu do innych obowiązków służbowych zachowuje on prawo do dotychczasowego uposażenia przez okres rehabilitacji lub przygotowywania, nie dłużej jednak niż przez okres 12 miesięcy.
+2. W przypadku poddania funkcjonariusza rehabilitacji zdrowotnej lub przygotowaniu do innych obowiązków służbowych zachowuje on prawo do dotychczasowego uposażenia przez okres rehabilitacji lub przygotowywania, niedłużej jednak niż przez okres 12 miesięcy.
 
 **Art. 174.**
 
@@ -3815,12 +3868,12 @@ source: pdf
 
 **Art. 178.**
 
-1. Funkcjonariusza zawiesza się w pełnieniu obowiązków służbowych na okres nie dłuższy niż 3 miesiące w przypadku wszczęcia przeciwko niemu:
+1. Funkcjonariusza zawiesza się w pełnieniu obowiązków służbowych na okres niedłuższy niż 3 miesiące w przypadku wszczęcia przeciwko niemu:
 
 - **1)** postępowania karnego w sprawie o przestępstwo umyślne ścigane z oskarżenia publicznego lub
 - **2)** postępowania karnego skarbowego w sprawie o umyślne przestępstwo skarbowe.
 
-2. Funkcjonariusza można zawiesić w pełnieniu obowiązków służbowych, na okres nie dłuższy niż 3 miesiące, w przypadku wszczęcia przeciwko niemu:
+2. Funkcjonariusza można zawiesić w pełnieniu obowiązków służbowych, na okres niedłuższy niż 3 miesiące, w przypadku wszczęcia przeciwko niemu:
 
 - **1)** postępowania karnego w sprawie o przestępstwo nieumyślne ścigane z oskarżenia publicznego lub
 - **2)** postępowania karnego skarbowego w sprawie o nieumyślne przestępstwo skarbowe, lub
@@ -3905,11 +3958,11 @@ source: pdf
 
 **Art. 184.**
 
-1. W przypadku uchylenia lub stwierdzenia nieważności decyzji o zwolnieniu ze służby kierownik jednostki organizacyjnej niezwłocznie wyznacza funkcjonariuszowi stanowisko służbowe zgodne z jego kwalifikacjami i dotychczasowym przebiegiem służby oraz określa termin podjęcia służby, miejsce pełnienia służby oraz stopień służbowy i uposażenie nie niższe od dotychczasowego.
+1. W przypadku uchylenia lub stwierdzenia nieważności decyzji o zwolnieniu ze służby kierownik jednostki organizacyjnej niezwłocznie wyznacza funkcjonariuszowi stanowisko służbowe zgodne z jego kwalifikacjami i dotychczasowym przebiegiem służby oraz określa termin podjęcia służby, miejsce pełnienia służby oraz stopień służbowy i uposażenie nieniższe od dotychczasowego.
 
 2. Prawo do uposażenia powstaje z dniem podjęcia służby, chyba że po zgłoszeniu się do służby zaistniały okoliczności usprawiedliwiające jej niepodjęcie.
 
-3. W przypadkach, o których mowa w ust. 1, funkcjonariuszowi przywróconemu do służby przysługuje za okres pozostawania poza służbą świadczenie pieniężne równe uposażeniu na stanowisku zajmowanym przed zwolnieniem, nie więcej jednak niż za okres 6 miesięcy i nie mniej niż za miesiąc. Świadczenie pieniężne wypłaca się w terminie 14 dni od dnia złożenia przez funkcjonariusza pisemnego wniosku wraz z dokumentem potwierdzającym przywrócenie do służby.
+3. W przypadkach, o których mowa w ust. 1, funkcjonariuszowi przywróconemu do służby przysługuje za okres pozostawania poza służbą świadczenie pieniężne równe uposażeniu na stanowisku zajmowanym przed zwolnieniem, niewięcej jednak niż za okres 6 miesięcy i niemniej niż za miesiąc. Świadczenie pieniężne wypłaca się w terminie 14 dni od dnia złożenia przez funkcjonariusza pisemnego wniosku wraz z dokumentem potwierdzającym przywrócenie do służby.
 
 4. Okres pozostawania poza służbą, z zastrzeżeniem ust. 5, wlicza się do okresu służby, od którego zależą uprawnienia i świadczenia należne funkcjonariuszowi.
 
@@ -3970,7 +4023,7 @@ source: pdf
 - **1)** przez dobę – należy rozumieć 24 kolejne godziny, poczynając od godziny, w której funkcjonariusz rozpoczyna służbę zgodnie z obowiązującym go rozkładem czasu służby;
 - **2)** przez tydzień – należy rozumieć 7 kolejnych dni, poczynając od pierwszego dnia okresu rozliczeniowego.
 
-3. Czas pełnienia służby funkcjonariusza wynosi przeciętnie 40 godzin tygodniowo w przyjętym okresie rozliczeniowym, nie dłuższym niż 4 miesiące.
+3. Czas pełnienia służby funkcjonariusza wynosi przeciętnie 40 godzin tygodniowo w przyjętym okresie rozliczeniowym, niedłuższym niż 4 miesiące.
 
 4. Czas pełnienia służby funkcjonariusza może być przedłużony przeciętnie do 48 godzin tygodniowo, w okresie rozliczeniowym, o którym mowa w ust. 3, na polecenie przełożonego, w celu wykonania czynności służbowych.
 
@@ -4001,7 +4054,7 @@ source: pdf
 
 16. Funkcjonariuszowi pełniącemu służbę w składzie załogi jednostki pływającej przez okres 24 godzin lub dłuższy przysługuje co najmniej 8 godzin odpoczynku w ciągu doby.
 
-17. Po zakończeniu służby w składzie załogi jednostki pływającej funkcjonariuszowi udziela się czasu na odpoczynek w wymiarze nie mniejszym niż czas służby pełnionej w składzie tej załogi.
+17. Po zakończeniu służby w składzie załogi jednostki pływającej funkcjonariuszowi udziela się czasu na odpoczynek w wymiarze niemniejszym niż czas służby pełnionej w składzie tej załogi.
 
 18. Funkcjonariuszowi pełniącemu służbę w składzie załogi jednostki pływającej przysługuje za każdy tydzień minimalny okres nieprzerwanego odpoczynku w wymiarze 24 godzin, wykorzystywany w dwutygodniowym okresie rozliczeniowym.
 
@@ -4038,7 +4091,7 @@ source: pdf
 
 **Art. 189b.**
 
-1. Kierownik jednostki organizacyjnej realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 221 ust. 1 i 3 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 207 1 , art. 208 § 1, art. 209 1 , art. 209 , art. 210 § 1–5, art. 213, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222 § 1 i 2, art. 223–225, art. 237 7 –237 , art. 237 § 1–4 i art. 237 11a –237 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222 § 3, art. 228 § 3, art. 237 § 5 i art. 237 Kodeksu pracy.
+1. Kierownik jednostki organizacyjnej realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 221 ust. 1 i 3 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 207¹, art. 208 § 1, art. 209¹, art. 209², art. 210 § 1– 5, art. 213, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222¹ § 1 i 2, art. 223–225, art. 237⁷ –237 , art. 237¹¹ § 1–4 i art. 237¹¹a –237 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222¹ § 3, art. 228 § 3, art. 237¹¹ § 5 i art. 237¹⁵ Kodeksu pracy.
 
 2. Kierownik jednostki organizacyjnej przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje funkcjonariuszowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -4181,7 +4234,7 @@ source: pdf
 
 **Art. 197.**
 
-1. Mianowanie na wyższy stopień służbowy następuje odpowiednio do zajmowanego stanowiska służbowego, posiadanych kwalifikacji zawodowych oraz opinii służbowej i nie może nastąpić później niż po odbyciu 5 lat służby w stopniach: szeregowych, podoficerów i aspirantów, z wyłączeniem stopnia starszego aspiranta, i nie wcześniej niż po odbyciu służby w stopniu:
+1. Mianowanie na wyższy stopień służbowy następuje odpowiednio do zajmowanego stanowiska służbowego, posiadanych kwalifikacji zawodowych oraz opinii służbowej i nie może nastąpić później niż po odbyciu 5 lat służby w stopniach: szeregowych, podoficerów i aspirantów, z wyłączeniem stopnia starszego aspiranta, i niewcześniej niż po odbyciu służby w stopniu:
 
 - **1)** starszego aplikanta – roku;
 - **2)** młodszego rewidenta – roku;
@@ -4220,7 +4273,7 @@ source: pdf
 - **2)** ma szczególne umiejętności do pełnienia służby, lub
 - **3)** zasługuje na wyróżnienie.
 
-4a. W szczególnie uzasadnionych przypadkach, w celu zapewnienia właściwej organizacji i właściwego funkcjonowania jednostki organizacyjnej KAS, Szef Krajowej Administracji Skarbowej, na wniosek dyrektora izby administracji skarbowej albo dyrektora komórki organizacyjnej urzędu obsługującego ministra, może mianować funkcjonariusza na wyższy stopień służbowy z pominięciem wymaganego okresu pełnienia służby w danym stopniu, o którym mowa w ust. 1, nie więcej jednak niż o dwa stopnie służbowe.
+4a. W szczególnie uzasadnionych przypadkach, w celu zapewnienia właściwej organizacji i właściwego funkcjonowania jednostki organizacyjnej KAS, Szef Krajowej Administracji Skarbowej, na wniosek dyrektora izby administracji skarbowej albo dyrektora komórki organizacyjnej urzędu obsługującego ministra, może mianować funkcjonariusza na wyższy stopień służbowy z pominięciem wymaganego okresu pełnienia służby w danym stopniu, o którym mowa w ust. 1, niewięcej jednak niż o dwa stopnie służbowe.
 
 4b. W przypadku mianowania po raz pierwszy na stopień służbowy w korpusie oficerów młodszych mianowanie następuje na pierwszy stopień służbowy w tym korpusie.
 
@@ -4304,7 +4357,7 @@ source: pdf
 
 **Art. 203.**
 
-1. Funkcjonariusz w czasie pełnienia służby w oddziale celnym urzędu celno-skarbowego obsługującym przejście graniczne albo wykonujący czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1–6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, nie może posiadać ani korzystać z prywatnych przenośnych urządzeń służących do komunikacji elektronicznej, które umożliwiają indywidualne porozumiewanie się na odległość, z wyjątkiem urządzeń, których posiadanie funkcjonariusz zgłosił przed każdym rozpoczęciem służby zgodnie z obowiązującym go rozkładem czasu służby, podając równocześnie dane identyfikujące to urządzenie.
+1. Funkcjonariusz w czasie pełnienia służby w oddziale celnym urzędu celno-skarbowego obsługującym przejście graniczne albo wykonujący czynności, o których mowa w art. 113–117, art. 118 ust. 1–17, art. 119 ust. 1–10, art. 120 ust. 1– 6, art. 122–126, art. 127 ust. 1–5, art. 127a ust. 1, 2 i 6–12, art. 128 ust. 1, art. 131 ust. 1, 2 i 5 i art. 133, nie może posiadać ani korzystać z prywatnych przenośnych urządzeń służących do komunikacji elektronicznej, które umożliwiają indywidualne porozumiewanie się na odległość, z wyjątkiem urządzeń, których posiadanie funkcjonariusz zgłosił przed każdym rozpoczęciem służby zgodnie z obowiązującym go rozkładem czasu służby, podając równocześnie dane identyfikujące to urządzenie.
 
 2. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, zakres danych identyfikujących urządzenie, o którym mowa w ust. 1, mając na uwadze zapewnienie możliwości ustalenia funkcjonariusza zgłaszającego urządzenie.
 
@@ -4423,7 +4476,7 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje zwrot kosztów obrony, jeżeli postępowanie karne wszczęte przeciwko niemu o przestępstwo popełnione w związku z wykonywaniem czynności służbowych zostanie zakończone prawomocnym orzeczeniem o umorzeniu postępowania wobec braku ustawowych znamion czynu zabronionego lub niepopełnienia przestępstwa albo wyrokiem uniewinniającym.
 
-2. Koszty, w wysokości odpowiadającej wynagrodzeniu jednego obrońcy, określone w przepisach wydanych na podstawie art. 16 ust. 3 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564) są pokrywane z budżetu państwa, z części, o której mowa w art. 9 ust. 1, na wniosek funkcjonariusza.
+2. Koszty, w wysokości odpowiadającej wynagrodzeniu jednego obrońcy, określone w przepisach wydanych na podstawie art. 16 ust. 3 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370, 846 i 1290) są pokrywane z budżetu państwa, z części, o której mowa w art. 9 ust. 1, na wniosek funkcjonariusza.
 
 **Art. 212.**
 
@@ -4446,9 +4499,9 @@ source: pdf
 
 **Art. 216.**
 
-1. Funkcjonariuszowi przysługuje prawo do corocznego płatnego urlopu wypoczynkowego na zasadach określonych w Kodeksie pracy, z wyłączeniem art. 167 Kodeksu pracy.
+1. Funkcjonariuszowi przysługuje prawo do corocznego płatnego urlopu wypoczynkowego na zasadach określonych w Kodeksie pracy, z wyłączeniem art. 167² Kodeksu pracy.
 
-2. Kierownik jednostki organizacyjnej jest obowiązany udzielić na żądanie funkcjonariusza i w terminie przez niego wskazanym nie więcej niż 4 dni urlopu w każdym roku kalendarzowym. Funkcjonariusz zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu.
+2. Kierownik jednostki organizacyjnej jest obowiązany udzielić na żądanie funkcjonariusza i w terminie przez niego wskazanym niewięcej niż 4 dni urlopu w każdym roku kalendarzowym. Funkcjonariusz zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu.
 
 3. Odmowa udzielenia urlopu, o którym mowa w ust. 2, może nastąpić w sytuacji, gdy nieobecność funkcjonariusza w służbie wpłynie na ciągłość wykonywania zadań w jednostce organizacyjnej KAS.
 
@@ -4485,7 +4538,7 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje zwolnienie od pełnienia służby z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem, jeżeli jest niezbędna natychmiastowa obecność tego funkcjonariusza, w wymiarze 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do połowy uposażenia, o którym mowa w art. 230 ust. 1.
 
-2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, art. 148 § 2– 6 Kodeksu pracy stosuje się odpowiednio.
+2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, art. 148¹ § 2– 6 Kodeksu pracy stosuje się odpowiednio.
 
 **Art. 219.**
 
@@ -4514,12 +4567,12 @@ source: pdf
 
 3. W sprawach związanych z bezpieczeństwem i higieną służby, w zakresie nieuregulowanym ustawą, stosuje się odpowiednio:
 
-- **1)** przepisy art. 207 1 , art. 208, art. 209 1 , art. 209 2 , art. 210 § 1–5, art. 213, art. 215–219, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222 § 1 i 2, art. 223– 225, art. 227 § 1, art. 229 § 1–7, art. 234 § 3 i 4, art. 236, art. 237 7 –237 , art. 237 § 1–4 i art. 237 11a –237 Kodeksu pracy,
-- **2)** przepisy wydane na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222 § 3, art. 227 § 2, art. 228 § 3, art. 229 § 8, art. 237 § 5 i art. 237 Kodeksu pracy – jeżeli funkcjonariusz w czasie wykonywania zadań służbowych wykonuje prace, których te przepisy dotyczą.
+- **1)** przepisy art. 207¹, art. 208, art. 209¹, art. 209², art. 210 § 1–5, art. 213, art. 215–219, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222¹ § 1 i 2, art. 223– 225, art. 227 § 1, art. 229 § 1–7, art. 234 § 3 i 4, art. 236, art. 237⁷ –237 , art. 237¹¹ § 1–4 i art. 237¹¹a –237 Kodeksu pracy,
+- **2)** przepisy wydane na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222¹ § 3, art. 227 § 2, art. 228 § 3, art. 229 § 8, art. 237¹¹ § 5 i art. 237¹⁵ Kodeksu pracy – jeżeli funkcjonariusz w czasie wykonywania zadań służbowych wykonuje prace, których te przepisy dotyczą.
 
 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki bezpieczeństwa i higieny służby, mając na uwadze zadania wykonywane przez funkcjonariuszy oraz warunki i miejsce pełnienia służby.
 
-**Art. 222.** Funkcjonariusze mogą się zrzeszać w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440).
+**Art. 222.** Funkcjonariusze mogą się zrzeszać w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549 i 1340).
 
 #### Rozdział 6 Uposażenie i inne świadczenia pieniężne funkcjonariuszy
 
@@ -4551,7 +4604,7 @@ source: pdf
 
 2. Dodatki do uposażenia, o których mowa w ust. 1 oraz w art. 148 ust. 1, ustalane w wysokości miesięcznej są dodatkami o charakterze stałym.
 
-3. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw pracy określi, w drodze rozporządzenia, warunki otrzymywania dodatków do uposażenia zasadniczego, o których mowa w ust. 1 pkt 2–5, oraz wysokość dodatków, uwzględniając:
+3. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw pracy określi, w drodze rozporządzenia, warunki otrzymywania dodatków do uposażenia zasadniczego, o których mowa w ust. 1 pkt 2– 5, oraz wysokość dodatków, uwzględniając:
 
 - **1)** okoliczności uzasadniające przyznanie dodatków;
 - **2)** rodzaje dodatków przysługujących funkcjonariuszowi ze względu na szczególne właściwości, kwalifikacje, umiejętności lub warunki pełnienia służby;
@@ -4561,11 +4614,11 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje świadczenie za długoletnią służbę w wysokości 5 % należnego uposażenia zasadniczego po osiągnięciu 15 lat służby.
 
-2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, nie więcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem funkcjonariusza ze służby, z jego śmiercią lub zaginięciem.
+2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, niewięcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem funkcjonariusza ze służby, z jego śmiercią lub zaginięciem.
 
 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 227 oraz art. 240 ust. 3 i 4. Art 226b. 1. Funkcjonariuszowi przyznaje się świadczenie motywacyjne po osiągnięciu:
 
-- **1)** 25 lat służby w Służbie Celno-Skarbowej, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo
+- **1)** 25 lat służby w Służbie Celno-Skarbowej, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo
 - **2)** 28 lat i 6 miesięcy służby w Służbie Celno-Skarbowej – w wysokości 2500 zł miesięcznie.
 
 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:
@@ -4574,7 +4627,7 @@ source: pdf
 - **2)** służby w Policji, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu i Służbie Więziennej;
 - **3)** traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin.
 
-3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego kierownik jednostki organizacyjnej wydaje nie później niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
+3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego kierownik jednostki organizacyjnej wydaje niepóźniej niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
 
 4. Decyzję, o której mowa w ust. 3, w przypadku świadczenia motywacyjnego przyznawanego Szefowi Krajowej Administracji Skarbowej oraz Zastępcy Szefa Krajowej Administracji Skarbowej wydaje minister właściwy do spraw finansów publicznych.
 
@@ -4629,7 +4682,7 @@ source: pdf
 
 2. Przepis ust. 1 stosuje się odpowiednio w przypadku:
 
-- **1)** niezdolności do służby z przyczyn uprawniających do świadczeń określonych w przepisach ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501), przez okres określony w tych przepisach, z wyjątkiem przyczyn uprawniających do zasiłków chorobowego i opiekuńczego;
+- **1)** niezdolności do służby z przyczyn uprawniających do świadczeń określonych w przepisach ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123), przez okres określony w tych przepisach, z wyjątkiem przyczyn uprawniających do zasiłków chorobowego i opiekuńczego;
 - **2)** zwolnienia funkcjonariusza od pełnienia służby, w przypadkach określonych w przepisach prawa pracy dotyczących udzielania pracownikom zwolnień od pracy, za które pracownik zachowuje prawo do wynagrodzenia.
 
 3. (uchylony)
@@ -4640,15 +4693,15 @@ source: pdf
 
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
-3. Funkcjonariusz – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
+3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
-4. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z funkcjonariuszem – ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z funkcjonariuszem – ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-5. Funkcjonariusz, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1. Przepis ust. 4 stosuje się odpowiednio.
+5. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1. Przepis ust. 4 stosuje się odpowiednio.
 
 6. Przepis ust. 5 stosuje się odpowiednio, w przypadku gdy drugi z rodziców dziecka korzysta z prawa do zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu rodzicielskiego na podstawie odrębnych przepisów.
 
-7. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
+7. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
 8. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
@@ -4656,7 +4709,7 @@ source: pdf
 
 10. Jednorazowe wyrównanie uposażenia, o którym mowa w ust. 9, następuje na wniosek funkcjonariusza.
 
-11. W przypadku gdy wysokość uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1–3 i 5 jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871 oraz z 2025 r. poz. 619 i 620), kwotę uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
+11. W przypadku gdy wysokość uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1– 3 i 5 jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240), kwotę uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
 
 **Art. 232.**
 
@@ -4685,7 +4738,7 @@ source: pdf
 - **9)** zwolnienia od zajęć służbowych z powodu wypadku pozostającego w związku z pełnieniem służby;
 - **10)** zwolnienia od zajęć służbowych z powodu choroby powstałej w związku ze szczególnymi właściwościami lub warunkami służby.
 
-2. Zwolnienie od pełnienia służby w przypadkach, o których mowa w ust. 1 pkt 2 i 3, przysługuje przez okres nie dłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 1 pkt 4 – przez okres nie dłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
+2. Zwolnienie od pełnienia służby w przypadkach, o których mowa w ust. 1 pkt 2 i 3, przysługuje przez okres niedłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 1 pkt 4 – przez okres niedłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
 
 3. Za członka rodziny, o którym mowa w ust. 1 pkt 4, uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania opieki.
 
@@ -4808,7 +4861,7 @@ source: pdf
 
 2. Do okresów służby uprawniających do nagrody jubileuszowej wlicza się poprzednie zakończone okresy służby lub zatrudnienia oraz inne okresy, jeżeli na podstawie odrębnych przepisów podlegają one wliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.
 
-3. Funkcjonariuszowi zwalnianemu ze służby w związku z przejściem na emeryturę albo rentę z tytułu niezdolności do służby przysługuje prawo do nagrody jubileuszowej przed upływem okresu służby wymaganego do nabycia tego prawa, jeżeli w dniu zwolnienia ze służby do wymaganego okresu służby brakuje nie więcej niż 12 miesięcy.
+3. Funkcjonariuszowi zwalnianemu ze służby w związku z przejściem na emeryturę albo rentę z tytułu niezdolności do służby przysługuje prawo do nagrody jubileuszowej przed upływem okresu służby wymaganego do nabycia tego prawa, jeżeli w dniu zwolnienia ze służby do wymaganego okresu służby brakuje niewięcej niż 12 miesięcy.
 
 4. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw pracy określi, w drodze rozporządzenia, sposób obliczania i wypłacania nagrody jubileuszowej, biorąc pod uwagę udokumentowanie okresów pełnienia służby lub zatrudnienia uprawniające do nagrody jubileuszowej w określonej wysokości.
 
@@ -4825,11 +4878,11 @@ source: pdf
 
 4. Do okresu służby, o którym mowa w ust. 2, warunkującego nabycie prawa do nagrody rocznej w danym roku kalendarzowym wlicza się okresy:
 
-- **1)** korzystania przez funkcjonariusza: o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa,
+- **1)** korzystania przez funkcjonariusza:
     - **a)** z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, dodatkowego urlopu na warunkach urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu opiekuńczego,
     - **b)** ze zwolnienia od wykonywania zajęć służbowych z przyczyn, o których mowa w art. 185 § 2 lub art. 188 Kodeksu pracy,
-    - **c)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka, zgodnie z przepisami wydanymi na podstawie art. 298 Kodeksu pracy,
-    - **d)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r.
+    - **c)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka, zgodnie z przepisami wydanymi na podstawie art. 298² Kodeksu pracy,
+    - **d)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa,
     - **e)** ze zwolnienia od pełnienia służby, o którym mowa w art. 218b ust. 1;
 
 - **2)** powołania funkcjonariusza do czynnej służby wojskowej albo skierowania do odbycia służby zastępczej.
@@ -4900,7 +4953,7 @@ source: pdf
 
 **Art. 246.**
 
-1. W zakresie odbywania przez funkcjonariusza zagranicznych podróży służbowych stosuje się odpowiednio przepisy w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydane na podstawie art. 77 § 2 Kodeksu pracy.
+1. W zakresie odbywania przez funkcjonariusza zagranicznych podróży służbowych stosuje się odpowiednio przepisy w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydane na podstawie art. 77⁵ § 2 Kodeksu pracy.
 
 2. (uchylony)
 
@@ -4918,13 +4971,13 @@ source: pdf
 
 2. Po zakończeniu postępowania karnego, postępowania karnego skarbowego lub dyscyplinarnego, będącego przyczyną zawieszenia w czynnościach służbowych, funkcjonariusz otrzymuje wstrzymaną część uposażenia oraz obligatoryjne podwyżki wprowadzane w okresie zawieszenia, jeżeli w postępowaniu karnym lub karnym skarbowym funkcjonariusz został uniewinniony albo gdy takie postępowanie zostało umorzone ze względu na okoliczności wymienione w art. 17 § 1 pkt 1, 2 i 6 Kodeksu postępowania karnego, a w postępowaniu dyscyplinarnym nie został ukarany karą dyscyplinarną wydalenia ze Służby Celno-Skarbowej.
 
-3. W przypadku wykonywania innych obowiązków służbowych w okresie zawieszenia funkcjonariuszowi przysługuje uposażenie nie niższe od dotychczas otrzymywanego.
+3. W przypadku wykonywania innych obowiązków służbowych w okresie zawieszenia funkcjonariuszowi przysługuje uposażenie nieniższe od dotychczas otrzymywanego.
 
 **Art. 249.** Z uposażenia funkcjonariusza mogą być dokonywane potrącenia na podstawie sądowych i administracyjnych tytułów wykonawczych oraz na podstawie przepisów odrębnych – na zasadach określonych w przepisach o egzekucji sądowej lub postępowaniu egzekucyjnym w administracji albo w innych przepisach odrębnych.
 
 **Art. 250.**
 
-1. Funkcjonariuszowi zwolnionemu ze służby w związku z przejściem na emeryturę, rentę z tytułu niezdolności do pracy lub orzeczeniem trwałej niezdolności do służby przysługuje jednorazowa odprawa w wysokości trzymiesięcznego uposażenia. Odprawa ulega zwiększeniu o 20 % miesięcznego uposażenia za każdy pełny rok pełnienia służby ponad 5 lat nieprzerwanej służby, nie więcej niż do wysokości sześciomiesięcznego uposażenia.
+1. Funkcjonariuszowi zwolnionemu ze służby w związku z przejściem na emeryturę, rentę z tytułu niezdolności do pracy lub orzeczeniem trwałej niezdolności do służby przysługuje jednorazowa odprawa w wysokości trzymiesięcznego uposażenia. Odprawa ulega zwiększeniu o 20 % miesięcznego uposażenia za każdy pełny rok pełnienia służby ponad 5 lat nieprzerwanej służby, niewięcej niż do wysokości sześciomiesięcznego uposażenia.
 
 2. Do okresu służby, o którym mowa w ust. 1, wlicza się poprzednie zakończone okresy służby lub zatrudnienia oraz inne okresy, jeżeli na podstawie odrębnych przepisów podlegają one wliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.
 
@@ -4940,7 +4993,7 @@ source: pdf
 
 3. Składki przekazuje się również w przypadku, gdy funkcjonariusz spełnia jedynie warunki do nabycia prawa do policyjnej renty inwalidzkiej. Przekazanie składek następuje na wniosek funkcjonariusza.
 
-4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718 i 769).
+4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 5. Przy obliczaniu kwoty należnych składek, waloryzowanych na podstawie ust. 4, stosuje się odpowiednio art. 19 ust. 1 i art. 22 ust. 1 pkt 1 i 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.
 
@@ -4961,7 +5014,7 @@ source: pdf
 5. Przepisy ust. 1–3 stosuje się odpowiednio do:
 
 - **1)** uposażenia należnego za okres do dnia wygaśnięcia stosunku służbowego,
-- **2)** ekwiwalentu za przysługujący do dnia wygaśnięcia stosunku służbowego urlop wypoczynkowy, nie więcej niż za ostatnie 3 lata,
+- **2)** ekwiwalentu za przysługujący do dnia wygaśnięcia stosunku służbowego urlop wypoczynkowy, niewięcej niż za ostatnie 3 lata,
 - **3)** uposażenia za przedłużony czas służby, o którym mowa w art. 189 ust. 13,
 - **4)** nagrody jubileuszowej, o której mowa w art. 241,
 - **5)** nagrody rocznej, o której mowa w art. 242 – o ile nie zostały wypłacone funkcjonariuszowi.
@@ -5181,7 +5234,7 @@ source: pdf
 
 **Art. 265.**
 
-1. Czynności dowodowe w postępowaniu dyscyplinarnym powinny być zakończone w terminie 3 miesięcy od dnia wszczęcia postępowania. Organ wyższego stopnia w stosunku do organu dyscyplinarnego może, w formie postanowienia, przedłużyć termin prowadzenia czynności dowodowych, nie dłużej jednak niż o 3 miesiące. W przypadku gdy postępowanie dyscyplinarne jest prowadzone przez Szefa Krajowej Administracji Skarbowej, postanowienie o przedłużeniu prowadzenia czynności dowodowych wydaje Szef Krajowej Administracji Skarbowej.
+1. Czynności dowodowe w postępowaniu dyscyplinarnym powinny być zakończone w terminie 3 miesięcy od dnia wszczęcia postępowania. Organ wyższego stopnia w stosunku do organu dyscyplinarnego może, w formie postanowienia, przedłużyć termin prowadzenia czynności dowodowych, niedłużej jednak niż o 3 miesiące. W przypadku gdy postępowanie dyscyplinarne jest prowadzone przez Szefa Krajowej Administracji Skarbowej, postanowienie o przedłużeniu prowadzenia czynności dowodowych wydaje Szef Krajowej Administracji Skarbowej.
 
 2. Po zakończeniu postępowania dyscyplinarnego obwinionego zapoznaje się z aktami postępowania.
 
@@ -5346,7 +5399,7 @@ source: pdf
 - **10)** kody walut transakcji płatniczych;
 - **11)** liczbę i wartości transakcji płatniczych zaakceptowanych przez poszczególnych akceptantów.
 
-3. Informacja, o której mowa w ust. 1, jest przekazywana nie później niż do dnia 15 stycznia 2023 r.
+3. Informacja, o której mowa w ust. 1, jest przekazywana niepóźniej niż do dnia 15 stycznia 2023 r.
 
 3a. Informacja, o której mowa w ust. 1a, jest przekazywana za okresy miesięczne w terminie do 15. dnia miesiąca następującego po miesiącu, za który jest przekazywana.
 

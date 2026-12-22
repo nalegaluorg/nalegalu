@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-08-19 |
 | Data wydania | 2024-08-26 |
-| Ostatnia zmiana | 2026-04-15 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001292) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1292/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -156,7 +156,9 @@ source: pdf
 
 **Art. 10.**
 
-1. Do rejestru wpisuje się zabytek ruchomy na podstawie decyzji wydanej przez wojewódzkiego konserwatora zabytków na wniosek właściciela tego zabytku.
+1. Do rejestru wpisuje się zabytek ruchomy na podstawie decyzji wydanej przez wojewódzkiego konserwatora zabytków na wniosek właściciela tego zabytku. <1a. Wpis pojazdu ujętego w wojewódzkiej ewidencji zabytków do rejestru uważa się za dokonany, jeżeli wojewódzki konserwator zabytków, w terminie 90 dni od dnia doręczenia wniosku właściciela pojazdu, nie wyda decyzji lub postanowienia, o których mowa w art. 122a § 2 pkt 1 Kodeksu postępowania administracyjnego.
+
+1b. W przypadku, o którym mowa w ust. 1a, wpis do rejestru uznaje się za dokonany w dniu następującym po dniu, w którym upływa termin określony w tym przepisie.
 
 2. Wojewódzki konserwator zabytków może wydać z urzędu decyzję o wpisie zabytku ruchomego do rejestru w przypadku uzasadnionej obawy zniszczenia, uszkodzenia lub nielegalnego wywiezienia zabytku za granicę albo wywiezienia za granicę zabytku o wyjątkowej wartości historycznej, artystycznej lub naukowej.
 
@@ -573,30 +575,36 @@ source: pdf
 1. Pozwolenia wojewódzkiego konserwatora zabytków wymaga:
 
 - **1)** prowadzenie prac konserwatorskich, restauratorskich lub robót budowlanych przy zabytku wpisanym do rejestru, w tym prac polegających na usunięciu drzewa lub krzewu z nieruchomości lub jej części będącej wpisanym do rejestru parkiem, ogrodem lub inną formą zaprojektowanej zieleni;
-- **1a)** prowadzenie robót górniczych przy zabytku wpisanym do rejestru; 1b) usunięcie drzewa lub krzewu z nieruchomości lub jej części będącej wpisanym do rejestru parkiem, ogrodem lub inną formą zaprojektowanej zieleni z innego powodu niż prowadzenie prac konserwatorskich i restauratorskich, o których mowa w pkt 1; [2) wykonywanie robót budowlanych w otoczeniu zabytku;]
+- **1a)** prowadzenie robót górniczych przy zabytku wpisanym do rejestru;
+- **1b)** usunięcie drzewa lub krzewu z nieruchomości lub jej części będącej wpisanym do rejestru parkiem, ogrodem lub inną formą zaprojektowanej zieleni z innego powodu niż prowadzenie prac konserwatorskich i restauratorskich, o których mowa w pkt 1;
+- **2)** (uchylony)
 - **3)** prowadzenie badań konserwatorskich zabytku wpisanego do rejestru;
 - **4)** prowadzenie badań architektonicznych zabytku wpisanego do rejestru;
 - **5)** prowadzenie badań archeologicznych;
-- **6)** przemieszczanie zabytku nieruchomego wpisanego do rejestru; [7) trwałe przeniesienie zabytku ruchomego wpisanego do rejestru, z naruszeniem ustalonego tradycją wystroju wnętrza, w którym zabytek ten się znajduje;]
-- **8)** dokonywanie podziału zabytku nieruchomego wpisanego do rejestru; [9) zmiana przeznaczenia zabytku wpisanego do rejestru lub sposobu korzystania z tego zabytku;
-- **10)** umieszczanie na zabytku wpisanym do rejestru: urządzeń technicznych, tablic reklamowych lub urządzeń reklamowych w rozumieniu art. 2 pkt 16b i 16c ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130) oraz napisów, z zastrzeżeniem art. 12 ust. 1; 11) podejmowanie innych działań, które mogłyby prowadzić do naruszenia substancji lub zmiany wyglądu zabytku wpisanego do rejestru, z wyłączeniem działań polegających na usuwaniu drzew lub krzewów z terenu nieruchomości lub jej części niebędącej wpisanym do rejestru parkiem, ogrodem albo inną formą zaprojektowanej zieleni;] [12) poszukiwanie ukrytych lub porzuconych zabytków ruchomych, w tym zabytków archeologicznych, przy użyciu wszelkiego rodzaju urządzeń elektronicznych i technicznych oraz sprzętu do nurkowania;]
+- **6)** przemieszczanie zabytku nieruchomego wpisanego do rejestru;
+- **7)** (uchylony)
+- **8)** dokonywanie podziału zabytku nieruchomego wpisanego do rejestru;
+- **9)** (uchylony)
+- **10)** (uchylony) 11) (uchylony) [12) poszukiwanie ukrytych lub porzuconych zabytków ruchomych, w tym zabytków archeologicznych, przy użyciu wszelkiego rodzaju urządzeń elektronicznych i technicznych oraz sprzętu do nurkowania;]
 - **13)** wydobycie wielkogabarytowego zabytku ruchomego, wymagające użycia maszyn budowlanych.
 
 1a. Przy zabytku wpisanym na Listę Skarbów Dziedzictwa można prowadzić:
 
 - **1)** prace konserwatorskie,
 - **2)** prace restauratorskie,
-- **3)** badania konserwatorskie – na podstawie pozwolenia wydanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego. <1aa. W przypadku gdy pozwolenie, o którym mowa w ust. 1 pkt 1, obejmuje usunięcie drzewa lub krzewu oraz w przypadku pozwolenia, o którym mowa w ust. 1 pkt 1b, jeżeli jednocześnie jest wymagane uzyskanie zezwolenia, o którym mowa w art. 83 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884), albo dokonanie zgłoszenia, o którym mowa w art. 83f ust. 4 tej ustawy, wojewódzki konserwator zabytków rozstrzyga w sprawie usunięcia drzewa lub krzewu w pozwoleniu, o którym mowa w ust. 1 pkt 1 albo 1b. Nie wydaje się zezwolenia, o którym mowa w art. 83 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, oraz nie dokonuje się zgłoszenia, o którym mowa w art. 83f ust. 4 tej ustawy. Do wydania decyzji w sprawie pozwolenia stosuje się odpowiednio przepisy art. 83a ust. 2a–6, art. 83c, art. 83d ust. 1–4 i 6, art. 84 ust. 1–3, art. 85 ust. 1–4 i 5–7 oraz art. 86 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ab. W przypadku, o którym mowa w ust. 1aa, opłatę za usunięcie drzewa lub krzewu ustala się, przyjmując wysokość stawek określoną w przepisach wydanych na podstawie art. 85 ust. 4b ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. Do uiszczenia opłat za usunięcie drzewa lub krzewu stosuje się art. 87 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ac. Jeżeli przyczyną usunięcia drzewa lub krzewu jest realizacja inwestycji wymagającej uzyskania pozwolenia na prowadzenie robót budowlanych, o którym mowa w ust. 1 pkt 1, lub pozwolenia na rozbiórkę, pozwolenia na budowę albo dokonania zgłoszenia robót budowlanych zgodnie z przepisami Prawa budowlanego, pozwolenie na usunięcie drzewa lub krzewu wykonuje się pod warunkiem uzyskania pozwoleń na prowadzenie robót budowlanych lub dokonania zgłoszenia robót budowlanych, które kolidują z drzewami lub krzewami, będącymi przedmiotem zezwolenia. Przepisu nie stosuje się do inwestycji liniowych celu publicznego. 1ad. Jeżeli w terminie 5 lat od dnia, w którym pozwolenie dotyczące usunięcia drzewa lub krzewu z nieruchomości stanowiącej własność osoby fizycznej na cele niezwiązane z prowadzeniem działalności gospodarczej stało się ostateczne, wystąpiono o wydanie decyzji o pozwolenie na budowę albo dokonano zgłoszenia budowy lub wykonywania innych robót budowlanych zgodnie z przepisami Prawa budowlanego, a budowa lub roboty budowlane mają związek z prowadzeniem działalności gospodarczej i będą realizowane na części nieruchomości, na której rosło usunięte drzewo, stosuje się odpowiednio przepisy art. 83f ust. 17–20 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ae. W przypadkach, o których mowa w art. 83f ust. 1 pkt 13 i 14 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, nie wydaje się pozwolenia, o którym mowa w ust. 1 pkt 1b. 1af. W przypadku uzależnienia wydania pozwolenia, na podstawie ust. 1aa, od przesadzenia drzewa lub krzewu albo wykonania nasadzeń zastępczych oraz odroczenia opłaty za usunięcie drzewa lub krzewu, stosuje się odpowiednio przepisy art. 84 ust. 4–8 oraz art. 86 ust. 2 i 3 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody.> <1b. Poszukiwania ukrytych lub porzuconych zabytków ruchomych na polskich obszarach morskich przy użyciu urządzenia elektronicznego lub technicznego można prowadzić na podstawie pozwolenia dyrektora urzędu morskiego wydanego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla siedziby urzędu morskiego.> [2. Na polskich obszarach morskich pozwolenie na podejmowanie działań, o których mowa w ust. 1 pkt 5 i 12, wydaje dyrektor urzędu morskiego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla miejsca siedziby urzędu morskiego.] <2. Na polskich obszarach morskich pozwolenie na podejmowanie działań, o których mowa w ust. 1 pkt 5, wydaje dyrektor urzędu morskiego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla miejsca siedziby urzędu morskiego.> 2a. Wojewódzki konserwator zabytków może uzależnić podjęcie działań objętych pozwoleniem, o którym mowa w ust. 1, od przekazania przez wnioskodawcę w oznaczonym terminie określonych informacji dotyczących działań wymienionych w pozwoleniu, zastrzegając odpowiedni warunek w treści pozwolenia. Do warunku stosuje się art. 162 § 1 Kodeksu postępowania administracyjnego.
+- **3)** badania konserwatorskie – na podstawie pozwolenia wydanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego. 1aa. W przypadku gdy pozwolenie, o którym mowa w ust. 1 pkt 1, obejmuje usunięcie drzewa lub krzewu oraz w przypadku pozwolenia, o którym mowa w ust. 1 pkt 1b, jeżeli jednocześnie jest wymagane uzyskanie zezwolenia, o którym mowa w art. 83 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884), albo dokonanie zgłoszenia, o którym mowa w art. 83f ust. 4 tej ustawy, wojewódzki konserwator zabytków rozstrzyga w sprawie usunięcia drzewa lub krzewu w pozwoleniu, o którym mowa w ust. 1 pkt 1 albo 1b. Nie wydaje się zezwolenia, o którym mowa w art. 83 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, oraz nie dokonuje się zgłoszenia, o którym mowa w art. 83f ust. 4 tej ustawy. Do wydania decyzji w sprawie pozwolenia stosuje się odpowiednio przepisy art. 83a ust. 2a–6, art. 83c, art. 83d ust. 1–4 i 6, art. 84 ust. 1–3, art. 85 ust. 1–4 i 5–7 oraz art. 86 ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ab. W przypadku, o którym mowa w ust. 1aa, opłatę za usunięcie drzewa lub krzewu ustala się, przyjmując wysokość stawek określoną w przepisach wydanych na podstawie art. 85 ust. 4b ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. Do uiszczenia opłat za usunięcie drzewa lub krzewu stosuje się art. 87 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ac. Jeżeli przyczyną usunięcia drzewa lub krzewu jest realizacja inwestycji wymagającej uzyskania pozwolenia na prowadzenie robót budowlanych, o którym mowa w ust. 1 pkt 1, lub pozwolenia na rozbiórkę, pozwolenia na budowę albo dokonania zgłoszenia robót budowlanych zgodnie z przepisami Prawa budowlanego, pozwolenie na usunięcie drzewa lub krzewu wykonuje się pod warunkiem uzyskania pozwoleń na prowadzenie robót budowlanych lub dokonania zgłoszenia robót budowlanych, które kolidują z drzewami lub krzewami, będącymi przedmiotem zezwolenia. Przepisu nie stosuje się do inwestycji liniowych celu publicznego. 1ad. Jeżeli w terminie 5 lat od dnia, w którym pozwolenie dotyczące usunięcia drzewa lub krzewu z nieruchomości stanowiącej własność osoby fizycznej na cele niezwiązane z prowadzeniem działalności gospodarczej stało się ostateczne, wystąpiono o wydanie decyzji o pozwolenie na budowę albo dokonano zgłoszenia budowy lub wykonywania innych robót budowlanych zgodnie z przepisami Prawa budowlanego, a budowa lub roboty budowlane mają związek z prowadzeniem działalności gospodarczej i będą realizowane na części nieruchomości, na której rosło usunięte drzewo, stosuje się odpowiednio przepisy art. 83f ust. 17–20 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. 1ae. W przypadkach, o których mowa w art. 83f ust. 1 pkt 13 i 14 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, nie wydaje się pozwolenia, o którym mowa w ust. 1 pkt 1b. 1af. W przypadku uzależnienia wydania pozwolenia, na podstawie ust. 1aa, od przesadzenia drzewa lub krzewu albo wykonania nasadzeń zastępczych oraz odroczenia opłaty za usunięcie drzewa lub krzewu, stosuje się odpowiednio przepisy art. 84 ust. 4–8 oraz art. 86 ust. 2 i 3 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody. <1b. Poszukiwania ukrytych lub porzuconych zabytków ruchomych na polskich obszarach morskich przy użyciu urządzenia elektronicznego lub technicznego można prowadzić na podstawie pozwolenia dyrektora urzędu morskiego wydanego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla siedziby urzędu morskiego.> [2. Na polskich obszarach morskich pozwolenie na podejmowanie działań, o których mowa w ust. 1 pkt 5 i 12, wydaje dyrektor urzędu morskiego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla miejsca siedziby urzędu morskiego.] <2. Na polskich obszarach morskich pozwolenie na podejmowanie działań, o których mowa w ust. 1 pkt 5, wydaje dyrektor urzędu morskiego w uzgodnieniu z wojewódzkim konserwatorem zabytków właściwym dla miejsca siedziby urzędu morskiego.> 2a. Wojewódzki konserwator zabytków może uzależnić podjęcie działań objętych pozwoleniem, o którym mowa w ust. 1, od przekazania przez wnioskodawcę w oznaczonym terminie określonych informacji dotyczących działań wymienionych w pozwoleniu, zastrzegając odpowiedni warunek w treści pozwolenia. Do warunku stosuje się art. 162 § 1 Kodeksu postępowania administracyjnego.
 
 2b. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego może uzależnić podjęcie działań objętych pozwoleniem, o którym mowa w ust. 1a, od przekazania przez wnioskodawcę w oznaczonym terminie określonych informacji dotyczących działań wymienionych w pozwoleniu, zastrzegając odpowiedni warunek w treści pozwolenia. Do warunku stosuje się art. 162 § 1 Kodeksu postępowania administracyjnego.
 
 3. Pozwolenia, o których mowa w ust. 1 i 1a, mogą określać warunki, które zapobiegną uszkodzeniu lub zniszczeniu zabytku.
 
-4. Wojewódzki konserwator zabytków może uzależnić wydanie pozwolenia na podejmowanie działań, o których mowa w ust. 1 pkt 6, [9 i 11,] od przeprowadzenia, na koszt wnioskodawcy, niezbędnych badań konserwatorskich, architektonicznych lub archeologicznych. Egzemplarz dokumentacji badań jest przekazywany nieodpłatnie wojewódzkiemu konserwatorowi zabytków.
+4. Wojewódzki konserwator zabytków może uzależnić wydanie pozwolenia na podejmowanie działań, o których mowa w ust. 1 pkt 6, od przeprowadzenia, na koszt wnioskodawcy, niezbędnych badań konserwatorskich, architektonicznych lub archeologicznych. Egzemplarz dokumentacji badań jest przekazywany nieodpłatnie wojewódzkiemu konserwatorowi zabytków.
 
 4a. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego może uzależnić wydanie pozwolenia na podejmowanie działań, o których mowa w ust. 1a pkt 1 i 2, od przeprowadzenia, na koszt wnioskodawcy, niezbędnych badań konserwatorskich. Egzemplarz dokumentacji badań jest przekazywany nieodpłatnie ministrowi.
 
-5. Pozwolenia, o których mowa w ust. 1 i 1a, wydaje się na wniosek osoby fizycznej lub jednostki organizacyjnej posiadającej tytuł prawny do korzystania z zabytku wpisanego na Listę Skarbów Dziedzictwa albo do rejestru, wynikający z prawa własności, użytkowania wieczystego, trwałego zarządu albo ograniczonego prawa rzeczowego lub stosunku zobowiązaniowego. <5a. Pozwolenie, o którym mowa w ust. 1 pkt 1b, może być wydane również na wniosek właściciela urządzeń, o których mowa w art. 49 § 1 Kodeksu cywilnego, jeżeli drzewo lub krzew zagrażają funkcjonowaniu tych urządzeń. Przepisy art. 83e ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody stosuje się odpowiednio.
+5. Pozwolenia, o których mowa w ust. 1 i 1a, wydaje się na wniosek osoby fizycznej lub jednostki organizacyjnej posiadającej tytuł prawny do korzystania z zabytku wpisanego na Listę Skarbów Dziedzictwa albo do rejestru, wynikający z prawa własności, użytkowania wieczystego, trwałego zarządu albo ograniczonego prawa rzeczowego lub stosunku zobowiązaniowego.
+
+5a. Pozwolenie, o którym mowa w ust. 1 pkt 1b, może być wydane również na wniosek właściciela urządzeń, o których mowa w art. 49 § 1 Kodeksu cywilnego, jeżeli drzewo lub krzew zagrażają funkcjonowaniu tych urządzeń. Przepisy art. 83e ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody stosuje się odpowiednio.
 
 6. Pozwolenie na prowadzenie badań archeologicznych wydaje się na wniosek osoby fizycznej lub jednostki organizacyjnej posiadającej tytuł prawny do korzystania z nieruchomości, wynikający z prawa własności, użytkowania wieczystego, trwałego zarządu albo ograniczonego prawa rzeczowego lub stosunku zobowiązaniowego. [7. Pozwolenie na prowadzenie badań konserwatorskich przy zabytku wpisanym na Listę Skarbów Dziedzictwa, badań konserwatorskich i architektonicznych przy zabytku wpisanym do rejestru albo badań archeologicznych lub poszukiwań ukrytych bądź porzuconych zabytków ruchomych, w tym zabytków archeologicznych, wydaje się również na wniosek osób fizycznych albo jednostek organizacyjnych zamierzających prowadzić te badania lub poszukiwania. W przypadku nieuzyskania zgody właściciela lub posiadacza nieruchomości na przeprowadzenie tych badań lub poszukiwań przepisy art. 30 ust. 1 i 2 stosuje się odpowiednio.] <7. Pozwolenie na prowadzenie badań konserwatorskich przy zabytku wpisanym na Listę Skarbów Dziedzictwa, badań konserwatorskich i architektonicznych przy zabytku wpisanym do rejestru albo badań archeologicznych wydaje się również na wniosek osób fizycznych albo jednostek organizacyjnych zamierzających prowadzić te badania. W przypadku nieuzyskania zgody właściciela nieruchomości i posiadacza nieruchomości na przeprowadzenie tych badań przepisy art. 30 ust. 1 i 2 stosuje się odpowiednio.>
 
@@ -662,7 +670,9 @@ source: pdf
 - **1)** wskazanie osoby fizycznej lub jednostki organizacyjnej, o której mowa w art. 36 ust. 5, zamierzającej prowadzić działania, o których mowa w ust. 1, dokonującej zgłoszenia oraz jej adres zamieszkania lub siedziby;
 - **2)** wskazanie zabytku, z uwzględnieniem miejsca jego położenia lub przechowywania lub miejsca prowadzenia robót budowlanych, o których mowa w ust. 1 pkt 1;
 - **3)** pełnomocnictwo, jeżeli zgłaszający działa przez pełnomocnika;
-- **4)** inne informacje i dokumenty określone w przepisach wydanych na podstawie art. 37 ust. 1 pkt 2. 15. Dokonanie zgłoszenia wojewódzkiemu konserwatorowi zabytków nie zwalnia z obowiązku uzyskania pozwolenia na budowę albo dokonania zgłoszenia, w przypadkach określonych przepisami Prawa budowlanego.
+- **4)** inne informacje i dokumenty określone w przepisach wydanych na podstawie art. 37 ust. 1 pkt 2.
+
+15. Dokonanie zgłoszenia wojewódzkiemu konserwatorowi zabytków nie zwalnia z obowiązku uzyskania pozwolenia na budowę albo dokonania zgłoszenia, w przypadkach określonych przepisami Prawa budowlanego.
 
 **Art. 36b.**
 
@@ -737,17 +747,26 @@ source: pdf
 
 8. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego określi, w drodze rozporządzenia, szczegółowe warunki techniczne działania aplikacji mobilnej, o której mowa w art. 36b ust. 2, oraz szczegółowy tryb dokonywania zgłoszeń poszukiwań, o których mowa w art. 36b ust. 1, uwzględniając konieczność zapewnienia efektywności postępowania oraz sprawności działania aplikacji mobilnej.
 
-**Art. 37.** 1. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego określi, w drodze rozporządzenia: [1) tryb wydawania pozwoleń, o których mowa w art. 36 ust. 1 i 1a;] <1) tryb wydawania pozwoleń, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b> oraz art. 36aa ust. 10, oraz dokonywania zgłoszeń, o których mowa w art. 36aa ust. 1;> [2) dane i informacje, które zawierają wnioski o wydanie pozwoleń, o których mowa w art. 36 ust. 1 i 1a, oraz dokumentację dołączaną do wniosków niezbędną do ich rozpatrzenia;] <2) dane i informacje, które zawierają wnioski o wydanie pozwoleń, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b> oraz art. 36aa ust. 10, oraz zgłoszenia, o których mowa w art. 36aa ust. 1, oraz dokumentację dołączaną do wniosków i zgłoszeń, niezbędną do ich rozpatrzenia;> <2a) wzory wniosków o wydanie pozwoleń, o których mowa w art. 36 ust. 1–1aa oraz art. 36aa ust. 10, oraz zgłoszeń, o których mowa w art. 36aa ust. 1;> [3) dane i informacje, które zawierają pozwolenia, o których mowa w art. 36 ust. 1 i 1a, oraz warunki, które mogą zostać w nich zastrzeżone;]
+**Art. 37.**
 
-- **3)** dane i informacje, które zawierają pozwolenia, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b oraz art. 36aa ust. 10, oraz warunki, które mogą zostać w nich zastrzeżone;
-- **4)** elementy, które zawiera dokumentacja prac konserwatorskich i prac restauratorskich prowadzonych przy zabytku ruchomym wpisanym do rejestru albo na Listę Skarbów Dziedzictwa oraz dokumentacja badań archeologicznych. [2. Tryb wydawania pozwoleń, o których mowa w ust. 1 pkt 1, określa się, uwzględniając właściwość organów do ich wydawania oraz konieczność zapewnienia sprawności prowadzonego postępowania o wydanie pozwolenia, w tym sposób postępowania w przypadku, gdy wykonawca podejmowanych działań jest wyłaniany w drodze postępowania o udzielenie zamówienia publicznego.] <2. Tryb wydawania pozwoleń i dokonywania zgłoszeń, o których mowa w ust. 1 pkt 1, określa się, uwzględniając właściwość organów do ich wydawania oraz konieczność zapewnienia sprawności prowadzonego postępowania.>
+1. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego określi, w drodze rozporządzenia:
+
+- **1)** tryb wydawania pozwoleń, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b> oraz art. 36aa ust. 10, oraz dokonywania zgłoszeń, o których mowa w art. 36aa ust. 1;
+- **2)** dane i informacje, które zawierają wnioski o wydanie pozwoleń, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b> oraz art. 36aa ust. 10, oraz zgłoszenia, o których mowa w art. 36aa ust. 1, oraz dokumentację dołączaną do wniosków i zgłoszeń, niezbędną do ich rozpatrzenia;
+- **2a)** wzory wniosków o wydanie pozwoleń, o których mowa w art. 36 ust. 1–1aa oraz art. 36aa ust. 10, oraz zgłoszeń, o których mowa w art. 36aa ust. 1;
+- **3)** dane i informacje, które zawierają pozwolenia, o których mowa w [art. 36 ust. 1–1aa] <art. 36 ust. 1–1aa i 1b> oraz art. 36aa ust. 10, oraz warunki, które mogą zostać w nich zastrzeżone;
+- **4)** elementy, które zawiera dokumentacja prac konserwatorskich i prac restauratorskich prowadzonych przy zabytku ruchomym wpisanym do rejestru albo na Listę Skarbów Dziedzictwa oraz dokumentacja badań archeologicznych.
+
+2. Tryb wydawania pozwoleń i dokonywania zgłoszeń, o których mowa w ust. 1 pkt 1, określa się, uwzględniając właściwość organów do ich wydawania oraz konieczność zapewnienia sprawności prowadzonego postępowania.
 
 3. Dane, informacje i dokumentację, o których mowa w ust. 1 pkt 2 i 3, określa się, uwzględniając potrzebę dokonania wszechstronnej oceny wpływu planowanych działań na zabytek, jednak bez konieczności ponoszenia przez wnioskodawcę dodatkowych kosztów, konieczność wskazania takich warunków prowadzenia tych działań, które zapewniają zachowanie zabytku w jak najlepszym stanie, oraz wskazania:
 
 - **1)** imienia, nazwiska i adresu osoby lub nazwy, siedziby i adresu jednostki organizacyjnej, które wystąpiły z wnioskiem lub
 - **2)** imienia, nazwiska i adresu osoby kierującej, samodzielnie wykonującej albo sprawującej nadzór inwestorski nad działaniami, o których mowa w art. 36 ust.
 
-1. <3a. Wzory wniosków i zgłoszeń, o których mowa w ust. 1 pkt 2a, określa się, uwzględniając konieczność zapewnienia przejrzystości danych podawanych przy ich wypełnianiu.>
+1.
+
+3a. Wzory wniosków i zgłoszeń, o których mowa w ust. 1 pkt 2a, określa się, uwzględniając konieczność zapewnienia przejrzystości danych podawanych przy ich wypełnianiu.
 
 4. Elementy, o których mowa w ust. 1 pkt 4, określa się tak, aby poszczególne etapy prac konserwatorskich i prac restauratorskich prowadzonych przy zabytku ruchomym wpisanym do rejestru albo na Listę Skarbów Dziedzictwa oraz badań archeologicznych były udokumentowane i uwzględniały wszystkie okoliczności prowadzonych prac, a także obejmowały:
 
@@ -888,8 +907,14 @@ source: pdf
 1. Wojewódzki konserwator zabytków wydaje decyzję o wstrzymaniu wykonywanych bez jego pozwolenia lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu:
 
 - **1)** prac konserwatorskich, restauratorskich, badań konserwatorskich lub architektonicznych przy zabytku wpisanym do rejestru;
-- **2a)** robót górniczych; 2b) działań, o których mowa w art. 36 ust. 1 pkt 1b;
-- **4)** działań, o których mowa w art. 36 ust. 1 pkt 6 i 8, przy zabytku wpisanym do rejestru; <1a. Wojewódzki konserwator zabytków wydaje decyzję o wstrzymaniu działań, o których mowa w art. 36aa ust. 1, prowadzonych:
+- **2)** robót budowlanych przy zabytku wpisanym do rejestru;
+- **2a)** robót górniczych;
+- **2b)** działań, o których mowa w art. 36 ust. 1 pkt 1b;
+- **3)** badań archeologicznych;
+- **4)** działań, o których mowa w art. 36 ust. 1 pkt 6 i 8, przy zabytku wpisanym do rejestru;
+
+1a. Wojewódzki konserwator zabytków wydaje decyzję o wstrzymaniu działań, o których mowa w art. 36aa ust. 1, prowadzonych:
+
 - **1)** bez wymaganego zgłoszenia albo
 - **2)** pomimo wniesienia sprzeciwu od zgłoszenia, albo
 - **3)** w sposób niezgodny z dokonanym zgłoszeniem.
@@ -907,10 +932,14 @@ source: pdf
 1. Decyzja, o której mowa w art. 43 ust. 1, wygasa po upływie 2 miesięcy od dnia jej doręczenia, jeżeli w tym terminie wojewódzki konserwator zabytków nie wyda decyzji:
 
 - **1)** nakazującej przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu, z określeniem terminu wykonania tych czynności albo
-- **2)** nakładającej obowiązek uzyskania pozwolenia wojewódzkiego konserwatora zabytków na prowadzenie wstrzymanych badań, prac, robót lub innych działań przy zabytku, przy czym wniosek o wydanie tego pozwolenia składa się w terminie nie dłuższym niż 7 dni od dnia doręczenia decyzji, albo 3) nakładającej obowiązek podjęcia określonych czynności w celu doprowadzenia wykonywanych badań, prac, robót lub innych działań przy zabytku do zgodności z zakresem i warunkami określonymi w pozwoleniu, wskazując termin wykonania tych czynności, albo [4) zakazującej prowadzenia wstrzymanych działań.] <4) zakazującej prowadzenia wstrzymanych działań, albo >
+- **2)** nakładającej obowiązek uzyskania pozwolenia wojewódzkiego konserwatora zabytków na prowadzenie wstrzymanych badań, prac, robót lub innych działań przy zabytku, przy czym wniosek o wydanie tego pozwolenia składa się w terminie nie dłuższym niż 7 dni od dnia doręczenia decyzji, albo
+- **3)** nakładającej obowiązek podjęcia określonych czynności w celu doprowadzenia wykonywanych badań, prac, robót lub innych działań przy zabytku do zgodności z zakresem i warunkami określonymi w pozwoleniu, wskazując termin wykonania tych czynności, albo
+- **4)** zakazującej prowadzenia wstrzymanych działań, albo
 - **5)** nakładającej obowiązek podjęcia określonych czynności w celu doprowadzenia zabytku do jak najlepszego stanu, wskazując termin wykonania tych czynności.
 
-1a. Wojewódzki konserwator zabytków wydaje decyzję w sprawie pozwolenia, o którym mowa w ust. 1 pkt 2, w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o wydanie tego pozwolenia. [2. W przypadku nieuzyskania pozwolenia, o którym mowa w ust. 1 pkt 2, albo niewykonania obowiązku określonego w ust. 1 pkt 3, wojewódzki konserwator zabytków wydaje decyzję nakazującą przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu, z określeniem terminu wykonania tych czynności.] <2. W przypadku nieuzyskania pozwolenia, o którym mowa w ust. 1 pkt 2, albo niewykonania obowiązku określonego w ust. 1 pkt 3, wojewódzki konserwator zabytków wydaje decyzję nakazującą przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu albo decyzję nakładającą obowiązek podjęcia określonych czynności w celu doprowadzenia zabytku do jak najlepszego stanu, z określeniem terminu wykonania tych czynności.>
+1a. Wojewódzki konserwator zabytków wydaje decyzję w sprawie pozwolenia, o którym mowa w ust. 1 pkt 2, w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o wydanie tego pozwolenia.
+
+2. W przypadku nieuzyskania pozwolenia, o którym mowa w ust. 1 pkt 2, albo niewykonania obowiązku określonego w ust. 1 pkt 3, wojewódzki konserwator zabytków wydaje decyzję nakazującą przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu albo decyzję nakładającą obowiązek podjęcia określonych czynności w celu doprowadzenia zabytku do jak najlepszego stanu, z określeniem terminu wykonania tych czynności.
 
 3. Po wykonaniu obowiązku, o którym mowa w ust. 1 pkt 3, wojewódzki konserwator zabytków wydaje pozwolenie na wznowienie wstrzymanych badań, prac, robót lub innych działań przy zabytku.
 
@@ -920,7 +949,9 @@ source: pdf
 - **2)** nakładającej obowiązek podjęcia określonych czynności w celu doprowadzenia zabytku do jak najlepszego stanu, wskazując termin wykonania tych czynności, albo
 - **3)** zakazującej dalszego prowadzenia wstrzymanych działań.
 
-4. Osoba, która dopuściła się naruszenia przepisów o zabytkach lub naruszyła zakres i warunki określone w pozwoleniu, jest obowiązana na swój koszt wykonać czynności nakazane w decyzji, o której mowa w [ust. 1 pkt 1 i 3] <ust. 1 pkt 1, 3 i 5>, ust. 2 albo ust. 3a pkt 1 i 2. <5. Decyzja, o której mowa w ust. 1, nie zwalnia z obowiązku uzyskania pozwoleń, o których mowa w art. 36 ust. 1, albo dokonania zgłoszeń, o których mowa w art. 36aa ust. 1, jeżeli są wymagane.
+4. Osoba, która dopuściła się naruszenia przepisów o zabytkach lub naruszyła zakres i warunki określone w pozwoleniu, jest obowiązana na swój koszt wykonać czynności nakazane w decyzji, o której mowa w ust. 1 pkt 1, 3 i 5, ust. 2 albo ust. 3a pkt 1 i 2.
+
+5. Decyzja, o której mowa w ust. 1, nie zwalnia z obowiązku uzyskania pozwoleń, o których mowa w art. 36 ust. 1, albo dokonania zgłoszeń, o których mowa w art. 36aa ust. 1, jeżeli są wymagane.
 
 6. Przepisy ust. 1 pkt 1, 2, 4 i 5 oraz ust. 1a, 2 i 4 stosuje się odpowiednio do decyzji, o której mowa w art. 43 ust. 1a.
 
@@ -928,11 +959,13 @@ source: pdf
 
 1. W przypadku gdy bez wymaganego pozwolenia wojewódzkiego konserwatora zabytków lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu wykonano przy zabytku wpisanym do rejestru:
 
-- **1)** prace konserwatorskie lub restauratorskie, 2) roboty budowlane,
-- **2a)** roboty górnicze, 2b) działania, o których mowa w art. 36 ust. 1 pkt 1b,
+- **1)** prace konserwatorskie lub restauratorskie,
+- **2)** roboty budowlane, 2a) roboty górnicze, 2b) działania, o których mowa w art. 36 ust. 1 pkt 1b,
 - **3)** badania konserwatorskie,
 - **4)** badania architektoniczne,
-- **5)** inne działania, o których mowa [w art. 36 ust. 1 pkt 6–8 i 10–12] <w art. 36 ust. 1 pkt 6 [, 8 i 12] <i 8>> – wojewódzki konserwator zabytków wydaje decyzję nakazującą właścicielowi albo jednostce organizacyjnej posiadającej zabytek w trwałym zarządzie albo posiadaczowi zabytku na terenach zamkniętych, o których mowa w art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019), na podstawie umowy, której przedmiotem jest oddanie nieruchomości do korzystania, albo użytkownikowi wieczystemu gruntu, na którym zabytek się znajduje, przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu, określając termin wykonania tych czynności, albo zobowiązującą właściciela albo jednostkę organizacyjną posiadającą zabytek w trwałym zarządzie, albo posiadacza zabytku na terenach zamkniętych, albo użytkownika wieczystego gruntu, na którym zabytek się znajduje, do doprowadzenia zabytku do jak najlepszego stanu we wskazany sposób i w określonym terminie. [1a. Jeżeli prace konserwatorskie lub restauratorskie, roboty budowlane, badania konserwatorskie, badania architektoniczne lub działania, o których mowa w art. 36 ust. 1 pkt 7, 8 i 10–12, wykonane przy zabytku wpisanym do rejestru bez wymaganego pozwolenia wojewódzkiego konserwatora zabytków lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu lub przemieszczenie zabytku nieruchomego wpisanego do rejestru bez wymaganego pozwolenia wojewódzkiego konserwatora zabytków, lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu, nie powodują jego zniszczenia, uszkodzenia lub nie skutkują niewłaściwym korzystaniem z zabytku i nie zachodzi potrzeba uporządkowania terenu, wojewódzki konserwator zabytków wydaje decyzję o odstąpieniu od nałożenia obowiązków, o których mowa w ust. 1. Wojewódzki konserwator zabytków może nałożyć obowiązek wykonania w określonym terminie, nie krótszym niż miesiąc, dokumentacji wykonanych prac, robót lub badań.] <1a. Jeżeli prace konserwatorskie lub restauratorskie, roboty budowlane, badania konserwatorskie, badania architektoniczne, roboty górnicze lub działania, o których mowa w art. 36 ust. 1 pkt 1b, 6 [, 8 i 12] <i 8>, wykonane przy zabytku wpisanym do rejestru bez wymaganego pozwolenia wojewódzkiego konserwatora zabytków lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu, nie powodują jego zniszczenia lub uszkodzenia lub innego uszczerbku dla wartości zabytku lub nie skutkują niewłaściwym korzystaniem z zabytku i nie zachodzi potrzeba uporządkowania terenu, wojewódzki konserwator zabytków wydaje decyzję o odstąpieniu od nałożenia obowiązków, o których mowa w ust. 1. Wojewódzki konserwator zabytków może w tej decyzji nałożyć obowiązek wykonania w określonym terminie, nie krótszym niż miesiąc, dokumentacji wykonanych prac, robót lub badań.>
+- **5)** inne działania, o których mowa w art. 36 ust. 1 pkt 6 [, 8 i 12] <i 8> – wojewódzki konserwator zabytków wydaje decyzję nakazującą właścicielowi albo jednostce organizacyjnej posiadającej zabytek w trwałym zarządzie albo posiadaczowi zabytku na terenach zamkniętych, o których mowa w art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019), na podstawie umowy, której przedmiotem jest oddanie nieruchomości do korzystania, albo użytkownikowi wieczystemu gruntu, na którym zabytek się znajduje, przywrócenie zabytku do poprzedniego stanu lub uporządkowanie terenu, określając termin wykonania tych czynności, albo zobowiązującą właściciela albo jednostkę organizacyjną posiadającą zabytek w trwałym zarządzie, albo posiadacza zabytku na terenach zamkniętych, albo użytkownika wieczystego gruntu, na którym zabytek się znajduje, do doprowadzenia zabytku do jak najlepszego stanu we wskazany sposób i w określonym terminie.
+
+1a. Jeżeli prace konserwatorskie lub restauratorskie, roboty budowlane, badania konserwatorskie, badania architektoniczne, roboty górnicze lub działania, o których mowa w art. 36 ust. 1 pkt 1b, 6 [, 8 i 12] <i 8>, wykonane przy zabytku wpisanym do rejestru bez wymaganego pozwolenia wojewódzkiego konserwatora zabytków lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu, nie powodują jego zniszczenia lub uszkodzenia lub innego uszczerbku dla wartości zabytku lub nie skutkują niewłaściwym korzystaniem z zabytku i nie zachodzi potrzeba uporządkowania terenu, wojewódzki konserwator zabytków wydaje decyzję o odstąpieniu od nałożenia obowiązków, o których mowa w ust. 1. Wojewódzki konserwator zabytków może w tej decyzji nałożyć obowiązek wykonania w określonym terminie, nie krótszym niż miesiąc, dokumentacji wykonanych prac, robót lub badań.
 
 2. W przypadku gdy bez wymaganego pozwolenia ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego lub w sposób odbiegający od zakresu i warunków określonych w pozwoleniu wykonano przy zabytku wpisanym na Listę Skarbów Dziedzictwa prace konserwatorskie, restauratorskie, badania konserwatorskie, lub wykonano inne działania polegające na:
 
@@ -940,7 +973,9 @@ source: pdf
 - **2)** zmianie przeznaczenia tego zabytku lub sposobu korzystania z niego,
 - **3)** podejmowaniu innych, niż określone w art. 43 ust. 1 pkt 1 czynności, które mogłyby prowadzić do zmiany wyglądu tego zabytku – minister właściwy do spraw kultury i ochrony dziedzictwa narodowego wydaje decyzję nakazującą przywrócenie zabytku do poprzedniego stanu, określając termin wykonania tej czynności, albo zobowiązującą do doprowadzenia zabytku do jak najlepszego stanu we wskazany sposób i w określonym terminie.
 
-3. (uchylony) <4. Przepisy ust. 1 i 1a stosuje się odpowiednio w przypadku zrealizowania działań, o których mowa w art. 36aa ust. 1, bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu od zgłoszenia, albo w sposób niezgodny z dokonanym zgłoszeniem.
+3. (uchylony)
+
+4. Przepisy ust. 1 i 1a stosuje się odpowiednio w przypadku zrealizowania działań, o których mowa w art. 36aa ust. 1, bez wymaganego zgłoszenia albo pomimo wniesienia sprzeciwu od zgłoszenia, albo w sposób niezgodny z dokonanym zgłoszeniem.
 
 5. Decyzja, o której mowa w ust. 1, nie zwalnia z obowiązku uzyskania pozwoleń, o których mowa w art. 36 ust. 1, albo dokonania zgłoszeń, o których mowa w art. 36aa ust. 1, jeżeli są wymagane.
 
@@ -962,7 +997,9 @@ source: pdf
 
 3. Wojewódzki konserwator zabytków może wstrzymać wykonanie pozwolenia, o którym mowa w art. 36 ust. 1, jeżeli zachodzi prawdopodobieństwo zmiany lub cofnięcia tego pozwolenia.
 
-4. Postanowienie o wstrzymaniu wykonania pozwolenia, o którym mowa w art. 36 ust. 1, wygasa po upływie 3 miesięcy od dnia jego doręczenia, jeżeli w tym terminie wojewódzki konserwator zabytków nie wyda decyzji o zmianie lub cofnięciu tego pozwolenia. <5. Wojewódzki konserwator zabytków może wydać decyzję o wstrzymaniu działań, o których mowa w art. 36aa ust. 1, wykonywanych na podstawie zgłoszenia, jeżeli w trakcie ich wykonywania wystąpiły nowe fakty lub okoliczności, mogące doprowadzić do uszkodzenia lub zniszczenia zabytku.
+4. Postanowienie o wstrzymaniu wykonania pozwolenia, o którym mowa w art. 36 ust. 1, wygasa po upływie 3 miesięcy od dnia jego doręczenia, jeżeli w tym terminie wojewódzki konserwator zabytków nie wyda decyzji o zmianie lub cofnięciu tego pozwolenia.
+
+5. Wojewódzki konserwator zabytków może wydać decyzję o wstrzymaniu działań, o których mowa w art. 36aa ust. 1, wykonywanych na podstawie zgłoszenia, jeżeli w trakcie ich wykonywania wystąpiły nowe fakty lub okoliczności, mogące doprowadzić do uszkodzenia lub zniszczenia zabytku.
 
 6. Decyzja, o której mowa w ust. 5, wygasa, jeżeli w terminie 2 miesięcy od dnia jej doręczenia wojewódzki konserwator zabytków nie wyda decyzji nakazującej uzyskanie pozwolenia na wstrzymane działania, o których mowa w art. 36aa ust. 1.
 
@@ -1666,7 +1703,17 @@ source: pdf
 
 2. Karę pieniężną, o której mowa w ust. 1, nakłada w drodze decyzji organ ochrony zabytków, któremu uniemożliwiono lub utrudniono dostęp do zabytku.
 
-**Art. 107d.** [1. Kto bez pozwolenia wojewódzkiego konserwatora zabytków podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–5, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.] <1. Kto bez pozwolenia wojewódzkiego konserwatora zabytków podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–1b i 3–5, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.> [2. Kto podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–5, niezgodnie z zakresem lub warunkami określonymi w pozwoleniu wojewódzkiego konserwatora zabytków, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.] <2. Kto podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–1b i 3– 5, niezgodnie z zakresem lub warunkami określonymi w pozwoleniu wojewódzkiego konserwatora zabytków, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.> 3. Kto bez pozwolenia ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego podejmuje działania, o których mowa w art. 36 ust. 1a, podlega karze pieniężnej w wysokości od 500 do 500 000 zł. 4. Kto podejmuje działania, o których mowa w art. 36 ust. 1a, niezgodnie z zakresem lub warunkami określonymi w pozwoleniu ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, podlega karze pieniężnej w wysokości od 500 do 500 000 zł. 5. Karę pieniężną, o której mowa w ust. 1–4, nakłada w drodze decyzji organ ochrony zabytków, który wydał pozwolenie bądź był właściwy do wydania pozwolenia.
+**Art. 107d.**
+
+1. Kto bez pozwolenia wojewódzkiego konserwatora zabytków podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–1b i 3–5, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.
+
+2. Kto podejmuje działania, o których mowa w art. 36 ust. 1 pkt 1–1b i 3–5, niezgodnie z zakresem lub warunkami określonymi w pozwoleniu wojewódzkiego konserwatora zabytków, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.
+
+3. Kto bez pozwolenia ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego podejmuje działania, o których mowa w art. 36 ust. 1a, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.
+
+4. Kto podejmuje działania, o których mowa w art. 36 ust. 1a, niezgodnie z zakresem lub warunkami określonymi w pozwoleniu ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, podlega karze pieniężnej w wysokości od 500 do 500 000 zł.
+
+5. Karę pieniężną, o której mowa w ust. 1–4, nakłada w drodze decyzji organ ochrony zabytków, który wydał pozwolenie bądź był właściwy do wydania pozwolenia.
 
 **Art. 107da.**
 

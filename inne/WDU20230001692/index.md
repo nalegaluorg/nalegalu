@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-06-16 |
 | Data wydania | 2023-08-24 |
-| Ostatnia zmiana | 2024-10-04 |
+| Ostatnia zmiana | 2026-12-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001692) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1692/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -38,10 +38,10 @@ source: pdf
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
 - **1)** Fundusz – Narodowy Fundusz Zdrowia;
-- **2)** personel – osoby udzielające świadczeń opieki zdrowotnej na rzecz podmiotu wykonującego działalność leczniczą na podstawie stosunku pracy lub innego niż stosunek pracy stosunku prawnego: poz. 1234);
-    - **a)** osoby wykonujące zawód medyczny w rozumieniu art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2023 r. poz. 991 i 1675) – w zakresie, w jakim uczestniczą w udzielaniu świadczeń opieki zdrowotnej,
+- **2)** personel – osoby udzielające świadczeń opieki zdrowotnej na rzecz podmiotu wykonującego działalność leczniczą na podstawie stosunku pracy lub innego niż stosunek pracy stosunku prawnego: poz. 991 i 1675) – w zakresie, w jakim uczestniczą w udzielaniu świadczeń opieki zdrowotnej,
+    - **a)** osoby wykonujące zawód medyczny w rozumieniu art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2023 r.
     - **b)** osoby inne niż wymienione w lit. a, które uzyskały fachowe kwalifikacje do udzielania świadczeń opieki zdrowotnej – w zakresie, w jakim uczestniczą w udzielaniu świadczeń opieki zdrowotnej,
-    - **c)** farmaceutów – w zakresie, w jakim uczestniczą w udzielaniu świadczeń opieki farmaceutycznej, o których mowa w art. 4 ust. 2 ustawy z dnia 10 grudnia 2020 r. o zawodzie farmaceuty (Dz. U. z 2022 r. poz. 1873 oraz z 2023 r.
+    - **c)** farmaceutów – w zakresie, w jakim uczestniczą w udzielaniu świadczeń opieki farmaceutycznej, o których mowa w art. 4 ust. 2 ustawy z dnia 10 grudnia 2020 r. o zawodzie farmaceuty (Dz. U. z 2022 r. poz. 1873 oraz z 2023 r. poz. 1234);
 
 - **3)** podmiot wykonujący działalność leczniczą – podmiot wykonujący działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
 - **4)** rodzaj działalności leczniczej – rodzaj działalności leczniczej, o którym mowa w art. 8 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
@@ -237,7 +237,7 @@ source: pdf
 
 **Art. 15.**
 
-1. Na wniosek podmiotu wnioskującego, któremu wydano autoryzację, autoryzacja może być zmieniona przez dodanie zakresów świadczeń. Przepisy art. 7–14 stosuje się odpowiednio.
+1. Na wniosek podmiotu wnioskującego, któremu wydano autoryzację, autoryzacja może być zmieniona przez dodanie zakresów świadczeń. Przepisy art. 7– 14 stosuje się odpowiednio.
 
 2. Zmiana, o której mowa w ust. 1, nie skutkuje zmianą okresu, na który wydano autoryzację.
 
@@ -323,7 +323,7 @@ source: pdf
 
 5. Minister właściwy do spraw zdrowia ogłasza, w drodze obwieszczenia, w dzienniku urzędowym ministra właściwego do spraw zdrowia standardy akredytacyjne dla rodzaju działalności leczniczej albo zakresu świadczeń w podziale na działy tematyczne, mając na celu stałe podnoszenie jakości i bezpieczeństwa udzielanych świadczeń opieki zdrowotnej w oparciu o systematyczną analizę funkcjonowania podmiotów udzielających świadczeń opieki zdrowotnej.
 
-6. Standardy akredytacyjne stosuje się do wniosków o udzielenie akredytacji złożonych po upływie 12 miesięcy od dnia zamieszczenia tych standardów w dzienniku urzędowym ministra właściwego do spraw zdrowia.
+6. Standardy akredytacyjne stosuje się do wniosków o udzielenie akredytacji złożonych po upływie 4 miesięcy od dnia zamieszczenia tych standardów w dzienniku urzędowym ministra właściwego do spraw zdrowia.
 
 **Art. 23.** Minister właściwy do spraw zdrowia publikuje w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego ministra listę podmiotów wykonujących działalność leczniczą:
 
@@ -336,6 +336,8 @@ source: pdf
 1. Standardy akredytacyjne podlegają analizie Rady Akredytacyjnej nie rzadziej niż raz na 5 lat od dnia ich ogłoszenia w zakresie konieczności ich aktualizacji.
 
 2. Do aktualizacji standardów akredytacyjnych stosuje się odpowiednio przepisy art. 22.
+
+3. W przypadku aktualizacji standardów akredytacyjnych podmiot wnioskujący o udzielenie akredytacji może złożyć wniosek o jej udzielenie z pominięciem terminu, o którym mowa w art. 22 ust. 6.
 
 **Art. 25.**
 
@@ -828,9 +830,9 @@ source: pdf
 
 7. Zmiany wymogów dotyczących wspólnych i bezpiecznych otwartych standardów komunikacji wprowadza się na zasadach określonych w ust. 2–6, przy czym usługodawcy oraz dostawcy usług informatycznych mają obowiązek stosować zmienione wymogi w terminie wyznaczonym przez ministra właściwego do spraw zdrowia, nie krótszym niż 1 miesiąc od dnia ich zamieszczenia w Biuletynie Informacji Publicznej urzędu obsługującego ministra właściwego do spraw zdrowia.”;
 
-- **2)** w art. 19:
+- **2)** w art. 19: o działalności leczniczej, Narodowego Funduszu Zdrowia, innych jednostek podległych lub nadzorowanych przez ministra właściwego do spraw zdrowia albo medycznych towarzystw naukowych.”,
     - **a)** w ust. 1 w pkt 4 dodaje się przecinek i dodaje się pkt 5 w brzmieniu: „5) monitorowania jakości świadczeń opieki zdrowotnej udzielanych w podmiotach wykonujących działalność leczniczą”,
-    - **b)** ust. 1b otrzymuje brzmienie: „1b. Utworzenie rejestru medycznego, o którym mowa w ust. 1, może nastąpić na wniosek podmiotu wykonującego działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, Narodowego Funduszu Zdrowia, innych jednostek podległych lub nadzorowanych przez ministra właściwego do spraw zdrowia albo medycznych towarzystw naukowych.”,
+    - **b)** ust. 1b otrzymuje brzmienie: „1b. Utworzenie rejestru medycznego, o którym mowa w ust. 1, może nastąpić na wniosek podmiotu wykonującego działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r.
     - **c)** uchyla się ust. 3 i 4,
     - **d)** ust. 4b otrzymuje brzmienie: „4b. Udzielając dotacji celowej, o której mowa w ust. 4a pkt 2, minister właściwy do spraw zdrowia kieruje się kryteriami przejrzystości, racjonalności i efektywności funkcjonowania rejestru medycznego.”,
     - **e)** po ust. 7 dodaje się ust. 7a–7d w brzmieniu: „7a. Podmiot prowadzący rejestr medyczny określony w przepisach wydanych na podstawie art. 20 ust. 1 publikuje na swojej stronie internetowej do końca pierwszego kwartału roku dane:

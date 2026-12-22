@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-07 |
 | Data wydania | 2025-11-20 |
-| Ostatnia zmiana | 2026-01-20 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001584) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1584/text.pdf) |
 
 **Art. 1.** Minister Sprawiedliwości prowadzi w systemie teleinformatycznym Krajowy Rejestr Zadłużonych, zwany dalej „Rejestrem”.

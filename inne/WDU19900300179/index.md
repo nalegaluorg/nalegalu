@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1990-04-06 |
 | Data wydania | 1990-05-10 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19900300179) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1990/179/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -33,7 +33,9 @@ source: pdf
 
 1. Tworzy się Policję jako umundurowaną i uzbrojoną formację służącą społeczeństwu i przeznaczoną do ochrony bezpieczeństwa ludzi oraz do utrzymywania bezpieczeństwa i porządku publicznego.
 
-1a. Nazwa „Policja” przysługuje wyłącznie formacji, o której mowa w ust. 1.
+1a. Nazwa „Policja” i znak graficzny Policji przysługują wyłącznie formacji, o której mowa w ust. 1.
+
+1b. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, wzór znaku graficznego Policji i sposób używania tego znaku, mając na względzie stworzenie spójnego systemu identyfikacji wizualnej Policji.
 
 2. Do podstawowych zadań Policji należą:
 
@@ -77,7 +79,8 @@ source: pdf
 - **4)** prewencyjną;
 - **5)** kontrterrorystyczną;
 - **6)** zwalczania cyberprzestępczości;
-- **7)** wspomagającą.
+- **7)** wspomagającą;
+- **8)** lotniczą, zwaną dalej „Lotnictwem Policji”.
 
 2. W skład Policji wchodzi policja sądowa. Szczegółowy zakres zadań i zasady organizacji policji sądowej określa, w drodze rozporządzenia, minister właściwy do spraw wewnętrznych, w porozumieniu z ministrem właściwym do spraw sprawiedliwości.
 
@@ -89,7 +92,7 @@ source: pdf
 
 3b. (uchylony)
 
-4. Komendant Główny Policji, za zgodą ministra właściwego do spraw wewnętrznych, może powoływać, w uzasadnionych przypadkach, inne niż wymienione w ust. 1 rodzaje służb, określając ich właściwość terytorialną, organizację i zakres działania.
+4. (uchylony)
 
 **Art. 4a.** (uchylony)
 
@@ -353,7 +356,8 @@ source: pdf
 - **11)** strukturę organizacyjną i etatową samodzielnych pododdziałów kontrterrorystycznych Policji;
 - **12)** szczegółowe warunki odbywania doskonalenia zawodowego dla służby kontrterrorystycznej;
 - **13)** organizację i zakres działania oraz zasady współdziałania CBZC z innymi jednostkami organizacyjnymi Policji;
-- **14)** organizację i zakres działania CLKP oraz zasady współdziałania z innymi jednostkami organizacyjnymi Policji.
+- **14)** organizację i zakres działania CLKP oraz zasady współdziałania z innymi jednostkami organizacyjnymi Policji;
+- **15)** organizację i zakres działania Lotnictwa Policji.
 
 2. Komendant wojewódzki Policji określa właściwość terytorialną komisariatów Policji na terenie swojego działania.
 
@@ -794,7 +798,7 @@ source: pdf
 
 **Art. 15aj.**
 
-1. Osobie, wobec której wydano nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, oraz prokuratorowi przysługuje zażalenie do sądu rejonowego, do którego należy rozpoznawanie spraw z zakresu przeciwdziałania przemocy domowej. Zażalenie wnosi się w terminie 3 dni od dnia doręczenia nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu, o czym należy osobę stosującą przemoc domową pouczyć przy doręczeniu. W zażaleniu można domagać się zbadania prawidłowości prowadzenia czynności, zasadności oraz legalności wydanego nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu. W zakresie nieuregulowanym do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania cywilnego o postępowaniu nieprocesowym, z tym że nie stosuje się przepisu art. 373 tego Kodeksu.
+1. Osobie, wobec której wydano nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, oraz prokuratorowi przysługuje zażalenie do sądu rejonowego, do którego należy rozpoznawanie spraw z zakresu przeciwdziałania przemocy domowej. Zażalenie wnosi się w terminie 3 dni od dnia doręczenia nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu, o czym należy osobę stosującą przemoc domową pouczyć przy doręczeniu. W zażaleniu można domagać się zbadania prawidłowości prowadzenia czynności, zasadności oraz legalności wydanego nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu. W zakresie nieuregulowanym do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania cywilnego o postępowaniu nieprocesowym, z tym że nie stosuje się przepisu art. 373¹ tego Kodeksu.
 
 1a. Zażalenie wnosi się do sądu rejonowego właściwego ze względu na miejsce położenia wspólnie zajmowanego mieszkania. W przypadku gdy osoba stosująca przemoc domową, wobec której wydano zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, nie mieszka wspólnie z osobą doznającą tej przemocy, zażalenie wnosi się do sądu rejonowego właściwego ze względu na miejsce zamieszkania osoby doznającej przemocy domowej.
 
@@ -802,7 +806,7 @@ source: pdf
 
 3. Sąd uchyla zaskarżony nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu w przypadku stwierdzenia jego bezzasadności lub nielegalności, o czym niezwłocznie zawiadamia osobę, wobec której zostały one wydane, osobę doznającą przemocy domowej, prokuratora, właściwą jednostkę organizacyjną Policji oraz zespół interdyscyplinarny, o którym mowa w ustawie o przeciwdziałaniu przemocy domowej, a gdy czynności podejmował sąd opiekuńczy – także ten sąd.
 
-3a. Jeżeli jest to niezbędne dla zapewnienia szybkości postępowania, sąd może dokonywać doręczeń przez Policję. Do doręczeń stosuje się odpowiednio przepis art. 560 Kodeksu postępowania cywilnego.
+3a. Jeżeli jest to niezbędne dla zapewnienia szybkości postępowania, sąd może dokonywać doręczeń przez Policję. Do doręczeń stosuje się odpowiednio przepis art. 560⁶ Kodeksu postępowania cywilnego.
 
 4. W przypadku stwierdzenia bezzasadności, nielegalności lub nieprawidłowości nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu sąd zawiadamia o tym przełożonego policjanta, który wydał nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu.
 
@@ -943,6 +947,16 @@ source: pdf
 
 9. Osobie, o której mowa w art. 15 ust. 1 pkt 9 lit. a, odmawiającej poddania się sprawdzeniu prewencyjnemu, o którym mowa w art. 15 ust. 1 pkt 9, można odmówić wstępu na teren obiektów lub obszarów ochranianych przez Policję lub na imprezę masową zabezpieczaną przez Policję, jak również uniemożliwić udział w zgromadzeniu.
 
+**Art. 15h.**
+
+1. Komendant CBŚP lub osoba przez niego upoważniona po otrzymaniu prośby od państwa strony Konwencji Narodów Zjednoczonych o zwalczaniu nielegalnego obrotu środkami odurzającymi i substancjami psychotropowymi, sporządzonej w Wiedniu dnia 20 grudnia 1988 r. (Dz. U. z 1995 r. poz. 69) o potwierdzenie rejestracji statku, który okazał polską banderę lub znaki rejestracyjne, potwierdza tę rejestrację w rejestrze okrętowym, o którym mowa w tytule II dziale II ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309), lub w zbiorach danych prowadzonych przez inne służby, instytucje państwowe oraz organy władzy publicznej.
+
+2. Po potwierdzeniu rejestracji statku Komendant CBŚP lub osoba przez niego upoważniona może zezwolić stronie konwencji, o której mowa w ust. 1, na:
+
+- **1)** wejście na pokład statku;
+- **2)** dokonanie czynności przeszukania statku;
+- **3)** dokonanie innych czynności wobec statku, osób oraz ładunku – w przypadku potwierdzenia przemytu środków odurzających lub substancji psychotropowych w rozumieniu przepisów ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939 oraz z 2026 r. poz. 1004).
+
 **Art. 16.**
 
 1. W przypadkach, o których mowa w art. 11 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), policjanci mogą użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1–13 i 17–23 tej ustawy, lub wykorzystać te środki.
@@ -1033,7 +1047,7 @@ source: pdf
 - **8)** ściganych na mocy umów międzynarodowych ratyfikowanych za uprzednią zgodą wyrażoną w ustawie, określonych w polskiej ustawie karnej,
 - **9)** o których mowa w pkt 1–8 lub, o których mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego – w celu ujawnienia mienia zagrożonego przepadkiem w związku z tymi przestępstwami – gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, sąd okręgowy może, w drodze postanowienia, zarządzić kontrolę operacyjną, na pisemny wniosek Komendanta Głównego Policji, Komendanta CBŚP, Komendanta BSWP albo Komendanta CBZC, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, albo na pisemny wniosek komendanta wojewódzkiego Policji, złożony po uzyskaniu pisemnej zgody prokuratora okręgowego właściwego ze względu na siedzibę składającego wniosek organu Policji.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie właściwego prokuratora, o którym mowa w ust. 1, lub sądu organ Policji załącza do wniosku, w całości albo we wskazanym przez prokuratora lub sąd zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Postanowienie, o którym mowa w ust. 1, wydaje sąd okręgowy właściwy miejscowo ze względu na siedzibę składającego wniosek organu Policji.
 
@@ -1069,7 +1083,7 @@ source: pdf
 
 9a. Komendant Główny Policji, Komendant CBŚP, Komendant BSWP, Komendant CBZC albo komendant wojewódzki Policji może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 8 i 9, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
 
-10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 8 i 9, sąd uzasadnia.
 
 10a. Wnioski, postanowienia, pisemne zgody i zarządzenia, o których mowa w ust. 1, 3, 8 i 9, w odniesieniu do spraw realizowanych przez BSWP, Komendant BSWP przekazuje do wiadomości Inspektorowi Nadzoru Wewnętrznego.
 
@@ -1081,7 +1095,9 @@ source: pdf
 
 13. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-14. Organ Policji, o którym mowa w ust. 1, informuje właściwego prokuratora o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli.
+14. Organ Policji, o którym mowa w ust. 1, informuje sąd oraz właściwego prokuratora, o którym mowa w ust. 1, o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+14a. Sąd okręgowy oraz właściwy prokurator, o którym mowa w ust. 1, w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 7 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i prokurator uzasadniają postanowienie. Na postanowienie sądu właściwemu prokuratorowi, o którym mowa w ust. 1, oraz organowi Policji, który stosował kontrolę operacyjną, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 15. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Komendant Główny Policji, Komendant CBŚP, Komendant BSWP, Komendant CBZC albo komendant wojewódzki Policji przekazuje prokuratorowi, o którym mowa w ust. 1, wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
 
@@ -1099,7 +1115,7 @@ source: pdf
 
 15i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 15g pkt 2, prokuratorowi przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-15j. Organ Policji jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Organ Policji niezwłocznie informuje prokuratora, o którym mowa w ust. 15g, o zniszczeniu tych materiałów.
+15j. Organ Policji jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach organ Policji może ten termin przedłużyć o kolejne 3 miesiące. Organ Policji niezwłocznie informuje sąd, o którym mowa w ust. 15h, oraz prokuratora, o którym mowa w ust. 15g, o zniszczeniu tych materiałów.
 
 16. Osobie, wobec której kontrola operacyjna była stosowana, nie udostępnia się materiałów zgromadzonych podczas trwania tej kontroli. Przepis nie narusza uprawnień wynikających z art. 321 Kodeksu postępowania karnego.
 
@@ -1113,18 +1129,13 @@ source: pdf
 
 17. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza organ Policji, który wnioskował o zarządzenie kontroli operacyjnej.
 
-17a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 17, organ Policji jest obowiązany do niezwłocznego poinformowania prokuratora, o którym mowa w ust. 1.
+17a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 17, organ Policji niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz właściwego prokuratora, o którym mowa w ust. 1.
 
 18. (uchylony)
 
 19. (uchylony)
 
-20. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 8 i 9 – przysługuje zażalenie organowi Policji, który złożył wniosek o wydanie tego postanowienia;
-- **2)** ust. 3 – przysługuje zażalenie właściwemu prokuratorowi, o którym mowa w ust.
-
-1. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
+20. Na postanowienia sądu, o których mowa w ust. 1, 3, 8 i 9, właściwemu prokuratorowi, o którym mowa w ust. 1, oraz organowi Policji, który złożył wniosek o wydanie tego postanowienia, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 21. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, sposób sporządzania dokumentacji w związku z zarządzeniem kontroli operacyjnej, dokumentowania kontroli operacyjnej, przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania, kopiowania i niszczenia materiałów uzyskanych podczas tej kontroli, zakres danych gromadzonych w rejestrach, o których mowa w ust. 16a–16c, oraz wzory stosowanych druków i rejestrów, mając na względzie potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów.
 
@@ -1795,11 +1806,46 @@ source: pdf
 
 **Art. 22b.**
 
-1. W czasie wykonywania zadań określonych w ustawie jednostki pływające Policji podnoszą, niezależnie od bandery, flagę Policji.
+1. W czasie wykonywania zadań określonych w ustawie jednostki pływające Policji podnoszą, niezależnie od bandery, flagę Policji będącą znakiem przynależności tej jednostki do Policji.
 
-2. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, wzór flagi Policji, okoliczności i warunki jej podnoszenia oraz sposób oznakowania jednostek pływających i statków powietrznych, a także znaki rozpoznawcze używane na nich przez Policję w nocy, uwzględniając sposób umieszczenia bandery i flagi na jednostkach pływających, ze wskazaniem, które z nich podnoszą flagę Policji, oraz oznakowania statków powietrznych Policji, z ustaleniem, które z nich oznakowuje się symbolem Policji.
+2. Jednostki pływające Policji oznakowuje się:
 
-#### Rozdział 4
+- **1)** numerem rejestracyjnym;
+- **2)** napisem „POLICJA”;
+- **3)** barwami.
+
+3. Nie umieszcza się bandery i flagi Policji na jednostkach pływających Policji, na których ze względów konstrukcyjnych nie jest to możliwe.
+
+4. W czasie wykonywania czynności operacyjno-rozpoznawczych lub w związku z wykonywaniem tych czynności albo w przypadku wymagającym zapewnienia niejawnego charakteru podejmowanych czynności jednostka pływająca Policji może nie spełniać wymogów określonych w ust. 1 i 2.
+
+5. W czasie wykonywania przez jednostki pływające Policji zadań w nocy oraz w warunkach ograniczonej widoczności jednostki te używają znaków rozpoznawczych.
+
+6. Numer rejestracyjny jednostce pływającej Policji nadaje kierownik jednostki organizacyjnej Policji, na stanie której znajduje się ta jednostka pływająca.
+
+**Art. 22c.**
+
+1. Statki powietrzne Lotnictwa Policji oznakowuje się w sposób wskazujący, że są statkami powietrznymi lotnictwa służb porządku publicznego wykorzystywanymi przez Policję, przez umieszczenie na nich:
+
+- **1)** znaku polskiej przynależności państwowej statku powietrznego;
+- **2)** znaku rejestracyjnego;
+- **3)** napisu „POLICJA”;
+- **4)** znaku graficznego Policji.
+
+2. Statek powietrzny Lotnictwa Policji, jeżeli jest to uzasadnione charakterem wykonywanych zadań, może być oznakowany z wykorzystaniem kolorystyki umożliwiającej jego podwyższone maskowanie.
+
+3. W czasie wykonywania czynności operacyjno-rozpoznawczych lub w związku z wykonywaniem tych czynności albo w przypadku wymagającym zapewnienia niejawnego charakteru podejmowanych czynności statek powietrzny Lotnictwa Policji może nie spełniać wymogów określonych w ust. 1.
+
+4. Bezzałogowy statek powietrzny używany przez Policję oznakowuje się w sposób określony w rozporządzeniu wykonawczym Komisji (UE) 2019/947 z dnia 24 maja 2019 r. w sprawie przepisów i procedur dotyczących eksploatacji bezzałogowych statków powietrznych (Dz. Urz. UE L 152 z 11.06.2019, str. 45, z późn. zm. ).
+
+**Art. 22d.** Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia:
+
+- **1)** wzór flagi Policji,
+- **2)** okoliczności podnoszenia bandery i flagi Policji,
+- **3)** barwy i sposób oznakowania jednostek pływających Policji oraz sposób oznakowania statków powietrznych Lotnictwa Policji,
+- **4)** sposób nadawania numerów rejestracyjnych jednostek pływających Policji przez kierowników jednostek organizacyjnych Policji,
+- **5)** znaki rozpoznawcze używane przez jednostki pływające Policji w czasie wykonywania zadań w nocy oraz w warunkach ograniczonej widoczności – uwzględniając konieczność szybkiej identyfikacji jednostek pływających Policji i statków powietrznych Lotnictwa Policji oraz mając na względzie konieczność prawidłowego i bezpiecznego oznakowania jednostek pływających Policji i statków powietrznych Lotnictwa Policji.
+
+#### Rozdział 4 (uchylony)
 
 #### Rozdział 5 Służba w Policji
 
@@ -1856,7 +1902,7 @@ source: pdf
 
 11. W przypadku kandydata ubiegającego się o przyjęcie do służby:
 
-- **1)** w charakterze członka personelu lotniczego w specjalnościach:
+- **1)** w Lotnictwie Policji w specjalnościach:
     - **a)** pilota, posiadającego odpowiednie uprawnienia i kwalifikacje lotnicze do pilotowania statków powietrznych,
     - **b)** mechanika lotniczego, posiadającego specjalistyczne wykształcenie niezbędne do obsługi technicznej statków powietrznych,
 
@@ -2089,9 +2135,13 @@ source: pdf
 
 4. Kandydat do służby kontraktowej nieposiadający wykształcenia średniego lub średniego branżowego może być mianowany na stanowisko w korpusie szeregowych Policji, jeżeli postępowanie kwalifikacyjne wykaże posiadanie przez niego specjalistycznych kwalifikacji, uprawnień lub umiejętności pożądanych ze względu na potrzeby kadrowe Policji.
 
-5. Przyjęcie do służby w Policji na okres służby kontraktowej następuje po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 25 ust. 2, a w przypadku policjanta zwolnionego ze służby w Policji – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa odpowiednio w art. 25 ust. 13–14.
+5. Przyjęcie do służby w Policji na okres służby kontraktowej następuje:
 
-6. Do postępowania kwalifikacyjnego, o którym mowa w ust. 5, stosuje się odpowiednio art. 25 ust. 3, 4, 7, 17 pkt 6 i 7, ust. 19 i 21–22.
+- **1)** po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 25 ust. 2;
+- **2)** w przypadku kandydata zwolnionego ze służby w Policji – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa odpowiednio w art. 25 ust. 13– 14;
+- **3)** w przypadku kandydata ubiegającego się o przyjęcie do Lotnictwa Policji – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 25 ust. 11 pkt 1.
+
+6. Do postępowania kwalifikacyjnego, o którym mowa w ust. 5, stosuje się odpowiednio art. 25 ust. 3, 4, 7, 17, 19 i 21–22.
 
 7. Kontrakt zawiera się na okres od 3 do 5 lat. Zawarcie kontraktu z tą samą osobą może nastąpić najwyżej dwukrotnie.
 
@@ -2259,7 +2309,7 @@ source: pdf
 
 **Art. 33b.**
 
-1. Przełożony, o którym mowa w art. 32 ust. 1, realizuje w stosunku do policjanta pełniącego służbę w formie zdalnej obowiązki określone w art. 71a–71d w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Przełożony, o którym mowa w art. 32 ust. 1, realizuje w stosunku do policjanta pełniącego służbę w formie zdalnej obowiązki określone w art. 71a–71d w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Przełożony, o którym mowa w art. 32 ust. 1, lub osoba przez niego upoważniona przed rozpoczęciem przez policjanta służby pełnionej w formie zdalnej przekazują policjantowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -3370,7 +3420,7 @@ source: pdf
 
 1. Za stan bezpieczeństwa i higieny służby w stosunku do podległych policjantów odpowiadają Komendant Główny Policji, Komendant CBŚP, Komendant BSWP, Komendant CBZC, Dyrektor CLKP, komendanci wojewódzcy Policji, Komendant Stołeczny Policji, komendanci powiatowi (miejscy) Policji, komendanci rejonowi Policji, Komendant-Rektor Akademii Policji w Szczytnie i komendanci szkół policyjnych.
 
-2. W przypadku policjantów odbywających szkolenia zawodowe lub doskonalenie zawodowe centralne w Policji za stan bezpieczeństwa i higieny służby odpowiadają Komendant-Rektor Akademii Policji w Szczytnie, komendanci szkół policyjnych i kierownik ośrodka szkolenia, realizując obowiązki, o których mowa w art. 207 § 2 pkt 1–6, art. 207 1 , art. 209 § 1–3, art. 209 2 , art. 214, art. 215, art. 237 i art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanej dalej „Kodeksem pracy”.
+2. W przypadku policjantów odbywających szkolenia zawodowe lub doskonalenie zawodowe centralne w Policji za stan bezpieczeństwa i higieny służby odpowiadają Komendant-Rektor Akademii Policji w Szczytnie, komendanci szkół policyjnych i kierownik ośrodka szkolenia, realizując obowiązki, o których mowa w art. 207 § 2 pkt 1–6, art. 207¹, art. 209¹ § 1–3, art. 209², art. 214, art. 215, art. 237⁴ i art. 237⁶ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanej dalej „Kodeksem pracy”.
 
 3. Za pracodawcę, w rozumieniu przepisów działu dziesiątego Kodeksu pracy, a także przepisów wykonawczych wydanych na jego podstawie, w stosunku do podległych policjantów uważa się przełożonych wymienionych w ust. 1.
 
@@ -3378,9 +3428,9 @@ source: pdf
 
 5. Policjant jest obowiązany do przestrzegania przepisów i zasad bezpieczeństwa i higieny służby.
 
-6. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228 § 1 i 2, art. 229 § 1–1 , 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230 § 2, art. 232, art. 234 § 1–3 , art. 235–235 , art. 237–237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 3, art. 237 § 4 oraz art. 237 § 4.
+6. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230 § 2, art. 232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237⁹ § 3, art. 237¹¹ § 4 oraz art. 237¹¹a § 4.
 
-7. Przepisów art. 209 2 , art. 209 3 , art. 210 § 1–5 i art. 226 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez policjanta zadań określonych w:
+7. Przepisów art. 209², art. 209³, art. 210 § 1–5 i art. 226 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez policjanta zadań określonych w:
 
 - **1)** art. 1 ust. 2 pkt 1–4 oraz 6;
 - **2)** art. 1 ust. 2 pkt 7 i ust. 3, jeżeli charakter tych działań ma związek z zadaniami określonymi w pkt 1.
@@ -3508,7 +3558,7 @@ source: pdf
     - **c)** w służbie kandydackiej;
 
 - **2)** w służbie kandydackiej przebywającemu na urlopie lub pełnodobowej przepustce;
-- **3)** w przypadku skierowania policjanta zaliczonego do personelu latającego do wykonywania lotów poza miejsce stałej dyslokacji na czas powyżej 8 godzin.
+- **3)** w przypadku skierowania policjanta zaliczonego do personelu lotniczego Lotnictwa Policji do wykonywania lotów poza miejsce stałej dyslokacji na czas powyżej 8 godzin.
 
 8. Policjant, któremu przysługuje wyżywienie w naturze lub świadczenie pieniężne w zamian za wyżywienie z kilku tytułów, otrzymuje wyżywienie w naturze albo świadczenie pieniężne w zamian za wyżywienie tylko z jednego tytułu według najkorzystniejszej dla niego normy wyżywienia, z wyłączeniem przypadków, w których policjant uczestniczy w uroczystym posiłku organizowanym w punkcie żywienia Policji.
 
@@ -3559,7 +3609,7 @@ source: pdf
 
 **Art. 79.**
 
-1. Policjantowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 1 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Policjantowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Jeżeli oboje rodzice lub opiekunowie są policjantami albo jedno z nich jest policjantem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -4101,7 +4151,7 @@ source: pdf
 
 - **1)** korzystał z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego;
 - **1a)** korzystał ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 Kodeksu pracy;
-- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka policjanta, zgodnie z przepisami wydanymi na podstawie art. 298 Kodeksu pracy;
+- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka policjanta, zgodnie z przepisami wydanymi na podstawie art. 298² Kodeksu pracy;
 - **1c)** korzystał ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2023 r. poz. 2780 oraz z 2024 r. poz. 1871);
 - **2)** został delegowany lub odwołany z delegowania bez prawa do uposażenia w przypadkach, o których mowa w art. 36 ust. 4 i art. 122a;
 - **3)** został zwolniony ze służby w związku z nabyciem uprawnień do emerytury lub renty bądź na podstawie art. 41 ust. 2 pkt 6 i 7;
@@ -4363,13 +4413,13 @@ source: pdf
 
 2. Miesięczne uposażenie policjanta za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 121 ust. 1.
 
-3. Policjant – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
+3. Policjant – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
 
-4. Policjant, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
+4. Policjant, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, policjant – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, policjant – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej policjantowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 121 ust. 1.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej policjantowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 121 ust. 1.
 
 7. W przypadku niewykorzystania przez policjanta ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 121 ust. 1.
 
@@ -4389,8 +4439,7 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka policjanta, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka policjanta, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z policjantem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka policjanta, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art.
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka policjanta, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka policjanta lub rodzica dziecka policjanta, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka policjanta lub rodzica dziecka policjanta, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
@@ -4465,9 +4514,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, policjant traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy policjant w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia policjanta, o którym mowa w art. 121c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko policjanta, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy policjant w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia policjanta, o którym mowa w art. 121c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko policjanta, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia policjanta, o którym mowa w art. 121c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko policjanta, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia policjanta, o którym mowa w art. 121c ust. 1 pkt 3, przeprowadza osoba upoważniona przez przełożonego policjanta.
 
@@ -5468,6 +5515,281 @@ source: pdf
 1. Komenda Główna Policji wykonuje zadania krajowego biura do spraw odzyskiwania mienia, o którym mowa w art. 1 ust. 1 decyzji Rady 2007/845/WSiSW z dnia 6 grudnia 2007 r. dotyczącej współpracy pomiędzy biurami ds. odzyskiwania mienia w państwach członkowskich w dziedzinie wykrywania i identyfikacji korzyści pochodzących z przestępstwa lub innego mienia związanego z przestępstwem (Dz. Urz. UE L 332 z 18.12.2007, str. 103).
 
 2. Współpraca, w rozumieniu przepisów decyzji Rady 2007/845/WSiSW, między krajowym biurem do spraw odzyskiwania mienia, o którym mowa w ust. 1, a krajowymi biurami ds. odzyskiwania mienia innych państw członkowskich Unii Europejskiej, w szczególności w zakresie wymiany informacji w celu wykrywania i identyfikacji korzyści pochodzących z przestępstwa lub innego mienia związanego z przestępstwem, oraz w zakresie przetwarzania tych informacji, odbywa się na zasadach i warunkach określonych w ustawie z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi.
+
+#### Rozdział 10ca Lotnictwo Policji
+
+**Art. 145ka.**
+
+1. W ramach Lotnictwa Policji są realizowane zadania związane z wykorzystaniem statków powietrznych Lotnictwa Policji do realizacji ustawowych zadań Policji, szkoleń przeprowadzanych w celu utrzymania gotowości operacyjnej tego lotnictwa oraz zadań obejmujących w szczególności:
+
+- **1)** współpracę z innymi podmiotami realizującymi zadania w zakresie zapewnienia bezpieczeństwa i porządku publicznego oraz bezpieczeństwa państwa;
+- **2)** udział w działaniach związanych z reagowaniem w przypadku wystąpienia sytuacji kryzysowych, w tym zdarzeń o charakterze terrorystycznym;
+- **3)** wykonywanie działań na rzecz innych organów, instytucji i służb w celu ochrony granicy państwowej, ratowania życia lub zdrowia, zapobiegania i likwidacji skutków zagrożeń dla mienia w znacznych rozmiarach i środowiska naturalnego, prowadzenia akcji ratowniczych w czasie pożarów, klęsk żywiołowych lub likwidacji miejscowych zagrożeń, a także ćwiczeń lub szkoleń organizowanych w tym celu;
+- **4)** współpracę z właściwymi władzami lotniczymi oraz innymi organami, służbami lub instytucjami państwowymi realizującymi zadania w zakresie lotnictwa;
+- **5)** udział w pracach Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego;
+- **6)** prowadzenie badania incydentów lotniczych Lotnictwa Policji, od badania których odstąpiła Komisja Badania Wypadków Lotniczych Lotnictwa Państwowego.
+
+2. Lotnictwo Policji zapewnia obsługę i gotowość operacyjną statków powietrznych Lotnictwa Policji.
+
+3. Zadania, o których mowa w ust. 1 i 2, mogą być wykonywane również poza granicami Rzeczypospolitej Polskiej.
+
+**Art. 145kb.**
+
+1. Do wykonywania lotów i innych czynności lotniczych w Lotnictwie Policji są uprawnieni wyłącznie członkowie personelu lotniczego Lotnictwa Policji oraz policjanci i pracownicy Policji uczestniczący w szkoleniu lotniczym.
+
+2. Członkiem personelu lotniczego Lotnictwa Policji jest policjant lub pracownik Policji, który posiada ważną licencję wydaną przez Komendanta Głównego Policji, zwaną dalej „licencją Lotnictwa Policji”, wraz z ważnymi odpowiednimi uprawnieniami wpisanymi do tej licencji i jest wpisany do wykazu personelu lotniczego Lotnictwa Policji.
+
+3. Licencja Lotnictwa Policji jest świadectwem stwierdzającym posiadanie określonych kwalifikacji oraz dokumentem upoważniającym do wykonywania określonych czynności lotniczych wyłącznie w Lotnictwie Policji.
+
+4. Komendant Główny Policji wydaje licencję Lotnictwa Policji dla specjalności lotniczej:
+
+- **1)** pilot śmigłowcowy Lotnictwa Policji;
+- **2)** mechanik pokładowy Lotnictwa Policji;
+- **3)** operator pokładowy Lotnictwa Policji;
+- **4)** mechanik lotniczy obsługi technicznej Lotnictwa Policji.
+
+5. Licencję Lotnictwa Policji wydaje się odrębnie dla każdego rodzaju specjalności lotniczej członków personelu lotniczego Lotnictwa Policji.
+
+6. Licencję Lotnictwa Policji może uzyskać policjant lub pracownik Policji, który łącznie spełnia następujące warunki:
+
+- **1)** posiada co najmniej ukończone specjalistyczne szkolenie o kierunku lotniczym oraz wykształcenie średnie lub średnie branżowe;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji członka personelu lotniczego Lotnictwa Policji dla danej specjalności lotniczej;
+- **3)** ukończył oraz zaliczył szkolenie lotnicze w określonej specjalności lotniczej;
+- **4)** uzyskał pozytywny wynik egzaminu lotniczego, o którym mowa w art. 145kc ust. 1.
+
+7. Przy wydawaniu licencji Lotnictwa Policji dla poszczególnych specjalności lotniczych Komendant Główny Policji może uznać kwalifikacje i uprawnienia nabyte w lotnictwie państwowym lub lotnictwie cywilnym.
+
+8. W przypadku, o którym mowa w ust. 7, uznanie kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym jest dokonywane na podstawie dokumentów potwierdzających uzyskanie kwalifikacji lub uprawnień w lotnictwie państwowym lub lotnictwie cywilnym, wydanych przez właściwe w danym zakresie jednostki organizacyjne lotnictwa państwowego albo uprawnione organy lotnictwa cywilnego, po złożeniu z wynikiem pozytywnym egzaminu lotniczego, o którym mowa w art. 145kc ust. 1.
+
+9. Jeżeli dla uznania kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym w celu wydania licencji Lotnictwa Policji jest wymagana udokumentowana praktyka lotnicza, zalicza się tę praktykę na podstawie dokumentów potwierdzających wykonywanie w lotnictwie państwowym lub lotnictwie cywilnym odpowiednich czynności lotniczych, wydanych przez właściwe w danym zakresie jednostki organizacyjne lotnictwa państwowego lub lotnictwa cywilnego.
+
+10. Komendant Główny Policji może zezwolić osobom niebędącym policjantami lub pracownikami Policji, w zakresie posiadanych przez nie uprawnień, na wykonywanie czynności lotniczych w ramach Lotnictwa Policji na podstawie zawartej umowy lub zawartego porozumienia.
+
+11. Wykaz personelu lotniczego Lotnictwa Policji prowadzi Komendant Główny Policji.
+
+12. Wykaz personelu lotniczego Lotnictwa Policji zawiera dane członka personelu lotniczego:
+
+- **1)** imię i nazwisko;
+- **2)** datę urodzenia;
+- **3)** numer licencji Lotnictwa Policji;
+- **4)** informacje na temat posiadanych uprawnień lotniczych oraz okresu ich ważności.
+
+**Art. 145kc.**
+
+1. Warunkiem uzyskania licencji Lotnictwa Policji jest pozytywny wynik egzaminu lotniczego składającego się z części teoretycznej i praktycznej, złożonego przed Lotniczą Komisją Egzaminacyjną Lotnictwa Policji, zwaną dalej „Komisją Egzaminacyjną”.
+
+2. Komendant Główny Policji powołuje członków Komisji Egzaminacyjnej spośród policjantów i pracowników Policji posiadających odpowiednie kwalifikacje, wiedzę i doświadczenie w zakresie lotnictwa.
+
+**Art. 145kd.** Komendant Główny Policji określi, w drodze zarządzenia:
+
+- **1)** skład Komisji Egzaminacyjnej;
+- **2)** szczegółowe wymagania w zakresie kwalifikacji, wiedzy i doświadczenia, które muszą spełniać członkowie Komisji Egzaminacyjnej;
+- **3)** sposób i tryb przeprowadzania egzaminów lotniczych;
+- **4)** wzory wymaganych dokumentów związanych z przeprowadzeniem egzaminów.
+
+**Art. 145ke.**
+
+1. Licencję Lotnictwa Policji o specjalności lotniczej pilot śmigłowcowy Lotnictwa Policji może uzyskać policjant lub pracownik Policji, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Policji;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji pilota śmigłowcowego wydanym przez centrum medycyny lotniczej lub lekarza orzecznika medycyny lotniczej;
+- **3)** posiada udokumentowaną praktykę w charakterze pilota danego typu śmigłowca.
+
+2. Licencję Lotnictwa Policji o specjalności lotniczej mechanik pokładowy Lotnictwa Policji może uzyskać policjant lub pracownik Policji, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Policji;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji mechanika pokładowego wydanym przez centrum medycyny lotniczej lub lekarza orzecznika medycyny lotniczej;
+- **3)** posiada udokumentowaną praktykę w charakterze mechanika lotniczego obsługi technicznej danego typu śmigłowca.
+
+3. Licencję Lotnictwa Policji o specjalności lotniczej operator pokładowy Lotnictwa Policji może uzyskać policjant lub pracownik Policji, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Policji;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji operatora pokładowego wydanym przez centrum medycyny lotniczej lub lekarza orzecznika medycyny lotniczej;
+- **3)** posiada udokumentowaną praktykę w charakterze pilota danego typu śmigłowca lub mechanika lotniczego obsługi technicznej danego typu śmigłowca.
+
+4. Licencję Lotnictwa Policji o specjalności lotniczej mechanik lotniczy obsługi technicznej Lotnictwa Policji może uzyskać policjant lub pracownik Policji, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze wymagane programem szkolenia obowiązującym w Lotnictwie Policji;
+- **2)** posiada udokumentowaną praktykę w charakterze mechanika lotniczego obsługi technicznej danego typu śmigłowca.
+
+**Art. 145kf.**
+
+1. Komendant Główny Policji wydaje licencję Lotnictwa Policji wraz z wpisanymi do niej uprawnieniami policjantowi lub pracownikowi Policji, który łącznie spełnił wymagania wskazane w art. 145ke dla odpowiedniej specjalności lotniczej oraz zaliczył z wynikiem pozytywnym egzamin lotniczy, o którym mowa w art. 145kc ust. 1.
+
+2. Komendant Główny Policji wznawia, cofa, zawiesza i przywraca licencję Lotnictwa Policji wraz z wpisanymi do niej uprawnieniami.
+
+**Art. 145kg.**
+
+1. Ważność licencji Lotnictwa Policji jest uzależniona od wyniku okresowego sprawdzenia sprawności psychicznej i fizycznej członka personelu lotniczego Lotnictwa Policji stwierdzonej w badaniach lotniczo-lekarskich oraz utrzymania w okresie ważności licencji Lotnictwa Policji wiedzy i umiejętności niemniejszych niż wymagane do uzyskania tej licencji lub uprawnień do niej wpisanych.
+
+2. Ważność uprawnień wpisanych do licencji Lotnictwa Policji jest uzależniona od wyniku okresowego sprawdzenia posiadanych wiedzy i umiejętności, które nie mogą być mniejsze niż wymagane do uzyskania wpisu uprawnienia do tej licencji.
+
+3. Do przedłużania ważności, wznawiania i weryfikowania uprawnień wpisanych do licencji Lotnictwa Policji stosuje się odpowiednio przepisy dotyczące uzyskania tych uprawnień.
+
+4. Przedłużenia ważności uprawnień wpisanych do licencji Lotnictwa Policji dokonuje się w okresie ich ważności.
+
+5. Komendant Główny Policji cofa albo zawiesza licencję Lotnictwa Policji lub wpisane do niej uprawnienia w przypadku stwierdzenia, że członek personelu lotniczego Lotnictwa Policji:
+
+- **1)** uzyskał licencję Lotnictwa Policji lub uprawnienia wpisane do niej na podstawie sfałszowanych dokumentów;
+- **2)** sfałszował zapisy w licencji Lotnictwa Policji lub poświadczył nieprawdę w dokumentach obsługi technicznej;
+- **3)** utracił kwalifikacje wymagane do wykonywania określonych czynności lotniczych;
+- **4)** wykonywał czynności lotnicze w sposób zagrażający bezpieczeństwu;
+- **5)** wykonywał czynności lotnicze pod wpływem alkoholu, środka odurzającego lub innego podobnie działającego środka.
+
+6. Licencja Lotnictwa Policji może zostać cofnięta albo zawieszona na wniosek posiadacza tej licencji.
+
+7. W przypadku uzasadnionego podejrzenia zaistnienia okoliczności, o których mowa w ust. 5, Komendant Główny Policji może zawiesić licencję Lotnictwa Policji i zatrzymać ją na czas trwania postępowania w przedmiocie cofnięcia albo zawieszenia tej licencji. Przepis ten stosuje się odpowiednio do cofania albo zawieszania uprawnień wpisanych do licencji Lotnictwa Policji.
+
+8. W przypadku postępowania prowadzonego przez uprawnione organy państwowe w celu stwierdzenia, czy zaistniały okoliczności, o których mowa w ust. 5, na czas prowadzenia tego postępowania Komendant Główny Policji może zawiesić licencję Lotnictwa Policji i zatrzymać ją, jeżeli istnieje uzasadniona obawa, że dalsze wykonywanie czynności lotniczych może zagrażać bezpieczeństwu lotów, a organ prowadzący postępowanie nie zatrzymał tego dokumentu. Przepis ten stosuje się odpowiednio do zawieszania uprawnień wpisanych do licencji Lotnictwa Policji.
+
+9. Komendant Główny Policji przywraca licencję Lotnictwa Policji lub wpisane do niej uprawnienia albo cofa zawieszenie tej licencji lub tych uprawnień w przypadku ustąpienia okoliczności określonych w ust. 5–8.
+
+**Art. 145kh.** Komendant Główny Policji, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia, dla specjalności lotniczych:
+
+- **1)** uprawnienia wpisane do licencji Lotnictwa Policji oraz szczegółowe warunki i sposób wydawania, wznawiania, cofania, zawieszania i przywracania tej licencji oraz wynikających z niej uprawnień, a także szczegółowe warunki i sposób przedłużania ważności uprawnień;
+- **2)** szczegółowe warunki i sposób prowadzenia szkolenia lotniczego oraz uzyskiwania kwalifikacji lotniczych;
+- **3)** szczegółowe warunki i sposób sprawdzania kwalifikacji lotniczych w zakresie wiedzy, umiejętności i praktyki;
+- **4)** minimalne wymagania w zakresie wiedzy i praktyki lotniczej wymaganej dla poszczególnych specjalności lotniczych i uprawnień wpisanych do licencji Lotnictwa Policji;
+- **5)** szczegółowe procedury w zakresie uznania kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym;
+- **6)** warunki korzystania z uprawnień wpisanych do licencji Lotnictwa Policji;
+- **7)** sposób i tryb prowadzenia wykazu personelu lotniczego Lotnictwa Policji;
+- **8)** wzory licencji Lotnictwa Policji.
+
+**Art. 145ki.**
+
+1. Sprawność psychiczną i fizyczną członka oraz kandydata na członka personelu lotniczego Lotnictwa Policji w określonych specjalnościach lotniczych sprawdza się w trakcie badań lotniczo-lekarskich.
+
+2. Członek personelu lotniczego Lotnictwa Policji nie może wykonywać lotów lub innych czynności lotniczych w przypadku utraty wymaganej sprawności psychicznej i fizycznej.
+
+3. Członek personelu lotniczego Lotnictwa Policji, który jest świadomy utraty sprawności psychicznej lub fizycznej wymaganej do wykonywania swojej funkcji, jest obowiązany do natychmiastowego poddania się badaniom lotniczo-lekarskim.
+
+4. Badania lotniczo-lekarskie członków oraz kandydatów na członków personelu lotniczego Lotnictwa Policji są przeprowadzane odpłatnie. Koszty tych badań ponosi przełożony, o którym mowa w art. 71a ust. 1.
+
+5. Centra medycyny lotniczej lub lekarze orzecznicy medycyny lotniczej, o których mowa w art. 106 ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607 i 864), przeprowadzają badania lotniczo-lekarskie członków oraz kandydatów na członków personelu lotniczego Lotnictwa Policji i wydają orzeczenia o ich zdolności lub niezdolności do wykonywania lotów i innych czynności lotniczych.
+
+6. Od orzeczeń lotniczo-lekarskich wydanych przez centra medycyny lotniczej lub lekarzy orzeczników medycyny lotniczej osobom zainteresowanym przysługuje odwołanie na zasadach określonych w art. 106 ust. 3 i 5 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze.
+
+7. Dla licencji Lotnictwa Policji o specjalności lotniczej:
+
+- **1)** pilot śmigłowcowy Lotnictwa Policji – wydaje się orzeczenie lotniczo-lekarskie klasy 1 odpowiadające orzeczeniu lotniczo-lekarskiemu wydawanemu dla licencji pilota śmigłowcowego zawodowego, o której mowa w art. 94 ust. 6 pkt 1 lit. h ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
+- **2)** mechanik pokładowy Lotnictwa Policji i operator pokładowy Lotnictwa Policji – wydaje się orzeczenie lotniczo-lekarskie klasy 2 odpowiadające orzeczeniu lotniczo-lekarskiemu wydawanemu dla licencji mechanika pokładowego, o której mowa w art. 94 ust. 6 pkt 1 lit. s ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze.
+
+**Art. 145kj.** Komendant Główny Policji, w celu zachowania odpowiedniego poziomu bezpieczeństwa operacji lotniczych oraz zapobieżenia skutkom skumulowanego zmęczenia członków załóg, określi, w drodze zarządzenia, w odniesieniu do członków załóg statków powietrznych Lotnictwa Policji:
+
+- **1)** maksymalny okres pełnienia czynności lotniczych;
+- **2)** przerwy w pełnieniu czynności lotniczych;
+- **3)** okresy wypoczynku należne w związku z pełnieniem czynności lotniczych;
+- **4)** ograniczenia czasu lotu.
+
+**Art. 145kk.**
+
+1. Do użytkowania w Lotnictwie Policji dopuszcza się statki powietrzne, dla których wydano świadectwo zdatności do lotu statku powietrznego Lotnictwa Policji, zwane dalej „świadectwem zdatności do lotu”, które zostały wpisane do rejestru statków powietrznych lotnictwa służb porządku publicznego.
+
+2. Świadectwo zdatności do lotu wydaje Komendant Główny Policji.
+
+3. Zdatność statków powietrznych Lotnictwa Policji do lotu, ich zespołów napędowych oraz innych podzespołów podlega ocenie w całym procesie ich eksploatacji.
+
+4. Osoba lub podmiot wykonujący czynności związane z przeglądami, naprawami i obsługą techniczną statku powietrznego Lotnictwa Policji niezwłocznie zawiadamia kierownika komórki organizacyjnej zlecającej wykonanie czynności o wszelkich zdarzeniach i okolicznościach mogących mieć istotne znaczenie dla zdatności do lotu statku powietrznego Lotnictwa Policji.
+
+5. Zgodność stanu technicznego każdego statku powietrznego Lotnictwa Policji z warunkami technicznymi ujętymi w instrukcjach zapewnienia ciągłej zdatności do lotu, biuletynach serwisowych oraz dyrektywach zdatności do lotu stwierdza się przez wydanie lub odnowienie terminu ważności świadectwa zdatności do lotu.
+
+6. Świadectwo zdatności do lotu wydaje się lub odnawia się termin jego ważności na okres niedłuższy niż 12 miesięcy od dnia wydania lub odnowienia terminu ważności tego świadectwa.
+
+7. Komendant Główny Policji odmawia wydania lub odnowienia terminu ważności świadectwa zdatności do lotu, jeżeli statek powietrzny Lotnictwa Policji nie spełnia wymagań w zakresie zdatności do lotu.
+
+8. Komendant Główny Policji może upoważnić inspektora techniki lotniczej do wydawania świadectw zdatności do lotu, zezwoleń na wykonywanie lotów, o których mowa w ust. 18, oraz wykonywania innych czynności związanych z wydaniem, unieważnianiem, zawieszeniem lub odnowieniem terminu ważności świadectw zdatności do lotu.
+
+9. Inspektorem techniki lotniczej może zostać osoba, która łącznie spełnia następujące wymagania:
+
+- **1)** jest członkiem personelu lotniczego Lotnictwa Policji;
+- **2)** posiada tytuł zawodowy inżyniera lub magistra inżyniera;
+- **3)** posiada praktykę lotniczą przy bezpośredniej obsłudze statków powietrznych w okresie niekrótszym niż 10 lat potwierdzoną posiadaniem uprawnień nadanych przez odpowiedni organ lotnictwa państwowego lub lotnictwa cywilnego.
+
+10. Inspektor techniki lotniczej przed wydaniem lub odnowieniem terminu ważności świadectwa zdatności do lotu określa zdatność statku powietrznego Lotnictwa Policji do lotu na wniosek złożony przez kierownika właściwej komórki organizacyjnej Lotnictwa Policji. Inspektor techniki lotniczej przeprowadza ocenę zdatności statku powietrznego Lotnictwa Policji do lotu w miejscu i terminie uzgodnionym z wnioskodawcą.
+
+11. Statek powietrzny Lotnictwa Policji jest przedstawiany do oceny mającej na celu wydanie lub odnowienie terminu ważności świadectwa zdatności do lotu przez:
+
+- **1)** mechanika lotniczego obsługi technicznej, składającego oświadczenie o przygotowaniu statku powietrznego do przeprowadzenia oceny jego zdatności do lotu;
+- **2)** podmiot posiadający uprawnienia do obsługi państwowych lub cywilnych statków powietrznych.
+
+12. Ocena zdatności do lotu statku powietrznego Lotnictwa Policji obejmuje:
+
+- **1)** ocenę dokumentacji statku powietrznego;
+- **2)** ocenę stanu technicznego statku powietrznego;
+- **3)** sprawdzenie statusu biuletynów i części o ograniczonej żywotności;
+- **4)** próby funkcjonalne statku powietrznego;
+- **5)** loty próbne-kontrolne.
+
+13. Świadectwo zdatności do lotu zawiesza się lub unieważnia się po dokonaniu negatywnej oceny zdatności do lotu statku powietrznego Lotnictwa Policji.
+
+14. Świadectwo zdatności do lotu zawiesza się w przypadku:
+
+- **1)** zawieszenia dopuszczenia do lotu typu statku powietrznego Lotnictwa Policji w lotnictwie państwowym lub lotnictwie cywilnym;
+- **2)** poważnych uszkodzeń lub usterek technicznych statku powietrznego Lotnictwa Policji;
+- **3)** potrzeby wymiany takich zespołów jak silnik, przekładnia, śmigło, łopaty wirnika nośnego, piasta wirnika nośnego, tarcza sterująca, piasta śmigła ogonowego lub łopaty śmigła ogonowego;
+- **4)** upływu resursu statku powietrznego Lotnictwa Policji;
+- **5)** udziału statku powietrznego Lotnictwa Policji w wypadku lotniczym.
+
+15. Odnowienie terminu ważności świadectwa zdatności do lotu następuje:
+
+- **1)** z urzędu – po ustaniu przyczyn, o których mowa w ust. 14 pkt 1 i 2;
+- **2)** na wniosek użytkownika statku powietrznego Lotnictwa Policji, po dokonaniu pozytywnej oceny zdatności do lotu tego statku powietrznego:
+    - **a)** w przypadkach, o których mowa w ust. 14 pkt 3–5 – po ustaniu przyczyny zawieszenia,
+    - **b)** w przypadku upływu okresu ważności świadectwa zdatności do lotu,
+    - **c)** w okresie ważności świadectwa zdatności do lotu – na kolejny okres.
+
+16. Świadectwo zdatności do lotu unieważnia się w przypadku:
+
+- **1)** unieważnienia dopuszczenia do lotu typu statku powietrznego Lotnictwa Policji w lotnictwie państwowym lub lotnictwie cywilnym;
+- **2)** nieodpowiedniego stanu technicznego statku powietrznego Lotnictwa Policji;
+- **3)** naruszenia zasad użytkowania statku powietrznego Lotnictwa Policji albo użytkowania go przez osoby nieuprawnione.
+
+17. Ważne świadectwo zdatności do lotu w czasie wykonywania lotów przez statek powietrzny Lotnictwa Policji znajduje się na jego pokładzie.
+
+18. W szczególnych okolicznościach Komendant Główny Policji może zezwolić na wykonanie lotu przez statek powietrzny Lotnictwa Policji nieposiadający ważnego świadectwa zdatności do lotu w celu przeprowadzenia prób lub badań tego statku powietrznego w trakcie lotu lub przebazowania w miejsce, w którym ten statek powietrzny ma być naprawiony.
+
+19. W okolicznościach, o których mowa w ust. 18, zezwolenie na wykonanie lotu wydaje Komendant Główny Policji lub upoważniony przez niego inspektor techniki lotniczej.
+
+20. Zezwolenie, o którym mowa w ust. 18, wydaje się po pozytywnym rozpatrzeniu wniosku przesłanego drogą służbową przez kierownika właściwej komórki organizacyjnej Lotnictwa Policji.
+
+21. Zezwolenie, o którym mowa w ust. 18, określa warunki wykonywania lotu, w szczególności:
+
+- **1)** rodzaj, typ i znak rejestracyjny statku powietrznego Lotnictwa Policji;
+- **2)** przyczynę uzasadniającą wykonanie lotu w szczególnych okolicznościach;
+- **3)** planowane miejsce startu i miejsce lądowania lub rejon lotu;
+- **4)** ograniczenia i inne informacje, jeżeli zostaną określone podczas oceny, o której mowa w ust. 22;
+- **5)** okres ważności zezwolenia, niedłuższy niż 30 dni.
+
+22. Wydanie świadectwa zdatności do lotu, odnowienie jego terminu ważności oraz wydanie zezwolenia na lot w szczególnych okolicznościach mogą nastąpić po dokonaniu pozytywnej oceny zdatności statku powietrznego Lotnictwa Policji do lotu wykonanej przez inspektora techniki lotniczej.
+
+**Art. 145kl.** Komendant Główny Policji, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia:
+
+- **1)** szczegółowy sposób i tryb dokonywania oceny zdatności i dopuszczenia do lotu oraz tryb wydawania świadectw zdatności do lotu;
+- **2)** procedury zarządzania zdatnością do lotu, organizacji i wykonywania obsługi technicznej statków powietrznych Lotnictwa Policji;
+- **3)** szczegółowe wymagania w zakresie dopuszczenia do użytkowania statków powietrznych Lotnictwa Policji, związanych z nimi wyrobów, części i wyposażenia oraz ich modyfikacji;
+- **4)** wzory dokumentów dotyczących zdatności do lotów i eksploatacji statków powietrznych Lotnictwa Policji oraz wzór upoważnienia do wykonywania czynności inspektora techniki lotniczej;
+- **5)** szczegółowe wymagania w zakresie systemu zarządzania bezpieczeństwem oraz systemu monitorowania zgodności dotyczących zdatności do lotu.
+
+**Art. 145km.** Komendant Główny Policji, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia, wymagania w zakresie:
+
+- **1)** procedur dotyczących operacji lotniczych, w tym norm i zasad użytkowania statków powietrznych Lotnictwa Policji oraz dokumentów obowiązujących przy ich eksploatacji;
+- **2)** systemu zarządzania bezpieczeństwem oraz systemu monitorowania zgodności dotyczących operacji lotniczych.
+
+**Art. 145kn.**
+
+1. Komendant Główny Policji przedstawia w terminach do dnia 31 stycznia i dnia 31 lipca każdego roku ministrowi właściwemu do spraw wewnętrznych sprawozdania półroczne z wykonywania przez Lotnictwo Policji operacji lotniczych, z uwzględnieniem:
+
+- **1)** liczby, rodzajów i czasu wykonanych lotów;
+- **2)** liczby statków powietrznych Lotnictwa Policji z podziałem na typy i wskazaniem miejsca ich bazowania;
+- **3)** ukompletowania kadrowego;
+- **4)** zmian w rejestrach statków powietrznych Lotnictwa Policji oraz lotnisk i lądowisk;
+- **5)** przeprowadzonych wewnętrznych i zewnętrznych szkoleń lotniczych;
+- **6)** zadań nadzoru lotniczego przekazanych do realizacji innym podmiotom na podstawie art. 1 ust. 6b ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
+- **7)** wyników przeprowadzonych inspekcji lub audytów ze wskazaniem zaleceń lub stwierdzonych niezgodności;
+- **8)** zaistniałych zdarzeń lotniczych;
+- **9)** przyjętych zaleceń dotyczących bezpieczeństwa i podjętych działań zapobiegawczych lub naprawczych.
+
+2. Komendant Główny Policji przekazuje niezwłocznie ministrowi właściwemu do spraw wewnętrznych informację o zaistnieniu wypadku lub poważnego incydentu lotniczego.
 
 #### Rozdział 10d Psy służbowe i konie służbowe
 

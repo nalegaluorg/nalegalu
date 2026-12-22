@@ -1,5 +1,5 @@
 ---
-title: Wyrok Trybunału Konstytucyjnego z dnia 16 lutego 1999 r. sygn. akt K. 35/98
+title: Wyrok Trybunału Konstytucyjnego z dnia 16 marca 1999 r. sygn. akt K. 35/98
 address: WDU19990220212
 eli: DU/1999/212
 publisher: DU
@@ -21,7 +21,7 @@ source: pdf
 | Status | obowiązujący |
 | W mocy | tak |
 | Data ogłoszenia | 1999-03-16 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19990220212) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1999/212/text.pdf) |
 
 Uzasadnienie:

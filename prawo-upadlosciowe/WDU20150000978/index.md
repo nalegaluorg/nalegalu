@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-05-15 |
 | Data wydania | 2015-07-14 |
-| Ostatnia zmiana | 2026-04-30 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150000978) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/978/text.pdf) |
 
 ## TYTUŁ I Przepisy ogólne o postępowaniach restrukturyzacyjnych i ich skutkach
@@ -82,7 +82,7 @@ source: pdf
 - **1)** Skarbu Państwa i jednostek samorządu terytorialnego;
 - **2)** banków krajowych;
 - **3)** Banku Gospodarstwa Krajowego;
-- **4)** oddziałów banków zagranicznych;
+- **4)** oddziałów z państw trzecich w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. );
 - **5)** spółdzielczych kas oszczędnościowo-kredytowych;
 - **6)** domów maklerskich, o których mowa w art. 95 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
 - **7)** zakładów ubezpieczeń i zakładów reasekuracji;

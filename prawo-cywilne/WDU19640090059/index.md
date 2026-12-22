@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1964-02-25 |
 | Data wydania | 1964-03-05 |
-| Ostatnia zmiana | 2026-03-02 |
+| Ostatnia zmiana | 2026-07-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640090059) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1964/59/text.pdf) |
 
 ### DZIAŁ I Zawarcie małżeństwa
@@ -59,7 +59,7 @@ source: pdf
 
 § 3. Wydając zaświadczenie kierownik urzędu stanu cywilnego informuje strony o dalszych czynnościach koniecznych do zawarcia małżeństwa.
 
-**Art. 5.** Kierownik urzędu stanu cywilnego, który dowiedział się o istnieniu okoliczności wyłączającej zawarcie zamierzonego małżeństwa, odmówi przyjęcia oświadczeń o wstąpieniu w związek małżeński lub wydania zaświadczenia, o którym mowa w art. 4 1 , a w razie wątpliwości zwróci się do sądu o rozstrzygnięcie, czy małżeństwo może być zawarte.
+**Art. 5.** Kierownik urzędu stanu cywilnego, który dowiedział się o istnieniu okoliczności wyłączającej zawarcie zamierzonego małżeństwa, odmówi przyjęcia oświadczeń o wstąpieniu w związek małżeński lub wydania zaświadczenia, o którym mowa w art. 4¹, a w razie wątpliwości zwróci się do sądu o rozstrzygnięcie, czy małżeństwo może być zawarte.
 
 **Art. 6.**
 
@@ -83,7 +83,7 @@ source: pdf
 
 § 2. Niezwłocznie po złożeniu oświadczeń, o których mowa w § 1, duchowny sporządza zaświadczenie stwierdzające, że oświadczenia zostały złożone w jego obecności przy zawarciu związku małżeńskiego podlegającego prawu wewnętrznemu kościoła albo innego związku wyznaniowego. Zaświadczenie to podpisują duchowny, małżonkowie i dwaj pełnoletni świadkowie obecni przy złożeniu tych oświadczeń.
 
-§ 3. Zaświadczenie, o którym mowa w § 2, wraz z zaświadczeniem sporządzonym przez kierownika urzędu stanu cywilnego na podstawie art. 4 § 1, duchowny przekazuje do urzędu stanu cywilnego przed upływem pięciu dni od dnia zawarcia małżeństwa; nadanie jako przesyłki poleconej w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2023 r. poz. 1640) jest równoznaczne z przekazaniem do urzędu stanu cywilnego. Jeżeli zachowanie tego terminu nie jest możliwe z powodu siły wyższej, bieg terminu ulega zawieszeniu przez czas trwania przeszkody. Przy obliczaniu biegu terminu nie uwzględnia się dni uznanych ustawowo za wolne od pracy.
+§ 3. Zaświadczenie, o którym mowa w § 2, wraz z zaświadczeniem sporządzonym przez kierownika urzędu stanu cywilnego na podstawie art. 4¹ § 1, duchowny przekazuje do urzędu stanu cywilnego przed upływem pięciu dni od dnia zawarcia małżeństwa; nadanie jako przesyłki poleconej w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) jest równoznaczne z przekazaniem do urzędu stanu cywilnego. Jeżeli zachowanie tego terminu nie jest możliwe z powodu siły wyższej, bieg terminu ulega zawieszeniu przez czas trwania przeszkody. Przy obliczaniu biegu terminu nie uwzględnia się dni uznanych ustawowo za wolne od pracy.
 
 **Art. 9.**
 
@@ -224,7 +224,7 @@ source: pdf
 - **1)** pobrane wynagrodzenie za pracę i dochody z innej działalności zarobkowej każdego z małżonków;
 - **2)** dochody z majątku wspólnego, jak również z majątku osobistego każdego z małżonków;
 - **3)** środki zgromadzone na rachunku otwartego lub pracowniczego funduszu emerytalnego każdego z małżonków;
-- **4)** kwoty składek zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2023 r. poz. 1230, 1429, 1672 i 1941);
+- **4)** kwoty składek zewidencjonowanych na subkoncie, o którym mowa w art. 40a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. );
 - **5)** środki zgromadzone na koncie OIPE w rozumieniu art. 2 pkt 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1) oraz na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843) każdego z małżonków.
 
 **Art. 32.** (uchylony)
@@ -549,7 +549,7 @@ source: pdf
 
 § 1. Matka albo kobieta wpisana w akcie urodzenia dziecka jako jego matka może wytoczyć powództwo o zaprzeczenie macierzyństwa w ciągu roku od dnia sporządzenia aktu urodzenia dziecka.
 
-§ 2. Mężczyzna, którego ojcostwo zostało ustalone z uwzględnieniem macierzyństwa kobiety wpisanej w akcie urodzenia dziecka jako jego matka, może wytoczyć powództwo o zaprzeczenie macierzyństwa w ciągu roku od dnia, w którym dowiedział się, że kobieta wpisana w akcie urodzenia dziecka nie jest matką dziecka, nie później jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
+§ 2. Mężczyzna, którego ojcostwo zostało ustalone z uwzględnieniem macierzyństwa kobiety wpisanej w akcie urodzenia dziecka jako jego matka, może wytoczyć powództwo o zaprzeczenie macierzyństwa w ciągu roku od dnia, w którym dowiedział się, że kobieta wpisana w akcie urodzenia dziecka nie jest matką dziecka, niepóźniej jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
 
 § 3. Przepisy art. 64 i 65 stosuje się odpowiednio.
 
@@ -577,7 +577,7 @@ source: pdf
 
 § 3. Domniemania powyższe mogą być obalone tylko na skutek powództwa o zaprzeczenie ojcostwa.
 
-**Art. 63.** Mąż matki może wytoczyć powództwo o zaprzeczenie ojcostwa w ciągu roku od dnia, w którym dowiedział się, że dziecko od niego nie pochodzi, nie później jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
+**Art. 63.** Mąż matki może wytoczyć powództwo o zaprzeczenie ojcostwa w ciągu roku od dnia, w którym dowiedział się, że dziecko od niego nie pochodzi, niepóźniej jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
 
 **Art. 64.**
 
@@ -595,7 +595,7 @@ source: pdf
 
 **Art. 69.**
 
-§ 1. Matka może wytoczyć powództwo o zaprzeczenie ojcostwa swego męża w ciągu roku od dnia, w którym dowiedziała się, że dziecko od niego nie pochodzi, nie później jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
+§ 1. Matka może wytoczyć powództwo o zaprzeczenie ojcostwa swego męża w ciągu roku od dnia, w którym dowiedziała się, że dziecko od niego nie pochodzi, niepóźniej jednak niż do dnia osiągnięcia przez dziecko pełnoletności.
 
 § 2. Matka powinna wytoczyć powództwo o zaprzeczenie ojcostwa przeciwko mężowi i dziecku, a jeżeli mąż nie żyje – przeciwko dziecku.
 
@@ -663,7 +663,7 @@ source: pdf
 
 § 1. Uznanie ojcostwa nie może nastąpić po osiągnięciu przez dziecko pełnoletności.
 
-§ 2. Jeżeli dziecko zmarło przed osiągnięciem pełnoletności, uznanie ojcostwa może nastąpić w ciągu roku od dnia, w którym mężczyzna składający oświadczenie o uznaniu dowiedział się o śmierci dziecka, nie później jednak niż do dnia, w którym dziecko osiągnęłoby pełnoletność.
+§ 2. Jeżeli dziecko zmarło przed osiągnięciem pełnoletności, uznanie ojcostwa może nastąpić w ciągu roku od dnia, w którym mężczyzna składający oświadczenie o uznaniu dowiedział się o śmierci dziecka, niepóźniej jednak niż do dnia, w którym dziecko osiągnęłoby pełnoletność.
 
 **Art. 77.**
 
@@ -689,7 +689,7 @@ source: pdf
 
 § 3. Przepisy art. 64 i 65 stosuje się odpowiednio.
 
-**Art. 81¹.** W przypadku gdy uznanie ojcostwa nastąpiło na podstawie art. 75 1 , ustalenie bezskuteczności uznania ojcostwa jest dopuszczalne jedynie wówczas, gdy dziecko nie urodziło się w następstwie procedury medycznie wspomaganej prokreacji, o której mowa w art. 75 § 1.
+**Art. 81¹.** W przypadku gdy uznanie ojcostwa nastąpiło na podstawie art. 75¹, ustalenie bezskuteczności uznania ojcostwa jest dopuszczalne jedynie wówczas, gdy dziecko nie urodziło się w następstwie procedury medycznie wspomaganej prokreacji, o której mowa w art. 75¹ § 1.
 
 **Art. 82.**
 
@@ -705,7 +705,7 @@ source: pdf
 
 § 1a. W razie śmierci dziecka, które wytoczyło powództwo, ustalenia bezskuteczności uznania ojcostwa mogą dochodzić jego zstępni.
 
-§ 2. Jeżeli uznanie ojcostwa nastąpiło po śmierci dziecka, stosuje się odpowiednio przepisy art. 82 § 1 i 2, przy czym powództwo powinno być wytoczone nie później niż do dnia, w którym dziecko osiągnęłoby pełnoletność, przeciwko kuratorowi ustanowionemu przez sąd opiekuńczy.
+§ 2. Jeżeli uznanie ojcostwa nastąpiło po śmierci dziecka, stosuje się odpowiednio przepisy art. 82 § 1 i 2, przy czym powództwo powinno być wytoczone niepóźniej niż do dnia, w którym dziecko osiągnęłoby pełnoletność, przeciwko kuratorowi ustanowionemu przez sąd opiekuńczy.
 
 **Art. 84.**
 
@@ -721,7 +721,7 @@ source: pdf
 
 **Art. 85.**
 
-§ 1. Domniemywa się, że ojcem dziecka jest ten, kto obcował z matką dziecka nie dawniej niż w trzechsetnym, a nie później niż w sto osiemdziesiątym pierwszym dniu przed urodzeniem się dziecka, albo ten, kto był dawcą komórki rozrodczej w przypadku dziecka urodzonego w wyniku dawstwa partnerskiego w procedurze medycznie wspomaganej prokreacji.
+§ 1. Domniemywa się, że ojcem dziecka jest ten, kto obcował z matką dziecka niedawniej niż w trzechsetnym, a niepóźniej niż w sto osiemdziesiątym pierwszym dniu przed urodzeniem się dziecka, albo ten, kto był dawcą komórki rozrodczej w przypadku dziecka urodzonego w wyniku dawstwa partnerskiego w procedurze medycznie wspomaganej prokreacji.
 
 § 2. Okoliczność, że matka w tym okresie obcowała także z innym mężczyzną, może być podstawą do obalenia domniemania tylko wtedy, gdy z okoliczności wynika, że ojcostwo innego mężczyzny jest bardziej prawdopodobne.
 
@@ -848,15 +848,15 @@ source: pdf
 
 § 3. Jeżeli rozwój umysłowy, stan zdrowia i stopień dojrzałości dziecka na to pozwalają, reprezentant dziecka nawiązuje z dzieckiem kontakt i informuje je w sposób zrozumiały i dostosowany do stopnia jego rozwoju o podejmowanych czynnościach, przebiegu postępowania i sposobie jego zakończenia oraz konsekwencjach podjętych działań dla jego sytuacji prawnej.
 
-§ 4. Reprezentant dziecka jest obowiązany zachować w tajemnicy okoliczności sprawy, o których powziął wiadomość ze względu na wykonywane czynności, z wyjątkiem wiarygodnych informacji o przestępstwach popełnionych na szkodę dziecka oraz zagrożeniu dobra dziecka. W przypadku gdy reprezentantem dziecka został ustanowiony adwokat lub radca prawny, tajemnica ta stanowi tajemnicę zawodową w rozumieniu ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2022 r. poz. 1184 i 1268 oraz z 2023 r. poz. 1860) lub ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2022 r. poz. 1166 oraz z 2023 r. poz. 1860).
+§ 4. Reprezentant dziecka jest obowiązany zachować w tajemnicy okoliczności sprawy, o których powziął wiadomość ze względu na wykonywane czynności, z wyjątkiem wiarygodnych informacji o przestępstwach popełnionych na szkodę dziecka oraz zagrożeniu dobra dziecka. W przypadku gdy reprezentantem dziecka został ustanowiony adwokat lub radca prawny, tajemnica ta stanowi tajemnicę zawodową w rozumieniu ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564 oraz z 2025 r. poz. 1172) lub ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499 oraz z 2025 r. poz. 1172).
 
-§ 5. Przepisy § 1 stosuje się odpowiednio do podmiotów, o których mowa w art. 112 1 .
+§ 5. Przepisy § 1 stosuje się odpowiednio do podmiotów, o których mowa w art. 112¹.
 
 **Art. 99²a.**
 
 § 1. Nad działalnością reprezentanta dziecka czuwa sąd opiekuńczy, zaznajamiając się na bieżąco z jego działalnością.
 
-§ 2. Reprezentant dziecka składa sądowi opiekuńczemu w wyznaczonych terminach, nie rzadziej niż co cztery miesiące, informacje dotyczące jego działalności, w szczególności o dokonywanych wszelkich czynnościach łączących się ze sprawą oraz obowiązkach określonych w art. 99 2 .
+§ 2. Reprezentant dziecka składa sądowi opiekuńczemu w wyznaczonych terminach, nierzadziej niż co cztery miesiące, informacje dotyczące jego działalności, w szczególności o dokonywanych wszelkich czynnościach łączących się ze sprawą oraz obowiązkach określonych w art. 99².
 
 **Art. 99³.**
 
@@ -864,7 +864,7 @@ source: pdf
 
 § 2. Wysokość wynagrodzenia reprezentanta dziecka niebędącego adwokatem lub radcą prawnym i zwrot poniesionych przez niego wydatków w postępowaniu innym niż cywilne ustala się na podstawie przepisów określających wysokość wynagrodzenia i zwrot wydatków kuratora ustanowionego dla strony w sprawie cywilnej.
 
-§ 3. Do ustalenia wysokości wynagrodzenia i zwrotu wydatków reprezentanta dziecka będącego adwokatem lub radcą prawnym stosuje się odpowiednio przepisy wykonawcze wydane na podstawie art. 29 ust. 2 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze lub art. 22 ust. 2 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
+§ 3. Do ustalenia wysokości wynagrodzenia i zwrotu wydatków reprezentanta dziecka będącego adwokatem lub radcą prawnym stosuje się odpowiednio przepisy wykonawcze wydane na podstawie art. 29 ust. 2 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze lub art. 22³ ust. 2 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
 
 **Art. 100.**
 
@@ -878,9 +878,9 @@ source: pdf
 
 § 2. Zarząd sprawowany przez rodziców nie obejmuje zarobku dziecka ani przedmiotów oddanych mu do swobodnego użytku.
 
-§ 3. Rodzice nie mogą bez zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, 1429, 1606, 1615, 1667 i 1860), sądu spadku dokonywać czynności przekraczających zakres zwykłego zarządu ani wyrażać zgody na dokonywanie takich czynności przez dziecko.
+§ 3. Rodzice nie mogą bez zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ), sądu spadku dokonywać czynności przekraczających zakres zwykłego zarządu ani wyrażać zgody na dokonywanie takich czynności przez dziecko.
 
-§ 4. Jeżeli dziecko jest powołane do dziedziczenia wskutek uprzedniego odrzucenia spadku przez rodzica, to czynność polegająca na odrzuceniu spadku w imieniu dziecka przez rodzica, któremu w tym zakresie przysługuje władza rodzicielska, gdy jest dokonywana za zgodą drugiego z rodziców, któremu również w tym zakresie przysługuje władza rodzicielska, albo gdy jest dokonywana wspólnie, nie wymaga zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku – jeżeli spadek odrzucają inni zstępni rodziców tego dziecka. W braku porozumienia rodziców stosuje się przepis § 3.
+§ 4. Jeżeli dziecko jest powołane do dziedziczenia wskutek uprzedniego odrzucenia spadku przez rodzica, to czynność polegająca na odrzuceniu spadku w imieniu dziecka przez rodzica, któremu w tym zakresie przysługuje władza rodzicielska, gdy jest dokonywana za zgodą drugiego z rodziców, któremu również w tym zakresie przysługuje władza rodzicielska, albo gdy jest dokonywana wspólnie, nie wymaga zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku – jeżeli spadek odrzucają inni zstępni rodziców tego dziecka. W braku porozumienia rodziców stosuje się przepis § 3.
 
 **Art. 102.** W umowie darowizny albo w testamencie można zastrzec, że przedmioty przypadające dziecku z tytułu darowizny lub testamentu nie będą objęte zarządem sprawowanym przez rodziców. W wypadku takim, gdy darczyńca lub spadkodawca nie wyznaczył zarządcy, sprawuje zarząd kurator ustanowiony przez sąd opiekuńczy.
 
@@ -963,7 +963,7 @@ source: pdf
 
 § 1. Sąd może powierzyć sprawowanie pieczy zastępczej małżonkom albo osobie niepozostającej w związku małżeńskim, którzy są wstępnymi albo rodzeństwem dziecka. Sprawowanie pieczy zastępczej sąd może także powierzyć małżonkom albo osobie niepozostającej w związku małżeńskim, którzy nie są wstępnymi albo rodzeństwem dziecka, jeżeli osoby te zostały wpisane do rejestru osób zakwalifikowanych do pełnienia funkcji rodziny zastępczej zawodowej, rodziny zastępczej niezawodowej, prowadzenia rodzinnego domu dziecka albo pełnią już funkcję rodziny zastępczej zawodowej lub rodziny zastępczej niezawodowej oraz prowadzących rodzinny dom dziecka.
 
-§ 2. Jeżeli jest to uzasadnione dobrem dziecka sąd może tymczasowo, nie dłużej jednak niż na 6 miesięcy, powierzyć pełnienie funkcji rodziny zastępczej małżonkom albo osobie niepozostającej w związku małżeńskim, którzy nie są wstępnymi albo rodzeństwem dziecka, niespełniającym warunku niezbędnych szkoleń, określonego w przepisach o wspieraniu rodziny i systemie pieczy zastępczej, dotyczących rodzin zastępczych.
+§ 2. Jeżeli jest to uzasadnione dobrem dziecka sąd może tymczasowo, niedłużej jednak niż na 6 miesięcy, powierzyć pełnienie funkcji rodziny zastępczej małżonkom albo osobie niepozostającej w związku małżeńskim, którzy nie są wstępnymi albo rodzeństwem dziecka, niespełniającym warunku niezbędnych szkoleń, określonego w przepisach o wspieraniu rodziny i systemie pieczy zastępczej, dotyczących rodzin zastępczych.
 
 **Art. 112⁶.** Piecza zastępcza nad dzieckiem posiadającym orzeczenie o niepełnosprawności albo orzeczenie o umiarkowanym lub znacznym stopniu niepełnosprawności jest powierzana przede wszystkim rodzinie zastępczej zawodowej.
 
@@ -1075,7 +1075,7 @@ source: pdf
 
 **Art. 119¹.**
 
-§ 1. Rodzice mogą przed sądem opiekuńczym wyrazić zgodę na przysposobienie swego dziecka w przyszłości bez wskazania osoby przysposabiającego. Rodzicom, którzy wyrazili taką zgodę, władza rodzicielska i prawo do kontaktów z dzieckiem nie przysługują. Zgodę tę mogą odwołać przez oświadczenie złożone przed sądem opiekuńczym, nie później jednak niż przed wszczęciem sprawy o przysposobienie.
+§ 1. Rodzice mogą przed sądem opiekuńczym wyrazić zgodę na przysposobienie swego dziecka w przyszłości bez wskazania osoby przysposabiającego. Rodzicom, którzy wyrazili taką zgodę, władza rodzicielska i prawo do kontaktów z dzieckiem nie przysługują. Zgodę tę mogą odwołać przez oświadczenie złożone przed sądem opiekuńczym, niepóźniej jednak niż przed wszczęciem sprawy o przysposobienie.
 
 § 2. Przepisy o przysposobieniu za zgodą rodziców bez wskazania osoby przysposabiającego stosuje się odpowiednio, jeżeli jedno z rodziców wyraziło taką zgodę, a zgoda drugiego nie jest do przysposobienia potrzebna. Przepisu tego nie stosuje się, jeżeli porozumienie się z drugim rodzicem napotyka trudne do przezwyciężenia przeszkody.
 
@@ -1093,7 +1093,7 @@ source: pdf
 
 § 2. W wypadku określenia styczności w formie pieczy nad dzieckiem stosuje się odpowiednio przepisy o rodzinach zastępczych, z tym że całkowite koszty utrzymania przysposabianego obciążają przysposabiającego.
 
-§ 3. Jeżeli jednak przez przysposobienie przysposabiany ma zmienić dotychczasowe miejsce zamieszkania w Rzeczypospolitej Polskiej na miejsce zamieszkania w innym państwie, przysposobienie może być orzeczone po upływie określonego przez sąd opiekuńczy okresu osobistej styczności przysposabiającego z przysposabianym, nie krótszego niż 14 dni, w dotychczasowym miejscu zamieszkania przysposabianego lub w innej miejscowości w Rzeczypospolitej Polskiej.
+§ 3. Jeżeli jednak przez przysposobienie przysposabiany ma zmienić dotychczasowe miejsce zamieszkania w Rzeczypospolitej Polskiej na miejsce zamieszkania w innym państwie, przysposobienie może być orzeczone po upływie określonego przez sąd opiekuńczy okresu osobistej styczności przysposabiającego z przysposabianym, niekrótszego niż 14 dni, w dotychczasowym miejscu zamieszkania przysposabianego lub w innej miejscowości w Rzeczypospolitej Polskiej.
 
 § 4. Przy wykonywaniu nadzoru nad przebiegiem styczności przysposabiającego z przysposabianym sąd opiekuńczy korzysta z pomocy ośrodka adopcyjnego oraz, w razie potrzeby, organu pomocniczego w sprawach opiekuńczych.
 
@@ -1195,11 +1195,11 @@ source: pdf
 
 § 3. Na zakres świadczeń alimentacyjnych nie wpływają:
 
-- **1)** świadczenia z pomocy społecznej lub funduszu alimentacyjnego, o którym mowa w ustawie z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2023 r. poz. 1993), podlegające zwrotowi przez zobowiązanego do alimentacji;
+- **1)** świadczenia z pomocy społecznej lub funduszu alimentacyjnego, o którym mowa w ustawie z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2026 r. poz. 79), podlegające zwrotowi przez zobowiązanego do alimentacji;
 - **2)** świadczenia, wydatki i inne środki finansowe związane z umieszczeniem dziecka w pieczy zastępczej, o których mowa w przepisach o wspieraniu rodziny i systemie pieczy zastępczej;
-- **3)** świadczenie wychowawcze, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2023 r. poz. 810 i 1565);
-- **4)** świadczenia rodzinne, o których mowa w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2023 r. poz. 390, 658 i 1429);
-- **5)** rodzicielskie świadczenie uzupełniające, o którym mowa w ustawie z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym (Dz. U. z 2022 r. poz. 1051).
+- **3)** świadczenie wychowawcze, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2024 r. poz. 1576 oraz z 2025 r. poz. 619 i 1301);
+- **4)** świadczenia rodzinne, o których mowa w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208);
+- **5)** rodzicielskie świadczenie uzupełniające, o którym mowa w ustawie z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym (Dz. U. z 2025 r. poz. 1577).
 
 **Art. 136.** Jeżeli w ciągu ostatnich trzech lat przed sądowym dochodzeniem świadczeń alimentacyjnych osoba, która była już do tych świadczeń zobowiązana, bez ważnego powodu zrzekła się prawa majątkowego lub w inny sposób dopuściła do jego utraty albo jeżeli zrzekła się zatrudnienia lub zmieniła je na mniej zyskowne, nie uwzględnia się wynikłej stąd zmiany przy ustalaniu zakresu świadczeń alimentacyjnych.
 
@@ -1278,7 +1278,7 @@ source: pdf
 - **3)** w przypadku umieszczenia dziecka w placówce opiekuńczo-wychowawczej typu rodzinnego – osobom prowadzącym tę placówkę,
 - **4)** w przypadku umieszczenia dziecka w placówce opiekuńczo-wychowawczej: socjalizacyjnej, specjalistyczno-terapeutycznej, interwencyjnej lub regionalnej placówce opiekuńczo-terapeutycznej – osobom bliskim dziecka – w terminie 7 dni od uprawomocnienia się postanowienia o pozbawieniu władzy rodzicielskiej.
 
-§ 5. W wypadku, o którym mowa w art. 119 § 1, nie stosuje się przepisów § 1, 2 i 4 pkt 4.
+§ 5. W wypadku, o którym mowa w art. 119¹ § 1, nie stosuje się przepisów § 1, 2 i 4 pkt 4.
 
 **Art. 150.** (uchylony)
 
@@ -1298,7 +1298,7 @@ source: pdf
 
 § 2. Do sprawowania opieki stosuje się odpowiednio przepisy o władzy rodzicielskiej z zachowaniem przepisów poniższych.
 
-**Art. 156.** Opiekun powinien uzyskać zezwolenie sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku we wszelkich ważniejszych sprawach, które dotyczą osoby lub majątku małoletniego.
+**Art. 156.** Opiekun powinien uzyskać zezwolenie sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku we wszelkich ważniejszych sprawach, które dotyczą osoby lub majątku małoletniego.
 
 **Art. 157.** Jeżeli opiekun doznaje przemijającej przeszkody w sprawowaniu opieki, sąd opiekuńczy może ustanowić kuratora.
 
@@ -1353,7 +1353,7 @@ source: pdf
 
 **Art. 166.**
 
-§ 1. Opiekun obowiązany jest, w terminach oznaczonych przez sąd opiekuńczy, nie rzadziej niż co roku, składać temu sądowi sprawozdania dotyczące osoby pozostającego pod opieką oraz rachunki z zarządu jego majątkiem.
+§ 1. Opiekun obowiązany jest, w terminach oznaczonych przez sąd opiekuńczy, nierzadziej niż co roku, składać temu sądowi sprawozdania dotyczące osoby pozostającego pod opieką oraz rachunki z zarządu jego majątkiem.
 
 § 2. Jeżeli dochody z majątku nie przekraczają prawdopodobnych kosztów utrzymania i wychowania pozostającego pod opieką, sąd opiekuńczy może zwolnić opiekuna od przedstawiania szczegółowych rachunków z zarządu; w wypadku takim opiekun składa tylko ogólne sprawozdanie o zarządzie majątkiem.
 

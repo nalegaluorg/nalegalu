@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-12-16 |
 | Data wydania | 2011-01-07 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110050013) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/13/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -56,7 +56,7 @@ source: pdf
 - **8)** rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 181/2011 z dnia 16 lutego 2011 r. dotyczącego praw pasażerów w transporcie autobusowym i autokarowym i zmieniającego rozporządzenie (WE) nr 2006/2004 (Dz. Urz. UE L 55 z 28.02.2011, str. 1);
 - **9)** rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1177/2010 z dnia 24 listopada 2010 r. o prawach pasażerów podróżujących drogą morską i drogą wodną śródlądową oraz zmieniającego rozporządzenie (WE) nr 2006/2004 (Dz. Urz. UE L 334 z 17.12.2010, str. 1, z późn. zm. ).
 
-2. W zakresie regularnego przewozu osób realizowanego w strefie transgranicznej, przepisy ustawy stosuje się z uwzględnieniem przepisów ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855) oraz rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1073/2009 z dnia 21 października 2009 r. w sprawie wspólnych zasad dostępu do międzynarodowego rynku usług autokarowych i autobusowych i zmieniającego rozporządzenie (WE) nr 561/2006 w zakresie międzynarodowego transportu drogowego.
+2. W zakresie regularnego przewozu osób realizowanego w strefie transgranicznej, przepisy ustawy stosuje się z uwzględnieniem przepisów ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982) oraz rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1073/2009 z dnia 21 października 2009 r. w sprawie wspólnych zasad dostępu do międzynarodowego rynku usług autokarowych i autobusowych i zmieniającego rozporządzenie (WE) nr 561/2006 w zakresie międzynarodowego transportu drogowego.
 
 **Art. 4.**
 
@@ -75,7 +75,7 @@ source: pdf
     - **b)** liniach kolejowych, innych szynowych, linowych, linowo-terenowych, albo
     - **c)** akwenach morskich lub wodach śródlądowych – wraz z oznaczonymi miejscami do wsiadania i wysiadania pasażerów na liniach komunikacyjnych, po których odbywa się publiczny transport zbiorowy;
 
-- **5a)** metropolitalne przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach związku metropolitalnego; inne niż gminne, powiatowe, powiatowo-gminne, wojewódzkie i międzywojewódzkie;
+- **5a)** metropolitalne przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach związku metropolitalnego, a w przypadku linii komunikacyjnej w transporcie kolejowym – także przewóz do najbliższej stacji w gminie sąsiadującej ze związkiem metropolitalnym umożliwiający przesiadki w celu odbycia dalszej podróży lub techniczne odwrócenie biegu pociągu, oraz przewóz powrotny; inne przewozy niż gminne, powiatowe, powiatowo-gminne, wojewódzkie i międzywojewódzkie;
 - **6)** międzynarodowe przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany z przekroczeniem granicy Rzeczypospolitej Polskiej, z wyłączeniem przewozów realizowanych w strefie transgranicznej;
 - **7)** międzywojewódzkie przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany z przekroczeniem granicy województwa; inne niż przewozy gminne, powiatowe, powiatowo-gminne, metropolitalne i wojewódzkie;
 - **8)** operator publicznego transportu zbiorowego – samorządowy zakład budżetowy oraz przedsiębiorca uprawniony do prowadzenia działalności gospodarczej w zakresie przewozu osób, który zawarł z organizatorem publicznego transportu zbiorowego umowę o świadczenie usług w zakresie publicznego transportu zbiorowego, na linii komunikacyjnej określonej w umowie;
@@ -83,9 +83,9 @@ source: pdf
 - **9a)** autobus zeroemisyjny – autobus zeroemisyjny w rozumieniu art. 2 pkt 1 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych (Dz. U. z 2024 r. poz. 1289, 1853 i 1881);
 - **10)** powiatowe przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach administracyjnych co najmniej dwóch gmin i niewykraczający poza granice jednego powiatu albo w granicach administracyjnych powiatów sąsiadujących, które zawarły stosowne porozumienie lub które utworzyły związek powiatów; inne niż przewozy gminne, powiatowo-gminne, metropolitalne, wojewódzkie i międzywojewódzkie;
 - **10a)** powiatowo-gminne przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach administracyjnych gmin i powiatów, które utworzyły związek powiatowo-gminny; inne niż przewozy gminne, powiatowe, metropolitalne, wojewódzkie i międzywojewódzkie;
-- **11)** przewoźnik – przedsiębiorca uprawniony do prowadzenia działalności gospodarczej w zakresie przewozu osób na podstawie zezwolenia na wykonywanie regularnych przewozów osób w krajowym transporcie drogowym, o którym mowa w art. 18 ust. 1 pkt 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym, a w transporcie kolejowym – przewoźnik kolejowy, o którym mowa w art. 4 pkt 9 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731), wykonujący przewóz osób;
+- **11)** przewoźnik – przedsiębiorca uprawniony do prowadzenia działalności gospodarczej w zakresie przewozu osób na podstawie zezwolenia na wykonywanie regularnych przewozów osób w krajowym transporcie drogowym, o którym mowa w art. 18 ust. 1 pkt 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym, a w transporcie kolejowym – przewoźnik kolejowy, o którym mowa w art. 4 pkt 9 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41, 815 i 912), wykonujący przewóz osób;
 - **12)** przewóz o charakterze użyteczności publicznej – powszechnie dostępna usługa w zakresie publicznego transportu zbiorowego wykonywana przez operatora publicznego transportu zbiorowego w celu bieżącego i nieprzerwanego zaspokajania potrzeb przewozowych społeczności na danym obszarze;
-- **13)** przystanek komunikacyjny – miejsce przeznaczone do wsiadania lub wysiadania pasażerów na danej linii komunikacyjnej, w którym umieszcza się informacje dotyczące w szczególności godzin odjazdów środków transportu, a ponadto, w transporcie drogowym, oznaczone zgodnie z przepisami ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251);
+- **13)** przystanek komunikacyjny – miejsce przeznaczone do wsiadania lub wysiadania pasażerów na danej linii komunikacyjnej, w którym umieszcza się informacje dotyczące w szczególności godzin odjazdów środków transportu, a ponadto, w transporcie drogowym, oznaczone zgodnie z przepisami ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. );
 - **14)** publiczny transport zbiorowy – powszechnie dostępny regularny przewóz osób wykonywany w określonych odstępach czasu i po określonej linii komunikacyjnej, liniach komunikacyjnych lub sieci komunikacyjnej;
 - **15)** rekompensata – środki pieniężne lub inne korzyści majątkowe przyznane operatorowi publicznego transportu zbiorowego w związku ze świadczeniem usług w zakresie publicznego transportu zbiorowego;
 - **16)** sieć komunikacyjna – układ linii komunikacyjnych obejmujących obszar działania organizatora publicznego transportu zbiorowego lub część tego obszaru;
@@ -97,7 +97,7 @@ source: pdf
 - **22)** transport linowo-terenowy – przewóz osób środkiem transportu poruszającym się po szynach lub po jednej szynie za pomocą liny napędowej;
 - **23)** transport morski – przewóz osób środkiem transportu morskiego po morskich wodach wewnętrznych lub po morzu terytorialnym;
 - **24)** umowa o świadczenie usług w zakresie publicznego transportu zbiorowego – umowa między organizatorem publicznego transportu zbiorowego a operatorem publicznego transportu zbiorowego, która przyznaje temu operatorowi prawo i zobowiązuje go do wykonywania określonych usług związanych z wykonywaniem przewozu o charakterze użyteczności publicznej;
-- **25)** wojewódzkie przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach administracyjnych co najmniej dwóch powiatów i niewykraczający poza granice jednego województwa, a w przypadku linii komunikacyjnych w transporcie kolejowym także przewóz do najbliższej stacji w województwie sąsiednim, umożliwiający przesiadki w celu odbycia dalszej podróży lub techniczne odwrócenie biegu pociągu, oraz przewóz powrotny lub przewóz do stacji w województwie sąsiednim, położonej nie dalej niż 30 km od granicy województwa; inne niż przewozy gminne, powiatowe, powiatowo-gminne, metropolitalne i międzywojewódzkie;
+- **25)** wojewódzkie przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach administracyjnych co najmniej dwóch powiatów i niewykraczający poza granice jednego województwa, a w przypadku linii komunikacyjnych w transporcie kolejowym także przewóz do najbliższej stacji w województwie sąsiednim, umożliwiający przesiadki w celu odbycia dalszej podróży lub techniczne odwrócenie biegu pociągu, oraz przewóz powrotny lub przewóz do stacji w województwie sąsiednim, położonej niedalej niż 30 km od granicy województwa; inne niż przewozy gminne, powiatowe, powiatowo-gminne, metropolitalne i międzywojewódzkie;
 - **26)** zintegrowany system taryfowo-biletowy – rozwiązanie polegające na umożliwieniu wykorzystywania przez pasażera biletu, uprawniającego do korzystania z różnych środków transportu na obszarze właściwości organizatora publicznego transportu zbiorowego;
 - **27)** zintegrowany węzeł przesiadkowy – miejsce umożliwiające dogodną zmianę środka transportu wyposażone w niezbędną dla obsługi podróżnych infrastrukturę, w szczególności: miejsca postojowe, przystanki komunikacyjne, punkty sprzedaży biletów, systemy informacyjne umożliwiające zapoznanie się zwłaszcza z rozkładem jazdy, linią komunikacyjną lub siecią komunikacyjną;
 - **28)** zrównoważony rozwój publicznego transportu zbiorowego – proces rozwoju transportu uwzględniający oczekiwania społeczne dotyczące zapewnienia powszechnej dostępności do usług publicznego transportu zbiorowego, zmierzający do wykorzystywania różnych środków transportu, a także promujący przyjazne dla środowiska i wyposażone w nowoczesne rozwiązania techniczne środki transportu;
@@ -125,12 +125,12 @@ source: pdf
 
 1. Publiczny transport zbiorowy może być wykonywany przez operatora publicznego transportu zbiorowego, zwanego dalej „operatorem”, lub przewoźnika spełniających warunki do podejmowania i wykonywania działalności w zakresie przewozu osób określone odpowiednio w:
 
-- **1)** ustawie z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2024 r. poz. 1068 i 1933);
+- **1)** ustawie z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529);
 - **2)** ustawie z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r. poz. 18);
 - **3)** ustawie z dnia 6 września 2001 r. o transporcie drogowym;
 - **4)** ustawie z dnia 28 marca 2003 r. o transporcie kolejowym;
-- **5)** ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871);
-- **6)** ustawie z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309).
+- **5)** ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507);
+- **6)** ustawie z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309 oraz z 2026 r. poz. 1004).
 
 2. Jeżeli wykonywanie przewozu osób wymaga posiadania odpowiednich kwalifikacji, w szczególności do kierowania środkami transportu, wynikających z odrębnych przepisów, posiadanie tych kwalifikacji jest również niezbędne do wykonywania publicznego transportu zbiorowego.
 
@@ -229,7 +229,7 @@ source: pdf
 
 **Art. 10.**
 
-1. Informację o opracowanym projekcie planu transportowego ogłasza się w miejscowej prasie, w Biuletynie Informacji Publicznej oraz w sposób zwyczajowo przyjęty, określając miejsce wyłożenia projektu planu transportowego oraz formę, miejsce i termin składania opinii dotyczących tego projektu, nie krótszy jednak niż 21 dni od dnia ogłoszenia.
+1. Informację o opracowanym projekcie planu transportowego ogłasza się w miejscowej prasie, w Biuletynie Informacji Publicznej oraz w sposób zwyczajowo przyjęty, określając miejsce wyłożenia projektu planu transportowego oraz formę, miejsce i termin składania opinii dotyczących tego projektu, niekrótszy jednak niż 21 dni od dnia ogłoszenia.
 
 2. Organizator rozpatruje opinie, o których mowa w ust. 1, a w przypadku uznania za zasadne wniosków w nich zawartych, dokonuje stosownych zmian w projekcie planu transportowego.
 
@@ -263,7 +263,7 @@ source: pdf
 - **3)** miejsce przyłączenia do:
     - **a)** sieci dystrybucyjnej elektroenergetycznej – planowanej infrastruktury ładowania lub
     - **b)** sieci dystrybucyjnej gazowej – planowanej stacji gazu ziemnego, lub
-    - **c)** magazynu energii, o którym mowa w art. 3 pkt 10k ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834, 859, 1847 i 1881).
+    - **c)** magazynu energii, o którym mowa w art. 3 pkt 10k ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900).
 
 2. Przy opracowywaniu planu transportowego należy uwzględnić w szczególności:
 
@@ -347,7 +347,7 @@ source: pdf
 - **7)** określaniu przystanków komunikacyjnych i dworców, których właścicielem lub zarządzającym nie jest jednostka samorządu terytorialnego, udostępnionych dla wszystkich operatorów i przewoźników oraz informowaniu o stawce opłat za korzystanie z tych obiektów;
 - **8)** przygotowaniu i przeprowadzeniu postępowania prowadzącego do zawarcia umowy o świadczenie usług w zakresie publicznego transportu zbiorowego;
 - **9)** zawieraniu umowy o świadczenie usług w zakresie publicznego transportu zbiorowego;
-- **10)** ustalaniu opłat za przewóz oraz innych opłat, o których mowa w ustawie z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2024 r. poz. 1262), za usługę świadczoną przez operatora w zakresie publicznego transportu zbiorowego;
+- **10)** ustalaniu opłat za przewóz oraz innych opłat, o których mowa w ustawie z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2024 r. poz. 1262 oraz z 2026 r. poz. 912), za usługę świadczoną przez operatora w zakresie publicznego transportu zbiorowego;
 - **11)** ustalaniu sposobu dystrybucji biletów za usługę świadczoną przez operatora w zakresie publicznego transportu zbiorowego;
 - **12)** wykonywaniu zadań, o których mowa w art. 7 ust. 2 rozporządzenia (WE) nr 1370/2007.
 
@@ -403,7 +403,7 @@ source: pdf
 - **1)** przystanków komunikacyjnych oraz dworców, których właścicielem lub zarządzającym jest gmina;
 - **2)** wiat przystankowych lub innych budynków służących pasażerom, posadowionych na miejscu przeznaczonym do wsiadania i wysiadania pasażerów lub przylegających do tego miejsca, usytuowanych w pasie drogowym dróg publicznych bez względu na kategorię tych dróg.
 
-**Art. 18a.** Minister właściwy do spraw informatyzacji zapewnia organizatorowi możliwość świadczenia usługi, która pozwala na wydawanie i obsługę dokumentów elektronicznych uprawniających do korzystania z usług związanych ze świadczeniem publicznego transportu zbiorowego, jeżeli organizator takie dokumenty wydaje, obsługiwanych przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717).
+**Art. 18a.** Minister właściwy do spraw informatyzacji zapewnia organizatorowi możliwość świadczenia usługi, która pozwala na wydawanie i obsługę dokumentów elektronicznych uprawniających do korzystania z usług związanych ze świadczeniem publicznego transportu zbiorowego, jeżeli organizator takie dokumenty wydaje, obsługiwanych przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
 
 ##### Oddział 2 Umowa o świadczenie usług w zakresie publicznego transportu zbiorowego
 
@@ -411,7 +411,7 @@ source: pdf
 
 1. Organizator dokonuje wyboru operatora w trybie:
 
-- **1)** ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320) albo
+- **1)** ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) albo
 - **2)** (uchylony)
 - **3)** art. 22 ust. 1.
 
@@ -444,7 +444,7 @@ source: pdf
 - **3)** świadczenie usług w zakresie publicznego transportu zbiorowego ma być wykonywane w transporcie kolejowym, przy zastosowaniu jednego z trybów, o których mowa w art. 5 ust. 2, 3a i 4–6 rozporządzenia (WE) nr 1370/2007, z zastrzeżeniem art. 22a, albo
 - **4)** wystąpi zakłócenie w świadczeniu usług w zakresie publicznego transportu zbiorowego lub bezpośrednie ryzyko powstania takiej sytuacji zarówno z przyczyn zależnych, jak i niezależnych od operatora, o ile nie można zachować terminów określonych dla innych trybów zawarcia umowy o świadczenie publicznego transportu zbiorowego, o których mowa w art. 19 ust. 1 pkt 1.
 
-2. Jeżeli bezpośrednio zawarta umowa o świadczenie usług w zakresie publicznego transportu zbiorowego dotyczy małego lub średniego przedsiębiorcy eksploatującego nie więcej niż 23 środki transportu, którymi będzie wykonywany publiczny transport zbiorowy w transporcie drogowym, progi, o których mowa w ust. 1 pkt 1, mogą zostać podwyższone do średniej wartości rocznej przedmiotu umowy mniejszej niż 2 000 000 euro lub świadczenia usług w zakresie publicznego transportu zbiorowego w wymiarze mniejszym niż 600 000 kilometrów rocznie.
+2. Jeżeli bezpośrednio zawarta umowa o świadczenie usług w zakresie publicznego transportu zbiorowego dotyczy małego lub średniego przedsiębiorcy eksploatującego niewięcej niż 23 środki transportu, którymi będzie wykonywany publiczny transport zbiorowy w transporcie drogowym, progi, o których mowa w ust. 1 pkt 1, mogą zostać podwyższone do średniej wartości rocznej przedmiotu umowy mniejszej niż 2 000 000 euro lub świadczenia usług w zakresie publicznego transportu zbiorowego w wymiarze mniejszym niż 600 000 kilometrów rocznie.
 
 3. Do umowy o świadczenie usług w zakresie publicznego transportu zbiorowego zawieranej na podstawie ust. 1 stosuje się odpowiednio przepisy art. 24–
 
@@ -468,7 +468,7 @@ source: pdf
 
 **Art. 23.**
 
-1. Organizator publikuje ogłoszenie o zamiarze przeprowadzenia postępowania o udzielenie zamówienia w trybie, o którym mowa w art. 19 ust. 1 pkt 1, lub bezpośredniego zawarcia umowy, o którym mowa w art. 22 ust. 1 pkt 1–3, w terminie nie krótszym niż:
+1. Organizator publikuje ogłoszenie o zamiarze przeprowadzenia postępowania o udzielenie zamówienia w trybie, o którym mowa w art. 19 ust. 1 pkt 1, lub bezpośredniego zawarcia umowy, o którym mowa w art. 22 ust. 1 pkt 1–3, w terminie niekrótszym niż:
 
 - **1)** jeden rok;
 - **2)** sześć miesięcy – w przypadku gdy umowa o świadczenie usług w zakresie publicznego transportu zbiorowego ma dotyczyć świadczenia tych usług w wymiarze mniejszym niż 50 000 kilometrów rocznie.
@@ -513,7 +513,7 @@ source: pdf
 
 1. Organizator, po wybraniu najkorzystniejszej oferty na podstawie warunków i kryteriów określonych w dokumentach zamówienia, w terminie 30 dni od dnia przekazania zawiadomienia o wyborze oferty, zawiera z przedsiębiorcą umowę o świadczenie usług w zakresie publicznego transportu zbiorowego.
 
-2. Umowa, o której mowa w ust. 1, jest zawierana na czas oznaczony, nie dłuższy niż:
+2. Umowa, o której mowa w ust. 1, jest zawierana na czas oznaczony, niedłuższy niż:
 
 - **1)** 10 lat – w transporcie drogowym;
 - **2)** 15 lat – w transporcie kolejowym, z wyjątkiem przypadków, o których mowa w art. 5 ust. 3a i 4a–5 oraz art. 8 ust. 2 i 2a rozporządzenia (WE) nr 1370/2007;
@@ -588,7 +588,7 @@ source: pdf
 
 5. Właściwy organizator wydaje zaświadczenia w liczbie odpowiadającej liczbie środków transportu, którymi będzie wykonywany publiczny transport zbiorowy w transporcie drogowym.
 
-6. Operator jest obowiązany wystąpić do właściwego organizatora z wnioskiem o zmianę treści zaświadczenia, o którym mowa w ust. 1, w przypadku wystąpienia zmiany danych, o których mowa w ust. 2 pkt 1 i 2, nie później niż w terminie 14 dni od dnia ich wystąpienia.
+6. Operator jest obowiązany wystąpić do właściwego organizatora z wnioskiem o zmianę treści zaświadczenia, o którym mowa w ust. 1, w przypadku wystąpienia zmiany danych, o których mowa w ust. 2 pkt 1 i 2, niepóźniej niż w terminie 14 dni od dnia ich wystąpienia.
 
 7. (uchylony)
 
@@ -611,7 +611,7 @@ source: pdf
     - **a)** wysokości kosztów za czynności administracyjne związane z wydaniem tych dokumentów,
     - **b)** wysokości kosztów związanych z organizacją publicznego transportu zbiorowego.
 
-**Art. 29.** W przypadku śmierci osoby fizycznej, z którą zawarto umowę o świadczenie usług w zakresie publicznego transportu zbiorowego, dopuszcza się wykonywanie przewozu przez osobę, która złożyła wniosek o stwierdzenie nabycia spadku tej osoby, przez okres nie dłuższy niż 18 miesięcy od dnia jej śmierci.
+**Art. 29.** W przypadku śmierci osoby fizycznej, z którą zawarto umowę o świadczenie usług w zakresie publicznego transportu zbiorowego, dopuszcza się wykonywanie przewozu przez osobę, która złożyła wniosek o stwierdzenie nabycia spadku tej osoby, przez okres niedłuższy niż 18 miesięcy od dnia jej śmierci.
 
 ##### Oddział 3 (uchylony)
 
@@ -671,7 +671,7 @@ source: pdf
 - **3)** rozkłady jazdy środków transportu poszczególnych operatorów i przewoźników są podawane do publicznej wiadomości na wszystkich wymienionych w rozkładzie jazdy przystankach komunikacyjnych oraz dworcach z wyłączeniem przystanków komunikacyjnych przeznaczonych wyłącznie dla wysiadających pasażerów;
 - **4)** w transporcie drogowym w rozkładzie jazdy mogą być uwzględnione wyłącznie przystanki komunikacyjne i dworce określone przez organizatora;
 - **5)** rozkłady jazdy są poddawane aktualizacji, o której mowa w ustawie z dnia 15 listopada 1984 r. – Prawo przewozowe;
-- **6)** cennik opłat lub taryfa są podawane do publicznej wiadomości na dworcu, na stronie internetowej operatora i przewoźnika, jeżeli taką posiada, a w każdym środku transportu wykonującym przewozy w ramach komunikacji miejskiej oraz w transporcie drogowym znajduje się wyciąg z cennika opłat lub taryfy, przy czym cennik opłat powinien zawierać także ceny biletów ulgowych: z 2024 r. poz. 380), – ustawy z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin (Dz. U. z 2023 r. poz. 1100 oraz z 2024 r. poz. 1243), – ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039), – ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562, 1635 i 1933) oraz ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2024 r. poz. 750, 854, 1473 i 1933), – ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897), – ustawy z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługujących cywilnym niewidomym ofiarom działań wojennych (Dz. U. z 2021 r. poz. 1820), – ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2023 r. poz. 192), – ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2023 r. poz. 2112), – ustawy z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych (Dz. U. z 2024 r. poz. 906), – ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2024 r. poz. 1782),
+- **6)** cennik opłat lub taryfa są podawane do publicznej wiadomości na dworcu, na stronie internetowej operatora i przewoźnika, jeżeli taką posiada, a w każdym środku transportu wykonującym przewozy w ramach komunikacji miejskiej oraz w transporcie drogowym znajduje się wyciąg z cennika opłat lub taryfy, przy czym cennik opłat powinien zawierać także ceny biletów ulgowych: z 2024 r. poz. 380 oraz z 2026 r. poz. 1123), – ustawy z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin (Dz. U. z 2025 r. poz. 195 oraz z 2026 r. poz. 26), – ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039 oraz z 2026 r. poz. 26), – ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123) oraz ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319), – ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), – ustawy z dnia 16 listopada 2006 r. o świadczeniu pieniężnym i uprawnieniach przysługujących cywilnym niewidomym ofiarom działań wojennych (Dz. U. z 2021 r. poz. 1820 oraz z 2026 r. poz. 26), – ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2026 r. poz. 76), – ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2026 r. poz. 111), – ustawy z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych (Dz. U. z 2026 r. poz. 1053), – ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2024 r. poz. 1782),
     - **a)** ustalonych na podstawie odrębnych przepisów, w szczególności: – ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U.
     - **b)** wynikających z uprawnień pasażerów do innych ulgowych przejazdów, ustanowionych na obszarze właściwości danego organizatora;
 
@@ -726,7 +726,7 @@ source: pdf
 
 5. Minister właściwy do spraw transportu w porozumieniu z ministrem właściwym do spraw gospodarki morskiej oraz ministrem właściwym do spraw żeglugi śródlądowej określi, w drodze rozporządzenia, szczegółowy zakres informacji dotyczących publicznego transportu zbiorowego, o których mowa w ust. 1 i 2, oraz wzory formularzy do przekazywania tych informacji, uwzględniając konieczność zapewnienia monitorowania i oceny funkcjonowania jakości i finansowania publicznego transportu zbiorowego.
 
-**Art. 49a.** Osoba wykonująca przewóz osób w publicznym transporcie zbiorowym, z wyłączeniem transportu kolejowego, podczas kierowania środkami transportu i w związku z kierowaniem nimi korzysta z ochrony przewidzianej dla funkcjonariusza publicznego na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17, 1228, 1907 i 1965).
+**Art. 49a.** Osoba wykonująca przewóz osób w publicznym transporcie zbiorowym, z wyłączeniem transportu kolejowego, podczas kierowania środkami transportu i w związku z kierowaniem nimi korzysta z ochrony przewidzianej dla funkcjonariusza publicznego na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
 
 #### Rozdział 6 Finansowanie publicznego transportu zbiorowego
 
@@ -780,7 +780,7 @@ source: pdf
 
 3. Dopłata, o której mowa w ust. 1, nie dotyczy uprawnień do ulgowych przejazdów realizowanych w ramach komunikacji miejskiej.
 
-4. Przekazywanie środków dopłaty, o której mowa w ust. 1, w odniesieniu do transportu autobusowego jest zadaniem zleconym z zakresu administracji rządowej. W celu realizacji zadania wojewoda zawiera z marszałkiem województwa umowę, o której mowa w art. 150 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39), oraz przekazuje marszałkowi województwa środki na realizację zadania w postaci dotacji celowej z budżetu państwa.
+4. Przekazywanie środków dopłaty, o której mowa w ust. 1, w odniesieniu do transportu autobusowego jest zadaniem zleconym z zakresu administracji rządowej. W celu realizacji zadania wojewoda zawiera z marszałkiem województwa umowę, o której mowa w art. 150 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), oraz przekazuje marszałkowi województwa środki na realizację zadania w postaci dotacji celowej z budżetu państwa.
 
 5. Przekazanie operatorowi lub przewoźnikowi dopłaty, o której mowa w ust. 1, w odniesieniu do transportu autobusowego następuje na wniosek i po weryfikacji dokumentów potwierdzających wysokość utraconych przychodów z tego tytułu, przeprowadzonej przez właściwego marszałka województwa.
 
@@ -794,7 +794,7 @@ source: pdf
 - **2)** stosuje kasy rejestrujące umożliwiające określenie kwoty dopłat do przewozów w podziale na poszczególne kategorie ulg ustawowych;
 - **3)** zawarł umowę, o której mowa w ust. 6.
 
-9. Dopłata, o której mowa w ust. 1, w odniesieniu do transportu autobusowego nie dotyczy przejazdów dzieci do lat 4, objętych ulgą 100%, o których mowa w art. 2 ust. 2 ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego (Dz. U. z 2024 r. poz. 380).
+9. Dopłata, o której mowa w ust. 1, w odniesieniu do transportu autobusowego nie dotyczy przejazdów dzieci do lat 4, objętych ulgą 100 %, o których mowa w art. 2 ust. 2 ustawy z dnia 20 czerwca 1992 r. o uprawnieniach do ulgowych przejazdów środkami publicznego transportu zbiorowego.
 
 10. Dopłata, o której mowa w ust. 1, w odniesieniu do transportu kolejowego jest wypłacana z budżetu państwa przez ministra właściwego do spraw transportu w postaci dotacji przedmiotowej.
 
@@ -834,7 +834,7 @@ source: pdf
 
 1. W przypadku ogłoszenia zamiaru bezpośredniego zawarcia umowy, o którym mowa w art. 23 ust. 1, podmiotowi, który jest lub był zainteresowany zawarciem danej umowy i któremu grozi powstanie szkody w wyniku zarzucanego naruszenia przepisów prawa Unii Europejskiej lub ustawy, przysługuje prawo wniesienia skargi do sądu administracyjnego.
 
-2. W postępowaniu toczącym się wskutek wniesienia skargi, o której mowa w ust. 1, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685), jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
+2. W postępowaniu toczącym się wskutek wniesienia skargi, o której mowa w ust. 1, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846), jeżeli przepisy niniejszego rozdziału nie stanowią inaczej.
 
 **Art. 60.**
 
@@ -868,7 +868,7 @@ source: pdf
 
 1. Operator lub przewoźnik, który:
 
-- **1)** nie wystąpił do właściwego organizatora z wnioskiem o zmianę treści zaświadczenia, o którym mowa w art. 28 ust. 1, w przypadku wszelkich zmian dotyczących: oznaczenia przedsiębiorcy, jego siedziby (miejsca zamieszkania) lub adresu, numeru w Krajowym Rejestrze Sądowym, o ile operator taki numer posiada, numeru identyfikacji podatkowej (NIP), nie później niż w terminie 14 dni od dnia ich powstania,
+- **1)** nie wystąpił do właściwego organizatora z wnioskiem o zmianę treści zaświadczenia, o którym mowa w art. 28 ust. 1, w przypadku wszelkich zmian dotyczących: oznaczenia przedsiębiorcy, jego siedziby (miejsca zamieszkania) lub adresu, numeru w Krajowym Rejestrze Sądowym, o ile operator taki numer posiada, numeru identyfikacji podatkowej (NIP), niepóźniej niż w terminie 14 dni od dnia ich powstania,
 - **2)** nie zgłosił na piśmie właściwemu organizatorowi zmiany dotyczącej rozkładu jazdy w terminach określonych w ustawie z dnia 15 listopada 1984 r. – Prawo przewozowe, lub
 - **3)** nie przekazał organizatorowi, w terminie do dnia 31 marca każdego roku, informacji o liczbie i sposobie załatwienia skarg i reklamacji składanych przez pasażerów w związku z realizacją usług w zakresie publicznego transportu zbiorowego oraz informacji o liczbie i wysokości przyznanych odszkodowań – podlega karze pieniężnej w wysokości 1000 zł.
 
@@ -893,7 +893,7 @@ source: pdf
 
 **Art. 78.**
 
-1. Podmioty prowadzące działalność w zakresie regularnego przewozu osób w krajowym transporcie drogowym, kolejowym, innym szynowym, linowym, linowo-terenowym, morskim i w żegludze śródlądowej mogą ją nadal wykonywać na podstawie posiadanych uprawnień, jednak nie dłużej niż do dnia 30 czerwca 2026 r.
+1. Podmioty prowadzące działalność w zakresie regularnego przewozu osób w krajowym transporcie drogowym, kolejowym, innym szynowym, linowym, linowo-terenowym, morskim i w żegludze śródlądowej mogą ją nadal wykonywać na podstawie posiadanych uprawnień, jednak niedłużej niż do dnia 30 czerwca 2026 r.
 
 2. Zezwolenia na wykonywanie regularnych przewozów osób w krajowym transporcie drogowym, których termin ważności upływa w dniu 31 grudnia 2016 r., wydane na podstawie przepisów dotychczasowych, zachowują ważność do dnia 31 grudnia 2017 r.
 
@@ -945,10 +945,10 @@ source: pdf
 
 1. Rozporządzenie ministra właściwego do spraw transportu określające pierwszy plan zrównoważonego rozwoju publicznego transportu zbiorowego powinno zostać wydane w okresie 18 miesięcy od dnia wejścia w życie ustawy.
 
-2. Do czasu uchwalenia pierwszego planu transportowego, jednak nie dłużej niż w okresie:
+2. Do czasu uchwalenia pierwszego planu transportowego, jednak niedłużej niż w okresie:
 
 - **1)** 18 miesięcy od dnia wejścia w życie ustawy – w przypadku planu transportowego opracowanego przez ministra właściwego do spraw transportu,
-- **2)** 3 lat od dnia wejścia w życie ustawy – w przypadku planu transportowego opracowanego przez właściwą jednostkę samorządu terytorialnego – może być zawarta umowa o świadczenie usług w zakresie publicznego transportu zbiorowego na okres nie dłuższy niż 3 lata.
+- **2)** 3 lat od dnia wejścia w życie ustawy – w przypadku planu transportowego opracowanego przez właściwą jednostkę samorządu terytorialnego – może być zawarta umowa o świadczenie usług w zakresie publicznego transportu zbiorowego na okres niedłuższy niż 3 lata.
 
 **Art. 85.** (uchylony)
 
@@ -964,7 +964,7 @@ source: pdf
 
 2. W terminie, o którym mowa w ust. 1, finansowanie ulgowych przejazdów środkami publicznego transportu zbiorowego odbywa się na zasadach określonych w przepisach dotychczasowych.
 
-3. Umowy określające zasady przekazywania przewoźnikom dopłat do utraconych przychodów z tytułu stosowania ulg ustawowych, zawarte na podstawie art. 8a ust. 4 pkt 3 ustawy, o której mowa w art. 68 , zachowują ważność przez okres, na który zostały zawarte, jednak nie dłużej niż do dnia 31 grudnia 2025 r.
+3. Umowy określające zasady przekazywania przewoźnikom dopłat do utraconych przychodów z tytułu stosowania ulg ustawowych, zawarte na podstawie art. 8a ust. 4 pkt 3 ustawy, o której mowa w art. 68 , zachowują ważność przez okres, na który zostały zawarte, jednak niedłużej niż do dnia 31 grudnia 2025 r.
 
 **Art. 88.** W terminie do dnia 31 maja 2015 r. minister właściwy do spraw transportu przekaże Komisji Europejskiej sprawozdanie, o którym mowa w art. 8 ust. 2 rozporządzenia (WE) nr 1370/2007.
 

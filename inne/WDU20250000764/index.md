@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-05-21 |
 | Data wydania | 2025-06-11 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000764) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/764/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -645,7 +645,7 @@ source: pdf
 
 **Art. 15da.** W związku z przeciwdziałaniem negatywnym skutkom COVID-19 przy wyliczaniu średniego miesięcznego kosztu utrzymania w domu pomocy społecznej, o którym mowa w art. 6 pkt 15 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, na rok 2021, nie uwzględnia się wydatków i kosztów, które zostały pokryte ze środków finansowych pochodzących z programów finansowanych z udziałem środków europejskich, programów krajowych lub dotacji celowych z budżetu państwa udzielonych na podstawie art. 115 ustawy z dnia 12 marca 2004 r. o pomocy społecznej.
 
-**Art. 15e.** W przypadku czasowego ograniczenia lub czasowego zawieszenia funkcjonowania żłobka, klubu dziecięcego lub dziennego opiekuna w celu przeciwdziałania COVID-19, otrzymane na zapewnienie funkcjonowania tego żłobka, klubu dziecięcego lub dziennego opiekuna dotacje celowe z budżetu państwa oraz środki z Funduszu Pracy przyznane na realizację programów, o których mowa w art. 62 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858 oraz z 2025 r. poz. 620) nie podlegają zwrotowi.
+**Art. 15e.** W przypadku czasowego ograniczenia lub czasowego zawieszenia funkcjonowania żłobka, klubu dziecięcego, punktu opieki dziennej w celu przeciwdziałania COVID-19, otrzymane na zapewnienie funkcjonowania tego żłobka, klubu dziecięcego, punktu opieki dziennej dotacje celowe z budżetu państwa oraz środki z Funduszu Pracy przyznane na realizację programów, o których mowa w art. 62 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), nie podlegają zwrotowi.
 
 **Art. 15ea.**
 
@@ -1101,13 +1101,13 @@ source: pdf
 
 **Art. 15gj.**
 
-1. Do umarzania, odraczania terminów lub rozkładania na raty spłat należności powstałych w związku z udzieleniem pomocy na podstawie art. 15g, art. 15g 1 , art. 15ga, art. 15gg, art. 15gga i art. 15gga stosuje się odpowiednio przepisy art. 55–57 i art. 58 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+1. Do umarzania, odraczania terminów lub rozkładania na raty spłat należności powstałych w związku z udzieleniem pomocy na podstawie art. 15g, art. 15g , art. 15ga, art. 15gg, art. 15gga i art. 15gga stosuje się odpowiednio przepisy art. 55–57 i art. 58 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
 2. Dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych dokonuje umorzenia, o którym mowa w art. 56 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, na podstawie wniosku sporządzonego przez dyrektora wojewódzkiego urzędu pracy.
 
 3. Dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych dokonuje umorzenia, odroczenia terminu lub rozłożenia na raty, o których mowa w art. 57 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, na podstawie wniosku dłużnika, przekazanego i zaopiniowanego przez dyrektora wojewódzkiego urzędu pracy.
 
-**Art. 15gk.** Dyrektor wojewódzkiego urzędu pracy nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących wypłaty lub zwrotu świadczeń lub środków, o których mowa w art. 15g ust. 1–2, art. 15gga i art. 15gga 1 .
+**Art. 15gk.** Dyrektor wojewódzkiego urzędu pracy nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących wypłaty lub zwrotu świadczeń lub środków, o których mowa w art. 15g ust. 1–2, art. 15gga i art. 15gga .
 
 **Art. 15h.** (uchylony)
 
@@ -2386,7 +2386,7 @@ source: pdf
 
 **Art. 15zya.** Na żądanie Zakładu Ubezpieczeń Społecznych Główny Urząd Statystyczny jest obowiązany przekazać informację, czy wskazana osoba uprawniona, o której mowa w art. 15zs ust. 1, art. 15zs ust. 1 lub art. 15zs ust. 1, na wskazany dzień prowadziła pozarolniczą działalność gospodarczą oznaczoną według Polskiej Klasyfikacji Działalności (PKD) 2007, jako rodzaj przeważającej działalności, kodem, o którym mowa odpowiednio w art. 15zs ust. 1, art. 15zs ust. 1 albo art. 15zs ust. 1.
 
-**Art. 15zyb.** Zakład Ubezpieczeń Społecznych jest uprawniony do kontroli prawidłowości i rzetelności danych przekazanych przez osobę uprawnioną, zleceniodawcę lub zamawiającego we wniosku, o którym mowa w art. 15zs ust. 1, art. 15zs ust. 2, art. 15zs ust. 2, art. 15zs 3 , art. 15zs ust. 7 lub art. 15zsa ust. 1, lub w oświadczeniu, o którym mowa w art. 15zua ust. 3. Przepisy rozdziału 10 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych stosuje się odpowiednio.
+**Art. 15zyb.** Zakład Ubezpieczeń Społecznych jest uprawniony do kontroli prawidłowości i rzetelności danych przekazanych przez osobę uprawnioną, zleceniodawcę lub zamawiającego we wniosku, o którym mowa w art. 15zs ust. 1, art. 15zs ust. 2, art. 15zs ust. 2, art. 15zs , art. 15zs ust. 7 lub art. 15zsa ust. 1, lub w oświadczeniu, o którym mowa w art. 15zua ust. 3. Przepisy rozdziału 10 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych stosuje się odpowiednio.
 
 **Art. 15zz.** Zakład Ubezpieczeń Społecznych jest uprawniony do pozyskiwania i przetwarzania danych osobowych w zakresie niezbędnym do przyznawania, ustania prawa do świadczenia postojowego i wypłacania tego świadczenia.
 
@@ -2678,7 +2678,7 @@ source: pdf
 
 21. Zwrotu dofinansowania nie dochodzi się, jeżeli kwota należna do zwrotu nie przekracza, określonych na dzień dokonania rozliczenia, najniższych kosztów doręczenia w obrocie krajowym przesyłki poleconej za potwierdzeniem odbioru przez operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe. Kwota ta jest zaliczana w koszty Funduszu Pracy.
 
-**Art. 15zze¹.** Pracodawca będący przedsiębiorcą, o którym mowa w art. 15zzb ust. 1, albo organizacją pozarządową lub podmiotem, o których mowa w art. 15zze ust. 1 lub w art. 15zze ust. 1, korzystający z dofinansowania do wynagrodzenia pracownika niepełnosprawnego na podstawie przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, w części niepodlegającej dofinansowaniu na podstawie tej ustawy może otrzymać dofinansowanie, o którym mowa w art. 15zzb, art. 15zze albo art. 15zze 2 . Przepisów art. 15zzb ust. 12, art. 15zze ust. 11 i art. 15zze ust. 12 nie stosuje się.
+**Art. 15zze¹.** Pracodawca będący przedsiębiorcą, o którym mowa w art. 15zzb ust. 1, albo organizacją pozarządową lub podmiotem, o których mowa w art. 15zze ust. 1 lub w art. 15zze ust. 1, korzystający z dofinansowania do wynagrodzenia pracownika niepełnosprawnego na podstawie przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych, w części niepodlegającej dofinansowaniu na podstawie tej ustawy może otrzymać dofinansowanie, o którym mowa w art. 15zzb, art. 15zze albo art. 15zze . Przepisów art. 15zzb ust. 12, art. 15zze ust. 11 i art. 15zze ust. 12 nie stosuje się.
 
 **Art. 15zze².**
 
@@ -2739,7 +2739,7 @@ source: pdf
 
 1. Powiatowy urząd pracy może pozyskiwać z Zakładu Ubezpieczeń Społecznych, przy wykorzystaniu systemów teleinformatycznych prowadzonych przez ministra właściwego do spraw pracy, w postaci elektronicznej, dane zgromadzone na koncie płatnika składek lub koncie ubezpieczonego, o których mowa w art. 50 ust. 14–16 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w celu ustalenia lub weryfikacji okoliczności, o których mowa w art. 15zzb ust. 8, ust. 10 pkt 3, 5 i 6 oraz ust. 12, art. 15zzc ust. 6, ust. 8 pkt 3 i ust. 10, art. 15zze ust. 7, ust. 9 pkt 2–4 i ust. 11 oraz art. 15zze ust. 7, ust. 10 pkt 1–3 i ust. 12.
 
-1a. Powiatowy urząd pracy w celu realizacji zadań przewidzianych w ustawie może pozyskiwać od instytucji publicznych, które udzielały wsparcia w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, w związku z wystąpieniem tego stanu, oraz od organów Krajowej Administracji Skarbowej i Państwowej Inspekcji Pracy informacje mające znaczenie dla oceny spełniania warunków przyznania wsparcia i prawidłowości wykorzystania przyznanych środków, w tym informacje o pracownikach w rozumieniu art. 15g ust. 4 zdanie pierwsze lub osobach, o których mowa w art. 15zzb ust. 2, art. 15zze ust. 2 i art. 15zze ust. 2, których wynagrodzenia zostały dofinansowane w ramach zadań, o których mowa w art. 15zzb, art. 15zze i art. 15zze 2 . Informacje o pracownikach w rozumieniu art. 15g ust. 4 zdanie pierwsze lub osobach, o których mowa w art. 15zzb ust. 2, art. 15zze ust. 2 i art. 15zze ust. 2, mogą być pozyskiwane w celu ustalenia lub weryfikacji okoliczności, o których mowa w art. 15zzb ust. 1, 2, 4 i 8, art. 15zze ust. 1, 2, 4 i 7 oraz art. 15zze ust. 1–3 i 7.
+1a. Powiatowy urząd pracy w celu realizacji zadań przewidzianych w ustawie może pozyskiwać od instytucji publicznych, które udzielały wsparcia w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, w związku z wystąpieniem tego stanu, oraz od organów Krajowej Administracji Skarbowej i Państwowej Inspekcji Pracy informacje mające znaczenie dla oceny spełniania warunków przyznania wsparcia i prawidłowości wykorzystania przyznanych środków, w tym informacje o pracownikach w rozumieniu art. 15g ust. 4 zdanie pierwsze lub osobach, o których mowa w art. 15zzb ust. 2, art. 15zze ust. 2 i art. 15zze ust. 2, których wynagrodzenia zostały dofinansowane w ramach zadań, o których mowa w art. 15zzb, art. 15zze i art. 15zze . Informacje o pracownikach w rozumieniu art. 15g ust. 4 zdanie pierwsze lub osobach, o których mowa w art. 15zzb ust. 2, art. 15zze ust. 2 i art. 15zze ust. 2, mogą być pozyskiwane w celu ustalenia lub weryfikacji okoliczności, o których mowa w art. 15zzb ust. 1, 2, 4 i 8, art. 15zze ust. 1, 2, 4 i 7 oraz art. 15zze ust. 1–3 i 7.
 
 1b. Powiatowy urząd pracy może wystąpić o informacje o pracownikach w rozumieniu art. 15g ust. 4 zdanie pierwsze lub o osobach, o których mowa w art. 15zzb ust. 2, art. 15zze ust. 2 i art. 15zze ust. 2, obejmujące:
 
@@ -2901,7 +2901,7 @@ source: pdf
 
 **Art. 15zze⁵.**
 
-1. Rada Ministrów może, w celu przeciwdziałania COVID-19, w drodze rozporządzenia, nadać starostom uprawnienie do udzielania, na podstawie umowy, dotacji ze środków Funduszu Pracy na pokrycie bieżących kosztów prowadzenia działalności gospodarczej wszystkim bądź niektórym mikroprzedsiębiorcom oraz małym przedsiębiorcom, którzy otrzymali dotację zgodnie z art. 15zze albo art. 15zze 4a , lub do udzielania tej dotacji innym mikroprzedsiębiorcom lub małym przedsiębiorcom, mając na względzie okres obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii, skutki nimi wywołane, ograniczenia w prowadzeniu działalności gospodarczej wynikające z tych stanów oraz obszary życia gospodarczego i społecznego w szczególny sposób dotknięte konsekwencjami COVID-19.
+1. Rada Ministrów może, w celu przeciwdziałania COVID-19, w drodze rozporządzenia, nadać starostom uprawnienie do udzielania, na podstawie umowy, dotacji ze środków Funduszu Pracy na pokrycie bieżących kosztów prowadzenia działalności gospodarczej wszystkim bądź niektórym mikroprzedsiębiorcom oraz małym przedsiębiorcom, którzy otrzymali dotację zgodnie z art. 15zze albo art. 15zze , lub do udzielania tej dotacji innym mikroprzedsiębiorcom lub małym przedsiębiorcom, mając na względzie okres obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii, skutki nimi wywołane, ograniczenia w prowadzeniu działalności gospodarczej wynikające z tych stanów oraz obszary życia gospodarczego i społecznego w szczególny sposób dotknięte konsekwencjami COVID-19.
 
 2. Rozporządzenie, o którym mowa w ust. 1, może ustalać krąg przedsiębiorców, którym dotacja może zostać udzielona, poprzez określenie:
 
@@ -2914,7 +2914,7 @@ source: pdf
 - **2)** inny niż wskazany w art. 15zze ust. 6 lub art. 15zze ust. 7 termin składania wniosku o ustalenie prawa do dotacji;
 - **3)** wielokrotność udzielenia dotacji.
 
-**Art. 15zze⁶.** Starosta nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących udzielania, przyznania, umorzenia lub zwrotu wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze 2 , art. 15zze i art. 15zze 4a .
+**Art. 15zze⁶.** Starosta nie ma obowiązku uiszczania kosztów sądowych w sprawach dotyczących udzielania, przyznania, umorzenia lub zwrotu wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze , art. 15zze i art. 15zze .
 
 **Art. 15zzf.** W przypadku usług i instrumentów rynku pracy oraz innych form wsparcia realizowanych na podstawie ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, w zakresie niezbędnym do niwelowania i ograniczenia negatywnych skutków COVID-19, starosta na wniosek strony lub za jej zgodą, w drodze aneksu do zawartej umowy, może zmienić jej warunki, w tym w szczególności wydłużyć termin na jej realizację lub przesunąć termin na realizację zobowiązań z niej wynikających.
 
@@ -3208,12 +3208,12 @@ source: pdf
 
 6. Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania środków, o których mowa w ust. 1, zwolnionych z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym.
 
-**Art. 15zzu⁹.** W ramach doręczania, o którym mowa w art. 15zzu 1 , operator wyznaczony zapewnia:
+**Art. 15zzu⁹.** W ramach doręczania, o którym mowa w art. 15zzu , operator wyznaczony zapewnia:
 
 - **1)** w toku przekształcenia wykonanie z należytą starannością i jakością techniczną odwzorowania cyfrowego druku lub korespondencji zawartej w przesyłce listowej oraz koperty umożliwiające zapoznanie się z treścią dokumentu elektronicznego bez potrzeby weryfikacji tej treści z dokumentem w postaci papierowej;
 - **2)** integralność dokumentu elektronicznego wytworzonego w wyniku przekształcenia.
 
-**Art. 15zzu¹⁰.** Przepisów art. 15zzu 1 –15zzu nie stosuje się do przesyłek wysyłanych do ani wysyłanych przez:
+**Art. 15zzu¹⁰.** Przepisów art. 15zzu –15zzu nie stosuje się do przesyłek wysyłanych do ani wysyłanych przez:
 
 - **1)** Sądy i Trybunały;
 - **2)** prokuraturę i inne organy ścigania;
@@ -3286,20 +3286,20 @@ source: pdf
 
 9. Minister właściwy do spraw łączności określi, w drodze rozporządzenia, szczegółowe warunki udzielania dotacji, o której mowa w ust. 2, zwolnionej z wymogu notyfikacji Komisji Europejskiej, mając na uwadze potrzebę zapewnienia zgodności przyznawania tych środków z rynkiem wewnętrznym.
 
-**Art. 15zzu¹⁰i.** W ramach doręczania, o którym mowa w art. 15zzu 10a , operator wyznaczony zapewnia:
+**Art. 15zzu¹⁰i.** W ramach doręczania, o którym mowa w art. 15zzu , operator wyznaczony zapewnia:
 
 - **1)** w toku przekształcenia, wykonanie z należytą starannością i jakością techniczną odwzorowania cyfrowego druku lub korespondencji zawartej w przesyłce listowej oraz koperty, umożliwiające zapoznanie się z treścią dokumentu elektronicznego bez potrzeby weryfikacji tej treści z dokumentem w postaci papierowej;
 - **2)** integralność dokumentu elektronicznego wytworzonego w wyniku przekształcenia.
 
 **Art. 15zzu¹⁰j.**
 
-1. Przepisów art. 15zzu 10a –15zzu nie stosuje się do przesyłek wysyłanych do oraz wysyłanych przez:
+1. Przepisów art. 15zzu –15zzu nie stosuje się do przesyłek wysyłanych do oraz wysyłanych przez:
 
 - **1)** Sądy i Trybunały;
 - **2)** prokuraturę i inne organy ścigania;
 - **3)** komornika sądowego.
 
-2. W przypadku przesyłek wysyłanych do oraz wysyłanych przez organy ścigania, o których mowa w ust. 1 pkt 2, warunkiem niestosowania przepisów art. 15zzu 10a –15zzu jest oznaczenie przesyłki przez nadawcę napisem: „Nie podlega digitalizacji”.
+2. W przypadku przesyłek wysyłanych do oraz wysyłanych przez organy ścigania, o których mowa w ust. 1 pkt 2, warunkiem niestosowania przepisów art. 15zzu –15zzu jest oznaczenie przesyłki przez nadawcę napisem: „Nie podlega digitalizacji”.
 
 **Art. 15zzu¹¹.**
 
@@ -3354,9 +3354,7 @@ source: pdf
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do związków sportowych, o których mowa w art. 6 ustawy z dnia 25 czerwca 2010 r. o sporcie. Art. 15zzzd. 1. W związku ze skutkami COVID-19 Bank Gospodarstwa Krajowego może udzielać, we własnym imieniu i na własny rachunek, poręczeń i gwarancji spłaty kredytów lub innych zobowiązań, zaciągniętych przez przedsiębiorców w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, z przeznaczeniem na zapewnienie płynności finansowej.
 
-2. Poręczenie lub gwarancja mogą stanowić pomoc publiczną.
-
-3. Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) o poręczeniach i gwarancjach udzielanych przez BGK w ramach rządowych programów poręczeniowo-gwarancyjnych.
+2. Poręczenie lub gwarancja mogą stanowić pomoc publiczną. [3. Do poręczenia i gwarancji stosuje się art. 2b ust. 1 i art. 34ca ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) o poręczeniach i gwarancjach udzielanych przez BGK w ramach rządowych programów poręczeniowo-gwarancyjnych.] <3. Do poręczenia i gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca, art. 34i oraz art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635, 680 i 1604).
 
 4. Poręczenie lub gwarancja obejmują nie więcej niż 80 % pozostającej do spłaty kwoty kredytu lub innego zobowiązania, objętych poręczeniem lub gwarancją.
 
@@ -3376,7 +3374,7 @@ source: pdf
 
 2. Do wpływów, o których mowa w art. 12 ust. 1 ustawy z dnia 20 lipca 2018 r. o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów (Dz. U. z 2020 r. poz. 2040), przepis ust. 1 stosuje się odpowiednio. Art. 15zzzh. 1. Wsparcie:
 
-- **1)** o którym mowa w art. 15gga, art. 15ka, art. 15kb, art. 15m, art. 15m 1 , art. 15p, art. 15q, art. 15za ust. 2, art. 15zs 1 , art. 15zs 2 , art. 15zzb–15zze, art. 15zze 2 , art. 15zze , art. 31zo oraz art. 31zy 10 ,
+- **1)** o którym mowa w art. 15gga, art. 15ka, art. 15kb, art. 15m, art. 15m , art. 15p, art. 15q, art. 15za ust. 2, art. 15zs , art. 15zs , art. 15zzb–15zze, art. 15zze , art. 15zze , art. 31zo oraz art. 31zy ,
 - **2)** udzielone na podstawie art. 67a § 1 pkt 1 i 2 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa w związku z COVID-19 – w przypadku podatku, którego termin płatności upływa po dniu 31 grudnia 2019 r., lub zaległości podatkowej powstałej po tym dniu – zgodne z warunkami zawartymi w Komunikacie Komisji – Tymczasowe ramy środków pomocy państwa w celu wsparcia gospodarki w kontekście trwającej epidemii COVID-19 (2020/C 91 I/01) (Dz. Urz. UE C 91I z 20.03.2020, str. 1) stanowi pomoc publiczną mającą na celu zaradzenie poważnym zaburzeniom w gospodarce.
 
 2. Wsparcie i ulgi, o których mowa w art. 15ja, art. 15jb, art. 15jca, art. 15jd oraz art. 15zzze–15zzzg, w przypadku udzielenia ich podmiotowi prowadzącemu działalność gospodarczą, stanowią pomoc publiczną, mającą na celu zaradzenie poważnym zaburzeniom w gospodarce, o której mowa w komunikacie Komisji – Tymczasowe ramy środków pomocy państwa w celu wsparcia gospodarki w kontekście trwającej epidemii COVID-19.
@@ -4041,39 +4039,39 @@ source: pdf
 
 **Art. 31a.**
 
-1. W celu umożliwienia realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1 oraz art. 15gga ust. 1, minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych dokona zmiany w planie finansowym Funduszu Gwarantowanych Świadczeń Pracowniczych na rok 2020 poprzez zwiększenie kosztów Funduszu Gwarantowanych Świadczeń Pracowniczych z przeznaczeniem na wypłatę świadczeń na dofinansowanie wynagrodzeń pracowników, o których mowa w art. 15g ust. 1 i 1a, art. 15ga ust. 1, art. 15gg ust. 1 i art. 15gga ust. 1, oraz zmniejszenie stanu środków pieniężnych Funduszu Gwarantowanych Świadczeń Pracowniczych.
+1. W celu umożliwienia realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1 oraz art. 15gga ust. 1, minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych dokona zmiany w planie finansowym Funduszu Gwarantowanych Świadczeń Pracowniczych na rok 2020 poprzez zwiększenie kosztów Funduszu Gwarantowanych Świadczeń Pracowniczych z przeznaczeniem na wypłatę świadczeń na dofinansowanie wynagrodzeń pracowników, o których mowa w art. 15g ust. 1 i 1a, art. 15ga ust. 1, art. 15gg ust. 1 i art. 15gga ust. 1, oraz zmniejszenie stanu środków pieniężnych Funduszu Gwarantowanych Świadczeń Pracowniczych.
 
-1a. Zadania, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, są finansowane od dnia 1 stycznia 2021 r. ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych zasilonego środkami Funduszu Przeciwdziałania COVID-19 lub środkami budżetu państwa, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Gwarantowanych Świadczeń Pracowniczych.
+1a. Zadania, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, są finansowane od dnia 1 stycznia 2021 r. ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych zasilonego środkami Funduszu Przeciwdziałania COVID-19 lub środkami budżetu państwa, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Gwarantowanych Świadczeń Pracowniczych.
 
-1b. Zadania, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1 oraz art. 15gg ust. 1, są finansowane do dnia 30 czerwca 2021 r.
+1b. Zadania, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1 oraz art. 15gg ust. 1, są finansowane do dnia 30 czerwca 2021 r.
 
 1c. Zadania, o których mowa w art. 15gga ust. 1 i art. 15gga ust. 1, są finansowane po roku 2021 ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych. Wydatki poniesione ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.
 
-2. W celu umożliwienia realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1 oraz art. 15gg ust. 1, minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może w roku 2020 zaciągnąć nieoprocentowaną pożyczkę ze środków Funduszu Pracy.
+2. W celu umożliwienia realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1 oraz art. 15gg ust. 1, minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może w roku 2020 zaciągnąć nieoprocentowaną pożyczkę ze środków Funduszu Pracy.
 
 3. W przypadku zaciągnięcia pożyczki, o której mowa w ust. 2, minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych dokona zmiany w planie finansowym Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie 14 dni od dnia wpływu pożyczki przez zwiększenie planowanych zadań, kosztów realizacji zadań oraz środków pieniężnych i zobowiązań w stanie Funduszu Gwarantowanych Świadczeń Pracowniczych na koniec roku.
 
-4. Minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przekazać wojewódzkim urzędom pracy środki na finansowanie kosztów obsługi realizacji rozwiązań przewidzianych dla podmiotów, o których mowa w art. 15g ust. 1–2, art. 15g 1 , art. 15ga ust. 1 i 5, art. 15gg ust. 1 i 2, art. 15gga ust. 1 oraz art. 15gga ust. 1, w wysokości maksymalnie do 0,5 % kwoty przekazanej przez dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych na realizację tych zadań.
+4. Minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przekazać wojewódzkim urzędom pracy środki na finansowanie kosztów obsługi realizacji rozwiązań przewidzianych dla podmiotów, o których mowa w art. 15g ust. 1–2, art. 15g , art. 15ga ust. 1 i 5, art. 15gg ust. 1 i 2, art. 15gga ust. 1 oraz art. 15gga ust. 1, w wysokości maksymalnie do 0,5 % kwoty przekazanej przez dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych na realizację tych zadań.
 
-4a. Koszty realizacji rozwiązań przewidzianych dla podmiotów, o których mowa w art. 15g ust. 1–2, art. 15g 1 , art. 15ga ust. 1 i 5, art. 15gg ust. 1 i 2, art. 15gga ust. 1 oraz art. 15gga ust. 1, w roku 2022 i latach następnych są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych, z zastrzeżeniem ust. 1c. 4aa. Koszty obsługi realizacji rozwiązań, o których mowa w ust. 4, w roku 2022 i latach następnych są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.
+4a. Koszty realizacji rozwiązań przewidzianych dla podmiotów, o których mowa w art. 15g ust. 1–2, art. 15g , art. 15ga ust. 1 i 5, art. 15gg ust. 1 i 2, art. 15gga ust. 1 oraz art. 15gga ust. 1, w roku 2022 i latach następnych są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych, z zastrzeżeniem ust. 1c. 4aa. Koszty obsługi realizacji rozwiązań, o których mowa w ust. 4, w roku 2022 i latach następnych są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.
 
 4b. Kwota środków Funduszu Gwarantowanych Świadczeń Pracowniczych przeznaczona na finansowanie kosztów obsługi, o których mowa w ust. 4 i 4aa, nie przekracza łącznie wysokości określonej w ust. 4.
 
-4c. Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczania świadczeń na rzecz ochrony miejsc pracy, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych.
+4c. Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczania świadczeń na rzecz ochrony miejsc pracy, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, są finansowane ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych.
 
 5. Do przekazania środków na koszty obsługi, o których mowa w ust. 4, postanowienia art. 27 ust. 3 ustawy z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy (Dz. U. z 2020 r. poz. 7) w zakresie środków, o których mowa w art. 31 ust. 3 tej ustawy, stosuje się odpowiednio.
 
-6. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy na finansowanie zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1 oraz art. 15gga ust. 1, niewykorzystane do dnia 31 grudnia 2020 r., pozostają na wyodrębnionych rachunkach bankowych wojewódzkich urzędów pracy z przeznaczeniem na finansowanie tych zadań w roku 2021.
+6. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy na finansowanie zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1 oraz art. 15gga ust. 1, niewykorzystane do dnia 31 grudnia 2020 r., pozostają na wyodrębnionych rachunkach bankowych wojewódzkich urzędów pracy z przeznaczeniem na finansowanie tych zadań w roku 2021.
 
 6a. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy na finansowanie zadań, o których mowa w art. 15gga ust. 1 i art. 15gga ust. 1, niewykorzystane do końca roku budżetowego pozostają na wyodrębnionych rachunkach bankowych wojewódzkich urzędów pracy z przeznaczeniem na finansowanie tych zadań w roku następnym.
 
-7. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy na finansowanie zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1 oraz art. 15gg ust. 1, niewykorzystane w okresie realizacji zadania, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie 2 miesięcy od zakończenia okresu realizacji zadania.
+7. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy na finansowanie zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1 oraz art. 15gg ust. 1, niewykorzystane w okresie realizacji zadania, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie 2 miesięcy od zakończenia okresu realizacji zadania.
 
 8. Środki Funduszu Gwarantowanych Świadczeń Pracowniczych przekazane wojewódzkim urzędom pracy w roku 2020 i latach następnych na finansowanie zadań, o których mowa w art. 15gga ust. 1 i art. 15gga ust. 1, niewykorzystane w okresie realizacji zadań, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań.
 
-9. Środki zwrócone przez podmioty korzystające ze świadczeń na rzecz ochrony miejsc pracy, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, w danym miesiącu na rachunek bankowy wojewódzkiego urzędu pracy, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie do 10. dnia następnego miesiąca.
+9. Środki zwrócone przez podmioty korzystające ze świadczeń na rzecz ochrony miejsc pracy, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1, w danym miesiącu na rachunek bankowy wojewódzkiego urzędu pracy, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Gwarantowanych Świadczeń Pracowniczych w terminie do 10. dnia następnego miesiąca.
 
-10. Minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przeprowadzać w wojewódzkich urzędach pracy kontrole realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g 1 , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1. Do przeprowadzania kontroli stosuje się odpowiednio przepisy art. 39a–39d ustawy z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy.
+10. Minister właściwy do spraw pracy – dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przeprowadzać w wojewódzkich urzędach pracy kontrole realizacji zadań, o których mowa w art. 15g ust. 1 i 1a, art. 15g , art. 15ga ust. 1, art. 15gg ust. 1, art. 15gga ust. 1 oraz art. 15gga ust. 1. Do przeprowadzania kontroli stosuje się odpowiednio przepisy art. 39a–39d ustawy z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy.
 
 **Art. 31b.**
 
@@ -4221,11 +4219,11 @@ source: pdf
 
 **Art. 31q.**
 
-1. Koszty, o których mowa w art. 15zzb–15zze oraz art. 15zze 2 , oraz koszty ich obsługi są finansowane w roku 2020 ze środków Funduszu Pracy, o którym mowa w ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, w ramach kwot ujętych w planie finansowym Funduszu Pracy na rok
+1. Koszty, o których mowa w art. 15zzb–15zze oraz art. 15zze , oraz koszty ich obsługi są finansowane w roku 2020 ze środków Funduszu Pracy, o którym mowa w ustawie z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, w ramach kwot ujętych w planie finansowym Funduszu Pracy na rok
 
 2020.
 
-1a. Koszty obsługi, o których mowa w ust. 1, wynoszą 0,5 % kwoty przeznaczonej na koszty, o których mowa w art. 15zzb–15zze oraz art. 15zze 2 .
+1a. Koszty obsługi, o których mowa w ust. 1, wynoszą 0,5 % kwoty przeznaczonej na koszty, o których mowa w art. 15zzb–15zze oraz art. 15zze .
 
 1b. Przekazane samorządom powiatów kwoty środków, o których mowa w ust. 1a, stanowią dochód powiatu, o którym mowa w art. 8 ust. 3 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2020 r. poz. 23, 374 i 1086).
 
@@ -4233,13 +4231,13 @@ source: pdf
 
 3. Finansowanie zadań, o których mowa w ust. 2, ze środków na realizację projektów współfinansowanych z Europejskiego Funduszu Społecznego, odbywa się w ramach umów, o których mowa w art. 109 ust. 7 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy. W takim przypadku, nie jest wymagana zmiana zawartych umów, o których mowa w art. 109 ust. 7 tej ustawy.
 
-4. Na finansowanie zadań, o których mowa w art. 15zzd, 15zzda oraz art. 15zze 2 , przeznacza się środki Funduszu Pracy w ramach ustalonych przez ministra właściwego do spraw pracy na rok 2020 dla samorządów powiatów kwot środków (limitów) Funduszu Pracy na finansowanie programów na rzecz promocji zatrudnienia, łagodzenia skutków bezrobocia i aktywizacji zawodowej, o których mowa w art. 109 ust. 2, 2t i 2u ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, z wyłączeniem środków Funduszu Pracy na realizację projektów współfinansowanych z Europejskiego Funduszu Społecznego, o których mowa w art. 2 ust. 1 pkt 26a tej ustawy.
+4. Na finansowanie zadań, o których mowa w art. 15zzd, 15zzda oraz art. 15zze , przeznacza się środki Funduszu Pracy w ramach ustalonych przez ministra właściwego do spraw pracy na rok 2020 dla samorządów powiatów kwot środków (limitów) Funduszu Pracy na finansowanie programów na rzecz promocji zatrudnienia, łagodzenia skutków bezrobocia i aktywizacji zawodowej, o których mowa w art. 109 ust. 2, 2t i 2u ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy, z wyłączeniem środków Funduszu Pracy na realizację projektów współfinansowanych z Europejskiego Funduszu Społecznego, o których mowa w art. 2 ust. 1 pkt 26a tej ustawy.
 
-5. Na finansowanie zadań, o których mowa w art. 15zzb–15zze oraz art. 15zze 2 , mogą być przeznaczone dodatkowe środki Funduszu Pracy z rezerwy ministra właściwego do spraw pracy, o której mowa w art. 109 ust. 2u ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy.
+5. Na finansowanie zadań, o których mowa w art. 15zzb–15zze oraz art. 15zze , mogą być przeznaczone dodatkowe środki Funduszu Pracy z rezerwy ministra właściwego do spraw pracy, o której mowa w art. 109 ust. 2u ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy.
 
 6. Środki rezerwy, o których mowa w ust. 5, są przyznawane przez ministra właściwego do spraw pracy na pisemny wniosek starosty (prezydenta miasta) zaopiniowany przez marszałka województwa.
 
-7. W przypadku zgłoszeń marszałków województw dotyczących wyczerpania w województwie środków Funduszu Pracy na realizację zadań, o których mowa w art. 15zzb–15zze oraz art. 15zze 2 , minister właściwy do spraw pracy może dokonać zmian w planie finansowym Funduszu Pracy polegających na zwiększeniu na ten cel kosztów Funduszu i odpowiednim zmniejszeniu stanu środków Funduszu na koniec roku budżetowego.
+7. W przypadku zgłoszeń marszałków województw dotyczących wyczerpania w województwie środków Funduszu Pracy na realizację zadań, o których mowa w art. 15zzb–15zze oraz art. 15zze , minister właściwy do spraw pracy może dokonać zmian w planie finansowym Funduszu Pracy polegających na zwiększeniu na ten cel kosztów Funduszu i odpowiednim zmniejszeniu stanu środków Funduszu na koniec roku budżetowego.
 
 8. Minister właściwy do spraw pracy może uruchomić dodatkowe środki Funduszu Pracy z przeznaczeniem na finansowanie programów na rzecz promocji zatrudnienia, łagodzenia skutków bezrobocia i aktywizacji zawodowej, po zasileniu na ten cel Funduszu Pracy środkami Funduszu Przeciwdziałania COVID-19.
 
@@ -4247,15 +4245,15 @@ source: pdf
 
 **Art. 31qa.**
 
-1. Zadania, o których mowa w art. 15zzb–15zze oraz art. 15zze 2 , oraz koszty ich obsługi są finansowane od dnia 1 stycznia 2021 r. do dnia 30 czerwca 2021 r. ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19 lub środkami budżetu państwa, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.
+1. Zadania, o których mowa w art. 15zzb–15zze oraz art. 15zze , oraz koszty ich obsługi są finansowane od dnia 1 stycznia 2021 r. do dnia 30 czerwca 2021 r. ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19 lub środkami budżetu państwa, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.
 
 2. Zadania, o których mowa w art. 15zzb, art. 15zzc i art. 15zze, mogą być finansowane ze środków Funduszu Pracy na realizację projektów współfinansowanych z Europejskiego Funduszu Społecznego, o których mowa w art. 2 ust. 1 pkt 26a ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy.
 
 3. Finansowanie zadań, o których mowa w art. 15zzb, art. 15zzc i art. 15zze, ze środków Funduszu Pracy na realizację projektów współfinansowanych z Europejskiego Funduszu Społecznego odbywa się w ramach umów, o których mowa w art. 109 ust. 7 ustawy z dnia 20 kwietnia 2004 r. o promocji zatrudnienia i instytucjach rynku pracy. W takim przypadku nie jest wymagana zmiana zawartych umów.
 
-4. Zadania, o których mowa w art. 15zze i art. 15zze 4a , oraz koszty ich obsługi są finansowane w latach 2020 i 2021 ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.
+4. Zadania, o których mowa w art. 15zze i art. 15zze , oraz koszty ich obsługi są finansowane w latach 2020 i 2021 ze środków Funduszu Pracy zasilonego środkami Funduszu Przeciwdziałania COVID-19, po dokonaniu odpowiednich zmian w planie finansowym Funduszu Pracy.
 
-4a. Zadania, o których mowa w art. 15zze i art. 15zze 4a , oraz koszty ich obsługi są finansowane po roku 2021 ze środków Funduszu Pracy. Wydatki poniesione ze środków Funduszu Pracy podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.
+4a. Zadania, o których mowa w art. 15zze i art. 15zze , oraz koszty ich obsługi są finansowane po roku 2021 ze środków Funduszu Pracy. Wydatki poniesione ze środków Funduszu Pracy podlegają zwrotowi ze środków Funduszu Przeciwdziałania COVID-19 lub z budżetu państwa.
 
 5. Na finansowanie zadań, o których mowa w ust. 1, 2, 4 i 4a, oraz kosztów ich obsługi przeznacza się środki Funduszu Pracy w ramach kwot środków (limitów) ustalonych dla samorządów powiatów przez ministra właściwego do spraw pracy.
 
@@ -4267,17 +4265,17 @@ source: pdf
 
 8a. Dysponent Funduszu Pracy może dokonać wypłaty środków Funduszu Pracy na wypłatę wsparcia, o którym mowa w art. 31zzn ust. 3 i 4, do dnia 31 grudnia 2021 r.
 
-9. Środki Funduszu Pracy, o których mowa w ust. 4, 4a i 7, przekazane samorządom powiatów w roku 2020 i latach następnych, niewykorzystane w okresie realizacji zadań, o których mowa w art. 15zze i art. 15zze 4a , podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań.
+9. Środki Funduszu Pracy, o których mowa w ust. 4, 4a i 7, przekazane samorządom powiatów w roku 2020 i latach następnych, niewykorzystane w okresie realizacji zadań, o których mowa w art. 15zze i art. 15zze , podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie 2 miesięcy od dnia zakończenia okresu realizacji zadań.
 
 10. Przepisy art. 31q ust. 1a, 1b i 7 stosuje się odpowiednio.
 
-11. Środki zwrócone przez podmioty korzystające ze wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze 2 , art. 15zze i art. 15zze 4a , na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do
+11. Środki zwrócone przez podmioty korzystające ze wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze , art. 15zze i art. 15zze , na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do
 
 10. dnia następnego miesiąca.
 
-12. Koszty realizacji zadań, o których mowa w art. 15zzb–15zze, art. 15zze 2 , art. 15zze i art. 15zze 4a , w roku 2022 i latach następnych są finansowane ze środków Funduszu Pracy.
+12. Koszty realizacji zadań, o których mowa w art. 15zzb–15zze, art. 15zze , art. 15zze i art. 15zze , w roku 2022 i latach następnych są finansowane ze środków Funduszu Pracy.
 
-13. Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczenia wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze 2 , art. 15zze i art. 15zze 4a , są finansowane ze środków Funduszu Pracy.
+13. Koszty rozbudowy systemów teleinformatycznych ministra właściwego do spraw pracy, wykorzystywanych do przyznawania i rozliczenia wsparcia, o którym mowa w art. 15zzb–15zze, art. 15zze , art. 15zze i art. 15zze , są finansowane ze środków Funduszu Pracy.
 
 **Art. 31r.** Do dnia 30 września 2020 r.:
 
@@ -4333,7 +4331,7 @@ source: pdf
 
 **Art. 31v.** Terminy sprawozdań, oświadczeń oraz raportów, o których mowa w art. 30 ust. 1, 1b, 2b, 2e, 3 i 4a, art. 30b ust. 1, 3 i 7, art. 31 ust. 1, art. 31a oraz art. 31b ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2020 r. poz. 1233 i 1565), składanych za rok 2020, wydłuża się o 30 dni kalendarzowych w stosunku do terminów określonych w przepisach dotychczasowych.
 
-**Art. 31w.** W przypadku braku możliwości realizacji zadań, o których mowa w art. 15zzb, art. 15zzc–15zze lub art. 15zze 2 , spowodowanej wystąpieniem COVID-19, Rada Ministrów może, w drodze rozporządzenia, powierzyć je do realizacji innej jednostce sektora finansów publicznych.
+**Art. 31w.** W przypadku braku możliwości realizacji zadań, o których mowa w art. 15zzb, art. 15zzc–15zze lub art. 15zze , spowodowanej wystąpieniem COVID-19, Rada Ministrów może, w drodze rozporządzenia, powierzyć je do realizacji innej jednostce sektora finansów publicznych.
 
 **Art. 31x.**
 
@@ -4876,20 +4874,7 @@ source: pdf
 
 23. Do zamówień na usługi i dostawy udzielane przez Zakład Ubezpieczeń Społecznych w związku z realizacją zadań związanych ze zwolnieniem z obowiązku naliczania składek nie stosuje się przepisów o zamówieniach publicznych.
 
-**Art. 31zy¹⁵.**
-
-1. W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii ogłoszonego z powodu COVID-19 oraz w okresie roku od odwołania ostatniego z nich wezwanie, o którym mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r. poz. 427), może być wysyłane za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych.
-
-2. Polski Fundusz Rozwoju Spółka Akcyjna przekazuje Zakładowi Ubezpieczeń Społecznych nazwę i NIP podmiotu zatrudniającego, o którym mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych.
-
-3. Zakład Ubezpieczeń Społecznych udostępnia wezwanie, o którym mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, na profilu informacyjnym utworzonym w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych nie wcześniej niż po upływie 14 dni roboczych od dnia otrzymania danych, o których mowa w ust. 2.
-
-4. W przypadku, o którym mowa w ust. 1, wezwanie, o którym mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, uznaje się za skuteczne:
-
-- **1)** w momencie odbioru tego wezwania przez podmiot zatrudniający, o którym mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, na profilu informacyjnym utworzonym w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych;
-- **2)** po upływie 14 dni od dnia umieszczenia tego wezwania na profilu informacyjnym utworzonym w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych – w przypadku jego nieodebrania.
-
-5. Koszty obsługi przez Zakład Ubezpieczeń Społecznych wezwań, o których mowa w art. 8 ust. 5 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych, za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład Ubezpieczeń Społecznych powiększone o należny podatek od towarów i usług pokrywa Polski Fundusz Rozwoju Spółka Akcyjna.
+**Art. 31zy¹⁵.** (uchylony)
 
 **Art. 31zz.**
 
@@ -5026,9 +5011,9 @@ source: pdf
 
 **Art. 31zzn.**
 
-1. Wnioski o przyznanie wsparcia, o których mowa w art. 15zzb– 15zze oraz art. 15zze 2 , mogą być składane do dnia 10 czerwca 2021 r.
+1. Wnioski o przyznanie wsparcia, o których mowa w art. 15zzb– 15zze oraz art. 15zze , mogą być składane do dnia 10 czerwca 2021 r.
 
-2. Wsparcie, o którym mowa w art. 15zzb–15zze oraz art. 15zze 2 , może być udzielane do dnia 30 czerwca 2021 r.
+2. Wsparcie, o którym mowa w art. 15zzb–15zze oraz art. 15zze , może być udzielane do dnia 30 czerwca 2021 r.
 
 3. Na podstawie wniosków, o których mowa w ust. 1, rozpatrzonych do dnia 30 czerwca 2021 r., możliwe jest dokonanie wypłaty wsparcia po tym terminie, nie później niż do dnia 31 marca 2022 r.
 

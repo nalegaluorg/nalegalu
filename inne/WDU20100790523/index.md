@@ -24,20 +24,18 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-04-09 |
 | Data wydania | 2010-05-12 |
-| Ostatnia zmiana | 2026-04-20 |
+| Ostatnia zmiana | 2026-11-24 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20100790523) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/523/text.pdf) |
 
 #### Rozdział 1 Zadania Służby Więziennej
 
 **Art. 1.** Służba Więzienna jest umundurowaną i uzbrojoną formacją apolityczną podległą Ministrowi Sprawiedliwości, posiadającą własną strukturę organizacyjną.
 
-**Art. 1a.** W celu realizacji uprawnień wynikających z podległości Służby Więziennej Minister Sprawiedliwości może, na podstawie przepisów ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224 oraz z 2025 r. poz. 1158), przeprowadzać kontrole organów Służby Więziennej i jednostek organizacyjnych Służby Więziennej, o których mowa w art. 7 i art. 8 ust. 1.
+**Art. 1a.** W celu realizacji uprawnień wynikających z podległości Służby Więziennej Minister Sprawiedliwości może, na podstawie przepisów ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2026 r. poz. 158), przeprowadzać kontrole organów Służby Więziennej i jednostek organizacyjnych Służby Więziennej, o których mowa w art. 7 i art. 8 ust. 1.
 
 **Art. 2.**
 
-1. Służba Więzienna realizuje na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911 i
-
-- **1423)** zadania w zakresie wykonywania tymczasowego aresztowania oraz kar pozbawienia wolności i środków przymusu skutkujących pozbawieniem wolności.
+1. Służba Więzienna realizuje na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911 i 1423) zadania w zakresie wykonywania tymczasowego aresztowania oraz kar pozbawienia wolności i środków przymusu skutkujących pozbawieniem wolności.
 
 2. Do podstawowych zadań Służby Więziennej należy:
 
@@ -89,7 +87,7 @@ source: pdf
 
 **Art. 6.** Koszty związane z funkcjonowaniem Służby Więziennej są pokrywane z budżetu państwa.
 
-**Art. 6a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), nie stosuje się:
+**Art. 6a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), nie stosuje się:
 
 - **1)** w sprawach osobowych funkcjonariuszy i pracowników Służby Więziennej;
 - **2)** w sprawach osobowych byłych funkcjonariuszy i pracowników Służby Więziennej;
@@ -129,7 +127,7 @@ source: pdf
 
 4. Jednostki organizacyjne, o których mowa w ust. 1 pkt 3 i 4, mogą posiadać podległe oddziały położone w tej samej lub innej miejscowości.
 
-5. Jednostki organizacyjne, o których mowa w ust. 1 pkt 4, z wyjątkiem Centralnego Ośrodka Szkolenia Służby Więziennej, mogą być prowadzone w formie instytucji gospodarki budżetowej, o której mowa w art. 9 pkt 6 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ).
+5. Jednostki organizacyjne, o których mowa w ust. 1 pkt 4, z wyjątkiem Centralnego Ośrodka Szkolenia Służby Więziennej, mogą być prowadzone w formie instytucji gospodarki budżetowej, o której mowa w art. 9 pkt 6 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 6. Instytucja gospodarki budżetowej, o której mowa w ust. 1, może otrzymywać dotacje z budżetu państwa na realizację zadań publicznych związanych z prowadzeniem oddziaływań penitencjarnych wymienionych w art. 2 ust. 2 pkt 1, wykonywaniem zadań obronnych na podstawie przepisów odrębnych, organizowaniem i prowadzeniem szkolenia i doskonalenia zawodowego funkcjonariuszy oraz pracowników, a także realizacji programów poprawy sprawności funkcjonariuszy, w formie obozów kondycyjnych.
 
@@ -416,7 +414,7 @@ source: pdf
 
 - **1)** legitymowania osób ubiegających się o wstęp do MSiPK oraz opuszczających MSiPK;
 - **2)** legitymowania pracowników MSiPK wchodzących do MSiPK i wychodzących z MSiPK;
-- **3)** legitymowania osób w związku z realizacją czynności, o których mowa w pkt 8–10;
+- **3)** legitymowania osób w związku z realizacją czynności, o których mowa w pkt 8– 10;
 - **4)** dokonywania, na polecenie, sprawdzenia osób, o których mowa w pkt 1 i 2;
 - **5)** przeglądania, na polecenie, zawartości bagażu oraz innych przedmiotów, które posiadają przy sobie osoby, o których mowa w pkt 1 i 2;
 - **6)** sprawdzania, na polecenie, pojazdów wjeżdżających na teren MSiPK oraz wyjeżdżających z terenu MSiPK, a także ich ładunków;
@@ -466,7 +464,7 @@ source: pdf
 
 **Art. 19.**
 
-1. W przypadkach, o których mowa w art. 11 pkt 1–6, 8, 9 i 11–15 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820), funkcjonariusze mogą użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, 2, 4, 6–9, 11, pkt 12 lit. a, c oraz d, pkt 13, 14 oraz 21 tej ustawy, lub wykorzystać te środki.
+1. W przypadkach, o których mowa w art. 11 pkt 1–6, 8, 9 i 11–15 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), funkcjonariusze mogą użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, 2, 4, 6–9, 11, pkt 12 lit. a, c oraz d, pkt 13, 14 oraz 21 tej ustawy, lub wykorzystać te środki.
 
 2. W przypadkach, o których mowa w art. 45 pkt 1 lit. a, b i e, pkt 2, pkt 3 lit. a, pkt 5 oraz w art. 47 pkt 3, 6 i 7 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej, funkcjonariusze mogą użyć broni palnej lub ją wykorzystać.
 
@@ -548,7 +546,7 @@ source: pdf
 
 **Art. 23a.** (uchylony)
 
-#### Rozdział 3a (uchylony)
+#### Rozdział 3a
 
 #### Rozdział 4 Przetwarzanie informacji i danych osobowych niezbędnych do wykonywania zadań przez Służbę Więzienną
 
@@ -595,7 +593,7 @@ source: pdf
 - **3)** organom Krajowej Administracji Skarbowej;
 - **4)** państwowym i samorządowym jednostkom organizacyjnym – w zakresie niezbędnym do realizacji ich zadań publicznych;
 - **5)** komornikom sądowym;
-- **6)** organom egzekucyjnym w rozumieniu ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302) – w zakresie prowadzonej egzekucji;
+- **6)** organom egzekucyjnym w rozumieniu ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003) – w zakresie prowadzonej egzekucji;
 - **7)** pełnomocnikom do spraw ochrony informacji niejawnych – w zakresie niezbędnym do przeprowadzenia zwykłych postępowań sprawdzających oraz kontrolnych postępowań sprawdzających;
 - **8)** innym podmiotom, jeżeli uzyskanie informacji lub udostępnienie danych osobowych jest im niezbędne do wykonania zadania realizowanego w interesie publicznym lub w ramach sprawowania powierzonej władzy publicznej.
 
@@ -608,7 +606,7 @@ source: pdf
 
 4. Przepisy, o których mowa w ust. 1–3, nie naruszają przepisów innych ustaw określających odmienne zasady i tryb dostępu do informacji lub udostępniania danych osobowych.
 
-5. Uzasadnienie odmowy udzielenia informacji lub udostępnienia danych osobowych sporządza się na pisemny wniosek złożony w terminie 14 dni od dnia otrzymania pisma informującego o tej odmowie. Pismo informujące o odmowie udzielenia informacji lub udostępnienia danych osobowych stanowi inny akt z zakresu administracji publicznej, o którym mowa w art. 3 ust. 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769 i 1427).
+5. Uzasadnienie odmowy udzielenia informacji lub udostępnienia danych osobowych sporządza się na pisemny wniosek złożony w terminie 14 dni od dnia otrzymania pisma informującego o tej odmowie. Pismo informujące o odmowie udzielenia informacji lub udostępnienia danych osobowych stanowi inny akt z zakresu administracji publicznej, o którym mowa w art. 3 ust. 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 6. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb i sposób składania i załatwiania oraz wzór wniosku o udzielenie informacji lub udostępnienie danych osobowych o osobie obecnie lub uprzednio pozbawionej wolności, a także prowadzenie ewidencji i dokumentowanie czynności w sprawie, mając na uwadze potrzebę zapewnienia sprawności postępowania.
 
@@ -664,7 +662,7 @@ source: pdf
 
 2. Informacje w Centralnej Bazie:
 
-- **1)** przetwarza się przez okres, w którym są niezbędne do realizacji ustawowych zadań wykonywanych przez Służbę Więzienną. Dyrektor Generalny dokonuje, nie rzadziej niż co 5 lat, weryfikacji potrzeby dalszego przetwarzania tych informacji, ustalając informacje zbędne;
+- **1)** przetwarza się przez okres, w którym są niezbędne do realizacji ustawowych zadań wykonywanych przez Służbę Więzienną. Dyrektor Generalny dokonuje, nierzadziej niż co 5 lat, weryfikacji potrzeby dalszego przetwarzania tych informacji, ustalając informacje zbędne;
 - **2)** uznane za zbędne, mogą być przetwarzane tylko w celu realizacji obowiązku, o którym mowa w pkt 3. Jeżeli przemawia za tym prawidłowość informacji przetwarzanych w Centralnej Bazie, informacje uznane za zbędne mogą być przekształcone w sposób uniemożliwiający przyporządkowanie poszczególnych danych do określonej lub możliwej do zidentyfikowania osoby fizycznej albo w taki sposób, że przyporządkowanie takie wymagałoby niewspółmiernych kosztów, czasu lub działań;
 - **3)** stanowią materiały archiwalne w rozumieniu art. 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173).
 
@@ -750,11 +748,11 @@ source: pdf
 - **2)** warunki, o których mowa w art. 25d ust. 2, w przypadku podmiotu wymienionego w art. 25c ust. 1 pkt 16;
 - **3)** potrzebę zapewnienia sprawności i bezpieczeństwa udostępniania informacji z Centralnej Bazy, za pośrednictwem systemu teleinformatycznego, oraz ochrony tych informacji przed nieuprawnionym dostępem.
 
-**Art. 25h.** Minister Sprawiedliwości i minister właściwy do spraw wewnętrznych określą, w drodze rozporządzenia, zakres informacji w Centralnej Bazie, do których bezpośredni dostęp posiada punkt kontaktowy, o którym mowa w art. 4 ust. 1 ustawy z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi (Dz. U. z 2023 r. poz. 783 oraz z 2025 r. poz. 820), w celu ich wymiany z organami ścigania innych państw na zasadach i w trybie określonych w przepisach tej ustawy, mając na względzie konieczność zapewnienia dostępu do informacji niezbędnych do wykonywania zadań przez ten punkt kontaktowy oraz potrzebę zapewnienia bezpieczeństwa i ochrony danych osobowych przetwarzanych w Centralnej Bazie.
+**Art. 25h.** Minister Sprawiedliwości i minister właściwy do spraw wewnętrznych określą, w drodze rozporządzenia, zakres informacji w Centralnej Bazie, do których bezpośredni dostęp posiada punkt kontaktowy, o którym mowa w art. 4 ust. 1 ustawy z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi (Dz. U. z 2026 r. poz. 230 i 760), w celu ich wymiany z organami ścigania innych państw na zasadach i w trybie określonych w przepisach tej ustawy, mając na względzie konieczność zapewnienia dostępu do informacji niezbędnych do wykonywania zadań przez ten punkt kontaktowy oraz potrzebę zapewnienia bezpieczeństwa i ochrony danych osobowych przetwarzanych w Centralnej Bazie.
 
 **Art. 25i.** Korzystając z informacji z Centralnej Bazy, Dyrektor Generalny:
 
-- **1)** przekazuje, za pośrednictwem systemu teleinformatycznego, informacje o osobach pozbawionych wolności do Krajowego Rejestru Karnego, w zakresie określonym w ustawie z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym (Dz. U. z 2024 r. poz. 276 oraz z 2025 r. poz. 1235) oraz w przepisach wydanych na podstawie art. 12 ust. 3 tej ustawy;
+- **1)** przekazuje, za pośrednictwem systemu teleinformatycznego, informacje o osobach pozbawionych wolności do Krajowego Rejestru Karnego, w zakresie określonym w ustawie z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym (Dz. U. z 2024 r. poz. 276, z 2025 r. poz. 1235 oraz z 2026 r. poz. 252, 421 i 760) oraz w przepisach wydanych na podstawie art. 12 ust. 3 tej ustawy;
 - **2)** może przekazywać, za pośrednictwem systemu teleinformatycznego, informacje określone w odrębnych przepisach, do uprawnionych podmiotów, realizując ustawowe zadania Służby Więziennej wynikające z tych przepisów.
 
 **Art. 25j.** Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw wewnętrznych oraz Ministrem Obrony Narodowej może określić, w drodze rozporządzenia:
@@ -795,9 +793,9 @@ source: pdf
 
 1. Pracownikom wykonującym obowiązki służbowe w stałym i bezpośrednim kontakcie z osobami pozbawionymi wolności przysługuje z tego tytułu, obok wynagrodzenia wynikającego z odrębnych przepisów, dodatek do wynagrodzenia w wysokości do 50 % wynagrodzenia zasadniczego.
 
-2. Pracownik, o którym mowa w ust. 1, podczas i w związku z wykonywaniem obowiązków służbowych korzysta z ochrony prawnej przewidzianej w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383) dla funkcjonariuszy publicznych.
+2. Pracownik, o którym mowa w ust. 1, podczas i w związku z wykonywaniem obowiązków służbowych korzysta z ochrony prawnej przewidzianej w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) dla funkcjonariuszy publicznych.
 
-3. Jeżeli przeciwko pracownikowi zostało wszczęte postępowanie karne o przestępstwo lub przestępstwo skarbowe popełnione w związku z wykonywaniem czynności służbowych, pracownikowi, na jego wniosek, przysługują z budżetu państwa środki na koszty obrony w wysokości faktycznie poniesionych kosztów, nie wyższej niż stawka maksymalna wynagrodzenia jednego obrońcy określona w przepisach wydanych na podstawie art. 16 ust. 3 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564 oraz z 2025 r. poz. 1172). Otrzymane środki na koszty obrony podlegają zwrotowi przez pracownika, chyba że postępowanie karne zostanie prawomocnie zakończone orzeczeniem o umorzeniu postępowania wobec braku ustawowych znamion czynu zabronionego lub niepopełnienia przestępstwa albo wyrokiem uniewinniającym.
+3. Jeżeli przeciwko pracownikowi zostało wszczęte postępowanie karne o przestępstwo lub przestępstwo skarbowe popełnione w związku z wykonywaniem czynności służbowych, pracownikowi, na jego wniosek, przysługują z budżetu państwa środki na koszty obrony w wysokości faktycznie poniesionych kosztów, niewyższej niż stawka maksymalna wynagrodzenia jednego obrońcy określona w przepisach wydanych na podstawie art. 16 ust. 3 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370 i 846). Otrzymane środki na koszty obrony podlegają zwrotowi przez pracownika, chyba że postępowanie karne zostanie prawomocnie zakończone orzeczeniem o umorzeniu postępowania wobec braku ustawowych znamion czynu zabronionego lub niepopełnienia przestępstwa albo wyrokiem uniewinniającym.
 
 **Art. 31.**
 
@@ -806,7 +804,7 @@ source: pdf
 - **1)** rodzaje i wykaz stanowisk, na których pracownicy wykonują obowiązki służbowe w stałym i bezpośrednim kontakcie z osobami pozbawionymi wolności, uwzględniając w szczególności charakter wykonywanych prac oraz jednostki organizacyjne, w których te prace są wykonywane;
 - **2)** tryb przyznawania dodatku, o którym mowa w art. 30 ust. 1, uwzględniając w szczególności stanowiska i funkcje, których zajmowanie lub pełnienie uprawnia do dodatku, a także wymiar czasu pracy w bezpośrednim kontakcie z osobami pozbawionymi wolności, mający wpływ na prawo do dodatku i jego wysokość.
 
-2. Rada Ministrów określi, w drodze rozporządzenia, rodzaje i wykaz stanowisk, na których pracownicy są zatrudniani na zasadach określonych w ustawie z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459), uwzględniając w szczególności charakter wykonywanych prac oraz jednostki organizacyjne, w których te prace są wykonywane.
+2. Rada Ministrów określi, w drodze rozporządzenia, rodzaje i wykaz stanowisk, na których pracownicy są zatrudniani na zasadach określonych w ustawie z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160), uwzględniając w szczególności charakter wykonywanych prac oraz jednostki organizacyjne, w których te prace są wykonywane.
 
 **Art. 32.**
 
@@ -826,7 +824,7 @@ source: pdf
 
 **Art. 34.**
 
-1. Funkcjonariusze mogą zrzeszać się w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440), z tym że nie przysługuje im prawo do strajku.
+1. Funkcjonariusze mogą zrzeszać się w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549), z tym że nie przysługuje im prawo do strajku.
 
 2. Przepisy ustawy z dnia 23 maja 1991 r. o związkach zawodowych stosuje się odpowiednio, z tym że:
 
@@ -840,7 +838,7 @@ source: pdf
 
 5. Funkcjonariusz pełniący służbę na stanowisku, dla którego ustawa przewiduje powołanie, nie może pełnić funkcji w związkach zawodowych oraz nie podlega ochronie, o której mowa w art. 32 ustawy z dnia 23 maja 1991 r. o związkach zawodowych.
 
-**Art. 35.** Funkcjonariusze pozostający w stosunku służbowym w dniu ogłoszenia mobilizacji lub w dniu, w którym rozpoczyna się czas wojny, określonym przez Prezydenta Rzeczypospolitej Polskiej na podstawie art. 24 ust. 1 pkt 7 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080), stają się z mocy prawa funkcjonariuszami pełniącymi służbę w czasie wojny i pozostają w tej służbie do czasu zwolnienia.
+**Art. 35.** Funkcjonariusze pozostający w stosunku służbowym w dniu ogłoszenia mobilizacji lub w dniu, w którym rozpoczyna się czas wojny, określonym przez Prezydenta Rzeczypospolitej Polskiej na podstawie art. 24 ust. 1 pkt 7 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ), stają się z mocy prawa funkcjonariuszami pełniącymi służbę w czasie wojny i pozostają w tej służbie do czasu zwolnienia.
 
 **Art. 36.**
 
@@ -907,7 +905,7 @@ source: pdf
 
 3. Funkcjonariuszowi albo żołnierzowi zawodowemu, o którym mowa w ust. 1, nadaje się odpowiedni stopień Służby Więziennej.
 
-4. Funkcjonariusza Centralnego Biura Antykorupcyjnego, który w dotychczasowych jednostkach lub komórkach organizacyjnych uzyskał kwalifikacje zawodowe, na podstawie których został mianowany na stopień Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Wywiadu Wojskowego, Służby Kontrwywiadu Wojskowego, Straży Granicznej, Biura Ochrony Rządu, Służby Ochrony Państwa, Służby Celno-Skarbowej albo żołnierza zawodowego, uznaje się za posiadającego kwalifikacje zawodowe uprawniające do nadania stopnia służbowego Służby Więziennej nie niższego niż stopień posiadany w dotychczasowej jednostce lub komórce organizacyjnej – odpowiednio do uzyskanych kwalifikacji i okresu pełnienia służby.
+4. Funkcjonariusza Centralnego Biura Antykorupcyjnego, który w dotychczasowych jednostkach lub komórkach organizacyjnych uzyskał kwalifikacje zawodowe, na podstawie których został mianowany na stopień Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Wywiadu Wojskowego, Służby Kontrwywiadu Wojskowego, Straży Granicznej, Biura Ochrony Rządu, Służby Ochrony Państwa, Służby Celno-Skarbowej albo żołnierza zawodowego, uznaje się za posiadającego kwalifikacje zawodowe uprawniające do nadania stopnia służbowego Służby Więziennej nieniższego niż stopień posiadany w dotychczasowej jednostce lub komórce organizacyjnej – odpowiednio do uzyskanych kwalifikacji i okresu pełnienia służby.
 
 5. Funkcjonariusza Centralnego Biura Antykorupcyjnego nieposiadającego jednocześnie stopnia, o którym mowa w ust. 4, uznaje się za posiadającego kwalifikacje zawodowe uprawniające do nadania stopnia służbowego Służby Więziennej odpowiednio do uzyskanych kwalifikacji i okresu pełnienia służby.
 
@@ -1027,7 +1025,7 @@ source: pdf
 - **1)** z testu sprawności fizycznej;
 - **2)** z arkusza oceny kandydata sporządzonego na podstawie rozmowy kwalifikacyjnej i testu wiedzy;
 - **3)** z oceny kwalifikacji kandydata potwierdzonych złożonymi przez niego dokumentami;
-- **4)** w związku z ukończeniem przez kandydata: o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019), uwzględniające cele kształcenia i treści nauczania związane ze służbą, w szczególności w Siłach Zbrojnych Rzeczypospolitej Polskiej, Policji, Służbie Więziennej, Straży Granicznej, Państwowej Straży Pożarnej, lub
+- **4)** w związku z ukończeniem przez kandydata: o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319), uwzględniające cele kształcenia i treści nauczania związane ze służbą, w szczególności w Siłach Zbrojnych Rzeczypospolitej Polskiej, Policji, Służbie Więziennej, Straży Granicznej, Państwowej Straży Pożarnej, lub
     - **a)** szkoły ponadgimnazjalnej lub ponadpodstawowej umożliwiającej mu uzyskanie świadectwa dojrzałości po zdaniu przez niego egzaminu maturalnego, w której ten kandydat zrealizował programy nauczania, o których mowa w art. 3 pkt 13b lub 13c ustawy z dnia 7 września 1991 r.
     - **b)** uczelni wojskowej, lub
     - **c)** uczelni służb państwowych.
@@ -1089,7 +1087,7 @@ source: pdf
 - **5)** nadanie stopnia Służby Więziennej;
 - **6)** uposażenie.
 
-5. Nie później niż w terminie 7 dni od dnia przyjęcia do służby funkcjonariusza przełożony informuje go na piśmie co najmniej o:
+5. Niepóźniej niż w terminie 7 dni od dnia przyjęcia do służby funkcjonariusza przełożony informuje go na piśmie co najmniej o:
 
 - **1)** zakresie obowiązków służbowych;
 - **2)** obowiązującym funkcjonariusza rozkładzie czasu służby;
@@ -1106,7 +1104,7 @@ source: pdf
 
 6. Informacje, o których mowa w ust. 5 pkt 2‒7 i 9‒12, mogą być przekazane poprzez wskazanie przepisów powszechnie obowiązujących.
 
-7. O zmianach warunków pełnienia służby, o których mowa w ust. 5, informuje się funkcjonariusza niezwłocznie, jednak nie później niż w dniu, w którym taka zmiana staje się skuteczna. Obowiązek ten nie dotyczy sytuacji, gdy zmiany warunków pełnienia służby wynikają ze zmian w przepisach powszechnie obowiązujących.
+7. O zmianach warunków pełnienia służby, o których mowa w ust. 5, informuje się funkcjonariusza niezwłocznie, jednak niepóźniej niż w dniu, w którym taka zmiana staje się skuteczna. Obowiązek ten nie dotyczy sytuacji, gdy zmiany warunków pełnienia służby wynikają ze zmian w przepisach powszechnie obowiązujących.
 
 **Art. 41.**
 
@@ -1124,7 +1122,7 @@ source: pdf
 
 3a. (uchylony) 3b. W przypadkach uzasadnionych szczególnymi kwalifikacjami funkcjonariusza pełniącego służbę na Uczelni, który ponadto ukończył odpowiednie szkolenie zawodowe, Rektor może wyrazić zgodę na skrócenie okresu służby przygotowawczej funkcjonariusza.
 
-4. W razie przerwy w wykonywaniu przez funkcjonariusza obowiązków służbowych trwającej dłużej niż 3 miesiące kierownik jednostki organizacyjnej może odpowiednio przedłużyć okres jego służby przygotowawczej, nie więcej jednak niż o 18 miesięcy.
+4. W razie przerwy w wykonywaniu przez funkcjonariusza obowiązków służbowych trwającej dłużej niż 3 miesiące kierownik jednostki organizacyjnej może odpowiednio przedłużyć okres jego służby przygotowawczej, niewięcej jednak niż o 18 miesięcy.
 
 5. Okres służby przygotowawczej ulega przedłużeniu do czasu prawomocnego zakończenia prowadzonego przeciwko funkcjonariuszowi postępowania karnego o przestępstwo umyślne ścigane z oskarżenia publicznego lub umyślne przestępstwo skarbowe lub postępowania dyscyplinarnego oraz o okres urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu wychowawczego lub urlopu bezpłatnego.
 
@@ -1446,7 +1444,7 @@ source: pdf
 
 2. Rekrutacja na doskonalenie zawodowe, o którym mowa w ust. 1 pkt 1, 2 i 4, może odbywać się z wykorzystaniem elektronicznego systemu obsługi szkolenia. Kryteria naboru oraz limity miejsc określa organizator doskonalenia zawodowego.
 
-3. Funkcjonariusze i pracownicy uczestniczą, nie rzadziej niż co 3 lata, w co najmniej jednej ze zorganizowanych form doskonalenia zawodowego, o których mowa w ust. 1 pkt 1, 2 i 4, zgodnych z zakresem wykonywanych przez nich obowiązków służbowych.
+3. Funkcjonariusze i pracownicy uczestniczą, nierzadziej niż co 3 lata, w co najmniej jednej ze zorganizowanych form doskonalenia zawodowego, o których mowa w ust. 1 pkt 1, 2 i 4, zgodnych z zakresem wykonywanych przez nich obowiązków służbowych.
 
 **Art. 43zh.**
 
@@ -1558,7 +1556,7 @@ source: pdf
 
 - **1)** opracowania wyników sprawowanego nadzoru oraz przygotowania wniosków do dalszej pracy;
 - **2)** przedstawiania modyfikacji i usprawnień sprzyjających zapewnieniu właściwych warunków szkolenia i doskonalenia zawodowego, jeżeli wyniki nadzoru to uzasadniają;
-- **3)** przedkładania na piśmie, w miarę potrzeb, jednak nie rzadziej niż raz w roku, odpowiednio Dyrektorowi Generalnemu, Rektorowi lub właściwemu komendantowi, sprawozdania z prowadzonych czynności związanych z nadzorem nad realizacją szkolenia zawodowego wraz z wnioskami, w tym również sprawozdania z prac zespołu w przypadku jego powołania.
+- **3)** przedkładania na piśmie, w miarę potrzeb, jednak nierzadziej niż raz w roku, odpowiednio Dyrektorowi Generalnemu, Rektorowi lub właściwemu komendantowi, sprawozdania z prowadzonych czynności związanych z nadzorem nad realizacją szkolenia zawodowego wraz z wnioskami, w tym również sprawozdania z prac zespołu w przypadku jego powołania.
 
 **Art. 43zq.**
 
@@ -1780,7 +1778,7 @@ source: pdf
 
 1. Funkcjonariusze otrzymują następujące dodatki do uposażenia zasadniczego o charakterze stałym:
 
-- **1)** dodatek za wysługę lat w wysokości nie niższej niż:
+- **1)** dodatek za wysługę lat w wysokości nieniższej niż:
     - **a)** 5 % uposażenia zasadniczego – po 2 latach służby,
     - **b)** 10 % uposażenia zasadniczego – po 5 latach służby,
     - **c)** 15 % uposażenia zasadniczego – po 10 latach służby,
@@ -1796,12 +1794,12 @@ source: pdf
 
 - **1)** okresy służby w Służbie Więziennej;
 - **2)** okresy służby w Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Policji, Służbie Celnej i Służbie Celno-Skarbowej;
-- **3)** okresy traktowane jako równorzędne ze służbą w Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Policji, Służbie Celnej i Służbie Celno-Skarbowej w rozumieniu ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871 oraz z 2025 r. poz. 1366);
-- **4)** okresy zakończonego zatrudnienia wykonywanego w wymiarze czasu pracy nie niższym niż połowa obowiązującego w danym zawodzie lub na danym stanowisku;
-- **5)** okresy ukończonych przez funkcjonariusza studiów wyższych, w wymiarze nie dłuższym jednak od programowego czasu trwania jednolitych studiów magisterskich albo programowego czasu trwania studiów pierwszego i drugiego stopnia;
+- **3)** okresy traktowane jako równorzędne ze służbą w Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Policji, Służbie Celnej i Służbie Celno-Skarbowej w rozumieniu ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505);
+- **4)** okresy zakończonego zatrudnienia wykonywanego w wymiarze czasu pracy nieniższym niż połowa obowiązującego w danym zawodzie lub na danym stanowisku;
+- **5)** okresy ukończonych przez funkcjonariusza studiów wyższych, w wymiarze niedłuższym jednak od programowego czasu trwania jednolitych studiów magisterskich albo programowego czasu trwania studiów pierwszego i drugiego stopnia;
 - **6)** inne okresy, jeżeli z mocy odrębnych przepisów podlegają wliczeniu do okresu pracy lub służby, od którego zależą uprawnienia pracownicze lub wynikające ze stosunku służbowego.
 
-2a. Do wysługi lat nie zalicza się okresów służby i pracy, za które nie przysługiwało uposażenie zasadnicze, wynagrodzenie lub zasiłek na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501 i 1083).
+2a. Do wysługi lat nie zalicza się okresów służby i pracy, za które nie przysługiwało uposażenie zasadnicze, wynagrodzenie lub zasiłek na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123).
 
 2b. Przepisu ust. 2a nie stosuje się do okresów służby i pracy, za które nie przysługiwało uposażenie zasadnicze, wynagrodzenie lub zasiłek na podstawie przepisów ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, w przypadku gdy funkcjonariusz, także przed podjęciem służby w Służbie Więziennej:
 
@@ -1835,13 +1833,13 @@ source: pdf
 
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 60.
 
-3. Funkcjonariusz – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
+3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
 
-4. Funkcjonariusz, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
+4. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 60.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 60.
 
 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 60.
 
@@ -1849,7 +1847,7 @@ source: pdf
 
 9. Jednorazowe wyrównanie uposażenia, o którym mowa w ust. 8, następuje na wniosek funkcjonariusza.
 
-10. W przypadku gdy wysokość uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1‒4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208), kwotę uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
+10. W przypadku gdy wysokość uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1‒ 4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240), kwotę uposażenia funkcjonariusza, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
 
 11. W sprawach dotyczących miesięcznego uposażenia funkcjonariuszy za okres ustalony przepisami Kodeksu pracy jako okres urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu ojcowskiego i urlopu rodzicielskiego w zakresie nieuregulowanym niniejszą ustawą stosuje się odpowiednio przepisy Kodeksu pracy oraz ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
 
@@ -1865,12 +1863,11 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
-3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres nie dłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres nie dłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
+3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres niedłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres niedłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
 
 4. Przepis ust. 3 stosuje się bez względu na liczbę dzieci i innych członków rodziny wymagających opieki.
 
@@ -1928,9 +1925,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 60d pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 60d pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 60d pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 60d pkt 3, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 
@@ -1967,7 +1962,7 @@ source: pdf
 
 2. Środki finansowe, o których mowa w ust. 1, zwiększają fundusz na nagrody uznaniowe i zapomogi.
 
-3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego nie krócej niż miesiąc kalendarzowy i nie dłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń funkcjonariuszy.
+3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego niekrócej niż miesiąc kalendarzowy i niedłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń funkcjonariuszy.
 
 **Art. 60i.** Zmniejszenia wysokości uposażenia zasadniczego wraz z dodatkami o charakterze stałym za okres przebywania na zwolnieniu lekarskim nie uwzględnia się przy ustalaniu podstawy wymiaru świadczeń, o których mowa w art. 100, art. 101 ust. 1, art. 102 ust. 1 oraz art. 193 ust. 1 pkt 1, 4 i 7.
 
@@ -1977,7 +1972,7 @@ source: pdf
 
 1. Funkcjonariusz ma prawo do zwolnienia od służby z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem, jeżeli jest niezbędna natychmiastowa obecność tego funkcjonariusza, w wymiarze 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do połowy uposażenia, o którym mowa w art. 60.
 
-2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 148 § 2–6 Kodeksu pracy.
+2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 148¹ § 2–6 Kodeksu pracy.
 
 **Art. 61.**
 
@@ -2101,11 +2096,11 @@ source: pdf
 
 3. Przy kierowaniu do służby w jednostce organizacyjnej Dyrektor Generalny może uwzględnić umotywowaną prośbę funkcjonariusza.
 
-4. Dyrektor Generalny, kierując funkcjonariusza do pełnienia służby na stałe, wskazuje jednostkę organizacyjną, stanowisko służbowe oraz datę rozpoczęcia służby, w terminie nie dłuższym niż 3 miesiące, licząc od dnia zakończenia nauki.
+4. Dyrektor Generalny, kierując funkcjonariusza do pełnienia służby na stałe, wskazuje jednostkę organizacyjną, stanowisko służbowe oraz datę rozpoczęcia służby, w terminie niedłuższym niż 3 miesiące, licząc od dnia zakończenia nauki.
 
 **Art. 62l.**
 
-1. Funkcjonariusz po odbyciu służby kandydackiej zostaje mianowany funkcjonariuszem w służbie stałej. Przepisy art. 40 ust. 3 i ust. 4 pkt 1– 4 i 6 stosuje się.
+1. Funkcjonariusz po odbyciu służby kandydackiej zostaje mianowany funkcjonariuszem w służbie stałej. Przepisy art. 40 ust. 3 i ust. 4 pkt 1–4 i 6 stosuje się.
 
 2. Wobec funkcjonariusza w służbie kandydackiej, w okresie od dnia ukończenia nauki na Uczelni do dnia mianowania na stałe, przepisów art. 62f ust. 1, ust. 2 pkt 1 i 4 oraz ust. 3 nie stosuje się.
 
@@ -2185,7 +2180,7 @@ source: pdf
 
 1. Senat Uczelni powołuje Rektora na pięcioletnią kadencję spośród pracowników Uczelni lub funkcjonariuszy pełniących służbę na Uczelni, posiadających co najmniej stopień doktora.
 
-2. Powołanie, o którym mowa w ust. 1, następuje nie wcześniej niż 9 miesięcy i nie później niż 4 miesiące przed upływem bieżącej kadencji Rektora.
+2. Powołanie, o którym mowa w ust. 1, następuje niewcześniej niż 9 miesięcy i niepóźniej niż 4 miesiące przed upływem bieżącej kadencji Rektora.
 
 2a. Senat Uczelni po powołaniu Rektora określa przyporządkowanie go do jednej z grup pracowników, o których mowa w art. 114 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, oraz do jednego ze stanowisk, o których mowa w art. 116 ust. 1 tej ustawy lub które są określone na podstawie art. 116 ust. 4 pkt 1 tej ustawy. Przepisy art. 116 ust. 2 i 3 tej ustawy stosuje się.
 
@@ -2308,7 +2303,7 @@ source: pdf
 
 - **1)** funkcjonariusza kobiety w ciąży;
 - **2)** funkcjonariusza samodzielnie sprawującego opiekę nad dzieckiem do lat 14;
-- **3)** funkcjonariusza samodzielnie sprawującego opiekę nad dzieckiem niezdolnym do pracy lub do samodzielnej egzystencji, przed osiągnięciem przez dziecko 18 lat życia lub do ukończenia nauki, nie dłużej jednak niż do osiągnięcia 25 lat życia;
+- **3)** funkcjonariusza samodzielnie sprawującego opiekę nad dzieckiem niezdolnym do pracy lub do samodzielnej egzystencji, przed osiągnięciem przez dziecko 18 lat życia lub do ukończenia nauki, niedłużej jednak niż do osiągnięcia 25 lat życia;
 - **4)** funkcjonariusza samodzielnie sprawującego opiekę nad dzieckiem całkowicie niezdolnym do pracy, bez względu na jego wiek.
 
 **Art. 72.**
@@ -2355,7 +2350,7 @@ source: pdf
 
 **Art. 74a.**
 
-1. Minister Sprawiedliwości może oddelegować funkcjonariusza, za jego zgodą, do wykonywania zadań służbowych w Ministerstwie Sprawiedliwości na wskazanym stanowisku służbowym na czas określony nie dłuższy niż 2 lata albo na czas nieokreślony.
+1. Minister Sprawiedliwości może oddelegować funkcjonariusza, za jego zgodą, do wykonywania zadań służbowych w Ministerstwie Sprawiedliwości na wskazanym stanowisku służbowym na czas określony niedłuższy niż 2 lata albo na czas nieokreślony.
 
 2. Funkcjonariusz oddelegowany na czas nieokreślony może być odwołany z oddelegowania przez Ministra Sprawiedliwości albo ustąpić z tego oddelegowania, z co najmniej miesięcznym wyprzedzeniem. W pozostałych przypadkach oddelegowania odwołanie lub ustąpienie funkcjonariusza następuje bez zachowania okresu wyprzedzenia.
 
@@ -2432,7 +2427,7 @@ source: pdf
 
 3. Dyrektor Generalny odwołuje funkcjonariusza z oddelegowania, na jego pisemny wniosek.
 
-**Art. 82.** Funkcjonariusza po odwołaniu z oddelegowania mianuje się na stanowisko nie niższe od zajmowanego przed oddelegowaniem.
+**Art. 82.** Funkcjonariusza po odwołaniu z oddelegowania mianuje się na stanowisko nieniższe od zajmowanego przed oddelegowaniem.
 
 **Art. 83.**
 
@@ -2517,9 +2512,9 @@ source: pdf
 
 1. Opinię służbową o funkcjonariuszu wydaje się:
 
-- **1)** w okresie służby przygotowawczej – nie później niż 30 dni przed upływem pierwszego roku tej służby i 60 dni przed mianowaniem na stałe;
-- **2)** w służbie stałej – nie później niż 30 dni przed upływem każdych 4 lat służby do osiągnięcia 20 lat służby oraz każdych 5 lat służby po przekroczeniu 20 lat służby;
-- **3)** w służbie kandydackiej – nie później niż w ciągu 7 dni po ukończeniu kursu przygotowawczego oraz nie później niż w terminie 30 dni przed ukończeniem każdego roku studiów.
+- **1)** w okresie służby przygotowawczej – niepóźniej niż 30 dni przed upływem pierwszego roku tej służby i 60 dni przed mianowaniem na stałe;
+- **2)** w służbie stałej – niepóźniej niż 30 dni przed upływem każdych 4 lat służby do osiągnięcia 20 lat służby oraz każdych 5 lat służby po przekroczeniu 20 lat służby;
+- **3)** w służbie kandydackiej – niepóźniej niż w ciągu 7 dni po ukończeniu kursu przygotowawczego oraz niepóźniej niż w terminie 30 dni przed ukończeniem każdego roku studiów.
 
 2. Termin wydania opinii liczy się od dnia przyjęcia do służby lub dnia ostatniego opiniowania.
 
@@ -2587,7 +2582,7 @@ source: pdf
 
 3. W razie wniesienia przeciwko funkcjonariuszowi aktu oskarżenia określonego w art. 55 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego stosuje się odpowiednio ust. 2.
 
-4. Zawieszenie może nastąpić na czas nie dłuższy niż 3 miesiące. Jeżeli okres tymczasowego aresztowania jest dłuższy niż 3 miesiące, zawieszenie ulega z mocy prawa przedłużeniu do czasu zakończenia tymczasowego aresztowania.
+4. Zawieszenie może nastąpić na czas niedłuższy niż 3 miesiące. Jeżeli okres tymczasowego aresztowania jest dłuższy niż 3 miesiące, zawieszenie ulega z mocy prawa przedłużeniu do czasu zakończenia tymczasowego aresztowania.
 
 5. W szczególnie uzasadnionych przypadkach okres zawieszenia w czynnościach służbowych można przedłużyć do czasu zakończenia postępowania karnego, karnego skarbowego lub dyscyplinarnego.
 
@@ -2711,7 +2706,7 @@ source: pdf
 
 3. Wysokość kwoty stanowiącej równowartość kosztów wyżywienia, zakwaterowania i umundurowania ustala się według stawek obowiązujących w dniu zwolnienia funkcjonariusza ze służby.
 
-4. Koszty zakwaterowania funkcjonariusza, o których mowa w ust. 2 pkt 1 i ust. 3, otrzymane w czasie szkolenia lub nauki ustala się na podstawie wysokości diety określonej w przepisach wykonawczych o zasadach ustalania oraz wysokości należności przysługujących pracownikowi z tytułu podróży służbowej na obszarze kraju wydanych na podstawie art. 77 § 2 Kodeksu pracy, w wysokości:
+4. Koszty zakwaterowania funkcjonariusza, o których mowa w ust. 2 pkt 1 i ust. 3, otrzymane w czasie szkolenia lub nauki ustala się na podstawie wysokości diety określonej w przepisach wykonawczych o zasadach ustalania oraz wysokości należności przysługujących pracownikowi z tytułu podróży służbowej na obszarze kraju wydanych na podstawie art. 77⁵ § 2 Kodeksu pracy, w wysokości:
 
 - **1)** za miejsce w pokoju z łazienką i WC zajmowanym samodzielnie – 1,2 diety za dobę;
 - **2)** za miejsce w pokoju bez łazienki i WC zajmowanym samodzielnie – 1 diety za dobę;
@@ -2758,7 +2753,7 @@ source: pdf
 - **1)** prowadzić przygotowań do zwolnienia funkcjonariusza ze służby albo do stwierdzenia wygaśnięcia jego stosunku służbowego;
 - **2)** zwolnić funkcjonariusza ze służby albo stwierdzić wygaśnięcia jego stosunku służbowego, z wyjątkiem przypadków określonych w art. 96 ust. 1 pkt 2 oraz ust. 2 pkt 2 i 4 i przypadków określonych w art. 97 ust. 1 pkt 2–10.
 
-2. W przypadku złożenia przez funkcjonariusza wniosku, o którym mowa w ust. 1, wcześniej niż w terminach określonych w art. 180 § 9, art. 180 § 4, art. 182 § 1, art. 182 § 2 oraz art. 183 § 6 Kodeksu pracy zakaz, o którym mowa w ust. 1, zaczyna obowiązywać na:
+2. W przypadku złożenia przez funkcjonariusza wniosku, o którym mowa w ust. 1, wcześniej niż w terminach określonych w art. 180 § 9, art. 180² § 4, art. 182¹d § 1, art. 182³ § 2 oraz art. 183 § 6 Kodeksu pracy zakaz, o którym mowa w ust. 1, zaczyna obowiązywać na:
 
 - **1)** 14 dni przed rozpoczęciem korzystania z części urlopu macierzyńskiego oraz części urlopu na warunkach urlopu macierzyńskiego;
 - **2)** 21 dni przed rozpoczęciem korzystania z uzupełniającego urlopu macierzyńskiego oraz urlopu rodzicielskiego albo jego części;
@@ -2770,7 +2765,7 @@ source: pdf
 
 2. Funkcjonariusz może żądać sprostowania świadectwa służby w terminie 7 dni od dnia jego doręczenia.
 
-3. Funkcjonariuszowi, któremu wyrządzono szkodę wskutek niewydania w terminie lub wydania niewłaściwego świadectwa służby, przyznaje się odszkodowanie w wysokości 1/30 miesięcznego uposażenia na ostatnio zajmowanym stanowisku za każdy dzień pozostawania bez pracy z tego powodu, nie dłużej jednak niż za okres 6 tygodni.
+3. Funkcjonariuszowi, któremu wyrządzono szkodę wskutek niewydania w terminie lub wydania niewłaściwego świadectwa służby, przyznaje się odszkodowanie w wysokości 1/30 miesięcznego uposażenia na ostatnio zajmowanym stanowisku za każdy dzień pozostawania bez pracy z tego powodu, niedłużej jednak niż za okres 6 tygodni.
 
 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, dane, które należy podać w świadectwie służby, tryb wydawania i prostowania świadectwa służby, jego wzór, a także tryb przyznawania odszkodowania z tytułu szkody wyrządzonej niewydaniem w terminie lub wydaniem niewłaściwego świadectwa służby, mając na względzie konieczność umieszczenia w świadectwie służby informacji niezbędnych do ustalenia uprawnień wynikających ze stosunku służbowego i uprawnień z ubezpieczenia społecznego.
 
@@ -2808,7 +2803,7 @@ source: pdf
 1. Zadania z zakresu:
 
 - **1)** ochrony zdrowia funkcjonariuszy przed wpływem niekorzystnych warunków związanych ze środowiskiem służby i sposobem jej pełnienia,
-- **2)** profilaktycznej opieki zdrowotnej nad funkcjonariuszami – wykonują jednostki służby medycyny pracy Służby Więziennej, zwane dalej „jednostkami służby medycyny pracy”, na zasadach określonych w ustawie z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437).
+- **2)** profilaktycznej opieki zdrowotnej nad funkcjonariuszami – wykonują jednostki służby medycyny pracy Służby Więziennej, zwane dalej „jednostkami służby medycyny pracy”, na zasadach określonych w ustawie z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437 oraz z 2026 r. poz. 187).
 
 2. Nadzór nad realizacją zadań, o których mowa w ust. 1, sprawuje właściwy dyrektor okręgowy oraz Dyrektor Generalny.
 
@@ -2826,7 +2821,7 @@ source: pdf
 - **2)** Ministra Sprawiedliwości w stosunku do Dyrektora Generalnego;
 - **3)** Senat Uczelni w stosunku do Rektora.
 
-3. Na pierwsze badanie okresowe funkcjonariusz jest kierowany nie później niż 60 dni przed mianowaniem na stałe.
+3. Na pierwsze badanie okresowe funkcjonariusz jest kierowany niepóźniej niż 60 dni przed mianowaniem na stałe.
 
 4. Rodzaj, zakres i częstotliwość badań profilaktycznych są uzależnione od czynników narażenia wynikających z charakterystyki służby pełnionej przez funkcjonariusza.
 
@@ -2839,7 +2834,7 @@ source: pdf
 8. Skierowanie na badania:
 
 - **1)** kontrolne – wystawia się najpóźniej w dniu zgłoszenia się funkcjonariusza do służby po zakończeniu zwolnienia lekarskiego;
-- **2)** okresowe – wystawia się nie później niż w terminie 30 dni przed upływem ważności orzeczenia lekarskiego;
+- **2)** okresowe – wystawia się niepóźniej niż w terminie 30 dni przed upływem ważności orzeczenia lekarskiego;
 - **3)** inne, wynikające ze zmiany stanowiska pracy, zmiany warunków pełnienia służby i określone w art. 113 – wystawia się niezwłocznie, przed podjęciem zatrudnienia w warunkach opisanych w skierowaniu.
 
 9. Skierowanie na badania profilaktyczne wystawia się w 3 egzemplarzach, dla:
@@ -2914,7 +2909,7 @@ source: pdf
 
 1. W przypadku odniesienia ran, kontuzji lub urazu psychicznego w związku z pełnieniem służby lub ze względu na schorzenie lub stan psychofizyczny pozostające w związku z pełnieniem służby funkcjonariusz pełniący służbę w zakładzie karnym lub w areszcie śledczym, zgodnie ze wskazaniami lekarza medycyny pracy, może zostać skierowany na bezpłatny turnus profilaktyczno-zdrowotny, w którym bierze udział w czasie pełnienia służby.
 
-2. Turnus profilaktyczno-zdrowotny trwa nie dłużej niż 14 dni kalendarzowych i obejmuje działania rehabilitacyjne, antystresowe i profilaktykę zdrowotną, w tym profilaktykę psychologiczną.
+2. Turnus profilaktyczno-zdrowotny trwa niedłużej niż 14 dni kalendarzowych i obejmuje działania rehabilitacyjne, antystresowe i profilaktykę zdrowotną, w tym profilaktykę psychologiczną.
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do pracowników.
 
@@ -2959,7 +2954,7 @@ source: pdf
 
 3. Za osobę kierującą pracownikami w rozumieniu przepisów działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisów wykonawczych wydanych na jego podstawie, uważa się przełożonego lub funkcjonariusza albo pracownika odpowiedzialnego za funkcjonowanie służby, działu, oddziału, zespołu lub grupy funkcjonariuszy.
 
-4. W sprawach bezpieczeństwa i higieny służby do funkcjonariuszy stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 209 2 , art. 209 3 , art. 210, art. 229 § 1, art. 230, art. 231, art. 234 § 2, art. 235–235 , art. 237–237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 8 , art. 237 § 3, art. 237 § 4 i art. 237 11a –237 .
+4. W sprawach bezpieczeństwa i higieny służby do funkcjonariuszy stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 209², art. 209³, art. 210, art. 229 § 1, art. 230, art. 231, art. 234 § 2, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸, art. 237⁹ § 3, art. 237¹¹ § 4 i art. 237¹¹a –237 .
 
 5. Funkcjonariusz jest obowiązany:
 
@@ -2968,7 +2963,7 @@ source: pdf
 - **3)** stosować się do zaleceń lekarza medycyny pracy Służby Więziennej;
 - **4)** stosować środki ochrony zbiorowej, a także używać przydzielonych środków ochrony indywidualnej oraz odzieży i obuwia roboczego zgodnie z przeznaczeniem, również w przypadku realizowanych zadań związanych z dozorowaniem osób pozbawionych wolności wykonujących pracę w warunkach zagrożeń czynnikami występującymi w środowisku służby.
 
-6. Przełożony, w celu realizacji zadań w dziedzinie bezpieczeństwa i higieny służby, przestrzega przepisów i zasad bezpieczeństwa i higieny pracy określonych w art. 217–222 , art. 228 § 3, art. 229 § 2–7, art. 237 i art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+6. Przełożony, w celu realizacji zadań w dziedzinie bezpieczeństwa i higieny służby, przestrzega przepisów i zasad bezpieczeństwa i higieny pracy określonych w art. 217–222¹, art. 228 § 3, art. 229 § 2–7, art. 237³ i art. 237⁵ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 **Art. 117a.**
 
@@ -3054,7 +3049,7 @@ source: pdf
 
 13a. W szczególnie uzasadnionych przypadkach Minister Sprawiedliwości może:
 
-- **1)** podwyższyć jednorazowe odszkodowanie funkcjonariuszowi albo uprawnionemu członkowi rodziny, nie więcej jednak niż o 100 % wysokości przysługującego jednorazowego odszkodowania ustalonego na podstawie ust. 6;
+- **1)** podwyższyć jednorazowe odszkodowanie funkcjonariuszowi albo uprawnionemu członkowi rodziny, niewięcej jednak niż o 100 % wysokości przysługującego jednorazowego odszkodowania ustalonego na podstawie ust. 6;
 - **2)** przyznać jednorazowe odszkodowanie:
     - **a)** członkowi rodziny zmarłego funkcjonariusza niespełniającemu warunków wymaganych do uzyskania renty rodzinnej – do wysokości określonej w ust. 6,
     - **b)** uprawnionemu członkowi rodziny funkcjonariusza zaginionego w czasie pełnienia służby – w wysokości określonej w ust. 6,
@@ -3156,7 +3151,7 @@ source: pdf
 
 1. Funkcjonariusz pełni służbę w wielozmianowym rozkładzie czasu służby na zmiany trwające po 12 godzin, po których następują 24 godziny wolne od służby. Jeżeli zadania służbowe były wykonywane w porze nocnej, funkcjonariuszowi przysługuje 48 godzin wolnych od służby. Dni i godziny rozpoczęcia i zakończenia służby ustala kierownik jednostki organizacyjnej.
 
-2. W stanach nadzwyczajnych, stanie zagrożenia epidemicznego, stanie epidemii lub w przypadku wystąpienia innej sytuacji zagrażającej bezpieczeństwu i porządkowi jednostki organizacyjnej Dyrektor Generalny na wniosek właściwego dyrektora okręgowego może wprowadzić na czas określony w podległej mu jednostce organizacyjnej wielozmianowy rozkład czasu służby, w którym funkcjonariusz może pełnić służbę nie dłużej niż 24 godziny, po których następuje co najmniej 48 godzin wolnych od służby. Przepis art. 127 ust. 3 stosuje się odpowiednio.
+2. W stanach nadzwyczajnych, stanie zagrożenia epidemicznego, stanie epidemii lub w przypadku wystąpienia innej sytuacji zagrażającej bezpieczeństwu i porządkowi jednostki organizacyjnej Dyrektor Generalny na wniosek właściwego dyrektora okręgowego może wprowadzić na czas określony w podległej mu jednostce organizacyjnej wielozmianowy rozkład czasu służby, w którym funkcjonariusz może pełnić służbę niedłużej niż 24 godziny, po których następuje co najmniej 48 godzin wolnych od służby. Przepis art. 127 ust. 3 stosuje się odpowiednio.
 
 **Art. 126.** W szczególnie uzasadnionych przypadkach kierownik jednostki organizacyjnej lub upoważniony przez niego kierownik komórki organizacyjnej może ustalić indywidualny rozkład czasu służby funkcjonariusza, na jego wniosek lub za jego zgodą, w wymiarze czasu służby przewidzianym dla jednozmianowego rozkładu czasu służby.
 
@@ -3239,7 +3234,7 @@ source: pdf
 - **1)** w okresie rozliczeniowym czas wolny od służby w tym samym wymiarze albo
 - **2)** po zakończeniu okresu rozliczeniowego rekompensata pieniężna, o ile w terminie 10 dni od dnia zakończenia okresu rozliczeniowego nie wystąpi z wnioskiem o udzielenie czasu wolnego od służby w tym samym wymiarze.
 
-**Art. 132.** Funkcjonariusz, do którego obowiązków należy kierowanie pojazdem samochodowym, może pełnić służbę do 12 godzin na dobę, w tym kierować pojazdem nie dłużej niż 10 godzin. Czas nieprzerwanego kierowania samochodem nie może przekroczyć 6 godzin, po których następuje przerwa trwająca 30 minut.
+**Art. 132.** Funkcjonariusz, do którego obowiązków należy kierowanie pojazdem samochodowym, może pełnić służbę do 12 godzin na dobę, w tym kierować pojazdem niedłużej niż 10 godzin. Czas nieprzerwanego kierowania samochodem nie może przekroczyć 6 godzin, po których następuje przerwa trwająca 30 minut.
 
 **Art. 133.**
 
@@ -3275,7 +3270,7 @@ source: pdf
 
 2. Do dyżuru na wezwanie nie wyznacza się funkcjonariusza bezpośrednio po zakończeniu służby pełnionej w porze nocnej.
 
-3. Funkcjonariusz może być wyznaczony do dyżuru na wezwanie nie więcej niż 2 razy w miesiącu, w tym najwyżej raz w sobotę, niedzielę lub święto. Czas trwania dyżuru na wezwanie nie może przekroczyć 12 godzin na dobę.
+3. Funkcjonariusz może być wyznaczony do dyżuru na wezwanie niewięcej niż 2 razy w miesiącu, w tym najwyżej raz w sobotę, niedzielę lub święto. Czas trwania dyżuru na wezwanie nie może przekroczyć 12 godzin na dobę.
 
 4. Czasu dyżuru na wezwanie nie wlicza się do czasu służby, jeżeli w tym czasie funkcjonariusz nie wykonywał czynności służbowych.
 
@@ -3378,7 +3373,7 @@ source: pdf
 
 1. Funkcjonariuszowi, na jego pisemny wniosek, można udzielić urlopu bezpłatnego, jeżeli nie zakłóci to funkcjonowania służby w jednostce organizacyjnej. Okresu urlopu bezpłatnego nie wlicza się do okresu służby w Służbie Więziennej.
 
-2. Funkcjonariuszowi, który wyjeżdża wspólnie z małżonkiem wyznaczonym do wykonywania zadań poza granicami państwa albo przeniesionym do wykonywania obowiązków służbowych w placówce zagranicznej w rozumieniu przepisów ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691 i 1840), na jego pisemny wniosek udziela się urlopu bezpłatnego na czas wykonywania przez małżonka zadań za granicą albo obowiązków służbowych w placówce zagranicznej.
+2. Funkcjonariuszowi, który wyjeżdża wspólnie z małżonkiem wyznaczonym do wykonywania zadań poza granicami państwa albo przeniesionym do wykonywania obowiązków służbowych w placówce zagranicznej w rozumieniu przepisów ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788), na jego pisemny wniosek udziela się urlopu bezpłatnego na czas wykonywania przez małżonka zadań za granicą albo obowiązków służbowych w placówce zagranicznej.
 
 3. Funkcjonariuszowi pełniącemu z wyboru funkcje w związku zawodowym przysługują urlopy bezpłatne na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych.
 
@@ -3388,7 +3383,7 @@ source: pdf
 
 1. Urlopu wypoczynkowego i urlopu dodatkowego udziela się funkcjonariuszowi zgodnie z harmonogramem służby oraz rocznymi planami urlopów, biorąc pod uwagę wnioski funkcjonariuszy i konieczność zapewnienia normalnego funkcjonowania służby w jednostce organizacyjnej.
 
-2. Na wniosek funkcjonariusza urlop wypoczynkowy i urlop dodatkowy mogą być podzielone na części, z tym że co najmniej jedna część urlopu powinna obejmować nie mniej niż 14 kolejnych dni kalendarzowych.
+2. Na wniosek funkcjonariusza urlop wypoczynkowy i urlop dodatkowy mogą być podzielone na części, z tym że co najmniej jedna część urlopu powinna obejmować niemniej niż 14 kolejnych dni kalendarzowych.
 
 3. (uchylony)
 
@@ -3431,7 +3426,7 @@ source: pdf
 
 4. Do funkcjonariusza, o którym mowa w ust. 1, stosuje się odpowiednio art. 165a.
 
-**Art. 152.** W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą stosuje się odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
+**Art. 152.** W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą stosuje się odpowiednio przepisy wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
 
 **Art. 153.** Właściwym przełożonym w sprawach określonych w niniejszym rozdziale jest kierownik jednostki organizacyjnej, a w stosunku do funkcjonariuszy zajmujących wyższe stanowiska kierownicze – odpowiedni przełożony, o którym mowa w art. 63 ust. 2.
 
@@ -3493,13 +3488,13 @@ source: pdf
 
 3. O odmowie wykonania polecenia funkcjonariusz powinien zameldować wyższemu przełożonemu, Dyrektorowi Generalnemu lub Ministrowi Sprawiedliwości z pominięciem drogi służbowej.
 
-4. Przełożony jest obowiązany przeciwdziałać mobbingowi. Przepisy art. 94 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+4. Przełożony jest obowiązany przeciwdziałać mobbingowi. Przepisy art. 94³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 **Art. 157a.**
 
 1. Przełożony ma obowiązek niedopuszczenia podległego mu funkcjonariusza do służby w przypadku:
 
-- **1)** stawienia się przez niego do służby w stanie po użyciu alkoholu albo w stanie nietrzeźwości w rozumieniu art. 46 ust. 2 albo 3 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151), lub po użyciu podobnie działającego środka, pełnienia jej w takim stanie, spożywania alkoholu lub używania podobnie działającego środka w czasie służby albo
+- **1)** stawienia się przez niego do służby w stanie po użyciu alkoholu albo w stanie nietrzeźwości w rozumieniu art. 46 ust. 2 albo 3 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875), lub po użyciu podobnie działającego środka, pełnienia jej w takim stanie, spożywania alkoholu lub używania podobnie działającego środka w czasie służby albo
 - **2)** uzasadnionego podejrzenia, że zachodzą okoliczności, o których mowa w pkt 1.
 
 2. W przypadku gdy niedopuszczenie funkcjonariusza do służby, o którym mowa w ust. 1, dotyczy kierownika jednostki organizacyjnej, obowiązki związane z niedopuszczeniem go do służby realizuje jego przełożony.
@@ -3545,7 +3540,7 @@ source: pdf
 11. W przypadku poddania funkcjonariusza badaniu w celu, o którym mowa w ust. 4, niedopuszczenie do służby trwa do czasu uzyskania wyniku badania wykluczającego w odniesieniu do funkcjonariusza poddanego badaniu:
 
 - **1)** stan nietrzeźwości albo stan po użyciu alkoholu lub
-- **2)** obecność w organizmie środka działającego podobnie do alkoholu – nie dłużej jednak niż do końca służby wynikającego z obowiązującego rozkładu czasu służby.
+- **2)** obecność w organizmie środka działającego podobnie do alkoholu – niedłużej jednak niż do końca służby wynikającego z obowiązującego rozkładu czasu służby.
 
 12. W przypadku niedopuszczenia funkcjonariusza do służby, o którym mowa w ust. 1, do uposażenia funkcjonariusza za ten okres stosuje się odpowiednio przepisy art. 60c ust. 1 i art. 60g oraz art. 61.
 
@@ -3601,7 +3596,9 @@ source: pdf
 
 3. Oświadczenie, o którym mowa w ust. 1, funkcjonariusz składa kierownikowi jednostki organizacyjnej, a funkcjonariusz zajmujący wyższe stanowisko kierownicze – odpowiedniemu przełożonemu, o którym mowa w art. 63 ust. 2. Właściwy przełożony dokonuje analizy informacji zawartych w oświadczeniu w terminie do dnia 30 czerwca każdego roku. Osoba dokonująca analizy jest uprawniona do porównania treści analizowanego oświadczenia z treścią uprzednio złożonego oświadczenia.
 
-4. Do złożenia oświadczenia, o którym mowa w ust. 1, stosuje się odpowiednio formularz określony przepisami wydanymi na podstawie art. 11 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499), dotyczącymi oświadczenia, o którym mowa w art. 10 ust. 1 tejże ustawy.
+4. Do złożenia oświadczenia, o którym mowa w ust. 1, stosuje się odpowiednio formularz określony przepisami wydanymi na podstawie art. 11 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499 oraz z 2026 r. poz. 160, 177 i
+
+- **1003)** , dotyczącymi oświadczenia, o którym mowa w art. 10 ust. 1 tejże ustawy.
 
 5. Informacje zawarte w oświadczeniu, o którym mowa w ust. 1, stanowią tajemnicę służbową w rozumieniu przepisów o ochronie informacji niejawnych, chyba że funkcjonariusz, który złożył oświadczenie, wyraził pisemną zgodę na ich ujawnienie. Oświadczenie przechowuje się przez 6 lat. Po upływie tego okresu oświadczenie o stanie majątkowym podlega zniszczeniu.
 
@@ -3609,7 +3606,7 @@ source: pdf
 
 **Art. 162.**
 
-1. Funkcjonariusz jest obowiązany poinformować przełożonego o podjęciu przez małżonka lub osoby pozostające we wspólnym gospodarstwie domowym zatrudnienia lub innych czynności zarobkowych w podmiotach świadczących usługi detektywistyczne lub usługi w zakresie ochrony osób i mienia lub podjęciu działalności gospodarczej w tym zakresie, a także o fakcie bycia wykonawcą w rozumieniu przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ) na rzecz organów i jednostek organizacyjnych podległych lub nadzorowanych przez Ministra Sprawiedliwości, w terminie 14 dni od dnia uzyskania informacji o wystąpieniu takiej sytuacji.
+1. Funkcjonariusz jest obowiązany poinformować przełożonego o podjęciu przez małżonka lub osoby pozostające we wspólnym gospodarstwie domowym zatrudnienia lub innych czynności zarobkowych w podmiotach świadczących usługi detektywistyczne lub usługi w zakresie ochrony osób i mienia lub podjęciu działalności gospodarczej w tym zakresie, a także o fakcie bycia wykonawcą w rozumieniu przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) na rzecz organów i jednostek organizacyjnych podległych lub nadzorowanych przez Ministra Sprawiedliwości, w terminie 14 dni od dnia uzyskania informacji o wystąpieniu takiej sytuacji.
 
 2. Funkcjonariusz jest obowiązany poinformować przełożonego o objęciu przez niego, małżonka lub osoby pozostające we wspólnym gospodarstwie domowym akcji lub udziałów w podmiotach świadczących usługi detektywistyczne lub usługi w zakresie ochrony osób i mienia, w terminie 14 dni od dnia uzyskania informacji o wystąpieniu takiej sytuacji.
 
@@ -3629,7 +3626,7 @@ source: pdf
 
 2. Funkcjonariuszowi przysługuje zwrot kosztów poniesionych na ochronę prawną, jeżeli wszczęte przeciwko niemu postępowanie karne o przestępstwo popełnione w związku z wykonywaniem czynności służbowych zostanie zakończone prawomocnym orzeczeniem o umorzeniu postępowania z powodu braku ustawowych znamion czynu zabronionego lub niepopełnienia przestępstwa albo wyrokiem uniewinniającym.
 
-3. Zwrot kosztów poniesionych na ochronę prawną następuje ze środków budżetowych Służby Więziennej, na wniosek funkcjonariusza, w wysokości faktycznie poniesionych kosztów, nie wyższej niż czterokrotność przeciętnego uposażenia funkcjonariuszy, o którym mowa w art. 56 ust. 3, obowiązującego w roku poprzedzającym dzień złożenia wniosku.
+3. Zwrot kosztów poniesionych na ochronę prawną następuje ze środków budżetowych Służby Więziennej, na wniosek funkcjonariusza, w wysokości faktycznie poniesionych kosztów, niewyższej niż czterokrotność przeciętnego uposażenia funkcjonariuszy, o którym mowa w art. 56 ust. 3, obowiązującego w roku poprzedzającym dzień złożenia wniosku.
 
 4. W uzasadnionych przypadkach, kierując się dobrem służby, kierownik jednostki organizacyjnej może zapewnić funkcjonariuszowi, przeciwko któremu wszczęto postępowanie karne o przestępstwo popełnione w związku z wykonywaniem czynności służbowych, ochronę prawną jeszcze przed zakończeniem tego postępowania. Przepis ust. 3 stosuje się odpowiednio. Poniesione przez Służbę Więzienną koszty ochrony prawnej nie podlegają zwrotowi przez funkcjonariusza, niezależnie od wyniku postępowania karnego.
 
@@ -3639,7 +3636,7 @@ source: pdf
 
 2. Ochronę prawną, o której mowa w ust. 1, zapewnia jednostka organizacyjna Służby Więziennej, w której funkcjonariusz pokrzywdzony przestępstwem pełni służbę, a jeżeli jednostka ta nie ma zapewnionej obsługi prawnej realizowanej przez radców prawnych lub adwokatów, ochronę prawną zapewnia właściwy miejscowo okręgowy inspektorat Służby Więziennej albo Centralny Zarząd Służby Więziennej.
 
-3. W przypadku braku możliwości zapewnienia ochrony prawnej przez jednostkę organizacyjną Służby Więziennej, o której mowa w ust. 2, funkcjonariuszowi przysługuje zwrot kosztów ochrony prawnej, o której mowa w ust. 1, w wysokości faktycznie poniesionych kosztów, nie wyższej niż czterokrotność przeciętnego uposażenia funkcjonariuszy, o którym mowa w art. 56 ust. 3, obowiązującego w roku poprzedzającym dzień złożenia wniosku.
+3. W przypadku braku możliwości zapewnienia ochrony prawnej przez jednostkę organizacyjną Służby Więziennej, o której mowa w ust. 2, funkcjonariuszowi przysługuje zwrot kosztów ochrony prawnej, o której mowa w ust. 1, w wysokości faktycznie poniesionych kosztów, niewyższej niż czterokrotność przeciętnego uposażenia funkcjonariuszy, o którym mowa w art. 56 ust. 3, obowiązującego w roku poprzedzającym dzień złożenia wniosku.
 
 4. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb postępowania oraz sposób dokumentowania przez funkcjonariusza kosztów poniesionych na ochronę prawną w przypadkach, o których mowa w ust. 3 oraz w art. 164 ust. 2 i 4, a także podmioty właściwe w sprawie zwrotu kosztów ochrony prawnej, o których mowa w ust. 3 oraz w art. 164 ust. 3, kierując się koniecznością korzystania przez funkcjonariusza z ochrony prawnej na wysokim poziomie, a także szybkiego zwrotu kosztów poniesionych przez funkcjonariusza na ochronę prawną.
 
@@ -3653,15 +3650,15 @@ source: pdf
 
 **Art. 165.**
 
-1. Funkcjonariuszowi przysługują szczególne uprawnienia związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 1 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Funkcjonariuszowi przysługują szczególne uprawnienia związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
-2. Funkcjonariusz po zakończeniu urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu ojcowskiego, urlopu opiekuńczego lub urlopu wychowawczego pełni służbę na dotychczasowym stanowisku służbowym, a jeżeli nie jest to możliwe – na stanowisku równorzędnym z zajmowanym przed rozpoczęciem urlopu, na warunkach nie mniej korzystnych od tych, które obowiązywałyby, gdyby funkcjonariusz nie korzystał z urlopu.
+2. Funkcjonariusz po zakończeniu urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu ojcowskiego, urlopu opiekuńczego lub urlopu wychowawczego pełni służbę na dotychczasowym stanowisku służbowym, a jeżeli nie jest to możliwe – na stanowisku równorzędnym z zajmowanym przed rozpoczęciem urlopu, na warunkach niemniej korzystnych od tych, które obowiązywałyby, gdyby funkcjonariusz nie korzystał z urlopu.
 
 **Art. 165a.**
 
-1. Funkcjonariusz wychowujący dziecko, do ukończenia przez nie 8 roku życia, może wystąpić z wnioskiem o zastosowanie do niego elastycznej organizacji służby. Wniosek składa się w terminie nie krótszym niż 21 dni przed planowanym rozpoczęciem korzystania z elastycznej organizacji służby.
+1. Funkcjonariusz wychowujący dziecko, do ukończenia przez nie 8 roku życia, może wystąpić z wnioskiem o zastosowanie do niego elastycznej organizacji służby. Wniosek składa się w terminie niekrótszym niż 21 dni przed planowanym rozpoczęciem korzystania z elastycznej organizacji służby.
 
-2. Do elastycznej organizacji służby stosuje się odpowiednio art. 139, art. 140 i art. 142–143 Kodeksu pracy.
+2. Do elastycznej organizacji służby stosuje się odpowiednio art. 139, art. 140¹ i art. 142–143 Kodeksu pracy.
 
 3. We wniosku wskazuje się:
 
@@ -3682,7 +3679,7 @@ source: pdf
 
 **Art. 168.**
 
-1. Jeżeli funkcjonariusz, którego stosunek służbowy ustał, nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane na podstawie przepisów ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ).
+1. Jeżeli funkcjonariusz, którego stosunek służbowy ustał, nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane na podstawie przepisów ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 2. Przez uposażenie stanowiące podstawę wymiaru składek na ubezpieczenia emerytalne i rentowe, o którym mowa w ust. 1, rozumie się:
 
@@ -3691,7 +3688,7 @@ source: pdf
 
 3. Składki przekazuje się również w przypadku, gdy funkcjonariusz spełnia jedynie warunki do nabycia prawa do policyjnej renty inwalidzkiej. Przekazanie składek następuje na wniosek funkcjonariusza.
 
-4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i 1159).
+4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 5. Przy obliczaniu kwoty należnych składek, waloryzowanych na podstawie ust. 4, stosuje się odpowiednio art. 19 ust. 1 oraz art. 22 ust. 1 pkt 1 i 2 ustawy, o której mowa w ust. 1.
 
@@ -3798,7 +3795,7 @@ source: pdf
 **Art. 176.** Członkami rodziny funkcjonariusza, których uwzględnia się przy ustalaniu przysługującej powierzchni mieszkalnej lokalu mieszkalnego, są:
 
 - **1)** małżonek;
-- **2)** dzieci (własne, małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej) wspólnie zamieszkujące z funkcjonariuszem i pozostające na jego utrzymaniu, nie dłużej jednak niż do ukończenia przez nie 25 lat życia;
+- **2)** dzieci (własne, małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej) wspólnie zamieszkujące z funkcjonariuszem i pozostające na jego utrzymaniu, niedłużej jednak niż do ukończenia przez nie 25 lat życia;
 - **3)** rodzice funkcjonariusza lub jego małżonka wspólnie zamieszkujący z funkcjonariuszem i pozostający na jego wyłącznym utrzymaniu lub jeżeli ze względu na wiek albo inwalidztwo są niezdolni do wykonywania zatrudnienia.
 
 **Art. 177.**
@@ -4006,7 +4003,7 @@ source: pdf
 
 1. Rekompensata pieniężna, o której mowa w art. 193 ust. 1 pkt 7, za jedną godzinę służby stanowi 1/172 miesięcznego uposażenia zasadniczego wraz z dodatkami o charakterze stałym należnego funkcjonariuszowi na stanowisku zajmowanym w ostatnim dniu okresu rozliczeniowego, o którym mowa w art. 121 ust. 1, lub w ostatnim dniu służby za każdą godzinę służby przekraczającą normę, o której mowa w art. 121 ust. 1. Łączny czas służby przekraczający normę w danym okresie rozliczeniowym zaokrągla się w górę do pełnej godziny.
 
-2. Należną rekompensatę pieniężną, o której mowa w art. 193 ust. 1 pkt 7, wypłaca się do końca kwartału następującego po okresie rozliczeniowym, lecz nie później niż do dnia ustania stosunku służbowego funkcjonariusza.
+2. Należną rekompensatę pieniężną, o której mowa w art. 193 ust. 1 pkt 7, wypłaca się do końca kwartału następującego po okresie rozliczeniowym, lecz niepóźniej niż do dnia ustania stosunku służbowego funkcjonariusza.
 
 3. Rekompensatę pieniężną, o której mowa w art. 193 ust. 1 pkt 7, należną zmarłemu lub zaginionemu funkcjonariuszowi wypłaca się jego małżonkowi lub członkom rodziny uprawnionym do policyjnej renty rodzinnej. Wypłata rekompensaty pieniężnej następuje niezwłocznie po wydaniu rozkazu personalnego o wygaśnięciu stosunku służbowego.
 
@@ -4020,7 +4017,7 @@ source: pdf
 
 - **1)** z urlopu wypoczynkowego, urlopu wychowawczego, urlopu dodatkowego, urlopu krótkoterminowego, urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego;
 - **2)** ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
-- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wydanymi na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wydanymi na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **4)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
 
 4. Okresy służby krótsze od miesiąca kalendarzowego sumuje się, przyjmując, że każde 30 dni służby stanowi pełny miesiąc kalendarzowy.
@@ -4065,13 +4062,13 @@ source: pdf
 
 **Art. 200.** W przypadkach określonych w art. 198 i art. 199 funkcjonariuszowi, który w dniu ustania stosunku służbowego spełnia warunki do nabycia prawa do emerytury lub renty inwalidzkiej, przyznaje się nagrodę roczną w wysokości 1/12 miesięcznego uposażenia.
 
-**Art. 201.** Nagrodę roczną wypłaca się nie później niż w ciągu pierwszych 4 miesięcy kalendarzowych następujących po roku, za który przysługuje nagroda, z tym że funkcjonariuszowi zwalnianemu ze służby nagrodę roczną wypłaca się nie później niż w ostatnim dniu służby.
+**Art. 201.** Nagrodę roczną wypłaca się niepóźniej niż w ciągu pierwszych 4 miesięcy kalendarzowych następujących po roku, za który przysługuje nagroda, z tym że funkcjonariuszowi zwalnianemu ze służby nagrodę roczną wypłaca się niepóźniej niż w ostatnim dniu służby.
 
 **Art. 202.**
 
 1. Jeżeli przeciwko funkcjonariuszowi wszczęto postępowanie karne o przestępstwo umyślne ścigane z oskarżenia publicznego, umyślne przestępstwo skarbowe lub postępowanie dyscyplinarne w roku kalendarzowym, za który nagroda jest przyznawana, ustalenie uprawnień do nagrody rocznej za ten rok kalendarzowy oraz za lata następne następuje po zakończeniu tego postępowania.
 
-2. Nagrodę roczną wypłaca się nie później niż w terminie 30 dni od dnia zakończenia postępowań, o których mowa w ust. 1.
+2. Nagrodę roczną wypłaca się niepóźniej niż w terminie 30 dni od dnia zakończenia postępowań, o których mowa w ust. 1.
 
 **Art. 203.** Funkcjonariuszowi może być przyznana nagroda uznaniowa, w szczególności za sumienne wykonywanie zadań służbowych, wykonywanie zadań służbowych wymagających znacznego nakładu pracy, a także dokonanie czynu świadczącego o odwadze funkcjonariusza.
 
@@ -4100,15 +4097,15 @@ source: pdf
 
 1. Do okresu służby uprawniającego do nagrody jubileuszowej wlicza się:
 
-- **1)** wszystkie zakończone okresy służby i pracy, wykonywanej w wymiarze nie niższym niż połowa pełnego wymiaru czasu pracy;
+- **1)** wszystkie zakończone okresy służby i pracy, wykonywanej w wymiarze nieniższym niż połowa pełnego wymiaru czasu pracy;
 - **2)** inne okresy, jeżeli z mocy odrębnych przepisów podlegają zaliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze;
-- **3)** okres studiów w szkole wyższej przewidziany programem nauczania w łącznym wymiarze nie większym niż 5 lat, pod warunkiem uzyskania dyplomu ich ukończenia.
+- **3)** okres studiów w szkole wyższej przewidziany programem nauczania w łącznym wymiarze niewiększym niż 5 lat, pod warunkiem uzyskania dyplomu ich ukończenia.
 
 2. Jeżeli funkcjonariusz w dniu udokumentowania prawa do nagrody jubileuszowej jest jednocześnie uprawniony do dwóch lub więcej nagród jubileuszowych, wypłaca się tylko jedną nagrodę w wymiarze wyższym.
 
 3. W razie nabycia prawa do nagrody wyższego stopnia w ciągu 12 miesięcy od dnia nabycia prawa do nagrody danego stopnia funkcjonariuszowi wypłaca się różnicę między kwotą nagrody wyższej a kwotą nagrody niższej.
 
-4. W przypadku zwolnienia ze służby funkcjonariusza uprawnionego do emerytury lub renty nagrodę jubileuszową wypłaca się w dniu ustania stosunku służbowego, jeżeli w tym dniu brakuje mu do stażu jubileuszowego, od którego zależy nabycie prawa do nagrody jubileuszowej, nie więcej niż 12 miesięcy.
+4. W przypadku zwolnienia ze służby funkcjonariusza uprawnionego do emerytury lub renty nagrodę jubileuszową wypłaca się w dniu ustania stosunku służbowego, jeżeli w tym dniu brakuje mu do stażu jubileuszowego, od którego zależy nabycie prawa do nagrody jubileuszowej, niewięcej niż 12 miesięcy.
 
 5. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw pracy, określi, w drodze rozporządzenia, szczegółowy tryb obliczania i wypłacania nagrody jubileuszowej, a także okresy służby, pracy i nauki powodujące nabycie prawa do nagrody jubileuszowej, sposób dokumentowania tych okresów oraz termin wypłacania nagrody, uwzględniając zapewnienie sprawności postępowania i zabezpieczenie praw funkcjonariuszy.
 
@@ -4170,7 +4167,7 @@ source: pdf
 
 1. Funkcjonariuszowi przyznaje się świadczenie motywacyjne po osiągnięciu:
 
-- **1)** 25 lat służby, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo
+- **1)** 25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo
 - **2)** 28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie.
 
 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:
@@ -4179,7 +4176,7 @@ source: pdf
 - **2)** służby w Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Służbie Celnej i Służbie Celno-Skarbowej;
 - **3)** traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin.
 
-3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego przełożony, o którym mowa w art. 32 ust. 1 lub art. 63 ust. 2, wydaje nie później niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
+3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego przełożony, o którym mowa w art. 32 ust. 1 lub art. 63 ust. 2, wydaje niepóźniej niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
 
 4. Przed wydaniem decyzji o przyznaniu świadczenia motywacyjnego funkcjonariusz podlega opiniowaniu służbowemu na zasadach, o których mowa w art. 86, jeżeli od dnia wydania ostatniej opinii o tym funkcjonariuszu upłynęły co najmniej 3 miesiące.
 
@@ -4212,7 +4209,7 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje świadczenie za długoletnią służbę w wysokości 5 % należnego uposażenia zasadniczego po osiągnięciu 15 lat służby.
 
-2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, nie więcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem funkcjonariusza ze służby, z jego śmiercią lub zaginięciem.
+2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, niewięcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem funkcjonariusza ze służby, z jego śmiercią lub zaginięciem.
 
 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 62 oraz art. 208f ust. 2.
 
@@ -4233,7 +4230,7 @@ source: pdf
 
 3. Koszty pogrzebu funkcjonariusza wypłaca jednostka organizacyjna, w której funkcjonariusz pełnił służbę bezpośrednio przed śmiercią.
 
-4. Koszty pogrzebu jednostka organizacyjna pokrywa do wysokości nie wyższej niż sześciokrotność przeciętnego wynagrodzenia w kwartale poprzedzającym datę pogrzebu, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
+4. Koszty pogrzebu jednostka organizacyjna pokrywa do wysokości niewyższej niż sześciokrotność przeciętnego wynagrodzenia w kwartale poprzedzającym datę pogrzebu, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
 5. Niezależnie od wysokości kosztów pogrzebu jednostka organizacyjna dodatkowo pokrywa koszty związane z przewozem zwłok do miejscowości, w której zmarły funkcjonariusz ma być pochowany.
 
@@ -4271,7 +4268,7 @@ source: pdf
 
 1. W przypadku funkcjonariusza, którego śmierć nastąpiła w związku ze służbą, każdemu z dzieci będących na jego utrzymaniu, które w dniu jego śmierci spełniały warunki do uzyskania renty rodzinnej, kierownik jednostki organizacyjnej przyznaje pomoc finansową na kształcenie ze środków przeznaczonych na ten cel w budżecie Służby Więziennej.
 
-2. Pomoc finansowa, o której mowa w ust. 1, przysługuje uczniom i słuchaczom szkół publicznych i niepublicznych oraz publicznych i niepublicznych szkół artystycznych realizujących kształcenie ogólne, a także słuchaczom kolegiów pracowników służb społecznych, oraz studentom szkół wyższych do czasu ukończenia kształcenia, nie dłużej jednak niż do ukończenia 25. roku życia.
+2. Pomoc finansowa, o której mowa w ust. 1, przysługuje uczniom i słuchaczom szkół publicznych i niepublicznych oraz publicznych i niepublicznych szkół artystycznych realizujących kształcenie ogólne, a także słuchaczom kolegiów pracowników służb społecznych, oraz studentom szkół wyższych do czasu ukończenia kształcenia, niedłużej jednak niż do ukończenia 25. roku życia.
 
 2a. Pomoc finansowa, o której mowa w ust. 1, w kolejnym roku nie przysługuje w przypadku nieuzyskania promocji do klasy programowo wyższej lub niezaliczenia roku studiów. Pomoc w kolejnym roku może zostać przyznana, jeżeli okoliczności, o których mowa w zdaniu pierwszym, były niezależne od dziecka, w szczególności były spowodowane jego długotrwałą chorobą.
 
@@ -4340,7 +4337,7 @@ source: pdf
 
 3. Wniesienie środka, o którym mowa w ust. 2, nie wstrzymuje wykonania decyzji.
 
-4. Do postępowań w sprawach, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769).
+4. Do postępowań w sprawach, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 5. Od decyzji organu odwoławczego przysługuje prawo do wniesienia skargi do sądu administracyjnego na zasadach określonych w ustawie z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi.
 
@@ -4401,7 +4398,7 @@ source: pdf
 
 **Art. 223.**
 
-1. Funkcjonariuszowi, z którym ponownie nawiązano stosunek służbowy albo wobec którego umorzono postępowanie na podstawie art. 221 ust. 5 lub art. 222 ust. 5 lub 6, przysługuje za okres pozostawania poza służbą świadczenie pieniężne równe uposażeniu na stanowisku służbowym zajmowanym bezpośrednio przed ustaniem stosunku służbowego, nie więcej jednak niż za okres 6 miesięcy i nie mniej niż za miesiąc.
+1. Funkcjonariuszowi, z którym ponownie nawiązano stosunek służbowy albo wobec którego umorzono postępowanie na podstawie art. 221 ust. 5 lub art. 222 ust. 5 lub 6, przysługuje za okres pozostawania poza służbą świadczenie pieniężne równe uposażeniu na stanowisku służbowym zajmowanym bezpośrednio przed ustaniem stosunku służbowego, niewięcej jednak niż za okres 6 miesięcy i niemniej niż za miesiąc.
 
 2. Jeśli w okresie pozostawania poza służbą funkcjonariusz otrzymywał świadczenie emerytalno-rentowe, wypłacane na podstawie odrębnych przepisów, lub świadczenie pieniężne, o którym mowa w art. 102 ust. 1, wypłaca się mu kwotę stanowiącą różnicę pomiędzy należnym uposażeniem a wypłaconym świadczeniem emerytalno-rentowym lub świadczeniem, o którym mowa w art. 102 ust. 1.
 
@@ -4578,7 +4575,7 @@ source: pdf
 - **3)** brak należytego doświadczenia zawodowego lub dostatecznych umiejętności zawodowych;
 - **4)** dobrowolne poinformowanie przełożonego dyscyplinarnego o popełnieniu przewinienia dyscyplinarnego przed wszczęciem postępowania dyscyplinarnego.
 
-4. Przełożony dyscyplinarny uwzględnia okoliczności, o których mowa w ust. 1–3, wyłącznie w stosunku do funkcjonariusza, którego one dotyczą.
+4. Przełożony dyscyplinarny uwzględnia okoliczności, o których mowa w ust. 1– 3, wyłącznie w stosunku do funkcjonariusza, którego one dotyczą.
 
 **Art. 240.**
 
@@ -4597,7 +4594,9 @@ source: pdf
 
 3. W przypadku, o którym mowa w ust. 1 pkt 1 lit. d i pkt 2, przełożony dyscyplinarny lub Dyrektor Generalny zawiadamia odpowiednio sąd lub prokuratora oraz organ lub instytucję albo pokrzywdzonego o wszczęciu postępowania dyscyplinarnego i wyniku tego postępowania. Materiały przekazane przez sąd, prokuratora, organ, instytucję albo pokrzywdzonego włącza się do akt postępowania dyscyplinarnego.
 
-4. Jeżeli zachodzą wątpliwości co do popełnienia przewinienia dyscyplinarnego, jego kwalifikacji prawnej, tożsamości sprawcy albo charakter sprawy jest skomplikowany i złożony, przed wszczęciem postępowania dyscyplinarnego przełożony dyscyplinarny zleca przeprowadzenie czynności wyjaśniających. Czynności te należy ukończyć w terminie 30 dni. W szczególnych przypadkach ze względu na charakter sprawy, czynności wyjaśniające za zgodą przełożonego właściwego w sprawach dyscyplinarnych mogą być kontynuowane w terminie nie dłuższym niż 60 dni od dnia wydania postanowienia, o którym mowa w ust. 4a 4a. Rozpoczęcie czynności wyjaśniających następuje w drodze postanowienia.
+4. Jeżeli zachodzą wątpliwości co do popełnienia przewinienia dyscyplinarnego, jego kwalifikacji prawnej, tożsamości sprawcy albo charakter sprawy jest skomplikowany i złożony, przed wszczęciem postępowania dyscyplinarnego przełożony dyscyplinarny zleca przeprowadzenie czynności wyjaśniających. Czynności te należy ukończyć w terminie 30 dni. W szczególnych przypadkach ze względu na charakter sprawy, czynności wyjaśniające za zgodą przełożonego właściwego w sprawach dyscyplinarnych mogą być kontynuowane w terminie niedłuższym niż 60 dni od dnia wydania postanowienia, o którym mowa w ust. 4a.
+
+4a. Rozpoczęcie czynności wyjaśniających następuje w drodze postanowienia.
 
 4b. Postanowienie, o którym mowa w ust. 4a, zawiera:
 
@@ -4633,7 +4632,7 @@ source: pdf
 
 **Art. 240a.**
 
-1. Jeżeli funkcjonariusza zajmującego wyższe stanowisko kierownicze zatrzymano z powodu ujęcia na gorącym uczynku popełnienia przestępstwa lub przestępstwa skarbowego, umyślnego, ściganego z oskarżenia publicznego albo istotne interesy służby wymagają natychmiastowego odsunięcia go od wykonywania obowiązków służbowych, Dyrektor Generalny albo Minister Sprawiedliwości może zarządzić natychmiastową przerwę w czynnościach służbowych funkcjonariusza aż do czasu wydania postanowienia w przedmiocie wszczęcia postępowania dyscyplinarnego, jednak na okres nie dłuższy niż 60 dni.
+1. Jeżeli funkcjonariusza zajmującego wyższe stanowisko kierownicze zatrzymano z powodu ujęcia na gorącym uczynku popełnienia przestępstwa lub przestępstwa skarbowego, umyślnego, ściganego z oskarżenia publicznego albo istotne interesy służby wymagają natychmiastowego odsunięcia go od wykonywania obowiązków służbowych, Dyrektor Generalny albo Minister Sprawiedliwości może zarządzić natychmiastową przerwę w czynnościach służbowych funkcjonariusza aż do czasu wydania postanowienia w przedmiocie wszczęcia postępowania dyscyplinarnego, jednak na okres niedłuższy niż 60 dni.
 
 2. W przypadku Dyrektora Generalnego, zastępcy Dyrektora Generalnego oraz prorektora Uczelni przerwę w czynnościach służbowych zarządza Minister Sprawiedliwości.
 
@@ -4720,7 +4719,8 @@ source: pdf
 1. Wyższy przełożony dyscyplinarny, przełożony dyscyplinarny lub rzecznik dyscyplinarny podlega wyłączeniu od udziału w postępowaniu dyscyplinarnym, jeżeli:
 
 - **1)** sprawa dotyczy go bezpośrednio;
-- **2)** jest małżonkiem, krewnym lub powinowatym obwinionego lub osoby przez niego pokrzywdzonej w rozumieniu przepisów ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178 i 1420);
+- **2)** jest małżonkiem, krewnym lub powinowatym obwinionego lub osoby przez niego pokrzywdzonej w rozumieniu przepisów ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i
+- **901)** ;
 - **3)** był świadkiem czynu;
 - **4)** istnieje okoliczność tego rodzaju, że mogłaby wywołać uzasadnioną wątpliwość co do jego bezstronności w danej sprawie.
 
@@ -4780,7 +4780,7 @@ source: pdf
 - **7)** pouczenie, czy i w jakim trybie przysługuje prawo złożenia zażalenia;
 - **8)** podpis z podaniem stopnia, imienia i nazwiska wydającego postanowienie.
 
-7a. Rzecznik dyscyplinarny, który wydał postanowienie, w przypadku wniesienia zażalenia na to postanowienie niezwłocznie przekazuje je przełożonemu dyscyplinarnemu wraz z aktami postępowania oraz ze swoim stanowiskiem, nie później jednak niż w terminie 3 dni od dnia, w którym otrzymał zażalenie.
+7a. Rzecznik dyscyplinarny, który wydał postanowienie, w przypadku wniesienia zażalenia na to postanowienie niezwłocznie przekazuje je przełożonemu dyscyplinarnemu wraz z aktami postępowania oraz ze swoim stanowiskiem, niepóźniej jednak niż w terminie 3 dni od dnia, w którym otrzymał zażalenie.
 
 8. W przypadku konieczności przeprowadzenia czynności poza miejscowością, w której toczy się postępowanie dyscyplinarne, przełożony dyscyplinarny lub rzecznik dyscyplinarny może zwrócić się o ich przeprowadzenie do przełożonego dyscyplinarnego właściwego według miejsca, w którym czynność ma być dokonana. Czynności przeprowadza rzecznik dyscyplinarny wyznaczony przez kierownika tej jednostki organizacyjnej.
 
@@ -4806,7 +4806,7 @@ source: pdf
 
 3. Ustanowienie obrońcy uprawnia go do działania w całym postępowaniu dyscyplinarnym, nie wyłączając czynności po uprawomocnieniu się orzeczenia, jeżeli nie zawiera ograniczeń. O zmianie zakresu pełnomocnictwa uprawniającego do działania w postępowaniu dyscyplinarnym lub o jego cofnięciu obwiniony niezwłocznie zawiadamia obrońcę oraz rzecznika dyscyplinarnego.
 
-4. Obrońca nie może podejmować czynności na niekorzyść obwinionego. Może on zrezygnować z reprezentowania obwinionego w toku postępowania dyscyplinarnego, zawiadamiając o tym obwinionego oraz rzecznika dyscyplinarnego. Do czasu ustanowienia nowego obrońcy, jednak nie dłużej niż przez 14 dni od dnia zawiadomienia obwinionego, obrońca jest obowiązany podejmować niezbędne czynności.
+4. Obrońca nie może podejmować czynności na niekorzyść obwinionego. Może on zrezygnować z reprezentowania obwinionego w toku postępowania dyscyplinarnego, zawiadamiając o tym obwinionego oraz rzecznika dyscyplinarnego. Do czasu ustanowienia nowego obrońcy, jednak niedłużej niż przez 14 dni od dnia zawiadomienia obwinionego, obrońca jest obowiązany podejmować niezbędne czynności.
 
 5. Udział obrońcy w postępowaniu dyscyplinarnym nie wyłącza osobistego działania w nim obwinionego.
 
@@ -4824,7 +4824,7 @@ source: pdf
 
 9. Nieusprawiedliwiona nieobecność obwinionego w służbie oraz nieusprawiedliwione niestawiennictwo na wezwanie rzecznika dyscyplinarnego nie wstrzymują biegu postępowania dyscyplinarnego.
 
-10. Choroba obwinionego, stwierdzona zwolnieniem lekarskim, usprawiedliwia jego nieobecność podczas czynności objętych danym postępowaniem przez okresy nie dłuższe niż 14 dni łącznie w ciągu całego postępowania dyscyplinarnego. Usprawiedliwienie nieobecności z powodu choroby za każdy następny jej okres wymaga przedstawienia zaświadczenia wystawionego przez lekarza uprawnionego do wystawiania zaświadczeń potwierdzających niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie karne.
+10. Choroba obwinionego, stwierdzona zwolnieniem lekarskim, usprawiedliwia jego nieobecność podczas czynności objętych danym postępowaniem przez okresy niedłuższe niż 14 dni łącznie w ciągu całego postępowania dyscyplinarnego. Usprawiedliwienie nieobecności z powodu choroby za każdy następny jej okres wymaga przedstawienia zaświadczenia wystawionego przez lekarza uprawnionego do wystawiania zaświadczeń potwierdzających niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie karne.
 
 **Art. 249.**
 
@@ -4838,7 +4838,7 @@ source: pdf
 
 1a. Dyrektor Generalny a na Uczelni – Rektor, w drodze postanowienia, może przedłużyć termin prowadzenia czynności dowodowych na czas oznaczony dłuższy niż 3 miesiące. W postępowaniu dyscyplinarnym, o którym mowa w art. 231 ust. 8 pkt 1, postanowienie wydaje Minister Sprawiedliwości.
 
-1b. Przedłużenie terminu następuje na wniosek przełożonego dyscyplinarnego prowadzącego postępowanie dyscyplinarne. Wniosek o przedłużenie terminu prowadzenia czynności dowodowych w postępowaniu dyscyplinarnym składa się nie później niż 5 dni przed upływem tego terminu. Przed wydaniem postanowienia o przedłużeniu terminu prowadzenia czynności dowodowych właściwy do jego wydania wyższy przełożony dyscyplinarny lub Dyrektor Generalny może zażądać niezwłocznego przekazania akt postępowania.
+1b. Przedłużenie terminu następuje na wniosek przełożonego dyscyplinarnego prowadzącego postępowanie dyscyplinarne. Wniosek o przedłużenie terminu prowadzenia czynności dowodowych w postępowaniu dyscyplinarnym składa się niepóźniej niż 5 dni przed upływem tego terminu. Przed wydaniem postanowienia o przedłużeniu terminu prowadzenia czynności dowodowych właściwy do jego wydania wyższy przełożony dyscyplinarny lub Dyrektor Generalny może zażądać niezwłocznego przekazania akt postępowania.
 
 1c. Na Uczelni wniosek, o którym mowa w ust. 1b, składa rzecznik dyscyplinarny prowadzący postępowanie.
 
@@ -4966,13 +4966,13 @@ source: pdf
 
 8. Jeżeli orzeczenie lub postanowienie w pierwszej instancji wydał Minister Sprawiedliwości, odwołanie lub zażalenie nie przysługuje. Obwiniony może jednak w terminie, o którym mowa w ust. 1, zwrócić się do Ministra Sprawiedliwości z wnioskiem o ponowne rozpatrzenie sprawy; do wniosku tego stosuje się odpowiednio przepisy dotyczące odwołań od orzeczeń.
 
-9. Przełożony dyscyplinarny, który wydał orzeczenie lub postanowienie w pierwszej instancji, w przypadku wniesienia odwołania lub zażalenia niezwłocznie przekazuje je wyższemu przełożonemu dyscyplinarnemu wraz z aktami postępowania, aktami osobowymi obwinionego oraz ze swoim stanowiskiem, nie później jednak niż w terminie 14 dni od dnia, w którym otrzymał odwołanie lub zażalenie.
+9. Przełożony dyscyplinarny, który wydał orzeczenie lub postanowienie w pierwszej instancji, w przypadku wniesienia odwołania lub zażalenia niezwłocznie przekazuje je wyższemu przełożonemu dyscyplinarnemu wraz z aktami postępowania, aktami osobowymi obwinionego oraz ze swoim stanowiskiem, niepóźniej jednak niż w terminie 14 dni od dnia, w którym otrzymał odwołanie lub zażalenie.
 
 **Art. 254.**
 
 1. W postępowaniu odwoławczym rozpoznanie sprawy następuje na podstawie stanu faktycznego ustalonego w postępowaniu dyscyplinarnym. Jeżeli jest to potrzebne do prawidłowego wydania orzeczenia, wyższy przełożony dyscyplinarny może uzupełnić materiał dowodowy, zlecając rzecznikowi dyscyplinarnemu prowadzącemu postępowanie dyscyplinarne wykonanie czynności dowodowych, określając ich zakres.
 
-2. Z materiałami uzyskanymi w wyniku czynności dowodowych, o których mowa w ust. 1, rzecznik dyscyplinarny zapoznaje obwinionego. W terminie 3 dni od dnia zapoznania się z tymi materiałami obwiniony ma prawo zgłoszenia wyższemu przełożonemu dyscyplinarnemu, o którym mowa w ust. 1, uwag dotyczących przeprowadzonych czynności dowodowych. Przepisy art. 251 ust. 1– 3 stosuje się odpowiednio.
+2. Z materiałami uzyskanymi w wyniku czynności dowodowych, o których mowa w ust. 1, rzecznik dyscyplinarny zapoznaje obwinionego. W terminie 3 dni od dnia zapoznania się z tymi materiałami obwiniony ma prawo zgłoszenia wyższemu przełożonemu dyscyplinarnemu, o którym mowa w ust. 1, uwag dotyczących przeprowadzonych czynności dowodowych. Przepisy art. 251 ust. 1–3 stosuje się odpowiednio.
 
 **Art. 255.**
 
@@ -5041,7 +5041,7 @@ source: pdf
 - **2)** 18 miesięcy od dnia uprawomocnienia się orzeczenia kary ostrzeżenia o niepełnej przydatności na zajmowanym stanowisku służbowym lub do służby w Służbie Więziennej;
 - **3)** 24 miesięcy od dnia uprawomocnienia się orzeczenia kary wyznaczenia na niższe stanowisko służbowe, obniżenia stopnia, wyznaczenia na niższe stanowisko służbowe wraz z obniżeniem stopnia.
 
-3. W przypadku nienagannej służby, stwierdzonej w opinii służbowej, przełożony dyscyplinarny może zatrzeć karę dyscyplinarną przed upływem terminu określonego w ust. 2, jednak nie wcześniej niż przed upływem:
+3. W przypadku nienagannej służby, stwierdzonej w opinii służbowej, przełożony dyscyplinarny może zatrzeć karę dyscyplinarną przed upływem terminu określonego w ust. 2, jednak niewcześniej niż przed upływem:
 
 - **1)** 6 miesięcy od dnia uprawomocnienia się orzeczenia kary nagany;
 - **2)** 12 miesięcy od dnia uprawomocnienia się orzeczenia kary ostrzeżenia o niepełnej przydatności na zajmowanym stanowisku lub kary ostrzeżenia o niepełnej przydatności do służby w Służbie Więziennej;
@@ -5067,7 +5067,7 @@ source: pdf
 - **2)** zostały ujawnione istotne dla sprawy okoliczności, które nie były znane w toku postępowania dyscyplinarnego;
 - **3)** orzeczenie wydano z naruszeniem obowiązujących przepisów, jeżeli mogło to mieć wpływ na treść orzeczenia;
 - **4)** orzeczenie zostało wydane w oparciu o inne rozstrzygnięcie, które zostało następnie uchylone lub zmienione;
-- **4a)** prowadzone o ten sam czyn postępowanie karne, karne skarbowe lub w sprawach o wykroczenia zostało zakończone prawomocnym wyrokiem uniewinniającym albo orzeczeniem o umorzeniu postępowania ze względu na okoliczności określone w art. 17 § 1 pkt 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego albo w art. 5 § 1 pkt 1 lub 2 ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860 i 1178);
+- **4a)** prowadzone o ten sam czyn postępowanie karne, karne skarbowe lub w sprawach o wykroczenia zostało zakończone prawomocnym wyrokiem uniewinniającym albo orzeczeniem o umorzeniu postępowania ze względu na okoliczności określone w art. 17 § 1 pkt 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego albo w art. 5 § 1 pkt 1 lub 2 ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. );
 - **5)** w wyniku orzeczenia Trybunału Konstytucyjnego stracił moc lub uległ zmianie przepis prawny będący podstawą wydania orzeczenia dyscyplinarnego;
 - **6)** potrzeba taka wynika z rozstrzygnięcia organu międzynarodowego działającego na mocy umowy międzynarodowej ratyfikowanej przez Rzeczpospolitą Polską.
 
@@ -5157,9 +5157,7 @@ source: pdf
 
 8. Opiekunem psa służbowego wycofanego z użycia nie może zostać osoba, która w następstwie swojego zawinionego działania przyczyniła się do wycofania z użycia psa służbowego.
 
-9. Opiekunem psa służbowego wycofanego z użycia nie może zostać opiekun, któremu odebrano zwierzę z powodów, o których mowa w art. 264k ust. 1 pkt 1 lub
-
-2. Do organizacji, o której mowa w ust. 7, zdanie pierwsze stosuje się.
+9. Opiekunem psa służbowego wycofanego z użycia nie może zostać opiekun, któremu odebrano zwierzę z powodów, o których mowa w art. 264k ust. 1 pkt 1 lub 2. Do organizacji, o której mowa w ust. 7, zdanie pierwsze stosuje się.
 
 **Art. 264d.** Opiekun psa służbowego lub opiekun psa służbowego wycofanego z użycia, zwani dalej „opiekunem”, oraz organizacja, o której mowa w art. 264c ust. 7, zapewniają prawidłowe utrzymanie zwierzęcia obejmujące w szczególności:
 
@@ -5182,7 +5180,7 @@ source: pdf
 
 6. Opiekun oraz organizacja, o której mowa w art. 264c ust. 7, są obowiązani do proporcjonalnego zwrotu wypłaconego ryczałtu na pokrycie kosztów wyżywienia zwierzęcia w przypadku:
 
-- **1)** padnięcia zwierzęcia albo konieczności jego bezzwłocznego uśmiercenia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580);
+- **1)** padnięcia zwierzęcia albo konieczności jego bezzwłocznego uśmiercenia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005);
 - **2)** odebrania zwierzęcia, o którym mowa w art. 264k ust. 1;
 - **3)** utraty lub zaginięcia zwierzęcia;
 - **4)** powierzenia opieki nad zwierzęciem innemu opiekunowi, o którym mowa w art. 264k ust. 3 albo 4;
@@ -5220,7 +5218,7 @@ source: pdf
 - **4)** padnięcia albo konieczności jego bezzwłocznego uśmiercenia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt;
 - **5)** upływu 6 miesięcy od dnia jego utraty albo zaginięcia.
 
-2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 3, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 264a ust. 4, 264c–264g i art. 264i– 264k.
+2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 3, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 264a ust. 4, 264c–264g i art. 264i–264k.
 
 3. Psa służbowego można wycofać z użycia po ukończeniu 9. roku życia.
 

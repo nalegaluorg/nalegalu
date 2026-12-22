@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-10-11 |
 | Data wydania | 2024-10-22 |
-| Ostatnia zmiana | 2026-03-30 |
+| Ostatnia zmiana | 2026-10-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001564) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1564/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -33,17 +33,34 @@ source: pdf
 
 1. Adwokatura powołana jest do udzielania pomocy prawnej, współdziałania w ochronie praw i wolności obywatelskich oraz w kształtowaniu i stosowaniu prawa.
 
+1a. Godłem adwokatury jest srebrny orzeł w koronie wznoszący się do lotu, stojący na białej wstędze z dewizą Prawo, Ojczyzna, Honor otoczony liśćmi wawrzynu i dębu. Wzór godła stanowi załącznik do ustawy.
+
+1b. Strojem urzędowym adwokata jest toga, z żabotem i wypustką w kolorze ciemnej zieleni.
+
+1c. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór stroju urzędowego adwokatów biorących udział w rozprawach sądowych, uwzględniając uroczysty charakter stroju, odpowiedni do powagi sądu i utrwalonej tradycji.
+
 2. Adwokatura zorganizowana jest na zasadach samorządu zawodowego.
 
 3. Adwokat w wykonywaniu swoich obowiązków zawodowych podlega tylko ustawom.
 
 4. Tytuł zawodowy „adwokat” podlega ochronie prawnej.
 
+**Art. 1a.** Działalność samorządu zawodowego adwokatury, zwanego dalej „samorządem adwokackim”, jest finansowana:
+
+- **1)** ze składek adwokatów i aplikantów adwokackich;
+- **2)** z opłat pobieranych w postępowaniu o wpis na listę adwokatów lub listę aplikantów adwokackich;
+- **3)** z wpłat dokonywanych przez izby adwokackie, stanowiących ich udział w pokrywaniu wydatków budżetowych Naczelnej Rady Adwokackiej;
+- **4)** z dochodów z innych źródeł, w szczególności z:
+    - **a)** dotacji i subwencji,
+    - **b)** darowizn,
+    - **c)** spadków i zapisów,
+    - **d)** własnej działalności i dochodów z własnego majątku.
+
 **Art. 2.** Adwokaturę stanowi ogół adwokatów i aplikantów adwokackich.
 
 **Art. 3.**
 
-1. Zadaniem samorządu zawodowego adwokatury jest:
+1. Zadaniem samorządu adwokackiego jest:
 
 - **1)** tworzenie warunków do wykonywania ustawowych zadań adwokatury;
 - **2)** reprezentowanie adwokatury i ochrona jej praw;
@@ -51,13 +68,32 @@ source: pdf
 - **4)** doskonalenie zawodowe adwokatów i kształcenie aplikantów adwokackich;
 - **5)** ustalanie i krzewienie zasad etyki zawodowej oraz dbałość o ich przestrzeganie;
 - **5a)** współdziałanie z jednostkami samorządu terytorialnego w zapewnianiu udzielania nieodpłatnej pomocy prawnej, o której mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2021 r. poz. 945 oraz z 2024 r. poz. 928);
-- **6)** sprawowanie zarządu majątkiem samorządu adwokackiego i rozporządzanie nim.
+- **6)** sprawowanie zarządu majątkiem samorządu adwokackiego i rozporządzanie nim;
+- **7)** działanie na rzecz ochrony zawodu adwokata, w tym występowanie w obronie godności zawodu adwokata oraz indywidualnych i zbiorowych interesów członków adwokatury;
+- **8)** prowadzenie instytucji samopomocowych oraz podejmowanie innych form pomocy dla członków adwokatury;
+- **9)** współdziałanie z organami administracji publicznej oraz organizacjami pozarządowymi, w szczególności z samorządami zrzeszającymi inne zawody zaufania publicznego w kraju i za granicą, w sprawach dotyczących:
+    - **a)** ochrony praw i wolności obywatelskich,
+    - **b)** wzmacniania i ochrony samorządności zawodów zaufania publicznego,
+    - **c)** wizerunku adwokatury;
 
-2. Minister Sprawiedliwości sprawuje nadzór nad działalnością samorządu w zakresie i formach określonych ustawą.
+- **10)** działanie na rzecz integracji środowiska adwokackiego;
+- **11)** organizowanie i tworzenie warunków do rozstrzygania sporów w drodze postępowania polubownego albo mediacyjnego, a także prowadzenie działalności w tym zakresie;
+- **12)** działania w zakresie edukacji prawnej;
+- **13)** realizacja innych zadań statutowych albo określonych w przepisach odrębnych.
+
+2. Minister Sprawiedliwości sprawuje nadzór nad działalnością samorządu adwokackiego w zakresie i formach określonych ustawą.
+
+3. Samorządowi adwokackiemu przysługują uprawnienia organizacji pozarządowej, o której mowa w art. 8 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046), organizacji społecznej, o której mowa w art. 90 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), oraz organizacji społecznej, o której mowa w art. 9 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 **Art. 4.**
 
-1. Zawód adwokata polega na świadczeniu pomocy prawnej, a w szczególności na udzielaniu porad prawnych, sporządzaniu opinii prawnych, opracowywaniu projektów aktów prawnych oraz występowaniu przed sądami i urzędami.
+1. Zawód adwokata polega na świadczeniu pomocy prawnej, a w szczególności na:
+
+- **1)** udzielaniu porad prawnych;
+- **2)** sporządzaniu opinii prawnych;
+- **3)** opracowywaniu projektów aktów prawnych, w tym projektów aktów normatywnych;
+- **4)** występowaniu w charakterze pełnomocnika lub obrońcy przed sądami, trybunałami i innymi organami władzy publicznej lub podmiotami działającymi w ich imieniu;
+- **5)** sporządzaniu dokumentów prawnych i ich projektów, w tym umów, regulaminów i statutów.
 
 1a. (utracił moc) 1b. Adwokat ma prawo sporządzania poświadczeń odpisów dokumentów za zgodność z okazanym oryginałem w zakresie określonym odrębnymi przepisami. Poświadczenie powinno zawierać podpis adwokata, datę i oznaczenie miejsca jego sporządzenia, na żądanie – również godzinę dokonania czynności. Jeżeli dokument zawiera cechy szczególne (dopiski, poprawki lub uszkodzenia) adwokat stwierdza to w poświadczeniu.
 
@@ -83,21 +119,80 @@ source: pdf
 
 - **1)** jeżeli pozostaje w stosunku pracy;
 - **2)** (uchylony)
-- **3)** jeżeli został uznany za trwale niezdolnego do wykonywania zawodu;
+- **3)** jeżeli został uznany za niezdolnego do wykonywania zawodu;
 - **4)** jeżeli został ubezwłasnowolniony;
 - **5)** w razie orzeczenia kary zawieszenia w czynnościach zawodowych albo tymczasowego zawieszenia w wykonywaniu czynności zawodowych.
 
 2. (uchylony)
 
-3. Zakaz przewidziany w ust. 1 pkt 1 nie dotyczy pracowników badawczych i badawczo-dydaktycznych.
+3. Zakaz przewidziany w ust. 1 pkt 1 nie dotyczy pracowników dydaktycznych, badawczych i badawczo-dydaktycznych.
 
 **Art. 4c.**
 
-1. O trwałej niezdolności do wykonywania zawodu orzeka okręgowa rada adwokacka.
+1. O niezdolności adwokata do wykonywania zawodu orzeka okręgowa rada adwokacka. Postępowanie w przedmiocie stwierdzenia niezdolności adwokata do wykonywania zawodu wszczyna się z urzędu albo na wniosek dziekana okręgowej rady adwokackiej.
 
-2. Uchwała zapada po wysłuchaniu adwokata i jego pełnomocnika ustanowionego spośród adwokatów oraz po zaznajomieniu się z opiniami lub orzeczeniami lekarskimi. Okręgowa rada adwokacka wyznacza pełnomocnika z urzędu, jeżeli adwokat go nie ustanowi.
+2. W postępowaniu o stwierdzenie niezdolności adwokata do wykonywania zawodu okręgowa rada adwokacka wyznacza pełnomocnika z urzędu, jeżeli adwokat go nie ustanowi.
 
-3. W razie wszczęcia postępowania o stwierdzenie trwałej niezdolności do wykonywania zawodu, okręgowa rada adwokacka może zawiesić adwokata tymczasowo w wykonywaniu czynności zawodowych. To samo uprawnienie przysługuje okręgowej radzie adwokackiej wtedy, gdy przeciwko adwokatowi zostało wszczęte postępowanie o ubezwłasnowolnienie.
+3. W razie wszczęcia postępowania o stwierdzenie niezdolności do wykonywania zawodu okręgowa rada adwokacka może zawiesić adwokata tymczasowo w wykonywaniu czynności zawodowych. To samo uprawnienie przysługuje okręgowej radzie adwokackiej wtedy, gdy przeciwko adwokatowi zostało wszczęte postępowanie o ubezwłasnowolnienie. Wszczęcie postępowania o stwierdzenie niezdolności do wykonywania zawodu nie wymaga wysłuchania adwokata.
+
+4. W postępowaniu o stwierdzenie niezdolności adwokata do wykonywania zawodu okręgowa rada adwokacka może wystąpić do podmiotu dysponującego informacjami lub dokumentacją zawierającą informacje niezbędne do rozstrzygnięcia w postępowaniu o stwierdzenie niezdolności adwokata do wykonywania zawodu i żądać ich udostępnienia na potrzeby tego postępowania. Okręgowa rada adwokacka może zobowiązać adwokata do przeprowadzenia badań, które są niezbędne do rozstrzygnięcia postępowania o stwierdzenie niezdolności do wykonywania zawodu i do udostepnienia ich wyników.
+
+5. W postępowaniu o stwierdzenie niezdolności adwokata do wykonywania zawodu okręgowa rada adwokacka może wyznaczyć biegłego lub biegłych posiadających wiadomości specjalne z dziedziny podlegającej ocenie jako podstawa stwierdzenia niezdolności do wykonywania zawodu spośród osób wpisanych na listę biegłych sądowych prowadzoną przez sądy okręgowe w celu uzyskania opinii dotyczącej występowania po stronie adwokata podstaw do stwierdzenia niezdolności adwokata do wykonywania zawodu.
+
+6. Okręgowa rada adwokacka podejmuje uchwałę o niezdolności adwokata do wykonywania zawodu po zapoznaniu się z dokumentacją i opinią biegłych oraz po wysłuchaniu adwokata i jego pełnomocnika.
+
+7. Postępowanie o stwierdzenie niezdolności adwokata do wykonywania zawodu powinno być zakończone bez zbędnej zwłoki, niepóźniej niż w terminie 6 miesięcy od dnia wszczęcia postępowania. W szczególnie uzasadnionych przypadkach, wymagających przeprowadzenia dodatkowych badań lub uzyskania opinii specjalistycznych, termin ten może być przedłużony o kolejne 3 miesiące.
+
+8. Jeżeli przemawia za tym ważny interes publiczny, okręgowa rada adwokacka może nadać uchwale w przedmiocie niezdolności adwokata do wykonywania zawodu rygor natychmiastowej wykonalności.
+
+9. W każdym czasie adwokat, wobec którego podjęto uchwałę na podstawie ust. 1, w przypadku zmiany okoliczności lub ustania podstawy powodującej niezdolność do wykonywania zawodu, może zwrócić się do okręgowej rady adwokackiej o uchylenie albo zmianę tej uchwały.
+
+10. W postępowaniu odwoławczym uprawnienia okręgowej rady adwokackiej przysługują Prezydium Naczelnej Rady Adwokackiej.
+
+**Art. 4ca.**
+
+1. W celu przeprowadzenia postępowania, o którym mowa w art. 4c, okręgowa rada adwokacka przetwarza dane osobowe, w tym dane osobowe szczególnych kategorii, o których mowa w art. 9 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2016/679”, obejmujące dane dotyczące zdrowia adwokata.
+
+2. Przetwarzanie danych osobowych adwokata, w tym danych szczególnych kategorii, następuje w celu ochrony ważnego interesu publicznego, jakim jest zapewnienie prawidłowego wykonywania zawodu adwokata, ochrona praw i wolności osób korzystających z pomocy prawnej oraz zapewnienie sprawnego funkcjonowania wymiaru sprawiedliwości.
+
+3. Dane osobowe, o których mowa w ust. 1:
+
+- **1)** obejmują wyłącznie informacje niezbędne dla rozstrzygnięcia sprawy;
+- **2)** nie mogą być przetwarzane w innych celach niż prowadzenie postępowania, o którym mowa w art. 4c, lub postępowania odwoławczego, chyba że przepis szczególny stanowi inaczej;
+- **3)** nie mogą stanowić podstawy do podjęcia działań wobec adwokata innych niż przewidziane w art. 4c.
+
+4. Do przetwarzania danych osobowych, o których mowa w ust. 1, mogą być dopuszczone wyłącznie osoby posiadające pisemne upoważnienie wydane przez dziekana okręgowej rady adwokackiej. Osoby dopuszczone do przetwarzania tych danych osobowych są obowiązane do zachowania ich w tajemnicy.
+
+5. Dostęp do akt postępowania o stwierdzenie niezdolności adwokata do wykonywania zawodu mają wyłącznie:
+
+- **1)** adwokat, którego postępowanie dotyczy, oraz jego pełnomocnik;
+- **2)** członkowie okręgowej rady adwokackiej uczestniczący w rozpoznaniu sprawy, posiadający upoważnienie, o którym mowa w ust. 4;
+- **3)** podmioty, którym okręgowa rada adwokacka zleciła sporządzenie opinii – w zakresie niezbędnym do jej sporządzenia;
+- **4)** pracownicy biura okręgowej rady adwokackiej posiadający upoważnienie, o którym mowa w ust. 4, których udział jest niezbędny dla zapewnienia obsługi organizacyjnej postępowania;
+- **5)** inne osoby imiennie upoważnione przez dziekana okręgowej rady adwokackiej, których udział w postępowaniu jest niezbędny – w zakresie określonym w upoważnieniu.
+
+6. Okręgowa rada adwokacka zapewnia ochronę danych osobowych, o których mowa w ust. 1, poprzez wdrożenie odpowiednich środków technicznych i organizacyjnych, uwzględniających charakter, zakres, kontekst i cele przetwarzania oraz ryzyko naruszenia praw lub wolności osób fizycznych, w szczególności obejmujących środki zapewniające poufność, integralność i rozliczalność przetwarzania danych osobowych.
+
+7. Środki, o których mowa w ust. 6, obejmują w szczególności:
+
+- **1)** przechowywanie dokumentacji zawierającej dane o stanie zdrowia w wydzielonych, zamykanych szafach lub pomieszczeniach o ograniczonym dostępie lub w systemach teleinformatycznych zabezpieczonych przed dostępem osób nieuprawnionych;
+- **2)** stosowanie zasad ograniczonego dostępu do danych, w tym przyznawanie imiennych upoważnień do przetwarzania danych wyłącznie osobom, dla których dostęp do tych danych jest niezbędny do realizacji określonych zadań;
+- **3)** prowadzenie rejestru osób, którym udostępniono akta postępowania, z podaniem daty, zakresu udostępnienia oraz podstawy prawnej;
+- **4)** stosowanie środków zapewniających poufność i integralność danych przetwarzanych w systemach teleinformatycznych, w tym pseudonimizacji, szyfrowania oraz mechanizmów uwierzytelniania użytkowników;
+- **5)** rejestrowanie i monitorowanie dostępu do dokumentów zawierających dane o stanie zdrowia w postaci elektronicznej;
+- **6)** niszczenie lub trwałe usuwanie kopii dokumentów zawierających dane o stanie zdrowia niezwłocznie po ustaniu potrzeby ich dalszego przetwarzania, zgodnie z przyjętymi okresami przechowywania;
+- **7)** określenie zasad archiwizacji dokumentacji oraz w miarę możliwości, anonimizacji danych w aktach archiwalnych.
+
+8. Osoby uczestniczące w czynnościach związanych z przetwarzaniem danych, o których mowa w ust. 1, są obowiązane zachować poufność tych danych również po zakończeniu wykonywania powierzonych im zadań.
+
+9. Dokumentacja dotycząca stanu zdrowia adwokata zgromadzona w postępowaniu, o którym mowa w art. 4c, przechowywana jest w aktach sprawy przez okres:
+
+- **1)** 5 lat od dnia uprawomocnienia się uchwały kończącej postępowanie – w przypadku uchwały stwierdzającej niezdolność adwokata do wykonywania zawodu;
+- **2)** 2 lat od dnia uprawomocnienia się uchwały kończącej postępowanie – w przypadku uchwały stwierdzającej brak podstaw do orzeczenia niezdolności do wykonywania zawodu adwokata.
+
+10. Po upływie okresów, o których mowa w ust. 9, dokumentacja dotycząca stanu zdrowia adwokata podlega zniszczeniu w sposób uniemożliwiający odtworzenie zawartych w niej danych. Z czynności zniszczenia sporządza się protokół.
+
+11. Przepisy ust. 1‒10 stosuje się odpowiednio do postępowania odwoławczego prowadzonego przez Prezydium Naczelnej Rady Adwokackiej. Pisemne upoważnienie, o którym mowa w ust. 4, wydaje Prezes Naczelnej Rady Adwokackiej.
 
 **Art. 4d.**
 
@@ -115,16 +210,15 @@ source: pdf
 
 3. Adwokata nie można zwolnić od obowiązku zachowania tajemnicy zawodowej co do faktów, o których dowiedział się udzielając pomocy prawnej lub prowadząc sprawę.
 
-4. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji:
-
-- **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
-- **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760 oraz z 2024 r. poz. 879) – w zakresie określonym tymi przepisami.
+4. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu w zakresie określonym tymi przepisami.
 
 **Art. 7.**
 
-1. Adwokat podczas i w związku z wykonywaniem obowiązków zawodowych korzysta z ochrony prawnej podobnie jak sędzia i prokurator.
+1. (uchylony)
 
-2. Minister Sprawiedliwości, w drodze rozporządzenia, określi strój urzędowy adwokatów biorących udział w rozprawach sądowych, uwzględniając uroczysty charakter stroju, odpowiedni do powagi sądu i utrwalonej tradycji.
+2. (uchylony)
+
+3. Adwokat podczas wykonywania czynności zawodowych lub w związku z ich wykonywaniem korzysta z ochrony przysługującej funkcjonariuszowi publicznemu na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
 
 **Art. 8.**
 
@@ -138,7 +232,7 @@ source: pdf
 
 2. Obowiązek określony w ust. 1 nie dotyczy adwokatów niewykonujących zawodu.
 
-3. Okręgowa rada adwokacka właściwa ze względu na miejsce zamieszkania adwokata jest obowiązana do przeprowadzania kontroli spełnienia obowiązku zawarcia umowy ubezpieczenia, o którym mowa w ust. 1. Spełnienie tego obowiązku ustala się na podstawie okazanej przez adwokata polisy lub innego dokumentu ubezpieczenia, potwierdzającego zawarcie umowy tego ubezpieczenia, wystawionego przez zakład ubezpieczeń.
+3. Okręgowa rada adwokacka właściwa ze względu na miejsce siedziby zawodowej adwokata jest obowiązana przeprowadzać kontrole spełnienia obowiązku zawarcia umowy ubezpieczenia, o którym mowa w ust. 1. Spełnienie tego obowiązku ustala się na podstawie okazanej przez adwokata polisy lub innego dokumentu ubezpieczenia, potwierdzającego zawarcie umowy tego ubezpieczenia, wystawionego przez zakład ubezpieczeń.
 
 4. Minister Sprawiedliwości nadzoruje wykonywanie przez okręgowe rady adwokackie zadań określonych w ust. 3. Dziekani okręgowych rad adwokackich obowiązani są do składania Ministrowi Sprawiedliwości raz w roku, w terminie do dnia 15 marca, sprawozdań z kontroli przeprowadzonych w poprzednim roku kalendarzowym.
 
@@ -150,7 +244,11 @@ source: pdf
 
 2. Członkami organów adwokatury mogą być tylko adwokaci.
 
-**Art. 10.** Naczelna Rada Adwokacka, izby adwokackie i zespoły adwokackie mają osobowość prawną.
+**Art. 10.**
+
+1. Naczelna Rada Adwokacka, izby adwokackie i zespoły adwokackie mają osobowość prawną.
+
+2. Czynności organów adwokatury i organów izb adwokackich, a także osób wchodzących w ich skład, mogą być dokumentowane w postaci elektronicznej i opatrzone kwalifikowanym podpisem elektronicznym.
 
 **Art. 11.**
 
@@ -158,7 +256,7 @@ source: pdf
 
 2. Kadencja organów adwokatury, organów izb adwokackich i zespołów adwokackich trwa cztery lata, jednakże są one obowiązane działać do czasu ukonstytuowania się nowo wybranych organów.
 
-3. W Prezydium Naczelnej Rady Adwokackiej i w prezydiach okręgowych rad adwokackich nie można sprawować tej samej funkcji dłużej niż przez dwie następujące po sobie kadencje. Ograniczenie to odnosi się także do kierowników zespołów adwokackich, z tym jednak że w szczególnie uzasadnionych wypadkach zebranie zespołu może wybrać kierownika zespołu na następną kadencję.
+3. W Prezydium Naczelnej Rady Adwokackiej i w prezydiach okręgowych rad adwokackich nie można sprawować tej samej funkcji dłużej niż przez dwie następujące po sobie kadencje. Ograniczenie to odnosi się także do Rzecznika Dyscyplinarnego Adwokatury, Prezesa Wyższego Sądu Dyscyplinarnego, Przewodniczącego Wyższej Komisji Rewizyjnej, rzecznika dyscyplinarnego, prezesa sądu dyscyplinarnego oraz przewodniczącego komisji rewizyjnej.
 
 4. Poszczególni członkowie organów, o których mowa w ust. 1, mogą być odwołani przed upływem kadencji przez organ, który ich wybrał.
 
@@ -169,6 +267,22 @@ source: pdf
 1. Uchwały organów adwokatury, organów izb adwokackich i organów zespołów adwokackich, dotyczące bezpośrednio poszczególnych osób, powinny zawierać uzasadnienia faktyczne i prawne.
 
 2. Termin do wniesienia środków odwoławczych przewidzianych w ustawie wynosi czternaście dni od dnia doręczenia orzeczenia lub uchwały.
+
+3. Uchwały organów adwokatury i organów izb adwokackich zapadają większością głosów. W razie równej liczby głosów rozstrzyga przewodniczący obradom, który ujawnia swój głos, także w przypadku głosowania tajnego.
+
+4. Uchwały organów adwokatury i organów izb adwokackich, w tym stanowiące akty z zakresu administracji publicznej, podpisuje przewodniczący ich posiedzeniom lub działający z upoważnia przewodniczącego inny członek danego organu biorący udział w głosowaniu.
+
+5. Organy adwokatury i organy izb adwokackich obradują w trybie stacjonarnym.
+
+6. Zjazd, zgromadzenie lub posiedzenie organu adwokatury lub organu izby adwokackiej może odbyć się w trybie zdalnym przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość zapewniających dwustronną komunikację w czasie rzeczywistym w sposób, który nie wymaga obecności w tym samym miejscu uprawnionych do udziału oraz do podejmowania uchwał.
+
+7. Zjazd, zgromadzenie lub posiedzenie organu adwokatury lub organu izby adwokackiej może odbyć się w ten sposób, że uprawnieni do udziału mogą wziąć w nim udział w trybie hybrydowym – według swego wyboru – w trybie stacjonarnym lub w trybie zdalnym.
+
+8. Zwołanie zgromadzenia lub zjazdu w trybie zdalnym lub w trybie hybrydowym wymaga uchwały podjętej przez organ zwołujący większością co najmniej 3/4 głosów.
+
+9. Odbycie posiedzenia Naczelnej Rady Adwokackiej, Wyższej Komisji Rewizyjnej, okręgowej rady adwokackiej lub komisji rewizyjnej w trybie określonym w ust. 6 lub 7 następuje na zarządzenie odpowiednio Prezesa Naczelnej Rady Adwokackiej, Przewodniczącego Wyższej Komisji Rewizyjnej, dziekana lub przewodniczącego komisji rewizyjnej, w którym określa się tryb obrad. Tryb obrad zjazdu lub zgromadzenia określa w uchwale organ zwołujący.
+
+10. Uchwały organów adwokatury i organów izb adwokackich mogą być, na zarządzenie osób wskazanych w ust. 9, podejmowane także w trybie obiegowym.
 
 **Art. 13.** Naczelna Rada Adwokacka składa Prezydentowi Rzeczypospolitej Polskiej coroczne sprawozdanie z działalności adwokatury oraz przedstawia informacje problemowe.
 
@@ -196,25 +310,37 @@ source: pdf
 
 **Art. 16a.**
 
-1. Przepisy art. 15 ust. 1 i 3, art. 18 i art. 19 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ) stosuje się w zakresie, w jakim nie naruszają obowiązku zachowania przez adwokata tajemnicy, o której mowa w art. 6.
+1. Przepisy art. 15 ust. 1 i 3, art. 18 i art. 19 rozporządzenia 2016/679 stosuje się w zakresie, w jakim nie naruszają obowiązku zachowania przez adwokata tajemnicy, o której mowa w art. 6.
 
-2. Przepisu art. 21 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) w przypadku danych osobowych pozyskanych przez adwokata w związku z udzielaniem pomocy prawnej nie stosuje się.
+2. Przepisu art. 21 ust. 1 rozporządzenia 2016/679 w przypadku danych osobowych pozyskanych przez adwokata w związku z udzielaniem pomocy prawnej nie stosuje się.
 
-**Art. 16b.** Obowiązek zachowania tajemnicy, o której mowa w art. 6, nie ustaje, w przypadku gdy z żądaniem ujawnienia informacji uzyskanych przez adwokata w związku z udzielaniem pomocy prawnej występuje Prezes Urzędu Ochrony Danych Osobowych.
+**Art. 16b.** Obowiązek zachowania tajemnicy, o której mowa w art. 6, nie ustaje, w przypadku gdy z żądaniem ujawnienia informacji uzyskanych przez adwokata w związku z udzielaniem pomocy prawnej występuje organ nadzorczy, którego sprawa dotyczy w rozumieniu art. 4 pkt 22 rozporządzenia 2016/679.
 
 **Art. 16c.**
 
-1. Okres przechowywania danych osobowych wynosi:
+1. Okres przechowywania danych osobowych ustala administrator zgodnie z celami ich przetwarzania, biorąc pod uwagę terminy, o których mowa w ust. 2. Przepisy ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz. U. z 2019 r. poz. 1781 oraz z 2026 r. poz. 252, 548 i 1003) stosuje się. Administrator dokonuje przeglądu tych danych co 5 lat w celu ustalenia niezbędności ich dalszego przechowywania.
 
-- **1)** 5 lat od końca roku, w którym zakończyło się postępowanie, w którym dane osobowe zostały zgromadzone – w przypadku danych osobowych przetwarzanych przez organy adwokatury oraz organy izb adwokackich w zakresie niezbędnym do prawidłowej realizacji zadań publicznych określonych w ustawie oraz danych osobowych przetwarzanych w ramach nadzoru nad adwokaturą;
-- **2)** 10 lat od końca roku, w którym zakończyło się postępowanie, w którym dane osobowe zostały zgromadzone – w przypadku danych osobowych przetwarzanych:
-    - **a)** w toku prowadzonych przez organy adwokatury oraz organy izb adwokackich postępowań: – administracyjnych, – w zakresie skarg i wniosków, – innych przewidzianych przez ustawę lub wydane na podstawie ustawy akty prawne organów samorządu adwokackiego dotyczących adwokatów, aplikantów adwokackich lub osób ubiegających się o wpis na listę adwokatów lub listę aplikantów adwokackich, a także osób przystępujących do egzaminu wstępnego na aplikację adwokacką i egzaminu adwokackiego,
-    - **b)** w ramach nadzoru nad postępowaniami, o których mowa w lit. a,
-    - **c)** przez adwokatów w ramach wykonywania zawodu;
+2. Okres przechowywania danych osobowych wynosi:
 
-- **3)** 15 lat od końca roku, w którym zakończyło się postępowanie, w którym dane osobowe zostały zgromadzone – w przypadku danych osobowych przetwarzanych w toku prowadzonych przez organy adwokatury oraz organy izb adwokackich postępowań dyscyplinarnych wobec adwokatów i aplikantów adwokackich oraz podczas wykonywania kompetencji nadzorczych nad postępowaniami dyscyplinarnymi w sprawach adwokatów i aplikantów adwokackich.
+- **1)** 10 lat od końca roku, w którym zakończyło się postępowanie, w którym dane osobowe zostały zgromadzone – w przypadku danych osobowych przetwarzanych:
+    - **a)** w toku prowadzonych przez organy adwokatury postępowań: – administracyjnych, – w zakresie skarg i wniosków, – innych przewidzianych przez ustawę lub wydane na podstawie ustawy akty prawne organów adwokatury dotyczących adwokatów, aplikantów adwokackich lub osób ubiegających się o wpis na listę adwokatów lub listę aplikantów adwokackich,
+    - **b)** w ramach nadzoru nad postępowaniami, o których mowa w lit. a;
 
-2. Po upływie okresów, o których mowa w ust. 1, w przypadku danych osobowych przetwarzanych przez adwokatów w ramach wykonywania zawodu, dane osobowe ulegają usunięciu.
+- **2)** 15 lat od końca roku, w którym zakończyło się postępowanie, w którym dane osobowe zostały zgromadzone – w przypadku danych osobowych przetwarzanych w toku prowadzonych przez organy adwokatury postępowań dyscyplinarnych wobec adwokatów i aplikantów adwokackich oraz podczas wykonywania przewidzianych przez ustawę kompetencji nadzorczych nad postępowaniami dyscyplinarnymi w sprawach adwokatów i aplikantów adwokackich.
+
+**Art. 16d.**
+
+1. Naczelna Rada Adwokacka jest administratorem danych osobowych przetwarzanych w celach realizacji zadań lub obowiązków przez Krajowy Zjazd Adwokatury, Naczelną Radę Adwokacką, Wyższą Komisję Rewizyjną, Wyższy Sąd Dyscyplinarny i Rzecznika Dyscyplinarnego Adwokatury.
+
+2. Izby adwokackie są administratorami danych osobowych przetwarzanych w celach realizacji zadań lub obowiązków przez zgromadzenia izb adwokackich, okręgowe rady adwokackie, komisje rewizyjne, sądy dyscyplinarne oraz rzeczników dyscyplinarnych.
+
+**Art. 16e.**
+
+1. Naczelna Rada Adwokacka oraz izby adwokackie mogą realizować obowiązek, o którym mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, przez udostępnienie informacji, o których mowa w art. 13 ust. 1 i 2 tego rozporządzenia, w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, na swojej stronie internetowej lub w widocznym miejscu w swojej siedzibie.
+
+2. W związku z przetwarzaniem danych osobowych przez Naczelną Radę Adwokacką i izby adwokackie w toku realizacji zadań lub obowiązków określonych w ustawie prawo, o którym mowa w art. 15 ust. 1 lit. g rozporządzenia 2016/679, przysługuje w zakresie, w jakim nie ma wpływu na ochronę praw i wolności osoby, od której dane pozyskano.
+
+3. Wystąpienie z żądaniem, o którym mowa w art. 18 ust. 1 rozporządzenia 2016/679, nie wpływa na realizację uprawnień Naczelnej Rady Adwokackiej lub izb adwokackich oraz na tok i wynik postępowania.
 
 ### DZIAŁ II Wykonywanie zawodu adwokata
 
@@ -247,7 +373,7 @@ source: pdf
 
 **Art. 24.**
 
-- **3)** 1. Adwokaci – członkowie zespołów i ich rodziny mają na równi z pracownikami prawo do świadczeń z tytułu ubezpieczenia na wypadek choroby, macierzyństwa i ubezpieczenia rodzinnego oraz z tytułu powszechnego zaopatrzenia emerytalnego pracowników i ich rodzin, przy czym przy ustalaniu prawa do świadczeń i ich wysokości pracę w zespołach traktuje się jako zatrudnienie, a otrzymywane wynagrodzenie – jako wynagrodzenie z tytułu zatrudnienia.
+- **2)** 1. Adwokaci – członkowie zespołów i ich rodziny mają na równi z pracownikami prawo do świadczeń z tytułu ubezpieczenia na wypadek choroby, macierzyństwa i ubezpieczenia rodzinnego oraz z tytułu powszechnego zaopatrzenia emerytalnego pracowników i ich rodzin, przy czym przy ustalaniu prawa do świadczeń i ich wysokości pracę w zespołach traktuje się jako zatrudnienie, a otrzymywane wynagrodzenie – jako wynagrodzenie z tytułu zatrudnienia.
 
 2. Zasiłek chorobowy dla adwokatów – członków zespołów jest wypłacany przez Zakład Ubezpieczeń Społecznych począwszy od pierwszego dnia niezdolności do pracy.
 
@@ -342,9 +468,7 @@ source: pdf
 
 **Art. 37a.**
 
-1. Adwokat wykonujący zawód w kancelarii adwokackiej oraz w spółkach, o których mowa w art. 4a ust. 1, obowiązany jest zapewnić zastępstwo w przypadku urlopu lub innej przemijającej przeszkody tak, aby prowadzone przez niego sprawy nie doznały uszczerbku.
-
-2. Dziekan wyznacza z urzędu zastępcę adwokata, o którym mowa w ust. 1, niemającego czasowo lub trwale możliwości wykonywania zawodu, jak również w wypadku skreślenia z listy adwokatów. Decyzja dziekana stanowi upoważnienie adwokata do prowadzenia spraw i powinna mieć formę pisemną.
+1. Adwokat wykonujący zawód w kancelarii adwokackiej oraz w spółkach, o których mowa w art. 4a ust. 1, obowiązany jest zapewnić zastępstwo w przypadku urlopu lub innej przemijającej przeszkody tak, aby prowadzone przez niego sprawy nie doznały uszczerbku. [2. Dziekan wyznacza z urzędu zastępcę adwokata, o którym mowa w ust. 1, niemającego czasowo lub trwale możliwości wykonywania zawodu, jak również w wypadku skreślenia z listy adwokatów. Decyzja dziekana stanowi upoważnienie adwokata do prowadzenia spraw i powinna mieć formę pisemną.] <2. Dziekan z urzędu wyznacza zastępcę, a w razie potrzeby zastępców adwokata, o którym mowa w ust. 1, niemającego czasowo albo trwale możliwości wykonywania zawodu, jak również w przypadku skreślenia go z listy adwokatów. Zarządzenie dziekana stanowi upoważnienie adwokata do prowadzenia sprawy i wymaga formy pisemnej.>
 
 **Art. 37b.**
 
@@ -386,7 +510,7 @@ source: pdf
 
 - **1)** wybór delegatów na Krajowy Zjazd Adwokatury;
 - **2)** wybór dziekana, prezesa sądu dyscyplinarnego, rzecznika dyscyplinarnego, przewodniczącego komisji rewizyjnej oraz członków i zastępców członków okręgowej rady adwokackiej, sądu dyscyplinarnego i komisji rewizyjnej;
-- **3)** uchwalanie budżetu izby i ustalanie wysokości składek rocznych na potrzeby izby;
+- **3)** uchwalanie budżetu izby i ustalanie wysokości składek miesięcznych lub rocznych na potrzeby izby;
 - **4)** (utracił moc)
 - **5)** rozpatrywanie i zatwierdzanie corocznych sprawozdań z działalności okręgowej rady adwokackiej;
 - **6)** zatwierdzanie – po wysłuchaniu wniosków komisji rewizyjnej – zamknięć rachunkowych i udzielanie okręgowej radzie adwokackiej absolutorium;
@@ -402,7 +526,7 @@ source: pdf
 
 1. Okręgowa rada adwokacka składa się z dziekana, pięciu do piętnastu członków i z dwóch do czterech zastępców członków.
 
-2. Prezesowi sądu dyscyplinarnego i przewodniczącemu komisji rewizyjnej przysługuje prawo do uczestnictwa w posiedzeniach okręgowej rady adwokackiej.
+2. Prezesowi sądu dyscyplinarnego, rzecznikowi dyscyplinarnemu i przewodniczącemu komisji rewizyjnej przysługuje prawo do uczestnictwa w posiedzeniach okręgowej rady adwokackiej.
 
 **Art. 43.**
 
@@ -416,15 +540,15 @@ source: pdf
 
 2. Do zakresu działania okręgowej rady adwokackiej należy występowanie do organów rejestrowych lub ewidencyjnych z wnioskiem o wszczęcie postępowania o wykreślenie z rejestru lub ewidencji podmiotu prowadzącego działalność w zakresie pomocy prawnej niezgodnie z przepisami ustawy.
 
-3. Okręgowa rada adwokacka może zawiesić w czynnościach zawodowych, do czasu uiszczenia należności, adwokata, który zalega – pomimo wezwania – z zapłatą składki dłużej niż 6 miesięcy.
+3. Okręgowa rada adwokacka może, w drodze uchwały, zawiesić w czynnościach zawodowych adwokata, który zalega z zapłatą z tytułu składki członkowskiej uchwalonej przez zgromadzenie izby, stanowiącą trzykrotność składki miesięcznej lub 1/4 składki rocznej, a także adwokata, który zalega z zapłatą z tytułu składki lub jej części na ubezpieczenie obowiązkowe, o którym mowa w art. 8a ust. 1, w ramach umowy generalnej zawartej przez Naczelną Radę Adwokacką, w terminie ustalonym przez izbę adwokacką na dany rok ubezpieczeniowy i nie uregulował całości zadłużenia, mimo uprzedniego wezwania, w terminie wskazanym w tym wezwaniu. Uchwała o zawieszeniu adwokata w czynnościach zawodowych z powodu, o którym mowa w zdaniu pierwszym, jest natychmiast wykonalna i obowiązuje do czasu uiszczenia przez adwokata całej należności istniejącej w dniu podjęcia uchwały o zawieszeniu w czynnościach zawodowych.
 
 **Art. 45.**
 
 1. Do ważności uchwały okręgowej rady adwokackiej wymagana jest obecność co najmniej połowy członków, w tym dziekana lub wicedziekana.
 
-2. Uchwała okręgowej rady adwokackiej zapada większością głosów; w razie równości głosów przeważa głos przewodniczącego.
+2. (uchylony)
 
-3. Uchwały w sprawach osobowych zapadają w głosowaniu tajnym. W razie równości głosów rozstrzyga przewodniczący, który ujawnia swój głos.
+3. Uchwały w sprawach osobowych zapadają w głosowaniu tajnym.
 
 **Art. 46.**
 
@@ -440,7 +564,7 @@ source: pdf
 
 **Art. 48.**
 
-1. Dziekan reprezentuje okręgową radę adwokacką, kieruje jej pracami, przewodniczy na jej posiedzeniu oraz wykonuje czynności przewidziane w niniejszej ustawie.
+1. Dziekan reprezentuje izbę adwokacką, a także okręgową radę adwokacką, kieruje ich pracami, przewodniczy na posiedzeniach okręgowej rady adwokackiej oraz wykonuje inne czynności przewidziane w niniejszej ustawie.
 
 2. Wicedziekan jest stałym zastępcą dziekana.
 
@@ -450,13 +574,55 @@ source: pdf
 
 **Art. 49.**
 
-1. Okręgowa rada adwokacka prowadzi listy adwokatów i aplikantów adwokackich. Okręgowa rada adwokacka udostępnia na swojej stronie internetowej informacje o wpisanych na prowadzone przez nią listy adwokatach i aplikantach adwokackich, obejmujące imię i nazwisko oraz numer wpisu na listę.
+1. Okręgowa rada adwokacka prowadzi listę adwokatów i listę aplikantów adwokackich.
 
-2. Okręgowa rada adwokacka prowadzi listę prawników zagranicznych na zasadach określonych w ustawie z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej.
+2. Listy zawierają następujące informacje dotyczące adwokata i aplikanta adwokackiego:
 
-3. Okręgowa rada adwokacka prowadzi w systemie teleinformatycznym udostępnianym przez Naczelną Radę Adwokacką listy, o których mowa w ust. 1 i
+- **1)** imię (imiona) i nazwisko;
+- **2)** numer i datę wpisu na listę;
+- **3)** datę i miejsce urodzenia;
+- **4)** miejsce zamieszkania;
+- **5)** numer PESEL (jeśli został nadany);
+- **6)** datę uchwały o wpisie na listę;
+- **7)** datę uchwały o skreśleniu z listy;
+- **8)** informację o zawieszeniu w czynnościach zawodowych;
+- **9)** formę wykonywania zawodu i miejsce siedziby zawodowej wyznaczonej zgodnie z art. 70;
+- **10)** adres do korespondencji, numer telefonu, adres poczty elektronicznej i adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych;
+- **11)** datę złożenia ślubowania;
+- **12)** przyporządkowanie adwokata do sądu właściwego ze względu na siedzibę zawodową;
+- **13)** deklarację o gotowości do udzielania pomocy prawnej z urzędu oraz zakresu tej gotowości;
+- **14)** w przypadku aplikantów adwokackich ‒ informację o prawie zastępowania adwokata w zakresie określonym w art. 77 ust. 1 i 2.
 
-2. Okręgowa rada adwokacka umożliwia Naczelnej Radzie Adwokackiej dostęp do tych list.
+3. Na wniosek adwokata lista może zawierać dodatkowe informacje obejmujące:
+
+- **1)** preferowane dziedziny praktyki (niewięcej niż pięć);
+- **2)** dodatkowe, inne niż wyznaczona siedziba zawodowa, miejsce wykonywania zawodu;
+- **3)** znajomość języka obcego w stopniu umożliwiającym wykonywanie czynności zawodowych w tym języku;
+- **4)** inne dane kontaktowe służące wykonywaniu zawodu, w szczególności adres strony internetowej lub dodatkowy adres poczty elektronicznej.
+
+4. Na wniosek aplikanta adwokackiego lista może zawierać dodatkową informację, o której mowa w ust. 3 pkt 3.
+
+5. Okręgowa rada adwokacka prowadzi listę prawników zagranicznych na zasadach określonych w ustawie z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej oraz listę adwokatów niewykonujących zawodu.
+
+6. Do listy prawników zagranicznych i listy adwokatów niewykonujących zawodu przepisy ust. 2 i 3 stosuje się odpowiednio.
+
+7. Okręgowa rada adwokacka prowadzi listy, o których mowa w ust. 1 i 5, w systemie teleinformatycznym, o którym mowa w art. 58a ust. 1, udostępnianym przez Naczelną Radę Adwokacką. Listy prowadzone są przy zachowaniu środków technicznych i organizacyjnych zapewniających poufność, integralność i dostępność przetwarzanych w nich danych osobowych.
+
+8. Okręgowa rada adwokacka udostępnia Naczelnej Radzie Adwokackiej i innym organom adwokatury dane osobowe przetwarzane w listach, o których mowa w ust. 1 i 5, w celu realizacji ustawowych zadań Naczelnej Rady Adwokackiej i innych organów adwokatury – w zakresie niezbędnym do ich realizacji.
+
+9. Udostępnianie innym podmiotom danych osobowych przetwarzanych w listach, o których mowa w ust. 1 i 5, następuje w zakresie i na zasadach przewidzianych w art. 58a.
+
+**Art. 49a.**
+
+1. Naczelna Rada Adwokacka prowadzi Krajowy Rejestr Adwokatów i Aplikantów Adwokackich, zwany dalej „Rejestrem”.
+
+2. Rejestr jest jawny.
+
+3. Każdy ma prawo dostępu do danych zawartych w Rejestrze za pośrednictwem strony internetowej.
+
+4. W Rejestrze są dostępne informacje dotyczące adwokatów, aplikantów adwokackich i prawników zagranicznych, o których mowa w art. 49 ust. 2 pkt 1, 2 i 10 oraz w ust. 3. W przypadku adwokatów niewykonujących zawodu w Rejestrze dostępne są informacje, o których mowa w art. 49 ust. 2 pkt 1 i 2, oraz wzmianka o niewykonywaniu zawodu.
+
+5. Okręgowe rady adwokackie przekazują Naczelnej Radzie Adwokackiej dane niezbędne do prowadzenia Rejestru oraz na bieżąco aktualizują te dane w systemie teleinformatycznym udostępnianym przez Naczelną Radę Adwokacką. Dane przetwarzane w Rejestrze są aktualizowane niezwłocznie po dokonaniu wpisu na listę adwokatów, listę aplikantów adwokackich, listę prawników zagranicznych lub listę adwokatów niewykonujących zawodu albo skreśleniu z niej.
 
 **Art. 50.** Do zakresu działania sądu dyscyplinarnego należy wydawanie orzeczeń w sprawach dyscyplinarnych członków izby.
 
@@ -464,7 +630,7 @@ source: pdf
 
 1. Sąd dyscyplinarny składa się z prezesa, wiceprezesa, członków oraz zastępców członków.
 
-2. Sąd dyscyplinarny orzeka w kompletach składających się z trzech sędziów.
+2. Sąd dyscyplinarny orzeka w składzie trzech sędziów.
 
 **Art. 51a.**
 
@@ -484,7 +650,7 @@ source: pdf
 
 1. Krajowy Zjazd Adwokatury stanowią delegaci wybrani w proporcji do liczby członków izby, ustalonej przez Naczelną Radę Adwokacką, jednakże nie mniej niż sześciu delegatów z każdej izby.
 
-2. W Krajowym Zjeździe uczestniczą, niebędący delegatami, członkowie Naczelnej Rady Adwokackiej oraz dziekani okręgowych izb adwokackich.
+2. W Krajowym Zjeździe uczestniczą, niebędący delegatami, członkowie Naczelnej Rady Adwokackiej oraz dziekani izb adwokackich.
 
 **Art. 55.**
 
@@ -537,6 +703,8 @@ source: pdf
 - **10)** rozporządzanie i zarząd majątkiem Naczelnej Rady Adwokackiej;
 - **11)** uchwalanie budżetu Naczelnej Rady Adwokackiej i określanie udziału poszczególnych izb adwokackich w pokrywaniu jej wydatków budżetowych;
 - **11a)** uchwalanie zasad zwalniania aplikantów od ponoszenia w całości lub w części opłaty rocznej, a także odraczania jej płatności lub rozkładania jej na raty;
+- **11b)** ustalanie wysokości zryczałtowanej opłaty za czynności okręgowych rad adwokackich związane z dokonaniem wpisu na listę adwokatów i listę aplikantów adwokackich;
+- **11c)** zawieranie generalnych umów ubezpieczenia, o którym mowa w art. 8a ust. 1, oraz ustalanie zasad objęcia nimi adwokatów i rozliczania przez nich składek na to ubezpieczenie;
 - **12)** uchwalanie regulaminów dotyczących: o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej, i dokumentowania udzielonej nieodpłatnej pomocy prawnej,
     - **a)** zasad wyboru delegatów adwokatów, o których mowa w art. 39 pkt 1,
     - **b)** zasad odbywania aplikacji adwokackiej,
@@ -550,27 +718,44 @@ source: pdf
     - **j)** (utraciła moc)
     - **k)** zasad współdziałania adwokata z prawnikiem zagranicznym reprezentującym klienta w postępowaniu, w którym zgodnie z obowiązującymi przepisami wymagane jest, aby strona była reprezentowana przez adwokata lub radcę prawnego,
     - **l)** zasad wyznaczania adwokatów do udzielania nieodpłatnej pomocy prawnej, o której mowa w ustawie z dnia 5 sierpnia 2015 r.
-    - **m)** dopełnienia obowiązku zawodowego adwokatów w zakresie doskonalenia zawodowego i uprawnień organów samorządu służących zapewnieniu przestrzegania tego obowiązku przez adwokatów;
+    - **m)** dopełnienia obowiązku zawodowego adwokatów w zakresie doskonalenia zawodowego i uprawnień organów samorządu adwokackiego służących zapewnieniu przestrzegania tego obowiązku przez adwokatów,
+    - **n)** prowadzenia gospodarki finansowej samorządu adwokackiego,
+    - **o)** urzędowania kancelarii sądów dyscyplinarnych i kancelarii Wyższego Sądu Dyscyplinarnego, w tym określania wysokości opłaty za wydanie odpisów lub kopii dokumentów z akt postępowania dyscyplinarnego,
+    - **p)** rozliczania kosztów postępowania dyscyplinarnego pomiędzy izbami adwokackimi oraz pomiędzy izbami adwokackimi a Naczelną Radą Adwokacką;
 
 - **13)** zawieszanie w sprawowaniu funkcji ze względu na naruszenie podstawowych obowiązków poszczególnych członków organów izb adwokackich i organów zespołów adwokackich, z wyjątkiem członków sądów dyscyplinarnych, oraz zwracanie się do właściwych organów o ich odwołanie;
 - **14)** wykonywanie zadań określonych w ustawie o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej;
-- **15)** współdziałanie z Ministrem Sprawiedliwości w zakresie określonym w ustawie.
+- **15)** współdziałanie z Ministrem Sprawiedliwości w zakresie określonym w ustawie;
+- **16)** uchwalanie zbioru zasad etyki adwokackiej i godności zawodu adwokata;
+- **17)** uchwalenie regulaminu określającego sposób i tryb korzystania z systemu teleinformatycznego, o którym mowa w art. 58a ust. 1, w szczególności zakres funkcjonalności tego systemu oraz tryb uwierzytelniania użytkowników, mając na względzie konieczność zapewnienia bezpieczeństwa i integralności przetwarzanych danych oraz sprawność wymiany informacji między organami adwokatury a podmiotami, o których mowa w art. 58a ust. 2;
+- **18)** podejmowanie innych uchwał.
 
 **Art. 58a.**
 
-1. Naczelna Rada Adwokacka zapewnia sądom, Ministrowi Sprawiedliwości, Prokuratorowi Generalnemu, prokuratorom powszechnych i wojskowych jednostek organizacyjnych prokuratury ) oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu dostęp do list, o których mowa w art. 49 ust. 1 i 2, za pośrednictwem systemu teleinformatycznego, w zakresie imienia i nazwiska adwokata, aplikanta adwokackiego lub prawnika zagranicznego, numeru PESEL, o ile adwokat, aplikant adwokacki lub prawnik zagraniczny go posiada, daty uchwały o wpisie na listę i numeru wpisu na listę, daty uchwały o skreśleniu z listy, informacji o zawieszeniu w czynnościach zawodowych, w przypadku adwokatów i prawników zagranicznych – formy wykonywania zawodu i adresu siedziby zawodowej, a w przypadku aplikantów adwokackich – informacji o prawie zastępowania adwokata w zakresie określonym w art. 77 ust. 1 i 2.
+1. Naczelna Rada Adwokacka zapewnia za pośrednictwem systemu teleinformatycznego dostęp do list, o których mowa w art. 49 ust. 1 i 5, wyłącznie uprawnionym podmiotom, w zakresie niezbędnym do realizacji ich zadań ustawowych.
 
-2. Naczelna Rada Adwokacka udostępnia na swojej stronie internetowej informacje o adwokatach, aplikantach adwokackich i prawnikach zagranicznych obejmujące imię i nazwisko adwokata, aplikanta adwokackiego lub prawnika zagranicznego oraz numer wpisu na listę.
+2. Dostęp, o którym mowa w ust. 1, przysługuje:
 
-3. Minister Sprawiedliwości określi, w drodze rozporządzenia, minimalną funkcjonalność oraz warunki organizacyjno-techniczne funkcjonowania systemu teleinformatycznego, o którym mowa w ust. 1, uwzględniając zgodność z minimalnymi wymaganiami i sposobem stwierdzania zgodności oprogramowania określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307 i 1222) oraz zapewnienie bezpieczeństwa danych, w tym ochronę przed nieuprawnionym ujawnieniem i dostępem.
+- **1)** sądom,
+- **2)** Ministrowi Sprawiedliwości,
+- **3)** prokuraturze,
+- **4)** Krajowej Administracji Skarbowej ‒ w zakresie obejmującym informacje, o których mowa w art. 49 ust. 2 pkt 1 i 2 oraz 5‒14.
+
+3. System teleinformatyczny, o którym mowa w ust. 1, w ramach minimalnej funkcjonalności umożliwia:
+
+- **1)** weryfikację danych zawartych w systemie w zakresie obejmującym informacje, o których mowa w art. 49 ust. 2 pkt 1 i 2 oraz 5–14;
+- **2)** automatyczne obsłużenie zapytania pochodzącego z systemu teleinformatycznego podmiotów, o których mowa w ust. 2;
+- **3)** odnotowanie każdej zmiany dotyczącej osoby, której dane są przechowywane w systemie.
 
 **Art. 59.**
 
-1. Naczelna Rada Adwokacka wybiera ze swego grona dwóch wiceprezesów, sekretarza, skarbnika, zastępcę sekretarza oraz dwóch członków, którzy łącznie z prezesem stanowią Prezydium Naczelnej Rady Adwokackiej. Prezydium jest organem wykonawczym Naczelnej Rady Adwokackiej.
+1. Naczelna Rada Adwokacka wybiera ze swego grona dwóch wiceprezesów, sekretarza, skarbnika, zastępcę sekretarza oraz dwóch członków, którzy łącznie z prezesem stanowią Prezydium Naczelnej Rady Adwokackiej. Naczelną Radę Adwokacką reprezentuje Prezes Naczelnej Rady Adwokackiej, który kieruje jej pracami, przewodniczy posiedzeniom oraz wykonuje inne czynności przewidziane w niniejszej ustawie.
 
 2. (uchylony)
 
-3. Prezydium sprawuje czynności należące do zakresu działania Naczelnej Rady Adwokackiej, z wyjątkiem wymienionych w art. 58 pkt 1a, 2, 5a, 5b, 11 i 12.
+3. Prezydium Naczelnej Rady Adwokackiej sprawuje czynności należące do zakresu działania Naczelnej Rady Adwokackiej, z wyjątkiem czynności wymienionych w art. 58 pkt 1a, 2, 5a, 5b, 11–11b, 12 i 16.
+
+4. Prezydium Naczelnej Rady Adwokackiej jest organem wykonawczym Naczelnej Rady Adwokackiej. Posiedzeniami Prezydium Naczelnej Rady Adwokackiej kieruje i przewodniczy im Prezes Naczelnej Rady Adwokackiej.
 
 **Art. 60.** Naczelna Rada Adwokacka uchyla uchwały okręgowych rad adwokackich sprzeczne z prawem.
 
@@ -592,7 +777,7 @@ source: pdf
 
 3. Wyższy Sąd Dyscyplinarny w składzie trzech sędziów rozpoznaje jako instancja odwoławcza sprawy rozpoznawane w pierwszej instancji przez sądy dyscyplinarne.
 
-4. Prezes Wyższego Sądu Dyscyplinarnego uczestniczy w posiedzeniach Naczelnej Rady Adwokackiej oraz składa jej okresowe informacje o stanie spraw dyscyplinarnych.
+4. Prezes Wyższego Sądu Dyscyplinarnego może brać udział w posiedzeniach Naczelnej Rady Adwokackiej i posiedzeniach jej Prezydium oraz przedstawiać informacje o stanie spraw dyscyplinarnych.
 
 #### Rozdział 3a Rzecznik Dyscyplinarny Adwokatury
 
@@ -602,6 +787,8 @@ source: pdf
 
 2. Rzecznik Dyscyplinarny Adwokatury może wykonywać czynności przy pomocy swoich zastępców.
 
+3. Rzecznik Dyscyplinarny Adwokatury może brać udział w posiedzeniach Naczelnej Rady Adwokackiej i posiedzeniach jej Prezydium oraz przedstawiać informacje o stanie spraw dyscyplinarnych.
+
 #### Rozdział 4 Wyższa Komisja Rewizyjna
 
 **Art. 64.**
@@ -610,7 +797,7 @@ source: pdf
 
 2. Wyższa Komisja Rewizyjna składa się z przewodniczącego, zastępcy przewodniczącego i czterech członków oraz dwóch zastępców członków.
 
-3. Przewodniczący Wyższej Komisji Rewizyjnej informuje Naczelną Radę Adwokacką i jej Prezydium o wynikach przeprowadzonych kontroli oraz ma prawo uczestniczyć w posiedzeniach tych organów.
+3. Przewodniczący Wyższej Komisji Rewizyjnej może brać udział w posiedzeniach Naczelnej Rady Adwokackiej i posiedzeniach jej Prezydium oraz przedstawiać informacje o wynikach przeprowadzonych kontroli.
 
 ### DZIAŁ V Wpis na listę adwokatów
 
@@ -670,35 +857,93 @@ source: pdf
 
 3. Do wniosku, o którym mowa w ust. 1 i 2, osoba ubiegająca się o wpis jest obowiązana dołączyć:
 
-- **1)** informację o niekaralności z Krajowego Rejestru Karnego opatrzoną datą nie wcześniejszą niż miesiąc przed złożeniem wniosku;
+- **1)** informację o niefigurowaniu w Krajowym Rejestrze Karnym osoby ubiegającej się o wpis opatrzoną datą niewcześniejszą niż miesiąc przed dniem złożenia wniosku;
 - **2)** oświadczenie, o którym mowa w art. 7 ust. 1 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 273 i 834), albo informację, o której mowa w art. 7 ust. 3a tej ustawy, w przypadku osób urodzonych przed dniem 1 sierpnia 1972 r.;
 - **3)** umowy o pracę wraz z dokumentami określającymi zakres obowiązków lub zaświadczeniami od pracodawcy określającymi zakres obowiązków, lub umowy cywilnoprawne wraz z oświadczeniem o złożeniu deklaracji do właściwego urzędu skarbowego oraz zapłaceniu podatku wynikającego z tytułu tych umów – w przypadku osób, o których mowa w art. 66 ust. 1 pkt 4 i 5;
 - **4)** dokument zaświadczający uzyskanie stopnia naukowego doktora nauk prawnych – w przypadku osób, o których mowa w art. 66 ust. 1 pkt 5;
 - **5)** zaświadczenie adwokata lub radcy prawnego, z którego wynikać będzie, że osoba ubiegająca się o wpis wykonywała wymagające wiedzy prawniczej czynności bezpośrednio związane ze świadczeniem pomocy prawnej przez adwokata lub radcę prawnego – w przypadku osób, o których mowa w art. 66 ust. 1 pkt 4 lit. b i pkt 5 lit. b;
 - **6)** dokumenty zaświadczające co najmniej 3-letni okres zatrudnienia w urzędach organów władzy publicznej lub w państwowych jednostkach organizacyjnych i wykonywania wymagających wiedzy prawniczej czynności bezpośrednio związanych z tworzeniem projektów ustaw, rozporządzeń lub aktów prawa miejscowego w przypadku osób, o których mowa w art. 66 ust. 1 pkt 4 lit. c i pkt 5 lit. c;
-- **7)** dokument zaświadczający uzyskanie pozytywnego wyniku z egzaminu sędziowskiego, prokuratorskiego lub notarialnego.
+- **7)** dokument zaświadczający uzyskanie pozytywnego wyniku z egzaminu sędziowskiego, prokuratorskiego lub notarialnego;
+- **8)** oświadczenie o korzystaniu w pełni z praw publicznych i posiadanej zdolności do czynności prawnych oraz o toczących się wobec niej postępowaniach o ubezwłasnowolnienie;
+- **9)** oświadczenie o zakończonych lub toczących się przeciwko niej postępowaniach karnych, w sprawach o wykroczenia lub postępowaniach dyscyplinarnych;
+- **10)** życiorys obejmujący przebieg pracy zawodowej;
+- **11)** oryginał dyplomu ukończenia wyższych studiów prawniczych w Rzeczypospolitej Polskiej lub zagranicznych studiów prawniczych uznanych w Rzeczypospolitej Polskiej lub odpis dyplomu uwierzytelniony przez uczelnię lub notariusza;
+- **12)** oświadczenie w jakich okręgowych radach adwokackich składała wniosek o wpis na listę adwokatów i o rozstrzygnięciach zapadłych w postępowaniu o wpis – w przypadku jeżeli taki wniosek składała.
+
+3a. Oświadczenia, o których mowa w ust. 3 pkt 2, 8, 9 i 12, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie zamieszcza w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 4. Okręgowa rada adwokacka może odmówić wpisu na listę adwokatów tylko wtedy, gdy wpis narusza przepisy art. 65 pkt 1–3. Okręgowej radzie adwokackiej przysługuje prawo wglądu do akt osobowych i dyscyplinarnych ubiegającego się o wpis.
+
+4a. Dostęp do akt postępowania o wpis na listę adwokatów, obejmujących także akta osobowe i akta dyscyplinarne osoby ubiegającej się o wpis mają wyłącznie:
+
+- **1)** osoba, która ubiega się o wpis, oraz jej pełnomocnik;
+- **2)** członkowie okręgowej rady adwokackiej, posiadający upoważnienie, o którym mowa w art. 68a ust. 4;
+- **3)** pracownicy biura okręgowej rady adwokackiej, których udział jest niezbędny dla zapewnienia obsługi organizacyjnej postępowania, posiadający upoważnienie, o którym mowa w art. 68a ust. 4;
+- **4)** inne osoby, których udział w postępowaniu jest niezbędny, posiadające upoważnienie, o którym mowa w art. 68a ust. 4.
+
+4b. W toku prowadzonego postępowania o wpis na listę adwokatów, okręgowa rada adwokacka, a w postępowaniu odwoławczym Prezydium Naczelnej Rady Adwokackiej, a także Minister Sprawiedliwości na etapie postępowania, o którym mowa w art. 69a, mogą odebrać od osoby ubiegającej się o wpis na listę adwokatów oświadczenia obejmujące informacje o innych okolicznościach mających znaczenie dla oceny spełnienia warunków, o których mowa w art. 65. W szczególności w tym trybie możliwe jest pozyskanie informacji:
+
+- **1)** z właściwych prokuratur, sądów i sądów dyscyplinarnych;
+- **2)** od właściwego samorządu zawodowego;
+- **3)** od pracodawców osoby ubiegającej się o wpis.
+
+4c. Zakres informacji pozyskiwanych ze źródeł, o których mowa w ust. 4b, obejmuje w szczególności:
+
+- **1)** oznaczenie podmiotu prowadzącego postępowanie;
+- **2)** sygnaturę lub numer postępowania;
+- **3)** kwalifikację prawną czynu zarzucanego osobie ubiegającej się o wpis na listę adwokatów, z opisem zarzucanego czynu, akt oskarżenia wraz z uzasadnieniem;
+- **4)** stadium postępowania;
+- **5)** datę i rodzaj rozstrzygnięcia w sprawie z uzasadnieniem i wskazaniem rodzaju wymierzonej kary.
+
+4d. Przepisy ust. 1–7 stosuje się odpowiednio do postępowania odwoławczego prowadzonego przez Prezydium Naczelnej Rady Adwokackiej. Pisemne upoważnienie, o którym mowa w art. 68a ust. 4, wydaje Prezes Naczelnej Rady Adwokackiej.
 
 5. Okręgowa rada adwokacka podejmuje uchwałę w sprawie wpisu na listę adwokatów w terminie 30 dni od dnia złożenia wniosku o wpis.
 
 6. Od uchwały, o której mowa w ust. 5, służy odwołanie do Prezydium Naczelnej Rady Adwokackiej w terminie 14 dni od daty doręczenia uchwały.
 
-6a. Od uchwały Prezydium Naczelnej Rady Adwokackiej służy zainteresowanemu odwołanie do Ministra Sprawiedliwości, zgodnie z Kodeksem postępowania administracyjnego.
-
-6b. Od ostatecznej decyzji Ministra Sprawiedliwości zainteresowanemu oraz Prezydium Naczelnej Rady Adwokackiej służy skarga do sądu administracyjnego w terminie 30 dni od dnia doręczenia decyzji.
+6a. (uchylony) 6b. Od ostatecznej uchwały Prezydium Naczelnej Rady Adwokackiej zainteresowanemu oraz Ministrowi Sprawiedliwości służy skarga do sądu administracyjnego w terminie 30 dni od dnia doręczenia uchwały.
 
 7. W wypadku niepodjęcia uchwały przez okręgową radę adwokacką w terminie 30 dni od złożenia wniosku o wpis, lub niepodjęcia uchwały przez Prezydium Naczelnej Rady Adwokackiej w terminie 30 dni od doręczenia odwołania, zainteresowanemu służy skarga do sądu administracyjnego.
 
+**Art. 68a.**
+
+1. W celu przeprowadzenia postępowania, o którym mowa w art. 68, okręgowa rada adwokacka przetwarza dane osobowe, w tym dane osobowe dotyczące wyroków skazujących oraz czynów zabronionych. Przetwarzanie tych danych odbywa się na podstawie art. 6 ust. 1 lit. c oraz e, oraz art. 10 rozporządzenia 2016/679.
+
+2. Przetwarzanie danych osobowych, o których mowa w ust. 1, następuje w celu ochrony ważnego interesu publicznego, jakim jest zapewnienie prawidłowego wykonywania zawodu adwokata, ochrona praw i wolności osób korzystających z pomocy prawnej oraz zapewnienie sprawnego funkcjonowania wymiaru sprawiedliwości.
+
+3. Dane osobowe, o których mowa w ust. 1:
+
+- **1)** obejmują wyłącznie informacje niezbędne dla rozstrzygnięcia sprawy;
+- **2)** nie mogą być przetwarzane w innych celach niż przeprowadzenie postępowania o wpis na listę adwokatów lub postępowania odwoławczego, chyba że przepis szczególny stanowi inaczej;
+- **3)** nie mogą stanowić podstawy do podjęcia działań wobec adwokata innych niż przewidziane w art. 68.
+
+4. Do przetwarzania danych osobowych, o których mowa w ust. 1, mogą być dopuszczone wyłącznie osoby posiadające pisemne upoważnienie wydane przez dziekana okręgowej rady adwokackiej. Osoby dopuszczone do przetwarzania tych danych są obowiązane do zachowania ich w tajemnicy.
+
+5. Okręgowa rada adwokacka zapewnia ochronę danych osobowych, o których mowa w ust. 1, poprzez wdrożenie odpowiednich środków technicznych i organizacyjnych, o których mowa w art. 4ca ust. 7.
+
+6. Dokumentacja obejmująca dane osobowe dotyczące wyroków skazujących oraz czynów zabronionych osoby ubiegającej się o wpis na listę adwokatów zgromadzona w postępowaniu, o którym mowa w art. 68, przechowywana jest w aktach sprawy przez okres 10 lat od dnia uprawomocnienia się uchwały kończącej postępowanie – w przypadku uchwały o odmowie wpisu albo o wpisie na listę adwokatów.
+
+7. Po upływie okresów, o których mowa w ust. 6, dokumentacja zawierająca dane osobowe osób, które zostały wpisane na listę adwokatów, dotyczące wyroków skazujących oraz czynów zabronionych podlega zniszczeniu w sposób uniemożliwiający odtworzenie zawartych w niej danych. Z czynności zniszczenia sporządza się protokół.
+
+8. Dokumentacja związana z odmową wpisu na listę adwokatów z powodu niespełnienia warunków określonych w art. 68 w tym dane osobowe kandydatów ubiegających się o wpis na listę adwokatów, jest przechowywana przez okres 10 lat od dnia:
+
+- **1)** podjęcia przez okręgową radę adwokacką uchwały o odmowie wpisu na listę adwokatów – w przypadku kandydatów, którzy nie złożyli odwołania do Prezydium Naczelnej Rady Adwokackiej;
+- **2)** uprawomocnienia się uchwały Prezydium Naczelnej Rady Adwokackiej o odmowie wpisu na listę adwokatów – w przypadku kandydatów, którzy nie wnieśli skargi do sądu administracyjnego na uchwałę Prezydium Naczelnej Rady Adwokackiej;
+- **3)** prawomocnego zakończenia postępowania przed sądem administracyjnym – w przypadku osób, które wniosły skargę do sądu administracyjnego na uchwałę Prezydium Naczelnej Rady Adwokackiej.
+
+9. Po upływie okresów, o których mowa w ust. 8, dokumentacja związana z odmową wpisu na listę adwokatów podlega zniszczeniu w sposób uniemożliwiający odtworzenie zawartych w niej danych, w tym danych przetwarzanych w systemach teleinformatycznych. Z czynności zniszczenia sporządza się protokół.
+
+10. Przepisy ust. 1‒8 stosuje się odpowiednio do postępowania odwoławczego prowadzonego przez Prezydium Naczelnej Rady Adwokackiej. Pisemne upoważnienie, o którym mowa w ust. 4, wydaje Prezes Naczelnej Rady Adwokackiej.
+
 **Art. 69.**
 
-1. Okręgowa rada adwokacka przesyła wraz z aktami osobowymi kandydata do Ministra Sprawiedliwości w terminie 7 dni każdą uchwałę o wpisie na listę adwokatów, a w terminie 30 dni każdą uchwałę o wpisie na listę aplikantów adwokackich. Okręgowa rada adwokacka w terminie 7 dni zawiadamia Ministra Sprawiedliwości o każdej uchwale o odmowie wpisu na listę adwokatów, a w terminie 30 dni o każdej uchwale o odmowie wpisu na listę aplikantów adwokackich.
+1. Okręgowa rada adwokacka przesyła wraz z aktami postępowania o wpis na listę adwokatów lub listę aplikantów adwokackich kandydata do Ministra Sprawiedliwości w terminie 7 dni każdą uchwałę o wpisie na listę adwokatów, a w terminie 30 dni każdą uchwałę o wpisie na listę aplikantów adwokackich. Okręgowa rada adwokacka w terminie 7 dni zawiadamia Ministra Sprawiedliwości o każdej uchwale o odmowie wpisu na listę adwokatów, a w terminie 30 dni o każdej uchwale o odmowie wpisu na listę aplikantów adwokackich.
 
-2. Jeżeli zawarty w aktach osobowych wniosek o wpis nie zawiera wszystkich wymaganych informacji lub dokumentów, Minister Sprawiedliwości zwraca uchwałę wraz z aktami osobowymi kandydata do właściwej okręgowej rady adwokackiej w celu uzupełnienia.
+2. Jeżeli zawarty w aktach postępowania o wpis na listę adwokatów lub listę aplikantów adwokackich wniosek, nie zawiera wszystkich wymaganych informacji lub dokumentów, Minister Sprawiedliwości zwraca uchwałę wraz z aktami postępowania o wpis na listę adwokatów lub listę aplikantów adwokackich do właściwej okręgowej rady adwokackiej w celu uzupełnienia.
 
 **Art. 69a.**
 
-1. Wpis na listę adwokatów lub aplikantów adwokackich uważa się za dokonany, jeżeli Minister Sprawiedliwości nie podpisze sprzeciwu od wpisu w terminie 30 dni od dnia doręczenia uchwały wraz z aktami osobowymi kandydata. W przypadku, o którym mowa w art. 69 ust. 2, bieg terminu liczy się wówczas od dnia ponownego doręczenia uchwały wraz z aktami osobowymi. Minister Sprawiedliwości wyraża sprzeciw w formie decyzji administracyjnej.
+1. Wpis na listę adwokatów lub listę aplikantów adwokackich uważa się za dokonany, jeżeli Minister Sprawiedliwości nie podpisze sprzeciwu od wpisu w terminie 30 dni od dnia doręczenia uchwały wraz z aktami postępowania o wpis na listę. W przypadku, o którym mowa w art. 69 ust. 2, bieg terminu liczy się wówczas od dnia ponownego doręczenia uchwały wraz z aktami postępowania o wpis na listę. Minister Sprawiedliwości wyraża sprzeciw w formie decyzji administracyjnej.
 
 2. Decyzja Ministra Sprawiedliwości może być zaskarżona do sądu administracyjnego przez zainteresowanego lub organ samorządu adwokackiego w terminie 30 dni od dnia doręczenia tej decyzji.
 
@@ -706,11 +951,11 @@ source: pdf
 
 **Art. 69b.** Uzyskanie pozytywnego wyniku z egzaminu adwokackiego uprawnia do złożenia wniosku o wpis na listę adwokatów w terminie 10 lat od dnia doręczenia uchwały o wyniku egzaminu adwokackiego.
 
-**Art. 70.** Po uzyskaniu wpisu na listę adwokatów adwokat wyznacza swoją siedzibę zawodową i zawiadamia o tym właściwą okręgową radę adwokacką nie później niż w terminie 30 dni przed dniem wyznaczenia siedziby zawodowej.
+**Art. 70.** Po uzyskaniu wpisu na listę adwokatów adwokat wyznacza swoją siedzibę zawodową i zawiadamia o tym właściwą okręgową radę adwokacką, co najmniej na 3 dni przed dniem rozpoczęcia wykonywania zawodu.
 
 **Art. 71.**
 
-1. Adwokat może przenieść swoją siedzibę zawodową w okręgu tej samej izby adwokackiej. Adwokat zawiadamia o tym okręgową radę adwokacką nie później niż w terminie 30 dni przed dniem rozpoczęcia działalności w nowej siedzibie. W zawiadomieniu adwokat podaje miejsce nowej siedziby oraz datę rozpoczęcia w niej działalności zawodowej.
+1. Adwokat może przenieść swoją siedzibę zawodową w okręgu tej samej izby adwokackiej. Adwokat zawiadamia o tym okręgową radę adwokacką, co najmniej na 3 dni przed dniem rozpoczęcia wykonywania zawodu w nowej siedzibie. W zawiadomieniu adwokat podaje miejsce nowej siedziby oraz datę rozpoczęcia w niej działalności zawodowej.
 
 2. Adwokat może przenieść się do innego zespołu adwokackiego w okręgu tej samej izby, za zgodą tego zespołu.
 
@@ -753,14 +998,22 @@ source: pdf
 - **4a)** podjęcia zatrudnienia na stanowisku Prezesa Prokuratorii Generalnej Rzeczypospolitej Polskiej, jej wiceprezesa, radcy lub referendarza;
 - **5)** powołania do wojskowej służby zawodowej;
 - **6)** (uchylony) 6a) (utracił moc)
-- **7)** utraty z mocy wyroku sądowego praw publicznych lub prawa wykonywania zawodu.
-- **8)** (uchylony) 1a. Adwokata skreśla się z listy adwokatów również w razie orzeczenia przez sąd dyscyplinarny kary wydalenia z adwokatury.
+- **7)** utraty z mocy wyroku sądowego praw publicznych lub prawa wykonywania zawodu;
+- **8)** (uchylony)
+- **9)** choćby częściowego ograniczenia zdolności do czynności prawnych;
+- **10)** zalegania z zapłatą z tytułu składki albo jej części na ubezpieczenie obowiązkowe, o którym mowa w art. 8a ust. 1, w ramach umowy generalnej zawartej przez Naczelną Radę Adwokacką, w terminie ustalonym przez izbę adwokacką na dany rok ubezpieczeniowy i nieuregulowania całości zadłużenia, mimo uprzedniego wezwania, w terminie wskazanym w tym wezwaniu, chyba że okręgowa rada adwokacka wyraziła zgodę na odroczenie terminu płatności tej składki, albo w przypadku stwierdzenia przez okręgową radę adwokacką niespełnienia przez adwokata obowiązku zawarcia umowy ubezpieczenia, o którym mowa w art. 8a ust. 1, jeżeli adwokat nie jest objęty umową generalną zawartą przez Naczelną Radę Adwokacką.
+
+1a. Adwokata skreśla się z listy adwokatów również w razie orzeczenia przez sąd dyscyplinarny kary wydalenia z adwokatury – z dniem uprawomocnienia się tego orzeczenia.
+
+1b. Okręgowa rada adwokacka może skreślić adwokata z listy w przypadku zaległości w zapłacie składki członkowskiej uchwalonej przez zgromadzenie izby, stanowiącej dwunastokrotność składki miesięcznej lub w wysokości składki rocznej.
+
+1c. Skreślenia z listy adwokatów z przyczyn wymienionych w ust. 1 pkt 1 i ust. 1a dokonuje dziekan okręgowej rady adwokackiej. Do czynności dziekana nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 2. Okręgowa rada adwokacka może odmówić skreślenia z listy adwokatów z przyczyn wymienionych w ust. 1 pkt 2 lub 3, jeżeli przeciwko adwokatowi toczy się postępowanie dyscyplinarne.
 
 **Art. 73.**
 
-1. Osoba skreślona z listy adwokatów z przyczyn, o których mowa w art. 72 ust. 1 pkt 2, 4–5 i 7 oraz ust. 1a, podlega na swój wniosek ponownemu wpisowi na listę, jeżeli spełnia wymagania określone w art. 65, z uwzględnieniem art. 82 ust. 2.
+1. Osoba skreślona z listy adwokatów z przyczyn, o których mowa w art. 72 ust. 1 pkt 2, 4–5, 7, 9 i 10 oraz ust. 1a i 1b, podlega na swój wniosek ponownemu wpisowi na listę, jeżeli spełnia wymagania określone w art. 65, z uwzględnieniem art. 82 ust. 2. W przypadku skreślenia z przyczyn wskazanych w art. 72 ust. 1 pkt 10 lub ust. 1b przed ponownym wpisem na listę wymagane jest uregulowanie całej zaległości w zapłacie składki członkowskiej uchwalonej przez zgromadzenie izby.
 
 2. Jeżeli osoba, o której mowa w ust. 1, przez co najmniej 10 lat nie wykonywała zawodu podlega ponownemu wpisowi na listę adwokatów po złożeniu egzaminu adwokackiego. Obowiązku złożenia egzaminu nie stosuje się do osób, o których mowa w art. 66 ust. 1.
 
@@ -778,21 +1031,19 @@ source: pdf
 
 4. Nie można odmówić wpisu osobie spełniającej warunki, o których mowa w ust. 2 i 3.
 
-5. Do aplikantów adwokackich oraz do postępowania o wpis na listę aplikantów adwokackich przepisy art. 6–8, art. 68 ust. 1 i ust. 3 pkt 1 oraz ust. 4 stosuje się odpowiednio.
+5. Do aplikantów adwokackich oraz do postępowania o wpis na listę aplikantów adwokackich przepisy art. 6–8, art. 68 ust. 1, ust. 3 pkt 1, 8–11, ust. 3a oraz 4–4d stosuje się odpowiednio.
 
 6. Okręgowa rada adwokacka podejmuje uchwałę w sprawie wpisu na listę aplikantów adwokackich w terminie 30 dni od dnia złożenia wniosku.
 
-7. Od uchwały, o której mowa w ust. 6, służy odwołanie do prezydium Naczelnej Rady Adwokackiej w terminie 14 dni od dnia doręczenia uchwały.
+7. Od uchwały, o której mowa w ust. 6, służy odwołanie do Prezydium Naczelnej Rady Adwokackiej w terminie 14 dni od dnia doręczenia uchwały.
 
 8. Od ostatecznej uchwały odmawiającej wpisu na listę aplikantów adwokackich zainteresowanemu służy skarga do sądu administracyjnego w terminie 30 dni od dnia doręczenia uchwały.
 
-9. W przypadku niepodjęcia uchwały przez okręgową radę adwokacką w terminie 30 dni od dnia złożenia wniosku o wpis na listę aplikantów adwokackich lub niepodjęcia uchwały przez prezydium Naczelnej Rady Adwokackiej w terminie 30 dni od dnia doręczenia odwołania zainteresowanemu służy skarga na bezczynność do sądu administracyjnego.
+9. W przypadku niepodjęcia uchwały przez okręgową radę adwokacką w terminie 30 dni od dnia złożenia wniosku o wpis na listę aplikantów adwokackich lub niepodjęcia uchwały przez Prezydium Naczelnej Rady Adwokackiej w terminie 30 dni od dnia doręczenia odwołania zainteresowanemu służy skarga na bezczynność do sądu administracyjnego.
 
 **Art. 75a.**
 
-1. Egzamin wstępny przeprowadzają komisje egzaminacyjne do spraw aplikacji adwokackiej przy Ministrze Sprawiedliwości, powołane w drodze zarządzenia, zwane dalej „komisjami kwalifikacyjnymi”. Właściwość komisji kwalifikacyjnej obejmuje obszar właściwości jednej lub kilku okręgowych rad adwokackich.
-
-1a. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości okręgowej rady adwokackiej więcej niż jedną komisję kwalifikacyjną do przeprowadzenia egzaminu, jeżeli przemawiają za tym względy organizacyjne, a w szczególności duża liczba kandydatów przystępujących do egzaminu. Przepisu art. 75e ust. 5 nie stosuje się.
+1. Egzamin wstępny przeprowadzają komisje egzaminacyjne do spraw aplikacji adwokackiej przy Ministrze Sprawiedliwości, powołane w drodze zarządzenia, zwane dalej „komisjami kwalifikacyjnymi”. [Właściwość komisji kwalifikacyjnej obejmuje obszar właściwości jednej lub kilku okręgowych rad adwokackich.] <Właściwość komisji kwalifikacyjnej obejmuje obszar właściwości jednej okręgowej rady adwokackiej.> 1a. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości okręgowej rady adwokackiej więcej niż jedną komisję kwalifikacyjną do przeprowadzenia egzaminu, jeżeli przemawiają za tym względy organizacyjne, a w szczególności duża liczba kandydatów przystępujących do egzaminu. Przepisu art. 75e ust. 5 nie stosuje się.
 
 2. Minister Sprawiedliwości jest organem wyższego stopnia w stosunku do komisji kwalifikacyjnej.
 
@@ -800,7 +1051,7 @@ source: pdf
 
 4. Egzamin wstępny na aplikację adwokacką i radcowską przeprowadza się raz w roku w terminie wskazanym przez Ministra Sprawiedliwości.
 
-5. W przypadku zaistnienia przeszkody uniemożliwiającej przeprowadzenie egzaminu wstępnego przez daną komisję kwalifikacyjną w terminie, o którym mowa w ust. 4, Minister Sprawiedliwości wyznacza dodatkowy termin przeprowadzenia egzaminu wstępnego przez tę komisję kwalifikacyjną, o którym przewodniczący komisji kwalifikacyjnej zawiadamia kandydatów listem poleconym oraz obwieszcza na tablicy ogłoszeń w siedzibie wyznaczonej okręgowej rady adwokackiej. Przepisy art. 75b ust. 5 i ust. 7–11 stosuje się odpowiednio, z wyłączeniem terminu, o którym mowa w ust. 9.
+5. W przypadku zaistnienia przeszkody uniemożliwiającej przeprowadzenie egzaminu wstępnego przez daną komisję kwalifikacyjną w terminie, o którym mowa w ust. 4, Minister Sprawiedliwości wyznacza dodatkowy termin przeprowadzenia egzaminu wstępnego przez tę komisję kwalifikacyjną, o którym przewodniczący komisji kwalifikacyjnej zawiadamia kandydatów listem poleconym oraz obwieszcza na tablicy ogłoszeń w siedzibie [wyznaczonej] <właściwej> okręgowej rady adwokackiej. Przepisy art. 75b ust. 5 i ust. 7– 11 stosuje się odpowiednio, z wyłączeniem terminu, o którym mowa w ust. 9.
 
 **Art. 75b.**
 
@@ -882,16 +1133,14 @@ source: pdf
 
 **Art. 75e.**
 
-1. Minister Sprawiedliwości powołuje komisje kwalifikacyjne spośród osób, których wiedza, doświadczenie i autorytet dają rękojmię prawidłowego przebiegu egzaminu wstępnego.
-
-2. Komisja kwalifikacyjna składa się z siedmiu członków. W skład komisji kwalifikacyjnej wchodzą:
+1. Minister Sprawiedliwości powołuje komisje kwalifikacyjne spośród osób, których wiedza, doświadczenie i autorytet dają rękojmię prawidłowego przebiegu egzaminu wstępnego. [2. Komisja kwalifikacyjna składa się z siedmiu członków. W skład komisji kwalifikacyjnej wchodzą:
 
 - **1)** trzej przedstawiciele Ministra Sprawiedliwości; przedstawicielem Ministra Sprawiedliwości może być także, po wyrażeniu zgody, sędzia albo sędzia w stanie spoczynku;
 - **2)** dwaj przedstawiciele delegowani przez Naczelną Radę Adwokacką;
 - **3)** jeden pracownik badawczy, badawczo-dydaktyczny lub dydaktyczny prowadzący działalność naukową lub kształcenie w zakresie nauk prawnych w szkole wyższej w Rzeczypospolitej Polskiej lub pracownik naukowy w instytucie naukowym Polskiej Akademii Nauk i posiadający co najmniej stopień naukowy doktora habilitowanego z zakresu nauk prawnych;
-- **4)** jeden prokurator będący prokuratorem powołanym co najmniej na stanowisko prokuratora prokuratury okręgowej, również prokurator w stanie spoczynku.
-
-3. Osoby, o których mowa w ust. 2 pkt 1 i 3, nie mogą być adwokatami.
+- **4)** jeden prokurator będący prokuratorem powołanym co najmniej na stanowisko prokuratora prokuratury okręgowej, również prokurator w stanie spoczynku.] <2. Komisja kwalifikacyjna składa się z pięciu członków. W skład komisji kwalifikacyjnej wchodzą:
+- **1)** trzej przedstawiciele Ministra Sprawiedliwości, którzy są sędziami albo sędziami w stanie spoczynku;
+- **2)** dwaj przedstawiciele delegowani przez Naczelną Radę Adwokacką.> [3. Osoby, o których mowa w ust. 2 pkt 1 i 3, nie mogą być adwokatami.] <3. Minister Sprawiedliwości wyznacza przewodniczącego komisji kwalifikacyjnej i jego zastępcę spośród swoich przedstawicieli. Podczas nieobecności przewodniczącego zastępca przewodniczącego jest upoważniony do podejmowania jego czynności.>
 
 4. Minister Sprawiedliwości wyznacza przewodniczącego komisji kwalifikacyjnej i jego zastępcę spośród swoich przedstawicieli. Podczas nieobecności przewodniczącego zastępca przewodniczącego jest upoważniony do podejmowania jego czynności.
 
@@ -1029,7 +1278,7 @@ source: pdf
 
 **Art. 76b.**
 
-- **9)** 1. Aplikacja adwokacka jest odpłatna.
+- **7)** 1. Aplikacja adwokacka jest odpłatna.
 
 2. Szkolenie aplikantów adwokackich pokrywane jest z opłat wnoszonych przez aplikantów do właściwej okręgowej rady adwokackiej.
 
@@ -1045,11 +1294,13 @@ source: pdf
 
 2. Przez okres roku od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji adwokackiej aplikant adwokacki może zastępować adwokata, w zakresie, o którym mowa w ust. 1. W przypadku podjęcia uchwały, o której mowa w art. 79a, wydłużającej okres, o którym mowa w art. 79 ust. 1 pkt 4, aplikant adwokacki może zastępować adwokata przez okres dwóch lat od daty zakończenia aplikacji wskazanej w zaświadczeniu o odbyciu aplikacji adwokackiej.
 
-3. Aplikant radcowski może zastępować adwokata na takich samych zasadach jak radcę prawnego, jeżeli adwokat jest wspólnikiem w spółce adwokacko-radcowskiej, z wyjątkiem spraw, w których adwokat występuje w charakterze obrońcy w postępowaniu karnym i w postępowaniu w sprawach o przestępstwa skarbowe.
+3. Aplikant radcowski może zastępować adwokata na takich samych zasadach jak aplikant adwokacki.
 
 4. Uprawnienia, o których mowa w ust. 1, dotyczą również spraw objętych świadczeniem pomocy prawnej z urzędu.
 
-5. Aplikant adwokacki może sporządzać i podpisywać pisma procesowe związane z występowaniem adwokata przed sądami, organami ścigania i organami państwowymi, samorządowymi i innymi instytucjami – z wyraźnego upoważnienia adwokata, z wyłączeniem apelacji, skargi kasacyjnej i skargi konstytucyjnej.
+5. Aplikant adwokacki może sporządzać projekty pism procesowych, a podpisywać pisma procesowe związane z występowaniem adwokata przed sądami, organami ścigania, organami państwowymi i samorządowymi oraz innymi instytucjami ‒ z wyraźnego upoważnienia adwokata, z wyłączeniem apelacji oraz pism procesowych kierowanych do Sądu Najwyższego, Naczelnego Sądu Administracyjnego, Trybunału Konstytucyjnego i Trybunału Stanu.
+
+6. Uprawnienia, o których mowa w ust. 1, 2, 4 i 5 oraz art. 35 ust. 5 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, przysługują również osobie wpisanej na listę adwokatów, a w przypadku, o którym mowa w art. 79 ust. 1 pkt 3, do dnia złożenia ślubowania, niedłużej jednak niż przez okres wskazany w art. 79 ust. 1 pkt 4 lub 5.
 
 **Art. 77a.**
 
@@ -1308,6 +1559,8 @@ source: pdf
 
 1a. Aplikanta adwokackiego skreśla się z listy aplikantów również w razie orzeczenia przez sąd dyscyplinarny kary wydalenia z adwokatury.
 
+1b. Skreślenia z listy aplikantów adwokackich z powodu śmierci aplikanta, przeniesienia odbywania aplikacji adwokackiej do innej izby adwokackiej oraz przyczyny wymienionej w ust. 1a dokonuje dziekan okręgowej rady adwokackiej. Do czynności dziekana nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
+
 2. Okręgowa rada adwokacka może skreślić aplikanta adwokackiego z listy aplikantów adwokackich w okresie pierwszych dwóch lat aplikacji, jeżeli stwierdzi jego nieprzydatność do wykonywania zawodu adwokata.
 
 3. Do skreślenia aplikanta adwokackiego z listy aplikantów z przyczyn wskazanych w ust. 1 i 2 stosuje się odpowiednio przepisy art. 68 ust. 5, 6 i 7.
@@ -1339,7 +1592,7 @@ source: pdf
 
 3. Obok kary zawieszenia w czynnościach zawodowych orzeka się dodatkowo zakaz wykonywania patronatu na czas od lat dwóch do lat dziesięciu.
 
-3a. Obok kary dyscyplinarnej można orzec dodatkowo obowiązek przeproszenia pokrzywdzonego. Orzekając ten obowiązek, sąd dyscyplinarny określa sposób jego wykonania, odpowiedni ze względu na okoliczności sprawy.
+3a. Obok kary dyscyplinarnej można orzec dodatkowo obowiązek przeproszenia pokrzywdzonego lub obowiązek innego stosownego postępowania. Orzekając ten obowiązek, sąd dyscyplinarny określa sposób jego wykonania, odpowiedni ze względu na okoliczności sprawy.
 
 4. Kara nagany oraz kara pieniężna pociąga za sobą utratę biernego prawa wyborczego do organu samorządu adwokackiego na czas trzech lat od dnia uprawomocnienia się orzeczenia.
 
@@ -1375,15 +1628,7 @@ source: pdf
 
 3. W przypadku, gdy obwiniony popełnił dwa lub więcej przewinień dyscyplinarnych, zanim zapadło pierwsze, choćby nieprawomocne, orzeczenie co do któregokolwiek z nich, wydaje się orzeczenie łączne, o ile orzeczone kary podlegają łączeniu według zasad przewidzianych w ust. 2.
 
-**Art. 85.**
-
-1. Jeżeli przewinienie dyscyplinarne jest mniejszej wagi albo w świetle okoliczności sprawy będzie to wystarczającym środkiem dyscyplinującym adwokata lub aplikanta adwokackiego bez potrzeby wymierzenia kary dyscyplinarnej, dziekan okręgowej rady adwokackiej, na wniosek rzecznika dyscyplinarnego, może poprzestać na udzieleniu upomnienia dziekańskiego adwokatowi lub aplikantowi adwokackiemu. Rzecznik dyscyplinarny może wystąpić z wnioskiem po uprawomocnieniu się postanowienia o odmowie wszczęcia postępowania dyscyplinarnego albo o umorzeniu tego postępowania.
-
-2. Udzielając upomnienia dziekańskiego, dziekan może jednocześnie zobowiązać adwokata lub aplikanta adwokackiego do przeproszenia pokrzywdzonego lub do innego stosownego postępowania.
-
-3. Adwokatowi lub aplikantowi adwokackiemu służy prawo odwołania od upomnienia dziekańskiego do właściwego sądu dyscyplinarnego w terminie 7 dni od udzielenia upomnienia.
-
-4. Od postanowienia sądu dyscyplinarnego w sprawie odwołania, o którym mowa w ust. 3, nie przysługuje środek zaskarżenia.
+**Art. 85.** (uchylony)
 
 **Art. 86.** Postępowanie dyscyplinarne toczy się niezależnie od postępowania karnego o ten sam czyn, może być jednak zawieszone do czasu ukończenia postępowania karnego.
 
@@ -1436,12 +1681,16 @@ source: pdf
 - **1)** sąd dyscyplinarny izby adwokackiej;
 - **2)** Wyższy Sąd Dyscyplinarny.
 
-2. Sąd dyscyplinarny izby adwokackiej rozpoznaje wszystkie sprawy jako sąd pierwszej instancji, z wyjątkiem spraw określonych w art. 85 ust. 3 oraz rozpoznawania odwołania od postanowienia rzecznika dyscyplinarnego o odmowie wszczęcia postępowania dyscyplinarnego lub o umorzeniu postępowania dyscyplinarnego.
+2. Sąd dyscyplinarny izby adwokackiej rozpoznaje:
+
+- **1)** wszystkie sprawy jako sąd pierwszej instancji, z uwzględnieniem ust. 3 pkt 2;
+- **2)** odwołania od postanowienia rzecznika dyscyplinarnego o odmowie wszczęcia postępowania dyscyplinarnego lub jego umorzeniu, z uwzględnieniem ust. 3 pkt 2a.
 
 3. Wyższy Sąd Dyscyplinarny rozpoznaje:
 
 - **1)** jako sąd drugiej instancji sprawy rozpoznawane w pierwszej instancji przez sądy dyscyplinarne izb adwokackich;
-- **2)** jako sąd pierwszej instancji sprawy dyscyplinarne członków Naczelnej Rady Adwokackiej i okręgowych rad adwokackich;
+- **2)** jako sąd pierwszej instancji sprawy członków Naczelnej Rady Adwokackiej, członków Wyższego Sądu Dyscyplinarnego, członków Wyższej Komisji Rewizyjnej, Rzecznika Dyscyplinarnego Adwokatury, członków okręgowych rad adwokackich, członków sądu dyscyplinarnego, członków komisji rewizyjnej i rzecznika dyscyplinarnego;
+- **2a)** odwołania od postanowienia rzecznika dyscyplinarnego o odmowie wszczęcia dochodzenia dyscyplinarnego lub jego umorzeniu, jeżeli postępowanie było prowadzone przeciwko członkom Naczelnej Rady Adwokackiej, członkom Wyższego Sądu Dyscyplinarnego, członkom Wyższej Komisji Rewizyjnej, Rzecznikowi Dyscyplinarnemu Adwokatury, członkom okręgowych rad adwokackich, członkom sądu dyscyplinarnego, członkom komisji rewizyjnej, rzecznikowi dyscyplinarnemu lub ich dotyczyło;
 - **3)** inne sprawy przewidziane przepisami ustawy.
 
 4. Sąd orzeka w składzie trzyosobowym. Odwołania od orzeczeń wydanych w trybie, o którym mowa w ust. 3 pkt 2, rozpoznaje ten sam sąd w innym, pięcioosobowym składzie.
@@ -1452,9 +1701,9 @@ source: pdf
 
 **Art. 91a.**
 
-1. Od orzeczenia wydanego przez Wyższy Sąd Dyscyplinarny w drugiej instancji przysługuje stronom, Ministrowi Sprawiedliwości, Rzecznikowi Praw Obywatelskich oraz Prezesowi Naczelnej Rady Adwokackiej kasacja do Sądu Najwyższego.
+1. Od prawomocnego orzeczenia kończącego postępowanie wydanego przez Wyższy Sąd Dyscyplinarny w drugiej instancji przysługuje stronom, Ministrowi Sprawiedliwości, Rzecznikowi Praw Obywatelskich oraz Prezesowi Naczelnej Rady Adwokackiej kasacja do Sądu Najwyższego.
 
-2. Orzeczenie, od którego służy kasacja podmiotom wymienionym w ust. 1, nie podlega wykonaniu do czasu wniesienia kasacji lub bezskutecznego upływu terminu do jej wniesienia.
+2. Orzeczenie kończące postępowanie wydane przez Wyższy Sąd Dyscyplinarny w drugiej instancji jest prawomocne i wykonalne z chwilą ogłoszenia.
 
 **Art. 91b.** Kasacja może być wniesiona z powodu rażącego naruszenia prawa, jak również rażącej niewspółmierności kary dyscyplinarnej.
 
@@ -1464,7 +1713,7 @@ source: pdf
 
 1. Od kasacji, o której mowa w art. 91a ust. 1, nie uiszcza się opłaty sądowej.
 
-2. Orzeczenie, od którego wniesiono kasację, nie podlega wykonaniu do czasu rozpoznania kasacji.
+2. (uchylony)
 
 3. Sąd Najwyższy rozpoznaje kasację na rozprawie w składzie trzech sędziów.
 
@@ -1486,23 +1735,39 @@ source: pdf
 
 2. Oskarżycielami w postępowaniu przed sądem dyscyplinarnym izby adwokackiej są rzecznik dyscyplinarny, a przed Wyższym Sądem Dyscyplinarnym – Rzecznik Dyscyplinarny Adwokatury, a także ich zastępcy, wykonujący czynności zlecone przez rzeczników.
 
-3. Obwinionym jest adwokat lub aplikant adwokacki, co do którego wydano postanowienie o przedstawieniu zarzutów.
+3. Obwinionym jest adwokat lub aplikant adwokacki, co do którego wydano postanowienie o przedstawieniu zarzutów. Obwinionego należy przesłuchać, jeżeli stawił się na przesłuchanie. Osobie, której nie ogłoszono zarzutów, odpis postanowienia o przedstawieniu zarzutów rzecznik dyscyplinarny doręcza na piśmie, co zastępuje ogłoszenie.
 
 4. Pokrzywdzonym jest osoba, której dobro prawne zostało bezpośrednio naruszone postępowaniem adwokata lub aplikanta adwokackiego określonym w art. 80.
 
-**Art. 93a.** Rzecznik dyscyplinarny doręcza Ministrowi Sprawiedliwości odpisy postanowień o wszczęciu dochodzenia oraz informuje Ministra Sprawiedliwości o wniesieniu do sądu dyscyplinarnego wniosku o wszczęcie postępowania dyscyplinarnego lub o skierowaniu wniosku do dziekana okręgowej rady adwokackiej w trybie art. 85.
+**Art. 93a.** Rzecznik dyscyplinarny doręcza Ministrowi Sprawiedliwości odpisy postanowień o wszczęciu dochodzenia oraz informuje Ministra Sprawiedliwości o wniesieniu do sądu dyscyplinarnego wniosku o wszczęcie postępowania dyscyplinarnego.
 
 **Art. 93b.**
 
-1. W toku postępowania dyscyplinarnego, za zgodą adwokata lub aplikanta adwokackiego, pisma mogą być doręczane także za pośrednictwem telefaksu lub poczty elektronicznej. W takim przypadku dowodem doręczenia jest potwierdzenie transmisji danych.
+1. W toku postępowania dyscyplinarnego pisma kierowane do adwokata lub aplikanta adwokackiego mogą być doręczane także za pośrednictwem poczty elektronicznej na adres wskazany w Rejestrze. W takim przypadku dowodem doręczenia jest potwierdzenie transmisji danych.
 
 2. Niestawiennictwo obwinionego lub jego obrońcy na rozprawę, posiedzenie lub na wezwanie rzecznika dyscyplinarnego nie wstrzymuje rozpoznania sprawy lub przeprowadzenia czynności, chyba że należycie usprawiedliwią oni swoją nieobecność, jednocześnie wnosząc o odroczenie lub przerwanie rozprawy lub posiedzenia lub o nieprzeprowadzanie czynności przed rzecznikiem, albo sąd dyscyplinarny lub rzecznik dyscyplinarny z ważnych przyczyn uzna ich obecność za konieczną.
 
-3. W przypadku nieusprawiedliwionego niestawiennictwa obwinionego odpis postanowienia o przedstawieniu zarzutów rzecznik dyscyplinarny doręcza mu na piśmie, co zastępuje ogłoszenie.
+3. (uchylony)
 
 4. Orzeczenia wydanego pod nieobecność obwinionego lub jego obrońcy nie uważa się za zaoczne.
 
 5. Należyte usprawiedliwienie niestawiennictwa obwinionego lub jego obrońcy na rozprawie lub na wezwanie rzecznika dyscyplinarnego wymaga wskazania i uprawdopodobnienia wyjątkowych przyczyn, zaś w przypadku choroby – przedstawienia zaświadczenia lekarskiego potwierdzającego niemożność stawienia się na wezwanie lub zawiadomienie organu prowadzącego postępowanie.
+
+**Art. 93c.**
+
+1. Rzecznik dyscyplinarny izby adwokackiej, Rzecznik Dyscyplinarny Adwokatury albo sąd dyscyplinarny izby adwokackiej może, na każdym etapie postępowania, z własnej inicjatywy za zgodą stron lub na zgodny wniosek stron skierować sprawę do postępowania mediacyjnego.
+
+2. Postępowanie mediacyjne nie powinno trwać dłużej niż miesiąc.
+
+3. Okręgowa rada adwokacka, na okres swojej kadencji, ustala listę mediatorów spośród mediatorów wpisanych na listę prowadzoną przez Naczelną Radę Adwokacką.
+
+4. Postępowanie mediacyjne odbywa się w izbie adwokackiej, w której toczy się postępowanie prowadzone przez rzecznika dyscyplinarnego lub sąd dyscyplinarny.
+
+5. Jeżeli w stosunku do mediatora zachodzą przyczyny wyłączenia wymienione w art. 40 § 1 ustawy z dnia 6 czerwca 1997 r. ‒ Kodeks postępowania karnego, stosuje się odpowiednio przepisy art. 41‒42 tej ustawy, a w przypadku gdy na liście mediatorów brak jest mediatorów mogących zastąpić mediatora wyłączonego z postępowania, organ który skierował sprawę do postępowania mediacyjnego wskazuje inną izbę adwokacką do przeprowadzenia postępowania mediacyjnego.
+
+6. Mediator po przeprowadzeniu postępowania mediacyjnego sporządza sprawozdanie, które włącza się do akt sprawy.
+
+7. Do postępowania mediacyjnego stosuje się odpowiednio przepisy art. 23a ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego i przepisy wydane na podstawie art. 23a § 8 tej ustawy.
 
 **Art. 94.** Obwiniony ma prawo do ustanowienia obrońcy, którym może być wyłącznie adwokat lub radca prawny.
 
@@ -1512,9 +1777,17 @@ source: pdf
 
 2. Rozstrzygnięcia sądu dyscyplinarnego zapadają w formie orzeczeń lub postanowień. Orzeczenie może być wydane jedynie na rozprawie, chyba że przepis szczególny stanowi inaczej.
 
-**Art. 95a.** Rozprawa przed sądem dyscyplinarnym jest jawna, chyba że jawność rozprawy zagraża ujawnieniu tajemnicy adwokackiej albo zachodzą inne wymagane przepisami prawa przyczyny wyłączenia jawności.
+**Art. 95a.**
 
-**Art. 95b.** Ministrowi Sprawiedliwości oraz osobom przez niego upoważnionym przysługuje w każdym stadium postępowania prawo wglądu do akt i żądania informacji o wynikach postępowania dyscyplinarnego, jak również prawo żądania prawomocnych orzeczeń dyscyplinarnych wraz z aktami sprawy.
+1. Rozprawa przed sądem dyscyplinarnym jest jawna, chyba że jawność rozprawy zagraża ujawnieniu tajemnicy adwokackiej albo zachodzą inne wymagane przepisami prawa przyczyny wyłączenia jawności.
+
+2. Przewodniczący, na wniosek strony, wyraża zgodę na jej udział w rozprawie lub posiedzeniu, prowadzonych jawnie, przy użyciu urządzeń technicznych umożliwiających udział w rozprawie lub posiedzeniu na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku, jeżeli nie stoją temu na przeszkodzie względy techniczne.
+
+**Art. 95b.**
+
+1. Ministrowi Sprawiedliwości i osobom przez niego upoważnionym, Prezesowi Naczelnej Rady Adwokackiej i upoważnionemu przez niego członkowi Prezydium Naczelnej Rady Adwokackiej oraz dziekanowi okręgowej rady adwokackiej, przysługuje w każdym stadium postępowania prawo wglądu do akt i żądania informacji o wynikach postępowania dyscyplinarnego, a także prawo żądania prawomocnych orzeczeń dyscyplinarnych wraz z aktami sprawy lub ich odpisami.
+
+2. Stronom, obrońcom, pełnomocnikom i przedstawicielom ustawowym udostępnia się akta sprawy oraz daje możliwość sporządzenia ich odpisów lub kopii, a także, na ich wniosek, wydaje się odpłatnie kopie dokumentów z akt sprawy. Od kopii wykonanej samodzielnie nie pobiera się opłaty.
 
 **Art. 95c.** Postępowanie dyscyplinarne obejmuje:
 
@@ -1550,7 +1823,15 @@ source: pdf
 
 1a. Sąd dyscyplinarny orzeka o tymczasowym zawieszeniu w czynnościach zawodowych adwokata lub aplikanta adwokackiego, w stosunku do którego w prowadzonym przeciwko niemu postępowaniu karnym zastosowano tymczasowe aresztowanie, w terminie 14 dni od daty powzięcia wiadomości o tymczasowym aresztowaniu. Jeżeli w stosunku do tymczasowo aresztowanego adwokata lub aplikanta adwokackiego nie wszczęto w chwili orzekania o tymczasowym aresztowaniu postępowania dyscyplinarnego albo brak jest wniosku o tymczasowe zawieszenie, sąd dyscyplinarny ogranicza tymczasowe zawieszenie do czasu trwania tymczasowego aresztowania.
 
-2. Postanowienie sądu dyscyplinarnego o tymczasowym zawieszeniu jest natychmiast wykonalne. Na postanowienie to przysługuje zażalenie.
+1b. W przypadku wymierzenia adwokatowi lub aplikantowi adwokackiemu przez sąd dyscyplinarny kary, o której mowa w art. 81 ust. 1 pkt 6, można z urzędu tymczasowo zawiesić adwokata lub aplikanta adwokackiego w czynnościach zawodowych do czasu prawomocnego zakończenia postępowania.
+
+1c. W przypadku wymierzenia adwokatowi lub aplikantowi adwokackiemu przez sąd dyscyplinarny kary, o której mowa w art. 81 ust. 1 pkt 4 lub 6, sąd dyscyplinarny z urzędu rozstrzyga, przy wydaniu tego orzeczenia, o zastosowaniu środka wskazanego w ust. 1 lub 1b. Po wpływie odwołania od orzeczenia sądu dyscyplinarnego Wyższy Sąd Dyscyplinarny z urzędu rozstrzyga w przedmiocie zastosowania środka wskazanego w ust. 1 lub 1b.
+
+1d. Zażalenie na postanowienie w przedmiocie tymczasowego zawieszenia w czynnościach zawodowych wydane po raz pierwszy przez Wyższy Sąd Dyscyplinarny rozpoznaje ten sąd w innym składzie.
+
+1e. Środek przewidziany w ust. 1–1c, do czasu uprawomocnienia się orzeczenia, może w każdym czasie ulec zmianie lub uchyleniu, na wniosek adwokata lub aplikanta adwokackiego, jeżeli ustaną przyczyny wskutek, których został on zastosowany lub powstaną przyczyny uzasadniające jego uchylenie albo zmianę.
+
+2. Postanowienie sądu dyscyplinarnego o tymczasowym zawieszeniu jest natychmiast wykonalne. Na postanowienie w przedmiocie tymczasowego zawieszenia w czynnościach zawodowych przysługuje zażalenie.
 
 3. Tymczasowo zawieszony może w każdym czasie składać wniosek o uchylenie postanowienia o tymczasowym zawieszeniu. Na postanowienie w przedmiocie wniosku zażalenie przysługuje tylko wtedy, gdy wniosek został złożony po upływie co najmniej trzech miesięcy od dnia wydania postanowienia w przedmiocie tymczasowego zawieszenia.
 
@@ -1564,7 +1845,9 @@ source: pdf
 
 2. Koszty postępowania ponosi obwiniony w razie skazania, a w pozostałych wypadkach izba adwokacka.
 
-3. Wysokość zryczałtowanych kosztów postępowania dyscyplinarnego określa, w drodze uchwały, Naczelna Rada Adwokacka, mając na względzie przeciętne koszty postępowania. Art. 95ł. 1. Sąd dyscyplinarny niezwłocznie przesyła odpis prawomocnego orzeczenia właściwej okręgowej radzie adwokackiej, Ministrowi Sprawiedliwości i Naczelnej Radzie Adwokackiej.
+3. Wysokość zryczałtowanych kosztów postępowania dyscyplinarnego określa, w drodze uchwały, Naczelna Rada Adwokacka, mając na względzie przeciętne koszty postępowania.
+
+4. Koszty postępowania dyscyplinarnego prowadzonego przez Rzecznika Dyscyplinarnego Adwokatury lub przed Wyższym Sądem Dyscyplinarnym, w części przypadającej na ten etap postępowania, przypadają na rzecz Naczelnej Rady Adwokackiej. Art. 95ł. 1. Sąd dyscyplinarny niezwłocznie przesyła odpis prawomocnego orzeczenia właściwej okręgowej radzie adwokackiej, Ministrowi Sprawiedliwości i Naczelnej Radzie Adwokackiej.
 
 1a. Wykonanie kar dyscyplinarnych należy do dziekana okręgowej rady adwokackiej.
 
@@ -1586,9 +1869,25 @@ source: pdf
 - **2)** 5 lat od odbycia kary zawieszenia w czynnościach zawodowych,
 - **3)** 15 lat w stosunku do adwokata albo 7 lat i 6 miesięcy w stosunku do aplikanta adwokackiego od dnia uprawomocnienia się orzeczenia dyscyplinarnego orzekającego karę wydalenia z adwokatury – jeżeli adwokat lub aplikant adwokacki nie zostanie w tym czasie ukarany lub nie zostanie wszczęte przeciwko niemu postępowanie dyscyplinarne.
 
+4a. Usunięcie wzmianki dyscyplinarnej o ukaraniu dyscyplinarnym i zatarcie kary dyscyplinarnej nie może nastąpić, jeżeli ukarany nie zapłacił w całości kary pieniężnej lub kosztów postępowania dyscyplinarnego.
+
 5. (uchylony)
 
-6. Z chwilą zatarcia kary dyscyplinarnej dziekan okręgowej rady adwokackiej zarządza wykreślenie wzmianki o ukaraniu dyscyplinarnym oraz usunięcie z akt osobowych dokumentów dotyczących ukarania.
+6. Z chwilą zatarcia kary dyscyplinarnej dziekan okręgowej rady adwokackiej zarządza wykreślenie wzmianki o ukaraniu dyscyplinarnym oraz usunięcie z akt osobowych dokumentów dotyczących ukarania. Art. 95ła. 1. W celu przeprowadzenia postępowania dyscyplinarnego właściwy organ adwokatury albo organ izby adwokackiej przetwarza dane osobowe na podstawie art. 6 ust. 1 lit. c i e, art. 9 ust. 2 lit. g oraz art. 10 rozporządzenia 2016/679.
+
+2. Przetwarzanie danych osobowych, o których mowa w ust. 1, następuje w celu ochrony ważnego interesu publicznego, jakim jest zapewnienie prawidłowego wykonywania zawodu adwokata, realizacja zadań samorządu adwokackiego oraz ochrona zaufania publicznego do zawodu adwokata.
+
+3. Dane osobowe, o których mowa w ust. 1:
+
+- **1)** obejmują wyłącznie informacje niezbędne dla rozstrzygnięcia sprawy;
+- **2)** nie mogą być przetwarzane w innych celach niż przeprowadzenie postępowania dyscyplinarnego w obu instancjach, chyba że przepis szczególny stanowi inaczej;
+- **3)** nie mogą stanowić podstawy do podjęcia działań wobec adwokata i aplikanta adwokackiego innych niż przewidziane w niniejszym dziale.
+
+4. Do przetwarzania danych osobowych, o których mowa w ust. 1, mogą być dopuszczone wyłącznie osoby posiadające pisemne upoważnienie wydane przez właściwy organ adwokatury albo organ izby adwokackiej. Osoby dopuszczone do przetwarzania tych danych są obowiązane do zachowania ich w tajemnicy.
+
+5. Właściwy organ adwokatury albo organ izby adwokackiej zapewnia ochronę danych osobowych, o których mowa w ust. 1, poprzez wdrożenie odpowiednich środków technicznych i organizacyjnych, o których mowa w art. 4ca ust. 7.
+
+6. Po upływie okresów, o których mowa w art. 16c, dokumentacja zawierająca dane osobowe szczególnych kategorii oraz dane osobowe dotyczące wyroków skazujących i czynów zabronionych dotyczących osoby, wobec której toczyło się postępowanie dyscyplinarne, podlega zniszczeniu w sposób uniemożliwiający odtworzenie zawartych w niej danych. Z czynności zniszczenia sporządza się protokół.
 
 **Art. 95m.** (uchylony)
 
@@ -1596,6 +1895,22 @@ source: pdf
 
 - **1)** Kodeksu postępowania karnego;
 - **2)** rozdziałów I–III Kodeksu karnego.
+
+### DZIAŁ VIIIA Przepisy karne
+
+**Art. 95o.**
+
+1. Kto, nie będąc uprawnionym posługuje się tytułem zawodowym „adwokat” lub oznacza prowadzoną działalność słowami „kancelaria adwokacka”, „kancelaria adwokatów” lub posługuje się godłem adwokatury lub strojem urzędowym adwokata, podlega grzywnie od 5000 do 200 000 złotych albo karze ograniczenia wolności albo obu tym karom łącznie.
+
+2. Tej samej karze podlega, kto dopuszcza się czynu określonego w ust. 1 działając w imieniu lub w interesie innego podmiotu.
+
+**Art. 95p.**
+
+1. Kto, nie będąc do tego uprawnionym gromadzi i udostępnia publicznie wszystkie lub niektóre informacje, o których mowa w art. 49 ust. 2 i 3, bez zgody okręgowej rady adwokackiej lub Naczelnej Rady Adwokackiej, lub prowadzi rejestr lub inne zestawienia obejmujące wszystkie lub niektóre dane wskazane w art. 49 ust. 2 i 3, podlega grzywnie od 5000 do 200 000 złotych albo karze ograniczenia wolności albo obu tym karom łącznie.
+
+2. Tej samej karze podlega, kto dopuszcza się czynu określonego w ust. 1 działając w imieniu lub w interesie innego podmiotu.
+
+**Art. 95q.** Orzekanie w sprawach o czyny, o których mowa w art. 95o i art. 95p, następuje w trybie przepisów ustawy z dnia 6 czerwca 1997 r. ‒ Kodeks postępowania karnego.
 
 ### DZIAŁ IX Zmiany w przepisach obowiązujących oraz przepisy przejściowe i końcowe
 
@@ -1623,5 +1938,5 @@ source: pdf
 
 2. Dotychczasowe przepisy wykonawcze wydane na podstawie ustawy wymienionej w ust. 1 w zakresie, w jakim nie są sprzeczne z niniejszą ustawą, zachowują moc do czasu wejścia w życie przepisów wydanych na podstawie niniejszej ustawy.
 
-**Art. 102.** Ustawa wchodzi w życie z dniem 1 października 1982 r.
+**Art. 102.** Ustawa wchodzi w życie z dniem 1 października 1982 r. Załącznik do ustawy z dnia 26 maja 1982 r.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1985-03-21 |
 | Data wydania | 1985-04-15 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19850140060) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1985/60/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -303,7 +303,7 @@ source: pdf
     - **b)** w śródmiejskiej strefie płatnego parkowania;
 
 - **2)** (uchylony)
-- **3)** przejazdy po drogach krajowych pojazdów samochodowych, w rozumieniu art. 2 pkt 33 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, za które uważa się także zespół pojazdów składający się z pojazdu samochodowego oraz przyczepy lub naczepy o dopuszczalnej masie całkowitej powyżej 3,5 tony, w tym autobusów niezależnie od ich dopuszczalnej masy całkowitej.
+- **3)** przejazdy po drogach krajowych pojazdów samochodowych, w rozumieniu art. 2 pkt 33 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, o dopuszczalnej masie całkowitej powyżej 3,5 tony, za które uważa się także zespół pojazdów składający się z pojazdu samochodowego o dopuszczalnej masie całkowitej powyżej 3,5 tony oraz przyczepy lub naczepy, w tym autobusów niezależnie od ich dopuszczalnej masy całkowitej.
 
 2. Korzystający z dróg publicznych mogą być obowiązani do ponoszenia opłat za:
 
@@ -895,10 +895,7 @@ source: pdf
 
 **Art. 13k.**
 
-1. Za naruszenie obowiązku uiszczenia opłaty elektronicznej, o którym mowa w art. 13 ust. 1 pkt 3, wymierza się karę pieniężną w wysokości:
-
-- **1)** 500 zł – w przypadku zespołu pojazdów o łącznej dopuszczalnej masie całkowitej powyżej 3,5 tony złożonego z samochodu osobowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 tony oraz przyczepy;
-- **2)** 1500 zł – w pozostałych przypadkach.
+1. Za naruszenie obowiązku uiszczenia opłaty elektronicznej, o którym mowa w art. 13 ust. 1 pkt 3, wymierza się karę pieniężną w wysokości 1500 zł.
 
 2. Za naruszenie obowiązku, o którym mowa w art. 13i:
 
@@ -916,25 +913,14 @@ source: pdf
 
 2d. Za niewykonanie obowiązku, o którym mowa w art. 13ia ust. 10 i art. 13ib ust. 2 – wymierza się karę pieniężną w wysokości 1000 zł.
 
-2e. Za naruszenie obowiązku, o którym mowa w art. 13i ust. 4d lub 4e, skutkujące nieuiszczeniem opłaty elektronicznej wymierza się karę pieniężną w wysokości:
-
-- **1)** 500 zł – w przypadku zespołu pojazdów, o którym mowa w ust. 1 pkt 1;
-- **2)** 1500 zł – w pozostałych przypadkach.
+2e. Za naruszenie obowiązku, o którym mowa w art. 13i ust. 4d lub 4e, skutkujące nieuiszczeniem opłaty elektronicznej wymierza się karę pieniężną w wysokości 1500 zł.
 
 2f. Za podanie niezgodnych ze stanem faktycznym danych, o których mowa w art. 16lb ust. 1, skutkujące:
 
-- **1)** nieuiszczeniem opłaty elektronicznej wymierza się karę pieniężną w wysokości:
-    - **a)** 500 zł – w przypadku zespołu pojazdów, o którym mowa w ust. 1 pkt 1,
-    - **b)** 1500 zł – w pozostałych przypadkach;
+- **1)** nieuiszczeniem opłaty elektronicznej wymierza się karę pieniężną w wysokości 1500 zł;
+- **2)** uiszczeniem opłaty elektronicznej w niepełnej wysokości wymierza się karę pieniężną w wysokości 750 zł.
 
-- **2)** uiszczeniem opłaty elektronicznej w niepełnej wysokości wymierza się karę pieniężną w wysokości:
-    - **a)** 250 zł – w przypadku zespołu pojazdów, o którym mowa w ust. 1 pkt 1,
-    - **b)** 750 zł – w pozostałych przypadkach.
-
-3. Karę pieniężną, o której mowa w ust. 2, wymierza się w wysokości:
-
-- **1)** 250 zł – w przypadku zespołu pojazdów o łącznej dopuszczalnej masie całkowitej powyżej 3,5 tony złożonego z samochodu osobowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 tony oraz przyczepy;
-- **2)** 750 zł – w pozostałych przypadkach.
+3. Karę pieniężną, o której mowa w ust. 2, wymierza się w wysokości 750 zł.
 
 4. Kary pieniężne, o których mowa w ust. 1, ust. 2 pkt 2 i ust. 2a–2d, wymierza się:
 
@@ -959,7 +945,7 @@ source: pdf
 
 8b. Przepisu ust. 8a nie stosuje się, jeśli do ujawnienia naruszenia doszło w wyniku kontroli, o której mowa w art. 13l, wykonywanej przez Głównego Inspektora Transportu Drogowego lub funkcjonariuszy Służby Celno-Skarbowej, po zatrzymaniu pojazdu podczas przejazdu po drodze określonej w przepisach wydanych na podstawie art. 13ha ust. 6.
 
-8c. Kary pieniężne, o których mowa w ust. 2a–2d, wymierza się w wysokości 500 zł, jeśli korzystający z dróg, który nie jest właścicielem, posiadaczem albo użytkownikiem pojazdu zgłosił do rejestru uiszczających opłatę elektroniczną wyłącznie samochody osobowe o masie całkowitej nieprzekraczającej 3,5 tony.
+8c. (uchylony)
 
 9. Kary pieniężne, o których mowa w ust. 1–2f, nakłada się w drodze decyzji administracyjnej.
 
@@ -1210,11 +1196,11 @@ source: pdf
 - **2)** z przodu lub z tyłu pojazdu znaki, napisy lub przedmioty, które ograniczają czytelność tych tablic, lub
 - **3)** tablice rejestracyjne umieszczone na pojeździe w innych miejscach niż konstrukcyjnie do tego przeznaczone – kierujący tym pojazdem podlega karze grzywny w wysokości 1500 zł.
 
-2. Za popełnienie czynu, o którym mowa w ust. 1, kierujący zespołem pojazdów o łącznej dopuszczalnej masie całkowitej powyżej 3,5 tony złożonego z samochodu osobowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 tony oraz przyczepy – podlega karze grzywny w wysokości 500 zł.
+2. (uchylony)
 
-3. Do nakładania i pobierania kary grzywny, o której mowa w ust. 1 i 2, w drodze mandatu karnego, przepisy art. 13na ust. 2 i 3 stosuje się.
+3. Do nakładania i pobierania kary grzywny, o której mowa w ust. 1, w drodze mandatu karnego, przepisy art. 13na ust. 2 i 3 stosuje się.
 
-4. W przypadku, o którym mowa w ust. 1 i 2, na kierującego pojazdem nie nakłada się kary grzywny za wykroczenie określone w art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734) w związku z art. 60 ust. 1 pkt 2, 3 i 3a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
+4. W przypadku, o którym mowa w ust. 1, na kierującego pojazdem nie nakłada się kary grzywny za wykroczenie określone w art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734) w związku z art. 60 ust. 1 pkt 2, 3 i 3a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
 
 **Art. 13o.**
 
@@ -3038,7 +3024,7 @@ source: pdf
 
 1b. W przypadku powierzenia drogowej spółce specjalnego przeznaczenia pobierania opłat, o których mowa w art. 13 ust. 2 pkt 1, mogą one stanowić przychód tej spółki, jeżeli umowa, o której mowa w art. 6 ust. 1 ustawy z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia, tak stanowi.
 
-1c. Kary pieniężne określone w art. 13k ust. 1–2f są przekazywane na wyodrębniony rachunek pomocniczy Głównego Inspektora Transportu Drogowego. 1ca. Opłaty elektroniczne oraz kary grzywny, o których mowa w art. 13na ust. 1 i art. 13naa ust. 1 i 2, są przekazywane na wyodrębniony rachunek pomocniczy urzędu obsługującego ministra właściwego do spraw finansów publicznych. Szef KAS przekazuje wpłacone opłaty elektroniczne i kary grzywny na rachunek Krajowego Funduszu Drogowego.
+1c. Kary pieniężne określone w art. 13k ust. 1–2f są przekazywane na wyodrębniony rachunek pomocniczy Głównego Inspektora Transportu Drogowego. 1ca. Opłaty elektroniczne oraz kary grzywny, o których mowa w art. 13na ust. 1 i art. 13naa ust. 1, są przekazywane na wyodrębniony rachunek pomocniczy urzędu obsługującego ministra właściwego do spraw finansów publicznych. Szef KAS przekazuje wpłacone opłaty elektroniczne i kary grzywny na rachunek Krajowego Funduszu Drogowego.
 
 1d. Środki uzyskane z opłat za postój pojazdów samochodowych w śródmiejskiej strefie płatnego parkowania, w wysokości nie mniejszej niż 65 % tych opłat, oraz środki z opłat dodatkowych, o których mowa w art. 13f ust. 1, pobranych z tytułu nieuiszczenia opłaty, o której mowa w art. 13 ust. 1 pkt 1 lit. b, gmina przeznacza wyłącznie na sfinansowanie poprawy publicznego transportu zbiorowego, budowę lub przebudowę infrastruktury pieszej lub rowerowej lub zieleń i zadrzewienia w gminie.
 
@@ -3054,7 +3040,7 @@ source: pdf
 
 - **1)** tryb, sposób, termin oraz warunki wnoszenia opłaty elektronicznej i jej rozliczania,
 - **2)** tryb, sposób i termin dokonywania zwrotu opłaty elektronicznej w przypadku gdy opłata ta została wniesiona w kwocie wyższej niż należna oraz nienależnie pobranej opłaty elektronicznej,
-- **3)** tryb, sposób i termin przekazywania opłat elektronicznych oraz kar grzywny, o których mowa w art. 13na ust. 1 i art. 13naa ust. 1 i 2, na rachunek Krajowego Funduszu Drogowego,
+- **3)** tryb, sposób i termin przekazywania opłat elektronicznych oraz kar grzywny, o których mowa w art. 13na ust. 1 i art. 13naa ust. 1, na rachunek Krajowego Funduszu Drogowego,
 - **4)** przypadki, w których ustanawiane jest zabezpieczenie należności z tytułu opłat elektronicznych, formę i sposób jego ustalania oraz tryb, sposób i termin dokonywania zwrotu tego zabezpieczenia – mając na uwadze sprawny pobór opłat elektronicznych, efektywną obsługę i zabezpieczenie wpływów do Krajowego Funduszu Drogowego, o którym mowa w ustawie z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym, oraz technologię wykorzystaną w systemie elektronicznego poboru opłat elektronicznych.
 
 **Art. 40b.** (uchylony)
@@ -3328,9 +3314,5 @@ source: pdf
 
 **Art. 52.** Traci moc ustawa z dnia 29 marca 1962 r. o drogach publicznych (Dz. U. poz. 90 oraz z 1971 r. poz. 115).
 
-**Art. 53.** Ustawa wchodzi w życie z dniem 1 października 1985 r.
-
-## Załączniki do ustawy z dnia 21 marca 1985 r.
-
-(Dz. U. z 2025 r. poz. 889) Załącznik nr 1 Załącznik nr 2
+**Art. 53.** Ustawa wchodzi w życie z dniem 1 października 1985 r. Załączniki do ustawy z dnia 21 marca 1985 r. (Dz. U. z 2025 r. poz. 889) Załącznik nr 1 Załącznik nr 2
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-03-14 |
 | Data wydania | 2003-04-16 |
-| Ostatnia zmiana | 2026-02-26 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030650594) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/594/text.pdf) |
 
 **Art. 1.** Ustawa określa zadania, zakres działalności oraz organizację Banku Gospodarstwa Krajowego.
@@ -170,7 +170,7 @@ source: pdf
     - **b)** dekretu z dnia 25 października 1948 r. o zasadach i trybie likwidacji niektórych instytucyj kredytu długoterminowego (Dz. U. poz. 411 oraz z 1951 r. poz. 241),
     - **c)** dekretu z dnia 25 października 1948 r. o reformie bankowej (Dz. U.
 
-- **5)** prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowogwarancyjnych lub w imieniu i na rachunek Skarbu Państwa na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;
+- **5)** prowadzenie – bezpośrednio lub pośrednio – działalności gwarancyjnej lub poręczeniowej w ramach realizacji rządowych programów poręczeniowogwarancyjnych [lub w imieniu i na rachunek Skarbu Państwa] na podstawie ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, w szczególności dla sektora mikroprzedsiębiorców, małych i średnich przedsiębiorców;
 - **6)** wydawanie oświadczeń mających moc dokumentu urzędowego w rozumieniu art. 95 ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, umożliwiających wykreślenie wpisów ujawnionych w działach III i IV ksiąg wieczystych lub zbiorach dokumentów, dokonanych na rzecz:
     - **a)** instytucji kredytowych zlikwidowanych lub uznanych za zlikwidowane na podstawie dekretów, o których mowa w pkt 4,
     - **b)** Skarbu Państwa z tytułu: – nabycia ziemi i inwentarza z Państwowego Funduszu Ziemi, utworzonego dekretem z dnia 6 września 1944 r. o przeprowadzeniu reformy rolnej (Dz. U. z 1945 r. poz. 13, z 1957 r. poz. 172 oraz z 1968 r. poz. 6), – udzielonych w latach 1945–1990 kredytów i pożyczek na rozbiórkę i naprawę, wykończenie budowy, nadbudowę, remont i odbudowę budynków, na sprzedaż gruntów pod zabudowę oraz na sprzedaż przez państwo domów jednorodzinnych i wielorodzinnych,
@@ -178,11 +178,7 @@ source: pdf
 
 - **7)** wspieranie rozwoju budownictwa mieszkaniowego, w szczególności budownictwa mającego na celu budowę lokali mieszkalnych na wynajem, zgodnie z odrębnymi przepisami lub w ramach realizacji rządowych programów.
 
-2. Szczegółowy zakres czynności, o których mowa w ust. 1, określają odrębne przepisy lub umowy zawarte z właściwymi ministrami.
-
-2a. BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).
-
-2b. Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.
+2. Szczegółowy zakres czynności, o których mowa w ust. 1, określają odrębne przepisy lub umowy zawarte z właściwymi ministrami. [2a. BGK może również pełnić rolę podmiotu wdrażającego instrument finansowy lub fundusz funduszy, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320).] <2a. BGK może również wdrażać instrumenty finansowe realizowane ze środków pochodzących z budżetu Unii Europejskiej lub środków wsparcia zwrotnego podlegających ponownemu wykorzystaniu pochodzących pierwotnie z budżetu Unii Europejskiej, które mogą mu być powierzane przez organy administracji rządowej, organy jednostek samorządu terytorialnego lub Komisję Europejską.> [2b. Zasady oraz warunki pełnienia roli, o której mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi organami administracji rządowej lub samorządu terytorialnego.] <2b. Zasady oraz warunki wdrażania instrumentów finansowych, o których mowa w ust. 2a, określają odrębne przepisy oraz umowy zawarte z właściwymi podmiotami.>
 
 3. Oświadczenia, o których mowa w ust. 1 pkt 6, BGK wydaje na wniosek właścicieli nieruchomości obciążonych, po dokonaniu przez nich spłaty ujawnionej wierzytelności. BGK w celu określenia aktualnej wysokości ujawnionej wierzytelności uwzględnia odpowiednie przepisy dotyczące systemu pieniężnego, w tym przepisy dotyczące denominacji złotego.
 

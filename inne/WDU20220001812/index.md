@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-08-05 |
 | Data wydania | 2022-08-29 |
-| Ostatnia zmiana | 2025-07-02 |
+| Ostatnia zmiana | 2026-07-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001812) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1812/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -63,7 +63,7 @@ source: pdf
     - **h)** osobę usamodzielnianą, o której mowa w art. 140 ust. 1 i 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49) oraz art. 88 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej,
     - **i)** osobę z zaburzeniami psychicznymi, o której mowa w art. 3 pkt 1 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917),
     - **j)** osobę pozbawioną wolności, osobę opuszczającą zakład karny oraz pełnoletnią osobę opuszczającą zakład poprawczy,
-    - **k)** osobę starszą, o której mowa w art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834),
+    - **k)** osobę starszą, o której mowa w art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986),
     - **l)** osobę, która uzyskała w Rzeczypospolitej Polskiej status uchodźcy lub ochronę uzupełniającą;
 
 - **7)** reintegracji społecznej – należy przez to rozumieć działania służące odbudowaniu lub nabyciu i podtrzymaniu umiejętności uczestniczenia w życiu społeczności lokalnej i pełnienia ról społecznych w miejscu pracy, zamieszkania lub pobytu, w tym rehabilitację społeczną osób niepełnosprawnych;

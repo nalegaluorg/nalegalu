@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o spółdzielczych kasach oszczędnościowo-kredytowych
 
+*USTAWA z dnia 5 listopada 2009 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 595 |
@@ -22,24 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-17 |
 | Data wydania | 2026-04-30 |
-| Ostatnia zmiana | 2026-04-30 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000595) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/595/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379), z uwzględnieniem stanu prawnego na dzień 30 marca 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 9 maja 2025 r. o zmianie ustawy o Służbie Więziennej oraz niektórych innych ustaw (Dz. U. poz. 820);
-2) ustawą z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zapewnieniem operacyjnej odporności cyfrowej sektora finansowego oraz emitowaniem europejskich zielonych obligacji (Dz. U. poz. 1069);
-3) ustawą z dnia 25 lipca 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U. poz. 1191);
-4) ustawą z dnia 5 sierpnia 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U. poz. 1170);
-5) ustawą z dnia 23 stycznia 2026 r. o zmianie ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających oraz niektórych innych ustaw (Dz. U. poz. 331).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 34 ustawy z dnia 9 maja 2025 r. o zmianie ustawy o Służbie Więziennej oraz niektórych innych ustaw (Dz. U.
-poz. 820), który stanowi: „ Art. 34. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem art. 27, art. 28 i art. 30, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia.”;
-2) art. 17 i art. 20 ustawy z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zapewnieniem operacyjnej odporności cyfrowej sektora finansowego oraz emitowaniem europejskich zielonych obligacji (Dz. U. poz. 1069), które stanowią: „ Art. 17. Przepis art. 3c pkt 1 ustawy zmienianej w art. 4 w zakresie wyłączenia stosowania przepisu art. 16 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniającego rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm. ) oraz przepis art. 2a ust. 2 ustawy zmienianej w art. 9 w zakresie wyłączenia stosowania przepisu art. 16 tego rozporządzenia mają zastosowanie po upływie roku od dnia wejścia w życie niniejszej ustawy.” „Art. 20. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
-3) art. 5 i art. 6 ustawy z dnia 25 lipca 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U. poz. 1191), które stanowią: „ Art. 5. Bank i spółdzielcza kasa oszczędnościowo-kredytowa posiadające w dniu wejścia w życie niniejszej ustawy dostęp do danych na podstawie decyzji, o której mowa w art. 51 ust. 2 pkt 1 ustawy zmienianej w art. 4, w brzmieniu dotychczasowym, uzyskują dostęp do danych określonych w art. 49 ust. 2aa ustawy zmienianej w art. 4 bez konieczności składania pisemnego wniosku do ministra właściwego do spraw informatyzacji. Art. 6. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.”;
-4) art. 5 i art. 6 ustawy z dnia 5 sierpnia 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U. poz. 1170), które stanowią: „ Art. 5. Do postępowań upadłościowych oraz postępowań restrukturyzacyjnych, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe. Art. 6. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
-5) art. 10 ustawy z dnia 23 stycznia 2026 r. o zmianie ustawy o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających oraz niektórych innych ustaw (Dz. U. poz. 331), który stanowi: „ Art. 10. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 5 listopada 2009 r.
-o spółdzielczych kasach oszczędnościowo-kredytowych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -48,9 +34,11 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 **Art. 1a.** Użyte w ustawie określenia oznaczają:
 
 - **1)** przedsiębiorca – przedsiębiorcę, o którym mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826);
-- **2)** przedsiębiorca zagraniczny – przedsiębiorcę zagranicznego w rozumieniu ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i 1794);
+- **2)** przedsiębiorca zagraniczny – przedsiębiorcę zagranicznego w rozumieniu ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i
+- **1794)** ;
 - **3)** (uchylony)
-- **4)** bank krajowy – bank, o którym mowa w art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331 i 340);
+- **4)** bank krajowy – bank, o którym mowa w art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331 i
+- **340)** ;
 - **5)** mała kasa – kasę, która spełnia następujące warunki:
     - **a)** suma aktywów bilansu kasy na koniec roku obrotowego nie przekraczała 20 mln zł,
     - **b)** średnioroczna liczba członków kasy w ostatnim roku obrotowym nie przekraczała 10 tys. osób;
@@ -68,7 +56,8 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 
 **Art. 2a.**
 
-- **2)** 1. Do kasy i Kasy Krajowej stosuje się przepisy:
+1. Do kasy i Kasy Krajowej stosuje się przepisy:
+
 - **1)** rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniającego rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm. );
 - **2)** ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069 oraz z 2026 r. poz. 252) dotyczące nadzoru nad przestrzeganiem przepisów w zakresie określonym w pkt 1.
 
@@ -222,9 +211,11 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 - **5)** na żądanie Kasy Krajowej w zakresie niezbędnym do wykonywania przez Kasę Krajową działalności określonej w ustawie oraz w zakresie niezbędnym do wykonania zawartej z Kasą Krajową umowy;
 - **5a)** innym kasom, Kasie Krajowej, bankom oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, albo spółce handlowej, o której mowa w art. 92bb ust. 1 tej ustawy, w zakresie niezbędnym do udzielania zbiorczej informacji, o której mowa w art. 13d ust. 1, lub zbiorczej informacji, o której mowa w art. 9fb;
 - **5b)** innym kasom, bankom oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, albo spółce handlowej, o której mowa w art. 92bb ust. 1 tej ustawy, w zakresie niezbędnym do udzielania informacji, o której mowa w art. 13d ust. 3;
-- **5c)** Szefowi Krajowej Administracji Skarbowej oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, w zakresie niezbędnym do wykonywania odpowiednio zadań i obowiązków, o których mowa w: 5ca) Szefowi Krajowej Administracji Skarbowej w zakresie niezbędnym do wykonywania obowiązku, o którym mowa w art. 110e pkt 2 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203, 1541 i 1811); 5cb) ministrowi właściwemu do spraw finansów publicznych i Szefowi Krajowej Administracji Skarbowej w zakresie określonym w przepisach ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz. 347);
-    - **a)** dziale IIIB ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ),
-    - **b)** ustawie z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz. U. z 2023 r. poz. 180);
+- **5c)** Szefowi Krajowej Administracji Skarbowej oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, w zakresie niezbędnym do wykonywania odpowiednio zadań i obowiązków, o których mowa w: U. z 2025 r. poz. 111, z późn. zm. ), U. z 2023 r. poz. 180); 5ca) Szefowi Krajowej Administracji Skarbowej w zakresie niezbędnym do wykonywania obowiązków, o których mowa w: 5cb) ministrowi właściwemu do spraw finansów publicznych i Szefowi Krajowej Administracji Skarbowej w zakresie określonym w przepisach ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz. 347);
+    - **a)** dziale IIIB ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.
+    - **b)** ustawie z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz.
+    - **a)** art. 110e pkt 2 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ),
+    - **b)** dziale III rozdziale 11a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, w zakresie informacji o schematach podatkowych;
 
 - **5d)** płatnikowi w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, w zakresie określonym w art. 143b oraz art. 143c ust. 6 tej ustawy;
 - **5e)** dostawcy usług płatniczych w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, w zakresie określonym w art. 143a ust. 1 pkt 2, art. 143b ust. 2 i art. 143c ust. 2 i 5 tej ustawy;
@@ -250,10 +241,10 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
     - **a)** posiadanych przez członka kasy rachunków prowadzonych przez kasę lub posiadanych pełnomocnictw do dysponowania rachunkami prowadzonymi przez kasę, liczby tych rachunków lub pełnomocnictw, obrotów i stanów tych rachunków, z podaniem wpływów, obciążeń rachunków i ich tytułów oraz odpowiednio ich nadawców i odbiorców,
     - **b)** zawartych przez członka kasy umów kredytowych lub umów pożyczki, z podaniem wysokości zobowiązań wynikających z tych kredytów lub pożyczek, celów, na jakie zostały udzielone, i sposobu zabezpieczenia ich spłaty – w związku z prowadzonym postępowaniem egzekucyjnym, postępowaniem zabezpieczającym oraz wykonywaniem innych czynności wynikających z ustawowych zadań tych organów;
 
-- **16)** na żądanie organu Krajowej Administracji Skarbowej:
+- **16)** na żądanie organu Krajowej Administracji Skarbowej: 3a rozporządzenia Parlamentu Europejskiego i Rady (UE, Euratom) nr 883/2013 z dnia 11 września 2013 r. dotyczącego dochodzeń prowadzonych przez Europejski Urząd ds. Zwalczania Nadużyć Finansowych (OLAF) oraz uchylającego rozporządzenie (WE) nr 1073/1999 Parlamentu Europejskiego i Rady i rozporządzenie Rady (Euratom) nr 1074/1999 (Dz. Urz. UE L 248 z 18.09.2013, str. 1, z późn. zm. );
     - **a)** w związku z prowadzoną sprawą o przestępstwo skarbowe lub o wykroczenie skarbowe przeciwko członkowi kasy, o ile informacje mają związek z tą sprawą, lub
     - **b)** jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom lub przestępstwom skarbowym, ich wykrycia albo ustalenia ich sprawców i uzyskania dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa lub przestępstwa skarbowego albo ich równowartości – w zakresie, o którym mowa w art. 127a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i 1863 oraz z 2026 r. poz. 415), lub
-    - **c)** w związku z wnioskiem o informacje złożonym na podstawie art. 7 ust. 3a rozporządzenia Parlamentu Europejskiego i Rady (UE, Euratom) nr 883/2013 z dnia 11 września 2013 r. dotyczącego dochodzeń prowadzonych przez Europejski Urząd ds. Zwalczania Nadużyć Finansowych (OLAF) oraz uchylającego rozporządzenie (WE) nr 1073/1999 Parlamentu Europejskiego i Rady i rozporządzenie Rady (Euratom) nr 1074/1999 (Dz. Urz. UE L 248 z 18.09.2013, str. 1, z późn. zm. );
+    - **c)** w związku z wnioskiem o informacje złożonym na podstawie art. 7 ust.
 
 - **17)** na żądanie banku upoważnionego do dokonywania czynności obrotu dewizowego w zakresie ustalenia istnienia wymagalnego zobowiązania stanowiącego podstawę do przekazania za granicę waluty obcej;
 - **18)** na żądanie Prezesa Urzędu Ochrony Danych Osobowych, w zakresie wykonywania przez niego zadań określonych w przepisach o ochronie danych osobowych;
@@ -267,7 +258,10 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 - **24a)** na żądanie Szefa Agencji Bezpieczeństwa Wewnętrznego, w trybie i na zasadach określonych w art. 34a ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902 i 1366 oraz z 2026 r. poz. 26);
 - **25)** na żądanie Bankowego Funduszu Gwarancyjnego w zakresie wykonywania przez niego zadań określonych w ustawie z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2025 r. poz. 643, 1069 i 1844 oraz z 2026 r. poz. 176, 331 i 340);
 - **26)** podmiotowi przejmującemu, instytucji pomostowej lub podmiotowi zarządzającemu aktywami w zakresie niezbędnym do przeprowadzenia przymusowej restrukturyzacji, w tym użycia instrumentów przymusowej restrukturyzacji;
-- **27)** na żądanie Ministra Sprawiedliwości w zakresie niezbędnym do wykonywania zadań organu do spraw informacji zgodnie z art. 14 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 655/2014 z dnia 15 maja 2014 r. ustanawiającego procedurę europejskiego nakazu zabezpieczenia na rachunku bankowym w celu ułatwienia transgranicznego dochodzenia wierzytelności w sprawach cywilnych i handlowych (Dz. Urz. UE L 189 z 27.06.2014, str. 59);
+- **27)** na żądanie Ministra Sprawiedliwości w zakresie niezbędnym do wykonywania zadań organu do spraw informacji zgodnie z art. 14 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 655/2014 z dnia 15 maja 2014 r. ustanawiającego procedurę europejskiego nakazu zabezpieczenia na rachunku bankowym w celu ułatwienia transgranicznego dochodzenia wierzytelności w sprawach cywilnych i handlowych (Dz. Urz. UE L 189 z
+
+27. 06.2014, str. 59);
+
 - **28)** na żądanie Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie niezbędnym do wykonywania przez ten Fundusz zadań związanych z dokonywaniem wypłat z Turystycznego Funduszu Zwrotów lub Turystycznego Funduszu Pomocowego, o których mowa odpowiednio w art. 15ka i art. 15kc ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764 i 1806 oraz z 2026 r. poz. 39);
 - **29)** na żądanie Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym ustawą z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695, z 2025 r. poz. 758, 1077, 1167 i 1669 oraz z 2026 r. poz. 27) oraz upoważnionych pracowników Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym upoważnieniem.
 
@@ -279,7 +273,7 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 
 **Art. 9fa.**
 
-1. Podmioty, o których mowa w art. 9f ust. 1 pkt 4, 12–16 oraz 20–23, w granicach uprawnień wynikających z tych przepisów, gmina po uzyskaniu informacji, o której mowa w art. 13c, z której wynika, że członek kasy zmarł, oraz Generalny Inspektor Informacji Finansowej, w granicach uprawnień wynikających z przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu, są uprawnione do uzyskania zbiorczej informacji, o której mowa w art. 13d ust. 1, w dowolnej kasie.
+1. Podmioty, o których mowa w art. 9f ust. 1 pkt 4, 12–16 oraz 20– 23, w granicach uprawnień wynikających z tych przepisów, gmina po uzyskaniu informacji, o której mowa w art. 13c, z której wynika, że członek kasy zmarł, oraz Generalny Inspektor Informacji Finansowej, w granicach uprawnień wynikających z przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu, są uprawnione do uzyskania zbiorczej informacji, o której mowa w art. 13d ust. 1, w dowolnej kasie.
 
 2. Podmioty, o których mowa w art. 9f ust. 1 pkt 4, 12–16 oraz 20–23, w granicach uprawnień wynikających z tych przepisów, są uprawnione do uzyskania informacji, o której mowa w art. 13d ust. 3, w dowolnej kasie.
 
@@ -345,9 +339,7 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 
 3. Zarządca sukcesyjny niezwłocznie informuje kasę o osobach, które go powołały, a także o osobach, które uzyskały tytuł prawny do spadku po członku kasy.
 
-**Art. 13b.**
-
-- **13)** Z upływem 3 miesięcy od dnia wygaśnięcia umowy imiennego rachunku członka kasy, o którym mowa w art. 28, zawartej na czas oznaczony, w razie braku wcześniejszej dyspozycji wypłaty środków pieniężnych, kasa jest obowiązana wystąpić o udostępnienie danych z rejestru PESEL umożliwiających ustalenie, czy członek kasy żyje, a w przypadku jego śmierci kasa może wystąpić do rejestru PESEL o udostępnienie informacji o dacie zgonu albo dacie znalezienia zwłok.
+**Art. 13b.** Z upływem 3 miesięcy od dnia wygaśnięcia umowy imiennego rachunku członka kasy, o którym mowa w art. 28, zawartej na czas oznaczony, w razie braku wcześniejszej dyspozycji wypłaty środków pieniężnych, kasa jest obowiązana wystąpić o udostępnienie danych z rejestru PESEL umożliwiających ustalenie, czy członek kasy żyje, a w przypadku jego śmierci kasa może wystąpić do rejestru PESEL o udostępnienie informacji o dacie zgonu albo dacie znalezienia zwłok.
 
 **Art. 13c.**
 
@@ -511,9 +503,8 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 
 4. Wypowiedzenie udziałów inwestorskich jest nieskuteczne, jeżeli:
 
-- **1)** zwrot wpłat dokonanych na udziały inwestorskie powodowałby:
-    - **a)** groźbę niespełnienia lub niespełnianie wymogu, o którym mowa w art. 24 ust. 5, albo dalsze obniżenie wartości współczynnika wypłacalności kasy, jeżeli wymóg ten nie jest spełniany, lub
-    - **b)** groźbę niespełnienia lub niespełnianie wymogu minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, albo dalsze obniżenie poziomu funduszy własnych i zobowiązań kwalifikowalnych do poziomu niższego niż minimalny;
+- **1)** zwrot wpłat dokonanych na udziały inwestorskie powodowałby: o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, albo dalsze obniżenie poziomu funduszy własnych i zobowiązań kwalifikowalnych do poziomu niższego niż minimalny;
+    - **a)** groźbę niespełnienia lub niespełnianie wymogu, o którym mowa w art. 24 ust. 5, albo dalsze obniżenie wartości współczynnika wypłacalności kasy, jeżeli wymóg ten nie jest spełniany, lub <b) groźbę niespełnienia lub niespełnianie wymogu minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r.
 
 - **2)** kwota wypowiedzianych udziałów inwestorskich jest wyższa od nadwyżki bilansowej kasy za rok, w którym posiadacz udziału inwestorskiego wystąpił o zwrot wpłat, w części przewyższającej nadwyżkę bilansową.
 
@@ -658,8 +649,7 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 - **1)** kasa nie jest objęta obowiązkiem opracowania i realizacji programu postępowania naprawczego, o którym mowa w art. 72a;
 - **2)** kasa spełnia wymóg, o którym mowa w art. 24 ust. 5;
 - **3)** podział nie spowoduje niespełniania wymogu, o którym mowa w art. 24 ust. 5, i dalszego obniżenia wartości współczynnika wypłacalności kasy;
-- **4)** kasa spełnia wymóg minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, i brak jest groźby niespełnienia tego wymogu;
-- **5)** podział nie spowoduje niespełniania wymogu minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, i dalszego obniżenia poziomu funduszy własnych i zobowiązań kwalifikowalnych, i groźby jego niespełniania.
+- **4)** kasa spełnia wymóg minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, i brak jest groźby niespełnienia tego wymogu; 5) podział nie spowoduje niespełniania wymogu minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, i dalszego obniżenia poziomu funduszy własnych i zobowiązań kwalifikowalnych, i groźby jego niespełniania.
 
 8. W przypadku kasy realizującej program postępowania naprawczego, o którym mowa w art. 72a, wypłata środków z tytułu podziału, o którym mowa w ust. 5, może nastąpić, jeżeli łącznie są spełnione warunki, o których mowa w ust. 7 pkt 2–5, oraz:
 
@@ -841,8 +831,8 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 
 1. Nabywcą wymagalnych wierzytelności pieniężnych wynikających z tytułu udzielonych przez kasę lub Kasę Krajową pożyczek i kredytów nie może być:
 
-- **1)** podmiot, nad którym kasa lub Kasa Krajowa sprawuje: poz. 120, z późn. zm. ),
-    - **a)** kontrolę, o której mowa w art. 3 ust. 1 pkt 34 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r.
+- **1)** podmiot, nad którym kasa lub Kasa Krajowa sprawuje:
+    - **a)** kontrolę, o której mowa w art. 3 ust. 1 pkt 34 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. ),
     - **b)** współkontrolę, o której mowa w art. 3 ust. 1 pkt 35 ustawy z dnia 29 września 1994 r. o rachunkowości;
 
 - **2)** podmiot, na który kasa lub Kasa Krajowa ma znaczący wpływ w rozumieniu art. 3 ust. 1 pkt 36 ustawy z dnia 29 września 1994 r. o rachunkowości;
@@ -1297,7 +1287,7 @@ o spółdzielczych kasach oszczędnościowo-kredytowych
 - **5)** badaniu przestrzegania limitów, o których mowa w art. 30–32 i art. 37;
 - **6)** badaniu przestrzegania przez kasę norm dopuszczalnego ryzyka w działalności kasy, zarządzania ryzykiem prowadzonej działalności, w tym dostosowania do rodzaju i skali działalności kasy procesu identyfikacji i monitorowania ryzyka oraz sprawozdawania o ryzyku, a także dopuszczalnego ryzyka w działalności kasy;
 - **7)** badaniu przestrzegania obowiązków wynikających z przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
-- **8)** badaniu wykonywania przez kasę obowiązków, o których mowa w art. 13a–13f oraz art. 14 ust. 2a i 2b.
+- **8)** badaniu wykonywania przez kasę obowiązków, o których mowa w art. 13a– 13f oraz art. 14 ust. 2a i 2b.
 
 **Art. 68.**
 

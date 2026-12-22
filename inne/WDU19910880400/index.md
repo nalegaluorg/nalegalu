@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-08-24 |
 | Data wydania | 1991-10-08 |
-| Ostatnia zmiana | 2026-06-29 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910880400) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/400/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -48,7 +48,7 @@ source: pdf
 
 3. Służbę w Państwowej Straży Pożarnej pełnią funkcjonariusze pożarnictwa, zwani dalej „strażakami”.
 
-**Art. 1a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi hybrydowej, o której mowa w art. 2 pkt 7 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), albo publicznej usługi rejestrowanego doręczenia elektronicznego, o której mowa w art. 2 pkt 8 tej ustawy, nie stosuje się:
+**Art. 1a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi hybrydowej, o której mowa w art. 2 pkt 7 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), albo publicznej usługi rejestrowanego doręczenia elektronicznego, o której mowa w art. 2 pkt 8 tej ustawy, nie stosuje się:
 
 - **1)** w sprawach osobowych strażaków;
 - **2)** w sprawach osobowych byłych strażaków;
@@ -152,7 +152,7 @@ source: pdf
 - **5d)** opracowywanie i zatwierdzanie programu szkolenia inspektorów ochrony przeciwpożarowej oraz programu szkolenia aktualizującego inspektorów ochrony przeciwpożarowej;
 - **6)** inicjowanie oraz przygotowywanie projektów aktów normatywnych dotyczących ochrony przeciwpożarowej i ratownictwa;
 - **7)** powoływanie i odwoływanie rzeczoznawców do spraw zabezpieczeń przeciwpożarowych i nadzór nad ich działalnością;
-- **8)** ustalanie programów i zasad szkolenia pożarniczego dla jednostek ochrony przeciwpożarowej, o których mowa w art. 15 pkt 2–6 i 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188);
+- **8)** ustalanie programów i zasad szkolenia pożarniczego dla jednostek ochrony przeciwpożarowej, o których mowa w art. 15 pkt 2–6 i 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815);
 - **9)** wspieranie inicjatyw społecznych w zakresie ochrony przeciwpożarowej i ratownictwa;
 - **10)** współdziałanie z Zarządem Głównym Związku Ochotniczych Straży Pożarnych Rzeczypospolitej Polskiej;
 - **11)** prowadzenie współpracy międzynarodowej, udział w przygotowywaniu i wykonywaniu umów międzynarodowych w zakresie określonym w ustawach i w tych umowach oraz kierowanie jednostek organizacyjnych Państwowej Straży Pożarnej do akcji ratowniczych i humanitarnych poza granicę państwa, na podstawie wiążących Rzeczpospolitą Polską umów międzynarodowych;
@@ -181,7 +181,7 @@ source: pdf
 8. Komendant Główny Państwowej Straży Pożarnej:
 
 - **1)** wykonuje zadania punktu kontaktowego Unijnego Mechanizmu Ochrony Ludności;
-- **2)** prowadzi ewidencję zasobów przewidzianych do współdziałania w ramach Unijnego Mechanizmu Ochrony Ludności oraz współpracy transgranicznej w działaniach ratowniczych, w oparciu o Centralną Ewidencję Zasobów Ochrony Ludności i Obrony Cywilnej, o której mowa w ustawie z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907).
+- **2)** prowadzi ewidencję zasobów przewidzianych do współdziałania w ramach Unijnego Mechanizmu Ochrony Ludności oraz współpracy transgranicznej w działaniach ratowniczych, w oparciu o Centralną Ewidencję Zasobów Ochrony Ludności i Obrony Cywilnej, o której mowa w ustawie z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907, z 2025 r. poz. 1705 oraz z 2026 r. poz. 646 i 815).
 
 9. Komendant Główny Państwowej Straży Pożarnej:
 
@@ -193,7 +193,7 @@ source: pdf
     - **e)** oczekiwanego poziomu kompetencji strażaków, w tym kierujących działaniem ratowniczym,
     - **f)** planowanego zakupu wyposażenia w sprzęt niezbędny do realizowania zadań ochrony ludności i obrony cywilnej;
 
-- **2)** analizuje, nie rzadziej niż raz na 2 lata, a w razie uzasadnionej potrzeby częściej, strategię rozwoju jednostek ochrony przeciwpożarowej w odniesieniu do strategii bezpieczeństwa społeczności lokalnych, specyfiki poszczególnych województw, w szczególności w zakresie współpracy transgranicznej i bezpieczeństwa granic oraz w odniesieniu do celów strategii bezpieczeństwa narodowego.
+- **2)** analizuje, nierzadziej niż raz na 2 lata, a w razie uzasadnionej potrzeby częściej, strategię rozwoju jednostek ochrony przeciwpożarowej w odniesieniu do strategii bezpieczeństwa społeczności lokalnych, specyfiki poszczególnych województw, w szczególności w zakresie współpracy transgranicznej i bezpieczeństwa granic oraz w odniesieniu do celów strategii bezpieczeństwa narodowego.
 
 10. Strategia rozwoju jednostek ochrony przeciwpożarowej jest opracowywana w terminie 6 miesięcy od dnia przyjęcia Programu Ochrony Ludności i Obrony Cywilnej, o którym mowa w art. 156 ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej.
 
@@ -223,7 +223,7 @@ source: pdf
 
 3. W przypadku braku opinii, o której mowa w ust. 2, minister właściwy do spraw wewnętrznych odwołuje komendanta wojewódzkiego Państwowej Straży Pożarnej po upływie 14 dni od dnia przedstawienia wniosku o odwołanie.
 
-3a. W razie zwolnienia stanowiska komendanta wojewódzkiego Państwowej Straży Pożarnej, Komendant Główny Państwowej Straży Pożarnej, do czasu powołania nowego komendanta, powierza pełnienie obowiązków komendanta wojewódzkiego Państwowej Straży Pożarnej wyznaczonemu oficerowi Państwowej Straży Pożarnej, na okres nie dłuższy niż miesiąc. W okresie tym wyznaczonemu oficerowi przysługuje uposażenie przewidziane dla stanowiska komendanta wojewódzkiego Państwowej Straży Pożarnej, lecz nie niższe od dotychczasowego.
+3a. W razie zwolnienia stanowiska komendanta wojewódzkiego Państwowej Straży Pożarnej, Komendant Główny Państwowej Straży Pożarnej, do czasu powołania nowego komendanta, powierza pełnienie obowiązków komendanta wojewódzkiego Państwowej Straży Pożarnej wyznaczonemu oficerowi Państwowej Straży Pożarnej, na okres niedłuższy niż miesiąc. W okresie tym wyznaczonemu oficerowi przysługuje uposażenie przewidziane dla stanowiska komendanta wojewódzkiego Państwowej Straży Pożarnej, lecz nieniższe od dotychczasowego.
 
 4. Zastępców komendanta wojewódzkiego Państwowej Straży Pożarnej powołuje spośród oficerów Państwowej Straży Pożarnej i odwołuje Komendant Główny Państwowej Straży Pożarnej na wniosek komendanta wojewódzkiego Państwowej Straży Pożarnej.
 
@@ -254,13 +254,13 @@ source: pdf
 
 **Art. 13.**
 
-1. Komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej powołuje spośród oficerów Państwowej Straży Pożarnej komendant wojewódzki Państwowej Straży Pożarnej w porozumieniu ze starostą. Przepisu art. 35 ust. 3 pkt 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2024 r. poz. 107 i 1907) nie stosuje się.
+1. Komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej powołuje spośród oficerów Państwowej Straży Pożarnej komendant wojewódzki Państwowej Straży Pożarnej w porozumieniu ze starostą. Przepisu art. 35 ust. 3 pkt 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912) nie stosuje się.
 
 2. W razie niezajęcia stanowiska lub niezaakceptowania zgłoszonej kandydatury na stanowisko komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, w terminie 30 dni od dnia jej przedstawienia staroście, przedstawia się niezwłocznie kolejną kandydaturę. W przypadku braku porozumienia w stosunku do tej kandydatury w terminie 14 dni od dnia jej przedstawienia staroście, na stanowisko komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej komendant wojewódzki Państwowej Straży Pożarnej powołuje wskazanego przez wojewodę oficera Państwowej Straży Pożarnej.
 
 3. Komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej odwołuje komendant wojewódzki Państwowej Straży Pożarnej po zasięgnięciu opinii starosty. Przepis art. 12 ust. 3 stosuje się odpowiednio.
 
-4. W razie zwolnienia stanowiska komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, komendant wojewódzki Państwowej Straży Pożarnej, do czasu powołania nowego komendanta, powierza pełnienie obowiązków komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej wyznaczonemu oficerowi Państwowej Straży Pożarnej, na okres nie dłuższy niż 2 miesiące. W okresie tym wyznaczonemu oficerowi przysługuje uposażenie przewidziane dla stanowiska komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, lecz nie niższe od dotychczasowego.
+4. W razie zwolnienia stanowiska komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, komendant wojewódzki Państwowej Straży Pożarnej, do czasu powołania nowego komendanta, powierza pełnienie obowiązków komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej wyznaczonemu oficerowi Państwowej Straży Pożarnej, na okres niedłuższy niż 2 miesiące. W okresie tym wyznaczonemu oficerowi przysługuje uposażenie przewidziane dla stanowiska komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, lecz nieniższe od dotychczasowego.
 
 5. Zastępców komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej powołuje spośród oficerów Państwowej Straży Pożarnej i odwołuje komendant wojewódzki Państwowej Straży Pożarnej, na wniosek komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej.
 
@@ -355,9 +355,9 @@ source: pdf
 
 **Art. 18.**
 
-1. Organizację i zakres działania instytutu badawczego Państwowej Straży Pożarnej oraz tryb powoływania i odwoływania dyrektora i jego zastępców reguluje ustawa z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534 oraz z 2025 r. poz. 1017 i 1080).
+1. Organizację i zakres działania instytutu badawczego Państwowej Straży Pożarnej oraz tryb powoływania i odwoływania dyrektora i jego zastępców reguluje ustawa z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741).
 
-2. Organizację i zakres działania oraz tryb powoływania i odwoływania dyrektora Centralnego Muzeum Pożarnictwa regulują ustawa z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2024 r. poz. 87 oraz z 2025 r. poz. 1173) oraz ustawa z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2022 r. poz. 385), z tym że dyrektora powołuje się na czas nieokreślony.
+2. Organizację i zakres działania oraz tryb powoływania i odwoływania dyrektora Centralnego Muzeum Pożarnictwa regulują ustawa z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2026 r. poz. 457 i 912) oraz ustawa z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2022 r. poz. 385), z tym że dyrektora powołuje się na czas nieokreślony.
 
 **Art. 19.** Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, wzór oraz tryb nadawania sztandaru jednostkom organizacyjnym Państwowej Straży Pożarnej.
 
@@ -461,11 +461,11 @@ source: pdf
 2. Czynności kontrolno-rozpoznawcze są przeprowadzane na podstawie:
 
 - **1)** rocznego planu czynności kontrolno-rozpoznawczych;
-- **2)** art. 269 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i 1080), w zakresie zakładów o zwiększonym ryzyku wystąpienia poważnej awarii przemysłowej i zakładów o dużym ryzyku wystąpienia poważnej awarii przemysłowej;
+- **2)** art. 269 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ), w zakresie zakładów o zwiększonym ryzyku wystąpienia poważnej awarii przemysłowej i zakładów o dużym ryzyku wystąpienia poważnej awarii przemysłowej;
 - **3)** zlecenia starosty, o którym mowa w art. 35 ust. 3 pkt 5 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym;
 - **4)** polecenia sądu, prokuratora lub Najwyższej Izby Kontroli;
 - **5)** zgłoszenia obiektu, dla którego przepisy prawa wymagają wydania przez organy Państwowej Straży Pożarnej opinii lub zajęcia przez nie stanowiska w zakresie ochrony przeciwpożarowej;
-- **6)** zawiadomienia wójta, burmistrza lub prezydenta miasta o stwierdzeniu zagrożenia życia lub zdrowia, niebezpieczeństwa powstania szkód majątkowych w znacznych rozmiarach lub bezpośredniego zagrożenia środowiska, o którym mowa w art. 60 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. );
+- **6)** zawiadomienia wójta, burmistrza lub prezydenta miasta o stwierdzeniu zagrożenia życia lub zdrowia, niebezpieczeństwa powstania szkód majątkowych w znacznych rozmiarach lub bezpośredniego zagrożenia środowiska, o którym mowa w art. 60 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507);
 - **7)** wystąpienia istotnych nowych okoliczności w zakresie stanu bezpieczeństwa na terenie działania komendy powiatowej (miejskiej) Państwowej Straży Pożarnej.
 
 3. Czynności kontrolno-rozpoznawcze są przeprowadzane w zakresie:
@@ -479,7 +479,7 @@ source: pdf
 - **6)** rozpoznawania innych miejscowych zagrożeń;
 - **7)** wstępnego ustalania nieprawidłowości, które przyczyniły się do powstania pożaru oraz okoliczności jego rozprzestrzenienia się;
 - **8)** zbierania informacji niezbędnych do wykonania analizy poważnej awarii przemysłowej i formułowania zaleceń dla prowadzącego zakład;
-- **9)** postępowania z substancjami zubożającymi warstwę ozonową, fluorowanymi gazami cieplarnianymi i pozostałymi fluorowanymi gazami cieplarnianymi w rozumieniu ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. z 2020 r. poz. 2065), wykorzystywanymi w ochronie przeciwpożarowej, a także systemami ochrony przeciwpożarowej oraz gaśnicami zawierającymi te substancje lub gazy lub od nich uzależnionymi;
+- **9)** postępowania z substancjami zubożającymi warstwę ozonową, fluorowanymi gazami cieplarnianymi i pozostałymi fluorowanymi gazami cieplarnianymi w rozumieniu ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. z 2020 r. poz. 2065 oraz z 2025 r. poz. 1863), wykorzystywanymi w ochronie przeciwpożarowej, a także systemami ochrony przeciwpożarowej oraz gaśnicami zawierającymi te substancje lub gazy lub od nich uzależnionymi;
 - **10)** oceny spełniania wymagań przepisów dotyczących ochrony przeciwpożarowej w miejscach zbierania, przetwarzania oraz wytwarzania odpadów lub warunków ochrony przeciwpożarowej określonych przy wydawaniu zezwolenia na zbieranie odpadów, zezwolenia na przetwarzanie odpadów, pozwolenia na wytwarzanie odpadów uwzględniającego przetwarzanie odpadów oraz pozwolenia na wytwarzanie odpadów.
 
 4. Prawo do przeprowadzania czynności kontrolno-rozpoznawczych mają strażacy upoważnieni przez właściwego komendanta Państwowej Straży Pożarnej.
@@ -634,7 +634,7 @@ source: pdf
 - **1)** dopuszczeniu do przetwarzania danych osobowych wyłącznie osób posiadających pisemne upoważnienie wydane przez administratorów;
 - **2)** pisemnym zobowiązaniu osób upoważnionych do przetwarzania danych osobowych do zachowania ich w poufności.
 
-4. Administratorzy dokonują przeglądu danych osobowych, o których mowa w ust. 1, nie rzadziej niż co 10 lat od dnia ich pozyskania, w celu potwierdzenia zasadności ich dalszego przetwarzania.
+4. Administratorzy dokonują przeglądu danych osobowych, o których mowa w ust. 1, nierzadziej niż co 10 lat od dnia ich pozyskania, w celu potwierdzenia zasadności ich dalszego przetwarzania.
 
 5. W ramach Państwowej Straży Pożarnej inspektorów ochrony danych, o których mowa w art. 37 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), wyznacza się w Komendzie Głównej Państwowej Straży Pożarnej, Akademii Pożarniczej, szkołach Państwowej Straży Pożarnej, Centrum Naukowo-Badawczym Ochrony Przeciwpożarowej, Centralnym Muzeum Pożarnictwa, komendach wojewódzkich Państwowej Straży Pożarnej dla obszaru województwa oraz komendach miejskich Państwowej Straży Pożarnej I kategorii. Wyznaczając inspektora ochrony danych, uwzględnia się strukturę organizacyjną i wielkość jednostek organizacyjnych Państwowej Straży Pożarnej.
 
@@ -655,7 +655,7 @@ source: pdf
 - **3)** w zakresie zabezpieczenia medycznego strażaków podczas akcji ratowniczych, ćwiczeń i szkolenia;
 - **4)** bezpieczeństwa i higieny służby podczas akcji ratowniczych, ćwiczeń i szkolenia. Rozporządzenie powinno ponadto uwzględniać optymalne warunki bezpieczeństwa i higieny służby w stosunku do zadań wykonywanych przez strażaków.
 
-3. W sprawach związanych z bezpieczeństwem i higieną służby, w zakresie nieuregulowanym ustawą i rozporządzeniem, o którym mowa w ust. 2, stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807).
+3. W sprawach związanych z bezpieczeństwem i higieną służby, w zakresie nieuregulowanym ustawą i rozporządzeniem, o którym mowa w ust. 2, stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 4. Wymagania, o których mowa w rozporządzeniu wydanym na podstawie ust. 2, mają odpowiednie zastosowanie do innych osób biorących udział w akcjach ratowniczych, ćwiczeniach lub szkoleniu.
 
@@ -743,13 +743,13 @@ source: pdf
 
 4. Stanowiska, na których strażacy pełnią służbę w ramach rozkładów czasu służby strażaka, o których mowa w ust. 3, w jednostkach organizacyjnych Państwowej Straży Pożarnej ustalają kierownicy tych jednostek.
 
-5. Zmianowy rozkład czasu służby strażaka polega na wykonywaniu zadań służbowych i pełnieniu dyżurów, trwających nie dłużej niż 24 godziny, po których następują co najmniej 24 godziny wolne od służby.
+5. Zmianowy rozkład czasu służby strażaka polega na wykonywaniu zadań służbowych i pełnieniu dyżurów, trwających niedłużej niż 24 godziny, po których następują co najmniej 24 godziny wolne od służby.
 
 6. Codzienny rozkład czasu służby strażaka polega na wykonywaniu zadań służbowych po 8 godzin dziennie od poniedziałku do piątku.
 
 6a. Strażak może być, przez właściwego przełożonego, wyznaczony do wykonywania zadań służbowych poza rozkładami czasu służby strażaka, o których mowa w ust. 3, w przypadkach określonych w ust. 9 i 10.
 
-7. W ramach codziennego rozkładu czasu służby strażak może być wyznaczony do pełnienia, w dowolnym czasie, dyżuru trwającego nie dłużej niż 24 godziny, po którym następują co najmniej 24 godziny wolne od służby.
+7. W ramach codziennego rozkładu czasu służby strażak może być wyznaczony do pełnienia, w dowolnym czasie, dyżuru trwającego niedłużej niż 24 godziny, po którym następują co najmniej 24 godziny wolne od służby.
 
 8. W ramach czasu wolnego strażaka można wyznaczyć do pełnienia dyżuru domowego.
 
@@ -775,7 +775,7 @@ source: pdf
 
 12. Strażaka pełniącego służbę na stanowisku nauczyciela akademickiego obowiązuje zadaniowy system czasu służby. Wymiar zajęć dydaktycznych oraz zasady prowadzenia zajęć dydaktycznych w godzinach ponadwymiarowych reguluje ustawa z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce.
 
-13. Strażak pełniący służbę na stanowisku nauczyciela akademickiego może być wyznaczony do pełnienia, w dowolnym czasie, dyżuru trwającego nie dłużej niż 24 godziny, po którym następują 24 godziny wolne od służby.
+13. Strażak pełniący służbę na stanowisku nauczyciela akademickiego może być wyznaczony do pełnienia, w dowolnym czasie, dyżuru trwającego niedłużej niż 24 godziny, po którym następują 24 godziny wolne od służby.
 
 **Art. 35a.**
 
@@ -804,7 +804,7 @@ source: pdf
 
 **Art. 35b.**
 
-1. Przełożony, o którym mowa w art. 35a ust. 1, realizuje w stosunku do strażaka pełniącego służbę w formie zdalnej obowiązki określone w art. 29a i art. 42 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+1. Przełożony, o którym mowa w art. 35a ust. 1, realizuje w stosunku do strażaka pełniącego służbę w formie zdalnej obowiązki określone w art. 29a i art. 42 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 2. Przełożony, o którym mowa w art. 35a ust. 1, lub osoba przez niego upoważniona przed rozpoczęciem przez strażaka służby pełnionej w formie zdalnej przekazują strażakowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -858,7 +858,7 @@ source: pdf
 
 7. Osobę przyjmowaną do służby mianuje się na pierwsze stanowisko w grupie stanowisk szeregowych, jeżeli spełnia ona wymagania w zakresie wykształcenia przed uzyskaniem określonych kwalifikacji oraz stażu służby.
 
-8. W szczególnie uzasadnionych przypadkach minister właściwy do spraw wewnętrznych może wyrazić zgodę na odstępstwo od wymagań, o których mowa w ust. 3, 5 i 6, na czas określony niezbędny do uzupełnienia kwalifikacji, nie dłuższy jednak niż 4 lata.
+8. W szczególnie uzasadnionych przypadkach minister właściwy do spraw wewnętrznych może wyrazić zgodę na odstępstwo od wymagań, o których mowa w ust. 3, 5 i 6, na czas określony niezbędny do uzupełnienia kwalifikacji, niedłuższy jednak niż 4 lata.
 
 9. Przeszkolenie zawodowe przygotowujące do zajmowania stanowisk oficerskich w Państwowej Straży Pożarnej może odbywać strażak, który posiada kwalifikacje wymagane do wykonywania zawodu strażak.
 
@@ -890,7 +890,7 @@ source: pdf
 - **4)** wyłanianie kandydatów do mianowania i powołania na wyższe stanowiska służbowe oraz awansowania na wyższe stopnie służbowe;
 - **5)** ustalenie zasadności przyznania świadczenia motywacyjnego.
 
-2. W przypadku strażaków – nauczycieli i nauczycieli akademickich opiniowanie służbowe dotyczy również wywiązywania się z obowiązków określonych w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, ustawie z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019) oraz ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043 i 1160).
+2. W przypadku strażaków – nauczycieli i nauczycieli akademickich opiniowanie służbowe dotyczy również wywiązywania się z obowiązków określonych w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, ustawie z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319) oraz ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123).
 
 3. Opinie służbowe wydają:
 
@@ -948,7 +948,7 @@ source: pdf
 - **3)** przypadki, w których legitymacja służbowa podlega zwrotowi, wymianie lub unieważnieniu,
 - **4)** tryb postępowania w przypadku utraty legitymacji służbowej – mając na uwadze potrzebę zabezpieczenia legitymacji służbowej przed fałszerstwem, zapewnienie właściwej identyfikacji strażaka oraz potrzebę zapewnienia jej właściwej ochrony.
 
-**Art. 37a.** Strażakowi można powierzyć pełnienie obowiązków służbowych zgodnie z jego kwalifikacjami na innym stanowisku w tej samej jednostce organizacyjnej Państwowej Straży Pożarnej na okres do 6 miesięcy w roku kalendarzowym. W okresie tym strażakowi przysługuje uposażenie przewidziane dla stanowiska, na którym powierza się pełnienie obowiązków, lecz nie niższe od dotychczasowego.
+**Art. 37a.** Strażakowi można powierzyć pełnienie obowiązków służbowych zgodnie z jego kwalifikacjami na innym stanowisku w tej samej jednostce organizacyjnej Państwowej Straży Pożarnej na okres do 6 miesięcy w roku kalendarzowym. W okresie tym strażakowi przysługuje uposażenie przewidziane dla stanowiska, na którym powierza się pełnienie obowiązków, lecz nieniższe od dotychczasowego.
 
 **Art. 37b.**
 
@@ -1035,7 +1035,7 @@ source: pdf
 
 **Art. 37p.**
 
-1. Strażaka odwołanego z oddelegowania do instytucji cywilnej przenosi się do jednostki organizacyjnej Państwowej Straży Pożarnej, w której strażak pełnił służbę przed oddelegowaniem do wykonywania zadań poza Państwową Strażą Pożarną, i mianuje na stanowisko nie niższe od zajmowanego przed oddelegowaniem, chyba że zaistniały okoliczności wymienione w art. 38 ust. 1 i 2 lub art. 43 ust. 3 pkt 4.
+1. Strażaka odwołanego z oddelegowania do instytucji cywilnej przenosi się do jednostki organizacyjnej Państwowej Straży Pożarnej, w której strażak pełnił służbę przed oddelegowaniem do wykonywania zadań poza Państwową Strażą Pożarną, i mianuje na stanowisko nieniższe od zajmowanego przed oddelegowaniem, chyba że zaistniały okoliczności wymienione w art. 38 ust. 1 i 2 lub art. 43 ust. 3 pkt 4.
 
 2. Komendant Główny Państwowej Straży Pożarnej może wyrazić zgodę na zwolnienie ze służby w Państwowej Straży Pożarnej strażaka, o którym mowa w art. 37n, ze stanowiska równorzędnego do zajmowanego w instytucji cywilnej. Nie dotyczy to strażaka, który podlega zwolnieniu ze służby na podstawie art. 43 ust. 2 pkt 3, 4 i 6 oraz ust. 3 pkt 2, 4a i 5 albo wobec którego orzeczono karę dyscyplinarną wyznaczenia na niższe stanowisko służbowe.
 
@@ -1102,9 +1102,9 @@ source: pdf
 
 **Art. 39.**
 
-1. Strażaka zawiesza się w czynnościach służbowych, na czas nie dłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo umyślne ścigane z oskarżenia publicznego lub przestępstwo skarbowe umyślne.
+1. Strażaka zawiesza się w czynnościach służbowych, na czas niedłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo umyślne ścigane z oskarżenia publicznego lub przestępstwo skarbowe umyślne.
 
-2. Strażaka można zawiesić w czynnościach służbowych, na czas nie dłuższy niż 12 miesięcy, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo nieumyślne ścigane z oskarżenia publicznego lub przestępstwo skarbowe nieumyślne albo postępowania dyscyplinarnego, jeżeli jest to celowe z uwagi na dobro postępowania lub dobro służby.
+2. Strażaka można zawiesić w czynnościach służbowych, na czas niedłuższy niż 12 miesięcy, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo nieumyślne ścigane z oskarżenia publicznego lub przestępstwo skarbowe nieumyślne albo postępowania dyscyplinarnego, jeżeli jest to celowe z uwagi na dobro postępowania lub dobro służby.
 
 3. W szczególnie uzasadnionych przypadkach okres zawieszenia w czynnościach służbowych można przedłużyć do czasu uzyskania prawomocnego wyroku sądu, chyba że zawieszenie nastąpiło z powodu wszczęcia postępowania dyscyplinarnego.
 
@@ -1274,7 +1274,7 @@ source: pdf
 - **2)** dodatkowe umundurowanie i wyposażenie specjalne;
 - **3)** woda i dodatkowa żywność w ilości wynikającej ze zwiększonego wydatku energetycznego związanego z długotrwałym charakterem działań ratowniczych prowadzonych w uciążliwych warunkach;
 - **4)** dodatkowe ubezpieczenie od następstw nieszczęśliwych wypadków, kosztów leczenia i śmierci oraz odpowiedzialności cywilnej za szkody powstałe podczas działań ratowniczych za granicą;
-- **5)** świadczenia opieki zdrowotnej, o których mowa w art. 42 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. );
+- **5)** świadczenia opieki zdrowotnej, o których mowa w art. 42 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. );
 - **6)** zaopatrzenie w leki i artykuły sanitarne;
 - **7)** badania laboratoryjne i lekarskie oraz szczepienia ochronne.
 
@@ -1307,13 +1307,13 @@ source: pdf
 2. Przepisów niniejszego rozdziału nie stosuje się do strażaków:
 
 - **1)** o których mowa w art. 37e oraz w art. 106 ust. 1;
-- **2)** wchodzących w skład służby zagranicznej w rozumieniu ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691 i 1840).
+- **2)** wchodzących w skład służby zagranicznej w rozumieniu ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788).
 
 **Art. 49i.**
 
 1. Strażak delegowany do pełnienia służby poza granicą państwa w grupie ratowniczej, o której mowa w art. 49b ust. 1 pkt 1, po powrocie do kraju podlega bezpłatnym badaniom lekarskim i psychologicznym.
 
-2. W przypadku odniesienia ran, kontuzji, urazu psychicznego lub schorzenia przez strażaka, o którym mowa w ust. 1, lub ze względu na jego stan psychofizyczny zgodnie ze wskazaniami lekarza strażak może być skierowany na bezpłatny turnus leczniczo-profilaktyczny wraz z pełnoletnim najbliższym członkiem rodziny w rozumieniu art. 4 pkt 12 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2023 r. poz. 2112 oraz z 2025 r. poz. 1180).
+2. W przypadku odniesienia ran, kontuzji, urazu psychicznego lub schorzenia przez strażaka, o którym mowa w ust. 1, lub ze względu na jego stan psychofizyczny zgodnie ze wskazaniami lekarza strażak może być skierowany na bezpłatny turnus leczniczo-profilaktyczny wraz z pełnoletnim najbliższym członkiem rodziny w rozumieniu art. 4 pkt 12 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2026 r. poz. 111).
 
 3. Turnus leczniczo-profilaktyczny trwa 14 dni kalendarzowych i obejmuje działania leczniczo-rehabilitacyjne i profilaktykę zdrowotną, w tym profilaktykę psychologiczną.
 
@@ -1519,7 +1519,7 @@ source: pdf
 
 - **1)** podjęciu przez małżonka strażaka, jego wstępnych, zstępnych pierwszego stopnia lub rodzeństwo pozostające z nim we wspólnym gospodarstwie domowym zatrudnienia lub innych czynności zarobkowych u przedsiębiorcy prowadzącego działalność gospodarczą w zakresie ochrony przeciwpożarowej polegającą na dostarczaniu wyrobów, których wykaz ustalają przepisy wydane na podstawie art. 7 ust. 14 pkt 1 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej lub świadczeniu usług podlegających sprawdzeniu w toku czynności kontrolno-rozpoznawczych, o których mowa w art. 23;
 - **2)** o posiadaniu przez osoby, o których mowa w pkt 1, w spółkach prawa handlowego prowadzących działalność w zakresie wskazanym w pkt 1 więcej niż 10 % akcji lub udziałów przedstawiających więcej niż 10 % kapitału zakładowego – w każdej z tych spółek;
-- **3)** o fakcie bycia przez osoby, o których mowa w pkt 1, wykonawcami w rozumieniu ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320 oraz z 2025 r. poz. 620, 769, 794, 1165 i 1173) na rzecz organów i jednostek podległych lub nadzorowanych przez ministra właściwego do spraw wewnętrznych.
+- **3)** o fakcie bycia przez osoby, o których mowa w pkt 1, wykonawcami w rozumieniu ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) na rzecz organów i jednostek podległych lub nadzorowanych przez ministra właściwego do spraw wewnętrznych.
 
 2. Komendant Główny Państwowej Straży Pożarnej prowadzi zbiór informacji, o których mowa w ust. 1.
 
@@ -1535,7 +1535,7 @@ source: pdf
 
 **Art. 58.**
 
-1. Strażacy mogą się zrzeszać w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440).
+1. Strażacy mogą się zrzeszać w związkach zawodowych na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549).
 
 2. Strażak pełniący służbę na stanowisku, dla którego przepisy ustawy przewidują powołanie, nie może pełnić funkcji w związkach zawodowych oraz nie podlega ochronie, o której mowa w art. 32 ustawy z dnia 23 maja 1991 r. o związkach zawodowych.
 
@@ -1555,7 +1555,7 @@ source: pdf
 
 1. Kierownik jednostki organizacyjnej Państwowej Straży Pożarnej, a w komórce organizacyjnej Komendy Głównej Państwowej Straży Pożarnej kierownik tej komórki, ma obowiązek niedopuszczenia podległego mu strażaka do służby w przypadku:
 
-- **1)** stawienia się przez niego do służby w stanie po użyciu alkoholu albo w stanie nietrzeźwości w rozumieniu art. 46 ust. 2 albo 3 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151), lub po użyciu podobnie działającego środka, pełnienia jej w takim stanie, spożywania alkoholu lub używania podobnie działającego środka w czasie służby albo
+- **1)** stawienia się przez niego do służby w stanie po użyciu alkoholu albo w stanie nietrzeźwości w rozumieniu art. 46 ust. 2 albo 3 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875), lub po użyciu podobnie działającego środka, pełnienia jej w takim stanie, spożywania alkoholu lub używania podobnie działającego środka w czasie służby albo
 - **2)** uzasadnionego podejrzenia, że zachodzą okoliczności, o których mowa w pkt 1.
 
 2. W przypadku gdy niedopuszczenie strażaka do służby, o którym mowa w ust. 1, dotyczy kierownika jednostki organizacyjnej Państwowej Straży Pożarnej, obowiązki związane z niedopuszczeniem go do służby realizuje jego przełożony.
@@ -1601,7 +1601,7 @@ source: pdf
 11. W przypadku poddania strażaka badaniu w celu, o którym mowa w ust. 4, niedopuszczenie do służby trwa do czasu uzyskania wyniku badania wykluczającego w odniesieniu do strażaka poddanego badaniu:
 
 - **1)** stan nietrzeźwości albo stan po użyciu alkoholu lub
-- **2)** obecność w organizmie środka działającego podobnie do alkoholu – nie dłużej jednak niż do końca wykonywania zadań służbowych w ramach pełnionej służby wynikającego z obowiązującego rozkładu czasu służby.
+- **2)** obecność w organizmie środka działającego podobnie do alkoholu – niedłużej jednak niż do końca wykonywania zadań służbowych w ramach pełnionej służby wynikającego z obowiązującego rozkładu czasu służby.
 
 12. W przypadku niedopuszczenia strażaka do służby, o którym mowa w ust. 1, do uposażenia strażaka za ten okres stosuje się odpowiednio przepisy art. 105f ust. 1 i 4 oraz art. 109 ust. 1–3.
 
@@ -1633,7 +1633,7 @@ source: pdf
 
 **Art. 59d.**
 
-1. W przypadku wystąpienia lub możliwości wystąpienia na stanowisku służbowym szkodliwego biologicznego czynnika chorobotwórczego, przeciw któremu jest dostępna szczepionka, strażak może poddać się szczepieniom ochronnym, o których mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897) oraz przepisach wykonawczych wydanych na jej podstawie.
+1. W przypadku wystąpienia lub możliwości wystąpienia na stanowisku służbowym szkodliwego biologicznego czynnika chorobotwórczego, przeciw któremu jest dostępna szczepionka, strażak może poddać się szczepieniom ochronnym, o których mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791) oraz przepisach wykonawczych wydanych na jej podstawie.
 
 2. (uchylony)
 
@@ -1641,7 +1641,7 @@ source: pdf
 
 **Art. 60a.**
 
-1. Jeżeli strażak zwolniony ze służby nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego strażakowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ).
+1. Jeżeli strażak zwolniony ze służby nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego strażakowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 2. Przez uposażenie stanowiące podstawę wymiaru składek na ubezpieczenia emerytalne i rentowe, o którym mowa w ust. 1, rozumie się:
 
@@ -1651,7 +1651,7 @@ source: pdf
 
 3. Składki przekazuje się również w przypadku, gdy strażak spełnia jedynie warunki do nabycia prawa do policyjnej renty inwalidzkiej. Przekazanie składek następuje na wniosek strażaka.
 
-4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i 1159).
+4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 5. Przy obliczaniu kwoty należnych składek, waloryzowanych na podstawie ust. 4, stosuje się odpowiednio art. 19 ust. 1 oraz art. 22 ust. 1 pkt 1 i 2 ustawy o systemie ubezpieczeń społecznych.
 
@@ -1694,7 +1694,7 @@ source: pdf
 
 7. Strażakowi przysługuje ryczałt za pranie chemiczne umundurowania wydanego w naturze.
 
-8. Strażak zwolniony ze służby jest obowiązany zwrócić pobraną nienależną część równoważnika pieniężnego w zamian za umundurowanie, chyba że zwolnienie nastąpiło z tytułu nabycia prawa do emerytury lub renty na podstawie ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871).
+8. Strażak zwolniony ze służby jest obowiązany zwrócić pobraną nienależną część równoważnika pieniężnego w zamian za umundurowanie, chyba że zwolnienie nastąpiło z tytułu nabycia prawa do emerytury lub renty na podstawie ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).
 
 9. Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw finansów publicznych określi, w drodze rozporządzenia:
 
@@ -1789,7 +1789,7 @@ source: pdf
 
 1. Za członków rodziny strażaka uprawnionych do świadczeń przewidzianych w art. 63, 65 i 66 uważa się małżonka i dzieci.
 
-2. Za dzieci uważa się dzieci własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej, pozostające na utrzymaniu strażaka, nie dłużej jednak niż do dnia zawarcia przez nie związku małżeńskiego, które:
+2. Za dzieci uważa się dzieci własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej, pozostające na utrzymaniu strażaka, niedłużej jednak niż do dnia zawarcia przez nie związku małżeńskiego, które:
 
 - **1)** nie ukończyły 18. roku życia, a w przypadku uczęszczania do szkoły lub odbywania studiów w uczelni – 26. roku życia albo
 - **2)** stały się całkowicie niezdolne do pracy lub niezdolne do samodzielnej egzystencji przed osiągnięciem wieku określonego w pkt 1.
@@ -1798,7 +1798,7 @@ source: pdf
 
 **Art. 69.**
 
-1. Strażakowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z wyjątkiem art. 186 i art. 188 1 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Strażakowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 1a. Jeżeli oboje rodzice lub opiekunowie są strażakami albo jedno z nich jest strażakiem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -1869,7 +1869,7 @@ source: pdf
 
 2. Prawo do urlopu, o którym mowa w ust. 1, nie przysługuje strażakowi posiadającemu status weterana poszkodowanego uprawnionemu do urlopu wypoczynkowego i dodatkowych urlopów wypoczynkowych, z wyłączeniem dodatkowego urlopu wypoczynkowego z tytułu pełnienia służby w warunkach szkodliwych dla zdrowia lub uciążliwych, w wymiarze przekraczającym 26 dni.
 
-3. Prawo do pierwszego urlopu, o którym mowa w ust. 1, powstaje z dniem, w którym decyzja administracyjna o przyznaniu statusu weterana poszkodowanego stała się ostateczna, przy czym realizacja tego prawa może nastąpić nie wcześniej niż z dniem przedstawienia przez strażaka tej decyzji przełożonemu właściwemu do mianowania lub powołania.
+3. Prawo do pierwszego urlopu, o którym mowa w ust. 1, powstaje z dniem, w którym decyzja administracyjna o przyznaniu statusu weterana poszkodowanego stała się ostateczna, przy czym realizacja tego prawa może nastąpić niewcześniej niż z dniem przedstawienia przez strażaka tej decyzji przełożonemu właściwemu do mianowania lub powołania.
 
 4. Urlop, o którym mowa w ust. 1, wykorzystuje się w całości w roku kalendarzowym, w którym strażak ma do niego prawo, w terminie uzgodnionym z właściwym przełożonym.
 
@@ -1914,7 +1914,7 @@ source: pdf
 
 - **1)** do 21 dni – w ostatnim roku studiów pierwszego lub drugiego stopnia;
 - **2)** do 7 dni – w ostatnim semestrze nauki w szkołach policealnych oraz na studiach podyplomowych na przygotowanie i złożenie egzaminu końcowego lub pracy końcowej, egzaminu dyplomowego lub pracy dyplomowej – jeżeli przewiduje to właściwy program;
-- **3)** jednego dnia na egzamin z każdego przedmiotu, który zgodnie z właściwym programem kończy się egzaminem, jednak nie więcej niż 6 dni w okresie roku szkolnego lub roku akademickiego.
+- **3)** jednego dnia na egzamin z każdego przedmiotu, który zgodnie z właściwym programem kończy się egzaminem, jednak niewięcej niż 6 dni w okresie roku szkolnego lub roku akademickiego.
 
 4. Urlopu szkoleniowego nie udziela się na złożenie egzaminu poprawkowego, egzaminu komisyjnego oraz na poprawienie lub ponowne przygotowanie pracy końcowej lub pracy dyplomowej odrzuconej przez promotora.
 
@@ -1968,7 +1968,7 @@ source: pdf
 
 **Art. 72a.**
 
-1. W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą, z zastrzeżeniem ust. 3, stosuje się odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501 i 1083).
+1. W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą, z zastrzeżeniem ust. 3, stosuje się odpowiednio przepisy wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123).
 
 2. (uchylony)
 
@@ -2075,7 +2075,7 @@ source: pdf
     - **h)** funkcjonariuszem Służby Kontrwywiadu Wojskowego,
     - **i)** żołnierzem Sił Zbrojnych Rzeczypospolitej Polskiej – otrzymał przydział lokalu mieszkalnego albo kwatery tymczasowej na podstawie przepisów obowiązujących w tych służbach, jeżeli małżonkowie pełnią służbę w tej samej miejscowości albo w miejscowości, o której mowa w art. 82a ust. 1 pkt 1 albo 2.
 
-12. Rozstrzygnięcie o przyznaniu świadczenia mieszkaniowego przez podmiot, o którym mowa w art. 74b ust. 1, w całości uwzględniające wniosek strażaka, następuje w postępowaniu uproszczonym, o którym mowa w dziale II rozdziale 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769). Przepisów o milczącym załatwieniu sprawy nie stosuje się.
+12. Rozstrzygnięcie o przyznaniu świadczenia mieszkaniowego przez podmiot, o którym mowa w art. 74b ust. 1, w całości uwzględniające wniosek strażaka, następuje w postępowaniu uproszczonym, o którym mowa w dziale II rozdziale 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691). Przepisów o milczącym załatwieniu sprawy nie stosuje się.
 
 13. Rozstrzygnięcie o przyznaniu miejsca w internacie albo kwatery internatowej następuje w drodze skierowania strażaka do miejsca w internacie albo kwatery internatowej przez podmiot, o którym mowa w art. 74b ust. 1.
 
@@ -2166,7 +2166,7 @@ source: pdf
     - **b)** nieposiadającemu członków rodziny, o których mowa w art. 75, przysługują dwie normy zaludnienia, a w przypadku pełnienia służby na stanowisku służbowym: Komendant Główny Państwowej Straży Pożarnej, zastępca Komendanta Głównego Państwowej Straży Pożarnej, dyrektor biura Komendy Głównej Państwowej Straży Pożarnej, komendant wojewódzki Państwowej Straży Pożarnej, zastępca komendanta wojewódzkiego Państwowej Straży Pożarnej, Rektor-Komendant Akademii Pożarniczej, zastępca Rektora-Komendanta Akademii Pożarniczej, komendant szkoły Państwowej Straży Pożarnej, dyrektor instytutu badawczego Państwowej Straży Pożarnej, Dyrektor Centralnego Muzeum Pożarnictwa – jedna dodatkowa norma zaludnienia,
     - **c)** pozostającemu w związku małżeńskim, który nie posiada dzieci, o których mowa w art. 67 ust. 2, przysługuje jedna dodatkowa norma zaludnienia;
 
-- **3)** w przypadku prowadzenia przez strażaka jednoosobowego gospodarstwa domowego norma zaludnienia wynosi nie mniej niż 20 m .
+- **3)** w przypadku prowadzenia przez strażaka jednoosobowego gospodarstwa domowego norma zaludnienia wynosi niemniej niż 20 m .
 
 6. Powierzchnią mieszkalną jest powierzchnia pokoi.
 
@@ -2203,7 +2203,7 @@ source: pdf
 
 8. Umowa najmu, o której mowa w ust. 1, ulega rozwiązaniu z chwilą uprawomocnienia się decyzji o opróżnieniu przydzielonego lokalu mieszkalnego albo przydzielonej kwatery tymczasowej albo wygaśnięcia decyzji o ich przydziale.
 
-9. W sprawach wynikających ze wzajemnych praw i obowiązków najemcy i wynajmującego oraz w innych przypadkach nieuregulowanych w niniejszej ustawie do najmu lokali mieszkalnych i kwater tymczasowych mają zastosowanie przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172) oraz ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725).
+9. W sprawach wynikających ze wzajemnych praw i obowiązków najemcy i wynajmującego oraz w innych przypadkach nieuregulowanych w niniejszej ustawie do najmu lokali mieszkalnych i kwater tymczasowych mają zastosowanie przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) oraz ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725).
 
 10. Sprawy sporne wynikające ze stosunku najmu lokali mieszkalnych oraz kwater tymczasowych rozstrzygają sądy powszechne.
 
@@ -2229,7 +2229,7 @@ source: pdf
 
 7. Zawieszenie wypłaty świadczenia mieszkaniowego następuje w drodze decyzji administracyjnej.
 
-8. W przypadku przydziału lokalu mieszkalnego albo kwatery tymczasowej świadczenie mieszkaniowe przysługuje do dnia protokolarnego przekazania lokalu mieszkalnego albo kwatery tymczasowej, nie dłużej jednak niż do ostatniego dnia miesiąca, w którym decyzja o przydziale lokalu mieszkalnego albo kwatery tymczasowej stała się ostateczna.
+8. W przypadku przydziału lokalu mieszkalnego albo kwatery tymczasowej świadczenie mieszkaniowe przysługuje do dnia protokolarnego przekazania lokalu mieszkalnego albo kwatery tymczasowej, niedłużej jednak niż do ostatniego dnia miesiąca, w którym decyzja o przydziale lokalu mieszkalnego albo kwatery tymczasowej stała się ostateczna.
 
 9. Strażakowi, o którym mowa w art. 74 ust. 1, który ponosi koszty zakwaterowania w internacie albo kwaterze internatowej, przysługuje świadczenie mieszkaniowe.
 
@@ -2245,12 +2245,12 @@ source: pdf
 
 1. Strażakowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 80b ust. 1 pkt 2, oraz:
 
-- **1)** oddelegowanemu do wykonywania zadań poza Państwową Strażą Pożarną w kraju oraz przeniesionemu do dyspozycji przełożonego właściwego w sprawach osobowych na okres zwolnienia z obowiązku wykonywania zadań służbowych, udzielonego na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440) – świadczenie mieszkaniowe przyznaje się w wysokości określonej dla miejscowości właściwej ze względu na miejsce oddelegowania do wykonywania zadań służbowych poza Państwową Strażą Pożarną lub dla miejscowości właściwej ze względu na miejsce działalności zarządu zakładowej organizacji związkowej, w którym strażak pełni funkcję na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych;
+- **1)** oddelegowanemu do wykonywania zadań poza Państwową Strażą Pożarną w kraju oraz przeniesionemu do dyspozycji przełożonego właściwego w sprawach osobowych na okres zwolnienia z obowiązku wykonywania zadań służbowych, udzielonego na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych – świadczenie mieszkaniowe przyznaje się w wysokości określonej dla miejscowości właściwej ze względu na miejsce oddelegowania do wykonywania zadań służbowych poza Państwową Strażą Pożarną lub dla miejscowości właściwej ze względu na miejsce działalności zarządu zakładowej organizacji związkowej, w którym strażak pełni funkcję na zasadach określonych w ustawie z dnia 23 maja 1991 r. o związkach zawodowych;
 - **2)** przeniesionemu do dyspozycji przełożonego, oddelegowanemu do pełnienia służby lub wykonywania zadań poza granicami kraju oraz delegowanemu do realizacji zadań poza granicami państwa w grupie ratowniczej – świadczenie mieszkaniowe przyznaje się w wysokości określonej dla miejscowości, w której pełnił służbę na jeden dzień przed przeniesieniem do dyspozycji lub delegowaniem.
 
 2. Strażakowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 80b ust. 1 pkt 2, świadczenie mieszkaniowe przysługuje od dnia złożenia wniosku do dnia zakończenia pełnienia służby w danej miejscowości, określonej w akcie mianowania wydanym przez przełożonego właściwego w sprawach osobowych i jest wypłacane za miesiąc kalendarzowy w terminie do końca każdego miesiąca następującego po miesiącu, w którym nastąpiło rozstrzygnięcie, o którym mowa w art. 74 ust. 12.
 
-3. Strażakowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 80b ust. 1 pkt 2, delegowanemu do czasowego pełnienia służby w innej miejscowości na okres nie dłuższy niż 6 miesięcy świadczenie mieszkaniowe przysługuje w dotychczasowej wysokości.
+3. Strażakowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 80b ust. 1 pkt 2, delegowanemu do czasowego pełnienia służby w innej miejscowości na okres niedłuższy niż 6 miesięcy świadczenie mieszkaniowe przysługuje w dotychczasowej wysokości.
 
 4. Strażakowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 80b ust. 1 pkt 2, delegowanemu do czasowego pełnienia służby w innej miejscowości na okres dłuższy niż 6 miesięcy świadczenie mieszkaniowe przysługuje w wysokości określonej dla miejsca pełnienia służby właściwego ze względu na miejsce delegowania strażaka.
 
@@ -2275,22 +2275,22 @@ source: pdf
 
 2. Decyzję o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej wydaje się w stosunku do wszystkich osób zamieszkałych w tym lokalu albo tej kwaterze.
 
-3. W przypadku wydania decyzji o opróżnieniu lokalu mieszkalnego osoba, której ona dotyczy, opróżnia lokal mieszkalny w terminie nie dłuższym niż 3 miesiące od dnia, w którym decyzja ta stała się ostateczna.
+3. W przypadku wydania decyzji o opróżnieniu lokalu mieszkalnego osoba, której ona dotyczy, opróżnia lokal mieszkalny w terminie niedłuższym niż 3 miesiące od dnia, w którym decyzja ta stała się ostateczna.
 
-4. W przypadku wydania decyzji o opróżnieniu kwatery tymczasowej osoba, której ona dotyczy, opróżnia kwaterę tymczasową w terminie nie dłuższym niż 30 dni od dnia, w którym decyzja ta stała się ostateczna.
+4. W przypadku wydania decyzji o opróżnieniu kwatery tymczasowej osoba, której ona dotyczy, opróżnia kwaterę tymczasową w terminie niedłuższym niż 30 dni od dnia, w którym decyzja ta stała się ostateczna.
 
 5. W sprawach opróżnienia lokalu mieszkalnego albo kwatery tymczasowej zajmowanych przez:
 
 - **1)** kobietę w ciąży,
 - **2)** małoletniego,
-- **3)** osobę niepełnosprawną, o której mowa w art. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913 i 1301), lub ubezwłasnowolnioną oraz osobę sprawującą nad taką osobą opiekę i wspólnie z nią zamieszkałą,
-- **4)** obłożnie chorego, który dysponuje dokumentem urzędowym lub zaświadczeniem lekarskim stwierdzającym stan zdrowia, w którym chory bez narażenia życia lub zdrowia nie może prowadzić normalnej egzystencji, wydanym nie wcześniej niż miesiąc przed dniem wszczęcia postępowania o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej,
+- **3)** osobę niepełnosprawną, o której mowa w art. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102), lub ubezwłasnowolnioną oraz osobę sprawującą nad taką osobą opiekę i wspólnie z nią zamieszkałą,
+- **4)** obłożnie chorego, który dysponuje dokumentem urzędowym lub zaświadczeniem lekarskim stwierdzającym stan zdrowia, w którym chory bez narażenia życia lub zdrowia nie może prowadzić normalnej egzystencji, wydanym niewcześniej niż miesiąc przed dniem wszczęcia postępowania o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej,
 - **5)** emeryta lub rencistę spełniającego kryteria otrzymania świadczenia z pomocy społecznej,
 - **6)** osobę posiadającą status bezrobotnego spełniającą kryteria otrzymania świadczenia z pomocy społecznej – wraz z osobami wspólnie zamieszkującymi, nie wydaje się decyzji o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej, chyba że mogą zamieszkać w innym lokalu mieszkalnym albo w domu, a w przypadku, w którym jedną z osób, wobec których wydaje się decyzję o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej jest strażak, mogą zamieszkać w miejscowości, w której pełni on służbę, albo w miejscowości, o której mowa w art. 82a ust. 1 pkt 1 albo 2, w innym lokalu mieszkalnym albo w domu.
 
 6. W przypadku, o którym mowa w ust. 5, organ właściwy do wydania decyzji o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej kieruje do sądu powszechnego pozew o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej. Przepisy art. 14 ust. 1–5 i 6a, art. 15, art. 17 i art. 18 ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego stosuje się odpowiednio.
 
-7. Opróżnienia lokalu mieszkalnego albo kwatery tymczasowej, z wyjątkiem przypadku, o którym mowa w ust. 6, dokonuje się w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302).
+7. Opróżnienia lokalu mieszkalnego albo kwatery tymczasowej, z wyjątkiem przypadku, o którym mowa w ust. 6, dokonuje się w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 **Art. 82.**
 
@@ -2331,7 +2331,7 @@ source: pdf
 
 7. W przypadku zmiany miejsca zamieszkania albo miejscowości, w której strażak, o którym mowa w ust. 1, pełni służbę, składa on nowy wniosek.
 
-8. Strażak, o którym mowa w ust. 1, informuje niezwłocznie, jednak nie później niż w terminie 30 dni, licząc od dnia powstania zmiany, przełożonego właściwego w sprawach osobowych o każdym zdarzeniu mającym wpływ na uprawnienia do otrzymywania zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której strażak pełni służbę.
+8. Strażak, o którym mowa w ust. 1, informuje niezwłocznie, jednak niepóźniej niż w terminie 30 dni, licząc od dnia powstania zmiany, przełożonego właściwego w sprawach osobowych o każdym zdarzeniu mającym wpływ na uprawnienia do otrzymywania zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której strażak pełni służbę.
 
 9. Zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której strażak pełni służbę, nie wypłaca się za okresy, o których mowa w art. 97e ust. 9 – proporcjonalnie do tych okresów, przyjmując, że za każdy dzień wykonywania czynności służbowych ustala się 1/21 części miesięcznego zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której pełni służbę.
 
@@ -2394,7 +2394,7 @@ source: pdf
 
 - **1)** okresy służby w: Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Biurze Ochrony Rządu, Służbie Ochrony Państwa, Służbie Celnej, Służbie Celno-Skarbowej lub Służbie Więziennej;
 - **2)** okresy traktowane jako równorzędne ze służbą w Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Straży Granicznej, Straży Marszałkowskiej, Biurze Ochrony Rządu, Służbie Ochrony Państwa, Państwowej Straży Pożarnej lub w Służbie Więziennej, wymienione w art. 13 ust. 1 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin;
-- **3)** okresy pracy wykonywanej w wymiarze czasu pracy nie niższym niż połowa obowiązującego w danym zawodzie lub na danym stanowisku;
+- **3)** okresy pracy wykonywanej w wymiarze czasu pracy nieniższym niż połowa obowiązującego w danym zawodzie lub na danym stanowisku;
 - **4)** inne okresy, jeżeli z mocy odrębnych przepisów podlegają one wliczeniu do okresu pracy, od którego zależą uprawnienia pracownicze.
 
 5. Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw pracy określi, w drodze rozporządzenia:
@@ -2450,7 +2450,7 @@ source: pdf
 - **5c)** świadczenie za długoletnią służbę;
 - **6)** świadczenia związane ze zwolnieniem ze służby;
 - **7)** świadczenie pieniężne w zamian za wyżywienie;
-- **8)** świadczenie teleinformatyczne, o którym mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1662, z 2025 r. poz. 1017 oraz z 2026 r. poz. 252), zwane dalej „świadczeniem teleinformatycznym”.
+- **8)** świadczenie teleinformatyczne, o którym mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1662, z 2025 r. poz. 1017 oraz z 2026 r. poz. 252 i 815), zwane dalej „świadczeniem teleinformatycznym”.
 
 2. W razie śmierci strażaka lub członka jego rodziny, przysługują:
 
@@ -2491,12 +2491,12 @@ source: pdf
 
 - **1)** korzystał z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego;
 - **1a)** korzystał ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
-- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka strażaka, zgodnie z przepisami wydanymi na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka strażaka, zgodnie z przepisami wydanymi na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **1c)** korzystał ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** został zwolniony ze służby w związku z nabyciem uprawnień do emerytury lub renty albo na podstawie art. 43 ust. 3 pkt 4 i 6;
 - **3)** zmarł albo został uznany za zaginionego.
 
-6. Nagrodę roczną obniża się strażakowi nie mniej niż o 50 %, w przypadkach:
+6. Nagrodę roczną obniża się strażakowi niemniej niż o 50 %, w przypadkach:
 
 - **1)** popełnienia przestępstwa lub przestępstwa skarbowego stwierdzonego prawomocnym orzeczeniem sądu;
 - **2)** naruszenia dyscypliny służbowej, stwierdzonego prawomocnym orzeczeniem komisji dyscyplinarnej;
@@ -2571,7 +2571,7 @@ source: pdf
 
 1. Rekompensata pieniężna, o której mowa w art. 93 ust. 1 pkt 4a, za jedną godzinę służby stanowi 1/172 średniego miesięcznego uposażenia zasadniczego wraz z dodatkami o charakterze stałym należnego strażakowi w okresie rozliczeniowym. Za okres rozliczeniowy uważa się terminy od dnia 1 stycznia do dnia 30 czerwca danego roku oraz od dnia 1 lipca do dnia 31 grudnia danego roku. Łączny czas służby przekraczający normę w danym okresie rozliczeniowym zaokrągla się w górę do pełnej godziny.
 
-2. Należną rekompensatę pieniężną wypłaca się do końca kwartału następującego po okresie rozliczeniowym, lecz nie później niż w dniu zwolnienia ze służby.
+2. Należną rekompensatę pieniężną wypłaca się do końca kwartału następującego po okresie rozliczeniowym, lecz niepóźniej niż w dniu zwolnienia ze służby.
 
 **Art. 97d.** Strażakom pełniącym służbę na stanowiskach nauczycieli akademickich przysługuje wynagrodzenie za godziny ponadwymiarowe, o których mowa w art. 35 ust. 12, w wysokości i na warunkach określonych dla nauczycieli akademickich w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce.
 
@@ -2579,7 +2579,7 @@ source: pdf
 
 1. Strażakowi przyznaje się świadczenie motywacyjne po osiągnięciu:
 
-- **1)** 25 lat służby, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo
+- **1)** 25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie, albo
 - **2)** 28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie.
 
 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:
@@ -2588,7 +2588,7 @@ source: pdf
 - **2)** służby w Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Służbie Celnej, Służbie Celno-Skarbowej i Służbie Więziennej;
 - **3)** traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin.
 
-3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego przełożony, o którym mowa w art. 32 ust. 1, wydaje nie później niż w terminie 30 dni po osiągnięciu przez strażaka stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
+3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego przełożony, o którym mowa w art. 32 ust. 1, wydaje niepóźniej niż w terminie 30 dni po osiągnięciu przez strażaka stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
 
 4. Przed wydaniem decyzji o przyznaniu świadczenia motywacyjnego strażak podlega opiniowaniu służbowemu na zasadach, o których mowa w art. 36a, jeżeli od dnia wydania ostatniej opinii o tym strażaku upłynęły co najmniej 3 miesiące.
 
@@ -2624,13 +2624,13 @@ source: pdf
 
 1. Strażakowi przysługuje świadczenie za długoletnią służbę w wysokości 5 % należnego uposażenia zasadniczego po osiągnięciu 15 lat służby.
 
-2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, nie więcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem strażaka ze służby, z jego śmiercią lub zaginięciem.
+2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, niewięcej jednak niż do wysokości 15 % po 25 latach służby, i wypłaca się do dnia rozwiązania stosunku służbowego w związku ze zwolnieniem strażaka ze służby, z jego śmiercią lub zaginięciem.
 
 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 90 ust. 1 oraz art. 97e ust. 2.
 
 **Art. 97g.**
 
-1. Strażakowi wykonującemu zadania z zakresu cyberbezpieczeństwa, o których mowa w art. 26, art. 42 ust. 1, art. 44 ust. 1, art. 62 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20 i 252), lub w zakresie zapewnienia cyberbezpieczeństwa w Państwowej Straży Pożarnej przyznaje się na okres ich wykonywania świadczenie teleinformatyczne.
+1. Strażakowi wykonującemu zadania z zakresu cyberbezpieczeństwa, o których mowa w art. 26, art. 42 ust. 1, art. 44 ust. 1, art. 62 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252, 815, 1003 i 1206), lub w zakresie zapewnienia cyberbezpieczeństwa w Państwowej Straży Pożarnej przyznaje się na okres ich wykonywania świadczenie teleinformatyczne.
 
 2. Do ustalenia wysokości świadczenia teleinformatycznego stosuje się przepisy wydane na podstawie art. 8 ust. 1 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa.
 
@@ -2678,7 +2678,7 @@ source: pdf
 
 2. Strażakowi uprawnionemu do świadczenia określonego w ust. 1, który nabył prawo do zaopatrzenia emerytalnego, przysługuje prawo wyboru jednego z tych świadczeń.
 
-3. Strażakowi zwolnionemu ze służby na podstawie art. 43 ust. 3 pkt 4 i 5, który z powodu nadal trwającej choroby nie może podjąć zatrudnienia, wypłaca się co miesiąc świadczenie pieniężne określone w ust. 1 przez okres choroby, nie dłużej jednak niż przez okres 3 miesięcy, chyba że wcześniej komisja lekarska wydała orzeczenie o inwalidztwie, stanowiące podstawę do ustalenia prawa do renty inwalidzkiej.
+3. Strażakowi zwolnionemu ze służby na podstawie art. 43 ust. 3 pkt 4 i 5, który z powodu nadal trwającej choroby nie może podjąć zatrudnienia, wypłaca się co miesiąc świadczenie pieniężne określone w ust. 1 przez okres choroby, niedłużej jednak niż przez okres 3 miesięcy, chyba że wcześniej komisja lekarska wydała orzeczenie o inwalidztwie, stanowiące podstawę do ustalenia prawa do renty inwalidzkiej.
 
 **Art. 102.** Odprawa, o której mowa w art. 99, a także świadczenia określone w art. 101 nie przysługują strażakowi, który bezpośrednio po zwolnieniu ze służby został przyjęty do zawodowej służby wojskowej lub do innej służby, w której przysługuje prawo do takich świadczeń.
 
@@ -2687,7 +2687,7 @@ source: pdf
 1. W razie śmierci strażaka, niezależnie od odprawy pośmiertnej, o której mowa w art. 100, przysługuje zasiłek pogrzebowy w wysokości:
 
 - **1)** 7000 zł, jeżeli koszty pogrzebu ponosi małżonek, dzieci, wnuki, rodzeństwo lub rodzice;
-- **2)** kosztów rzeczywiście poniesionych, nie wyższych jednak od wysokości określonej w pkt 1, jeżeli koszty pogrzebu ponosi inna osoba.
+- **2)** kosztów rzeczywiście poniesionych, niewyższych jednak od wysokości określonej w pkt 1, jeżeli koszty pogrzebu ponosi inna osoba.
 
 2. Jeżeli śmierć strażaka nastąpiła na skutek wypadku pozostającego w związku z udziałem w akcji ratowniczej, koszty pogrzebu pokrywa się ze środków właściwej jednostki organizacyjnej Państwowej Straży Pożarnej.
 
@@ -2697,8 +2697,8 @@ source: pdf
 
 1. W razie śmierci członka rodziny strażakowi przysługuje zasiłek pogrzebowy w wysokości:
 
-- **1)** 7000 zł, jeżeli koszty pogrzebu ponosi strażak
-- **2)** kosztów rzeczywiście poniesionych, nie wyższych jednak od kwoty określonej w pkt 1, jeżeli koszty pogrzebu ponosi inna osoba.
+- **1)** 7000 zł, jeżeli koszty pogrzebu ponosi strażak;
+- **2)** kosztów rzeczywiście poniesionych, niewyższych jednak od kwoty określonej w pkt 1, jeżeli koszty pogrzebu ponosi inna osoba.
 
 2. Za członka rodziny strażaka, o którym mowa w ust. 1, uważa się:
 
@@ -2731,13 +2731,13 @@ source: pdf
 
 2. Miesięczne uposażenie strażaka za okres ustalony przepisami ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 105 ust. 1.
 
-3. Strażak – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
+3. Strażak – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
 
-4. Strażak, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
+4. Strażak, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, strażak – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, strażak – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej strażakowi – ojcu dziecka, o której mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wynosi 70 % uposażenia, o którym mowa w art. 105 ust. 1.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej strażakowi – ojcu dziecka, o której mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wynosi 70 % uposażenia, o którym mowa w art. 105 ust. 1.
 
 7. W przypadku niewykorzystania przez strażaka ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 105 ust. 1.
 
@@ -2745,7 +2745,7 @@ source: pdf
 
 9. Jednorazowe wyrównanie uposażenia, o którym mowa w ust. 8, następuje na wniosek strażaka.
 
-10. W przypadku gdy wysokość uposażenia strażaka, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1‒4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208), kwotę uposażenia strażaka, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
+10. W przypadku gdy wysokość uposażenia strażaka, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1‒4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240), kwotę uposażenia strażaka, pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, podwyższa się do wysokości świadczenia rodzicielskiego.
 
 **Art. 105b.**
 
@@ -2757,12 +2757,11 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka strażaka, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka strażaka, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym ze strażakiem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka strażaka, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka strażaka, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka strażaka lub rodzica dziecka strażaka, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka strażaka lub rodzica dziecka strażaka, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
-3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres nie dłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres nie dłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
+3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres niedłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres niedłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
 
 4. Przepis ust. 3 stosuje się bez względu na liczbę dzieci i innych członków rodziny wymagających opieki.
 
@@ -2827,9 +2826,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, strażak traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy strażak w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia strażaka, o którym mowa w art. 105c pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko strażaka, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy strażak w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia strażaka, o którym mowa w art. 105c pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko strażaka, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia strażaka, o którym mowa w art. 105c pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko strażaka, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia strażaka, o którym mowa w art. 105c pkt 3, przeprowadza osoba upoważniona przez przełożonego strażaka.
 
@@ -2868,7 +2865,7 @@ source: pdf
 
 2. Środki finansowe, o których mowa w ust. 1, zwiększają fundusz nagród i zapomóg strażaków.
 
-3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego nie krócej niż miesiąc kalendarzowy i nie dłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń strażaków.
+3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego niekrócej niż miesiąc kalendarzowy i niedłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń strażaków.
 
 **Art. 105h.** Zmniejszenia wysokości uposażenia zasadniczego wraz z dodatkami o charakterze stałym za okres przebywania na zwolnieniu lekarskim nie uwzględnia się przy ustalaniu podstawy wymiaru świadczeń, o których mowa w art. 93 ust. 1 pkt 1, 3, 4a i 6, art. 100 ust. 1 oraz art. 101 ust. 1.
 
@@ -3031,9 +3028,9 @@ source: pdf
 
 1. Strażak po odbyciu służby kandydackiej zostaje mianowany strażakiem na stałe.
 
-2. Strażaka, po zakończeniu nauki w ramach służby kandydackiej, Komendant Główny Państwowej Straży Pożarnej kieruje do służby stałej we wskazanej jednostce organizacyjnej Państwowej Straży Pożarnej. Decyzja o skierowaniu do służby stałej określa w szczególności datę rozpoczęcia tej służby w terminie nie dłuższym niż 3 miesiące od dnia zakończenia nauki.
+2. Strażaka, po zakończeniu nauki w ramach służby kandydackiej, Komendant Główny Państwowej Straży Pożarnej kieruje do służby stałej we wskazanej jednostce organizacyjnej Państwowej Straży Pożarnej. Decyzja o skierowaniu do służby stałej określa w szczególności datę rozpoczęcia tej służby w terminie niedłuższym niż 3 miesiące od dnia zakończenia nauki.
 
-3. Zakończenie służby kandydackiej następuje z dniem mianowania na stałe, nie później jednak niż z upływem 3 miesięcy od dnia zakończenia nauki.
+3. Zakończenie służby kandydackiej następuje z dniem mianowania na stałe, niepóźniej jednak niż z upływem 3 miesięcy od dnia zakończenia nauki.
 
 4. Wobec strażaka w służbie kandydackiej, w okresie od dnia zakończenia nauki w szkole Państwowej Straży Pożarnej do dnia mianowania na stałe, nie mają zastosowania przepisy art. 113 ust. 1–3.
 
@@ -3075,7 +3072,7 @@ source: pdf
 
 **Art. 118.**
 
-1. Za przewinienie dyscyplinarne mniejszej wagi, nieuzasadniające wszczęcia postępowania dyscyplinarnego, przełożony dyscyplinarny może wymierzyć karę upomnienia na piśmie, nie później jednak niż przed upływem 3 miesięcy od powzięcia wiadomości o przewinieniu.
+1. Za przewinienie dyscyplinarne mniejszej wagi, nieuzasadniające wszczęcia postępowania dyscyplinarnego, przełożony dyscyplinarny może wymierzyć karę upomnienia na piśmie, niepóźniej jednak niż przed upływem 3 miesięcy od powzięcia wiadomości o przewinieniu.
 
 2. Od kary upomnienia wymierzonej przez przełożonego dyscyplinarnego przysługuje ukaranemu odwołanie do właściwej komisji dyscyplinarnej. W takim przypadku komisja nie może orzec na niekorzyść ukaranego.
 
@@ -3292,7 +3289,7 @@ source: pdf
 
 6. Opiekun psa służbowego, opiekun psa służbowego wycofanego z użycia, opiekun psa kontraktowego, opiekun psa kontraktowego wycofanego z użycia, który przez okres co najmniej 5 lat trwania kontraktu był używany w Państwowej Straży Pożarnej, oraz organizacja, o której mowa w art. 124q ust. 9, są obowiązani do proporcjonalnego zwrotu wypłaconego ryczałtu na pokrycie kosztów wyżywienia zwierzęcia w przypadku:
 
-- **1)** padnięcia albo konieczności bezzwłocznego uśmiercenia zwierzęcia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580);
+- **1)** padnięcia albo konieczności bezzwłocznego uśmiercenia zwierzęcia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005);
 - **2)** odebrania psa służbowego lub psa służbowego wycofanego z użycia, o którym mowa w art. 124y ust. 1;
 - **3)** utraty lub zaginięcia zwierzęcia;
 - **4)** rezygnacji ze sprawowania opieki nad zwierzęciem;
@@ -3389,7 +3386,7 @@ source: pdf
 - **13)** tryb pokrywania kosztów zabiegów profilaktycznych i kosztów leczenia, w tym kosztów lekarstw, psa służbowego, psa służbowego wycofanego z użycia, psa kontraktowego i psa kontraktowego wycofanego z użycia, który przez okres co najmniej 5 lat trwania kontraktu był używany w Państwowej Straży Pożarnej,
 - **14)** sposób sprawowania nadzoru oraz dokumentowania wykonywania czynności związanych z nadzorem nad psami służbowymi, psami służbowymi wycofanymi z użycia, psami kontraktowymi i psami kontraktowymi wycofanymi z użycia, które przez okres co najmniej 5 lat trwania kontraktu były używane w Państwowej Straży Pożarnej,
 - **15)** tryb odbierania psa służbowego lub psa służbowego wycofanego z użycia opiekunowi lub organizacji, o której mowa w art. 124q ust. 9,
-- **16)** wzory dokumentów stosowanych w tych sprawach – uwzględniając potrzebę zapewnienia prawidłowej realizacji zadań związanych z użyciem zwierzęcia, prawidłowej opieki nad zwierzęciem, racjonalnego wydatkowania środków finansowych, prawidłowego dokumentowania realizowanych czynności oraz to, że wysokość dziennej stawki pieniężnej na wyżywienie zwierzęcia jest uzależniona od wagi, okresu roku i zadań wykonywanych przez psa służbowego, a także że nie może ona przekroczyć 1/30 minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
+- **16)** wzory dokumentów stosowanych w tych sprawach – uwzględniając potrzebę zapewnienia prawidłowej realizacji zadań związanych z użyciem zwierzęcia, prawidłowej opieki nad zwierzęciem, racjonalnego wydatkowania środków finansowych, prawidłowego dokumentowania realizowanych czynności oraz to, że wysokość dziennej stawki pieniężnej na wyżywienie zwierzęcia jest uzależniona od wagi, okresu roku i zadań wykonywanych przez psa służbowego, a także że nie może ona przekroczyć 1/30 minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę.
 
 #### Rozdział 12 Przepisy przejściowe i końcowe
 
@@ -3423,8 +3420,8 @@ source: pdf
 
 7. Okres zatrudnienia strażaków, o których mowa w ust. 1, w jednostkach ochrony przeciwpożarowej lub na stanowiskach, na których wykonywali czynności z zakresu ochrony przeciwpożarowej od dnia 1 lutego 1992 r.:
 
-- **1)** do dnia powołania lub mianowania na stanowiska służbowe w Państwowej Straży Pożarnej, nie dłużej jednak niż do upływu terminu określonego w ust. 6, traktuje się jako służbę w Państwowej Straży Pożarnej;
-- **2)** niepowołanych lub niemianowanych na stanowiska służbowe w Państwowej Straży Pożarnej, do zakończenia tego okresu, nie dłużej jednak niż do upływu terminu określonego w ust. 6, traktuje się jako służbę w Państwowej Straży Pożarnej wyłącznie w rozumieniu przepisów o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Urzędu Ochrony Państwa, Straży Granicznej, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin.
+- **1)** do dnia powołania lub mianowania na stanowiska służbowe w Państwowej Straży Pożarnej, niedłużej jednak niż do upływu terminu określonego w ust. 6, traktuje się jako służbę w Państwowej Straży Pożarnej;
+- **2)** niepowołanych lub niemianowanych na stanowiska służbowe w Państwowej Straży Pożarnej, do zakończenia tego okresu, niedłużej jednak niż do upływu terminu określonego w ust. 6, traktuje się jako służbę w Państwowej Straży Pożarnej wyłącznie w rozumieniu przepisów o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Urzędu Ochrony Państwa, Straży Granicznej, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin.
 
 8. Komendant Główny Państwowej Straży Pożarnej stwierdza zakończenie okresu zatrudnienia strażaków, o których mowa w ust. 7 pkt 2, traktowanego jako służba w Państwowej Straży Pożarnej.
 

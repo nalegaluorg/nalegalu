@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2005-07-28 |
 | Data wydania | 2005-09-01 |
-| Ostatnia zmiana | 2026-04-17 |
+| Ostatnia zmiana | 2026-11-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051671398) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2005/1398/text.pdf) |
 
 ## TYTUŁ I Przepisy ogólne
@@ -62,7 +62,7 @@ source: pdf
     - **c)** na orzeczenie referendarza sądowego,
     - **d)** na czynności komornika;
 
-- **9)** odwołanie od decyzji oraz zażalenie na postanowienie Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej, Prezesa Urzędu Transportu Kolejowego, Przewodniczącego Krajowej Rady Radiofonii i Telewizji oraz organu regulacyjnego, o którym mowa w ustawie z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757).
+- **9)** odwołanie od decyzji oraz zażalenie na postanowienie Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej, Prezesa Urzędu Transportu Kolejowego, Przewodniczącego Krajowej Rady Radiofonii i Telewizji, Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji oraz organu regulacyjnego, o którym mowa w ustawie z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757 oraz z 2026 r. poz. 605).
 
 3. Opłacie podlega wniosek o wydanie na podstawie akt: odpisu, wypisu, zaświadczenia, wyciągu, innego dokumentu oraz kopii, a nadto wniosek o wydanie odpisu księgi wieczystej (opłata kancelaryjna).
 
@@ -359,13 +359,9 @@ source: pdf
 
 **Art. 32.**
 
-1. Opłatę stałą w kwocie 1000 złotych pobiera się od odwołania od decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej oraz Prezesa Urzędu Transportu Kolejowego, a także od apelacji, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie.
+1. Opłatę stałą w kwocie 1000 złotych pobiera się od odwołania od decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej, Prezesa Urzędu Transportu Kolejowego oraz Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji, a także od apelacji, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie.
 
-2. Opłatę stałą w kwocie 500 złotych pobiera się od zażalenia na postanowienie Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej oraz Prezesa Urzędu Transportu Kolejowego.
-
-3. (uchylony)
-
-4. (uchylony)
+2. Opłatę stałą w kwocie 500 złotych pobiera się od zażalenia na postanowienie Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Regulacji Energetyki, Prezesa Urzędu Komunikacji Elektronicznej, Prezesa Urzędu Transportu Kolejowego oraz Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
 
 **Art. 32a.**
 
@@ -393,7 +389,9 @@ source: pdf
 
 1. W sprawach z zakresu prawa pracy od pracodawcy pobiera się opłatę podstawową wyłącznie od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia. Jednakże w sprawach, w których wartość przedmiotu sporu przewyższa kwotę 50 000 złotych, od wartości przedmiotu sporu ponad tę kwotę, od pracownika i pracodawcy pobiera się opłatę od apelacji, na zasadach przewidzianych w art. 13.
 
-1a. (uchylony) [2. Pracodawca uiszcza opłatę podstawową od pism podlegających opłacie wymienionych w ust. 1, także w sprawie o ustalenie istnienia stosunku pracy wytoczonej z powództwa inspektora pracy.] <2. Pracodawca uiszcza opłatę podstawową od pism podlegających opłacie wymienionych w ust. 1, także w sprawie o ustalenie istnienia lub treści stosunku pracy wytoczonej z powództwa okręgowego inspektora pracy.>
+1a. (uchylony)
+
+2. Pracodawca uiszcza opłatę podstawową od pism podlegających opłacie wymienionych w ust. 1, także w sprawie o ustalenie istnienia lub treści stosunku pracy wytoczonej z powództwa okręgowego inspektora pracy.
 
 **Art. 36.**
 

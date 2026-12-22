@@ -11,7 +11,7 @@ domain: null
 source: pdf
 ---
 
-# Prawo oświatowe Oświata w Rzeczypospolitej Polskiej stanowi wspólne dobro całego społeczeństwa; kieruje się zasadami zawartymi w Konstytucji Rzeczypospolitej Polskiej, a także wskazaniami zawartymi w Powszechnej Deklaracji Praw Człowieka, Międzynarodowym Pakcie Praw Obywatelskich i Politycznych oraz Konwencji o Prawach Dziecka. Nauczanie i wychowanie – respektując chrześcijański system wartości – za podstawę przyjmuje uniwersalne zasady etyki. Kształcenie i wychowanie służy rozwijaniu u młodzieży poczucia odpowiedzialności, miłości Ojczyzny oraz poszanowania dla polskiego dziedzictwa kulturowego, przy jednoczesnym otwarciu się na wartości kultur Europy i świata. Szkoła winna zapewnić każdemu uczniowi warunki niezbędne do jego rozwoju, przygotować go do wypełniania obowiązków rodzinnych i obywatelskich w oparciu o zasady solidarności, demokracji, tolerancji, sprawiedliwości i wolności.
+# Prawo oświatowe [Oświata w Rzeczypospolitej Polskiej stanowi wspólne dobro całego społeczeństwa; kieruje się zasadami zawartymi w Konstytucji Rzeczypospolitej Polskiej, a także wskazaniami zawartymi w Powszechnej Deklaracji Praw Człowieka, Międzynarodowym Pakcie Praw Obywatelskich i Politycznych oraz Konwencji o Prawach Dziecka. Nauczanie i wychowanie – respektując chrześcijański system wartości – za podstawę przyjmuje uniwersalne zasady etyki. Kształcenie i wychowanie służy rozwijaniu u młodzieży poczucia odpowiedzialności, miłości Ojczyzny oraz poszanowania dla polskiego dziedzictwa kulturowego, przy jednoczesnym otwarciu się na wartości kultur Europy i świata. Szkoła winna zapewnić każdemu uczniowi warunki niezbędne do jego rozwoju, przygotować go do wypełniania obowiązków rodzinnych i obywatelskich w oparciu o zasady solidarności, demokracji, tolerancji, sprawiedliwości i wolności.] <Oświata w Rzeczypospolitej Polskiej stanowi wspólne dobro całego społeczeństwa; kieruje się zasadami zawartymi w Konstytucji Rzeczypospolitej Polskiej, a także wskazaniami zawartymi w Powszechnej Deklaracji Praw Człowieka, Międzynarodowym Pakcie Praw Obywatelskich i Politycznych oraz Konwencji o Prawach Dziecka. Nauczanie i wychowanie – respektując chrześcijański system wartości – za podstawę przyjmuje uniwersalne zasady etyki oraz konieczność dążenia do prawdy. Kształcenie i wychowanie służy rozwijaniu u młodzieży postaw patriotycznych, poczucia odpowiedzialności, miłości Ojczyzny i poświęcenia dla niej, gotowości do jej obrony oraz poszanowania dla różnych nurtów polskiego dziedzictwa kulturowego, przy jednoczesnym otwarciu się na wartości kultur Europy i świata. Szkoła winna zapewnić każdemu uczniowi warunki niezbędne do jego rozwoju, przygotować go do wypełniania obowiązków rodzinnych i obywatelskich w oparciu o zasady solidarności, demokracji, tolerancji, sprawiedliwości i wolności. Szczególnie istotnym zadaniem szkoły jest krzewienie postaw solidarnego działania dla dobra publicznego i troski o jedność wspólnoty państwowej oraz gotowości do pozytywnej pracy na jej rzecz.>
 
 *USTAWA z dnia 14 grudnia 2016 r.*
 
@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-12-14 |
 | Data wydania | 2017-01-11 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000059) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/59/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,22 +39,25 @@ source: pdf
 - **6)** możliwość pobierania nauki we wszystkich typach szkół przez dzieci i młodzież niepełnosprawną, niedostosowaną społecznie i zagrożoną niedostosowaniem społecznym, zgodnie z indywidualnymi potrzebami rozwojowymi i edukacyjnymi oraz predyspozycjami;
 - **7)** opiekę nad uczniami niepełnosprawnymi przez umożliwianie realizowania zindywidualizowanego procesu kształcenia, form i programów nauczania oraz zajęć rewalidacyjnych;
 - **8)** opiekę nad uczniami szczególnie uzdolnionymi poprzez umożliwianie realizowania indywidualnych programów nauczania oraz ukończenia szkoły każdego typu w skróconym czasie;
-- **9)** upowszechnianie dostępu do szkół, których ukończenie umożliwia dalsze kształcenie w szkołach wyższych;
+- **9)** upowszechnianie dostępu do szkół, których ukończenie umożliwia dalsze kształcenie w szkołach wyższych, ze szczególnym uwzględnieniem szkół przygotowujących do podjęcia studiów na kierunkach kończących się uzyskaniem tytułu zawodowego inżyniera lub magistra inżyniera;
 - **10)** możliwość uzupełniania przez osoby dorosłe wykształcenia ogólnego, zdobywania lub zmiany kwalifikacji zawodowych i specjalistycznych;
 - **11)** zmniejszanie różnic w warunkach kształcenia, wychowania i opieki między poszczególnymi regionami kraju, a zwłaszcza ośrodkami wielkomiejskimi i wiejskimi;
 - **12)** kształtowanie u uczniów postaw prospołecznych, w tym poprzez możliwość udziału w działaniach z zakresu wolontariatu, sprzyjających aktywnemu uczestnictwu uczniów w życiu społecznym;
+- **12a)** upowszechnianie wiedzy o bezpieczeństwie i podstawowych umiejętnościach obronnych i zachowania się w sytuacjach kryzysowych;
 - **13)** upowszechnianie wśród dzieci i młodzieży wiedzy i umiejętności niezbędnych do aktywnego uczestnictwa w kulturze i sztuce narodowej i światowej;
+- **13a)** inspirowanie uczniów do upowszechniania tradycji narodowej i państwowej, szczególnie polskich tradycji wolnościowych, demokratycznych i modernizacyjnych, a także do troski o materialne i niematerialne dziedzictwo narodowe;
 - **14)** utrzymywanie bezpiecznych i higienicznych warunków nauki, wychowania i opieki w szkołach i placówkach;
-- **15)** upowszechnianie wśród dzieci i młodzieży wiedzy o zasadach zrównoważonego rozwoju oraz kształtowanie postaw sprzyjających jego wdrażaniu w skali lokalnej, krajowej i globalnej;
+- **15)** upowszechnianie wśród dzieci i młodzieży wiedzy o zasadach zrównoważonego rozwoju, w tym troski o klimat i środowisko naturalne, oraz kształtowanie postaw sprzyjających jego wdrażaniu w skali lokalnej, krajowej i globalnej;
 - **15a)** upowszechnianie wśród dzieci i młodzieży wiedzy o zasadach racjonalnego odżywiania oraz przeciwdziałaniu marnowaniu żywności;
 - **16)** opiekę uczniom pozostającym w trudnej sytuacji materialnej i życiowej;
 - **17)** dostosowywanie kierunków i treści kształcenia do wymogów rynku pracy;
+- **17a)** zachęcanie uczniów do zdobywania wiedzy w obszarach nauki, technologii, inżynierii i matematyki; 17b) umożliwianie uczniom uczestnictwa w procesie nauczania przez doświadczenia, eksperymenty i praktyczne zastosowanie wiedzy;
 - **18)** kształtowanie u uczniów postaw przedsiębiorczości i kreatywności sprzyjających aktywnemu uczestnictwu w życiu gospodarczym, w tym poprzez stosowanie w procesie kształcenia innowacyjnych rozwiązań programowych, organizacyjnych lub metodycznych;
 - **19)** przygotowywanie uczniów do wyboru zawodu i kierunku kształcenia;
 - **20)** warunki do rozwoju zainteresowań i uzdolnień uczniów przez organizowanie zajęć pozalekcyjnych i pozaszkolnych oraz kształtowanie aktywności społecznej i umiejętności spędzania czasu wolnego;
-- **21)** upowszechnianie wśród dzieci i młodzieży wiedzy o bezpieczeństwie oraz kształtowanie właściwych postaw wobec zagrożeń, w tym związanych z korzystaniem z technologii informacyjno-komunikacyjnych, i sytuacji nadzwyczajnych;
-- **22)** kształtowanie u uczniów umiejętności sprawnego posługiwania się technologiami informacyjno-komunikacyjnymi;
-- **23)** wspomaganie nauczania języka polskiego i w języku polskim wśród Polonii i Polaków zamieszkałych za granicą oraz dzieci pracowników migrujących.
+- **21)** upowszechnianie wśród dzieci i młodzieży wiedzy o bezpieczeństwie oraz kształtowanie właściwych postaw wobec zagrożeń, w tym związanych z korzystaniem z technologii informacyjno-komunikacyjnych;
+- **22)** kształtowanie u uczniów umiejętności sprawnego posługiwania się technologiami informacyjno-komunikacyjnymi; <22a) kształtowanie u uczniów zdolności do samoorganizacji w sytuacjach kryzysowych;> [23) wspomaganie nauczania języka polskiego i w języku polskim wśród Polonii i Polaków zamieszkałych za granicą oraz dzieci pracowników migrujących.]
+- **23)** wspomaganie nauczania języka polskiego i w języku polskim wśród Polonii i Polaków zamieszkałych za granicą oraz upowszechnianie i utrwalanie wśród nich kanonu kultury polskiej.
 
 **Art. 2.** System oświaty obejmuje:
 
@@ -122,7 +125,7 @@ source: pdf
 - **18)** nauczycielu – należy przez to rozumieć także wychowawcę i innego pracownika pedagogicznego szkoły, placówki i placówki doskonalenia nauczycieli;
 - **19)** rodzicach – należy przez to rozumieć także prawnych opiekunów dziecka oraz osoby (podmioty) sprawujące pieczę zastępczą nad dzieckiem;
 - **20)** uczniach – należy przez to rozumieć także słuchaczy i wychowanków;
-- **21)** ustawie o systemie oświaty – należy przez to rozumieć ustawę z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881);
+- **21)** ustawie o systemie oświaty – należy przez to rozumieć ustawę z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319);
 - **22)** oddziale sportowym lub oddziale mistrzostwa sportowego – należy przez to rozumieć oddział szkolny, w którym są prowadzone zajęcia sportowe obejmujące szkolenie sportowe, zorganizowany zgodnie z przepisami wydanymi na podstawie art. 18 ust. 5;
 - **23)** (uchylony)
 - **24)** podstawie programowej wychowania przedszkolnego lub podstawie programowej kształcenia ogólnego – należy przez to rozumieć obowiązkowe zestawy celów kształcenia i treści nauczania, w tym umiejętności, opisane w formie ogólnych i szczegółowych wymagań dotyczących wiedzy i umiejętności, które powinien posiadać uczeń po zakończeniu określonego etapu edukacyjnego, oraz zadania wychowawczo-profilaktyczne szkoły, uwzględniane odpowiednio w programach wychowania przedszkolnego, programach nauczania i podczas realizacji zajęć z wychowawcą oraz umożliwiające ustalenie kryteriów ocen szkolnych i wymagań egzaminacyjnych, a także warunki i sposób realizacji tych podstaw programowych;
@@ -149,7 +152,7 @@ source: pdf
     - **c)** innowacyjno-rozwojową upowszechniającą wiedzę i nowe technologie oraz transformację ekologiczną i cyfrową,
     - **d)** wspierającą realizację doradztwa zawodowego dla uczniów i aktywizację zawodową studentów, doktorantów i absolwentów studiów – skierowaną w szczególności do uczniów, studentów, doktorantów, nauczycieli, nauczycieli akademickich oraz pracowników, w zakresie tej dziedziny zawodowej;
 
-- **30b)** organizacji branżowej właściwej dla danej dziedziny zawodowej – należy przez to rozumieć organizację o zasięgu ogólnokrajowym, posiadającą osobowość prawną, prowadzącą działalność statutową w zakresie jednej z dziedzin zawodowych określonych w przepisach wydanych na podstawie art. 46c ust. 1, zrzeszającą: o organizacjach pracodawców (Dz. U. z 2025 r. poz. 423), ustawy z dnia 30 maja 1989 r. o izbach gospodarczych (Dz. U. z 2019 r. poz. 579), ustawy z dnia 22 marca 1989 r. o rzemiośle (Dz. U. z 2020 r. poz. 2159 oraz z 2025 r. poz. 769), ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261) lub ustawy regulującej funkcjonowanie samorządu zawodowego, w tym samorządu zawodu zaufania publicznego oraz samorządu zawodu służby publicznej, z tym że w przypadku stowarzyszenia działającego na podstawie ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach stowarzyszenie to musi być wpisane do Krajowego Rejestru Sądowego;
+- **30b)** organizacji branżowej właściwej dla danej dziedziny zawodowej – należy przez to rozumieć organizację o zasięgu ogólnokrajowym, posiadającą osobowość prawną, prowadzącą działalność statutową w zakresie jednej z dziedzin zawodowych określonych w przepisach wydanych na podstawie art. 46c ust. 1, zrzeszającą: o organizacjach pracodawców (Dz. U. z 2025 r. poz. 423), ustawy z dnia 30 maja 1989 r. o izbach gospodarczych (Dz. U. z 2019 r. poz. 579), ustawy z dnia 22 marca 1989 r. o rzemiośle (Dz. U. z 2026 r. poz. 46), ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261 oraz z 2026 r. poz. 316 i 346) lub ustawy regulującej funkcjonowanie samorządu zawodowego, w tym samorządu zawodu zaufania publicznego oraz samorządu zawodu służby publicznej, z tym że w przypadku stowarzyszenia działającego na podstawie ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach stowarzyszenie to musi być wpisane do Krajowego Rejestru Sądowego;
     - **a)** osoby prawne prowadzące działalność w zakresie tej dziedziny zawodowej lub
     - **b)** osoby fizyczne posiadające wykształcenie związane z tą dziedziną zawodową lub wykonujące zawód związany z tą dziedziną zawodową lub zawód pokrewny do tego zawodu – działającą odpowiednio na podstawie ustawy z dnia 23 maja 1991 r.
 
@@ -174,11 +177,11 @@ source: pdf
 - **41)** materiale ćwiczeniowym – należy przez to rozumieć materiał ćwiczeniowy, o którym mowa w art. 3 pkt 25 ustawy o systemie oświaty;
 - **42)** wielodzietności rodziny – należy przez to rozumieć rodzinę wychowującą troje i więcej dzieci;
 - **43)** samotnym wychowywaniu dziecka – należy przez to rozumieć wychowywanie dziecka przez pannę, kawalera, wdowę, wdowca, osobę pozostającą w separacji orzeczonej prawomocnym wyrokiem sądu, osobę rozwiedzioną, chyba że osoba taka wychowuje wspólnie co najmniej jedno dziecko z jego rodzicem;
-- **44)** ustawie o finansowaniu zadań oświatowych – należy przez to rozumieć ustawę z dnia 27 października 2017 r. o finansowaniu zadań oświatowych (Dz. U. z 2025 r. poz. 439).
+- **44)** ustawie o finansowaniu zadań oświatowych – należy przez to rozumieć ustawę z dnia 27 października 2017 r. o finansowaniu zadań oświatowych (Dz. U. z 2026 r. poz. 650).
 
 **Art. 5.** Nauczyciel w swoich działaniach dydaktycznych, wychowawczych i opiekuńczych ma obowiązek kierowania się dobrem uczniów, troską o ich zdrowie, postawę moralną i obywatelską, z poszanowaniem godności osobistej ucznia.
 
-**Art. 6.** Prawa i obowiązki nauczycieli przedszkoli, szkół i placówek określa ustawa z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2024 r. poz. 986 i 1871 oraz z 2025 r. poz. 620), z zastrzeżeniem art. 16.
+**Art. 6.** Prawa i obowiązki nauczycieli przedszkoli, szkół i placówek określa ustawa z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2026 r. poz. 515), z zastrzeżeniem art. 16.
 
 **Art. 7.** Status prawny pracowników niebędących nauczycielami, zatrudnionych w szkołach i placówkach prowadzonych przez jednostki samorządu terytorialnego, z wyjątkiem osób, o których mowa w art. 15, określają przepisy o pracownikach samorządowych.
 
@@ -295,7 +298,7 @@ source: pdf
 
 1. Minister właściwy do spraw oświaty i wychowania ogłasza konkurs mający na celu wyłonienie branżowych centrów umiejętności tworzących ogólnopolską sieć branżowych centrów umiejętności oraz rozwój tej sieci.
 
-2. Konkurs, o którym mowa w ust. 1, jest ogłaszany w Biuletynie Informacji Publicznej na stronie podmiotowej ministra właściwego do spraw oświaty i wychowania nie rzadziej niż raz na 5 lat.
+2. Konkurs, o którym mowa w ust. 1, jest ogłaszany w Biuletynie Informacji Publicznej na stronie podmiotowej ministra właściwego do spraw oświaty i wychowania nierzadziej niż raz na 5 lat.
 
 3. Wnioski w ramach konkursu, o którym mowa w ust. 1, mogą składać:
 
@@ -335,7 +338,7 @@ source: pdf
 
 **Art. 9.**
 
-1. Jednostka samorządu terytorialnego, będąca organem prowadzącym szkołę liczącą nie więcej niż 70 uczniów, na podstawie uchwały organu stanowiącego tej jednostki oraz po uzyskaniu opinii organu sprawującego nadzór pedagogiczny, może przekazać z dniem 1 września danego roku, w drodze umowy, osobie prawnej niebędącej jednostką samorządu terytorialnego, z wyjątkiem osoby, o której mowa w ust. 2, lub osobie fizycznej, prowadzenie takiej szkoły, o ile szkoła ta nie jest jedyną szkołą danego typu prowadzoną przez tę jednostkę samorządu terytorialnego zgodnie z art. 8 ust. 15 lub 16. Przepis nie dotyczy szkoły artystycznej.
+1. Jednostka samorządu terytorialnego, będąca organem prowadzącym szkołę liczącą niewięcej niż 70 uczniów, na podstawie uchwały organu stanowiącego tej jednostki oraz po uzyskaniu opinii organu sprawującego nadzór pedagogiczny, może przekazać z dniem 1 września danego roku, w drodze umowy, osobie prawnej niebędącej jednostką samorządu terytorialnego, z wyjątkiem osoby, o której mowa w ust. 2, lub osobie fizycznej, prowadzenie takiej szkoły, o ile szkoła ta nie jest jedyną szkołą danego typu prowadzoną przez tę jednostkę samorządu terytorialnego zgodnie z art. 8 ust. 15 lub 16. Przepis nie dotyczy szkoły artystycznej.
 
 2. Jednostka samorządu terytorialnego nie może powierzyć lub przekazać wykonywania zadań oświatowych, o których mowa w art. 11 ust. 2–4, osobie prawnej utworzonej przez tę jednostkę samorządu terytorialnego lub osobie prawnej, w której ta jednostka samorządu terytorialnego ma udziały, albo której ma akcje. W szczególności jednostka samorządu terytorialnego nie może przekazać takiej osobie prawnej prowadzenia szkoły na podstawie ust. 1, ani udzielić jej zezwolenia na założenie publicznej szkoły, placówki lub innej formy wychowania przedszkolnego na podstawie art. 88 ust. 4.
 
@@ -353,13 +356,13 @@ source: pdf
 
 6. Osoba prawna niebędąca jednostką samorządu terytorialnego lub osoba fizyczna, która przejęła do prowadzenia szkołę publiczną na podstawie umowy, o której mowa w ust. 1, nie może zlikwidować tej szkoły; na wniosek tej osoby jednostka samorządu terytorialnego, która przekazała szkołę, przejmuje jej prowadzenie w trybie określonym w umowie, o której mowa w ust. 1.
 
-7. Jednostka samorządu terytorialnego oraz osoba prawna niebędąca jednostką samorządu terytorialnego lub osoba fizyczna, która przejmie do prowadzenia szkołę publiczną na podstawie umowy, o której mowa w ust. 1, są obowiązani powiadomić, w terminie 6 miesięcy przed dniem przekazania szkoły do prowadzenia osobie prawnej niebędącej jednostką samorządu terytorialnego lub osobie fizycznej, pracowników szkoły oraz zakładową organizację związkową o terminie przekazania szkoły, jego przyczynach, prawnych, ekonomicznych i socjalnych skutkach dla pracowników, a także nowych warunkach pracy i płacy. Przepisy art. 26 ust. 3 i 4 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440) stosuje się odpowiednio.
+7. Jednostka samorządu terytorialnego oraz osoba prawna niebędąca jednostką samorządu terytorialnego lub osoba fizyczna, która przejmie do prowadzenia szkołę publiczną na podstawie umowy, o której mowa w ust. 1, są obowiązani powiadomić, w terminie 6 miesięcy przed dniem przekazania szkoły do prowadzenia osobie prawnej niebędącej jednostką samorządu terytorialnego lub osobie fizycznej, pracowników szkoły oraz zakładową organizację związkową o terminie przekazania szkoły, jego przyczynach, prawnych, ekonomicznych i socjalnych skutkach dla pracowników, a także nowych warunkach pracy i płacy. Przepisy art. 26 ust. 3 i 4 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549) stosuje się odpowiednio.
 
 8. Nauczyciel, w terminie 3 miesięcy od uzyskania informacji, o której mowa w ust. 7, może złożyć oświadczenie o odmowie przejścia do szkoły publicznej przejmowanej do prowadzenia przez osobę prawną niebędącą jednostką samorządu terytorialnego lub osobę fizyczną.
 
 9. Złożenie oświadczenia, o którym mowa w ust. 8, powoduje rozwiązanie stosunku pracy z przyczyn określonych w art. 20 ust. 1 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, z dniem przekazania szkoły, chyba że nauczyciel do dnia rozwiązania stosunku pracy wyrazi zgodę na przeniesienie do innej szkoły prowadzonej przez daną jednostkę samorządu terytorialnego.
 
-10. Osoba prawna niebędąca jednostką samorządu terytorialnego lub osoba fizyczna, która przejęła szkołę, na podstawie umowy, o której mowa w ust. 1, z dniem przejęcia szkoły jest obowiązana zaproponować nauczycielom na piśmie nowe warunki pracy i płacy oraz wskazać termin, nie krótszy niż 7 dni, do którego nauczyciele mają złożyć oświadczenie o przyjęciu lub odmowie przyjęcia proponowanych warunków.
+10. Osoba prawna niebędąca jednostką samorządu terytorialnego lub osoba fizyczna, która przejęła szkołę, na podstawie umowy, o której mowa w ust. 1, z dniem przejęcia szkoły jest obowiązana zaproponować nauczycielom na piśmie nowe warunki pracy i płacy oraz wskazać termin, niekrótszy niż 7 dni, do którego nauczyciele mają złożyć oświadczenie o przyjęciu lub odmowie przyjęcia proponowanych warunków.
 
 11. Odmowa przyjęcia nowych warunków pracy i płacy, o których mowa w ust. 10, powoduje rozwiązanie stosunku pracy z nauczycielem z upływem 3 miesięcy od dnia, do którego nauczyciel miał złożyć oświadczenie, o którym mowa w ust. 10. Do nauczyciela, który odmówił przyjęcia nowych warunków pracy i płacy, stosuje się odpowiednio przepisy o rozwiązywaniu stosunków pracy z przyczyn leżących po stronie pracodawcy.
 
@@ -384,7 +387,7 @@ source: pdf
 - **1)** zapewnienie warunków działania szkoły lub placówki, w tym bezpiecznych i higienicznych warunków nauki, wychowania i opieki;
 - **2)** zapewnienie warunków umożliwiających stosowanie specjalnej organizacji nauki i metod pracy dla dzieci i młodzieży objętych kształceniem specjalnym;
 - **3)** wykonywanie remontów obiektów szkolnych oraz zadań inwestycyjnych w tym zakresie;
-- **4)** zapewnienie obsługi administracyjnej, w tym prawnej, obsługi finansowej, w tym w zakresie wykonywania czynności, o których mowa w art. 4 ust. 3 pkt 2–6 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863), i obsługi organizacyjnej szkoły lub placówki;
+- **4)** zapewnienie obsługi administracyjnej, w tym prawnej, obsługi finansowej, w tym w zakresie wykonywania czynności, o których mowa w art. 4 ust. 3 pkt 2–6 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644), i obsługi organizacyjnej szkoły lub placówki;
 - **5)** wyposażenie szkoły lub placówki w pomoce dydaktyczne i sprzęt niezbędny do pełnej realizacji programów nauczania, programów wychowawczo-profilaktycznych, przeprowadzania egzaminów oraz wykonywania innych zadań statutowych;
 - **6)** wykonywanie czynności w sprawach z zakresu prawa pracy w stosunku do dyrektora szkoły lub placówki;
 - **7)** przekazanie do szkół dla dzieci i młodzieży oraz placówek, o których mowa w art. 2 pkt 7, z wyjątkiem szkół artystycznych realizujących wyłącznie kształcenie artystyczne, informacji o podmiotach wykonujących działalność leczniczą udzielających świadczeń zdrowotnych w zakresie leczenia stomatologicznego dla dzieci i młodzieży, finansowanych ze środków publicznych.
@@ -418,31 +421,30 @@ source: pdf
 - **1)** egzaminu ósmoklasisty, egzaminu maturalnego i egzaminu zawodowego, z uwzględnieniem działań podejmowanych przez szkoły nakierowanych na kształcenie uczniów ze specjalnymi potrzebami edukacyjnymi, w szkołach tych typów, których prowadzenie należy do zadań własnych jednostki samorządu terytorialnego;
 - **2)** nadzoru pedagogicznego sprawowanego przez kuratora oświaty lub właściwego ministra w szkołach i placówkach tych typów i rodzajów, których prowadzenie należy do zadań własnych jednostki samorządu terytorialnego.
 
-**Art. 12.** Publiczne i niepubliczne jednostki organizacyjne, o których mowa w art. 2, oraz ich zespoły wpisuje się do krajowego rejestru urzędowego podmiotów gospodarki narodowej jako podmioty, o których mowa w art. 42 ust. 1 pkt 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+**Art. 12.** Publiczne i niepubliczne jednostki organizacyjne, o których mowa w art. 2, oraz ich zespoły wpisuje się do krajowego rejestru urzędowego podmiotów gospodarki narodowej jako podmioty, o których mowa w art. 42 ust. 1 pkt 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).
 
 **Art. 13.**
 
 1. Przedszkolem publicznym jest przedszkole, które:
 
 - **1)** realizuje programy wychowania przedszkolnego uwzględniające podstawę programową wychowania przedszkolnego;
-- **2)** zapewnia bezpłatne nauczanie, wychowanie i opiekę w czasie ustalonym przez organ prowadzący, nie krótszym niż 5 godzin dziennie;
+- **2)** zapewnia bezpłatne nauczanie, wychowanie i opiekę w czasie ustalonym przez organ prowadzący, niekrótszym niż 5 godzin dziennie;
 - **3)** przeprowadza rekrutację dzieci w oparciu o zasadę powszechnej dostępności;
-- **4)** zatrudnia nauczycieli posiadających kwalifikacje określone w odrębnych przepisach, z zastrzeżeniem art. 15 ust. 1 i 10.
+- **5)** zatrudnia dodatkowo do pracy w oddziale przedszkolnym: a) nauczyciela wychowania przedszkolnego albo b) pomoc nauczyciela, o której mowa w przepisach wydanych na podstawie art. 37 ust. 1 ustawy z dnia 21 listopada 2008 r. o pracownikach samorządowych (Dz. U. z 2024 r. poz. 1135), albo c) osobę spełniającą wymagania przewidziane dla opiekuna w żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123) – jeżeli w tym oddziale przedszkolnym liczba dzieci nie przekracza 20 i wychowanie w tym oddziale realizuje dziecko w wieku poniżej 42. miesiąca życia; 6) zatrudnia do pracy w oddziale przedszkolnym dodatkowego nauczyciela wychowania przedszkolnego – jeżeli liczba dzieci w tym oddziale przedszkolnym przekracza 20 i wychowanie w tym oddziale realizuje dziecko w wieku poniżej 42. miesiąca życia.
 
-2. Publiczna inna forma wychowania przedszkolnego, o której mowa w art. 32 ust. 2, zapewnia bezpłatne nauczanie, wychowanie i opiekę w czasie ustalonym przez organ prowadzący, nie krótszym jednak niż czas określony w przepisach wydanych na podstawie art. 32 ust. 11.
+2. Publiczna inna forma wychowania przedszkolnego, o której mowa w art. 32 ust. 2, zapewnia bezpłatne nauczanie, wychowanie i opiekę w czasie ustalonym przez organ prowadzący, niekrótszym jednak niż czas określony w przepisach wydanych na podstawie art. 32 ust. 11.
 
-3. W przypadku publicznych przedszkoli i publicznych innych form wychowania przedszkolnego, prowadzonych przez osoby prawne inne niż jednostka samorządu terytorialnego i osoby fizyczne, czas bezpłatnego nauczania, wychowania i opieki ustalony przez osobę prowadzącą, zgodnie z ust. 1 pkt 2 i ust. 2, nie może być krótszy niż czas bezpłatnego nauczania, wychowania i opieki ustalony, zgodnie z ust. 1 pkt 2 i ust. 2, przez radę gminy dla publicznych przedszkoli i innych form wychowania przedszkolnego prowadzonych przez gminę.
+3. W przypadku publicznych przedszkoli i publicznych innych form wychowania przedszkolnego, prowadzonych przez osoby prawne inne niż jednostka samorządu terytorialnego i osoby fizyczne, czas bezpłatnego nauczania, wychowania i opieki ustalony przez osobę prowadzącą, zgodnie z ust. 1 pkt 2 i ust. 2, nie może być krótszy niż czas bezpłatnego nauczania, wychowania i opieki ustalony, zgodnie z ust. 1 pkt 2 i ust. 2, przez radę gminy dla publicznych przedszkoli i innych form wychowania przedszkolnego prowadzonych przez gminę. [4. Do publicznej innej formy wychowania przedszkolnego stosuje się przepisy ust. 1 pkt 1, 3 i 4.] <4. Do publicznej innej formy wychowania przedszkolnego stosuje się przepisy ust. 1 pkt 1 i 3–6.>
 
-4. Do publicznej innej formy wychowania przedszkolnego stosuje się przepisy ust. 1 pkt 1, 3 i 4.
-
-5. Przepisy ust. 1 i 3 stosuje się również do oddziału przedszkolnego w publicznej szkole podstawowej.
-
-6. Niepubliczne przedszkole:
+5. Przepisy ust. 1 i 3 stosuje się również do oddziału przedszkolnego w publicznej szkole podstawowej. [6. Niepubliczne przedszkole:
 
 - **1)** realizuje programy wychowania przedszkolnego uwzględniające podstawę programową wychowania przedszkolnego;
+- **2)** zatrudnia nauczycieli posiadających kwalifikacje określone dla nauczycieli przedszkoli publicznych; przepisy art. 15 ust. 1 i 4 stosuje się odpowiednio.] <6. Niepubliczne przedszkole:
+- **1)** realizuje programy wychowania przedszkolnego uwzględniające podstawę programową wychowania przedszkolnego;
 - **2)** zatrudnia nauczycieli posiadających kwalifikacje określone dla nauczycieli przedszkoli publicznych; przepisy art. 15 ust. 1, 4 i 10 stosuje się odpowiednio.
+- **3)** stosuje standardy organizacyjne, o których mowa w ust. 1 pkt 5 i 6.
 
-7. Przepis ust. 6 stosuje się także do oddziałów przedszkolnych w niepublicznych szkołach podstawowych oraz niepublicznych innych form wychowania przedszkolnego.
+7. Przepis ust. 6 stosuje się także do oddziałów przedszkolnych w niepublicznych szkołach podstawowych oraz niepublicznych innych form wychowania przedszkolnego. <8. Przepisów ust. 1 pkt 5 i 6 nie stosuje się do przedszkoli integracyjnych, przedszkoli specjalnych oraz oddziałów integracyjnych lub oddziałów specjalnych w przedszkolach ogólnodostępnych.>
 
 **Art. 14.**
 
@@ -462,7 +464,7 @@ source: pdf
 3. Szkołą niepubliczną niebędącą szkołą artystyczną jest szkoła, która:
 
 - **1)** realizuje programy nauczania uwzględniające podstawę programową kształcenia ogólnego, a w przypadku szkoły prowadzącej kształcenie zawodowe – również podstawy programowe kształcenia w zawodach szkolnictwa branżowego;
-- **2)** realizuje obowiązkowe zajęcia edukacyjne w okresie nie krótszym oraz w wymiarze nie niższym niż łączny wymiar poszczególnych obowiązkowych zajęć edukacyjnych określony w ramowym planie nauczania szkoły publicznej danego typu;
+- **2)** realizuje obowiązkowe zajęcia edukacyjne w okresie niekrótszym oraz w wymiarze nieniższym niż łączny wymiar poszczególnych obowiązkowych zajęć edukacyjnych określony w ramowym planie nauczania szkoły publicznej danego typu;
 - **3)** stosuje zasady klasyfikowania i promowania uczniów oraz przeprowadzania egzaminów, o których mowa w ust. 1 pkt 5;
 - **4)** prowadzi dokumentację przebiegu nauczania ustaloną dla szkół publicznych;
 - **5)** w przypadku szkoły prowadzącej kształcenie zawodowe – kształci w zawodach określonych w klasyfikacji zawodów szkolnictwa branżowego; [6) zatrudnia nauczycieli obowiązkowych zajęć edukacyjnych, o których mowa w pkt 2, posiadających kwalifikacje określone dla nauczycieli szkół publicznych; przepisy art. 15 ust. 2, 4 i 6 stosuje się odpowiednio;]
@@ -486,7 +488,7 @@ source: pdf
 
 2. W uzasadnionych przypadkach w szkole publicznej może być, za zgodą kuratora oświaty, a w przypadku szkoły artystycznej – ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, zatrudniona osoba niebędąca nauczycielem, posiadająca przygotowanie uznane przez dyrektora szkoły za odpowiednie do prowadzenia danych zajęć.
 
-3. Osobę, o której mowa w ust. 2, zatrudnia się na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807), z tym że do tej osoby stosuje się odpowiednio przepisy dotyczące tygodniowego obowiązkowego wymiaru godzin zajęć edukacyjnych nauczycieli oraz ustala się jej wynagrodzenie nie wyższe niż 184 % kwoty bazowej, określanej dla nauczycieli corocznie w ustawie budżetowej. Organy prowadzące szkoły mogą upoważniać dyrektorów szkół, w indywidualnych przypadkach, do przyznawania wynagrodzenia w wyższej wysokości.
+3. Osobę, o której mowa w ust. 2, zatrudnia się na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473), z tym że do tej osoby stosuje się odpowiednio przepisy dotyczące tygodniowego obowiązkowego wymiaru godzin zajęć edukacyjnych nauczycieli oraz ustala się jej wynagrodzenie niewyższe niż 184 % kwoty bazowej, określanej dla nauczycieli corocznie w ustawie budżetowej. Organy prowadzące szkoły mogą upoważniać dyrektorów szkół, w indywidualnych przypadkach, do przyznawania wynagrodzenia w wyższej wysokości.
 
 4. Osoba, o której mowa w ust. 2, może być zatrudniona w szkole, jeżeli spełnia warunki, o których mowa w art. 10 ust. 5 pkt 3 i 4 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela. W celu potwierdzenia spełnienia warunku, o którym mowa w art. 10 ust. 5 pkt 4 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, osoba ta, przed nawiązaniem stosunku pracy, jest obowiązana przedstawić dyrektorowi szkoły informację z Krajowego Rejestru Karnego. [5. Przepisy ust. 2–4 stosuje się odpowiednio do placówek artystycznych, placówek, o których mowa w art. 2 pkt 8, dla uczniów szkół artystycznych i placówek doskonalenia nauczycieli szkół artystycznych, z tym że zgodę na zatrudnienie osoby niebędącej nauczycielem wyraża minister właściwy do spraw kultury i ochrony dziedzictwa narodowego.] <5. Przepisy ust. 2–4 i 10 stosuje się odpowiednio do placówek artystycznych, placówek, o których mowa w art. 2 pkt 8, dla uczniów szkół artystycznych i placówek doskonalenia nauczycieli szkół artystycznych, z tym że zgodę na zatrudnienie osoby niebędącej nauczycielem wyraża minister właściwy do spraw kultury i ochrony dziedzictwa narodowego.>
 
@@ -504,7 +506,7 @@ source: pdf
 
 1. W celu realizacji zajęć w ramach programów finansowanych ze środków pochodzących z budżetu Unii Europejskiej, prowadzonych bezpośrednio z uczniami lub wychowankami albo na ich rzecz, w szkole lub placówce publicznej może być zatrudniony nauczyciel, który nie realizuje w tej szkole lub placówce tygodniowego obowiązkowego wymiaru godzin zajęć dydaktycznych, wychowawczych i opiekuńczych, posiadający kwalifikacje określone w przepisach wydanych na podstawie art. 9 ust. 2 i 3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela oraz spełniający warunki określone w art. 10 ust. 5 pkt 2–4a tej ustawy. Potwierdzenie spełnienia warunków, o których mowa w art. 10 ust. 5 pkt 4 i 4a ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, następuje odpowiednio w trybie art. 10 ust. 8a i 8b tej ustawy.
 
-2. Nauczyciela, o którym mowa w ust. 1, zatrudnia się na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z tym że za każdą godzinę prowadzenia zajęć, o których mowa w ust. 1, nauczycielowi przysługuje wynagrodzenie nie wyższe niż wynagrodzenie za jedną godzinę prowadzenia zajęć ustalone w sposób określony w art. 35 ust. 3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela dla nauczyciela dyplomowanego posiadającego wykształcenie wyższe i tytuł zawodowy magister, magister inżynier lub równorzędny oraz realizującego tygodniowy obowiązkowy wymiar godzin zajęć, o którym mowa w art. 42 ust. 3 w tabeli w lp. 3 tej ustawy.
+2. Nauczyciela, o którym mowa w ust. 1, zatrudnia się na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z tym że za każdą godzinę prowadzenia zajęć, o których mowa w ust. 1, nauczycielowi przysługuje wynagrodzenie niewyższe niż wynagrodzenie za jedną godzinę prowadzenia zajęć ustalone w sposób określony w art. 35 ust. 3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela dla nauczyciela dyplomowanego posiadającego wykształcenie wyższe i tytuł zawodowy magister, magister inżynier lub równorzędny oraz realizującego tygodniowy obowiązkowy wymiar godzin zajęć, o którym mowa w art. 42 ust. 3 w tabeli w lp. 3 tej ustawy.
 
 **Art. 17.**
 
@@ -523,7 +525,7 @@ source: pdf
     - **c)** trzyletnią branżową szkołę I stopnia,
     - **d)** trzyletnią szkołę specjalną przysposabiającą do pracy,
     - **e)** dwuletnią branżową szkołę II stopnia,
-    - **f)** szkołę policealną dla osób posiadających wykształcenie średnie lub wykształcenie średnie branżowe, o okresie nauczania nie dłuższym niż 2,5 roku.
+    - **f)** szkołę policealną dla osób posiadających wykształcenie średnie lub wykształcenie średnie branżowe, o okresie nauczania niedłuższym niż 2,5 roku.
 
 2. Szkoła specjalna przysposabiająca do pracy, o której mowa w ust. 1 pkt 2 lit. d, jest szkołą specjalną przeznaczoną wyłącznie dla uczniów z niepełnosprawnością intelektualną w stopniu umiarkowanym lub znacznym oraz dla uczniów z niepełnosprawnościami sprzężonymi.
 
@@ -685,7 +687,7 @@ source: pdf
 - **1)** treści i działania o charakterze wychowawczym skierowane do uczniów oraz
 - **2)** treści i działania o charakterze profilaktycznym skierowane do uczniów, nauczycieli i rodziców.
 
-2. Program wychowawczo-profilaktyczny opracowuje się na podstawie wyników corocznej diagnozy w zakresie występujących w środowisku szkolnym potrzeb rozwojowych uczniów, w tym czynników chroniących i czynników ryzyka, ze szczególnym uwzględnieniem zagrożeń związanych z używaniem substancji psychotropowych, środków zastępczych oraz nowych substancji psychoaktywnych.
+2. Program wychowawczo-profilaktyczny opracowuje się na podstawie wyników corocznej diagnozy w zakresie występujących w środowisku szkolnym potrzeb rozwojowych uczniów, w tym czynników chroniących i czynników ryzyka, ze szczególnym uwzględnieniem zagrożeń związanych z używaniem substancji psychotropowych, środków zastępczych i nowych substancji psychoaktywnych oraz korzystaniem z technologii informacyjno-komunikacyjnych, w szczególności z aktywnością uczniów w Internecie.
 
 3. Diagnozę, o której mowa w ust. 2, przeprowadza dyrektor szkoły lub placówki albo upoważniony przez niego pracownik szkoły lub placówki.
 
@@ -717,7 +719,7 @@ source: pdf
 
 3. Monitoring karier absolwentów jest prowadzony na podstawie:
 
-- **1)** danych gromadzonych w systemie informacji oświatowej, o którym mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2024 r. poz. 152, 858, 1572 i 1933);
+- **1)** danych gromadzonych w systemie informacji oświatowej, o którym mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2024 r. poz. 152, z późn. zm. );
 - **2)** danych gromadzonych w Zintegrowanym Systemie Informacji o Szkolnictwie Wyższym i Nauce POL-on, o którym mowa w art. 342 ust. 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. );
 - **3)** danych gromadzonych przez okręgowe komisje egzaminacyjne;
 - **4)** danych gromadzonych przez Zakład Ubezpieczeń Społecznych na kontach ubezpieczonych lub kontach płatników składek;
@@ -806,7 +808,7 @@ source: pdf
 
 16a. Kasa Rolniczego Ubezpieczenia Społecznego przekazuje ministrowi właściwemu do spraw oświaty i wychowania, w postaci elektronicznej, w terminie do dnia 1 lipca roku, w którym jest prowadzony monitoring karier absolwentów, dane, o których mowa w ust. 7 pkt 1 i 4, uzupełnione o:
 
-- **1)** informację o okresach podlegania ubezpieczeniom społecznym rolników w rozumieniu ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197, 620, 621 i 1160) oraz czy absolwent został objęty ubezpieczeniem jako rolnik, domownik lub pomocnik rolnika;
+- **1)** informację o okresach podlegania ubezpieczeniom społecznym rolników w rozumieniu ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770) oraz czy absolwent został objęty ubezpieczeniem jako rolnik, domownik lub pomocnik rolnika;
 - **2)** informację o okresach korzystania ze świadczeń z ubezpieczeń społecznych, o których mowa w art. 6 pkt 13a ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników.
 
 17. Uzupełnione dane, o których mowa w ust. 16 i 16a, są przekazywane za okres od dnia 1 stycznia roku szkolnego, o którym mowa w ust. 7 pkt 4, do dnia 10 maja roku, w którym jest prowadzony monitoring karier absolwentów. Dane te są przekazywane w podziale na miesiące. Dane te nie podlegają anonimizacji przed ich przekazaniem ministrowi właściwemu do spraw oświaty i wychowania.
@@ -819,20 +821,20 @@ source: pdf
 
 21. Po usunięciu danych zgodnie z ust. 20 monitoring karier absolwentów odbywa się wyłącznie na podstawie danych zanonimizowanych.
 
-22. Minister właściwy do spraw oświaty i wychowania w terminie do dnia 1 października roku, w którym jest prowadzony monitoring karier absolwentów, przekazuje, w postaci elektronicznej, [Instytutowi Badań Edukacyjnych w Warszawie] <Instytutowi Badań Edukacyjnych – Państwowemu Instytutowi Badawczemu> dane zanonimizowane, o których mowa w ust. 21, w celu opracowania wyników monitoringu karier absolwentów.
+22. Minister właściwy do spraw oświaty i wychowania w terminie do dnia 1 października roku, w którym jest prowadzony monitoring karier absolwentów, przekazuje, w postaci elektronicznej, Instytutowi Badań Edukacyjnych – Państwowemu Instytutowi Badawczemu dane zanonimizowane, o których mowa w ust. 21, w celu opracowania wyników monitoringu karier absolwentów.
 
 23. Minister właściwy do spraw oświaty i wychowania przechowuje dane zanonimizowane, o których mowa w ust. 21, przez okres 5 lat od dnia, w którym nastąpiła ich anonimizacja.
 
-24. [Instytut Badań Edukacyjnych w Warszawie] <Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy> przekazuje ministrowi właściwemu do spraw oświaty i wychowania wyniki monitoringu karier absolwentów w terminie do dnia 30 listopada roku, w którym jest prowadzony monitoring karier absolwentów.
+24. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy przekazuje ministrowi właściwemu do spraw oświaty i wychowania wyniki monitoringu karier absolwentów w terminie do dnia 30 listopada roku, w którym jest prowadzony monitoring karier absolwentów.
 
-24a. Wyniki monitoringu karier absolwentów, o których mowa w ust. 24, [Instytut Badań Edukacyjnych w Warszawie] <Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy> przekazuje w szczególności w formie:
+24a. Wyniki monitoringu karier absolwentów, o których mowa w ust. 24, Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy przekazuje w szczególności w formie:
 
 - **1)** raportu krajowego obejmującego dane, o których mowa w ust. 6 pkt 1–3;
 - **2)** raportu wojewódzkiego obejmującego dane, o których mowa w ust. 6 pkt 2 i 3;
 - **3)** raportu branżowego obejmującego dane, o których mowa w ust. 6 pkt 2;
 - **4)** raportu dla szkół obejmującego dane, o których mowa w ust. 6 pkt 1.
 
-25. [Instytut Badań Edukacyjnych w Warszawie] <Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy> przechowuje dane, o których mowa w ust. 22, przez okres 3 miesięcy od dnia przekazania ministrowi właściwemu do spraw oświaty i wychowania wyników monitoringu karier absolwentów, o których mowa w ust. 24.
+25. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy przechowuje dane, o których mowa w ust. 22, przez okres 3 miesięcy od dnia przekazania ministrowi właściwemu do spraw oświaty i wychowania wyników monitoringu karier absolwentów, o których mowa w ust. 24.
 
 26. Minister właściwy do spraw oświaty i wychowania udostępnia wyniki monitoringu karier absolwentów w formie raportu krajowego w Biuletynie Informacji Publicznej na swojej stronie podmiotowej. W raporcie nie udostępnia się zagregowanych wyników monitoringu karier absolwentów obejmujących mniej niż 10 osób.
 
@@ -850,7 +852,7 @@ source: pdf
 
 2b. Uczniowie klas IV–VIII szkół podstawowych, szkół ponadpodstawowych, o których mowa w art. 18 ust. 1 pkt 2 lit. a–c, i szkół artystycznych realizujących kształcenie ogólne w zakresie klas IV–VIII szkoły podstawowej i liceum ogólnokształcącego, albo rodzice niepełnoletnich uczniów przekazują szkole raz w ciągu roku szkolnego dane obejmujące masę ciała i wzrost ucznia. Dane przekazuje się w postaci elektronicznej, chyba że szkoła określi inny sposób ich przekazywania.
 
-2c. Szkoła wprowadza do ewidencji „Sportowe Talenty”, o której mowa w art. 36a ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2024 r. poz. 1488 oraz z 2025 r. poz. 28, 620 i 769), dane obejmujące:
+2c. Szkoła wprowadza do ewidencji „Sportowe Talenty”, o której mowa w art. 36a ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2026 r. poz. 95 i 615), dane obejmujące:
 
 - **1)** wyniki z testów sprawnościowych oraz datę przeprowadzenia testów sprawnościowych – corocznie niezwłocznie po przeprowadzeniu tych testów;
 - **2)** masę ciała i wzrost ucznia – corocznie niezwłocznie po przeprowadzeniu testów sprawnościowych i uzyskaniu tych danych od uczniów albo rodziców niepełnoletniego ucznia.
@@ -898,7 +900,7 @@ source: pdf
 - **2)** doświadczenie szkoły w prowadzeniu działalności, o której mowa w art. 74 ust. 2 ustawy o finansowaniu zadań oświatowych, w tym liczbę oddziałów prowadzących tę działalność oraz liczbę uczniów w tych oddziałach;
 - **3)** liczbę absolwentów oddziału przygotowania wojskowego, którzy zostali powołani do jednego z rodzajów czynnej służby wojskowej, wynikającą ze statystyki w zakresie powołań do tej służby.
 
-8b. Udzielenie zezwolenia na utworzenie oddziału przygotowania wojskowego następuje nie wcześniej niż po dniu 31 stycznia roku szkolnego poprzedzającego rok szkolny, w którym oddział przygotowania wojskowego ma rozpocząć działalność.
+8b. Udzielenie zezwolenia na utworzenie oddziału przygotowania wojskowego następuje niewcześniej niż po dniu 31 stycznia roku szkolnego poprzedzającego rok szkolny, w którym oddział przygotowania wojskowego ma rozpocząć działalność.
 
 9. W zezwoleniu, o którym mowa w ust. 8, Minister Obrony Narodowej wskazuje jednostkę wojskową odpowiedzialną za organizację i prowadzenie zajęć praktycznych, o których mowa w przepisach wydanych na podstawie art. 18 ust. 6, dla uczniów oddziału przygotowania wojskowego, w szczególności zapewniającą bezpłatne zakwaterowanie i wyżywienie.
 
@@ -954,7 +956,7 @@ source: pdf
 - **1)** doświadczenie szkoły w prowadzeniu oddziału o profilu mundurowym;
 - **2)** liczbę absolwentów oddziału o profilu mundurowym, którzy zostali przyjęci do służby w Policji lub Straży Granicznej, wynikającą ze statystyki w zakresie zgłoszeń do tych służb.
 
-10. Udzielenie zezwolenia na utworzenie oddziału o profilu mundurowym następuje nie wcześniej niż po dniu 31 stycznia roku szkolnego poprzedzającego rok szkolny, w którym oddział o profilu mundurowym ma rozpocząć działalność.
+10. Udzielenie zezwolenia na utworzenie oddziału o profilu mundurowym następuje niewcześniej niż po dniu 31 stycznia roku szkolnego poprzedzającego rok szkolny, w którym oddział o profilu mundurowym ma rozpocząć działalność.
 
 11. W zezwoleniu, o którym mowa w ust. 8, minister właściwy do spraw wewnętrznych, w uzgodnieniu z Komendantem Głównym Policji i Komendantem Głównym Straży Granicznej, wskazuje jednostkę organizacyjną Policji oraz jednostkę organizacyjną Straży Granicznej odpowiedzialne za organizację i prowadzenie zajęć, o których mowa w przepisach wydanych na podstawie art. 18 ust. 7, dla uczniów oddziału o profilu mundurowym.
 
@@ -977,6 +979,16 @@ source: pdf
 1. Minister właściwy do spraw oświaty i wychowania inicjuje, koordynuje i wspiera prowadzenie działalności innowacyjnej lub eksperymentalnej w systemie oświaty, a także może zlecić zadania z tego zakresu, w drodze umowy, podmiotom, o których mowa w art. 7 ust. 1 pkt 1, 2, 4–6, 7 i 8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, stowarzyszeniom naukowym, zawodowym i innym podmiotom prowadzącym statutową działalność oświatową.
 
 2. Jeżeli zadanie, o którym mowa w ust. 1, dotyczy zlecenia nauczania lub kształcenia kadr naukowych podmiotowi, o którym mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, zlecenie tego zadania następuje w trybie określonym odpowiednio w art. 464 ust. 1 lub 2 tej ustawy.
+
+**Art. 28c.**
+
+1. Szkoła podstawowa i szkoła ponadpodstawowa są obowiązane do zorganizowania uczniom przynajmniej raz w cyklu kształcenia wyjścia lub wycieczki, których celem byłoby odwiedzenie lokalnego miejsca pamięci, miejsca związanego z polskimi tradycjami wolnościowymi lub materialnym i niematerialnym dziedzictwem narodowym, jednostki wojskowej lub przedsiębiorstwa.
+
+2. Minister Obrony Narodowej w porozumieniu z ministrem właściwym do spraw oświaty i wychowania określi, w drodze rozporządzenia, wykaz jednostek wojskowych, do których mogą być organizowane wyjścia lub wycieczki, o których mowa w ust. 1, uwzględniając bezpieczeństwo uczniów, możliwości przyjęcia grup zorganizowanych oraz potrzebę zapewnienia niezakłóconego funkcjonowania jednostek wojskowych.
+
+3. Minister właściwy do spraw gospodarki w porozumieniu z ministrem właściwym do spraw oświaty i wychowania określi, w drodze rozporządzenia, kategorie działalności gospodarczej (branże) przedsiębiorstw, do których mogą być organizowane wyjścia lub wycieczki, o których mowa w ust. 1, w szczególności z wykorzystaniem klasyfikacji PKD, uwzględniając bezpieczeństwo uczniów, możliwości przyjęcia grup zorganizowanych oraz walory edukacyjne, a także zakaz prowadzenia działań marketingowych skierowanych do uczniów w trakcie wycieczki.
+
+4. Rada Ministrów ustanowi, w drodze rozporządzenia, program rządowy dotyczący dofinansowania wyjść lub wycieczek, o których mowa w ust. 1, oraz określi zasady naboru.
 
 **Art. 29.**
 
@@ -1027,7 +1039,7 @@ source: pdf
 
 1. Minister właściwy do spraw oświaty i wychowania może powoływać zespoły doradcze lub ekspertów w celu przedstawienia opinii lub ekspertyzy na jego potrzeby.
 
-2. Ekspertom, o których mowa w ust. 1, za przedstawienie opinii lub ekspertyzy przysługuje wynagrodzenie finansowane z budżetu państwa, z części pozostającej w dyspozycji ministra właściwego do spraw oświaty i wychowania, nie wyższe niż 60 % kwoty bazowej, określanej dla nauczycieli corocznie w ustawie budżetowej, biorąc pod uwagę zakres i pracochłonność wykonania opinii lub ekspertyzy oraz wykorzystanie materiałów pomocniczych niezbędnych do jej wykonania, a także doświadczenie zawodowe lub tytuł naukowy lub zawodowy eksperta.
+2. Ekspertom, o których mowa w ust. 1, za przedstawienie opinii lub ekspertyzy przysługuje wynagrodzenie finansowane z budżetu państwa, z części pozostającej w dyspozycji ministra właściwego do spraw oświaty i wychowania, niewyższe niż 60 % kwoty bazowej, określanej dla nauczycieli corocznie w ustawie budżetowej, biorąc pod uwagę zakres i pracochłonność wykonania opinii lub ekspertyzy oraz wykorzystanie materiałów pomocniczych niezbędnych do jej wykonania, a także doświadczenie zawodowe lub tytuł naukowy lub zawodowy eksperta.
 
 3. Członkom zespołów doradczych, o których mowa w ust. 1, wynagrodzenie nie przysługuje.
 
@@ -1039,9 +1051,9 @@ source: pdf
 
 1. Wychowanie przedszkolne obejmuje dzieci od początku roku szkolnego w roku kalendarzowym, w którym dziecko kończy 3 lata, do końca roku szkolnego w roku kalendarzowym, w którym dziecko kończy 7 lat. Wychowanie przedszkolne jest realizowane w przedszkolach, oddziałach przedszkolnych w szkołach podstawowych oraz w innych formach wychowania przedszkolnego.
 
-2. W przypadku dzieci posiadających orzeczenie o potrzebie kształcenia specjalnego wychowaniem przedszkolnym może być objęte dziecko w wieku powyżej 7 lat, nie dłużej jednak niż do końca roku szkolnego w roku kalendarzowym, w którym dziecko kończy 9 lat. Obowiązek szkolny tych dzieci odracza się zgodnie z art. 38.
+2. W przypadku dzieci posiadających orzeczenie o potrzebie kształcenia specjalnego wychowaniem przedszkolnym może być objęte dziecko w wieku powyżej 7 lat, niedłużej jednak niż do końca roku szkolnego w roku kalendarzowym, w którym dziecko kończy 9 lat. Obowiązek szkolny tych dzieci odracza się zgodnie z art. 38.
 
-3. W szczególnie uzasadnionych przypadkach wychowaniem przedszkolnym może także zostać objęte dziecko, które ukończyło 2,5 roku.
+3. W szczególnie uzasadnionych przypadkach wychowaniem przedszkolnym może także zostać objęte dziecko, które ukończyło 2,5 roku. < 3a. Dzieci w wieku od ukończenia 2,5. roku życia do ukończenia 3. roku życia mogą zostać objęte wychowaniem przedszkolnym, jeżeli informacje o przedszkolu, oddziale przedszkolnym w szkole podstawowej lub innej formie wychowania przedszkolnego, w których sprawowana jest opieka nad dzieckiem w wieku od ukończenia 2,5. roku życia do ukończenia 3. roku życia, zostały wpisane do rejestru instytucji opieki nad dziećmi w wieku do lat 3, o którym mowa w art. 47i ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3.> <3b. Zapewniając wychowanie przedszkolne dzieciom w wieku od ukończenia 2,5. roku życia do ukończenia 3. roku życia podmiot prowadzący przedszkole, oddział przedszkolny w szkole podstawowej lub inną formę wychowania przedszkolnego może uwzględniać standardy opieki określone w przepisach wydanych na podstawie art. 6c ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3.
 
 4. Dziecko w wieku 6 lat jest obowiązane odbyć roczne przygotowanie przedszkolne w przedszkolu, oddziale przedszkolnym w szkole podstawowej lub w innej formie wychowania przedszkolnego.
 
@@ -1059,7 +1071,7 @@ source: pdf
 - **2)** publicznym przedszkolu, oddziale przedszkolnym w publicznej szkole podstawowej lub publicznej innej formie wychowania przedszkolnego, prowadzonych przez inną osobę prawną lub osobę fizyczną, położonych na obszarze gminy, lub
 - **3)** niepublicznym przedszkolu, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddziale przedszkolnym w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, lub niepublicznej innej formie wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, położonych na obszarze gminy.
 
-10. Jeżeli liczba dzieci, którym gmina ma obowiązek zapewnić możliwość korzystania z wychowania przedszkolnego, zamieszkałych na obszarze danej gminy, zgłoszonych podczas postępowania rekrutacyjnego do publicznego przedszkola, oddziału przedszkolnego w publicznej szkole podstawowej, publicznej innej formy wychowania przedszkolnego, niepublicznego przedszkola, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddziału przedszkolnego w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, lub niepublicznej innej formy wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, przewyższy liczbę miejsc w tym przedszkolu, tym oddziale przedszkolnym lub tej innej formie wychowania przedszkolnego, dyrektor przedszkola lub dyrektor szkoły podstawowej informuje o nieprzyjęciu dziecka do przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego wójta (burmistrza, prezydenta miasta). W tym przypadku wójt (burmistrz, prezydent miasta) jest obowiązany pisemnie, nie później niż przed rozpoczęciem postępowania uzupełniającego, wskazać rodzicom inne publiczne przedszkole, oddział przedszkolny w publicznej szkole podstawowej albo publiczną inną formę wychowania przedszkolnego, albo niepubliczne przedszkole, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddział przedszkolny w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, albo niepubliczną inną formę wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, które mogą przyjąć dziecko. Czas pracy wskazanego przez wójta (burmistrza, prezydenta miasta) innego publicznego przedszkola, oddziału przedszkolnego w publicznej szkole podstawowej, publicznej innej formy wychowania przedszkolnego, niepublicznego przedszkola, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddziału przedszkolnego w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, albo niepublicznej innej formy wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, powinien być zbliżony do czasu pracy odpowiednio przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego, o przyjęcie do których ubiegali się rodzice dziecka.
+10. Jeżeli liczba dzieci, którym gmina ma obowiązek zapewnić możliwość korzystania z wychowania przedszkolnego, zamieszkałych na obszarze danej gminy, zgłoszonych podczas postępowania rekrutacyjnego do publicznego przedszkola, oddziału przedszkolnego w publicznej szkole podstawowej, publicznej innej formy wychowania przedszkolnego, niepublicznego przedszkola, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddziału przedszkolnego w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, lub niepublicznej innej formy wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, przewyższy liczbę miejsc w tym przedszkolu, tym oddziale przedszkolnym lub tej innej formie wychowania przedszkolnego, dyrektor przedszkola lub dyrektor szkoły podstawowej informuje o nieprzyjęciu dziecka do przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego wójta (burmistrza, prezydenta miasta). W tym przypadku wójt (burmistrz, prezydent miasta) jest obowiązany pisemnie, niepóźniej niż przed rozpoczęciem postępowania uzupełniającego, wskazać rodzicom inne publiczne przedszkole, oddział przedszkolny w publicznej szkole podstawowej albo publiczną inną formę wychowania przedszkolnego, albo niepubliczne przedszkole, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddział przedszkolny w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, albo niepubliczną inną formę wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, które mogą przyjąć dziecko. Czas pracy wskazanego przez wójta (burmistrza, prezydenta miasta) innego publicznego przedszkola, oddziału przedszkolnego w publicznej szkole podstawowej, publicznej innej formy wychowania przedszkolnego, niepublicznego przedszkola, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddziału przedszkolnego w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, albo niepublicznej innej formy wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, powinien być zbliżony do czasu pracy odpowiednio przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego, o przyjęcie do których ubiegali się rodzice dziecka.
 
 11. Wójt (burmistrz, prezydent miasta) w przypadku, o którym mowa w ust. 10, w miarę możliwości wskazuje odpowiednio publiczne przedszkole, oddział przedszkolny w publicznej szkole podstawowej, publiczną inną formę wychowania przedszkolnego, niepubliczne przedszkole, o którym mowa w art. 17 ust. 1 ustawy o finansowaniu zadań oświatowych, oddział przedszkolny w niepublicznej szkole podstawowej, o którym mowa w art. 19 ust. 1 ustawy o finansowaniu zadań oświatowych, albo niepubliczną inną formę wychowania przedszkolnego, o której mowa w art. 21 ust. 1 ustawy o finansowaniu zadań oświatowych, położone najbliżej przedszkola, oddziału przedszkolnego w szkole podstawowej albo innej formy wychowania przedszkolnego, o przyjęcie do których ubiegali się rodzice dziecka.
 
@@ -1106,7 +1118,7 @@ source: pdf
 
 1. Nauka jest obowiązkowa do ukończenia 18. roku życia.
 
-2. Obowiązek szkolny dziecka rozpoczyna się z początkiem roku szkolnego w roku kalendarzowym, w którym dziecko kończy 7 lat, oraz trwa do ukończenia szkoły podstawowej, nie dłużej jednak niż do ukończenia 18. roku życia.
+2. Obowiązek szkolny dziecka rozpoczyna się z początkiem roku szkolnego w roku kalendarzowym, w którym dziecko kończy 7 lat, oraz trwa do ukończenia szkoły podstawowej, niedłużej jednak niż do ukończenia 18. roku życia.
 
 **Art. 36.**
 
@@ -1121,7 +1133,7 @@ source: pdf
 
 4. Dyrektor publicznej szkoły podstawowej, w obwodzie której dziecko mieszka, na wniosek rodziców, odracza rozpoczęcie spełniania przez dziecko obowiązku szkolnego o jeden rok szkolny.
 
-5. Wniosek, o którym mowa w ust. 4, składa się w roku kalendarzowym, w którym dziecko kończy 7 lat, nie później niż do dnia 31 sierpnia. Odroczenie dotyczy roku szkolnego, w którym dziecko ma rozpocząć spełnianie obowiązku szkolnego.
+5. Wniosek, o którym mowa w ust. 4, składa się w roku kalendarzowym, w którym dziecko kończy 7 lat, niepóźniej niż do dnia 31 sierpnia. Odroczenie dotyczy roku szkolnego, w którym dziecko ma rozpocząć spełnianie obowiązku szkolnego.
 
 6. Do wniosku, o którym mowa w ust. 4, dołącza się opinię, z której wynika potrzeba odroczenia spełniania przez dziecko obowiązku szkolnego w danym roku szkolnym, wydaną przez publiczną poradnię psychologiczno-pedagogiczną albo niepubliczną poradnię psychologiczno-pedagogiczną, założoną zgodnie z art. 168 oraz zatrudniającą pracowników posiadających kwalifikacje określone dla pracowników publicznych poradni psychologiczno-pedagogicznych.
 
@@ -1143,7 +1155,7 @@ source: pdf
 
 12. Uczeń, który ukończył szkołę ponadpodstawową przed ukończeniem
 
-18. roku życia, może również spełniać obowiązek nauki przez uczęszczanie do uczelni, na kwalifikacyjny kurs zawodowy albo na praktykę absolwencką, o której mowa w ustawie z dnia 17 lipca 2009 r. o praktykach absolwenckich (Dz. U. z 2018 r. poz. 1244 oraz z 2025 r. poz. 620).
+18. roku życia, może również spełniać obowiązek nauki przez uczęszczanie do uczelni, na kwalifikacyjny kurs zawodowy albo na praktykę absolwencką, o której mowa w ustawie z dnia 17 lipca 2009 r. o praktykach absolwenckich (Dz. U. z 2025 r. poz. 1578).
 
 13. Dyrektorzy niepublicznych szkół podstawowych oraz dyrektorzy publicznych szkół podstawowych, a także dyrektorzy szkół specjalnych i ośrodków, o których mowa w art. 2 pkt 7, prowadzonych przez osoby fizyczne lub osoby prawne niebędące jednostkami samorządu terytorialnego, którym nie ustalono obwodów, o przyjęciu ucznia do szkoły są obowiązani powiadomić dyrektora publicznej szkoły podstawowej, w której obwodzie uczeń mieszka, oraz informować go o spełnianiu przez ucznia obowiązku szkolnego.
 
@@ -1156,7 +1168,7 @@ source: pdf
 - **1)** przypadki, w których do publicznej lub niepublicznej szkoły dla dorosłych można przyjąć osobę, która ukończyła 16 lat, a w przypadku uczestników Ochotniczych Hufców Pracy oraz osób przebywających w zakładach karnych lub aresztach śledczych – 15 lat,
 - **2)** przypadki, w których osoba, która ukończyła ośmioletnią szkołę podstawową, może spełniać obowiązek nauki przez uczęszczanie na kwalifikacyjny kurs zawodowy – uwzględniając w szczególności opóźnienie w cyklu kształcenia, przypadki losowe uniemożliwiające lub znacznie utrudniające uczęszczanie do szkoły lub umożliwienie spełniania obowiązku nauki osobom przebywającym w zakładach karnych lub aresztach śledczych.
 
-17. Za spełnianie obowiązku, o którym mowa w art. 31 ust. 4, obowiązku szkolnego i obowiązku nauki uznaje się również udział dzieci i młodzieży z niepełnosprawnością intelektualną w stopniu głębokim w zajęciach rewalidacyjno-wychowawczych, organizowanych zgodnie z przepisami wydanymi na podstawie art. 7 ust. 3 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917).
+17. Za spełnianie obowiązku, o którym mowa w art. 31 ust. 4, obowiązku szkolnego i obowiązku nauki uznaje się również udział dzieci i młodzieży z niepełnosprawnością intelektualną w stopniu głębokim w zajęciach rewalidacyjno-wychowawczych, organizowanych zgodnie z przepisami wydanymi na podstawie art. 7 ust. 3 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917 oraz z 2026 r. poz. 187).
 
 18. Przepisy ust. 1–3, 8, 9, 12, 13 i 15 stosuje się odpowiednio do szkół artystycznych realizujących kształcenie ogólne.
 
@@ -1197,11 +1209,11 @@ source: pdf
 
 **Art. 38.**
 
-1. W przypadku dzieci posiadających orzeczenie o potrzebie kształcenia specjalnego, o których mowa w art. 31 ust. 2, rozpoczęcie spełniania obowiązku szkolnego może być odroczone nie dłużej niż do końca roku szkolnego w roku kalendarzowym, w którym dziecko kończy 9 lat.
+1. W przypadku dzieci posiadających orzeczenie o potrzebie kształcenia specjalnego, o których mowa w art. 31 ust. 2, rozpoczęcie spełniania obowiązku szkolnego może być odroczone niedłużej niż do końca roku szkolnego w roku kalendarzowym, w którym dziecko kończy 9 lat.
 
 2. Dyrektor publicznej szkoły podstawowej, w obwodzie której dziecko mieszka, na wniosek rodziców, odracza rozpoczęcie spełniania przez dziecko obowiązku szkolnego w danym roku szkolnym.
 
-3. Wniosek, o którym mowa w ust. 2, składa się w roku kalendarzowym, w którym dziecko kończy 7 lat. Wniosek można złożyć ponownie w roku kalendarzowym, w którym dziecko kończy 8 lat. Wniosek składa się nie później niż do dnia 31 sierpnia. Odroczenie dotyczy roku szkolnego, w którym dziecko ma rozpocząć spełnianie obowiązku szkolnego.
+3. Wniosek, o którym mowa w ust. 2, składa się w roku kalendarzowym, w którym dziecko kończy 7 lat. Wniosek można złożyć ponownie w roku kalendarzowym, w którym dziecko kończy 8 lat. Wniosek składa się niepóźniej niż do dnia 31 sierpnia. Odroczenie dotyczy roku szkolnego, w którym dziecko ma rozpocząć spełnianie obowiązku szkolnego.
 
 4. Do wniosku, o którym mowa w ust. 2, dołącza się orzeczenie o potrzebie kształcenia specjalnego oraz opinię, z której wynika potrzeba odroczenia spełniania przez dziecko obowiązku szkolnego w danym roku szkolnym, wydaną przez publiczną poradnię psychologiczno-pedagogiczną albo niepubliczną poradnię psychologiczno-pedagogiczną, założoną zgodnie z art. 168 oraz zatrudniającą pracowników posiadających kwalifikacje określone dla pracowników publicznych poradni psychologiczno-pedagogicznych.
 
@@ -1242,7 +1254,7 @@ source: pdf
 
 5b. Obwód publicznej szkoły podstawowej, o której mowa w art. 95 ust. 2 i 3, nie może posiadać części wspólnej z obwodem innej publicznej szkoły podstawowej, w tym szkoły, której jest podporządkowana szkoła podstawowa filialna, w zakresie klas objętych strukturą organizacyjną publicznej szkoły podstawowej, o której mowa w art. 95 ust. 2 i 3.
 
-5c. Ustalenie granic obwodu publicznej szkoły podstawowej w uchwale, o której mowa w ust. 5, następuje po uzyskaniu pozytywnej opinii kuratora oświaty o zgodności tego obwodu z warunkami określonymi w ust. 1, 2, 5a–5b, 5d i 7a. Do opinii stosuje się odpowiednio przepisy art. 89 i art. 98 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2025 r. poz. 1153 i 1436 oraz z 2026 r. poz. 252).
+5c. Ustalenie granic obwodu publicznej szkoły podstawowej w uchwale, o której mowa w ust. 5, następuje po uzyskaniu pozytywnej opinii kuratora oświaty o zgodności tego obwodu z warunkami określonymi w ust. 1, 2, 5a–5b, 5d i 7a. Do opinii stosuje się odpowiednio przepisy art. 89 i art. 98 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662).
 
 5d. Nie ustala się obwodów szkołom specjalnym, szkołom integracyjnym, szkołom dwujęzycznym, szkołom podstawowym dwujęzycznym, szkołom sportowym, szkołom mistrzostwa sportowego, szkołom artystycznym, szkołom w okręgowych ośrodkach wychowawczych, zakładach poprawczych i schroniskach dla nieletnich oraz szkołom przy zakładach karnych i aresztach śledczych.
 
@@ -1262,7 +1274,7 @@ source: pdf
 
 2. Zwrot kosztów jednorazowego przewozu następuje w wysokości określonej według wzoru: koszt = (a–b) × c gdzie: a – liczba kilometrów przewozu drogami publicznymi z miejsca zamieszkania do przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego, ośrodka rewalidacyjno-wychowawczego, szkoły podstawowej albo szkoły ponadpodstawowej, a także przewozu rodzica z tego miejsca do miejsca zamieszkania lub miejsca pracy, i z powrotem, b – liczba kilometrów przewozu drogami publicznymi z miejsca zamieszkania rodzica do miejsca pracy i z powrotem, jeżeli nie wykonywałby przewozu, o którym mowa w lit. a, c – stawka za 1 kilometr przebiegu pojazdu.
 
-3. Stawkę za 1 kilometr przebiegu pojazdu określa rada gminy, w drodze uchwały, przy czym stawka ta nie może być niższa niż określona w przepisach wydanych na podstawie art. 34a ust. 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855).
+3. Stawkę za 1 kilometr przebiegu pojazdu określa rada gminy, w drodze uchwały, przy czym stawka ta nie może być niższa niż określona w przepisach wydanych na podstawie art. 34a ust. 2 ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843).
 
 4. Zwrot kosztów przewozu, o którym mowa w ust. 1, następuje na podstawie umowy zawartej między wójtem (burmistrzem, prezydentem miasta) a rodzicami.
 
@@ -1410,7 +1422,8 @@ source: pdf
 
 2. Udostępnienie placówkom doskonalenia nauczycieli i podmiotom, o których mowa w art. 3 ust. 1, narzędzia informatycznego, o którym mowa w art. 44a ust. 1, obejmuje:
 
-- **1)** dostęp do materiałów edukacyjnych opracowanych w ramach projektów współfinansowanych ze środków pochodzących z budżetu Unii Europejskiej, których realizacja została powierzona przez ministra właściwego do spraw oświaty i wychowania na podstawie art. 28 ust. 1 pkt 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198);
+- **1)** dostęp do materiałów edukacyjnych opracowanych w ramach projektów współfinansowanych ze środków pochodzących z budżetu Unii Europejskiej, których realizacja została powierzona przez ministra właściwego do spraw oświaty i wychowania na podstawie art. 28 ust. 1 pkt 2 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i
+- **1846)** ;
 - **2)** tworzenie, udostępnianie i modyfikację materiałów edukacyjnych dla szkół i placówek;
 - **3)** prowadzenie szkoleń dla nauczycieli, w tym w ramach projektów współfinansowanych ze środków pochodzących z budżetu Unii Europejskiej;
 - **4)** prowadzenie projektów skierowanych do szkół i placówek, w tym w ramach projektów współfinansowanych ze środków pochodzących z budżetu Unii Europejskiej.
@@ -1432,7 +1445,9 @@ source: pdf
 
 8. Administratorem danych, o których mowa w ust. 7, jest placówka doskonalenia nauczycieli albo podmiot, o którym mowa w art. 3 ust. 1.
 
-9. Dane pozyskane przez placówkę doskonalenia nauczycieli albo podmiot, o którym mowa w art. 3 ust. 1, zgodnie z ust. 7, z wyłączeniem danych, o których mowa w art. 44a ust. 16, są przechowywane przez okres ich przechowywania w narzędziu informatycznym, o którym mowa w art. 44a ust. 1, określony w art. 44a ust. 11–15. Jeżeli okres przechowywania określony w art. 44a ust. 11–15 jest krótszy niż okres niezbędny do zakończenia realizacji działań, o których mowa w ust. 4 pkt 3, dane te są przechowywane nie dłużej niż przez okres niezbędny do zakończenia tych działań, w tym przez okres niezbędny do zakończenia realizacji i zamknięcia projektów wynikający z wytycznych, o których mowa w art. 5 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717).
+9. Dane pozyskane przez placówkę doskonalenia nauczycieli albo podmiot, o którym mowa w art. 3 ust. 1, zgodnie z ust. 7, z wyłączeniem danych, o których mowa w art. 44a ust. 16, są przechowywane przez okres ich przechowywania w narzędziu informatycznym, o którym mowa w art. 44a ust. 1, określony w art. 44a ust. 11–15. Jeżeli okres przechowywania określony w art. 44a ust. 11–15 jest krótszy niż okres niezbędny do zakończenia realizacji działań, o których mowa w ust. 4 pkt 3, dane te są przechowywane niedłużej niż przez okres niezbędny do zakończenia tych działań, w tym przez okres niezbędny do zakończenia realizacji i zamknięcia projektów wynikający z wytycznych, o których mowa w art. 5 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i
+
+- **1844)** .
 
 10. Dane osób, o których mowa w ust. 4 pkt 4, są przechowywane w bazie danych narzędzia informatycznego, o którym mowa w art. 44a ust. 1, przez okres niezbędny do realizacji działań, o których mowa w ust. 4 pkt 3, w tym przez okres niezbędny do zakończenia realizacji i zamknięcia projektów wynikający z wytycznych, o których mowa w ust. 9.
 
@@ -1562,7 +1577,8 @@ source: pdf
 - **3)** w przypadku eksperymentu pedagogicznego dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego albo klasyfikacji zawodów szkolnictwa artystycznego:
     - **a)** podstawę programową kształcenia w zawodzie, sporządzoną z uwzględnieniem charakterystyk poziomów Polskiej Ramy Kwalifikacji pierwszego i drugiego stopnia, oraz propozycję przypisania poziomu Polskiej Ramy Kwalifikacji do kwalifikacji wyodrębnionej w zawodzie,
     - **b)** program nauczania zawodu,
-    - **c)** tygodniowy lub semestralny rozkład zajęć, [d) pozytywną opinię wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 8 ust. 2 pkt 3 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620),] < d) pozytywną opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności (Dz. U. poz. 451),>
+    - **c)** tygodniowy lub semestralny rozkład zajęć,
+    - **d)** pozytywną opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności (Dz. U. poz. 451),
     - **e)** pozytywną opinię dotyczącą zawartości merytorycznej programu nauczania zawodu wydaną przez: – jednostkę naukową właściwą dla zawodu oraz – organizację pracodawców, samorząd gospodarczy lub inną organizację gospodarczą, stowarzyszenie lub samorząd zawodowy, lub pracodawcę, właściwych dla zawodu, którego dotyczy wniosek, o którym mowa w ust. 9,
     - **f)** harmonogram realizacji eksperymentu pedagogicznego oraz informację o niezbędnych warunkach prowadzenia eksperymentu, w tym warunkach lokalowych, finansowych, wyposażeniu oraz kadrze,
     - **g)** przykładowe zestawy zadań egzaminacyjnych – w przypadku eksperymentu pedagogicznego dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego.
@@ -1575,7 +1591,7 @@ source: pdf
 
 12. Jeżeli planowany eksperyment pedagogiczny wymaga przyznania szkole lub placówce dodatkowych środków budżetowych, do wniosku dołącza się pisemną zgodę organu prowadzącego szkołę lub placówkę na finansowanie planowanych działań.
 
-12a. Dyrektor szkoły lub placówki prowadzącej eksperyment pedagogiczny przekazuje organowi sprawującemu nadzór pedagogiczny, nie później niż do dnia 30 września, sprawozdanie z realizacji eksperymentu w poprzednim roku szkolnym, zawierające wyniki i wnioski z przeprowadzonego przez dyrektora szkoły lub placówki nadzoru pedagogicznego w zakresie realizowanego eksperymentu pedagogicznego, a w przypadku eksperymentu pedagogicznego dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego albo klasyfikacji zawodów szkolnictwa artystycznego – także informację o realizacji harmonogramu, o którym mowa w ust. 11 pkt 3 lit. f. Do sprawozdania dołącza się opinię jednostki naukowej sprawującej opiekę nad przebiegiem eksperymentu pedagogicznego.
+12a. Dyrektor szkoły lub placówki prowadzącej eksperyment pedagogiczny przekazuje organowi sprawującemu nadzór pedagogiczny, niepóźniej niż do dnia 30 września, sprawozdanie z realizacji eksperymentu w poprzednim roku szkolnym, zawierające wyniki i wnioski z przeprowadzonego przez dyrektora szkoły lub placówki nadzoru pedagogicznego w zakresie realizowanego eksperymentu pedagogicznego, a w przypadku eksperymentu pedagogicznego dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego albo klasyfikacji zawodów szkolnictwa artystycznego – także informację o realizacji harmonogramu, o którym mowa w ust. 11 pkt 3 lit. f. Do sprawozdania dołącza się opinię jednostki naukowej sprawującej opiekę nad przebiegiem eksperymentu pedagogicznego.
 
 13. Dyrektor szkoły lub placówki prowadzącej eksperyment pedagogiczny przekazuje bezpośrednio po jego zakończeniu:
 
@@ -1649,7 +1665,9 @@ source: pdf
 
 **Art. 46b.**
 
-1. Minister właściwy do spraw oświaty i wychowania ustala prognozę zapotrzebowania na pracowników w zawodach szkolnictwa branżowego na krajowym i wojewódzkim rynku pracy. [2. Prognoza, o której mowa w ust. 1, jest ustalana w oparciu o dane Instytutu Badań Edukacyjnych w Warszawie opracowane w szczególności na podstawie statystyki publicznej, w tym na podstawie badania dotyczącego zapotrzebowania rynku pracy na absolwentów szkół prowadzących kształcenie w zawodach szkolnictwa branżowego prowadzonego przez Główny Urząd Statystyczny, oraz danych z Zakładu Ubezpieczeń Społecznych w zakresie ubezpieczeń społecznych i danych systemu informacji oświatowej, o którym mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej, oraz po zasięgnięciu opinii sektorowych rad do spraw kompetencji i Rady Programowej do spraw kompetencji, a także ministrów właściwych dla zawodów szkolnictwa branżowego.] <2. Prognoza, o której mowa w ust. 1, jest ustalana w oparciu o dane Instytutu Badań Edukacyjnych – Państwowego Instytutu Badawczego opracowane w szczególności na podstawie statystyki publicznej, w tym na podstawie badania dotyczącego zapotrzebowania rynku pracy na absolwentów szkół prowadzących kształcenie w zawodach szkolnictwa branżowego prowadzonego przez Główny Urząd Statystyczny, oraz danych z Zakładu Ubezpieczeń Społecznych w zakresie ubezpieczeń społecznych, danych systemu informacji oświatowej, o którym mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej, i informacji przekazywanych przez branżowe centra umiejętności na podstawie przepisów wydanych na podstawie art. 117 ust. 5 oraz po zasięgnięciu opinii sektorowych rad do spraw kompetencji i Rady Programowej do spraw kompetencji, a także ministrów właściwych dla zawodów szkolnictwa branżowego.
+1. Minister właściwy do spraw oświaty i wychowania ustala prognozę zapotrzebowania na pracowników w zawodach szkolnictwa branżowego na krajowym i wojewódzkim rynku pracy.
+
+2. Prognoza, o której mowa w ust. 1, jest ustalana w oparciu o dane Instytutu Badań Edukacyjnych – Państwowego Instytutu Badawczego opracowane w szczególności na podstawie statystyki publicznej, w tym na podstawie badania dotyczącego zapotrzebowania rynku pracy na absolwentów szkół prowadzących kształcenie w zawodach szkolnictwa branżowego prowadzonego przez Główny Urząd Statystyczny, oraz danych z Zakładu Ubezpieczeń Społecznych w zakresie ubezpieczeń społecznych, danych systemu informacji oświatowej, o którym mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej, i informacji przekazywanych przez branżowe centra umiejętności na podstawie przepisów wydanych na podstawie art. 117 ust. 5 oraz po zasięgnięciu opinii sektorowych rad do spraw kompetencji i Rady Programowej do spraw kompetencji, a także ministrów właściwych dla zawodów szkolnictwa branżowego.
 
 3. Prognozę, o której mowa w ust. 1, minister właściwy do spraw oświaty i wychowania ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, w terminie do dnia 1 lutego danego roku.
 
@@ -1735,7 +1753,7 @@ source: pdf
 
 3. Konkurs ogłasza i przeprowadza wojewoda.
 
-4. Ogłoszenie konkursu następuje nie później niż w ciągu miesiąca od dnia, w którym nastąpiło odwołanie kuratora oświaty.
+4. Ogłoszenie konkursu następuje niepóźniej niż w ciągu miesiąca od dnia, w którym nastąpiło odwołanie kuratora oświaty.
 
 5. Do konkursu może przystąpić osoba, która posiada:
 
@@ -1770,7 +1788,7 @@ source: pdf
 - **1)** sprawuje nadzór pedagogiczny nad publicznymi i niepublicznymi przedszkolami, innymi formami wychowania przedszkolnego, szkołami, placówkami oraz kolegiami pracowników służb społecznych, które znajdują się na obszarze danego województwa, z zastrzeżeniem art. 53a i art. 53b;
 - **2)** wydaje decyzje administracyjne w sprawach określonych w ustawie;
 - **3)** współdziała z radami oświatowymi powołanymi na podstawie art. 78;
-- **4)** wykonuje zadania organu wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769) w stosunku do:
+- **4)** wykonuje zadania organu wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) w stosunku do:
     - **a)** organów jednostek samorządu terytorialnego – w sprawach publicznych szkół i placówek, zakładanych i prowadzonych przez osoby prawne niebędące jednostkami samorządu terytorialnego i osoby fizyczne, z wyjątkiem spraw dotyczących udzielenia zezwolenia, o którym mowa w art. 88 ust. 4 pkt 1, oraz w sprawach niepublicznych szkół i placówek,
     - **b)** dyrektorów szkół – w sprawach z zakresu obowiązku szkolnego i obowiązku nauki oraz w sprawach skreślenia uczniów z listy uczniów;
 
@@ -1847,7 +1865,7 @@ source: pdf
 - **2)** realizacja szczegółowych treści szkolenia, miejsce realizowania zajęć, o których mowa w ust. 2 pkt 1, formy i metody szkolenia, o którym mowa w przepisach wydanych na podstawie art. 18 ust. 6;
 - **3)** zapewnienie uczniom bezpiecznych i higienicznych warunków podczas zajęć, o których mowa w ust. 2 pkt 1.
 
-4. Czynności z zakresu nadzoru przeprowadzają żołnierze i pracownicy resortu obrony narodowej, o których mowa w art. 2 pkt 24 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825), posiadający imienne upoważnienie Ministra Obrony Narodowej. Upoważnienie zawiera:
+4. Czynności z zakresu nadzoru przeprowadzają żołnierze i pracownicy resortu obrony narodowej, o których mowa w art. 2 pkt 24 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080 oraz z 2026 r. poz. 26, 426 i 635), posiadający imienne upoważnienie Ministra Obrony Narodowej. Upoważnienie zawiera:
 
 - **1)** datę wydania i numer upoważnienia;
 - **2)** podstawę prawną przeprowadzenia czynności z zakresu nadzoru;
@@ -1940,7 +1958,7 @@ source: pdf
 
 **Art. 54.**
 
-1. W przypadku publicznych i niepublicznych szkół prowadzących kształcenie w zawodach dla żeglugi morskiej kurator oświaty sprawuje nadzór pedagogiczny, we współdziałaniu z ministrem właściwym do spraw gospodarki morskiej, w zakresie realizowania w procesie kształcenia w tych szkołach postanowień Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. (Dz. U. z 1984 r. poz. 201, z 1999 r. poz. 286, z 2013 r. poz. 1092, z 2018 r. poz. 1866 i 2088 oraz z 2019 r. poz. 103).
+1. W przypadku publicznych i niepublicznych szkół prowadzących kształcenie w zawodach dla żeglugi morskiej kurator oświaty sprawuje nadzór pedagogiczny, we współdziałaniu z ministrem właściwym do spraw gospodarki morskiej, w zakresie realizowania w procesie kształcenia w tych szkołach postanowień Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. (Dz. U. z 1984 r. poz. 201, z późn. zm. ).
 
 2. W przypadku publicznych i niepublicznych szkół prowadzących kształcenie w zawodach podstawowych dla żeglugi śródlądowej kurator oświaty sprawuje nadzór pedagogiczny, we współdziałaniu z ministrem właściwym do spraw żeglugi śródlądowej w zakresie realizacji programów nauczania do zawodów podstawowych dla żeglugi śródlądowej.
 
@@ -2018,7 +2036,7 @@ source: pdf
 
 4. Organ prowadzący szkołę lub placówkę, nieposiadający uprawnień do sprawowania nadzoru pedagogicznego, może występować w sprawach dydaktyczno-wychowawczych i opiekuńczych z wnioskami do dyrektora szkoły lub placówki i organu sprawującego nadzór pedagogiczny. Dyrektor lub organ, który otrzymał wniosek, jest obowiązany do udzielenia odpowiedzi w terminie 14 dni.
 
-**Art. 58.** Organ prowadzący szkołę lub placówkę, a w zakresie działalności dydaktyczno-wychowawczej i opiekuńczej również organ sprawujący nadzór pedagogiczny, mogą ingerować w działalność szkoły lub placówki wyłącznie w zakresie i na zasadach określonych w ustawie. W przypadku szkół przy zakładach karnych ingerencja ta jest dopuszczalna również w zakresie realizacji celów wykonania kary pozbawienia wolności określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911), a w przypadku szkół w okręgowych ośrodkach wychowawczych, zakładach poprawczych i schroniskach dla nieletnich – w zakresie realizacji celów określonych w ustawie z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. z 2024 r. poz. 978 i 1228).
+**Art. 58.** Organ prowadzący szkołę lub placówkę, a w zakresie działalności dydaktyczno-wychowawczej i opiekuńczej również organ sprawujący nadzór pedagogiczny, mogą ingerować w działalność szkoły lub placówki wyłącznie w zakresie i na zasadach określonych w ustawie. W przypadku szkół przy zakładach karnych ingerencja ta jest dopuszczalna również w zakresie realizacji celów wykonania kary pozbawienia wolności określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r. poz. 911 i 1423), a w przypadku szkół w okręgowych ośrodkach wychowawczych, zakładach poprawczych i schroniskach dla nieletnich – w zakresie realizacji celów określonych w ustawie z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. z 2026 r. poz. 163).
 
 **Art. 59.** Przepisy art. 57 stosuje się odpowiednio do wychowania przedszkolnego prowadzonego w innych formach wychowania przedszkolnego.
 
@@ -2094,7 +2112,7 @@ source: pdf
 - **6)** która nie była karana karą dyscyplinarną oraz nie toczy się przeciwko niej postępowanie dyscyplinarne;
 - **7)** która nie była skazana prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe;
 - **8)** przeciwko której nie toczy się postępowanie o przestępstwo ścigane z oskarżenia publicznego;
-- **9)** która nie była karana zakazem pełnienia funkcji związanych z dysponowaniem środkami publicznymi, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2024 r. poz. 104 oraz z 2025 r. poz. 497);
+- **9)** która nie była karana zakazem pełnienia funkcji związanych z dysponowaniem środkami publicznymi, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2025 r. poz. 1484);
 - **10)** która nie była karana karą porządkową, o której mowa w art. 108 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 7. Minister właściwy do spraw oświaty i wychowania w porozumieniu z ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego, ministrem właściwym do spraw rolnictwa oraz ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, staż pracy wymagany od osoby zajmującej stanowisko dyrektora placówki, o której mowa w ust. 2, sposób i tryb przeprowadzania konkursu oraz skład i tryb pracy komisji konkursowej, uwzględniając sposób ogłaszania konkursu, sposób wyłaniania kandydata, sposób sprawowania nadzoru nad prawidłowością postępowania konkursowego oraz tryb unieważnienia konkursu.
@@ -2114,7 +2132,7 @@ source: pdf
 
 12. Jeżeli do konkursu nie zgłosi się żaden kandydat albo w wyniku konkursu nie wyłoniono kandydata, organ prowadzący powierza to stanowisko ustalonemu, w porozumieniu z organem sprawującym nadzór pedagogiczny, kandydatowi, po zasięgnięciu opinii rady szkoły lub placówki i rady pedagogicznej.
 
-13. Do czasu powierzenia stanowiska dyrektora zgodnie z ust. 10 lub 12 organ prowadzący może powierzyć pełnienie obowiązków dyrektora szkoły wicedyrektorowi, a w szkołach, w których nie ma wicedyrektora, nauczycielowi tej szkoły, jednak nie dłużej niż na okres 10 miesięcy.
+13. Do czasu powierzenia stanowiska dyrektora zgodnie z ust. 10 lub 12 organ prowadzący może powierzyć pełnienie obowiązków dyrektora szkoły wicedyrektorowi, a w szkołach, w których nie ma wicedyrektora, nauczycielowi tej szkoły, jednak niedłużej niż na okres 10 miesięcy.
 
 14. W celu przeprowadzenia konkursu organ prowadzący szkołę lub placówkę powołuje komisję konkursową w składzie:
 
@@ -2145,7 +2163,7 @@ source: pdf
 
 20. Minister właściwy do spraw oświaty i wychowania, a w przypadku szkół artystycznych i placówek, o których mowa w art. 2 pkt 8, dla uczniów szkół artystycznych – minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, określi, w drodze rozporządzenia, regulamin konkursu na stanowisko dyrektora szkoły lub placówki oraz tryb pracy komisji konkursowej, uwzględniając w szczególności sposób ogłaszania konkursu oraz sposób nadzorowania prawidłowości postępowania konkursowego przez organ prowadzący szkołę lub placówkę.
 
-21. Stanowisko dyrektora szkoły lub placówki powierza się na 5 lat szkolnych. W uzasadnionych przypadkach można powierzyć to stanowisko na krótszy okres, jednak nie krótszy niż 1 rok szkolny.
+21. Stanowisko dyrektora szkoły lub placówki powierza się na 5 lat szkolnych. W uzasadnionych przypadkach można powierzyć to stanowisko na krótszy okres, jednak niekrótszy niż 1 rok szkolny.
 
 21a. Po upływie okresu, o którym mowa w ust. 21, organ prowadzący szkołę lub placówkę może przedłużyć powierzenie stanowiska dyrektora szkoły lub placówki na kolejny okres wymieniony w ust. 21, po uzyskaniu pozytywnej opinii organu sprawującego nadzór pedagogiczny oraz po zasięgnięciu opinii rady szkoły lub placówki i rady pedagogicznej, a także zakładowych organizacji związkowych będących jednostkami organizacyjnymi organizacji związkowych reprezentatywnych w rozumieniu ustawy o Radzie Dialogu Społecznego albo jednostkami organizacyjnymi organizacji związkowych wchodzących w skład reprezentatywnych organizacji związkowych, zrzeszających nauczycieli, działających w szkole lub placówce, w której przedłuża się powierzenie stanowiska dyrektorowi. W przypadku szkół i placówek prowadzonych przez ministrów przedłużenie powierzenia stanowiska dyrektora szkoły lub placówki następuje po zasięgnięciu również opinii kuratora oświaty. Wymogu zasięgnięcia opinii kuratora oświaty nie stosuje się w przypadku szkół i placówek prowadzonych przez ministra właściwego do spraw oświaty i wychowania.
 
@@ -2198,7 +2216,7 @@ source: pdf
 
 - **1)** kieruje działalnością szkoły lub placówki oraz reprezentuje ją na zewnątrz;
 - **2)** sprawuje nadzór pedagogiczny, z zastrzeżeniem art. 62 ust. 2;
-- **3)** sprawuje opiekę nad uczniami oraz stwarza warunki harmonijnego rozwoju psychofizycznego poprzez aktywne działania prozdrowotne;
+- **3)** sprawuje opiekę nad uczniami oraz stwarza warunki harmonijnego rozwoju psychofizycznego poprzez aktywne działania prozdrowotne, w tym promujące higienę cyfrową oraz przeciwdziałające uzależnieniom;
 - **4)** realizuje uchwały rady szkoły lub placówki oraz rady pedagogicznej, podjęte w ramach ich kompetencji stanowiących;
 - **5)** dysponuje środkami określonymi w planie finansowym szkoły lub placówki zaopiniowanym przez radę szkoły lub placówki i ponosi odpowiedzialność za ich prawidłowe wykorzystanie, a także może organizować administracyjną, finansową i gospodarczą obsługę szkoły lub placówki;
 - **6)** wykonuje zadania związane z zapewnieniem bezpieczeństwa uczniom i nauczycielom w czasie zajęć organizowanych przez szkołę lub placówkę;
@@ -2225,16 +2243,17 @@ source: pdf
 
 6. Dyrektor szkoły lub placówki w wykonywaniu swoich zadań współpracuje z radą szkoły lub placówki, radą pedagogiczną, rodzicami i samorządem uczniowskim.
 
-7. Dyrektor szkoły prowadzącej kształcenie zawodowe, z wyjątkiem szkoły artystycznej, w porozumieniu z organem prowadzącym szkołę ustala zawody, w których kształci szkoła, po: [1) uzyskaniu opinii wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 8 ust. 2 pkt 3 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, oraz] < 1) uzyskaniu opinii dotyczącej zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności, oraz>
+7. Dyrektor szkoły prowadzącej kształcenie zawodowe, z wyjątkiem szkoły artystycznej, w porozumieniu z organem prowadzącym szkołę ustala zawody, w których kształci szkoła, po:
 
+- **1)** uzyskaniu opinii dotyczącej zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności, oraz
 - **2)** nawiązaniu współpracy odpowiednio z pracodawcą lub osobą prowadzącą indywidualne gospodarstwo rolne, których działalność jest związana z danym zawodem lub branżą, w ramach umowy, porozumienia lub ustaleń, o których mowa w art. 120a ust. 1, obejmujących co najmniej jeden cykl kształcenia w danym zawodzie.
 
-7a. [Opinia wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie] < Opinia dotycząca zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy>, o której mowa w ust. 7 pkt 1, nie jest wymagana w przypadku:
+7a. Opinia dotycząca zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w ust. 7 pkt 1, nie jest wymagana w przypadku:
 
-- **1)** rozpoczynania kształcenia w zawodzie o charakterze pomocniczym, jeżeli szkoła posiada [opinię o zasadności kształcenia w zawodzie] <opinię dotyczącą zasadności kształcenia w zawodzie zgodnie z potrzebami rynku pracy>, dla którego w klasyfikacji zawodów szkolnictwa branżowego, przewidziano zawód o charakterze pomocniczym;
+- **1)** rozpoczynania kształcenia w zawodzie o charakterze pomocniczym, jeżeli szkoła posiada opinię dotyczącą zasadności kształcenia w zawodzie zgodnie z potrzebami rynku pracy, dla którego w klasyfikacji zawodów szkolnictwa branżowego, przewidziano zawód o charakterze pomocniczym;
 - **2)** organizowania w branżowej szkole I stopnia oddziału wyłącznie dla uczniów będących młodocianymi pracownikami.
 
-7b. Uzyskanie ponownej [opinii wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie] <opinii dotyczącej zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy>, o której mowa w ust. 7 pkt 1, jest wymagane w przypadku gdy zawód ten nie jest wskazany przez ministra właściwego do spraw oświaty i wychowania w prognozie, o której mowa w art. 46b ust. 1.
+7b. Uzyskanie ponownej opinii dotyczącej zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w ust. 7 pkt 1, jest wymagane w przypadku gdy zawód ten nie jest wskazany przez ministra właściwego do spraw oświaty i wychowania w prognozie, o której mowa w art. 46b ust. 1.
 
 7c. Współpraca, o której mowa w ust. 7 pkt 2, polega w szczególności na:
 
@@ -2268,7 +2287,7 @@ source: pdf
 
 6. Przewodniczący prowadzi i przygotowuje zebrania rady pedagogicznej oraz jest odpowiedzialny za zawiadomienie wszystkich jej członków o terminie i porządku zebrania zgodnie z regulaminem rady.
 
-7. Dyrektor szkoły lub placówki przedstawia radzie pedagogicznej, nie rzadziej niż dwa razy w roku szkolnym, ogólne wnioski wynikające ze sprawowanego nadzoru pedagogicznego oraz informacje o działalności szkoły.
+7. Dyrektor szkoły lub placówki przedstawia radzie pedagogicznej, nierzadziej niż dwa razy w roku szkolnym, ogólne wnioski wynikające ze sprawowanego nadzoru pedagogicznego oraz informacje o działalności szkoły.
 
 8. Na wniosek dyrektora szkoły pielęgniarka środowiska nauczania i wychowania albo higienistka szkolna przedstawia na posiedzeniach rady pedagogicznej zagadnienia z zakresu edukacji zdrowotnej i promocji zdrowia uczniów, z zachowaniem w tajemnicy informacji o stanie zdrowia uczniów.
 
@@ -2356,7 +2375,7 @@ source: pdf
 
 4. Krajowa Rada może powoływać stałe i doraźne komisje.
 
-5. Obsługę administracyjną Krajowej Rady zapewnia minister właściwy do spraw oświaty i wychowania.
+5. Obsługę administracyjną Krajowej Rady zapewnia minister właściwy do spraw oświaty i wychowania.]
 
 **Art. 77.**
 
@@ -2416,12 +2435,13 @@ source: pdf
 4a. W skład rady branżowego centrum umiejętności wchodzi co najmniej:
 
 - **1)** po jednym przedstawicielu:
-    - **a)** powiatowej rady rynku pracy właściwej ze względu na siedzibę branżowego centrum umiejętności, [b) wojewódzkiej rady rynku pracy właściwej ze względu na siedzibę branżowego centrum umiejętności,] < b) wojewódzkiego zespołu koordynacji do spraw polityki umiejętności właściwego ze względu na siedzibę branżowego centrum umiejętności,>
+    - **a)** powiatowej rady rynku pracy właściwej ze względu na siedzibę branżowego centrum umiejętności,
+    - **b)** wojewódzkiego zespołu koordynacji do spraw polityki umiejętności właściwego ze względu na siedzibę branżowego centrum umiejętności,
     - **c)** organu prowadzącego branżowe centrum umiejętności;
 
 - **2)** po dwóch przedstawicieli:
     - **a)** organizacji pracodawców, samorządu gospodarczego, innej organizacji gospodarczej, stowarzyszenia lub samorządu zawodowego lub sektorowej rady do spraw kompetencji, właściwych dla danej dziedziny zawodowej określonej w przepisach wydanych na podstawie art. 46c ust. 1,
-    - **b)** pracodawców, w tym przedsiębiorców, o których mowa w art. 7 ust. 1 pkt 1–3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ), właściwych dla danej dziedziny zawodowej określonej w przepisach wydanych na podstawie art. 46c ust. 1,
+    - **b)** pracodawców, w tym przedsiębiorców, o których mowa w art. 7 ust. 1 pkt 1–3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), właściwych dla danej dziedziny zawodowej określonej w przepisach wydanych na podstawie art. 46c ust. 1,
     - **c)** wybranych spośród osób prowadzących zajęcia w branżowym centrum umiejętności.
 
 5. Rada powinna liczyć co najmniej 6 osób.
@@ -2522,6 +2542,82 @@ source: pdf
 
 9. Samorząd w szkole dla dorosłych, branżowej szkole II stopnia, szkole policealnej, policealnej szkole artystycznej lub placówce kształcenia ustawicznego, w celu wspierania działalności statutowej szkoły lub placówki, może gromadzić fundusze z dobrowolnych składek i innych źródeł. Zasady wydatkowania tych funduszy określa regulamin, o którym mowa w ust. 3.
 
+**Art. 85a.**
+
+1. W szkole i placówce może działać spółdzielnia uczniowska, zwana dalej „spółdzielnią”.
+
+2. Spółdzielnia jest dobrowolnym zrzeszeniem uczniów danej szkoły lub placówki, której celem jest:
+
+- **1)** popularyzacja idei i wiedzy o spółdzielczości;
+- **2)** kształtowanie umiejętności życia i działania w społeczeństwie;
+- **3)** rozwijanie cech takich jak gospodarność, przedsiębiorczość, odpowiedzialność i solidarność.
+
+3. Przedmiotem działalności spółdzielni może być prowadzenie na rzecz:
+
+- **1)** szkoły lub placówki oraz uczniów – działalności usługowej, handlowej lub wytwórczej;
+- **2)** szkoły lub placówki, uczniów oraz środowiska lokalnego – działalności społeczno-kulturalnej, promocyjnej lub edukacyjnej.
+
+4. Działalność spółdzielni nie jest działalnością gospodarczą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
+
+5. Spółdzielnia nie posiada osobowości prawnej i nie podlega wpisowi do Krajowego Rejestru Sądowego.
+
+6. Spółdzielnia nie prowadzi ksiąg rachunkowych i nie sporządza sprawozdań na podstawie przepisów ustawy z dnia 29 września 1994 r. o rachunkowości.
+
+7. Rachunkowość spółdzielni prowadzi się w formie uproszczonej, w sposób umożliwiający ewidencję członków spółdzielni, ustalenie wartości stanu środków będących w dyspozycji spółdzielni, ustalenie wyniku ogólnego oraz wyniku w poszczególnych rodzajach działalności.
+
+8. Spółdzielnia przetwarza dane osobowe w zakresie niezbędnym do prowadzenia działalności statutowej.
+
+**Art. 85b.**
+
+1. Spółdzielnia może być założona, jeżeli z taką inicjatywą wystąpi grupa co najmniej 5 uczniów szkoły lub placówki, którzy ukończyli 13. rok życia, zwanych dalej „założycielami spółdzielni”. W przypadku małoletniego ucznia wymagana jest pisemna zgoda jego rodziców.
+
+2. Założyciele spółdzielni przekazują dyrektorowi szkoły lub placówki listę założycieli spółdzielni wraz ze zgodami, o których mowa w ust. 1, oraz projektem statutu spółdzielni.
+
+3. Dyrektor szkoły lub placówki wyraża zgodę na założenie spółdzielni po uprzednim uzgodnieniu warunków jej prowadzenia z założycielami spółdzielni.
+
+4. Opiekę nad działalnością spółdzielni sprawuje nauczyciel wyznaczony przez dyrektora szkoły lub placówki spośród nauczycieli zatrudnionych w szkole lub placówce po wyrażeniu przez tego nauczyciela zgody na piśmie.
+
+5. Do obowiązków nauczyciela, o którym mowa w ust. 4, należy w szczególności monitorowanie działalności spółdzielni, udzielanie pomocy członkom spółdzielni w jej prowadzeniu, nadzorowanie dokumentacji i rozliczeń finansowych spółdzielni.
+
+**Art. 85c.**
+
+1. Spółdzielnia zrzesza co najmniej 5 członków.
+
+2. Członek spółdzielni wnosi wpisowe, które przeznacza się na działalność statutową spółdzielni.
+
+3. Wysokość wpisowego nie może być wyższa niż 10 zł. Wpisowe nie podlega zwrotowi.
+
+4. Członkowie spółdzielni nie otrzymują wynagrodzenia z tytułu pracy w spółdzielni.
+
+5. Nadwyżka środków finansowych uzyskana w wyniku działalności spółdzielni nie podlega podziałowi pomiędzy jej członków i jest przeznaczana na działalność statutową spółdzielni.
+
+**Art. 85d.**
+
+1. Spółdzielnia działa na podstawie statutu.
+
+2. Statut spółdzielni określa w szczególności nazwę spółdzielni, przedmiot jej działalności, wysokość wpisowego, sposób nabywania i utraty członkostwa oraz przyczyny utraty członkostwa w spółdzielni, prawa i obowiązki członków spółdzielni, zadania i kompetencje organów spółdzielni, okres ich kadencji oraz tryb ich obsadzania i odwoływania przed upływem kadencji, zasady dokonywania zmian statutu, a także gospodarowania mieniem spółdzielni.
+
+3. Założyciele spółdzielni uchwalają pierwszy statut spółdzielni większością głosów.
+
+**Art. 85e.** Organami spółdzielni są:
+
+- **1)** walne zgromadzenie, które jest najwyższym organem spółdzielni;
+- **2)** komisja rewizyjna, która sprawuje kontrolę i nadzór nad działalnością spółdzielni;
+- **3)** zarząd, który kieruje działalnością spółdzielni oraz reprezentuje ją na zewnątrz.
+
+**Art. 85f.**
+
+1. Spółdzielnia przechodzi w stan likwidacji, w przypadku gdy:
+
+- **1)** w sposób trwały nie może osiągnąć wymaganego stanu członków spółdzielni;
+- **2)** w sposób trwały nie jest w stanie prowadzić działalności statutowej;
+- **3)** jej działalność została uznana przez dyrektora szkoły lub placówki za niezgodną ze statutem szkoły lub placówki;
+- **4)** szkoła lub placówka, w której działa spółdzielnia, uległa likwidacji albo przekształceniu uniemożliwiającemu dalsze prowadzenie działalności spółdzielni.
+
+2. W przypadkach, o których mowa w ust. 1 pkt 1–3, mienie spółdzielni z dniem jej likwidacji przeznacza się na cele statutowe szkoły lub placówki. W przypadku, o którym mowa w ust. 1 pkt 4, mienie spółdzielni, z dniem likwidacji szkoły lub placówki albo jej przekształcenia, przeznacza się na cele statutowe organizacji pożytku publicznego działającej na rzecz młodzieży wskazanej w uchwale walnego zgromadzenia spółdzielni.
+
+**Art. 85g.** W sprawach nieuregulowanych w niniejszej ustawie do spółdzielni stosuje się odpowiednio przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521).
+
 **Art. 86.**
 
 1. W szkole i placówce mogą działać, z wyjątkiem partii i organizacji politycznych, stowarzyszenia i inne organizacje, a w szczególności organizacje harcerskie, których celem statutowym jest działalność wychowawcza albo rozszerzanie i wzbogacanie form działalności dydaktycznej, wychowawczej, opiekuńczej i innowacyjnej szkoły lub placówki.
@@ -2544,9 +2640,9 @@ source: pdf
 - **1)** zgodności z prawem zamierzonej realizacji zadań, o których mowa w ust. 1;
 - **2)** wpływu zamierzonej realizacji zadań, o których mowa w ust. 1, na warunki działania szkoły lub placówki, w tym bezpieczne i higieniczne warunki nauki, wychowania i opieki.
 
-4. Do opinii, o których mowa w ust. 2, stosuje się odpowiednio przepisy art. 89 i art. 98 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 77b i art. 85 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252) lub art. 80a i art. 86 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2025 r. poz. 581 i 1535 oraz z 2026 r. poz. 252 i 451), z tym że opinie wydaje się w terminie 30 dni od dnia doręczenia odpowiednio kuratorowi oświaty lub specjalistycznej jednostce nadzoru, o której mowa w art. 53 ust. 1, wystąpienia jednostki samorządu terytorialnego o wydanie opinii.
+4. Do opinii, o których mowa w ust. 2, stosuje się odpowiednio przepisy art. 89 i art. 98 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 77b i art. 85 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252) lub art. 80a i art. 86 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720), z tym że opinie wydaje się w terminie 30 dni od dnia doręczenia odpowiednio kuratorowi oświaty lub specjalistycznej jednostce nadzoru, o której mowa w art. 53 ust. 1, wystąpienia jednostki samorządu terytorialnego o wydanie opinii.
 
-5. Dochody i wydatki publiczne oraz przychody, o których mowa w art. 5 ust. 1 pkt 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426), a także środki, o których mowa w art. 5 ust. 1 pkt 2 i 3 tej ustawy, związane z realizacją zadań, o których mowa w ust. 1, klasyfikuje się według działów, rozdziałów i paragrafów, o których mowa w art. 39 ust. 1 tej ustawy.
+5. Dochody i wydatki publiczne oraz przychody, o których mowa w art. 5 ust. 1 pkt 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680), a także środki, o których mowa w art. 5 ust. 1 pkt 2 i 3 tej ustawy, związane z realizacją zadań, o których mowa w ust. 1, klasyfikuje się według działów, rozdziałów i paragrafów, o których mowa w art. 39 ust. 1 tej ustawy.
 
 **Art. 87.** Przepisy art. 80–83, art. 84 ust. 1–4, 6 i 7, art. 85 i art. 86 nie dotyczą szkół i placówek publicznych prowadzonych przez osoby prawne inne niż jednostki samorządu terytorialnego lub przez osoby fizyczne oraz szkół i placówek niepublicznych.
 
@@ -2571,7 +2667,7 @@ source: pdf
 
 4a. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego udziela zezwolenia, o którym mowa w ust. 4 pkt 2, po uzyskaniu opinii specjalistycznej jednostki nadzoru, o której mowa w art. 53 ust. 1.
 
-5. Wniosek o udzielenie zezwolenia, o którym mowa w ust. 4, składa się wraz z projektem aktu założycielskiego i statutu, a w przypadku branżowego centrum umiejętności – również wraz z poświadczoną za zgodność z oryginałem kopią porozumienia, o którym mowa w ust. 2b; wniosek zawiera także dane niezbędne do wpisania szkoły lub placówki do krajowego rejestru urzędowego podmiotów gospodarki narodowej. Wniosek składa się nie później niż do dnia 30 września roku poprzedzającego rok, w którym ma nastąpić uruchomienie szkoły lub placówki. Termin ten może zostać przedłużony za zgodą odpowiednio organu jednostki samorządu terytorialnego, o którym mowa w ust. 4, albo ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego.
+5. Wniosek o udzielenie zezwolenia, o którym mowa w ust. 4, składa się wraz z projektem aktu założycielskiego i statutu, a w przypadku branżowego centrum umiejętności – również wraz z poświadczoną za zgodność z oryginałem kopią porozumienia, o którym mowa w ust. 2b; wniosek zawiera także dane niezbędne do wpisania szkoły lub placówki do krajowego rejestru urzędowego podmiotów gospodarki narodowej. Wniosek składa się niepóźniej niż do dnia 30 września roku poprzedzającego rok, w którym ma nastąpić uruchomienie szkoły lub placówki. Termin ten może zostać przedłużony za zgodą odpowiednio organu jednostki samorządu terytorialnego, o którym mowa w ust. 4, albo ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego.
 
 5a. Osoba fizyczna składająca wniosek o udzielenie zezwolenia, o którym mowa w ust. 4, dołącza do wniosku pisemne oświadczenie wskazujące osobę fizyczną lub osobę prawną inną niż jednostka samorządu terytorialnego, która przejmie prowadzenie szkoły lub placówki w przypadku zgonu osoby składającej wniosek. Oświadczenie zawiera zgodę osoby fizycznej albo osoby prawnej, która ma przejąć prowadzenie szkoły lub placówki.
 
@@ -2726,7 +2822,7 @@ source: pdf
 
 2. Zmiana siedziby szkoły lub utworzenie innej lokalizacji prowadzenia zajęć dydaktycznych, wychowawczych i opiekuńczych przez szkołę następuje z końcem roku szkolnego. W przypadku gdy dalsze prowadzenie zajęć dydaktycznych, wychowawczych i opiekuńczych w dotychczasowej siedzibie szkoły nie jest możliwe zmiana siedziby szkoły lub utworzenie innej lokalizacji prowadzenia zajęć dydaktycznych, wychowawczych i opiekuńczych przez szkołę może nastąpić w każdym czasie.
 
-3. Organ prowadzący szkołę lub placówkę publiczną, po zawiadomieniu rodziców uczniów albo uczniów pełnoletnich, składa wniosek o zmianę zezwolenia na założenie szkoły lub placówki publicznej, w zakresie odpowiednio siedziby szkoły lub placówki lub utworzenia innej lokalizacji prowadzenia przez nią zajęć dydaktycznych, wychowawczych i opiekuńczych, nie później niż na 3 miesiące przed planowanym dniem zmiany siedziby lub utworzenia innej lokalizacji prowadzenia zajęć dydaktycznych, wychowawczych i opiekuńczych. W przypadku, o którym mowa w ust. 2 w zdaniu drugim, wniosek o zmianę zezwolenia może być złożony w każdym czasie.
+3. Organ prowadzący szkołę lub placówkę publiczną, po zawiadomieniu rodziców uczniów albo uczniów pełnoletnich, składa wniosek o zmianę zezwolenia na założenie szkoły lub placówki publicznej, w zakresie odpowiednio siedziby szkoły lub placówki lub utworzenia innej lokalizacji prowadzenia przez nią zajęć dydaktycznych, wychowawczych i opiekuńczych, niepóźniej niż na 3 miesiące przed planowanym dniem zmiany siedziby lub utworzenia innej lokalizacji prowadzenia zajęć dydaktycznych, wychowawczych i opiekuńczych. W przypadku, o którym mowa w ust. 2 w zdaniu drugim, wniosek o zmianę zezwolenia może być złożony w każdym czasie.
 
 4. Nowa siedziba szkoły lub placówki publicznej lub inna lokalizacja prowadzenia zajęć dydaktycznych, wychowawczych i opiekuńczych przez szkołę lub placówkę nie mogą znajdować się na obszarze jednostki samorządu terytorialnego, innej niż ta, której organ wydał zezwolenie na założenie tej szkoły lub placówki.
 
@@ -2887,6 +2983,7 @@ source: pdf
 - **15)** określenie formy kształcenia – w przypadku szkoły dla dorosłych, branżowej szkoły II stopnia i szkoły policealnej;
 - **16)** organizację wewnątrzszkolnego systemu doradztwa zawodowego, z wyjątkiem szkoły artystycznej;
 - **17)** prawa i obowiązki uczniów, w tym przypadki, w których uczeń może zostać skreślony z listy uczniów szkoły, a także tryb składania skarg w przypadku naruszenia praw ucznia;
+- **17a)** warunki albo zakaz korzystania przez uczniów z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas pobytu na terenie szkoły w związku z realizacją zajęć dydaktycznych, wychowawczych i opiekuńczych oraz podczas zajęć edukacyjnych organizowanych poza terenem szkoły, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2, a także warunki korzystania przez uczniów z tych telefonów i urządzeń podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów z tych telefonów i urządzeń podczas wycieczek jest zakazane, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2 – w przypadku szkół podstawowych dla dorosłych, szkół ponadpodstawowych, szkół artystycznych realizujących kształcenie ogólne w zakresie liceum ogólnokształcącego i szkół artystycznych realizujących wyłącznie kształcenie artystyczne;
 - **18)** rodzaje nagród i warunki ich przyznawania uczniom oraz tryb wnoszenia zastrzeżeń do przyznanej nagrody;
 - **19)** rodzaje kar stosowanych wobec uczniów oraz tryb odwoływania się od kary;
 - **20)** przypadki, w których dyrektor szkoły podstawowej może wystąpić do kuratora oświaty z wnioskiem o przeniesienie ucznia do innej szkoły;
@@ -2908,19 +3005,54 @@ source: pdf
 
 4. W przypadku szkoły dla dzieci i młodzieży cele i zadania szkoły określone w statucie uwzględniają program wychowawczo-profilaktyczny szkoły, o którym mowa w art. 26.
 
+**Art. 98a.**
+
+1. W szkołach podstawowych dla dzieci i młodzieży oraz szkołach artystycznych realizujących kształcenie ogólne w zakresie szkoły podstawowej zakazane jest korzystanie przez uczniów z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas pobytu uczniów na terenie szkoły w związku z realizacją zajęć dydaktycznych, wychowawczych i opiekuńczych oraz podczas zajęć edukacyjnych organizowanych poza terenem szkoły.
+
+2. Zakazu, o którym mowa w ust. 1, nie stosuje się, w przypadku gdy:
+
+- **1)** nauczyciel wyrazi zgodę na korzystanie z telefonu komórkowego lub innego urządzenia elektronicznego umożliwiającego porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, jeżeli korzystanie z tego telefonu lub urządzenia służy realizacji programu nauczania do danych zajęć edukacyjnych, sprawdzeniu wiedzy uczniów lub zapewnieniu kontaktu ucznia z rodzicami w sytuacji nagłej;
+- **2)** dyrektor szkoły, na wniosek ucznia albo rodzica niepełnoletniego ucznia, wyrazi zgodę, aby uczeń ze względu na chorobę, niepełnosprawność lub inne szczególne potrzeby wymagające korzystania z odpowiedniego sprzętu specjalistycznego lub aplikacji mobilnej służącej do monitorowania stanu zdrowia mógł korzystać z telefonu komórkowego lub innego urządzenia elektronicznego umożliwiającego porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas pobytu na terenie szkoły w związku z realizacją zajęć dydaktycznych, wychowawczych i opiekuńczych oraz podczas zajęć edukacyjnych organizowanych poza terenem szkoły, z tym że odmowa wyrażenia zgody zawiera pisemne uzasadnienie;
+- **3)** wystąpi bezpośrednie zagrożenie dla zdrowia lub życia osób przebywających na terenie szkoły lub uczestniczących w zajęciach edukacyjnych organizowanych poza terenem szkoły, lub mienia tych osób, lub mienia szkoły.
+
+3. Zakazu, o którym mowa w ust. 1, nie stosuje się także podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8. Statut szkoły określa warunki korzystania przez uczniów z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów z tych telefonów i urządzeń podczas tych wycieczek jest zakazane, z uwzględnieniem wyjątków, o których mowa w ust. 2.
+
+4. Jeżeli w szkole artystycznej jest realizowane kształcenie ogólne w zakresie szkoły podstawowej i liceum ogólnokształcącego, przepisy ust. 1–3 stosuje się do uczniów klas tej szkoły realizujących kształcenie ogólne w zakresie szkoły podstawowej.
+
+**Art. 98b.**
+
+1. Dyrektor szkoły może, za zgodą rady pedagogicznej i rady rodziców oraz po zasięgnięciu opinii samorządu uczniowskiego, zorganizować miejsce lub miejsca przechowywania telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, w tym w miejscach prowadzenia zajęć edukacyjnych, oraz określić szczegółowe zasady odkładania tych telefonów i urządzeń do miejsca lub miejsc przechowywania i odbierania ich z tego miejsca lub tych miejsc.
+
+2. Jeżeli w szkole zorganizowano miejsce lub miejsca przechowywania telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku zgodnie z ust. 1, uczeń ma obowiązek przestrzegać szczegółowych zasad, o których mowa w ust. 1.
+
+3. Miejsce lub miejsca przechowywania, o których mowa w ust. 1, są zorganizowane w sposób zapewniający bezpieczeństwo przechowywania telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, a także zapewniający ochronę prawa ucznia do prywatności, w szczególności w zakresie uniemożliwienia przeglądania zawartości tych telefonów i urządzeń przez osoby nieuprawnione.
+
+4. Jeżeli uczeń nie przestrzega szczegółowych zasad, o których mowa w ust. 1, nauczyciel nakazuje uczniowi odłożenie telefonu komórkowego lub innego urządzenia elektronicznego umożliwiającego porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku do miejsca przechowywania, o którym mowa w ust. 1.
+
+**Art. 98c.** W przypadku gdy w szkole zorganizowano internat, statut tej szkoły określa warunki korzystania przez uczniów w internacie z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów w internacie z tych telefonów i urządzeń jest zakazane, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2.
+
+**Art. 98d.**
+
+1. W przypadku naruszenia warunków lub zakazów, o których mowa w art. 98 ust. 1 pkt 17a, art. 98a, art. 98b ust. 1 lub art. 98c, lub niewykonania nakazu, o którym mowa w art. 98b ust. 4, wobec ucznia stosuje się:
+
+- **1)** działania wychowawcze służące kształtowaniu postaw i właściwego zachowania ucznia lub
+- **2)** kary, o których mowa w art. 98 ust. 1 pkt 19.
+
+2. Rodzice niepełnoletniego ucznia współpracują ze szkołą w zakresie przestrzegania przez ucznia warunków lub zakazów, o których mowa w art. 98 ust. 1 pkt 17a, art. 98a, art. 98b ust. 1 lub art. 98c, a także kształtowania postaw w zakresie higieny cyfrowej oraz odpowiedzialnego korzystania z technologii informacyjno-komunikacyjnych, w szczególności z Internetu.
+
 **Art. 99.** Obowiązki ucznia określa się w statucie szkoły z uwzględnieniem obowiązków w zakresie:
 
 - **1)** właściwego zachowania podczas zajęć edukacyjnych;
 - **2)** usprawiedliwiania, w określonym terminie i formie, nieobecności na zajęciach edukacyjnych, w tym formy usprawiedliwiania nieobecności przez osoby pełnoletnie;
 - **3)** przestrzegania zasad ubierania się uczniów na terenie szkoły lub noszenia na terenie szkoły jednolitego stroju – w przypadku, o którym mowa w art. 100;
-- **4)** przestrzegania warunków wnoszenia i korzystania z telefonów komórkowych i innych urządzeń elektronicznych na terenie szkoły;
+- **4)** (uchylony)
 - **5)** właściwego zachowania wobec nauczycieli i innych pracowników szkoły oraz pozostałych uczniów.
 
 **Art. 100.**
 
 1. Dyrektor szkoły podstawowej, szkoły ponadpodstawowej oraz szkoły artystycznej może z własnej inicjatywy lub na wniosek rady szkoły, rady rodziców, rady pedagogicznej lub samorządu uczniowskiego, za zgodą odpowiednio rady rodziców i rady pedagogicznej oraz w przypadku, gdy z inicjatywą wystąpił dyrektor szkoły lub wniosku złożonego przez inny podmiot niż samorząd uczniowski – także po uzyskaniu opinii samorządu uczniowskiego, wprowadzić obowiązek noszenia przez uczniów na terenie szkoły jednolitego stroju.
 
-2. Wniosek, o którym mowa w ust. 1, dyrektor szkoły rozpatruje w terminie nie dłuższym niż 3 miesiące.
+2. Wniosek, o którym mowa w ust. 1, dyrektor szkoły rozpatruje w terminie niedłuższym niż 3 miesiące.
 
 3. Wzór jednolitego stroju, o którym mowa w ust. 1, ustala dyrektor szkoły w uzgodnieniu z radą rodziców i po zasięgnięciu opinii rady pedagogicznej i samorządu uczniowskiego.
 
@@ -2971,6 +3103,16 @@ source: pdf
 
 2. Przepisy ust. 1 stosuje się odpowiednio do oddziału przedszkolnego w szkole podstawowej.
 
+**Art. 102a.**
+
+1. W przedszkolach, oddziałach przedszkolnych w szkołach podstawowych i innych formach wychowania przedszkolnego zakazane jest wnoszenie i korzystanie przez dzieci z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas pobytu dzieci na terenie przedszkola, szkoły, w której zorganizowano oddział przedszkolny, oraz innej formy wychowania przedszkolnego w związku z realizacją zajęć nauczania, wychowania i opieki, a także podczas zajęć organizowanych poza terenem przedszkola, szkoły, w której zorganizowano oddział przedszkolny, i innej formy wychowania przedszkolnego. Przepis art. 98a ust. 2 pkt 2 stosuje się odpowiednio.
+
+2. Przedszkole i szkoła, w której zorganizowano oddział przedszkolny, może określić dodatkowo w statucie warunki albo zakaz korzystania przez dzieci z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8.
+
+3. Przepis ust. 2 stosuje się odpowiednio do innych form wychowania przedszkolnego.
+
+4. Rodzice dziecka współpracują z przedszkolem, szkołą, w której zorganizowano oddział przedszkolny, lub inną formą wychowania przedszkolnego w zakresie przestrzegania przez dziecko zakazu, o którym mowa w ust. 1, oraz warunków albo zakazu, określonych zgodnie z ust. 2 i 3, a także kształtowania postaw w zakresie higieny cyfrowej oraz odpowiedzialnego korzystania z technologii informacyjno-komunikacyjnych, w szczególności z Internetu.
+
 **Art. 103.**
 
 1. Szkoła w zakresie realizacji zadań statutowych zapewnia uczniom możliwość korzystania z:
@@ -2978,7 +3120,7 @@ source: pdf
 - **1)** pomieszczeń do nauki z niezbędnym wyposażeniem;
 - **2)** biblioteki;
 - **3)** świetlicy – w przypadku szkoły podstawowej, szkoły artystycznej realizującej kształcenie ogólne w zakresie szkoły podstawowej i szkoły prowadzącej kształcenie specjalne, o której mowa w art. 127 ust. 1;
-- **4)** gabinetu profilaktyki zdrowotnej spełniającego szczegółowe wymagania, o których mowa w przepisach wydanych na podstawie art. 22 ust. 3 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620 i 637), oraz wyposażonego w sprzęt, o którym mowa w przepisach wydanych na podstawie art. 31d ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ) w części dotyczącej warunków realizacji świadczeń gwarantowanych pielęgniarki lub higienistki szkolnej;
+- **4)** gabinetu profilaktyki zdrowotnej spełniającego szczegółowe wymagania, o których mowa w przepisach wydanych na podstawie art. 22 ust. 3 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156), oraz wyposażonego w sprzęt, o którym mowa w przepisach wydanych na podstawie art. 31d ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26 i 203) w części dotyczącej warunków realizacji świadczeń gwarantowanych pielęgniarki lub higienistki szkolnej;
 - **5)** zespołu urządzeń sportowych i rekreacyjnych;
 - **6)** pomieszczeń sanitarno-higienicznych i szatni;
 - **7)** pomieszczenia umożliwiającego bezpieczne i higieniczne spożycie posiłków podczas pobytu w szkole – w przypadku szkoły podstawowej oraz szkoły artystycznej realizującej kształcenie ogólne w zakresie szkoły podstawowej.
@@ -3077,15 +3219,15 @@ source: pdf
 
 3. Monitoring nie obejmuje pomieszczeń, w których odbywają się zajęcia dydaktyczne, wychowawcze i opiekuńcze, pomieszczeń, w których uczniom jest udzielana pomoc psychologiczno-pedagogiczna, pomieszczeń przeznaczonych do odpoczynku i rekreacji pracowników, pomieszczeń sanitarnohigienicznych, gabinetu profilaktyki zdrowotnej, szatni i przebieralni, chyba że stosowanie monitoringu w tych pomieszczeniach jest niezbędne ze względu na istniejące zagrożenie dla realizacji celu określonego w ust. 1 i nie naruszy to godności oraz innych dóbr osobistych uczniów, pracowników i innych osób, w szczególności zostaną zastosowane techniki uniemożliwiające rozpoznanie przebywających w tych pomieszczeniach osób.
 
-4. Nagrania obrazu zawierające dane osobowe uczniów, pracowników i innych osób, których w wyniku tych nagrań można zidentyfikować, szkoła lub placówka przetwarza wyłącznie do celów, dla których zostały zebrane, i przechowuje przez okres nie dłuższy niż 3 miesiące od dnia nagrania.
+4. Nagrania obrazu zawierające dane osobowe uczniów, pracowników i innych osób, których w wyniku tych nagrań można zidentyfikować, szkoła lub placówka przetwarza wyłącznie do celów, dla których zostały zebrane, i przechowuje przez okres niedłuższy niż 3 miesiące od dnia nagrania.
 
 5. Po upływie okresu, o którym mowa w ust. 4, uzyskane w wyniku monitoringu nagrania obrazu zawierające dane osobowe uczniów, pracowników i innych osób, których w wyniku tych nagrań można zidentyfikować, podlegają zniszczeniu, o ile przepisy odrębne nie stanowią inaczej.
 
-6. Dyrektor szkoły lub placówki informuje uczniów i pracowników szkoły lub placówki o wprowadzeniu monitoringu, w sposób przyjęty w danej szkole lub placówce, nie później niż 14 dni przed uruchomieniem monitoringu.
+6. Dyrektor szkoły lub placówki informuje uczniów i pracowników szkoły lub placówki o wprowadzeniu monitoringu, w sposób przyjęty w danej szkole lub placówce, niepóźniej niż 14 dni przed uruchomieniem monitoringu.
 
 7. Dyrektor szkoły lub placówki przed dopuszczeniem osoby do wykonywania obowiązków służbowych informuje ją na piśmie o stosowaniu monitoringu.
 
-8. W przypadku wprowadzenia monitoringu dyrektor szkoły lub placówki oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, nie później niż dzień przed jego uruchomieniem.
+8. W przypadku wprowadzenia monitoringu dyrektor szkoły lub placówki oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, niepóźniej niż dzień przed jego uruchomieniem.
 
 9. Dyrektor szkoły lub placówki uzgadnia z organem prowadzącym szkołę lub placówkę odpowiednie środki techniczne i organizacyjne w celu ochrony przechowywanych nagrań obrazu oraz danych osobowych uczniów, pracowników i innych osób, których w wyniku tych nagrań można zidentyfikować, uzyskanych w wyniku monitoringu.
 
@@ -3103,7 +3245,7 @@ source: pdf
 - **3)** zajęcia rewalidacyjne dla uczniów niepełnosprawnych;
 - **4)** zajęcia prowadzone w ramach kwalifikacyjnych kursów zawodowych;
 - **5)** zajęcia prowadzone w ramach pomocy psychologiczno-pedagogicznej;
-- **6)** zajęcia rozwijające zainteresowania i uzdolnienia uczniów, w szczególności w celu kształtowania ich aktywności i kreatywności;
+- **6)** zajęcia rozwijające zainteresowania i uzdolnienia uczniów, w szczególności w celu kształtowania ich aktywności i kreatywności, w tym w szkołach ponadpodstawowych, o których mowa w art. 18 ust. 1 pkt 2 lit. a–c i e, kluby inżynierskie rozwijające zainteresowania uczniów nauką, technologią, inżynierią i matematyką;
 - **7)** zajęcia z zakresu doradztwa zawodowego;
 - **8)** zajęcia z przygotowania wojskowego realizowane w ramach programu szkolenia w oddziale przygotowania wojskowego;
 - **9)** zajęcia z przygotowania do podjęcia służby w Policji i Straży Granicznej realizowane w ramach programu szkolenia w oddziale o profilu mundurowym.
@@ -3264,7 +3406,7 @@ source: pdf
 
 11. Opłata nie podlega zwrotowi. W szczególnych przypadkach losowych lub zdrowotnych, uniemożliwiających podjęcie kształcenia w danej formie pozaszkolnej, dyrektor publicznej szkoły, placówki lub centrum, o których mowa w ust. 1, może zwrócić opłatę.
 
-12. Dyrektor publicznej szkoły, placówki lub centrum, o których mowa w ust. 1, może zwolnić w całości lub w części z opłaty osobę o niskich dochodach, w szczególności jeżeli dochód tej osoby nie przekracza kwot, o których mowa w art. 8 ust. 1 pkt 1 albo 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283 i 1572 oraz z 2025 r. poz. 620 i 718).
+12. Dyrektor publicznej szkoły, placówki lub centrum, o których mowa w ust. 1, może zwolnić w całości lub w części z opłaty osobę o niskich dochodach, w szczególności jeżeli dochód tej osoby nie przekracza kwot, o których mowa w art. 8 ust. 1 pkt 1 albo 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639).
 
 **Art. 118.**
 
@@ -3296,7 +3438,7 @@ source: pdf
 
 5. Kurator oświaty, w drodze decyzji administracyjnej, może cofnąć akredytację, jeżeli stwierdzi niespełnianie przez placówkę lub centrum warunków wymaganych do uzyskania akredytacji, po uprzednim wezwaniu do usunięcia uchybień.
 
-5a. W przypadku cofnięcia akredytacji, o którym mowa w ust. 5, podmiot, któremu cofnięto akredytację, może ubiegać się o ponowne przyznanie akredytacji na kształcenie ustawiczne w formie pozaszkolnej, na której prowadzenie kurator oświaty cofnął akredytację, nie wcześniej niż po upływie roku od dnia cofnięcia tej akredytacji.
+5a. W przypadku cofnięcia akredytacji, o którym mowa w ust. 5, podmiot, któremu cofnięto akredytację, może ubiegać się o ponowne przyznanie akredytacji na kształcenie ustawiczne w formie pozaszkolnej, na której prowadzenie kurator oświaty cofnął akredytację, niewcześniej niż po upływie roku od dnia cofnięcia tej akredytacji.
 
 6. Podmiot ubiegający się o uzyskanie akredytacji wnosi opłatę w wysokości 1023 zł, waloryzowaną corocznie średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem, ustalonym w ustawie budżetowej. Opłatę wnosi się na rachunek bankowy kuratorium oświaty. Opłata nie podlega zwrotowi od dnia złożenia wniosku.
 
@@ -3326,7 +3468,7 @@ source: pdf
 
 3. Przepisu ust. 2 nie stosuje się do praktycznej nauki zawodu organizowanej przez szkołę w jej warsztatach oraz pracowniach szkolnych dla uczniów tej szkoły.
 
-3a. Praktyczną naukę zawodu może prowadzić osoba, która nie była karana za umyślne przestępstwo przeciwko życiu i zdrowiu, przestępstwo przeciwko wolności seksualnej i obyczajności, przestępstwo przeciwko rodzinie i opiece, z wyjątkiem przestępstwa określonego w art. 209 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), przestępstwo określone w rozdziale 7 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939), albo wobec której nie orzeczono zakazu prowadzenia działalności związanej z wychowywaniem, leczeniem, edukacją małoletnich lub opieką nad nimi lub zakazu przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu. Spełnienie tego warunku jest potwierdzane oświadczeniem osoby prowadzącej praktyczną naukę zawodu.
+3a. Praktyczną naukę zawodu może prowadzić osoba, która nie była karana za umyślne przestępstwo przeciwko życiu i zdrowiu, przestępstwo przeciwko wolności seksualnej i obyczajności, przestępstwo przeciwko rodzinie i opiece, z wyjątkiem przestępstwa określonego w art. 209 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872), przestępstwo określone w rozdziale 7 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939), albo wobec której nie orzeczono zakazu prowadzenia działalności związanej z wychowywaniem, leczeniem, edukacją małoletnich lub opieką nad nimi lub zakazu przebywania w określonych środowiskach lub miejscach, kontaktowania się z określonymi osobami, zbliżania się do określonych osób lub opuszczania określonego miejsca pobytu bez zgody sądu. Spełnienie tego warunku jest potwierdzane oświadczeniem osoby prowadzącej praktyczną naukę zawodu.
 
 4. Minister właściwy do spraw oświaty i wychowania w porozumieniu z ministrem właściwym do spraw pracy określi, w drodze rozporządzenia, warunki i tryb organizowania praktycznej nauki zawodu, uwzględniając zakres spraw, które powinny być określone w umowie, o której mowa w ust. 2, w tym prawa i obowiązki podmiotów, o których mowa w ust. 1, oraz przeznaczenie środków finansowych, o których mowa w art. 121, kwalifikacje wymagane od osób prowadzących praktyczną naukę zawodu i przysługujące im uprawnienia, ramowy program kursu pedagogicznego dla instruktorów praktycznej nauki zawodu oraz zakres informacji jakie umieszcza się na zaświadczeniu wydawanym po ukończeniu tego kursu.
 
@@ -3364,13 +3506,13 @@ source: pdf
 
 8. Staż uczniowski może odbywać się również w okresie ferii letnich lub zimowych.
 
-9. Do stażu uczniowskiego nie mają zastosowania przepisy prawa pracy, z wyjątkiem przepisów art. 18 3a –18 , art. 131 § 1, art. 132 § 1, art. 133 § 1, art. 134, art. 151 , art. 204 i art. 232 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, z zastrzeżeniem przepisów ust. 12–14.
+9. Do stażu uczniowskiego nie mają zastosowania przepisy prawa pracy, z wyjątkiem przepisów art. 18 –18 , art. 131 § 1, art. 132 § 1, art. 133 § 1, art. 134, art. 151 , art. 204 i art. 232 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, z zastrzeżeniem przepisów ust. 12–14.
 
 10. Dobowy wymiar godzin stażu uczniowskiego uczniów w wieku do lat 16 nie może przekraczać 6 godzin, a uczniów w wieku powyżej 16 lat – 8 godzin. W uzasadnionych przypadkach wynikających ze specyfiki funkcjonowania ucznia niepełnosprawnego w wieku powyżej 16 lat, dopuszcza się możliwość obniżenia dobowego wymiaru godzin stażu uczniowskiego do 7 godzin.
 
 11. Dobowy łączny wymiar zajęć edukacyjnych realizowanych przez ucznia w szkole i stażu uczniowskiego nie może przekraczać 8 godzin, a tygodniowy łączny wymiar zajęć edukacyjnych realizowanych przez ucznia w szkole i stażu uczniowskiego – 40 godzin.
 
-12. W szczególnie uzasadnionych przypadkach dopuszcza się możliwość przedłużenia dobowego wymiaru godzin stażu uczniowskiego dla uczniów w wieku powyżej 18 lat, nie dłużej jednak niż do 12 godzin. Przedłużenie dobowego wymiaru godzin jest możliwe wyłącznie u podmiotów przyjmujących na staż uczniowski, u których przedłużony dobowy wymiar czasu pracy wynika z rodzaju pracy lub jej organizacji.
+12. W szczególnie uzasadnionych przypadkach dopuszcza się możliwość przedłużenia dobowego wymiaru godzin stażu uczniowskiego dla uczniów w wieku powyżej 18 lat, niedłużej jednak niż do 12 godzin. Przedłużenie dobowego wymiaru godzin jest możliwe wyłącznie u podmiotów przyjmujących na staż uczniowski, u których przedłużony dobowy wymiar czasu pracy wynika z rodzaju pracy lub jej organizacji.
 
 13. Staż uczniowski może być organizowany w systemie zmianowym, z tym że w przypadku uczniów w wieku poniżej 18 lat nie może wypadać w porze nocnej.
 
@@ -3426,7 +3568,7 @@ source: pdf
 
 4. Kwoty dofinansowania, o których mowa w ust. 2, podlegają waloryzacji. Waloryzacja dokonywana po raz pierwszy polega na pomnożeniu kwot, o których mowa w ust. 2, przez wskaźnik waloryzacji i zaokrągleniu w dół do pełnych groszy. Kolejne waloryzacje kwot dofinansowania polegają na pomnożeniu kwot dofinansowania z roku, w którym była dokonywana ostatnia waloryzacja, przez wskaźnik waloryzacji i zaokrągleniu w dół do pełnych groszy. Waloryzacji dokonuje się od dnia następującego po dniu ogłoszenia obwieszczenia, o którym mowa w ust. 7.
 
-5. Jeżeli średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogółem ogłaszany przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718 i 769) za rok kalendarzowy, w którym była przeprowadzona ostatnia waloryzacja, a w przypadku waloryzacji dokonywanej po raz pierwszy – za rok 2024, wyniósł co najmniej 105, to wartość tego wskaźnika podzieloną przez 100 przyjmuje się jako wskaźnik waloryzacji.
+5. Jeżeli średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogółem ogłaszany przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425) za rok kalendarzowy, w którym była przeprowadzona ostatnia waloryzacja, a w przypadku waloryzacji dokonywanej po raz pierwszy – za rok 2024, wyniósł co najmniej 105, to wartość tego wskaźnika podzieloną przez 100 przyjmuje się jako wskaźnik waloryzacji.
 
 6. Jeżeli warunek, o którym mowa w ust. 5, nie został spełniony to wskaźnik waloryzacji ustala się jako iloczyn podzielonych przez 100 wartości średniorocznych wskaźników cen towarów i usług konsumpcyjnych ogółem ogłaszanych przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, wynoszący co najmniej 1,05 w okresie od roku kalendarzowego, w którym była przeprowadzona ostatnia waloryzacja, do roku poprzedzającego termin waloryzacji, a w przypadku waloryzacji dokonywanej po raz pierwszy – w okresie od roku 2025 do roku poprzedzającego termin waloryzacji.
 
@@ -3450,7 +3592,7 @@ source: pdf
 
 - **1)** kopie dokumentów potwierdzających spełnienie warunku posiadania kwalifikacji, o których mowa w ust. 8;
 - **2)** kopię umowy o pracę z młodocianym pracownikiem zawartej w celu przygotowania zawodowego;
-- **3)** wszystkie zaświadczenia o pomocy de minimis oraz pomocy de minimis w rolnictwie lub rybołówstwie w okresie wskazanym w art. 37 ust. 1 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), albo oświadczenia o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenia o nieotrzymaniu takiej pomocy w tym okresie, oraz informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.
+- **3)** informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605) – w przypadku gdy dofinansowanie ma być udzielone podmiotowi prowadzącemu działalność gospodarczą w rozumieniu art. 2 pkt 17 tej ustawy.
 
 12. W przypadku, o którym mowa w ust. 8 pkt 1, do wniosku dołącza się również kopię dyplomu, certyfikatu, świadectwa albo zaświadczenie potwierdzające zdanie egzaminu.
 
@@ -3471,7 +3613,7 @@ source: pdf
 
 1. Dyrektor szkoły może zawrzeć umowę z instytucją certyfikującą, o której mowa w art. 2 pkt 6 ustawy z dnia 22 grudnia 2015 r. o Zintegrowanym Systemie Kwalifikacji, dotyczącą jednokrotnego, nieodpłatnego przystąpienia przez uczniów lub absolwentów do walidacji i certyfikowania kwalifikacji wolnorynkowej lub kwalifikacji sektorowej funkcjonującej w Zintegrowanym Systemie Kwalifikacji. Umowa jest zawierana za zgodą ucznia lub absolwenta, a w przypadku niepełnoletniego ucznia lub absolwenta – za zgodą jego rodzica.
 
-2. Uprawnienie, o którym mowa w ust. 1, przysługuje uczniom lub absolwentom objętym umową nie krócej niż rok od zakończenia roku szkolnego, w którym ukończyli szkołę.
+2. Uprawnienie, o którym mowa w ust. 1, przysługuje uczniom lub absolwentom objętym umową niekrócej niż rok od zakończenia roku szkolnego, w którym ukończyli szkołę.
 
 3. Umowa określa w szczególności:
 
@@ -3518,7 +3660,7 @@ source: pdf
 - **3)** zagrożenia związanego z sytuacją epidemiologiczną,
 - **4)** nadzwyczajnego zdarzenia zagrażającego bezpieczeństwu lub zdrowiu uczniów innego niż określone w pkt 1–3 – w przypadkach i trybie określonych w przepisach w sprawie bezpieczeństwa i higieny w publicznych i niepublicznych szkołach i placówkach oraz w przepisach wydanych na podstawie art. 32 ust. 11.
 
-2. W przypadku zawieszenia zajęć, o którym mowa w ust. 1, na okres powyżej dwóch dni dyrektor przedszkola, szkoły lub placówki, a w przypadku innej formy wychowania przedszkolnego prowadzonej przez osobę prawną niebędącą jednostką samorządu terytorialnego lub osobę fizyczną – osoba kierująca tą inną formą wychowania przedszkolnego, organizują dla uczniów zajęcia z wykorzystaniem metod i technik kształcenia na odległość. Zajęcia te są organizowane nie później niż od trzeciego dnia zawieszenia zajęć, o którym mowa w ust. 1.
+2. W przypadku zawieszenia zajęć, o którym mowa w ust. 1, na okres powyżej dwóch dni dyrektor przedszkola, szkoły lub placówki, a w przypadku innej formy wychowania przedszkolnego prowadzonej przez osobę prawną niebędącą jednostką samorządu terytorialnego lub osobę fizyczną – osoba kierująca tą inną formą wychowania przedszkolnego, organizują dla uczniów zajęcia z wykorzystaniem metod i technik kształcenia na odległość. Zajęcia te są organizowane niepóźniej niż od trzeciego dnia zawieszenia zajęć, o którym mowa w ust. 1.
 
 3. Zajęcia z wykorzystaniem metod i technik kształcenia na odległość, o których mowa w ust. 2, są realizowane:
 
@@ -3602,7 +3744,7 @@ source: pdf
 
 1. Podmiot leczniczy i jednostka pomocy społecznej, w których jest zorganizowana szkoła specjalna lub oddział specjalny, zapewniają korzystanie z pomieszczeń dla prowadzenia zajęć edukacyjnych i wychowawczych. Warunki korzystania z pomieszczeń oraz ponoszenia kosztów ich utrzymania określa umowa zawarta pomiędzy podmiotem, w którym jest zorganizowana szkoła specjalna lub oddział specjalny, a organem prowadzącym szkołę.
 
-2. W związku z organizowaniem kształcenia i specjalnych działań opiekuńczo-wychowawczych dla ucznia przyjętego do podmiotu leczniczego, podmiot leczniczy przekazuje szkole specjalnej lub oddziałowi specjalnemu zorganizowanym w podmiocie leczniczym dane uczniów, o których mowa w art. 25 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581), niezbędne do prowadzenia dokumentacji przebiegu nauczania.
+2. W związku z organizowaniem kształcenia i specjalnych działań opiekuńczo-wychowawczych dla ucznia przyjętego do podmiotu leczniczego, podmiot leczniczy przekazuje szkole specjalnej lub oddziałowi specjalnemu zorganizowanym w podmiocie leczniczym dane uczniów, o których mowa w art. 25 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26), niezbędne do prowadzenia dokumentacji przebiegu nauczania.
 
 3. Minister właściwy do spraw oświaty i wychowania w porozumieniu z ministrem właściwym do spraw zdrowia oraz ministrem właściwym do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, organizację kształcenia oraz warunki i formy realizowania specjalnych działań opiekuńczo-wychowawczych w szkołach specjalnych i oddziałach specjalnych, o których mowa w ust. 1, uwzględniając szczególne potrzeby psychofizyczne dzieci i młodzieży.
 
@@ -3664,15 +3806,15 @@ source: pdf
 
 4. W przypadku równorzędnych wyników uzyskanych na pierwszym etapie postępowania rekrutacyjnego lub jeżeli po zakończeniu tego etapu dane publiczne przedszkole, oddział przedszkolny w danej publicznej szkole podstawowej albo dana publiczna inna forma wychowania przedszkolnego nadal dysponuje wolnymi miejscami, na drugim etapie postępowania rekrutacyjnego są brane pod uwagę kryteria określone przez organ prowadzący, z uwzględnieniem zapewnienia jak najpełniejszej realizacji potrzeb dziecka i jego rodziny, zwłaszcza potrzeb rodziny, w której rodzice albo rodzic samotnie wychowujący kandydata muszą pogodzić obowiązki zawodowe z obowiązkami rodzinnymi, oraz lokalnych potrzeb społecznych. Organ prowadzący określa dokumenty niezbędne do potwierdzenia tych kryteriów.
 
-5. Na drugim etapie postępowania rekrutacyjnego może być brane pod uwagę kryterium dochodu na osobę w rodzinie kandydata. Kryterium dochodu określa organ prowadzący w stosunku procentowym do kwoty, o której mowa w art. 5 ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871 oraz z 2025 r. poz. 619 i 620). Spełnianie tego kryterium jest potwierdzane oświadczeniem rodzica kandydata.
+5. Na drugim etapie postępowania rekrutacyjnego może być brane pod uwagę kryterium dochodu na osobę w rodzinie kandydata. Kryterium dochodu określa organ prowadzący w stosunku procentowym do kwoty, o której mowa w art. 5 ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208 oraz z 2026 r. poz. 203). Spełnianie tego kryterium jest potwierdzane oświadczeniem rodzica kandydata.
 
-6. Organ prowadzący określa nie więcej niż 6 kryteriów, o których mowa w ust. 4 i 5, oraz przyznaje każdemu kryterium określoną liczbę punktów, przy czym każde kryterium może mieć różną wartość.
+6. Organ prowadzący określa niewięcej niż 6 kryteriów, o których mowa w ust. 4 i 5, oraz przyznaje każdemu kryterium określoną liczbę punktów, przy czym każde kryterium może mieć różną wartość.
 
 7. Kandydaci zamieszkali poza obszarem danej gminy mogą być przyjęci do publicznego przedszkola, oddziału przedszkolnego w publicznej szkole podstawowej lub publicznej innej formy wychowania przedszkolnego na terenie tej gminy, jeżeli po przeprowadzeniu postępowania rekrutacyjnego zgodnie z ust. 1–6, dana gmina nadal dysponuje wolnymi miejscami w tym przedszkolu, tym oddziale przedszkolnym w publicznej szkole podstawowej lub tej innej formie wychowania przedszkolnego. W przypadku większej liczby kandydatów zamieszkałych poza obszarem danej gminy przeprowadza się postępowanie rekrutacyjne. Przepisy ust. 2–6 stosuje się odpowiednio.
 
 8. Przepisy ust. 1–7, 9 i 10 stosuje się odpowiednio do postępowania rekrutacyjnego do publicznego przedszkola integracyjnego i oddziału integracyjnego w publicznym przedszkolu ogólnodostępnym, w przypadku dzieci nieposiadających orzeczenia o potrzebie kształcenia specjalnego wydanego ze względu na niepełnosprawność.
 
-9. Pod pojęciem dochodu, o którym mowa w ust. 5, rozumie się dochód, o którym mowa w art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, z tym że w przypadku przychodów podlegających opodatkowaniu na zasadach określonych w art. 27, art. 30b, art. 30c i art. 30e ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340, 368, 620 i 680), pomniejsza się je o koszty uzyskania przychodu, zaliczki na podatek dochodowy od osób fizycznych, składki na ubezpieczenia społeczne niezaliczone do kosztów uzyskania przychodu oraz składki na ubezpieczenie zdrowotne.
+9. Pod pojęciem dochodu, o którym mowa w ust. 5, rozumie się dochód, o którym mowa w art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, z tym że w przypadku przychodów podlegających opodatkowaniu na zasadach określonych w art. 27, art. 30b, art. 30c i art. 30e ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592), pomniejsza się je o koszty uzyskania przychodu, zaliczki na podatek dochodowy od osób fizycznych, składki na ubezpieczenia społeczne niezaliczone do kosztów uzyskania przychodu oraz składki na ubezpieczenie zdrowotne.
 
 10. Przy obliczaniu dochodu członka rodziny, o którym mowa w ust. 9, bierze się pod uwagę przeciętny miesięczny dochód z 3 miesięcy wybranych spośród ostatnich 6 miesięcy poprzedzających złożenie wniosku, o którym mowa w art. 149.
 
@@ -3701,11 +3843,11 @@ source: pdf
 1. Do klasy I publicznej szkoły ponadpodstawowej, o której mowa w art. 18 ust. 1 pkt 2 lit. a–c, przyjmuje się kandydatów, którzy:
 
 - **1)** posiadają świadectwo ukończenia szkoły podstawowej;
-- **2)** w przypadku kandydatów do szkoły prowadzącej kształcenie zawodowe – posiadają zaświadczenie lekarskie zawierające orzeczenie o braku przeciwwskazań zdrowotnych do podjęcia praktycznej nauki zawodu, wydane zgodnie z przepisami wydanymi na podstawie art. 6 ust. 5 ustawy z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437);
-- **3)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. – posiadają orzeczenie lekarskie wydawane w formie świadectwa zdrowia o zdolności do pracy na statku, o którym mowa w art. 4 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2023 r. poz. 2257 oraz z 2025 r. poz. 620), przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2;
-- **4)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – posiadają orzeczenie lekarskie o braku przeciwwskazań zdrowotnych do kierowania pojazdami, wydane zgodnie z przepisami rozdziału 12 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2024 r. poz. 1210 i 1544 oraz z 2025 r. poz. 769);
+- **2)** w przypadku kandydatów do szkoły prowadzącej kształcenie zawodowe – posiadają zaświadczenie lekarskie zawierające orzeczenie o braku przeciwwskazań zdrowotnych do podjęcia praktycznej nauki zawodu, wydane zgodnie z przepisami wydanymi na podstawie art. 6 ust. 5 ustawy z dnia 27 czerwca 1997 r. o służbie medycyny pracy (Dz. U. z 2022 r. poz. 437 oraz z 2026 r. poz. 187);
+- **3)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. – posiadają orzeczenie lekarskie wydawane w formie świadectwa zdrowia o zdolności do pracy na statku, o którym mowa w art. 4 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2026 r. poz. 102), przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2;
+- **4)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – posiadają orzeczenie lekarskie o braku przeciwwskazań zdrowotnych do kierowania pojazdami, wydane zgodnie z przepisami rozdziału 12 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2025 r. poz. 1226, 1676 i 1872 oraz z 2026 r. poz. 180 i 187);
 - **5)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E – posiadają orzeczenie psychologiczne o braku przeciwwskazań psychologicznych do kierowania pojazdem, o którym mowa w art. 84 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami;
-- **6)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie podstawowym dla rybołówstwa, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w postanowieniach konwencji dotyczących wymagań w zakresie wyszkolenia, wydawania świadectw oraz pełnienia wacht – posiadają orzeczenie lekarskie wydawane w formie świadectwa zdrowia o zdolności do pracy na statku rybackim, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 września 2019 r. o pracy na statkach rybackich (Dz. U. z 2023 r. poz. 1330 oraz z 2025 r. poz. 620), przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2.
+- **6)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie podstawowym dla rybołówstwa, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w postanowieniach konwencji dotyczących wymagań w zakresie wyszkolenia, wydawania świadectw oraz pełnienia wacht – posiadają orzeczenie lekarskie wydawane w formie świadectwa zdrowia o zdolności do pracy na statku rybackim, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 września 2019 r. o pracy na statkach rybackich (Dz. U. z 2025 r. poz. 1463), przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2.
 
 2. W przypadku większej liczby kandydatów spełniających warunek, o którym mowa w ust. 1 pkt 1, niż liczba wolnych miejsc w szkole, o której mowa w ust. 1, na pierwszym etapie postępowania rekrutacyjnego są brane pod uwagę łącznie następujące kryteria:
 
@@ -3777,7 +3919,7 @@ source: pdf
 - **2)** posiadają zaświadczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 2;
 - **2a)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. – posiadają orzeczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 3, przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2;
 - **2b)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – posiadają orzeczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 4;
-- **2c)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E – posiadają orzeczenie psychologiczne, o którym mowa w art. 134 ust. 1 pkt 5;
+- **2c)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C, C+E lub D – posiadają orzeczenie psychologiczne, o braku przeciwwskazań psychologicznych do kierowania pojazdem, o którym mowa w art. 84 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami;
 - **2d)** w przypadku kandydatów do szkoły prowadzącej kształcenie w zawodzie podstawowym dla rybołówstwa, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymogami określonymi w postanowieniach konwencji dotyczących wymagań w zakresie wyszkolenia, wydawania świadectw oraz pełnienia wacht – posiadają orzeczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 6, przy czym do kandydatów nie stosuje się warunku posiadania zaświadczenia, o którym mowa w pkt 2;
 - **3)** w przypadku kandydatów ubiegających się o przyjęcie do szkoły realizującej program nauczania wymagający szczególnych indywidualnych uzdolnień lub predyspozycji przydatnych w danym zawodzie – uzyskali pozytywny wynik sprawdzianu, o którym mowa w ust. 2.
 
@@ -3992,7 +4134,7 @@ source: pdf
 
 - **1)** zaświadczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 2;
 - **2)** w przypadku kandydatów na kwalifikacyjny kurs zawodowy w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – posiadają orzeczenie lekarskie, o którym mowa w art. 134 ust. 1 pkt 4;
-- **3)** w przypadku kandydatów na kwalifikacyjny kurs zawodowy w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E – posiadają orzeczenie psychologiczne, o którym mowa w art. 134 ust. 1 pkt 5.
+- **3)** w przypadku kandydatów na kwalifikacyjny kurs zawodowy w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C, C+E lub D – posiadają orzeczenie psychologiczne, o którym mowa w art. 84 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami.
 
 2. W przypadku większej liczby kandydatów spełniających warunek, o którym mowa w ust. 1, niż liczba wolnych miejsc w publicznej szkole, publicznej placówce lub publicznym centrum, o których mowa w art. 2 pkt 4, na dany kwalifikacyjny kurs zawodowy, na pierwszym etapie postępowania rekrutacyjnego przyjmuje się kandydatów, którzy ukończyli szkołę ponadpodstawową przed ukończeniem 18. roku życia, a w następnej kolejności kandydatów, którzy nie posiadają żadnych kwalifikacji zawodowych.
 
@@ -4037,13 +4179,13 @@ source: pdf
 
 - **1)** dokumenty potwierdzające spełnianie przez kandydata kryteriów, o których mowa w art. 131 ust. 2, art. 134 ust. 4, art. 135 ust. 6, art. 136 ust. 3, art. 137 ust. 3 i 7, art. 138 ust. 3 i 4, art. 139 ust. 3, art. 140 ust. 4, art. 141 ust. 3, art. 142 ust. 5, art. 143 ust. 4, art. 144 ust. 3, art. 145 ust. 1 pkt 1 i 2, art. 146 ust. 1 i art. 147 ust. 3, odpowiednio:
     - **a)** oświadczenie o wielodzietności rodziny kandydata,
-    - **b)** orzeczenie o potrzebie kształcenia specjalnego wydane ze względu na niepełnosprawność, orzeczenie o niepełnosprawności lub o stopniu niepełnosprawności lub orzeczenie równoważne w rozumieniu przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913),
+    - **b)** orzeczenie o potrzebie kształcenia specjalnego wydane ze względu na niepełnosprawność, orzeczenie o niepełnosprawności lub o stopniu niepełnosprawności lub orzeczenie równoważne w rozumieniu przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913, 1301, 1665 i 1746 oraz z 2026 r. poz. 26),
     - **c)** prawomocny wyrok sądu rodzinnego orzekający rozwód lub separację lub akt zgonu oraz oświadczenie o samotnym wychowywaniu dziecka oraz niewychowywaniu żadnego dziecka wspólnie z jego rodzicem,
-    - **d)** dokument poświadczający objęcie dziecka pieczą zastępczą zgodnie z ustawą z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49);
+    - **d)** dokument poświadczający objęcie dziecka pieczą zastępczą zgodnie z ustawą z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49 i 1301 oraz z 2026 r. poz. 187 i 203);
 
 - **2)** dokumenty potwierdzające spełnianie przez kandydata kryteriów określonych przez organ prowadzący, o których mowa w art. 131 ust. 4, art. 133 ust. 2, art. 144 ust. 4 i art. 145 ust. 1 pkt 3;
 - **3)** oświadczenie o dochodzie na osobę w rodzinie kandydata – jeżeli organ prowadzący określił kryterium dochodu na osobę w rodzinie kandydata;
-- **4)** dokumenty potwierdzające spełnianie przez kandydata warunków, o których mowa w art. 132, art. 134 ust. 1, ust. 2 pkt 1 i ust. 3, art. 135 ust. 1 i 5, art. 136 ust. 1 pkt 1 i 2, art. 137 ust. 1 pkt 1 i 2, ust. 4 i ust. 6 pkt 1, art. 138 ust. 4, art. 139 ust. 1 pkt 1 i ust. 1a pkt 1, art. 140 ust. 1, 2 i ust. 3 pkt 1, art. 141 ust. 1 i 7, art. 143 ust. 1 pkt 1–3 i ust. 2 pkt 1 oraz art. 147 ust. 1 i 2, odpowiednio: o służbie medycyny pracy, fa) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E – orzeczenie psychologiczne o braku przeciwwskazań psychologicznych do kierowania pojazdem, o którym mowa w art. 84 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, fb) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – orzeczenie lekarskie o braku przeciwwskazań zdrowotnych do kierowania pojazdami, o którym mowa w art. 79 ust. 2 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, fc) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymaganiami określonymi w Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. – świadectwo zdrowia o zdolności do pracy na statku, o którym mowa w art. 4 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, fd) w przypadku szkoły prowadzącej kształcenie w zawodzie podstawowym dla rybołówstwa lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie podstawowym dla rybołówstwa, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymaganiami określonymi w postanowieniach konwencji dotyczących wymagań w zakresie wyszkolenia, wydawania świadectw oraz pełnienia wacht – świadectwo zdrowia o zdolności do pracy na statku rybackim, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 września 2019 r. o pracy na statkach rybackich,
+- **4)** dokumenty potwierdzające spełnianie przez kandydata warunków, o których mowa w art. 132, art. 134 ust. 1, ust. 2 pkt 1 i ust. 3, art. 135 ust. 1 i 5, art. 136 ust. 1 pkt 1 i 2, art. 137 ust. 1 pkt 1 i 2, ust. 4 i ust. 6 pkt 1, art. 138 ust. 4, art. 139 ust. 1 pkt 1 i ust. 1a pkt 1, art. 140 ust. 1, 2 i ust. 3 pkt 1, art. 141 ust. 1 i 7, art. 143 ust. 1 pkt 1–3 i ust. 2 pkt 1 oraz art. 147 ust. 1 i 2, odpowiednio: o służbie medycyny pracy, fa) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C, C+E lub D – orzeczenie psychologiczne o braku przeciwwskazań psychologicznych do kierowania pojazdem, o którym mowa w art. 84 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, fb) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym – orzeczenie lekarskie o braku przeciwwskazań zdrowotnych do kierowania pojazdami, o którym mowa w art. 79 ust. 2 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, fc) w przypadku szkoły prowadzącej kształcenie w zawodzie lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymaganiami określonymi w Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. – świadectwo zdrowia o zdolności do pracy na statku, o którym mowa w art. 4 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, fd) w przypadku szkoły prowadzącej kształcenie w zawodzie podstawowym dla rybołówstwa lub kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie podstawowym dla rybołówstwa, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego przewiduje kształcenie zgodnie z wymaganiami określonymi w postanowieniach konwencji dotyczących wymagań w zakresie wyszkolenia, wydawania świadectw oraz pełnienia wacht – świadectwo zdrowia o zdolności do pracy na statku rybackim, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 września 2019 r. o pracy na statkach rybackich,
     - **a)** świadectwo ukończenia szkoły, a w przypadku, o którym mowa w art. 141 ust. 1 pkt 1 – dokument potwierdzający ukończenie klasy VI szkoły podstawowej,
     - **b)** zaświadczenie o szczegółowych wynikach egzaminu ósmoklasisty,
     - **c)** oświadczenie o nieposiadaniu żadnych kwalifikacji zawodowych przez kandydata,
@@ -4068,11 +4210,11 @@ source: pdf
 - **1)** 14 dni – w przypadku postępowania rekrutacyjnego, o którym mowa w art. 131, art. 137 ust. 1, art. 138 ust. 1 i art. 139;
 - **2)** 5 dni – w przypadku postępowania rekrutacyjnego, o którym mowa w art. 134– 136, art. 137 ust. 4, art. 138 ust. 4 i art. 140–147.
 
-8. W celu potwierdzenia okoliczności zawartych w oświadczeniach, wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce zamieszkania kandydata korzysta z informacji, które zna z urzędu, lub może wystąpić do instytucji publicznych o udzielenie informacji o okolicznościach zawartych w oświadczeniach, jeżeli instytucje te posiadają takie informacje. Oświadczenie o samotnym wychowywaniu dziecka może być zweryfikowane w drodze wywiadu przeprowadzanego przez wójta (burmistrza, prezydenta miasta) właściwego ze względu na miejsce zamieszkania kandydata. Do wywiadu stosuje się odpowiednio przepisy dotyczące rodzinnego wywiadu środowiskowego przeprowadzanego w celu ustalenia prawa do świadczenia wychowawczego, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2024 r. poz. 1576 oraz z 2025 r. poz. 619).
+8. W celu potwierdzenia okoliczności zawartych w oświadczeniach, wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce zamieszkania kandydata korzysta z informacji, które zna z urzędu, lub może wystąpić do instytucji publicznych o udzielenie informacji o okolicznościach zawartych w oświadczeniach, jeżeli instytucje te posiadają takie informacje. Oświadczenie o samotnym wychowywaniu dziecka może być zweryfikowane w drodze wywiadu przeprowadzanego przez wójta (burmistrza, prezydenta miasta) właściwego ze względu na miejsce zamieszkania kandydata. Do wywiadu stosuje się odpowiednio przepisy dotyczące rodzinnego wywiadu środowiskowego przeprowadzanego w celu ustalenia prawa do świadczenia wychowawczego, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2026 r. poz. 508).
 
 9. Na żądanie wójta (burmistrza, prezydenta miasta) właściwego ze względu na miejsce zamieszkania kandydata, instytucje publiczne i organizacje pozarządowe są obowiązane do udzielenia wyjaśnień oraz informacji co do okoliczności zawartych w oświadczeniach, jeżeli posiadają takie informacje.
 
-10. Do prowadzenia spraw, o których mowa w ust. 8 i 9, wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce zamieszkania kandydata może upoważnić kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818 oraz z 2025 r. poz. 620) – dyrektora centrum usług społecznych, kierownika innej jednostki organizacyjnej gminy lub inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub kierownika innej jednostki organizacyjnej gminy.
+10. Do prowadzenia spraw, o których mowa w ust. 8 i 9, wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce zamieszkania kandydata może upoważnić kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165) – dyrektora centrum usług społecznych, kierownika innej jednostki organizacyjnej gminy lub inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub kierownika innej jednostki organizacyjnej gminy.
 
 **Art. 151.**
 
@@ -4123,7 +4265,7 @@ source: pdf
 - **2)** sporcie, w którym odbywa się szkolenie sportowe w danej szkole lub danym oddziale, o których mowa w art. 137 ust. 1 i 4;
 - **3)** obowiązkowych zajęciach edukacyjnych, o których mowa w art. 134 ust. 2 pkt 2, art. 135 ust. 4 pkt 1, art. 137 ust. 6 pkt 2, art. 139 ust. 2 pkt 2, art. 140 ust. 3 pkt 3 i art. 143 ust. 2 pkt 2, z których oceny wymienione na świadectwie ukończenia szkoły podstawowej albo branżowej szkoły I stopnia będą brane pod uwagę w postępowaniu rekrutacyjnym do szkoły ponadpodstawowej, o której mowa w art. 134 ust. 1, art. 135 ust. 1, art. 137 ust. 4, art. 138 ust. 4, art. 139 ust. 1 i 1a, art. 140 ust. 1 i 2 oraz art. 143 ust. 1.
 
-5. W przypadku nowo tworzonych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego i publicznych szkół terminy oraz informacje, o których mowa w ust. 2–4, należy podać do publicznej wiadomości nie później niż do dnia rozpoczęcia składania wniosków o przyjęcie odpowiednio do nowo tworzonych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego lub publicznych szkół, a także oddziałów przedszkolnych w nowo tworzonych publicznych szkołach podstawowych, w postępowaniu rekrutacyjnym albo postępowaniu uzupełniającym, ustalonego zgodnie z ust. 1.
+5. W przypadku nowo tworzonych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego i publicznych szkół terminy oraz informacje, o których mowa w ust. 2–4, należy podać do publicznej wiadomości niepóźniej niż do dnia rozpoczęcia składania wniosków o przyjęcie odpowiednio do nowo tworzonych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego lub publicznych szkół, a także oddziałów przedszkolnych w nowo tworzonych publicznych szkołach podstawowych, w postępowaniu rekrutacyjnym albo postępowaniu uzupełniającym, ustalonego zgodnie z ust. 1.
 
 6. W przypadku wystąpienia na danym terenie stanu nadzwyczajnego, w szczególności sytuacji zagrażającej życiu lub zdrowiu obywateli, uniemożliwiającego przeprowadzenie postępowania rekrutacyjnego lub postępowania uzupełniającego w terminach określonych w ust. 1–5, dyrektor przedszkola lub szkoły, w uzgodnieniu z organem prowadzącym, ustala terminy przeprowadzania postępowania rekrutacyjnego i postępowania uzupełniającego, w tym terminy składania dokumentów, oraz szczegółowe terminy, o których mowa w ust. 2 i 5, i podaje je do publicznej wiadomości poprzez umieszczenie w widocznym miejscu w siedzibie przedszkola lub szkoły oraz na jej stronie internetowej.
 
@@ -4137,7 +4279,7 @@ source: pdf
 
 **Art. 156.**
 
-1. Wniosek, o którym mowa w art. 149, może być złożony do nie więcej niż trzech wybranych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego albo publicznych szkół, chyba że organ prowadzący dopuści możliwość składania wniosku do więcej niż trzech wybranych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego albo publicznych szkół.
+1. Wniosek, o którym mowa w art. 149, może być złożony do niewięcej niż trzech wybranych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego albo publicznych szkół, chyba że organ prowadzący dopuści możliwość składania wniosku do więcej niż trzech wybranych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego albo publicznych szkół.
 
 2. We wniosku, o którym mowa w ust. 1, określa się kolejność wybranych publicznych przedszkoli, publicznych innych form wychowania przedszkolnego albo publicznych szkół w porządku od najbardziej do najmniej preferowanych.
 
@@ -4173,7 +4315,7 @@ source: pdf
 
 9. Dyrektor publicznego przedszkola, publicznej szkoły lub publicznej placówki rozpatruje odwołanie od rozstrzygnięcia komisji rekrutacyjnej, o którym mowa w ust. 8, w terminie 3 dni od dnia otrzymania odwołania. Na rozstrzygnięcie dyrektora danego publicznego przedszkola, publicznej szkoły lub publicznej placówki służy skarga do sądu administracyjnego.
 
-10. Listy, o których mowa w ust. 1 i 3, podane do publicznej wiadomości, są publikowane nie dłużej niż do czasu upłynięcia terminów, o których mowa w ust. 6– 8, w postępowaniu rekrutacyjnym lub postępowaniu uzupełniającym przeprowadzanego w danym roku kalendarzowym.
+10. Listy, o których mowa w ust. 1 i 3, podane do publicznej wiadomości, są publikowane niedłużej niż do czasu upłynięcia terminów, o których mowa w ust. 6–8, w postępowaniu rekrutacyjnym lub postępowaniu uzupełniającym przeprowadzanego w danym roku kalendarzowym.
 
 **Art. 159.**
 
@@ -4192,7 +4334,7 @@ source: pdf
 
 **Art. 160.**
 
-1. Dane osobowe kandydatów zgromadzone w celach postępowania rekrutacyjnego oraz dokumentacja postępowania rekrutacyjnego są przechowywane nie dłużej niż do końca okresu, w którym uczeń korzysta z wychowania przedszkolnego w danym publicznym przedszkolu, oddziale przedszkolnym w publicznej szkole podstawowej lub publicznej innej formie wychowania przedszkolnego albo uczęszcza do danej publicznej szkoły, publicznej placówki, na zajęcia w publicznej placówce oświatowo-wychowawczej, na kształcenie ustawiczne w formach pozaszkolnych lub na kwalifikacyjny kurs zawodowy.
+1. Dane osobowe kandydatów zgromadzone w celach postępowania rekrutacyjnego oraz dokumentacja postępowania rekrutacyjnego są przechowywane niedłużej niż do końca okresu, w którym uczeń korzysta z wychowania przedszkolnego w danym publicznym przedszkolu, oddziale przedszkolnym w publicznej szkole podstawowej lub publicznej innej formie wychowania przedszkolnego albo uczęszcza do danej publicznej szkoły, publicznej placówki, na zajęcia w publicznej placówce oświatowo-wychowawczej, na kształcenie ustawiczne w formach pozaszkolnych lub na kwalifikacyjny kurs zawodowy.
 
 2. Dane osobowe kandydatów nieprzyjętych zgromadzone w celach postępowania rekrutacyjnego są przechowywane w publicznym przedszkolu, publicznej innej formie wychowania przedszkolnego, publicznej szkole lub publicznej placówce, które przeprowadzały postępowanie rekrutacyjne, przez okres roku, chyba że na rozstrzygnięcie dyrektora przedszkola, szkoły lub placówki została wniesiona skarga do sądu administracyjnego i postępowanie nie zostało zakończone prawomocnym wyrokiem.
 
@@ -4214,7 +4356,7 @@ source: pdf
 
 1. Przepisów niniejszego rozdziału nie stosuje się do szkół prowadzonych przez ministra właściwego do spraw wewnętrznych, o których mowa w przepisach wydanych na podstawie art. 49.
 
-2. Warunki i tryb przyjmowania do szkół, o których mowa w ust. 1, określają przepisy wydane na podstawie art. 112 ust. 4 pkt 1 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 1443, 1473, 1717, 1871 i 1907 oraz z 2025 r. poz. 718).
+2. Warunki i tryb przyjmowania do szkół, o których mowa w ust. 1, określają przepisy wydane na podstawie art. 112 ust. 4 pkt 1 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252 i 646).
 
 **Art. 164.**
 
@@ -4255,13 +4397,13 @@ source: pdf
 - **9)** osoby, którym udzielono ochrony uzupełniającej, oraz członkowie ich rodzin;
 - **10)** osoby korzystające z ochrony czasowej na terytorium Rzeczypospolitej Polskiej;
 - **11)** osoby, którym na terytorium Rzeczypospolitej Polskiej udzielono zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej;
-- **12)** osoby, którym na terytorium Rzeczypospolitej Polskiej udzielono zezwolenia na pobyt czasowy w związku z okolicznością, o której mowa w art. 127, art. 137a, art. 159 ust. 1, art. 176 lub art. 186 ust. 1 pkt 3 lub 4 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619, 621 i 622);
+- **12)** osoby, którym na terytorium Rzeczypospolitej Polskiej udzielono zezwolenia na pobyt czasowy w związku z okolicznością, o której mowa w art. 127, art. 137a, art. 159 ust. 1, art. 176 lub art. 186 ust. 1 pkt 3 lub 4 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203);
 - **13)** osoby, które ubiegają się o udzielenie ochrony międzynarodowej, oraz członkowie ich rodzin;
 - **14)** osoby, które posiadają kartę pobytu z adnotacją „dostęp do rynku pracy”, wizę Schengen lub wizę krajową wydaną w celu wykonywania pracy na terytorium Rzeczypospolitej Polskiej.
 
 4. Za członków rodzin osób, o których mowa w ust. 3:
 
-- **1)** pkt 1 – uważa się osoby, o których mowa w art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688 oraz z 2025 r. poz. 619);
+- **1)** pkt 1 – uważa się osoby, o których mowa w art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164 i 1794);
 - **2)** pkt 6, 8, 9 i 13 – uważa się małżonka oraz małoletnie dzieci tych osób niepozostające w związku małżeńskim i będące na ich utrzymaniu, a w przypadku małoletnich osób, o których mowa w pkt 6 i 9, także ich wstępnego w linii prostej lub osobę pełnoletnią odpowiedzialną za małoletniego zgodnie z prawem obowiązującym w Rzeczypospolitej Polskiej.
 
 5. Osoby niebędące obywatelami polskimi niewymienione w ust. 3 mogą korzystać z nauki w publicznych szkołach dla dorosłych, publicznych szkołach policealnych, publicznych szkołach artystycznych, publicznych placówkach i publicznych kolegiach pracowników służb społecznych oraz z kształcenia ustawicznego w formie kwalifikacyjnych kursów zawodowych:
@@ -4270,25 +4412,25 @@ source: pdf
 - **2)** jako stypendyści otrzymujący stypendium przyznane przez organ prowadzący szkołę lub placówkę, przez dyrektora szkoły lub placówki;
 - **3)** na warunkach odpłatności.
 
-5a. Osoby, o których mowa w ust. 3 i 5, mogą korzystać z nauki w publicznych szkołach policealnych oraz niepublicznych szkołach policealnych pod warunkiem przedłożenia certyfikatu znajomości języka polskiego, o którym mowa w art. 11a ust. 2 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2024 r. poz. 1556 oraz z 2025 r. poz. 622), co najmniej na poziomie biegłości językowej B1.
+5a. Osoby, o których mowa w ust. 3 i 5, mogą korzystać z nauki w publicznych szkołach policealnych oraz niepublicznych szkołach policealnych pod warunkiem przedłożenia certyfikatu znajomości języka polskiego, o którym mowa w art. 11a ust. 2 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81 i 676), co najmniej na poziomie biegłości językowej B1.
 
 6. Wysokość odpłatności za korzystanie z nauki w publicznych szkołach, placówkach i kolegiach pracowników służb społecznych oraz za kształcenie ustawiczne w formie kwalifikacyjnych kursów zawodowych, o której mowa w ust. 5 pkt 3, oraz sposób wnoszenia opłat ustala organ prowadzący, uwzględniając przewidywane koszty kształcenia lub koszty udzielanych świadczeń oraz możliwość całkowitego lub częściowego zwolnienia z tej odpłatności.
 
-7. Osoby niebędące obywatelami polskimi, podlegające obowiązkowi szkolnemu lub obowiązkowi nauki, które nie znają języka polskiego albo znają go na poziomie niewystarczającym do korzystania z nauki, mają prawo do dodatkowej, bezpłatnej nauki języka polskiego nie dłużej niż przez okres 24 miesięcy. Dodatkową naukę języka polskiego dla tych osób organizuje organ prowadzący szkołę.
+7. Osoby niebędące obywatelami polskimi, podlegające obowiązkowi szkolnemu lub obowiązkowi nauki, które nie znają języka polskiego albo znają go na poziomie niewystarczającym do korzystania z nauki, mają prawo do dodatkowej, bezpłatnej nauki języka polskiego niedłużej niż przez okres 24 miesięcy. Dodatkową naukę języka polskiego dla tych osób organizuje organ prowadzący szkołę.
 
-8. Osoby, o których mowa w ust. 7, mają prawo do pomocy udzielanej przez osobę władającą językiem kraju pochodzenia, zatrudnioną w charakterze pomocy nauczyciela przez dyrektora szkoły. Pomocy tej udziela się nie dłużej niż przez okres 12 miesięcy.
+8. Osoby, o których mowa w ust. 7, mają prawo do pomocy udzielanej przez osobę władającą językiem kraju pochodzenia, zatrudnioną w charakterze pomocy nauczyciela przez dyrektora szkoły. Pomocy tej udziela się niedłużej niż przez okres 12 miesięcy.
 
 8a. W szkole może być zatrudniony asystent międzykulturowy. Asystent międzykulturowy udziela osobom, o których mowa w ust. 7, pomocy w kontaktach ze środowiskiem szkolnym, a także współdziała z ich rodzicami oraz ze szkołą.
 
-9. Uprawnienie, o którym mowa w ust. 7, przysługuje także osobom będącym obywatelami polskimi, podlegającym obowiązkowi szkolnemu lub obowiązkowi nauki, które nie znają języka polskiego albo znają go na poziomie niewystarczającym do korzystania z nauki; osoby te korzystają z uprawnienia, o którym mowa w ust. 7, nie dłużej niż przez okres 24 miesięcy.
+9. Uprawnienie, o którym mowa w ust. 7, przysługuje także osobom będącym obywatelami polskimi, podlegającym obowiązkowi szkolnemu lub obowiązkowi nauki, które nie znają języka polskiego albo znają go na poziomie niewystarczającym do korzystania z nauki; osoby te korzystają z uprawnienia, o którym mowa w ust. 7, niedłużej niż przez okres 24 miesięcy.
 
-10. Osoby, o których mowa w ust. 7 i 9, mogą korzystać z dodatkowych zajęć wyrównawczych w zakresie przedmiotów nauczania organizowanych przez organ prowadzący szkołę, nie dłużej jednak niż przez okres 12 miesięcy.
+10. Osoby, o których mowa w ust. 7 i 9, mogą korzystać z dodatkowych zajęć wyrównawczych w zakresie przedmiotów nauczania organizowanych przez organ prowadzący szkołę, niedłużej jednak niż przez okres 12 miesięcy.
 
 11. Dla osób, o których mowa w ust. 7 i 9, które wymagają dostosowania procesu kształcenia do ich potrzeb i możliwości edukacyjnych, a także dostosowania formy organizacyjnej wspomagającej efektywność ich kształcenia, organ prowadzący szkołę może zorganizować oddział przygotowawczy w szkole, w której te osoby realizują naukę zgodnie z podstawą programową kształcenia ogólnego.
 
 12. Do oddziału przygotowawczego, na wniosek rodzica, za zgodą organu prowadzącego szkołę, w której utworzono ten oddział, w ramach posiadanych środków, mogą uczęszczać uczniowie innej szkoły, z uwzględnieniem przepisów art. 39 ust. 2–4a.
 
-13. Okres nauki ucznia w oddziale przygotowawczym trwa do końca roku szkolnego, w którym uczeń został zakwalifikowany do oddziału przygotowawczego, z tym że okres ten w zależności od postępów w nauce ucznia i jego potrzeb edukacyjnych może zostać skrócony albo przedłużony, nie dłużej niż o jeden rok szkolny.
+13. Okres nauki ucznia w oddziale przygotowawczym trwa do końca roku szkolnego, w którym uczeń został zakwalifikowany do oddziału przygotowawczego, z tym że okres ten w zależności od postępów w nauce ucznia i jego potrzeb edukacyjnych może zostać skrócony albo przedłużony, niedłużej niż o jeden rok szkolny.
 
 14. Oddziału przygotowawczego nie organizuje się w szkołach artystycznych, szkołach specjalnych, szkołach dla dorosłych, szkołach policealnych i branżowych szkołach II stopnia.
 
@@ -4354,7 +4496,11 @@ source: pdf
 
 4b. Oświadczenie, o którym mowa w ust. 4a, może zostać złożone przez osobę fizyczną również po uzyskaniu wpisu do ewidencji.
 
-5. Szkoła, o której mowa w ust. 4 pkt 6 lit. a, może zostać wpisana do ewidencji, jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi pozytywną opinię kuratora oświaty, a w przypadku szkoły prowadzącej kształcenie w zawodach, dla których zgodnie z klasyfikacją zawodów szkolnictwa branżowego, ministrem właściwym jest minister właściwy do spraw zdrowia – także opinię tego ministra o spełnieniu wymagań określonych w art. 14 ust. 3. [5a. Szkoła, o której mowa w ust. 4 pkt 6 lit. a, prowadząca kształcenie zawodowe, może zostać wpisana do ewidencji, jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi opinię wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 8 ust. 2 pkt 3 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia.] <5a. Szkoła, o której mowa w ust. 4 pkt 6 lit. a, prowadząca kształcenie zawodowe może zostać wpisana do ewidencji, jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności.> 5b. Szkołę, o której mowa w art. 178 ust. 1, wpisuje się do ewidencji na podstawie zgody ministra właściwego do spraw oświaty i wychowania.
+5. Szkoła, o której mowa w ust. 4 pkt 6 lit. a, może zostać wpisana do ewidencji, jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi pozytywną opinię kuratora oświaty, a w przypadku szkoły prowadzącej kształcenie w zawodach, dla których zgodnie z klasyfikacją zawodów szkolnictwa branżowego, ministrem właściwym jest minister właściwy do spraw zdrowia – także opinię tego ministra o spełnieniu wymagań określonych w art. 14 ust. 3.
+
+5a. Szkoła, o której mowa w ust. 4 pkt 6 lit. a, prowadząca kształcenie zawodowe może zostać wpisana do ewidencji, jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności.
+
+5b. Szkołę, o której mowa w art. 178 ust. 1, wpisuje się do ewidencji na podstawie zgody ministra właściwego do spraw oświaty i wychowania.
 
 6. Szkoła, o której mowa w ust. 4 pkt 6 lit. b, może zostać wpisana do ewidencji, jeżeli organ, o którym mowa w ust. 2, stwierdzi spełnianie wymagań określonych w art. 14 ust. 4 oraz jeżeli osoba zgłaszająca szkołę do ewidencji przedstawi pozytywną opinię kuratora oświaty o spełnieniu wymagań określonych w art. 14 ust. 4 w zakresie kształcenia ogólnego.
 
@@ -4388,7 +4534,7 @@ source: pdf
 
 13. Osoba prowadząca szkołę lub placówkę jest obowiązana zgłosić organowi lub podmiotowi, o których mowa w ust. 1 i 2, w ciągu 14 dni zmiany w danych zawartych w zgłoszeniu, powstałe po wpisie do ewidencji. Przepisy ust. 4–12 stosuje się odpowiednio.
 
-14. W przypadku zmiany organu prowadzącego szkołę lub placówkę wniosek o zmianę danych, o których mowa w ust. 4 pkt 1, składa, nie później niż na miesiąc przed planowanym dniem zmiany organu prowadzącego, osoba dotychczas prowadząca szkołę lub placówkę. W przypadku zgonu osoby fizycznej prowadzącej szkołę lub placówkę wniosek składa osoba, która została wskazana w oświadczeniu, o którym mowa w ust. 4a lub 4b, w terminie 14 dni od dnia zgonu. Zmiana organu prowadzącego następuje z dniem dokonania wpisu tej zmiany do ewidencji. Przepisy ust. 4 pkt 1 i 4 oraz ust. 9–12 stosuje się odpowiednio.
+14. W przypadku zmiany organu prowadzącego szkołę lub placówkę wniosek o zmianę danych, o których mowa w ust. 4 pkt 1, składa, niepóźniej niż na miesiąc przed planowanym dniem zmiany organu prowadzącego, osoba dotychczas prowadząca szkołę lub placówkę. W przypadku zgonu osoby fizycznej prowadzącej szkołę lub placówkę wniosek składa osoba, która została wskazana w oświadczeniu, o którym mowa w ust. 4a lub 4b, w terminie 14 dni od dnia zgonu. Zmiana organu prowadzącego następuje z dniem dokonania wpisu tej zmiany do ewidencji. Przepisy ust. 4 pkt 1 i 4 oraz ust. 9–12 stosuje się odpowiednio.
 
 15. Organ lub podmiot właściwy do dokonania wpisu do ewidencji może wyrazić zgodę na złożenie wniosku, o którym mowa w ust. 14, w innym terminie niż określony w tym przepisie.
 
@@ -4448,6 +4594,7 @@ source: pdf
 - **4e)** poszczególne formy pozaszkolne, o których mowa w art. 117 ust. 1a – w przypadku placówki i centrum, o których mowa w art. 2 pkt 4, oraz szkoły prowadzącej kształcenie zawodowe, z wyjątkiem szkoły artystycznej;
 - **4f)** organizację branżową właściwą dla danej dziedziny zawodowej, z którą organ prowadzący branżowe centrum umiejętności zawarł porozumienie, o którym mowa w art. 8 ust. 3a, jeżeli organizacja ta nie jest organem prowadzącym to centrum – w przypadku branżowego centrum umiejętności;
 - **5)** prawa i obowiązki pracowników oraz uczniów szkoły lub placówki, w tym przypadki, w których uczeń może zostać skreślony z listy uczniów szkoły lub placówki, a także tryb składania skarg w przypadku naruszenia praw uczniów;
+- **5a)** warunki albo zakaz korzystania przez uczniów z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas pobytu na terenie szkoły w związku z realizacją zajęć dydaktycznych, wychowawczych i opiekuńczych oraz podczas zajęć edukacyjnych organizowanych poza terenem szkoły, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2, a także warunki korzystania przez uczniów z tych telefonów i urządzeń podczas wycieczek szkolnych, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów z tych telefonów i urządzeń podczas wycieczek szkolnych jest zakazane, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2 – w przypadku niepublicznych szkół podstawowych dla dorosłych, szkół ponadpodstawowych, szkół artystycznych realizujących kształcenie ogólne w zakresie liceum ogólnokształcącego i szkół artystycznych realizujących wyłącznie kształcenie artystyczne;
 - **6)** sposób uzyskiwania środków finansowych na działalność szkoły lub placówki;
 - **7)** zasady przyjmowania uczniów do szkoły lub placówki – z tym że statut uwzględnia warunki, o których mowa w:
     - **a)** art. 134 ust. 1, art. 135 ust. 1 i 2, art. 136 ust. 1, art. 143 ust. 1–3 oraz art. 150 ust. 2 pkt 4 lit. e–fd – w przypadku szkoły ponadpodstawowej, w tym dwujęzycznej, sportowej, mistrzostwa sportowego, z oddziałami przygotowania wojskowego i z oddziałami o profilu mundurowym,
@@ -4477,6 +4624,10 @@ source: pdf
 
 3. Przepisy art. 44a i art. 44e stosuje się odpowiednio do szkół i placówek niepublicznych oraz niepublicznych innych form wychowania przedszkolnego.
 
+4. Przepisy art. 98a–98d stosuje się odpowiednio do szkół niepublicznych, z tym że w szkołach niepublicznych, w których nie działa rada rodziców lub samorząd uczniowski, warunek uzyskania zgody rady rodziców oraz opinii samorządu uczniowskiego uznaje się za spełniony, gdy tę zgodę lub opinię wyrażą wskazane w statucie szkoły niepublicznej organy reprezentujące odpowiednio rodziców uczniów lub uczniów tej szkoły.
+
+5. Przepisy art. 102a stosuje się odpowiednio do przedszkoli niepublicznych, oddziałów przedszkolnych w niepublicznych szkołach podstawowych oraz niepublicznych innych form wychowania przedszkolnego.
+
 **Art. 173a.** Przepisy art. 125a ust. 1–5 i 7, art. 127 ust. 16a i 17a, art. 128 ust. 4– 8 oraz przepisy wydane na podstawie art. 125a ust. 6 stosuje się odpowiednio do niepublicznych przedszkoli, innych form wychowania przedszkolnego, szkół i placówek.
 
 **Art. 174.**
@@ -4501,7 +4652,7 @@ source: pdf
 
 3. (uchylony)
 
-4. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, na wniosek osoby prowadzącej niepubliczną szkołę artystyczną nieposiadającą uprawnień publicznej szkoły artystycznej, złożony nie wcześniej niż po zakończeniu przez szkołę pierwszego roku kształcenia, a w przypadku artystycznej szkoły policealnej – pierwszego semestru kształcenia, nadaje tej szkole uprawnienia publicznej szkoły artystycznej po stwierdzeniu, że szkoła ta spełnia warunki określone w art. 14 ust. 4, a w przypadku szkoły artystycznej realizującej kształcenie ogólne – także po przedstawieniu przez osobę prowadzącą pozytywnej opinii kuratora oświaty.
+4. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, na wniosek osoby prowadzącej niepubliczną szkołę artystyczną nieposiadającą uprawnień publicznej szkoły artystycznej, złożony niewcześniej niż po zakończeniu przez szkołę pierwszego roku kształcenia, a w przypadku artystycznej szkoły policealnej – pierwszego semestru kształcenia, nadaje tej szkole uprawnienia publicznej szkoły artystycznej po stwierdzeniu, że szkoła ta spełnia warunki określone w art. 14 ust. 4, a w przypadku szkoły artystycznej realizującej kształcenie ogólne – także po przedstawieniu przez osobę prowadzącą pozytywnej opinii kuratora oświaty.
 
 **Art. 177.** Do przedszkoli niepublicznych, oddziałów przedszkolnych w niepublicznych szkołach podstawowych, niepublicznych innych form wychowania przedszkolnego, szkół i placówek niepublicznych stosuje się odpowiednio art. 127 ust. 1–3 oraz przepisy wydane na podstawie art. 47 ust. 1 pkt 5, art. 127 ust. 19 pkt 2 i ust. 20.
 
@@ -4518,7 +4669,8 @@ source: pdf
 - **3)** w przypadku eksperymentu dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego:
     - **a)** podstawę programową kształcenia w tym zawodzie, sporządzoną z uwzględnieniem charakterystyk poziomów Polskiej Ramy Kwalifikacji pierwszego i drugiego stopnia, oraz propozycję przypisania poziomu Polskiej Ramy Kwalifikacji do kwalifikacji wyodrębnionej w tym zawodzie,
     - **b)** program nauczania tego zawodu,
-    - **c)** tygodniowy lub semestralny rozkład zajęć, [d) opinię wojewódzkiej rady rynku pracy o zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 8 ust. 2 pkt 3 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia,] < d) opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności,>
+    - **c)** tygodniowy lub semestralny rozkład zajęć,
+    - **d)** opinię dotyczącą zasadności kształcenia w danym zawodzie zgodnie z potrzebami rynku pracy, o której mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 27 lutego 2026 r. o wojewódzkich zespołach koordynacji do spraw polityki umiejętności,
     - **e)** pozytywną opinię w zakresie merytorycznej zawartości programu nauczania przewidzianego dla tego zawodu, wydaną przez jednostkę naukową właściwą dla tego zawodu, a także pozytywną opinię organizacji pracodawców, samorządu gospodarczego lub innej organizacji gospodarczej, stowarzyszenia lub samorządu zawodowego, właściwego dla tego zawodu ze względu na treść wniosku, o którym mowa w ust. 2,
     - **f)** harmonogram realizacji eksperymentu wraz z określeniem niezbędnych zasobów, w tym kadrowych, finansowych, rzeczowych oraz lokalowych,
     - **g)** przykładowe zestawy zadań egzaminacyjnych – w przypadku eksperymentu dotyczącego zawodu nieokreślonego w klasyfikacji zawodów szkolnictwa branżowego;
@@ -4539,7 +4691,7 @@ source: pdf
 
 1. Uprawnienia publicznej szkoły artystycznej mogą zostać cofnięte przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, jeżeli w trybie nadzoru pedagogicznego zostanie stwierdzone niespełnianie warunków, o których mowa w art. 14 ust. 4, lub warunków funkcjonowania szkoły określonych zgodnie z art. 178 ust. 7. Cofnięcie uprawnień następuje w drodze decyzji administracyjnej i w przypadku szkoły artystycznej realizującej kształcenie ogólne jest równoznaczne z jej likwidacją z końcem roku szkolnego, w którym decyzja stała się ostateczna.
 
-2. W przypadku cofnięcia uprawnień publicznej szkoły artystycznej niepublicznej szkole artystycznej ponowny wniosek o nadanie tej szkole uprawnień publicznej szkoły artystycznej może zostać złożony nie wcześniej niż po upływie roku kształcenia, a w przypadku artystycznej szkoły policealnej – semestru kształcenia.
+2. W przypadku cofnięcia uprawnień publicznej szkoły artystycznej niepublicznej szkole artystycznej ponowny wniosek o nadanie tej szkole uprawnień publicznej szkoły artystycznej może zostać złożony niewcześniej niż po upływie roku kształcenia, a w przypadku artystycznej szkoły policealnej – semestru kształcenia.
 
 3. Organ prowadzący niepubliczną szkołę artystyczną jest obowiązany niezwłocznie poinformować rodziców ucznia lub pełnoletniego ucznia o cofnięciu tej szkole uprawnień publicznej szkoły artystycznej.
 
@@ -4547,9 +4699,9 @@ source: pdf
 
 1. Nadzór pedagogiczny nad szkołami i placówkami niepublicznymi sprawują właściwi kuratorzy oświaty. Nadzór pedagogiczny nad niepublicznymi szkołami i placówkami artystycznymi sprawuje minister właściwy do spraw kultury i ochrony dziedzictwa narodowego, z wyjątkiem nadzoru nad nauczaniem przedmiotów ogólnokształcących w niepublicznych szkołach artystycznych, który sprawują właściwi kuratorzy oświaty. Przepisy art. 44 ust. 1 i 2, art. 55 oraz przepisy wydane na podstawie art. 44 ust. 3 i art. 60 ust. 10 stosuje się odpowiednio.
 
-2. Jeżeli niepubliczna szkoła lub placówka lub organ prowadzący tę szkołę lub placówkę prowadzą działalność z naruszeniem przepisów niniejszej ustawy, ustawy o systemie oświaty, wydanych na ich podstawie rozporządzeń lub statutu lub nie wypełniają zobowiązań, o których mowa w art. 168 ust. 4 pkt 6, lub nie spełniają warunków funkcjonowania szkoły określonych zgodnie z art. 178 ust. 4, a w przypadku szkoły artystycznej – warunków funkcjonowania szkoły określonych zgodnie z art. 178 ust. 7, organ sprawujący nadzór pedagogiczny poleca usunięcie uchybień, wskazując, w zależności od oceny zakresu i stopnia stwierdzonych uchybień, termin ich usunięcia, nie dłuższy niż 30 dni od dnia przekazania polecenia.
+2. Jeżeli niepubliczna szkoła lub placówka lub organ prowadzący tę szkołę lub placówkę prowadzą działalność z naruszeniem przepisów niniejszej ustawy, ustawy o systemie oświaty, wydanych na ich podstawie rozporządzeń lub statutu lub nie wypełniają zobowiązań, o których mowa w art. 168 ust. 4 pkt 6, lub nie spełniają warunków funkcjonowania szkoły określonych zgodnie z art. 178 ust. 4, a w przypadku szkoły artystycznej – warunków funkcjonowania szkoły określonych zgodnie z art. 178 ust. 7, organ sprawujący nadzór pedagogiczny poleca usunięcie uchybień, wskazując, w zależności od oceny zakresu i stopnia stwierdzonych uchybień, termin ich usunięcia, niedłuższy niż 30 dni od dnia przekazania polecenia.
 
-3. Organ sprawujący nadzór pedagogiczny może polecić osobie prowadzącej niepubliczną szkołę lub placówkę niezwłoczne umożliwienie wykonania czynności z zakresu nadzoru pedagogicznego w szkole lub placówce. Wykonywanie w niepublicznej szkole lub placówce czynności z zakresu nadzoru pedagogicznego powinno rozpocząć się nie później niż w terminie 7 dni od dnia otrzymania polecenia.
+3. Organ sprawujący nadzór pedagogiczny może polecić osobie prowadzącej niepubliczną szkołę lub placówkę niezwłoczne umożliwienie wykonania czynności z zakresu nadzoru pedagogicznego w szkole lub placówce. Wykonywanie w niepublicznej szkole lub placówce czynności z zakresu nadzoru pedagogicznego powinno rozpocząć się niepóźniej niż w terminie 7 dni od dnia otrzymania polecenia.
 
 **Art. 181.**
 
@@ -4613,7 +4765,7 @@ source: pdf
 
 2. Uzyskanie wstępnej akredytacji jest warunkiem niezbędnym do utworzenia placówki doskonalenia.
 
-3. W przypadku placówki doskonalenia, która uzyskała wstępną akredytację, o której mowa w ust. 1, kurator oświaty dokonuje oceny działalności tej placówki w zakresie określonym w art. 184 ust. 4 nie później niż w okresie 2 lat od jej utworzenia.
+3. W przypadku placówki doskonalenia, która uzyskała wstępną akredytację, o której mowa w ust. 1, kurator oświaty dokonuje oceny działalności tej placówki w zakresie określonym w art. 184 ust. 4 niepóźniej niż w okresie 2 lat od jej utworzenia.
 
 **Art. 186.**
 

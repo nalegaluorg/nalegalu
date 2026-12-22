@@ -2,12 +2,13 @@
 
 Akty prawne z dziedziny: **Prawo handlowe**.
 
-Łącznie: **25** aktów
+Łącznie: **26** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001484](WDU20260001484/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001440](WDU20260001440/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Kodeks spółek handlowyc | Ustawa | obowiązujący |  |
 | [WDU20260000176](WDU20260000176/index.md) | Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy - Kodeks spółek handlowy | Ustawa | obowiązujący |  |
-| [WDU20250001480](WDU20250001480/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 październ | Obwieszczenie | obowiązujący |  |
 | [WDU20240000018](WDU20240000018/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 grudnia 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20230001705](WDU20230001705/index.md) | Ustawa z dnia 16 sierpnia 2023 r. o zmianie ustawy - Kodeks spółek handlowy | Ustawa | obowiązujący |  |
 | [WDU20220000807](WDU20220000807/index.md) | Ustawa z dnia 9 lutego 2022 r. o zmianie ustawy - Kodeks spółek handlowych  | Ustawa | obowiązujący |  |
@@ -32,4 +33,4 @@ Akty prawne z dziedziny: **Prawo handlowe**.
 | [WDU20032292276](WDU20032292276/index.md) | Ustawa z dnia 12 grudnia 2003 r. o zmianie ustawy - Kodeks spółek handlowyc | Ustawa | obowiązujący | [tak](WDU20032292276/orzecznictwo.md) |
 | [WDU20000941037](WDU20000941037/index.md) | Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych. | Ustawa | akt posiada tekst jednolity | [tak](WDU20000941037/orzecznictwo.md) |
 
-*25 aktów • [← Powrót do spisu głównego](../README.md)*
+*26 aktów • [← Powrót do spisu głównego](../README.md)*

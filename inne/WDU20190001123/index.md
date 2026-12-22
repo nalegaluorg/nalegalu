@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-05-16 |
 | Data wydania | 2019-06-17 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001123) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/1123/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -36,18 +36,22 @@ source: pdf
 - **1)** utworzenie i funkcjonowanie Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, zwanego dalej „Funduszem”;
 - **2)** zasady dofinansowania ze środków Funduszu realizacji zadań własnych organizatorów dotyczących zapewnienia funkcjonowania publicznego transportu zbiorowego w zakresie przewozów autobusowych o charakterze użyteczności publicznej.
 
-2. Przepisów ustawy nie stosuje się do przewozów realizowanych w ramach komunikacji miejskiej.
+2. Przepisów ustawy nie stosuje się do przewozów realizowanych w ramach komunikacji miejskiej, z wyjątkiem możliwości objęcia dopłatą ze środków Funduszu metropolitalnych przewozów pasażerskich na odcinkach linii komunikacyjnej realizowanych poza granicami miasta.
 
-**Art. 2.** Użyte w przepisach ustawy określenia oznaczają:
+**Art. 2.**
+
+1. Użyte w przepisach ustawy określenia oznaczają:
 
 - **1)** cena usługi – kwotę deficytu pojedynczej linii komunikacyjnej w przewozach autobusowych o charakterze użyteczności publicznej wyrażoną w złotych w odniesieniu do 1 wozokilometra;
 - **2)** kwota deficytu pojedynczej linii komunikacyjnej w przewozach autobusowych o charakterze użyteczności publicznej – ujemny wynik finansowy netto wyliczony dla tej linii nieuwzględniający rozsądnego zysku, o których mowa w rozporządzeniu (WE) 1370/2007 Parlamentu Europejskiego i Rady z dnia 23 października 2007 r. dotyczącym usług publicznych w zakresie kolejowego i drogowego transportu pasażerskiego oraz uchylającym rozporządzenie Rady (EWG) nr 1191/69 i (EWG) nr 1107/70 (Dz. Urz. UE L 315 z 03.12.2007, str. 1, z późn. zm. );
-- **3)** organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475), z wyłączeniem związku metropolitalnego i ministra właściwego do spraw transportu;
+- **3)** organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), z wyłączeniem ministra właściwego do spraw transportu;
 - **4)** operator – operatora publicznego transportu zbiorowego w rozumieniu art. 4 ust. 1 pkt 8 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **5)** plan transportowy – plan zrównoważonego rozwoju publicznego transportu zbiorowego, o którym mowa w art. 9 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **6)** przewóz o charakterze użyteczności publicznej – przewóz o charakterze użyteczności publicznej w rozumieniu art. 4 ust. 1 pkt 12 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **7)** umowa o świadczenie usług w zakresie publicznego transportu zbiorowego – umowę o świadczenie usług w zakresie publicznego transportu zbiorowego w rozumieniu art. 4 ust. 1 pkt 24 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **8)** wozokilometr – jednostkę miary pracy eksploatacyjnej autobusu, przy czym 1 wozokilometr to przejazd 1 autobusu na odległość 1 kilometra.
+
+2. Ilekroć w ustawie jest mowa o związku powiatowo-gminnym, należy przez to rozumieć także związek metropolitalny, o którym mowa w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) oraz w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912).
 
 ### DZIAŁ II Fundusz rozwoju przewozów autobusowych o charakterze użyteczności publicznej
 
@@ -153,6 +157,8 @@ source: pdf
 
 1.
 
+4a. Jeżeli gmina lub powiat wchodzące w skład związku metropolitalnego powierzyły w drodze porozumienia organizację transportu zbiorowego związkowi metropolitalnemu, związek metropolitalny składa wniosek, o którym mowa w ust. 1 pkt 4, dotyczący odpowiednio gminnych przewozów pasażerskich lub powiatowych przewozów pasażerskich do właściwego wojewody.
+
 5. Do wniosku, o którym mowa w ust. 1 pkt 4, organizator dołącza dokumenty potwierdzające dane i informacje zawarte we wniosku.
 
 **Art. 11.** Dysponent Funduszu zawiera z wojewodą porozumienie określające w szczególności:
@@ -173,6 +179,8 @@ source: pdf
 - **6)** realizację potrzeb osób niepełnosprawnych oraz osób o ograniczonej zdolności ruchowej w zakresie dostępu do przewozów na liniach komunikacyjnych w przewozach autobusowych o charakterze użyteczności publicznej, dla których organizator złożył wniosek;
 - **7)** w przypadku jednostki samorządu terytorialnego będącej organizatorem – indywidualny wskaźnik zamożności, o którym mowa w przepisach ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717 oraz z 2025 r. poz. 1659), a w przypadku związku jednostek samorządu terytorialnego – średnią arytmetyczną indywidualnych wskaźników zamożności jednostek samorządu terytorialnego wchodzących w skład związku;
 - **8)** zapewnienie dostępności komunikacyjnej terenów objętych przedsięwzięciami lub inwestycjami powiązanymi z przedsięwzięciem infrastrukturalnym, o których mowa w art. 5c ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r. poz. 511).
+
+1a. W przypadku wniosku dotyczącego metropolitalnych przewozów pasażerskich kryteria stosuje się w odniesieniu do części linii komunikacyjnej, która może podlegać dopłacie.
 
 2. Pierwszeństwo w objęciu dopłatą przyznaje się organizatorom w następującej kolejności:
 

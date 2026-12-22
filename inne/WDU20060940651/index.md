@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-04-27 |
 | Data wydania | 2006-06-05 |
-| Ostatnia zmiana | 2026-01-30 |
+| Ostatnia zmiana | 2026-07-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20060940651) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/651/text.pdf) |
 
 **Art. 1.**
@@ -112,7 +112,7 @@ source: pdf
 - **6)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą usamodzielnianą, o której mowa w art. 140 ust. 1 i 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej lub art. 88 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej;
 - **7)** zaświadczenie zakładu opieki zdrowotnej potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą z zaburzeniami psychicznymi, o której mowa w art. 3 pkt 1 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917);
 - **8)** zaświadczenie zakładu karnego lub zakładu poprawczego, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą pozbawioną wolności, osobą opuszczającą zakład karny albo osobą pełnoletnią opuszczającą zakład poprawczy;
-- **9)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą starszą, o której mowa w art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834);
+- **9)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą starszą, o której mowa w art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986);
 - **10)** zaświadczenie Urzędu do Spraw Cudzoziemców potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną uzyskała w Rzeczypospolitej Polskiej status uchodźcy lub ochronę uzupełniającą;
 - **11)** uchwałę organu stanowiącego jednostki samorządu terytorialnego, kościelnej osoby prawnej lub organizacji pozarządowej o powołaniu spółdzielni socjalnej, w przypadku gdy organem założycielskim jest jednostka samorządu terytorialnego, kościelna osoba prawna lub organizacja pozarządowa.
 

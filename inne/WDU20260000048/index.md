@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 stycznia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o spółdzielniach socjalnych
 
+*USTAWA z dnia 27 kwietnia 2006 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 48 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-09 |
 | Data wydania | 2026-01-15 |
-| Ostatnia zmiana | 2026-01-16 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000048) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/48/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 27 kwietnia 2006 r. o spółdzielniach socjalnych (Dz. U. z 2025 r. poz. 178), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620),
-2) ustawą z dnia 26 września 2025 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (Dz. U. poz. 1556) oraz zmian wynikających z przepisów ogłoszonych przed dniem 8 stycznia 2026 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 461 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620), który stanowi: „ Art. 461. Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 392 pkt 2 lit. b oraz art. 458, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 106, art. 128 ust. 2, art. 203 oraz art. 300 ust. 3 pkt 11, które wchodzą w życie z dniem 1 stycznia 2026 r.”;
-2) art. 9 i art. 11 ustawy z dnia 26 września 2025 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (Dz. U. poz. 1556), które stanowią: „ Art. 9. W przypadku rozbieżności między wpisem do Krajowego Rejestru Sądowego a ogłoszeniem w Monitorze Sądowym i Gospodarczym opublikowanym przed dniem wejścia w życie niniejszej ustawy, obowiązuje wpis w Krajowym Rejestrze Sądowym. Osoba trzecia może powoływać się na treść ogłoszenia, chyba że podmiot wpisany do Krajowego Rejestru Sądowego udowodni, że osoba trzecia wiedziała o treści wpisu.” „Art. 11. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 3 i 7 oraz art. 10 pkt 2, które wchodzą w życie z dniem 1 kwietnia 2027 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 27 kwietnia 2006 r.
-o spółdzielniach socjalnych
 
 **Art. 1.**
 
@@ -119,7 +112,7 @@ o spółdzielniach socjalnych
 - **6)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą usamodzielnianą, o której mowa w art. 140 ust. 1 i 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej lub art. 88 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej;
 - **7)** zaświadczenie zakładu opieki zdrowotnej potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą z zaburzeniami psychicznymi, o której mowa w art. 3 pkt 1 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917);
 - **8)** zaświadczenie zakładu karnego lub zakładu poprawczego, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą pozbawioną wolności, osobą opuszczającą zakład karny albo osobą pełnoletnią opuszczającą zakład poprawczy;
-- **9)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą starszą, o której mowa w art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834);
+- **9)** oświadczenie potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną jest osobą starszą, o której mowa w art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986);
 - **10)** zaświadczenie Urzędu do Spraw Cudzoziemców potwierdzające, że osoba zamierzająca założyć spółdzielnię socjalną uzyskała w Rzeczypospolitej Polskiej status uchodźcy lub ochronę uzupełniającą;
 - **11)** uchwałę organu stanowiącego jednostki samorządu terytorialnego, kościelnej osoby prawnej lub organizacji pozarządowej o powołaniu spółdzielni socjalnej, w przypadku gdy organem założycielskim jest jednostka samorządu terytorialnego, kościelna osoba prawna lub organizacja pozarządowa.
 

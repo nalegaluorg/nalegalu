@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-06-16 |
 | Data wydania | 2023-09-27 |
-| Ostatnia zmiana | 2025-07-16 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002029) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2029/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2023 r. poz. 633 i 1688) wprowadza się następujące zmiany:
@@ -1312,7 +1312,7 @@ source: pdf
 
 4. W przypadku uznania złoża kopaliny albo jego części za złoże strategiczne w wyniku postępowania, o którym mowa w ust. 1, do uwzględnienia złoża strategicznego w planie ogólnym gminy oraz w miejscowym planie zagospodarowania przestrzennego stosuje się odpowiednio przepisy art. 95a ustawy zmienianej w art. 1 oraz art. 95 i art. 96 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, z tym że:
 
-- **1)** terminy, o których mowa w art. 95 ust. 3 i 4 ustawy zmienianej w art. 1, nie mogą upłynąć przed dniem 1 lipca 2026 r.;
+- **1)** terminy, o których mowa w art. 95 ust. 3 i 4 ustawy zmienianej w art. 1, nie mogą upłynąć przed dniem 1 września 2026 r.;
 - **2)** podmiot będący stroną postępowania, o którym mowa w ust. 1, może ponieść koszty sporządzenia planu ogólnego gminy oraz zmiany miejscowego planu zagospodarowania przestrzennego wynikające z realizacji przez gminę obowiązku uwzględnienia złóż strategicznych.
 
 **Art. 51.** Do dodatków do projektów zagospodarowania złoża, o których mowa w art. 107 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, przedłożonych organowi koncesyjnemu przed dniem wejścia w życie niniejszej ustawy, w stosunku do których przed dniem wejścia w życie niniejszej ustawy nie upłynął termin, o którym mowa w art. 107 ust. 3 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, stosuje się przepisy dotychczasowe.

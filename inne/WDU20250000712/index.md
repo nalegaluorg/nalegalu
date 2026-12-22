@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-10 |
 | Data wydania | 2025-06-02 |
-| Ostatnia zmiana | 2026-02-05 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000712) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/712/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -346,7 +346,7 @@ source: pdf
 - **2)** skarbowymi, o których mowa w art. 2 ust. 1 pkt 1 lit. d, jeżeli wartość przedmiotu czynu lub uszczuplenie należności publicznoprawnej przekraczają pięćdziesięciokrotną wysokość minimalnego wynagrodzenia za pracę określonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773),
 - **3)** określonymi w art. 232, art. 233 § 1, 1a, 4 i 6, art. 234, art. 235, art. 236 § 1 i art. 239 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, jeżeli dotyczą przestępstw, o których mowa w pkt 1 i 2 – gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, sąd, na pisemny wniosek Szefa CBA, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub sądu Szef CBA załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Postanowienie, o którym mowa w ust. 1, wydaje Sąd Okręgowy w Warszawie.
 
@@ -378,7 +378,7 @@ source: pdf
 
 9a. Szef CBA może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 8 i 9, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
 
-10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio przepisy ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio przepisy ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 8 i 9, sąd uzasadnia.
 
 11. Wnioski, o których mowa w ust. 1, 3, 8 i 9, sąd rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego. W posiedzeniu sądu może wziąć udział wyłącznie prokurator i wyznaczony przez Szefa CBA funkcjonariusz CBA.
 
@@ -388,7 +388,9 @@ source: pdf
 
 13. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-14. Szef CBA informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli, przedstawiając zebrane w jej toku materiały.
+14. Szef CBA informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+14a. Sąd Okręgowy w Warszawie oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 7 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie sądu Szefowi CBA oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 15. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Szef CBA przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
@@ -406,16 +408,13 @@ source: pdf
 
 15i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 15g pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
-15j. Szef CBA jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Szef CBA niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
+15j. Szef CBA jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach Szef CBA może ten termin przedłużyć o kolejne 3 miesiące. Szef CBA niezwłocznie informuje sąd, o którym mowa w ust. 15h, oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
 
-16. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu, komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Szef CBA.
+16. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu protokolarnemu i komisyjnemu zniszczeniu, niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Szef CBA może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza Szef CBA.
 
-16a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 16, Szef CBA jest obowiązany do niezwłocznego poinformowania Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
+16a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 16, Szef CBA niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
 
-17. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 8 i 9 – przysługuje zażalenie Szefowi CBA;
-- **2)** ust. 3 – przysługuje zażalenie Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
+17. Na postanowienia sądu, o których mowa w ust. 1, 3, 8 i 9, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu i Szefowi CBA przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 17a. Sąd, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy i Szef CBA prowadzą rejestry, odpowiednio postanowień, pisemnych zgód, zarządzeń i wniosków dotyczących kontroli operacyjnej. Rejestry prowadzi się w formie elektronicznej, z zachowaniem przepisów o ochronie informacji niejawnych.
 
@@ -1059,7 +1058,7 @@ source: pdf
 
 **Art. 55b.**
 
-1. Przełożony, o którym mowa w art. 55a ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 56a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 ust. 1 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Przełożony, o którym mowa w art. 55a ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 56a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 ust. 1 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Przełożony, o którym mowa w art. 55a ust. 1, przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje mu informacje dotyczące:
 
@@ -1092,7 +1091,7 @@ source: pdf
 
 **Art. 56a.**
 
-1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 , art. 230 § 2, art. 231, art. 234 § 1–3 , art. 235– 235 , art. 237–237 , art. 237 7 , art. 237 i art. 237 § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237 § 3, art. 237 § 4, art. 237 § 1 i 3–6 oraz art. 237 12 –237 .
+1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228, art. 229 § 1–1², art. 230 § 2, art. 231, art. 234 § 1–3¹, art. 235– 235 , art. 237–237², art. 237⁷, art. 237⁸ i art. 237⁹ § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237⁹ § 3, art. 237¹¹ § 4, art. 237¹¹a § 1 i 3–6 oraz art. 237¹² –237 .
 
 2. W zakresie określonym w ust. 1:
 
@@ -1100,7 +1099,7 @@ source: pdf
 - **2)** przełożony wykonuje obowiązki osoby kierującej pracownikami;
 - **3)** funkcjonariusz realizuje obowiązki i uprawnienia pracownika, uwzględniając zalecenia wydawane przez służbę bezpieczeństwa i higieny służby.
 
-3. Przepisy art. 209 2 , art. 209 3 , art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowej realizacji czynności podejmowanych w celu realizacji zadań, o których mowa w art. 2 ust. 1 lub art. 30.
+3. Przepisy art. 209², art. 209³, art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowej realizacji czynności podejmowanych w celu realizacji zadań, o których mowa w art. 2 ust. 1 lub art. 30.
 
 4. Na pierwsze badanie okresowe funkcjonariusz jest kierowany w terminie 3 lat od dnia przyjęcia do służby.
 
@@ -1344,7 +1343,7 @@ source: pdf
 
 2. Funkcjonariuszowi, który po zwolnieniu ze służby w CBA podjął pracę, okres tej służby wlicza się do okresu zatrudnienia w zakresie wszelkich uprawnień wynikających z prawa pracy.
 
-**Art. 82.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 7 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
+**Art. 82.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷, jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189¹ stosuje się odpowiednio.
 
 **Art. 83.** Prezes Rady Ministrów określi, w drodze rozporządzenia, przebieg służby funkcjonariuszy. Rozporządzenie powinno określać:
 
@@ -1781,19 +1780,19 @@ source: pdf
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi:
 
 - **1)** 100 % miesięcznego uposażenia, o którym mowa w art. 102, za okres do:
-    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4 pkt 1, § 4 pkt 1 i § 4 pkt 1 Kodeksu pracy,
-    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4 pkt 2, § 4 pkt 2 i § 4 pkt 2 Kodeksu pracy,
-    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4 i § 4 pkt 3 Kodeksu pracy;
+    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4¹ pkt 1, § 4³ pkt 1 i § 4⁴ pkt 1 Kodeksu pracy,
+    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4¹ pkt 2, § 4³ pkt 2 i § 4⁴ pkt 2 Kodeksu pracy,
+    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4² i § 4³ pkt 3 Kodeksu pracy;
 
 - **2)** 70 % miesięcznego uposażenia, o którym mowa w art. 102, za okres urlopu rodzicielskiego przypadający po okresach, o których mowa w pkt 1.
 
-3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym nie później niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym nie później niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
 5. W przypadku gdy wysokość uposażenia funkcjonariusza pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1– 4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871), kwotę uposażenia funkcjonariusza pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych podwyższa się do wysokości świadczenia rodzicielskiego.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem CBA, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 102.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem CBA, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 102.
 
 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 102.
 
@@ -1811,8 +1810,7 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
@@ -1876,9 +1874,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 102c ust. 1 pkt 2, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 102c ust. 1 pkt 2, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 102c ust. 1 pkt 2, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 102c ust. 1 pkt 2, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 

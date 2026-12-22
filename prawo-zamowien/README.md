@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo zamówień publicznych**.
 
-Łącznie: **17** aktów
+Łącznie: **18** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260000793](WDU20260000793/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001173](WDU20250001173/index.md) | Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy - Prawo zamówień publicznyc | Ustawa | obowiązujący |  |
 | [WDU20250001165](WDU20250001165/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy - Prawo zamówień publicznych | Ustawa | obowiązujący |  |
 | [WDU20220000025](WDU20220000025/index.md) | Ustawa z dnia 2 grudnia 2021 r. o zmianie ustawy - Prawo zamówień publiczny | Ustawa | obowiązujący |  |
@@ -24,4 +25,4 @@ Akty prawne z dziedziny: **Prawo zamówień publicznych**.
 | [WDU20070820560](WDU20070820560/index.md) | Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy - Prawo zamówień publicz | Ustawa | obowiązujący | [tak](WDU20070820560/orzecznictwo.md) |
 | [WDU20060790551](WDU20060790551/index.md) | Ustawa z dnia 7 kwietnia 2006 r. o zmianie ustawy - Prawo zamówień publiczn | Ustawa | obowiązujący | [tak](WDU20060790551/orzecznictwo.md) |
 
-*17 aktów • [← Powrót do spisu głównego](../README.md)*
+*18 aktów • [← Powrót do spisu głównego](../README.md)*

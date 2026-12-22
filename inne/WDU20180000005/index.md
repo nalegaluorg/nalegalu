@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-12-08 |
 | Data wydania | 2018-01-02 |
-| Ostatnia zmiana | 2026-04-17 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000005) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/5/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -425,7 +425,7 @@ source: pdf
 
 § 7. Uprawnionym do złożenia wniosku jest strona lub uczestnik postępowania przed Sądem Najwyższym w sprawach, o których mowa w § 6.
 
-§ 8. Wniosek składa się w terminie tygodnia od dnia zawiadomienia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę. Po upływie terminu, o którym mowa w zdaniu pierwszym, prawo do złożenia wniosku wygasa. Sąd przy doręczeniu pierwszego pisma w sprawie zawiadamia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę, a przy każdym kolejnym – jeżeli skład rozpoznający sprawę uległ zmianie. Przepis art. 87 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) stosuje się.
+§ 8. Wniosek składa się w terminie tygodnia od dnia zawiadomienia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę. Po upływie terminu, o którym mowa w zdaniu pierwszym, prawo do złożenia wniosku wygasa. Sąd przy doręczeniu pierwszego pisma w sprawie zawiadamia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę, a przy każdym kolejnym – jeżeli skład rozpoznający sprawę uległ zmianie. Przepis art. 87¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) stosuje się.
 
 § 9. Wniosek powinien czynić zadość wymaganiom przewidzianym dla pisma procesowego, a ponadto zawierać:
 
@@ -740,8 +740,7 @@ source: pdf
 - **1)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz niezdolności do pracy wskutek poddania się zabiegowi pobrania komórek, tkanek i narządów – zaświadczenie wystawione przez lekarza na zwykłym druku, zgodnie z art. 53 ust. 3 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** o którym mowa w art. 6 ust. 2 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa – decyzja wydana przez właściwy organ albo uprawniony podmiot na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2023 r. poz. 1284, 909 i 1938);
 - **3)** urlopu macierzyńskiego – zaświadczenie lekarskie wystawione na zwykłym druku, określające przewidywaną datę porodu – za okres przed porodem a odpis skrócony aktu urodzenia dziecka lub jego kopia – za okres po porodzie;
-- **4)** konieczności osobistego sprawowania przez sędziego opieki nad dzieckiem własnym lub małżonka sędziego, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **4)** konieczności osobistego sprawowania przez sędziego opieki nad dzieckiem własnym lub małżonka sędziego, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka sędziego lub rodzica dziecka sędziego, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka sędziego lub rodzica dziecka sędziego, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne – oświadczenie sędziego.
 
@@ -1123,7 +1122,7 @@ source: pdf
 
 **Art. 95.** W zakresie nieuregulowanym przepisami ustawy do skargi nadzwyczajnej, w tym postępowania w sprawie tej skargi, stosuje się w zakresie spraw:
 
-- **1)** cywilnych – przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego dotyczące skargi kasacyjnej, z wyłączeniem art. 398 § 2 oraz art. 398 9 ;
+- **1)** cywilnych – przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego dotyczące skargi kasacyjnej, z wyłączeniem art. 398⁴ § 2 oraz art. 398⁹;
 - **2)** karnych – przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego dotyczące kasacji.
 
 **Art. 96.**

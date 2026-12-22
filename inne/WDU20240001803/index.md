@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-11-27 |
 | Data wydania | 2024-12-06 |
-| Ostatnia zmiana | 2026-03-24 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001803) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1803/text.pdf) |
 
 **Art. 1.** Ustawa określa:
@@ -317,10 +317,9 @@ source: pdf
 
 1. Prezes UKE prowadzi, przy pomocy systemu teleinformatycznego, jawny wykaz numerów służących wyłącznie do odbierania połączeń głosowych i udostępnia ten wykaz w Biuletynie Informacji Publicznej na swojej stronie podmiotowej.
 
-2. Prezes UKE dokonuje wpisu w wykazie, o którym mowa w ust. 1, na wniosek:
+2. Prezes UKE dokonuje wpisu w wykazie, o którym mowa w ust. 1, na wniosek: 1) banku, [2) oddziału banku zagranicznego,]
 
-- **1)** banku,
-- **2)** oddziału banku zagranicznego,
+- **2)** oddziału z państwa trzeciego,
 - **3)** oddziału instytucji kredytowej,
 - **4)** Krajowej Spółdzielczej Kasy Oszczędnościowo-Kredytowej,
 - **5)** spółdzielczej kasy oszczędnościowo-kredytowej,

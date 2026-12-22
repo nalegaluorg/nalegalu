@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-11-16 |
 | Data wydania | 2022-12-23 |
-| Ostatnia zmiana | 2026-06-22 |
+| Ostatnia zmiana | 2026-08-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002754) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2754/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -34,7 +34,7 @@ source: pdf
 1. Ustawa określa zasady obsługi w systemie teleinformatycznym eUmowy do obsługi niektórych umów, zwanym dalej „Systemem”:
 
 - **1)** umów, o których mowa w: z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473),
-    - **a)** art. 734 i art. 750 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184 i 507),
+    - **a)** art. 734 i art. 750 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795),
     - **b)** art. 25 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U.
     - **c)** art. 50 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798) – zwanych dalej „umową”;
 
@@ -53,7 +53,9 @@ source: pdf
 
 1. Minister właściwy do spraw pracy zapewnia funkcjonowanie Systemu.
 
-2. Dostęp do Systemu następuje za pośrednictwem systemu, o którym mowa w art. 26 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794 oraz z 2026 r. poz. 451 i 507), albo systemu Punktu Informacji dla Przedsiębiorcy, o którym mowa w art. 51 ust. 1 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30 i 507), po uwierzytelnieniu.
+2. Dostęp do Systemu następuje za pośrednictwem systemu, o którym mowa w art. 26 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794 oraz z 2026 r. poz. 451, 507 i 734), albo systemu Punktu Informacji dla Przedsiębiorcy, o którym mowa w art. 51 ust. 1 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i
+
+- **734)** , po uwierzytelnieniu.
 
 3. Uwierzytelnienie, o którym mowa w ust. 2, następuje za pośrednictwem systemu, o którym mowa w art. 26 ust. 1 pkt 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, albo systemu Punktu Informacji dla Przedsiębiorcy, o którym mowa w art. 51 ust. 1 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy, jeżeli uwierzytelnienie w tym systemie nastąpiło zgodnie z metodami wymienionymi w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
@@ -92,11 +94,11 @@ source: pdf
 4. W celu realizacji obowiązku, o którym mowa w art. 4 ust. 1 pkt 10, minister właściwy do spraw pracy umożliwia przekazywanie za pośrednictwem Systemu właściwemu organowi Krajowej Administracji Skarbowej:
 
 - **1)** danych, o których mowa w art. 6 ust. 1–3 oraz art. 13b ust. 2;
-- **2)** informacji i deklaracji, o których mowa w art. 38 ust. 1a, art. 39 ust. 1, art. 42 ust. 1a i 2 oraz art. 42a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592).
+- **2)** informacji i deklaracji, o których mowa w art. 38 ust. 1a, art. 39 ust. 1, art. 42 ust. 1a i 2 oraz art. 42a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779 i 846).
 
 5. W celu realizacji obowiązków, o których mowa w art. 4 ust. 2:
 
-- **1)** minister właściwy do spraw pracy umożliwia przekazywanie za pośrednictwem Systemu Zakładowi Ubezpieczeń Społecznych danych: poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26 i 203), w zakresie wymaganym do: – uzyskania uprawnień do ubezpieczenia zdrowotnego przez członka rodziny zgodnie z ustawą z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych albo w przypadku utraty tych uprawnień, – skorzystania z uprawnień, o których mowa w dziale ósmym ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1)** minister właściwy do spraw pracy umożliwia przekazywanie za pośrednictwem Systemu Zakładowi Ubezpieczeń Społecznych danych: poz. 1461, z późn. zm. ), w zakresie wymaganym do: – uzyskania uprawnień do ubezpieczenia zdrowotnego przez członka rodziny zgodnie z ustawą z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych albo w przypadku utraty tych uprawnień, – skorzystania z uprawnień, o których mowa w dziale ósmym ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
     - **a)** o których mowa w art. 6 ust. 1–3 oraz art. 13b ust. 2 pkt 2, jeżeli wolontariusz jest dobrowolnie ubezpieczony,
     - **b)** członków rodziny pracownika, zleceniobiorcy oraz niani, o których mowa w art. 5 pkt 3 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r.
 
@@ -108,7 +110,7 @@ source: pdf
 
 1. System umożliwia:
 
-- **1)** zawarcie umowy lub zmianę:
+- **1)** zawarcie lub zmianę:
     - **a)** umowy,
     - **b)** umowy związanej z zatrudnieniem,
     - **c)** porozumienia;
@@ -293,7 +295,7 @@ source: pdf
 
 2a. W przypadku dokumentu sporządzonego poza Systemem w postaci elektronicznej pracodawca, zleceniodawca albo rodzic wprowadza ten dokument do Systemu. W takim przypadku dokumentem stanowiącym dokumentację pracowniczą albo dokumentację umowy jest dokument umieszczony w Systemie.
 
-3. Do prowadzenia i przechowywania dokumentacji określającej sposób potwierdzania liczby godzin wykonywania zlecenia oraz potwierdzającej liczbę tych godzin przepis art. 8c ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2020 r. poz. 2207 oraz z 2023 r. poz. 1667) stosuje się odpowiednio.
+3. Do prowadzenia i przechowywania dokumentacji określającej sposób potwierdzania liczby godzin wykonywania zlecenia oraz potwierdzającej liczbę tych godzin przepis art. 8c ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773) stosuje się odpowiednio.
 
 **Art. 9.**
 
@@ -321,7 +323,7 @@ source: pdf
 1. Minister właściwy do spraw pracy lub osoba przez niego upoważniona umożliwia dostęp do Systemu:
 
 - **1)** nowemu pracodawcy – w przypadku, o którym mowa w art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
-- **2)** zarządcy sukcesyjnemu, o którym mowa w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170), albo osobie, o której mowa w art. 14 tej ustawy – w przypadku śmierci pracodawcy.
+- **2)** zarządcy sukcesyjnemu, o którym mowa w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507), albo osobie, o której mowa w art. 14 tej ustawy – w przypadku śmierci pracodawcy.
 
 2. Dostęp do Systemu następuje na wniosek podmiotów wskazanych w ust. 1.
 

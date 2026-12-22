@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-09-04 |
 | Data wydania | 1997-11-24 |
-| Ostatnia zmiana | 2026-03-12 |
+| Ostatnia zmiana | 2026-09-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971410943) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/943/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -35,7 +35,7 @@ source: pdf
 
 **Art. 3.**
 
-1. Ustalenie szczegółowego zakresu działania ministra kierującego określonym działem następuje na zasadach określonych w przepisach wydanych na podstawie art. 33 ust. 1 pkt 1 ustawy z dnia 8 sierpnia 1996 r. o Radzie Ministrów (Dz. U. z 2025 r. poz. 780), z uwzględnieniem przepisów niniejszej ustawy.
+1. Ustalenie szczegółowego zakresu działania ministra kierującego określonym działem następuje na zasadach określonych w przepisach wydanych na podstawie art. 33 ust. 1 pkt 1 ustawy z dnia 8 sierpnia 1996 r. o Radzie Ministrów (Dz. U. z 2025 r. poz. 780 oraz z 2026 r. poz. 160), z uwzględnieniem przepisów niniejszej ustawy.
 
 2. Podział ministerstwa na komórki organizacyjne, dokonywany zgodnie z art. 39 ustawy, o której mowa w ust. 1, uwzględnia podział na działy w ten sposób, że działowi odpowiada w całości jeden lub więcej departamentów.
 
@@ -291,7 +291,7 @@ source: pdf
     - **a)** rynków surowców energetycznych i paliw,
     - **b)** bezpieczeństwa dostaw surowców energetycznych i paliw;
 
-- **6)** rozwoju i wykorzystania energii jądrowej na potrzeby społeczno-gospodarcze;
+- **6)** rozwoju i wykorzystania energii jądrowej na potrzeby społecznogospodarcze;
 - **7)** inicjowania, koordynowania i nadzorowania współpracy międzynarodowej w dziedzinie surowców energetycznych, paliw oraz rozwoju i wykorzystania energii jądrowej na potrzeby społeczno-gospodarcze, jak również udział w pracach organów Unii Europejskiej;
 - **8)** gospodarki wodorowej.
 
@@ -522,7 +522,7 @@ source: pdf
 - **11)** partnerstwa publiczno-prywatnego;
 - **11a)** (uchylony)
 - **12)** koordynacji, o ile ustawa nie stanowi inaczej, zapewniania dostępności osobom ze szczególnymi potrzebami;
-- **13)** związane ze sprawowaniem nadzoru nad Krajowym Zasobem Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834).
+- **13)** związane ze sprawowaniem nadzoru nad Krajowym Zasobem Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986).
 
 2. Ministrowi właściwemu do spraw rozwoju regionalnego podlega Polska Agencja Rozwoju Przedsiębiorczości.
 
@@ -556,7 +556,7 @@ source: pdf
 - **2)** prokuratury, notariatu, adwokatury i radców prawnych, w zakresie wynikającym z przepisów odrębnych;
 - **3)** wykonywania kar oraz środków wychowawczych i środka poprawczego orzeczonego przez sądy oraz sprawy pomocy postpenitencjarnej;
 - **4)** tłumaczy przysięgłych;
-- **5)** nieodpłatnej pomocy prawnej oraz nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2024 r. poz. 1534 oraz z 2025 r. poz. 1166).
+- **5)** nieodpłatnej pomocy prawnej oraz nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2026 r. poz. 44).
 
 2. Minister Sprawiedliwości zapewnia przygotowywanie projektów kodyfikacji prawa cywilnego, w tym rodzinnego, oraz prawa karnego.
 
@@ -681,9 +681,9 @@ source: pdf
 - **2)** opiniowanie pod względem zgodności z dokumentem, o którym mowa w pkt 1, i przedkładanie Prezesowi Rady Ministrów opinii na temat rocznych i wieloletnich planów współpracy zagranicznej ministrów;
 - **3)** współuczestniczenie w istotnych dla interesów Rzeczypospolitej Polskiej relacjach międzynarodowych.
 
-3. Rada Ministrów, nie później niż do dnia 20 grudnia każdego roku, przyjmuje dokument, o którym mowa w ust. 2 pkt 1; na jego podstawie minister właściwy do spraw zagranicznych przedstawia Sejmowi Rzeczypospolitej Polskiej informację o zadaniach polskiej polityki zagranicznej.
+3. Rada Ministrów, niepóźniej niż do dnia 20 grudnia każdego roku, przyjmuje dokument, o którym mowa w ust. 2 pkt 1; na jego podstawie minister właściwy do spraw zagranicznych przedstawia Sejmowi Rzeczypospolitej Polskiej informację o zadaniach polskiej polityki zagranicznej.
 
-4. Minister właściwy do spraw zagranicznych ustala organizację i kieruje działalnością placówek zagranicznych Rzeczypospolitej Polskiej, w rozumieniu ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691 i 1840), a także koordynuje działania związane z zapewnieniem ich bezpieczeństwa, z zastrzeżeniem ust. 5.
+4. Minister właściwy do spraw zagranicznych ustala organizację i kieruje działalnością placówek zagranicznych Rzeczypospolitej Polskiej, w rozumieniu ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r. poz. 788), a także koordynuje działania związane z zapewnieniem ich bezpieczeństwa, z zastrzeżeniem ust. 5.
 
 5. Prezes Rady Ministrów, w drodze rozporządzenia, ustala:
 

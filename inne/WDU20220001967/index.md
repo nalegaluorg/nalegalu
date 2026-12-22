@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-09-15 |
 | Data wydania | 2022-09-19 |
-| Ostatnia zmiana | 2025-09-02 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001967) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1967/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -38,7 +38,7 @@ source: pdf
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** ciepło – ciepło w rozumieniu art. 3 pkt 2 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834 i 859), zwanej dalej „ustawą – Prawo energetyczne”;
+- **1)** ciepło – ciepło w rozumieniu art. 3 pkt 2 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900), zwanej dalej „ustawą – Prawo energetyczne”;
 - **2)** dystrybutor ciepła – przedsiębiorstwo energetyczne zajmujące się przesyłaniem i dystrybucją ciepła;
 - **2a)** podmiot wypłacający – odpowiednio:
     - **a)** podmiot, o którym mowa w art. 12a ust. 10 – w przypadku wyrównania, o którym mowa w art. 12a ust. 1 i art. 12aa ust. 1,
@@ -94,13 +94,13 @@ source: pdf
 2. Przedsiębiorstwo energetyczne posiadające koncesję i wykonujące działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom ciepła, o których mowa w art. 4 ust. 1:
 
 - **1)** oblicza maksymalne ceny dostawy ciepła dla danego systemu ciepłowniczego, przyjmując wartości ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło, opublikowane przez Prezesa URE;
-- **2)** w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r. przyjmuje i wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, w każdej grupie taryfowej stosowanej taryfy dla ciepła ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło, nie wyższe niż opublikowane przez Prezesa URE.
+- **2)** w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r. przyjmuje i wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, w każdej grupie taryfowej stosowanej taryfy dla ciepła ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło, niewyższe niż opublikowane przez Prezesa URE.
 
 3. Przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom, o których mowa w art. 4 ust. 1, która nie wymaga uzyskania koncesji, lub zwolnione z obowiązku przedkładania taryf dla ciepła do zatwierdzania Prezesowi URE, na podstawie skalkulowanych na dzień 30 września 2022 r. cen lub stawek opłat zgodnie z przepisami wydanymi na podstawie art. 46 ust. 5 i 6 ustawy – Prawo energetyczne:
 
 - **1)** ustala dla każdej grupy taryfowej maksymalne wartości ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło, uwzględniając 40 % wzrostu w stosunku do tych cen i stawek opłat stosowanych w danym systemie ciepłowniczym w dniu 30 września 2022 r.;
 - **2)** oblicza maksymalną cenę dostawy ciepła dla danego systemu ciepłowniczego, przyjmując ustalone zgodnie z pkt 1 ceny i stawki opłat, dla wszystkich grup taryfowych w tym systemie ciepłowniczym;
-- **3)** w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r. wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, ceny i stawki opłat w każdej grupie taryfowej stosowanej taryfy dla ciepła i przyjmuje wartości tych cen i stawek opłat nie wyższe niż ustalone zgodnie z pkt 1.
+- **3)** w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r. wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, ceny i stawki opłat w każdej grupie taryfowej stosowanej taryfy dla ciepła i przyjmuje wartości tych cen i stawek opłat niewyższe niż ustalone zgodnie z pkt 1.
 
 4. W przypadku gdy w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r. maksymalna cena dostawy ciepła, o której mowa w ust. 2 pkt 1 albo ust. 3 pkt 2, jest w danym miesięcznym okresie rozliczeniowym wyższa od:
 
@@ -112,14 +112,14 @@ source: pdf
 1. Przedsiębiorstwo energetyczne posiadające koncesję i wykonujące działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom ciepła, o których mowa w art. 4 ust. 1:
 
 - **1)** oblicza maksymalne ceny dostawy ciepła dla danego systemu ciepłowniczego w kolejnych okresach, o których mowa w art. 3 ust. 3 pkt 2;
-- **2)** w okresie od dnia 1 lipca 2024 r. do dnia 30 czerwca 2025 r. przyjmuje i wprowadza do stosowania w rozliczeniach z odbiorcami ciepła, o których mowa w art. 4 ust. 1, w każdej grupie taryfowej stosowanej taryfy dla ciepła ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło nie wyższe niż ceny i stawki opłat w każdej grupie taryfowej, powiększone w stosunku do cen i stawek opłat stosowanych na dzień 30 września 2022 r. o:
+- **2)** w okresie od dnia 1 lipca 2024 r. do dnia 30 czerwca 2025 r. przyjmuje i wprowadza do stosowania w rozliczeniach z odbiorcami ciepła, o których mowa w art. 4 ust. 1, w każdej grupie taryfowej stosowanej taryfy dla ciepła ceny za zamówioną moc cieplną, ceny ciepła, ceny nośnika ciepła oraz stawki opłat stałych za usługi przesyłowe i stawki opłat zmiennych za usługi przesyłowe lub stawki opłaty miesięcznej za zamówioną moc cieplną i stawki opłaty za ciepło niewyższe niż ceny i stawki opłat w każdej grupie taryfowej, powiększone w stosunku do cen i stawek opłat stosowanych na dzień 30 września 2022 r. o:
     - **a)** 46 % – w okresie od dnia 1 lipca 2024 r. do dnia 31 grudnia 2024 r.,
     - **b)** 52 % – w okresie od dnia 1 stycznia 2025 r. do dnia 30 czerwca 2025 r.
 
 2. Przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie sprzedaży ciepła odbiorcom, o których mowa w art. 4 ust. 1, która nie wymaga uzyskania koncesji, lub zwolnione z obowiązku przedkładania taryf dla ciepła do zatwierdzania Prezesowi URE, na podstawie skalkulowanych na dzień 30 września 2022 r. cen lub stawek opłat zgodnie z przepisami wydanymi na podstawie art. 46 ust. 5 ustawy – Prawo energetyczne:
 
 - **1)** oblicza maksymalną cenę dostawy ciepła dla danego systemu ciepłowniczego w kolejnych okresach, o których mowa w art. 3 ust. 3 pkt 2;
-- **2)** w okresie od dnia 1 lipca 2024 r. do dnia 30 czerwca 2025 r. wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, ceny i stawki opłat stosowanego cennika w każdej grupie taryfowej i przyjmuje wartości tych cen i stawek opłat nie wyższe niż ceny i stawki opłat w każdej grupie taryfowej, powiększone w stosunku do cen i stawek opłat stosowanych na dzień 30 września 2022 r. o:
+- **2)** w okresie od dnia 1 lipca 2024 r. do dnia 30 czerwca 2025 r. wprowadza do stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, ceny i stawki opłat stosowanego cennika w każdej grupie taryfowej i przyjmuje wartości tych cen i stawek opłat niewyższe niż ceny i stawki opłat w każdej grupie taryfowej, powiększone w stosunku do cen i stawek opłat stosowanych na dzień 30 września 2022 r. o:
     - **a)** 46 % – w okresie od dnia 1 lipca 2024 r. do dnia 31 grudnia 2024 r.,
     - **b)** 52 % – w okresie od dnia 1 stycznia 2025 r. do dnia 30 czerwca 2025 r.
 
@@ -135,38 +135,36 @@ source: pdf
 1. Średnią cenę wytwarzania ciepła z rekompensatą lub maksymalną cenę dostawy ciepła ustala się dla:
 
 - **1)** gospodarstw domowych;
-- **2)** wspólnot mieszkaniowych, o których mowa w art. 6 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), albo spółdzielni mieszkaniowych, o których mowa w art. 1 ust. 1 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558), które są uprawnione lub zobowiązane do zapewnienia ciepła w lokalach mieszkalnych na potrzeby zużycia przez gospodarstwa domowe albo w lokalach podmiotów, o których mowa w pkt 4, w zakresie, w jakim zużywają ciepło na potrzeby określone w tych przepisach;
+- **2)** wspólnot mieszkaniowych, o których mowa w art. 6 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), albo spółdzielni mieszkaniowych, o których mowa w art. 1 ust. 1 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889), które są uprawnione lub zobowiązane do zapewnienia ciepła w lokalach mieszkalnych na potrzeby zużycia przez gospodarstwa domowe albo w lokalach podmiotów, o których mowa w pkt 4, w zakresie, w jakim zużywają ciepło na potrzeby określone w tych przepisach;
 - **3)** podmiotów innych niż podmioty, o których mowa w pkt 2, które na mocy ustawy, umowy lub innego tytułu prawnego są uprawnione lub zobowiązane do zapewnienia dostaw ciepła do lokali mieszkalnych na potrzeby zużycia przez gospodarstwa domowe albo w lokalach podmiotów, o których mowa w pkt 4, w zakresie, w jakim zużywają ciepło na potrzeby określone w tych przepisach;
-- **4)** o ile złożą oświadczenie, o którym mowa w art. 6 ust. 1 – podmiotów będących:
+- **4)** o ile złożą oświadczenie, o którym mowa w art. 6 ust. 1 – podmiotów będących: 639, 974 i 986), w zakresie, w jakim zużywa ciepło na potrzeby świadczenia pomocy społecznej, o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności, 244 i 900 oraz z 2026 r. poz. 180 i 426), w zakresie, w jakim zużywa ciepło na potrzeby realizacji zadań określonych w tej ustawie, o spółdzielniach socjalnych (Dz. U. z 2026 r. poz. 48 i 986), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności, o związkach zawodowych (Dz. U. z 2026 r. poz. 549), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności, 3 pkt 2–4 ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2024 r. poz. 1782), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
     - **a)** podmiotem udzielającym świadczeń opieki zdrowotnej finansowanych ze środków publicznych, w zakresie, w jakim zużywa ciepło na potrzeby udzielania tych świadczeń,
-    - **b)** jednostką organizacyjną pomocy społecznej w rozumieniu art. 6 pkt 5 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283), w zakresie, w jakim zużywa ciepło na potrzeby świadczenia pomocy społecznej,
+    - **b)** jednostką organizacyjną pomocy społecznej w rozumieniu art. 6 pkt 5 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz.
     - **c)** noclegownią albo ogrzewalnią, o których mowa w art. 48a ust. 3 albo 4 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności,
-    - **d)** jednostką organizacyjną wspierania rodziny i systemu pieczy zastępczej w rozumieniu art. 2 ust. 3 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2024 r. poz. 177, 742, 743 i
-
-- **858)** , w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności, o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności, o spółdzielniach socjalnych (Dz. U. z 2023 r. poz. 802), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności, o związkach zawodowych (Dz. U. z 2022 r. poz. 854), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności, 3 pkt 2–4 ustawy z dnia 22 sierpnia 1997 r. o publicznej służbie krwi (Dz. U. z 2024 r. poz. 281 i 1229), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
-    - **e)** podmiotem systemu oświaty, o którym mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737 i 854), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
-    - **f)** podmiotem tworzącym system szkolnictwa wyższego i nauki, o którym mowa w art. 7 ust. 1 pkt 1–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742, z późn. zm. ), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
+    - **d)** jednostką organizacyjną wspierania rodziny i systemu pieczy zastępczej w rozumieniu art. 2 ust. 3 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2026 r. poz. 980), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
+    - **e)** podmiotem systemu oświaty, o którym mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
+    - **f)** podmiotem tworzącym system szkolnictwa wyższego i nauki, o którym mowa w art. 7 ust. 1 pkt 1–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
     - **g)** podmiotem prowadzącym żłobek lub klub dziecięcy, a także dziennym opiekunem, o których mowa w art. 2 ust. 1 ustawy z dnia 4 lutego 2011 r.
     - **h)** kościołem lub innym związkiem wyznaniowym, o których mowa w art. 2 pkt 1 ustawy z dnia 17 maja 1989 r. o gwarancjach wolności sumienia i wyznania (Dz. U. z 2023 r. poz. 265), w zakresie, w jakim zużywa ciepło na potrzeby działalności niegospodarczej,
-    - **i)** podmiotem prowadzącym działalność kulturalną w rozumieniu art. 1 ust. 1 ustawy z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2024 r. poz. 87), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności,
-    - **j)** podmiotem prowadzącym działalność archiwalną, o której mowa w art. 22 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności,
-    - **k)** ochotniczą strażą pożarną w rozumieniu art. 1 ust. 1 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2024 r. poz. 233), w zakresie, w jakim zużywa ciepło na potrzeby realizacji zadań określonych w tej ustawie,
+    - **i)** podmiotem prowadzącym działalność kulturalną w rozumieniu art. 1 ust. 1 ustawy z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2026 r. poz. 457 i 912), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności,
+    - **j)** podmiotem prowadzącym działalność archiwalną, o której mowa w art. 22 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności,
+    - **k)** ochotniczą strażą pożarną w rozumieniu art. 1 ust. 1 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz.
     - **l)** placówką zapewniającą całodobową opiekę osobom niepełnosprawnym, przewlekle chorym lub osobom w podeszłym wieku, o której mowa w art. 67 i art. 69 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
     - **m)** rodzinnym domem pomocy, o którym mowa w art. 52 ust. 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, albo mieszkaniem treningowym lub wspomaganym, o którym mowa w art. 53 tej ustawy, w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności,
-    - **n)** centrum integracji społecznej, o którym mowa w art. 3 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2022 r. poz. 2241), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
+    - **n)** centrum integracji społecznej, o którym mowa w art. 3 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2025 r. poz. 1718), w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
     - **o)** klubem integracji społecznej, o którym mowa w art. 18 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym, w zakresie, w jakim zużywa ciepło na potrzeby podstawowej działalności,
-    - **p)** warsztatem terapii zajęciowej w rozumieniu art. 10a ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089 i 1165) albo zakładem aktywności zawodowej, o którym mowa w art. 29 ust. 1 tej ustawy, w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności,
-    - **q)** organizacją pozarządową w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571 oraz z 2024 r. poz. 834) albo podmiotem, o którym mowa w art. 3 ust. 3 tej ustawy, w zakresie, w jakim zużywają ciepło na potrzeby działalności pożytku publicznego,
+    - **p)** warsztatem terapii zajęciowej w rozumieniu art. 10a ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102) albo zakładem aktywności zawodowej, o którym mowa w art. 29 ust. 1 tej ustawy, w zakresie, w jakim zużywają ciepło na potrzeby podstawowej działalności,
+    - **q)** organizacją pozarządową w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) albo podmiotem, o którym mowa w art. 3 ust. 3 tej ustawy, w zakresie, w jakim zużywają ciepło na potrzeby działalności pożytku publicznego,
     - **r)** spółdzielnią socjalną w rozumieniu art. 2 ustawy z dnia 27 kwietnia 2006 r.
     - **s)** związkiem zawodowym, o którym mowa w ustawie z dnia 23 maja 1991 r.
     - **t)** jednostką organizacyjną publicznej służby krwi, o której mowa w art. 4 ust.
-    - **u)** podmiotem realizującym na rzecz jednostki samorządu terytorialnego zadania i usługi, w tym usługi świadczone w ogólnym interesie gospodarczym, z zakresu kultury fizycznej w rozumieniu art. 2 ust. 2 ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2023 r. poz. 2048 oraz z 2024 r. poz. 1166), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności.
+    - **u)** podmiotem realizującym na rzecz jednostki samorządu terytorialnego zadania i usługi, w tym usługi świadczone w ogólnym interesie gospodarczym, z zakresu kultury fizycznej w rozumieniu art. 2 ust. 2 ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2026 r. poz. 95 i 615), w zakresie, w jakim zużywa ciepło na potrzeby tej działalności.
 
 2. Średniej ceny wytwarzania ciepła z rekompensatą i maksymalnej ceny dostawy ciepła nie stosuje się do odbiorców w zakresie, w jakim korzystają ze wsparcia na cele ogrzewania na podstawie przepisów:
 
 - **1)** ustawy z dnia 26 stycznia 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu (Dz. U. poz. 202, z późn. zm. );
 - **2)** ustawy z dnia 5 sierpnia 2022 r. o dodatku węglowym (Dz. U. z 2024 r. poz. 1207);
-- **2a)** ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu (Dz. U. z 2024 r. poz. 303, 834 i 859);
+- **2a)** ustawy z dnia 15 grudnia 2022 r. o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. oraz w 2024 r. w związku z sytuacją na rynku gazu (Dz. U. z 2025 r. poz. 204);
 - **3)** art. 24 lub art. 26.
 
 **Art. 5.**
@@ -231,7 +229,7 @@ source: pdf
 
 1. Sprzedawca ciepła dokonuje rozliczeń z odbiorcami, o których mowa w art. 4 ust. 1 pkt 2–4, na podstawie oświadczeń, o których mowa w art. 5 ust. 1 oraz art. 6 ust. 1.
 
-2. Nadanie oświadczeń, o których mowa w art. 5 ust. 1 oraz art. 6 ust. 1, w formie przesyłki poleconej w polskiej placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2023 r. poz. 1640 oraz z 2024 r. poz. 467 i 1222) lub w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej jest równoznaczne ze złożeniem go sprzedawcy ciepła.
+2. Nadanie oświadczeń, o których mowa w art. 5 ust. 1 oraz art. 6 ust. 1, w formie przesyłki poleconej w polskiej placówce pocztowej operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) lub w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej jest równoznaczne ze złożeniem go sprzedawcy ciepła.
 
 **Art. 9.** Minister właściwy do spraw energii określi, w drodze rozporządzenia, wzory oświadczeń, o których mowa w art. 5 ust. 1 i art. 6 ust. 1, mając na względzie zapewnienie przejrzystości i komunikatywności tych oświadczeń oraz potrzebę ujednolicenia ich formy.
 
@@ -270,7 +268,7 @@ source: pdf
 
 6. Podmiot uprawniony we wniosku o wypłatę rekompensaty określa średnią cenę wytwarzania ciepła dla danego źródła ciepła lub grupy źródeł ciepła obliczoną przez wnioskodawcę na podstawie wielkości z zatwierdzonej taryfy lub wyznaczoną na podstawie kalkulacji cen lub stawek opłat zgodnie z przepisami wydanymi na podstawie art. 46 ust. 5 i 6 ustawy – Prawo energetyczne oraz średnią cenę wytwarzania ciepła z rekompensatą dla danego źródła ciepła lub grupy źródeł ciepła, o której mowa w art. 3 ust. 3, z uwzględnieniem art. 3 ust. 4 i 5.
 
-7. Prezes URE na wniosek Zarządcy Rozliczeń S.A., o którym mowa w rozdziale 7 ustawy z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311), zwanego dalej „zarządcą rozliczeń”, przekazuje dane niezbędne do obliczenia średniej ceny wytwarzania ciepła oraz ceny dostawy ciepła w terminie 5 dni roboczych, z zastrzeżeniem poufności przekazywanych danych.
+7. Prezes URE na wniosek Zarządcy Rozliczeń S.A., o którym mowa w rozdziale 7 ustawy z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311 oraz z 2026 r. poz. 176), zwanego dalej „zarządcą rozliczeń”, przekazuje dane niezbędne do obliczenia średniej ceny wytwarzania ciepła oraz ceny dostawy ciepła w terminie 5 dni roboczych, z zastrzeżeniem poufności przekazywanych danych.
 
 **Art. 12a.**
 
@@ -405,14 +403,14 @@ source: pdf
 - **1)** wynikającą z cen i stawek opłat ustalonych zgodnie z art. 3a ust. 2 pkt 2 – w przypadku sprzedawcy ciepła prowadzącego działalność gospodarczą na podstawie koncesji;
 - **2)** wynikającą z cen i stawek opłat ustalonych zgodnie z art. 3a ust. 3 pkt 3 – w przypadku sprzedawcy ciepła innego niż wskazany w pkt 1.
 
-3. Jeżeli w przypadku, o którym mowa w ust. 1, cena dostawy ciepła była wyższa od maksymalnej ceny dostawy ciepła i nie mniejsza niż średnia cena wytwarzania ciepła z rekompensatą powiększona o średnią stawkę opłaty za usługi przesyłowe dla systemu ciepłowniczego, wyrównanie przysługuje w kwocie stanowiącej powiększony o podatek od towarów i usług iloczyn ilości sprzedanego ciepła odbiorcom, o których mowa w art. 4 ust. 1, oraz różnicy między średnią ceną wytwarzania ciepła z rekompensatą powiększoną o średnią stawkę opłaty za usługi przesyłowe i ceną:
+3. Jeżeli w przypadku, o którym mowa w ust. 1, cena dostawy ciepła była wyższa od maksymalnej ceny dostawy ciepła i niemniejsza niż średnia cena wytwarzania ciepła z rekompensatą powiększona o średnią stawkę opłaty za usługi przesyłowe dla systemu ciepłowniczego, wyrównanie przysługuje w kwocie stanowiącej powiększony o podatek od towarów i usług iloczyn ilości sprzedanego ciepła odbiorcom, o których mowa w art. 4 ust. 1, oraz różnicy między średnią ceną wytwarzania ciepła z rekompensatą powiększoną o średnią stawkę opłaty za usługi przesyłowe i ceną:
 
 - **1)** wynikającą z cen i stawek opłat ustalonych zgodnie z art. 3a ust. 2 pkt 2 – w przypadku sprzedawcy ciepła prowadzącego działalność gospodarczą na podstawie koncesji;
 - **2)** wynikającą z cen i stawek opłat ustalonych zgodnie z art. 3a ust. 3 pkt 3 – w przypadku sprzedawcy ciepła innego niż wskazany w pkt 1.
 
 4. W przypadku, o którym mowa w ust. 3, w cenie dostawy ciepła uwzględnia się średnią cenę wytwarzania ciepła z rekompensatą w danym systemie ciepłowniczym.
 
-5. W przypadku, o którym mowa w ust. 1–3, wyrównanie wypłaca się na wniosek sprzedawcy ciepła złożony nie wcześniej niż w terminie 15 dni i nie później niż w terminie 60 dni od dnia wejścia w życie ustawy z dnia 8 lutego 2023 r. o zmianie ustawy o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw oraz niektórych innych ustaw. W przypadku złożenia wniosku z niedochowaniem terminu wniosek pozostawia się bez rozpatrzenia.
+5. W przypadku, o którym mowa w ust. 1–3, wyrównanie wypłaca się na wniosek sprzedawcy ciepła złożony niewcześniej niż w terminie 15 dni i niepóźniej niż w terminie 60 dni od dnia wejścia w życie ustawy z dnia 8 lutego 2023 r. o zmianie ustawy o szczególnych rozwiązaniach w zakresie niektórych źródeł ciepła w związku z sytuacją na rynku paliw oraz niektórych innych ustaw. W przypadku złożenia wniosku z niedochowaniem terminu wniosek pozostawia się bez rozpatrzenia.
 
 6. Wysokość wyrównania, w danym okresie rozliczeniowym, oblicza sprzedawca ciepła.
 
@@ -524,7 +522,7 @@ source: pdf
 
 2. Świadczenie wyrównawcze, o którym mowa w ust. 1, przysługuje sprzedawcy ciepła za poszczególne miesiące w okresie od dnia 1 października 2022 r. do dnia 28 lutego 2023 r., w kwocie ustalonej:
 
-- **1)** zgodnie ze wzorem: CM CMR KSW = [(CC – CCR)× Wc + ( – ) × Wm + (CN – CNR)× Wn] 12 12 × (1+T)−WR,
+- **1)** zgodnie ze wzorem: CM CMR KSW = [(CC – CCR)× Wc + ( − ) × Wm + (CN – CNR)× Wn] 12 12 × (1+T)−WR,
 - **2)** a w przypadku stosowania stawki opłaty za ciepło i stawki opłaty miesięcznej za zamówioną moc cieplną – zgodnie ze wzorem: KSW = [(SC – SCR)× Wc + (SM – SMR)× Wm] × (1+T)−WR, – gdzie poszczególne symbole oznaczają: KSW – kwotę miesięcznego świadczenia wyrównawczego dla danego sprzedawcy ciepła, wynikającą ze stosowania w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, cen sprzedaży ciepła, mocy cieplnej i nośnika ciepła, ustalonych zgodnie z art. 3 [zł], CC – cenę ciepła ze stosowanej w danym miesiącu taryfy dla ciepła [zł/GJ], CM – cenę za zamówioną moc cieplną [zł/MW], CN – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, SC – stawkę opłaty za ciepło [zł/GJ], SM – stawkę opłaty miesięcznej za zamówioną moc cieplną [zł/MW], CCR – cenę ciepła stosowaną w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, zgodnie z art. 3 ust. 1–5 [zł/GJ], CMR – cenę za zamówioną moc cieplną stosowaną w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, zgodnie z art. 3 ust. 1– 5 [zł/MW], CNR – cenę nośnika ciepła – wody dostarczonej do napełniania sieci ciepłowniczych i instalacji odbiorczych oraz do uzupełnienia ubytków wody poza źródłem ciepła lub niezwróconych skroplin stosowaną w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, zgodnie z art. 3 ust. 1–5 ‒ wyrażoną odpowiednio w złotych za metr sześcienny lub za tonę, SCR – stawkę opłaty za ciepło stosowaną w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, zgodnie z art. 3 ust. 1–5 [zł/GJ], SMR – stawkę opłaty miesięcznej za zamówioną moc cieplną stosowaną w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, zgodnie z art. 3 ust. 1–5 [zł/MW], Wc – ilość ciepła dostarczonego do odbiorców, o których mowa w art. 4 ust. 1, która w danym miesiącu rozliczona została z uwzględnieniem średniej ceny wytwarzania ciepła z rekompensatą [GJ], Wm – wielkość zamówionej mocy cieplnej przez odbiorców, o których mowa w art. 4 ust. 1, która w danym miesiącu rozliczona została z uwzględnieniem średniej ceny wytwarzania ciepła z rekompensatą [MW], Wn – ilość dostarczonego nośnika do odbiorców, o których mowa w art. 4 ust. 1, która w danym miesiącu rozliczona została z uwzględnieniem średniej ceny wytwarzania ciepła z rekompensatą [w metrach sześciennych lub w tonach], T – stawkę podatku od towarów i usług dla dostaw ciepła [%], WR – sumę kwot otrzymanych tytułem stosowania w danym miesięcznym okresie rozliczeniowym w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, średniej ceny wytwarzania ciepła z rekompensatą, ustalonych jako suma:
 - **1)** rekompensat uzyskanych w odniesieniu do danego okresu miesięcznego bezpośrednio od podmiotu wypłacającego przypadających na odbiorców ciepła obsługiwanych przez danego sprzedawcę, oraz
 - **2)** kwot (obniżek) otrzymanych w odniesieniu do danego okresu miesięcznego od wytwórców ciepła w związku ze stosowaniem w danym miesięcznym okresie rozliczeniowym w rozliczeniach z odbiorcami, o których mowa w art. 4 ust. 1, średniej ceny wytwarzania ciepła z rekompensatą – wartości symboli użytych w tych wzorach wyraża się liczbowo z dokładnością do dwóch miejsc po przecinku, z wyjątkiem wartości dotyczącej wielkości zamówionej mocy cieplnej, którą wyraża się liczbowo z dokładnością do trzech miejsc po przecinku.
@@ -560,7 +558,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Wnioski o wypłatę rekompensaty oraz wniosek o rozliczenie rekompensaty składa się do wójta, burmistrza albo prezydenta miasta na piśmie lub za pomocą środków komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344 oraz z 2024 r. poz. 1222), a do zarządcy rozliczeń – wyłącznie za pomocą środków komunikacji elektronicznej w sposób wskazany w art. 18 ust. 2.
+1. Wnioski o wypłatę rekompensaty oraz wniosek o rozliczenie rekompensaty składa się do wójta, burmistrza albo prezydenta miasta na piśmie lub za pomocą środków komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513), a do zarządcy rozliczeń – wyłącznie za pomocą środków komunikacji elektronicznej w sposób wskazany w art. 18 ust. 2.
 
 2. W przypadku złożenia wniosku o wypłatę rekompensaty lub wniosku o rozliczenie rekompensaty za pomocą środków komunikacji elektronicznej wniosek ten opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
@@ -593,7 +591,7 @@ source: pdf
 
 **Art. 21.** Zarządca rozliczeń może zlecić dokonanie określonych czynności związanych z realizacją jego zadań wynikających z ustawy podmiotowi zewnętrznemu, udzielając mu w tym zakresie pełnomocnictw oraz udostępniając w tym celu niezbędne dane.
 
-**Art. 22.** W sprawach decyzji administracyjnych wydawanych przez zarządcę rozliczeń, o których mowa w art. 12a ust. 7, art. 12aa ust. 6 zdanie pierwsze, art. 12b ust. 6, art. 14 ust. 7, art. 15 ust. 6 oraz art. 20 ust. 3, organem wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) w stosunku do zarządcy rozliczeń jest minister właściwy do spraw energii.
+**Art. 22.** W sprawach decyzji administracyjnych wydawanych przez zarządcę rozliczeń, o których mowa w art. 12a ust. 7, art. 12aa ust. 6 zdanie pierwsze, art. 12b ust. 6, art. 14 ust. 7, art. 15 ust. 6 oraz art. 20 ust. 3, organem wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) w stosunku do zarządcy rozliczeń jest minister właściwy do spraw energii.
 
 **Art. 23.**
 
@@ -634,7 +632,7 @@ source: pdf
 
 - **1)** kocioł na paliwo stałe, kominek, koza, ogrzewacz powietrza, trzon kuchenny, piecokuchnia albo piec kaflowy na paliwo stałe, zasilane peletem drzewnym, drewnem kawałkowym lub innym rodzajem biomasy, albo
 - **2)** kocioł gazowy zasilany skroplonym gazem LPG, albo
-- **3)** kocioł olejowy – zgłoszone lub wpisane do centralnej ewidencji emisyjności budynków, o której mowa w art. 27a ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2023 r. poz. 2496 oraz z 2024 r. poz. 1089), do dnia 11 sierpnia 2022 r., albo po tym dniu – w przypadku głównych źródeł ogrzewania zgłoszonych lub wpisanych po raz pierwszy do centralnej ewidencji emisyjności budynków, o których mowa w art. 27g ust. 1 tej ustawy.
+- **3)** kocioł olejowy – zgłoszone lub wpisane do centralnej ewidencji emisyjności budynków, o której mowa w art. 27a ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2026 r. poz. 920), do dnia 11 sierpnia 2022 r., albo po tym dniu – w przypadku głównych źródeł ogrzewania zgłoszonych lub wpisanych po raz pierwszy do centralnej ewidencji emisyjności budynków, o których mowa w art. 27g ust. 1 tej ustawy.
 
 2. Przez gospodarstwo domowe, o którym mowa w ust. 1, rozumie się:
 
@@ -668,10 +666,10 @@ source: pdf
 
 - **1)** osobom posiadającym obywatelstwo polskie mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej;
 - **2)** cudzoziemcom mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej:
-    - **a)** na podstawie zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, zezwolenia na pobyt czasowy udzielonego w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d lub art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769 i 1222), lub w związku z uzyskaniem w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej,
+    - **a)** na podstawie zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, zezwolenia na pobyt czasowy udzielonego w związku z okolicznością, o której mowa w art. 159 ust. 1 pkt 1 lit. c lub d lub art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), lub w związku z uzyskaniem w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej,
     - **b)** w związku z uzyskaniem w Rzeczypospolitej Polskiej zgody na pobyt ze względów humanitarnych lub zgody na pobyt tolerowany;
 
-- **3)** mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej obywatelom państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej oraz członkom ich rodzin w rozumieniu art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633), posiadającym prawo pobytu lub prawo stałego pobytu na terytorium Rzeczypospolitej Polskiej.
+- **3)** mającym miejsce zamieszkania i przebywającym na terytorium Rzeczypospolitej Polskiej obywatelom państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej oraz członkom ich rodzin w rozumieniu art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065), posiadającym prawo pobytu lub prawo stałego pobytu na terytorium Rzeczypospolitej Polskiej.
 
 11. Dodatek dla gospodarstwa domowego wynosi:
 
@@ -692,7 +690,7 @@ source: pdf
 
 17. W przypadku złożenia wniosku o wypłatę dodatku dla gospodarstw domowych za pomocą środków komunikacji elektronicznej wniosek ten opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
-18. Minister właściwy do spraw informatyzacji może udostępnić usługę umożliwiającą złożenie wniosku za jego pośrednictwem za pomocą środków komunikacji elektronicznej, w tym przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275).
+18. Minister właściwy do spraw informatyzacji może udostępnić usługę umożliwiającą złożenie wniosku za jego pośrednictwem za pomocą środków komunikacji elektronicznej, w tym przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
 
 19. Wniosek złożony przy użyciu aplikacji mObywatel opatruje się zaawansowaną pieczęcią elektroniczną ministra właściwego do spraw informatyzacji, po uwierzytelnieniu wnioskodawcy z wykorzystaniem certyfikatu podstawowego, o którym mowa w art. 2 pkt 2 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel.
 
@@ -700,14 +698,14 @@ source: pdf
 
 21. Dokonując weryfikacji wniosku o wypłatę dodatku dla gospodarstw domowych, wójt, burmistrz albo prezydent miasta bierze pod uwagę w szczególności:
 
-- **1)** informacje wynikające z deklaracji o wysokości opłaty za gospodarowanie odpadami komunalnymi, o której mowa w art. 6m ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2024 r. poz. 399);
-- **2)** informacje uzyskane w związku z postępowaniem o przyznanie: o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323 i 858), z 2024 r. poz. 421 i 858),
+- **1)** informacje wynikające z deklaracji o wysokości opłaty za gospodarowanie odpadami komunalnymi, o której mowa w art. 6m ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733 oraz z 2026 r. poz. 912);
+- **2)** informacje uzyskane w związku z postępowaniem o przyznanie: o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208 oraz z 2026 r. poz. 203), z 2026 r. poz. 508),
     - **a)** świadczeń rodzinnych oraz dodatków do zasiłku rodzinnego, o których mowa odpowiednio w art. 2 i art. 8 ustawy z dnia 28 listopada 2003 r.
     - **b)** świadczenia wychowawczego, o którym mowa w art. 4 ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U.
-    - **c)** dodatku osłonowego, o którym mowa w art. 2 ust. 1 ustawy z dnia 17 grudnia 2021 r. o dodatku osłonowym (Dz. U. z 2024 r. poz. 953),
+    - **c)** dodatku osłonowego, o którym mowa w art. 2 ust. 1 ustawy z dnia 17 grudnia 2021 r. o dodatku osłonowym (Dz. U. z 2026 r. poz. 77),
     - **d)** dodatku mieszkaniowego, o którym mowa w art. 2 ustawy z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych (Dz. U. z 2023 r. poz. 1335);
 
-- **3)** dane zgromadzone w rejestrze PESEL oraz rejestrze mieszkańców, o których mowa odpowiednio w art. 6 ust. 1 i art. 6a ust. 1 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2024 r. poz. 736 i 854).
+- **3)** dane zgromadzone w rejestrze PESEL oraz rejestrze mieszkańców, o których mowa odpowiednio w art. 6 ust. 1 i art. 6a ust. 1 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384).
 
 22. Jeżeli podczas weryfikacji wniosku o wypłatę dodatku dla gospodarstw domowych wystąpią wątpliwości dotyczące gospodarstwa domowego wnioskodawcy, wójt, burmistrz albo prezydent miasta może przeprowadzić wywiad środowiskowy, który ma na celu ustalenie faktycznego stanu danego gospodarstwa domowego zgodnie z ust. 2 odpowiednio pkt 1 i 2, odnośnie samotnego zamieszkiwania w przypadku jednoosobowych gospodarstw domowych oraz wspólnie stale zamieszkujących i gospodarujących z wnioskodawcą w przypadku gospodarstw domowych wieloosobowych. Przepis art. 25 ust. 2 stosuje się.
 
@@ -733,16 +731,16 @@ source: pdf
 
 1. Do postępowania w sprawie wypłaty dodatku dla gospodarstw domowych przepisy art. 23 ust. 3, 12 i 13, art. 24a ust. 1 i 2, art. 25 ust. 3 i 4 oraz art. 29–30a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych stosuje się odpowiednio, przy czym ilekroć w tych przepisach jest mowa o rodzinie, rozumie się przez to gospodarstwo domowe, o którym mowa w art. 24 ust. 2.
 
-2. Wójt, burmistrz albo prezydent miasta może, na piśmie utrwalonym w postaci papierowej lub elektronicznej, upoważnić swojego zastępcę, pracownika urzędu gminy albo kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818) – dyrektora centrum usług społecznych, lub kierownika innej jednostki organizacyjnej gminy, a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach dotyczących wypłaty dodatku dla gospodarstw domowych.
+2. Wójt, burmistrz albo prezydent miasta może, na piśmie utrwalonym w postaci papierowej lub elektronicznej, upoważnić swojego zastępcę, pracownika urzędu gminy albo kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165 i 912) – dyrektora centrum usług społecznych, lub kierownika innej jednostki organizacyjnej gminy, a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach dotyczących wypłaty dodatku dla gospodarstw domowych.
 
 **Art. 26.**
 
 1. Dodatek dla podmiotów wrażliwych przysługuje podmiotom, o których mowa w art. 4 ust. 1 pkt 4:
 
 - **1)** które ponoszą koszty zakupu węgla kamiennego, brykietu lub peletu zawierających co najmniej 85 % węgla kamiennego, peletu drzewnego albo innego rodzaju biomasy, gazu skroplonego LPG albo oleju opałowego, wykorzystywanych na cele ogrzewania, w związku z wykonywaniem przez te podmioty ich podstawowej działalności;
-- **2)** których główne źródło ciepła: 54, 834, 1089 i 1222), które wymaga uzyskania pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy.
+- **2)** których główne źródło ciepła: 647, z późn. zm. ), które wymaga uzyskania pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy.
     - **a)** jest wpisane lub zgłoszone do centralnej ewidencji emisyjności budynków, o której mowa w art. 27a ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, albo
-    - **b)** jest źródłem spalania paliw w rozumieniu art. 157a ust. 1 pkt 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2024 r. poz.
+    - **b)** jest źródłem spalania paliw w rozumieniu art. 157a ust. 1 pkt 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz.
 
 1a. Dodatek dla podmiotów wrażliwych przysługuje także podmiotom, o których mowa w art. 4 ust. 1 pkt 2 lub 3, wytwarzającym ciepło na potrzeby podmiotów, o których mowa w art. 4 ust. 1, wprowadzane do sieci ciepłowniczej ze źródeł o mocy wyższej niż określona w art. 2 pkt 7 lit. b ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, które ponoszą koszty zakupu węgla kamiennego, brykietu lub peletu zawierających co najmniej 85 % węgla kamiennego, peletu drzewnego albo innego rodzaju biomasy, gazu skroplonego LPG albo oleju opałowego, wykorzystywanych na cele ogrzewania.
 
@@ -892,7 +890,7 @@ source: pdf
 - **3)** na wypłaty za pierwszy kwartał 2025 r. – do dnia 15 lutego 2025 r.;
 - **4)** na wypłaty za drugi kwartał 2025 r. – do dnia 30 kwietnia 2025 r.
 
-4c. Wojewoda może nie częściej niż raz w miesiącu złożyć korektę wniosku, o którym mowa w art. 4a. Minister właściwy do spraw energii przekazuje środki wojewodzie w terminie do 30 dni od dnia otrzymania korekty wniosku.
+4c. Wojewoda może nieczęściej niż raz w miesiącu złożyć korektę wniosku, o którym mowa w art. 4a. Minister właściwy do spraw energii przekazuje środki wojewodzie w terminie do 30 dni od dnia otrzymania korekty wniosku.
 
 4d. Wniosek o przekazanie gminom środków na wypłaty świadczeń wyrównawczych dla przedsiębiorstw energetycznych, o których mowa w art. 15a ust. 4 pkt 2, właściwy wojewoda składa jednorazowo do ministra właściwego do spraw energii, określając łączną wysokość wnioskowanej kwoty i numer rachunku bankowego, na który ma być ona przekazana.
 
@@ -959,7 +957,7 @@ source: pdf
 
 2. Zarządca rozliczeń otrzymuje środki na realizację wypłat rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1, wypłat świadczeń wyrównawczych dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównań dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 oraz art. 3b ust. 1, i sprzedawców ciepła, o których mowa w art. 12c ust. 10 pkt 1, z Funduszu w ramach limitu określonego na ten cel w planie finansowym Funduszu na rachunek bankowy wyodrębniony dla każdego roku kalendarzowego, za który jest wypłacana rekompensata, zwany dalej „rachunkiem rekompensaty ciepłowniczej”.
 
-3. Wniosek o przekazanie środków na wypłaty rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1, wypłaty świadczeń wyrównawczych dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównań dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 oraz art. 3b ust. 1, i sprzedawców ciepła, o których mowa w art. 12c ust. 10 pkt 1, zarządca rozliczeń składa nie częściej niż raz na miesiąc do ministra właściwego do spraw energii, określając łączną wysokość wnioskowanej kwoty środków i numer rachunku rekompensaty ciepłowniczej.
+3. Wniosek o przekazanie środków na wypłaty rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1, wypłaty świadczeń wyrównawczych dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównań dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 oraz art. 3b ust. 1, i sprzedawców ciepła, o których mowa w art. 12c ust. 10 pkt 1, zarządca rozliczeń składa nieczęściej niż raz na miesiąc do ministra właściwego do spraw energii, określając łączną wysokość wnioskowanej kwoty środków i numer rachunku rekompensaty ciepłowniczej.
 
 4. Minister właściwy do spraw energii przekazuje środki zarządcy rozliczeń w terminie:
 
@@ -969,7 +967,7 @@ source: pdf
 
 5. Zarządca rozliczeń przedstawia ministrowi właściwemu do spraw energii zbiorcze rozliczenie środków oraz przekazuje niewykorzystane środki do Funduszu w terminie do dnia 31 grudnia 2025 r.
 
-6. Środki uzyskane z Funduszu oraz odsetki od środków zgromadzonych na rachunku rekompensaty ciepłowniczej nie stanowią przychodu zarządcy rozliczeń w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2023 r. poz. 2805 oraz z 2024 r. poz. 232, 854 i 1222).
+6. Środki uzyskane z Funduszu oraz odsetki od środków zgromadzonych na rachunku rekompensaty ciepłowniczej nie stanowią przychodu zarządcy rozliczeń w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123).
 
 7. Zarządca rozliczeń przeznacza całość odsetek od środków zgromadzonych na rachunku rekompensaty ciepłowniczej na wypłatę rekompensat i na wypłatę wyrównań oraz na wypłatę świadczeń wyrównawczych. Niewydatkowane środki podlegają zwrotowi do Funduszu w terminie, o którym mowa w ust. 5.
 
@@ -981,7 +979,7 @@ source: pdf
 
 **Art. 33.**
 
-1. W roku 2023 Rada Ministrów może, w drodze uchwały, na wniosek Prezesa Rady Ministrów, upoważnić ministra właściwego do spraw finansów publicznych do udzielenia Rządowej Agencji Rezerw Strategicznych, o której mowa w ustawie z dnia 17 grudnia 2020 r. o rezerwach strategicznych (Dz. U. z 2023 r. poz. 294 oraz z 2024 r. poz. 834), zwanej dalej „Agencją”, pożyczki ze środków budżetu państwa do kwoty 8 600 000 000 zł na finansowanie zadań związanych z przeciwdziałaniem sytuacjom kryzysowym na rynku surowców energetycznych.
+1. W roku 2023 Rada Ministrów może, w drodze uchwały, na wniosek Prezesa Rady Ministrów, upoważnić ministra właściwego do spraw finansów publicznych do udzielenia Rządowej Agencji Rezerw Strategicznych, o której mowa w ustawie z dnia 17 grudnia 2020 r. o rezerwach strategicznych (Dz. U. z 2026 r. poz. 733 i 815), zwanej dalej „Agencją”, pożyczki ze środków budżetu państwa do kwoty 8 600 000 000 zł na finansowanie zadań związanych z przeciwdziałaniem sytuacjom kryzysowym na rynku surowców energetycznych.
 
 2. Pożyczka, o której mowa w ust. 1, jest nieoprocentowana.
 
@@ -1000,7 +998,7 @@ source: pdf
 - **1)** wykorzystane niezgodnie z przeznaczeniem,
 - **2)** pobrane nienależnie lub w nadmiernej wysokości – podlegają zwrotowi do budżetu państwa wraz z odsetkami liczonymi jak dla zaległości podatkowych, w terminie 15 dni od dnia stwierdzenia okoliczności, o których mowa w pkt 1 lub 2.
 
-6. Do środków podlegających zwrotowi do budżetu państwa, o których mowa w ust. 5, stosuje się odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2023 r. poz. 1270, z późn. zm. ) o dotacjach celowych z budżetu państwa oraz o niepodatkowych należnościach budżetowych o charakterze publicznoprawnym.
+6. Do środków podlegających zwrotowi do budżetu państwa, o których mowa w ust. 5, stosuje się odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ) o dotacjach celowych z budżetu państwa oraz o niepodatkowych należnościach budżetowych o charakterze publicznoprawnym.
 
 7. Ograniczenie, o którym mowa w art. 21 ust. 6 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, nie dotyczy zwiększenia planu finansowego Agencji z tytułu uzyskania pożyczki z budżetu państwa, o której mowa w ust. 1.
 
@@ -1010,7 +1008,7 @@ source: pdf
 
 **Art. 34.**
 
-1. Podmioty, o których mowa w art. 7a ust. 1 pkt 4 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122 oraz z 2024 r. poz. 834 i 1222), którym w drodze decyzji administracyjnej wydano polecenie zakupu węgla energetycznego i sprowadzenie go do Polski, lub spółki dominujące w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) wobec tych podmiotów mogą, jeżeli prawidłowa realizacja polecenia tego wymaga:
+1. Podmioty, o których mowa w art. 7a ust. 1 pkt 4 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574 i 815), którym w drodze decyzji administracyjnej wydano polecenie zakupu węgla energetycznego i sprowadzenie go do Polski, lub spółki dominujące w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644) wobec tych podmiotów mogą, jeżeli prawidłowa realizacja polecenia tego wymaga:
 
 - **1)** zaciągać kredyty na rynku krajowym lub zagranicznym,
 - **2)** pozyskiwać limity na gwarancje bankowe lub limity na akredytywy bankowe,
@@ -1020,7 +1018,7 @@ source: pdf
 
 3. Zobowiązania z tytułu kredytów, o których mowa w ust. 1, są objęte gwarancją, o której mowa w ust. 2, również w przypadku, gdy środki pozyskane z tych kredytów są przeznaczone na spłatę zobowiązań z tytułu innych kredytów zaciągniętych w celu prawidłowej realizacji polecenia, o którym mowa w ust. 1, przez podmioty lub spółki dominujące, o których mowa w ust. 1.
 
-4. Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291), z wyjątkiem przepisów art. 2b ust. 1, art. 44, art. 45 i art. 46 tej ustawy, które stosuje się odpowiednio.
+4. Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem przepisów art. 2b ust. 1, [art. 44, art. 45 i art. 46] <art. 43 ust. 1, 6 i 7 i art. 44–46> tej ustawy, które stosuje się odpowiednio.
 
 5. Gwarancje, o których mowa w ust. 2, są udzielane do wysokości:
 
@@ -1034,11 +1032,9 @@ source: pdf
 
 8. Gwarancje, o których mowa w ust. 2, są skuteczne pod warunkiem złożenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, oświadczenia o objęciu gwarancją zobowiązań, o których mowa w ust. 1. Oświadczenie może obejmować łącznie zobowiązania, o których mowa w ust. 1 pkt 1, 2 lub 3.
 
-9. Przeniesienie praw wynikających z gwarancji, o której mowa w ust. 2, może nastąpić tylko za zgodą ministra właściwego do spraw finansów publicznych, działającego w imieniu Skarbu Państwa.
+9. Przeniesienie praw wynikających z gwarancji, o której mowa w ust. 2, może nastąpić tylko za zgodą ministra właściwego do spraw finansów publicznych, działającego w imieniu Skarbu Państwa. [10. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.]
 
-10. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.
-
-11. Bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879), na rzecz którego udzielona została gwarancja, o której mowa w ust. 2, jest obowiązany do przekazywania do ministra właściwego do spraw finansów publicznych informacji o udzielonych:
+11. Bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846), na rzecz którego udzielona została gwarancja, o której mowa w ust. 2, jest obowiązany do przekazywania do ministra właściwego do spraw finansów publicznych informacji o udzielonych:
 
 - **1)** kredytach,
 - **2)** limitach na gwarancje bankowe oraz poszczególnych gwarancjach bankowych,
@@ -1049,7 +1045,7 @@ source: pdf
 
 13. Podmioty oraz spółki dominujące, o których mowa w ust. 1, są obowiązane na każde żądanie ministra właściwego do spraw finansów publicznych niezwłocznie przekazywać dokumenty i informacje niezbędne do oszacowania ryzyka dokonania zapłaty oraz prowadzenia ewidencji należności i zobowiązań z tytułu udzielonej gwarancji, o której mowa w ust. 2.
 
-14. Do obliczania terminu spłaty zobowiązań, o którym mowa w ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237).
+14. Do obliczania terminu spłaty zobowiązań, o którym mowa w ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 **Art. 35.**
 
@@ -1057,7 +1053,7 @@ source: pdf
 
 2. Zobowiązania z tytułu kredytu, o którym mowa w ust. 1, są objęte gwarancją Skarbu Państwa, reprezentowanego przez ministra właściwego do spraw finansów publicznych.
 
-3. Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem przepisów art. 2b ust. 1, art. 45 i art. 46 tej ustawy, które stosuje się odpowiednio.
+3. Do gwarancji, o której mowa w ust. 2, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem przepisów art. 2b ust. 1, [art. 45 i art. 46] < art. 43 ust. 1, 6 i 7, art. 45 i art. 46
 
 4. Gwarancja, o której mowa w ust. 2, jest udzielana do wysokości 100 % pozostających do spłaty świadczeń pieniężnych wynikających z kredytu objętego gwarancją wraz ze 100 % należnych odsetek od tego kredytu i innych kosztów bezpośrednio związanych z tym kredytem.
 
@@ -1065,9 +1061,7 @@ source: pdf
 
 6. Agencja jest zwolniona z obowiązku ustanowienia zabezpieczenia na rzecz Skarbu Państwa z tytułu gwarancji, o której mowa w ust. 2, i wniesienia opłaty prowizyjnej od tej gwarancji.
 
-7. Gwarancja, o której mowa w ust. 2, jest skuteczna pod warunkiem złożenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, oświadczenia o objęciu gwarancją zobowiązania z tytułu kredytu, o którym mowa w ust. 1.
-
-8. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.
+7. Gwarancja, o której mowa w ust. 2, jest skuteczna pod warunkiem złożenia przez ministra właściwego do spraw finansów publicznych, w imieniu Skarbu Państwa, oświadczenia o objęciu gwarancją zobowiązania z tytułu kredytu, o którym mowa w ust. 1. [8. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania gwarancji, o której mowa w ust. 2.]
 
 9. Rada Ministrów może umorzyć w całości lub części wierzytelności Skarbu Państwa powstałe z tytułu udzielonej gwarancji, o której mowa w ust. 2, na wniosek ministra właściwego do spraw finansów publicznych.
 
@@ -1085,17 +1079,17 @@ source: pdf
 
 2. W przypadku ukarania za czyn określony w ust. 1 osoby, która nie dopełniła obowiązku złożenia oświadczenia w imieniu i na rzecz podmiotów, o których mowa w art. 4 ust. 1 pkt 2, sąd może orzec zakaz zajmowania stanowiska członka zarządu wspólnoty mieszkaniowej lub członka zarządu spółdzielni mieszkaniowej.
 
-3. Orzekanie w sprawach określonych w ust. 1–1b następuje w trybie przewidzianym przepisami ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977).
+3. Orzekanie w sprawach określonych w ust. 1–1b następuje w trybie przewidzianym przepisami ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 **Art. 37.**
 
-1. Przedsiębiorstwo energetyczne, o którym mowa w art. 3 ust. 1 lub 2, które nie stosuje się do obowiązku określonego w art. 3 ust. 1 lub 2, podlega karze pieniężnej w wysokości nie niższej niż 100 000 zł i nie wyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i nie wyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
+1. Przedsiębiorstwo energetyczne, o którym mowa w art. 3 ust. 1 lub 2, które nie stosuje się do obowiązku określonego w art. 3 ust. 1 lub 2, podlega karze pieniężnej w wysokości nieniższej niż 100 000 zł i niewyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i niewyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
 
-1a. Przedsiębiorstwo energetyczne, o którym mowa w art. 3a ust. 1 albo 3, które nie stosuje się do obowiązku określonego w art. 3a ust. 2 albo 3, podlega karze pieniężnej w wysokości nie niższej niż 100 000 zł i nie wyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i nie wyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym. 1aa. Przedsiębiorstwo energetyczne, o którym mowa w art. 3b ust. 1 albo 2, które nie stosuje się do obowiązku określonego w art. 3b ust. 1 albo 2, podlega karze pieniężnej w wysokości nie niższej niż 10 000 zł i nie wyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i nie wyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
+1a. Przedsiębiorstwo energetyczne, o którym mowa w art. 3a ust. 1 albo 3, które nie stosuje się do obowiązku określonego w art. 3a ust. 2 albo 3, podlega karze pieniężnej w wysokości nieniższej niż 100 000 zł i niewyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i niewyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym. 1aa. Przedsiębiorstwo energetyczne, o którym mowa w art. 3b ust. 1 albo 2, które nie stosuje się do obowiązku określonego w art. 3b ust. 1 albo 2, podlega karze pieniężnej w wysokości nieniższej niż 10 000 zł i niewyższej niż 15 % przychodu ukaranego przedsiębiorstwa osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i niewyższa niż 15 % przychodu ukaranego przedsiębiorstwa, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
 
-1b. Sprzedawca ciepła, który w terminie nie stosuje się do obowiązku, o którym mowa w art. 12e ust. 1 lub 2, podlega karze pieniężnej w wysokości nie niższej niż 100 000 zł i nie wyższej niż 15 % przychodu ukaranego sprzedawcy osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i nie wyższa niż 15 % przychodu ukaranego sprzedawcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
+1b. Sprzedawca ciepła, który w terminie nie stosuje się do obowiązku, o którym mowa w art. 12e ust. 1 lub 2, podlega karze pieniężnej w wysokości nieniższej niż 100 000 zł i niewyższej niż 15 % przychodu ukaranego sprzedawcy osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary nie może być niższa niż 100 000 zł i niewyższa niż 15 % przychodu ukaranego sprzedawcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
 
-2. Niezależnie od kary pieniężnej określonej w ust. 1–1b, Prezes URE może nałożyć karę pieniężną na kierownika przedsiębiorstwa energetycznego, o którym mowa w ust. 1–1aa, oraz kierownika sprzedawcy ciepła, o którym mowa w ust. 1b. Kara nałożona na kierownika może być wymierzona w kwocie nie większej niż 300 % jego miesięcznego wynagrodzenia.
+2. Niezależnie od kary pieniężnej określonej w ust. 1–1b, Prezes URE może nałożyć karę pieniężną na kierownika przedsiębiorstwa energetycznego, o którym mowa w ust. 1–1aa, oraz kierownika sprzedawcy ciepła, o którym mowa w ust. 1b. Kara nałożona na kierownika może być wymierzona w kwocie niewiększej niż 300 % jego miesięcznego wynagrodzenia.
 
 3. Kto w terminie nie realizuje obowiązku, o którym mowa w art. 10, podlega karze pieniężnej w wysokości 10 000 zł.
 
@@ -1170,14 +1164,14 @@ source: pdf
 - **1)** nazwa podmiotu, w imieniu którego przedstawiciel podmiotu występuje;
 - **2)** adres miejsca wykonywania działalności gospodarczej lub adres siedziby podmiotu;
 - **3)** numer identyfikacji podatkowej (NIP) podmiotu;
-- **4)** identyfikator podmiotu nadany w Platformie Usług Elektronicznych Skarbowo-Celnych, o której w art. 35a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, z późn. zm. );
+- **4)** identyfikator podmiotu nadany w Platformie Usług Elektronicznych Skarbowo-Celnych, o której w art. 35a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. );
 - **5)** identyfikator przedstawiciela podmiotu nadany w Platformie Usług Elektronicznych Skarbowo-Celnych, o której w art. 35a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
 - **6)** imię i nazwisko przedstawiciela podmiotu;
 - **7)** numer PESEL przedstawiciela podmiotu;
 - **8)** adres poczty elektronicznej podmiotu lub przedstawiciela podmiotu;
 - **9)** numer telefonu podmiotu lub przedstawiciela podmiotu.
 
-6. Uwierzytelnienie przedstawiciela podmiotu następuje w sposób, o którym mowa w art. 20a ust. 1 lub 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307 i 1222).
+6. Uwierzytelnienie przedstawiciela podmiotu następuje w sposób, o którym mowa w art. 20a ust. 1 lub 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 7. Założenie konta podmiotu, o którym w ust. 3 pkt 1, jest możliwe po pozytywnej weryfikacji danych wskazanych w ust. 5 pkt 1–7 z danymi zawartymi w Centralnym Rejestrze Podmiotów Akcyzowych, o którym mowa w art. 18 ust. 1 ustawy zmienianej w art. 45 .
 
@@ -1248,13 +1242,13 @@ source: pdf
 
 **Art. 59b.**
 
-1. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony nie później niż do dnia 30 września 2024 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r., w terminie 7 dni od dnia złożenia tego wniosku.
+1. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony niepóźniej niż do dnia 30 września 2024 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 marca 2023 r. do dnia 30 czerwca 2024 r., w terminie 7 dni od dnia złożenia tego wniosku.
 
-1a. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony nie później niż do dnia 31 marca 2025 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 lipca 2024 r. do dnia 31 grudnia 2024 r., w terminie 7 dni od dnia złożenia tego wniosku.
+1a. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony niepóźniej niż do dnia 31 marca 2025 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 lipca 2024 r. do dnia 31 grudnia 2024 r., w terminie 7 dni od dnia złożenia tego wniosku.
 
-1b. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony nie później niż do dnia 30 września 2025 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 stycznia 2025 r. do dnia 30 czerwca 2025 r., w terminie 7 dni od dnia złożenia tego wniosku.
+1b. Wytwórca ciepła, na wniosek sprzedawcy ciepła w danym systemie ciepłowniczym złożony niepóźniej niż do dnia 30 września 2025 r., jest obowiązany przekazać temu sprzedawcy ciepła informację o cenie ciepła, cenie za zamówioną moc cieplną oraz cenie nośnika ciepła lub stawce opłaty miesięcznej za zamówioną moc cieplną i stawce opłaty za ciepło w wysokości odpowiadającej średniej cenie wytwarzania ciepła z rekompensatą, za każdy miesiąc wskazany w tym wniosku przypadający w okresie od dnia 1 stycznia 2025 r. do dnia 30 czerwca 2025 r., w terminie 7 dni od dnia złożenia tego wniosku.
 
-2. Wytwórca ciepła, który nie stosuje się do obowiązków, o których mowa w ust. 1–1b, podlega karze pieniężnej w wysokości nie niższej niż 100 000 zł i nie wyższej niż 10 % przychodu ukaranego wytwórcy osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary pieniężnej nie może być niższa niż 100 000 zł i nie wyższa niż 10 % przychodu ukaranego wytwórcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
+2. Wytwórca ciepła, który nie stosuje się do obowiązków, o których mowa w ust. 1–1b, podlega karze pieniężnej w wysokości nieniższej niż 100 000 zł i niewyższej niż 10 % przychodu ukaranego wytwórcy osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością wykonywaną na podstawie koncesji, to wysokość tej kary pieniężnej nie może być niższa niż 100 000 zł i niewyższa niż 10 % przychodu ukaranego wytwórcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
 
 3. Karę pieniężną, o której mowa w ust. 2, wymierza w drodze decyzji administracyjnej Prezes URE.
 
@@ -1276,7 +1270,7 @@ source: pdf
 - **1)** ograniczeniem dostaw gazu ziemnego lub biomasy,
 - **2)** zakłóceniem na rynku węgla polegającym na braku dostępności węgla o małej zawartości siarki,
 - **3)** ograniczeniem w dostawach substancji niezbędnych do funkcjonowania urządzeń ochrony środowiska służących redukcji emisji tlenków azotu do powietrza,
-- **4)** zakłóceniem inwestycji modernizacyjnych i odtworzeniowych, związanym z konfliktem zbrojnym na terytorium Ukrainy – skutkującego możliwym zmniejszeniem lub przerwaniem dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej, w rozumieniu art. 157a ust. 1 pkt 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2022 r. poz. 2556, z późn. zm. ), w ramach której funkcjonuje instalacja w rozumieniu art. 3 pkt 6 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, o mocy nie mniejszej niż 1 MW, objęta pozwoleniem na wprowadzenie gazów lub pyłów do powietrza, pozwoleniem zintegrowanym albo zgłoszeniem, o których mowa w ustawie z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, i prowadzonej przez wytwórcę ciepła, wytwórca ten może złożyć do organu ochrony środowiska właściwego do wydania tego pozwolenia albo przyjęcia tego zgłoszenia, zwanego dalej „organem właściwym”, wniosek o wydanie decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, zwany dalej „wnioskiem”.
+- **4)** zakłóceniem inwestycji modernizacyjnych i odtworzeniowych, związanym z konfliktem zbrojnym na terytorium Ukrainy – skutkującego możliwym zmniejszeniem lub przerwaniem dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej, w rozumieniu art. 157a ust. 1 pkt 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w ramach której funkcjonuje instalacja w rozumieniu art. 3 pkt 6 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, o mocy niemniejszej niż 1 MW, objęta pozwoleniem na wprowadzenie gazów lub pyłów do powietrza, pozwoleniem zintegrowanym albo zgłoszeniem, o których mowa w ustawie z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, i prowadzonej przez wytwórcę ciepła, wytwórca ten może złożyć do organu ochrony środowiska właściwego do wydania tego pozwolenia albo przyjęcia tego zgłoszenia, zwanego dalej „organem właściwym”, wniosek o wydanie decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, zwany dalej „wnioskiem”.
 
 2. Wniosek zawiera:
 
@@ -1297,19 +1291,19 @@ source: pdf
 
 5. W przypadku podmiotu jednocześnie prowadzącego działalność gospodarczą w obszarze wytwarzania ciepła oraz jego dystrybucji dokument stanowiący potwierdzenie, o którym mowa w ust. 3, nie jest wymagany.
 
-6. Organ właściwy wydaje decyzję pozwalającą na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, na czas określony, niezbędny do usunięcia zagrożenia bezpieczeństwa dostaw ciepła polegającego na zmniejszeniu lub przerwaniu dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej, nie dłuższy niż 120 dni.
+6. Organ właściwy wydaje decyzję pozwalającą na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, na czas określony, niezbędny do usunięcia zagrożenia bezpieczeństwa dostaw ciepła polegającego na zmniejszeniu lub przerwaniu dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej, niedłuższy niż 120 dni.
 
-7. W przypadku gdy przed upływem okresu wskazanego w decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, zagrożenie dostaw ciepła polegające na możliwym zmniejszeniu lub przerwaniu dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej nie ustanie, wytwórca ciepła może złożyć do właściwego organu wniosek o przedłużenie terminu obowiązywania tej decyzji o nie dłużej niż 120 dni. Przedłużenie terminu następuje w drodze zmiany tej decyzji. Do wniosku stosuje się przepisy ust. 1–5.
+7. W przypadku gdy przed upływem okresu wskazanego w decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła, zagrożenie dostaw ciepła polegające na możliwym zmniejszeniu lub przerwaniu dostaw ciepła dostarczanego do publicznej sieci ciepłowniczej nie ustanie, wytwórca ciepła może złożyć do właściwego organu wniosek o przedłużenie terminu obowiązywania tej decyzji o niedłużej niż 120 dni. Przedłużenie terminu następuje w drodze zmiany tej decyzji. Do wniosku stosuje się przepisy ust. 1–5.
 
-8. Okresy, o których mowa w ust. 6 lub 7, określone w decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła upływają nie później niż w dniu 31 grudnia 2023 r.
+8. Okresy, o których mowa w ust. 6 lub 7, określone w decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła upływają niepóźniej niż w dniu 31 grudnia 2023 r.
 
-9. Organ właściwy wydaje decyzję pozwalającą na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła nie później niż w terminie 10 dni od dnia wpływu wniosku, o którym mowa w ust. 1, i nadaje tej decyzji rygor natychmiastowej wykonalności.
+9. Organ właściwy wydaje decyzję pozwalającą na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła niepóźniej niż w terminie 10 dni od dnia wpływu wniosku, o którym mowa w ust. 1, i nadaje tej decyzji rygor natychmiastowej wykonalności.
 
 10. W stosunku do marszałka województwa wydającego decyzję pozwalającą na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła organem wyższego stopnia jest minister właściwy do spraw klimatu.
 
-11. W postępowaniach o wydanie decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła nie stosuje się przepisów art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego oraz art. 44 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112).
+11. W postępowaniach o wydanie decyzji pozwalającej na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła nie stosuje się przepisów art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego oraz art. 44 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875 i 1097).
 
-12. W przypadku gdy wniosek nie spełnia wymagań, o których mowa w ust. 2 i 3, organ właściwy, w terminie nie dłuższym niż 2 dni od dnia otrzymania wniosku, wzywa wytwórcę ciepła do uzupełnienia wniosku. Wytwórca jest zobowiązany do uzupełnienia wniosku w terminie nie dłuższym niż 2 dni od dnia otrzymania wezwania do uzupełnienia. Jeżeli wytwórca nie uzupełni wniosku we wskazanym terminie, organ pozostawia wniosek bez rozpoznania.
+12. W przypadku gdy wniosek nie spełnia wymagań, o których mowa w ust. 2 i 3, organ właściwy, w terminie niedłuższym niż 2 dni od dnia otrzymania wniosku, wzywa wytwórcę ciepła do uzupełnienia wniosku. Wytwórca jest zobowiązany do uzupełnienia wniosku w terminie niedłuższym niż 2 dni od dnia otrzymania wezwania do uzupełnienia. Jeżeli wytwórca nie uzupełni wniosku we wskazanym terminie, organ pozostawia wniosek bez rozpoznania.
 
 13. Decyzja pozwalająca na eksploatację instalacji w warunkach zagrożenia bezpieczeństwa dostaw ciepła zawiera:
 
@@ -1349,7 +1343,7 @@ source: pdf
 
 **Art. 63.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6a ustawy zmienianej w art. 43 zachowują moc przez okres, na który zostały wydane.
 
-**Art. 63a.** Środki wypłacone z tytułu rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1 i 2, świadczenia wyrównawcze dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównania dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 i 3 oraz art. 3b ust. 1 i 2, i sprzedawców ciepła, o których mowa w art. 12c ust. 10, zalicza się do kategorii drugiej należności podlegających zaspokojeniu z funduszów masy upadłości, o której mowa w art. 342 ust. 1 pkt 2 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2024 r. poz. 794 i 1222).
+**Art. 63a.** Środki wypłacone z tytułu rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1 i 2, świadczenia wyrównawcze dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównania dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 i 3 oraz art. 3b ust. 1 i 2, i sprzedawców ciepła, o których mowa w art. 12c ust. 10, zalicza się do kategorii drugiej należności podlegających zaspokojeniu z funduszów masy upadłości, o której mowa w art. 342 ust. 1 pkt 2 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913).
 
 **Art. 64.** Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia .
 

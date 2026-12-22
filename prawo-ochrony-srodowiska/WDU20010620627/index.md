@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-04-27 |
 | Data wydania | 2001-06-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010620627) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/627/text.pdf) |
 
 ## TYTUŁ I Przepisy ogólne
@@ -54,7 +54,7 @@ source: pdf
 
 2a. Przepisów ustawy nie stosuje się także w zakresie hałasu powstającego w związku z powszechnym korzystaniem ze środowiska.
 
-3. Przepisy ustawy nie naruszają przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632 i 1222).
+3. Przepisy ustawy nie naruszają przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2025 r. poz. 1209).
 
 4. Zasady ochrony morza przed zanieczyszczeniem przez statki oraz organy administracji właściwe w sprawach tej ochrony określają przepisy odrębne.
 
@@ -97,7 +97,7 @@ source: pdf
 - **10c)** (uchylony) 10d) obszarze tła miejskiego – rozumie się przez to obszar miasta, w którym poziomy substancji w powietrzu są reprezentatywne dla narażenia ludności zamieszkującej tereny miejskie na działanie substancji;
 - **11)** oddziaływaniu na środowisko – rozumie się przez to również oddziaływanie na zdrowie ludzi;
 - **11a)** (uchylony)
-- **12)** odpadach – rozumie się przez to odpady w rozumieniu ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm. );
+- **12)** odpadach – rozumie się przez to odpady w rozumieniu ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2026 r. poz. 1328);
 - **13)** ochronie środowiska – rozumie się przez to podjęcie lub zaniechanie działań, umożliwiające zachowanie lub przywracanie równowagi przyrodniczej; ochrona ta polega w szczególności na:
     - **a)** racjonalnym kształtowaniu środowiska i gospodarowaniu zasobami środowiska zgodnie z zasadą zrównoważonego rozwoju,
     - **b)** przeciwdziałaniu zanieczyszczeniom,
@@ -112,8 +112,8 @@ source: pdf
 - **17)** PCB – rozumie się przez to substancje, o których mowa w art. 3 pkt 17 ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **18)** polach elektromagnetycznych – rozumie się przez to pole elektryczne, magnetyczne oraz elektromagnetyczne o częstotliwościach od 0 Hz do 300 GHz;
 - **19)** (uchylony)
-- **20)** podmiocie korzystającym ze środowiska – rozumie się przez to: poz. 89), a także osoby prowadzące działalność wytwórczą w rolnictwie w zakresie upraw rolnych, chowu lub hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego,
-    - **a)** przedsiębiorcę w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222) oraz przedsiębiorcę zagranicznego w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r.
+- **20)** podmiocie korzystającym ze środowiska – rozumie się przez to:
+    - **a)** przedsiębiorcę w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) oraz przedsiębiorcę zagranicznego w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313), a także osoby prowadzące działalność wytwórczą w rolnictwie w zakresie upraw rolnych, chowu lub hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego,
     - **b)** jednostkę organizacyjną niebędącą przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców,
     - **c)** osobę fizyczną niebędącą podmiotem, o którym mowa w lit. a, korzystającą ze środowiska w zakresie, w jakim korzystanie ze środowiska wymaga pozwolenia;
 
@@ -121,18 +121,18 @@ source: pdf
 - **22)** (uchylony)
 - **23)** poważnej awarii – rozumie się przez to zdarzenie, w szczególności emisję, pożar lub eksplozję, powstałe w trakcie procesu przemysłowego, magazynowania lub transportu, w których występuje jedna lub więcej niebezpiecznych substancji, prowadzące do natychmiastowego powstania zagrożenia życia lub zdrowia ludzi lub środowiska lub powstania takiego zagrożenia z opóźnieniem;
 - **24)** poważnej awarii przemysłowej – rozumie się przez to poważną awarię w zakładzie;
-- **25)** powierzchni ziemi – rozumie się przez to ukształtowanie terenu, glebę, ziemię oraz wody gruntowe, z tym że: 1087, 1089 i 1473 oraz z 2025 r. poz. 216), które znajdują się w strefie nasycenia i pozostają w bezpośredniej styczności z gruntem lub podglebiem;
+- **25)** powierzchni ziemi – rozumie się przez to ukształtowanie terenu, glebę, ziemię oraz wody gruntowe, z tym że:
     - **a)** gleba – oznacza górną warstwę litosfery, złożoną z części mineralnych, materii organicznej, wody glebowej, powietrza glebowego i organizmów, obejmującą wierzchnią warstwę gleby i podglebie,
     - **b)** ziemia – oznacza górną warstwę litosfery, znajdującą się poniżej gleby, do głębokości oddziaływania człowieka,
-    - **c)** wody gruntowe – oznaczają wody podziemne w rozumieniu art. 16 pkt 68 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r. poz.
+    - **c)** wody gruntowe – oznaczają wody podziemne w rozumieniu art. 16 pkt 68 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2026 r. poz. 1335), które znajdują się w strefie nasycenia i pozostają w bezpośredniej styczności z gruntem lub podglebiem;
 
 - **26)** powietrzu – rozumie się przez to powietrze znajdujące się w troposferze, z wyłączeniem wnętrz budynków i miejsc pracy;
 - **26a)** poziomie dźwięku A wyrażonym w decybelach (dB) – rozumie się przez to wartość poziomu ciśnienia akustycznego, skorygowaną według charakterystyki częstotliwościowej A, wyznaczoną zgodnie z Polską Normą;
 - **27)** (uchylony)
-- **28)** poziomie substancji w powietrzu – rozumie się przez to stężenie substancji w powietrzu w odniesieniu do ustalonego czasu lub opad takiej substancji w odniesieniu do ustalonego czasu i powierzchni, przy czym:
+- **28)** poziomie substancji w powietrzu – rozumie się przez to stężenie substancji w powietrzu w odniesieniu do ustalonego czasu lub opad takiej substancji w odniesieniu do ustalonego czasu i powierzchni, przy czym: poziom ten ma być osiągnięty w długim okresie czasu, z wyjątkiem sytuacji, gdy nie może być osiągnięty za pomocą ekonomicznie uzasadnionych działań technicznych i technologicznych;
     - **a)** poziom dopuszczalny – jest to poziom substancji, który ma być osiągnięty w określonym terminie i który po tym terminie nie powinien być przekraczany; poziom dopuszczalny jest standardem jakości powietrza,
     - **b)** poziom docelowy – jest to poziom substancji, który ma być osiągnięty w określonym czasie za pomocą ekonomicznie uzasadnionych działań technicznych i technologicznych; poziom ten ustala się w celu unikania, zapobiegania lub ograniczania szkodliwego wpływu danej substancji na zdrowie ludzi lub środowisko jako całość,
-    - **c)** poziom celu długoterminowego – jest to poziom substancji, poniżej którego, zgodnie ze stanem współczesnej wiedzy, bezpośredni szkodliwy wpływ na zdrowie ludzi lub środowisko jako całość jest mało prawdopodobny; poziom ten ma być osiągnięty w długim okresie czasu, z wyjątkiem sytuacji, gdy nie może być osiągnięty za pomocą ekonomicznie uzasadnionych działań technicznych i technologicznych;
+    - **c)** poziom celu długoterminowego – jest to poziom substancji, poniżej którego, zgodnie ze stanem współczesnej wiedzy, bezpośredni szkodliwy wpływ na zdrowie ludzi lub środowisko jako całość jest mało prawdopodobny;
 
 - **28a)** poziomie informowania – rozumie się przez to stężenie substancji w powietrzu, powyżej którego istnieje zagrożenie zdrowia ludzkiego wynikające z krótkotrwałego narażenia na działanie zanieczyszczeń wrażliwych grup ludności, w przypadku którego niezbędna jest natychmiastowa i właściwa informacja;
 - **29)** pozwoleniu, bez podania jego rodzaju – rozumie się przez to pozwolenie na wprowadzanie do środowiska substancji lub energii, o którym mowa w art. 181 ust. 1;
@@ -153,7 +153,7 @@ source: pdf
 - **36)** substancji – rozumie się przez to pierwiastki chemiczne oraz ich związki, mieszaniny lub roztwory występujące w środowisku lub powstałe w wyniku działalności człowieka;
 - **37)** substancji niebezpiecznej – rozumie się przez to jedną lub więcej substancji albo mieszaniny substancji, które ze względu na swoje właściwości chemiczne, biologiczne lub promieniotwórcze mogą, w razie nieprawidłowego obchodzenia się z nimi, spowodować zagrożenie życia lub zdrowia ludzi lub środowiska; substancją niebezpieczną może być surowiec, produkt, półprodukt, odpad, a także substancja powstała w wyniku awarii;
 - **37a)** substancji powodującej ryzyko – rozumie się przez to substancję stwarzającą zagrożenie i mieszaninę stwarzającą zagrożenie, należącą co najmniej do jednej z klas zagrożenia wymienionych w częściach 2–5 załącznika I do rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającego i uchylającego dyrektywy 67/548/EWG i 1999/45/WE oraz zmieniającego rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.), w szczególności substancje powodujące ryzyko, o których mowa w przepisach wydanych na podstawie art. 101a ust. 5 pkt 1;
-- **38)** ściekach – rozumie się przez to wprowadzane do wód lub do ziemi: o nawozach i nawożeniu (Dz. U. z 2024 r. poz. 105),
+- **38)** ściekach – rozumie się przez to wprowadzane do wód lub do ziemi: o nawozach i nawożeniu (Dz. U. z 2024 r. poz. 105 oraz z 2025 r. poz. 1795),
     - **a)** wody zużyte na cele bytowe lub gospodarcze,
     - **b)** ciekłe odchody zwierzęce, z wyjątkiem gnojówki i gnojowicy przeznaczonych do rolniczego wykorzystania w sposób i na zasadach określonych w przepisach działu III rozdziału 4 ustawy z dnia 20 lipca 2017 r. – Prawo wodne oraz w przepisach ustawy z dnia 10 lipca 2007 r.
     - **c)** wody odciekowe ze składowisk odpadów oraz obiektów unieszkodliwiania odpadów wydobywczych, w których są składowane odpady wydobywcze niebezpieczne oraz odpady wydobywcze inne niż niebezpieczne i obojętne, miejsc magazynowania, prowadzenia odzysku lub unieszkodliwiania odpadów, wykorzystane solanki, wody lecznicze i termalne,
@@ -166,7 +166,7 @@ source: pdf
 - **38b)** ściekach komunalnych – rozumie się przez to ścieki bytowe lub mieszaninę ścieków bytowych ze ściekami przemysłowymi albo wodami opadowymi lub roztopowymi będącymi skutkiem opadów atmosferycznych, odprowadzane urządzeniami służącymi do realizacji zadań własnych gminy w zakresie kanalizacji i oczyszczania ścieków komunalnych;
 - **38c)** ściekach przemysłowych – rozumie się przez to ścieki niebędące ściekami bytowymi albo wodami opadowymi lub roztopowymi będącymi skutkiem opadów atmosferycznych, powstałe w związku z prowadzoną przez zakład działalnością handlową, przemysłową, składową, transportową lub usługową, a także będące ich mieszaniną ze ściekami innego podmiotu, odprowadzane urządzeniami kanalizacyjnymi tego zakładu;
 - **39)** środowisku – rozumie się przez to ogół elementów przyrodniczych, w tym także przekształconych w wyniku działalności człowieka, a w szczególności powierzchnię ziemi, kopaliny, wody, powietrze, krajobraz, klimat oraz pozostałe elementy różnorodności biologicznej, a także wzajemne oddziaływania pomiędzy tymi elementami;
-- **40)** terenie zamkniętym – rozumie się przez to teren, a w szczególnych przypadkach obiekt budowlany lub jego część, dostępny wyłącznie dla osób uprawnionych oraz wyznaczony w sposób określony w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824);
+- **40)** terenie zamkniętym – rozumie się przez to teren, a w szczególnych przypadkach obiekt budowlany lub jego część, dostępny wyłącznie dla osób uprawnionych oraz wyznaczony w sposób określony w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792);
 - **41)** tytule prawnym – rozumie się przez to prawo własności, użytkowanie wieczyste, trwały zarząd, ograniczone prawo rzeczowe albo stosunek zobowiązaniowy;
 - **42)** urządzeniu – rozumie się przez to niestacjonarne urządzenie techniczne, w tym środki transportu;
 - **42a)** użytkowniku urządzenia – rozumie się przez to podmiot uprawniony na podstawie określonego tytułu prawnego do władania urządzeniem w celu jego eksploatacji zgodnie z wymaganiami ochrony środowiska, na zasadach wskazanych w ustawie;
@@ -179,7 +179,7 @@ source: pdf
 - **46)** wprowadzaniu ścieków do ziemi – rozumie się przez to także wprowadzanie ścieków do gleby;
 - **46a)** wskaźniku średniego narażenia dla miasta o liczbie mieszkańców większej niż 100 tysięcy i aglomeracji – rozumie się przez to średni poziom substancji w powietrzu wyznaczony na podstawie pomiarów przeprowadzonych na obszarach tła miejskiego w miastach o liczbie mieszkańców większej niż 100 tysięcy i aglomeracjach, wykorzystywany do dotrzymania pułapu stężenia ekspozycji oraz określenia i dotrzymania krajowego celu redukcji narażenia;
 - **47)** wykorzystywaniu substancji – rozumie się przez to także ich gromadzenie;
-- **47a)** wyłącznej strefie ekonomicznej Rzeczypospolitej Polskiej – rozumie się przez to wyłączną strefę ekonomiczną Rzeczypospolitej Polskiej w rozumieniu ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409);
+- **47a)** wyłącznej strefie ekonomicznej Rzeczypospolitej Polskiej – rozumie się przez to wyłączną strefę ekonomiczną Rzeczypospolitej Polskiej w rozumieniu ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2026 r. poz. 1305);
 - **48)** zakładzie – rozumie się przez to jedną lub kilka instalacji wraz z terenem, do którego prowadzący instalacje posiada tytuł prawny, oraz znajdującymi się na nim urządzeniami;
 - **48a)** zakładzie stwarzającym zagrożenie wystąpienia poważnej awarii przemysłowej – rozumie się przez to zakład o zwiększonym ryzyku wystąpienia poważnej awarii przemysłowej lub zakład o dużym ryzyku wystąpienia poważnej awarii przemysłowej, o których mowa w art. 248 ust. 1;
 - **49)** zanieczyszczeniu – rozumie się przez to emisję, która może być szkodliwa dla zdrowia ludzi lub stanu środowiska, może powodować szkodę w dobrach materialnych, może pogarszać walory estetyczne środowiska lub może kolidować z innymi, uzasadnionymi sposobami korzystania ze środowiska;
@@ -236,9 +236,9 @@ source: pdf
 
 **Art. 14.**
 
-1. Polityka ochrony środowiska jest prowadzona na podstawie strategii rozwoju, programów i dokumentów programowych, o których mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198).
+1. Polityka ochrony środowiska jest prowadzona na podstawie strategii rozwoju, programów i dokumentów programowych, o których mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846).
 
-2. Polityka ochrony środowiska jest prowadzona również za pomocą wojewódzkich, powiatowych i gminnych programów ochrony środowiska oraz miejskich planów adaptacji.
+2. Polityka ochrony środowiska jest prowadzona również za pomocą wojewódzkich, metropolitalnych, powiatowych i gminnych programów ochrony środowiska oraz metropolitalnych i miejskich planów adaptacji.
 
 **Art. 15.** (uchylony)
 
@@ -246,25 +246,25 @@ source: pdf
 
 **Art. 17.**
 
-1. Organ wykonawczy województwa, powiatu i gminy, w celu realizacji polityki ochrony środowiska, sporządza odpowiednio wojewódzkie, powiatowe i gminne programy ochrony środowiska, uwzględniając cele zawarte w strategiach, programach i dokumentach programowych, o których mowa w art. 14 ust. 1.
+1. Organ wykonawczy województwa, związku metropolitalnego, powiatu i gminy, w celu realizacji polityki ochrony środowiska, sporządza odpowiednio wojewódzkie, metropolitalne, powiatowe i gminne programy ochrony środowiska, uwzględniając cele zawarte w strategiach, programach i dokumentach programowych, o których mowa w art. 14 ust. 1.
 
 2. Projekty programów ochrony środowiska podlegają zaopiniowaniu przez:
 
 - **1)** ministra właściwego do spraw klimatu – w przypadku projektów wojewódzkich programów ochrony środowiska;
-- **2)** organ wykonawczy województwa – w przypadku projektów powiatowych programów ochrony środowiska;
+- **2)** organ wykonawczy województwa – w przypadku projektów metropolitalnych i powiatowych programów ochrony środowiska;
 - **3)** organ wykonawczy powiatu – w przypadku projektów gminnych programów ochrony środowiska.
 
 3. (uchylony)
 
-4. Organ, o którym mowa w ust. 1, zapewnia możliwość udziału społeczeństwa, na zasadach i w trybie określonych w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940), w postępowaniu, którego przedmiotem jest sporządzenie programu ochrony środowiska.
+4. Organ, o którym mowa w ust. 1, zapewnia możliwość udziału społeczeństwa, na zasadach i w trybie określonych w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157), w postępowaniu, którego przedmiotem jest sporządzenie programu ochrony środowiska.
 
 **Art. 18.**
 
-1. Programy, o których mowa w art. 17 ust. 1, uchwala odpowiednio sejmik województwa, rada powiatu albo rada gminy.
+1. Programy, o których mowa w art. 17 ust. 1, uchwala odpowiednio sejmik województwa, zgromadzenie związku metropolitalnego, rada powiatu albo rada gminy.
 
-2. Z wykonania programów organ wykonawczy województwa, powiatu i gminy sporządza co 2 lata raporty, które przedstawia się odpowiednio sejmikowi województwa, radzie powiatu lub radzie gminy.
+2. Z wykonania programów organ wykonawczy województwa, związku metropolitalnego, powiatu i gminy sporządza co 2 lata raporty, które przedstawia się odpowiednio sejmikowi województwa, zgromadzeniu związku metropolitalnego, radzie powiatu lub radzie gminy.
 
-3. Po przedstawieniu raportów odpowiednio sejmikowi województwa, radzie powiatu albo radzie gminy, raporty są przekazywane przez organ wykonawczy województwa, powiatu i gminy odpowiednio do ministra właściwego do spraw klimatu, organu wykonawczego województwa i organu wykonawczego powiatu.
+3. Po przedstawieniu raportów odpowiednio sejmikowi województwa, zgromadzeniu związku metropolitalnego, radzie powiatu albo radzie gminy raporty są przekazywane przez organ wykonawczy województwa, związku metropolitalnego, powiatu i gminy odpowiednio do ministra właściwego do spraw klimatu, organu wykonawczego województwa, zarządu związku metropolitalnego i organu wykonawczego powiatu.
 
 **Art. 18a.**
 
@@ -292,7 +292,7 @@ source: pdf
 - **4)** zbiór danych przestrzennych, w tym część graficzną zawierającą przedstawienie wyników analiz, o których mowa w pkt 1 lit. a, f oraz g, oraz zbiór danych przestrzennych z koncepcji, o których mowa w pkt 2 i 3;
 - **5)** część programową, w tym:
     - **a)** szczegółowe cele planu, określone na podstawie pkt 1–4, wraz z miernikami monitorowania skuteczności osiągania tych celów,
-    - **b)** działania adaptacyjne do zmian klimatu, określone na podstawie pkt 1– 4, wraz z opisem tych działań, wskaźnikami monitorowania skuteczności wdrażania tych działań oraz harmonogramem rzeczowo-finansowym tych działań,
+    - **b)** działania adaptacyjne do zmian klimatu, określone na podstawie pkt 1–4, wraz z opisem tych działań, wskaźnikami monitorowania skuteczności wdrażania tych działań oraz harmonogramem rzeczowo-finansowym tych działań,
     - **c)** wskazanie podmiotów i organów biorących udział w sporządzaniu planu oraz sposobów ich włączenia w sporządzanie tego planu;
 
 - **6)** wskazanie sposobu wdrażania planu, w tym:
@@ -321,7 +321,7 @@ source: pdf
 
 4. Burmistrz albo prezydent miasta, o którym mowa w art. 18a ust. 1, przekazuje Instytutowi Ochrony Środowiska – Państwowemu Instytutowi Badawczemu, zwanemu dalej „Instytutem Ochrony Środowiska”, za pośrednictwem systemu elektronicznego udostępnianego przez ten Instytut, uchwałę w sprawie przyjęcia miejskiego planu adaptacji wraz z tym planem w terminie 30 dni od dnia podjęcia uchwały.
 
-5. Miejski plan adaptacji aktualizuje się, uwzględniając sprawozdania z monitorowania wdrażania działań adaptacyjnych do zmian klimatu, o których mowa w art. 18c ust. 1 pkt 2, nie rzadziej niż raz na 6 lat.
+5. Miejski plan adaptacji aktualizuje się, uwzględniając sprawozdania z monitorowania wdrażania działań adaptacyjnych do zmian klimatu, o których mowa w art. 18c ust. 1 pkt 2, nierzadziej niż raz na 6 lat.
 
 6. Przepisy dotyczące miejskiego planu adaptacji, o których mowa w ust. 1, 3 i 4 oraz w art. 18a ust. 2–8, stosuje się odpowiednio do jego aktualizacji.
 
@@ -350,13 +350,27 @@ source: pdf
 
 7. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, szczegółowy zakres sprawozdania z monitorowania oraz mierniki monitorowania i wskaźniki monitorowania, o których mowa w art. 18a ust. 5 pkt 5 lit. a i b, mając na uwadze potrzebę ujednolicenia zakresu informacji przekazywanych przez burmistrzów albo prezydentów miast, o których mowa w art. 18a ust. 1.
 
+**Art. 18ca.**
+
+1. Dla obszaru związku metropolitalnego można sporządzić metropolitalny plan adaptacji.
+
+2. Do metropolitalnego planu adaptacji przepisy art. 18a–18c stosuje się odpowiednio, przy czym:
+
+- **1)** kompetencje rady gminy wykonuje zgromadzenie związku metropolitalnego;
+- **2)** kompetencje burmistrza albo prezydenta miasta wykonuje zarząd związku metropolitalnego.
+
+**Art. 18cb.** W przypadku opracowania metropolitalnego planu adaptacji przez związek metropolitalny:
+
+- **1)** gminy, które wchodzą w skład związku metropolitalnego, nie opracowują miejskich planów adaptacji;
+- **2)** z dniem wejścia w życie tego planu tracą moc miejskie plany adaptacji opracowane przez gminy, które wchodzą w skład związku metropolitalnego.
+
 **Art. 18d.**
 
 1. W systemie elektronicznym, o którym mowa w art. 18c ust. 4, gromadzone są następujące dane użytkowników systemu: imię (imiona), nazwisko, służbowy adres e-mail, służbowy numer telefonu, miejsce zatrudnienia oraz zajmowane stanowisko. W systemie mogą być również gromadzone dane znajdujące się w przekazanych przez użytkowników systemu dokumentach: numer PESEL, numer i seria dowodu osobistego, imię (imiona), nazwisko, stanowisko, miejsce zatrudnienia.
 
 2. Administratorem danych osobowych, o których mowa w ust. 1, jest Instytut Ochrony Środowiska.
 
-3. Dane osobowe, o których mowa w ust. 1, są przetwarzane w celu realizacji zadań związanych ze sprawozdawczością, o których mowa w art. 18b ust. 4 oraz art. 18c ust. 4–6, przez okres nie dłuższy niż 10 lat od końca roku kalendarzowego, w którym zakończono realizację tych zadań.
+3. Dane osobowe, o których mowa w ust. 1, są przetwarzane w celu realizacji zadań związanych ze sprawozdawczością, o których mowa w art. 18b ust. 4 oraz art. 18c ust. 4–6, przez okres niedłuższy niż 10 lat od końca roku kalendarzowego, w którym zakończono realizację tych zadań.
 
 ### DZIAŁ IV Informacje o środowisku
 
@@ -413,7 +427,7 @@ source: pdf
 
 1. Określając ustalenia planu ogólnego gminy, miejscowego planu zagospodarowania przestrzennego oraz decyzji o warunkach zabudowy i zagospodarowania terenu, uwzględnia się w szczególności ograniczenia wynikające z:
 
-- **1)** ustanowienia w trybie ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940) parku narodowego, rezerwatu przyrody, parku krajobrazowego, obszaru chronionego krajobrazu, obszaru Natura 2000, zespołu przyrodniczo-krajobrazowego, użytku ekologicznego, stanowiska dokumentacyjnego, pomników przyrody oraz ich otulin;
+- **1)** ustanowienia w trybie ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315) parku narodowego, rezerwatu przyrody, parku krajobrazowego, obszaru chronionego krajobrazu, obszaru Natura 2000, zespołu przyrodniczo-krajobrazowego, użytku ekologicznego, stanowiska dokumentacyjnego, pomników przyrody oraz ich otulin;
 - **2)** utworzenia obszarów ograniczonego użytkowania lub stref przemysłowych;
 - **2a)** wyznaczenia obszarów cichych w aglomeracji oraz obszarów cichych poza aglomeracją;
 - **2b)** strategicznych map hałasu;
@@ -429,9 +443,9 @@ source: pdf
 
 3a. Przepis ust. 3 nie dotyczy budowy i rozbudowy zakładów na obszarach określanych w miejscowych planach zagospodarowania przestrzennego jako tereny przeznaczone do działalności produkcyjnej, składowania i magazynowania, jeżeli plany te nie zawierają ograniczeń dotyczących zakładów stwarzających zagrożenie dla życia lub zdrowia ludzi.
 
-4. Zakłady stwarzające zagrożenie wystąpienia poważnej awarii przemysłowej lokalizuje się w bezpiecznej odległości od siebie, od wielorodzinnych budynków mieszkalnych, od budynków mieszkalnych powstałych na nieruchomościach pochodzących z Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2024 r. poz. 1026 i 1089 oraz z 2025 r. poz. 39), od obiektów użyteczności publicznej, od budynków zamieszkania zbiorowego, od obszarów, o których mowa w ust. 1 pkt 1 i 3, od upraw wieloletnich, od dróg krajowych oraz od linii kolejowych o znaczeniu państwowym.
+4. Zakłady stwarzające zagrożenie wystąpienia poważnej awarii przemysłowej lokalizuje się w bezpiecznej odległości od siebie, od wielorodzinnych budynków mieszkalnych, od budynków mieszkalnych powstałych na nieruchomościach pochodzących z Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nierucho-mości (Dz. U. z 2026 r. poz. 1299), od obiektów użyteczności publicznej, od budynków zamieszkania zbiorowego, od obszarów, o których mowa w ust. 1 pkt 1 i 3, od upraw wieloletnich, od dróg krajowych oraz od linii kolejowych o znaczeniu państwowym.
 
-5. Wielorodzinne budynki mieszkalne, budynki mieszkalne powstałe na nieruchomościach pochodzących z Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości, obiekty użyteczności publicznej, budynki zamieszkania zbiorowego, obszary, o których mowa w ust. 1 pkt 1 i 3, drogi krajowe oraz linie kolejowe o znaczeniu państwowym lokalizuje się w bezpiecznej odległości od zakładów stwarzających zagrożenie wystąpienia poważ-nej awarii przemysłowej.
+5. Wielorodzinne budynki mieszkalne, budynki mieszkalne powstałe na nieruchomościach pochodzących z Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości, obiekty użyteczności publicznej, budynki zamieszkania zbiorowego, obszary, o których mowa w ust. 1 pkt 1 i 3, drogi krajowe oraz linie kolejowe o znaczeniu państwowym lokalizuje się w bezpiecznej odległości od zakładów stwarzających zagrożenie wystąpienia poważnej awarii przemysłowej.
 
 6. Istniejącym zakładom, o których mowa w ust. 3 i 4, dla których bezpieczna odległość nie została zachowana, organy Inspekcji Ochrony Środowiska mogą, po uzyskaniu opinii właściwego organu Państwowej Straży Pożarnej, wydać decyzję w zakresie nałożenia dodatkowych zabezpieczeń technicznych, aby zmniejszyć niebezpieczeństwa, na jakie są narażeni ludzie.
 
@@ -511,6 +525,8 @@ source: pdf
 
 **Art. 80c.** Organizacje społeczne mogą występować do właściwych organów administracji o zastosowanie środków zmierzających do zaprzestania reklamy lub innego rodzaju promocji towaru lub usługi, jeżeli reklama lub inny rodzaj promocji są sprzeczne z art. 80.
 
+**Art. 80d.** Związki metropolitalne mogą w ramach swojej działalności podejmować inicjatywy w kształtowaniu pozytywnego stosunku społeczeństwa do ochrony środowiska oraz popularyzować zasady tej ochrony.
+
 ## TYTUŁ II Ochrona zasobów środowiska
 
 ### DZIAŁ I Przepisy ogólne
@@ -527,8 +543,8 @@ source: pdf
 
 - **1)** ochrony obszarów i obiektów o wartościach przyrodniczych, krajobrazu, zwierząt i roślin zagrożonych wyginięciem oraz drzew, krzewów i zieleni – określają przepisy ustawy o ochronie przyrody;
 - **2)** ochrony lasów – określają przepisy ustawy o lasach;
-- **3)** ochrony dziko występujących zwierząt – określają przepisy ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883), ustawy z dnia 16 października 1991 r. o ochronie przyrody (Dz. U. z 2001 r. poz. 1079, z późn. zm. ) , ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2025 r. poz. 539), a także ustawy z dnia 6 września 2001 r. o rybołówstwie morskim (Dz. U. poz. 1441 oraz z 2002 r. poz. 1514) ;
-- **4)** ochrony zwierząt gospodarskich i domowych – określają przepisy ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580);
+- **3)** ochrony dziko występujących zwierząt – określają przepisy ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883 oraz z 2025 r. poz. 1795), ustawy z dnia 16 października 1991 r. o ochronie przyrody (Dz. U. z 2001 r. poz. 1079, z późn. zm. ) , ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2025 r. poz. 539 i 1795), a także ustawy z dnia 6 września 2001 r. o rybołówstwie morskim (Dz. U. poz. 1441 oraz z 2002 r. poz. 1514) ;
+- **4)** ochrony zwierząt gospodarskich i domowych – określają przepisy ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005);
 - **5)** ochrony gruntów rolnych i leśnych – określają przepisy ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych.
 
 **Art. 82.** Ochrona zasobów środowiska jest realizowana w szczególności poprzez:
@@ -556,7 +572,7 @@ source: pdf
 - **6)** w razie potrzeby dodatkowe obowiązki podmiotów korzystających ze środowiska, związane z ograniczaniem oddziaływania na środowisko, polegające na:
     - **a)** obowiązku prowadzenia pomiarów wielkości emisji lub poziomów substancji lub energii w środowisku,
     - **b)** obowiązku przekazywania, ze wskazaną częstotliwością, wyników prowadzonych pomiarów oraz informacji dotyczących przestrzegania wymagań określonych w posiadanych pozwoleniach,
-    - **c)** ograniczeniu czasu obowiązywania posiadanych przez dany podmiot pozwoleń, nie krócej jednak niż do 2 lat;
+    - **c)** ograniczeniu czasu obowiązywania posiadanych przez dany podmiot pozwoleń, niekrócej jednak niż do 2 lat;
 
 - **7)** obowiązki organów administracji, polegające na przekazywaniu organowi przyjmującemu program informacji o wydawanych decyzjach mających wpływ na realizację programu;
 - **8)** sposób kontroli oraz dokumentowania realizacji programu i jego efektów.
@@ -750,9 +766,9 @@ source: pdf
 
 **Art. 91.**
 
-1. Dla stref, o których mowa w art. 89 ust. 1 pkt 1, zarząd województwa, w terminie 12 miesięcy od dnia otrzymania wyników oceny poziomów substancji w powietrzu i klasyfikacji stref, o których mowa w art. 89 ust. 1, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast i starostom projekt uchwały w sprawie programu ochrony powietrza, mającego na celu osiągnięcie poziomów dopuszczalnych substancji w powietrzu oraz pułapu stężenia ekspozycji.
+1. Dla stref, o których mowa w art. 89 ust. 1 pkt 1, zarząd województwa, w terminie 12 miesięcy od dnia otrzymania wyników oceny poziomów substancji w powietrzu i klasyfikacji stref, o których mowa w art. 89 ust. 1, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast, starostom oraz zarządowi związku metropolitalnego projekt uchwały w sprawie programu ochrony powietrza, mającego na celu osiągnięcie poziomów dopuszczalnych substancji w powietrzu oraz pułapu stężenia ekspozycji.
 
-2. Wójt, burmistrz lub prezydent miasta i starosta są obowiązani do wydania opinii w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie programu ochrony powietrza, o którym mowa w ust. 1.
+2. Wójt, burmistrz lub prezydent miasta, starosta oraz zarząd związku metropolitalnego są obowiązani wydać opinię w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie programu ochrony powietrza, o którym mowa w ust. 1.
 
 2a. Niewydanie opinii w terminie, o którym mowa w ust. 2, oznacza akceptację projektu uchwały w sprawie programu ochrony powietrza.
 
@@ -768,9 +784,9 @@ source: pdf
 
 4. Dla stref, o których mowa w art. 89 ust. 1 pkt 2, zarząd województwa określa przyczyny przekroczenia poziomów dopuszczalnych substancji w powietrzu i informuje ministra właściwego do spraw klimatu o działaniach podejmowanych w celu zmniejszenia emisji substancji powodujących te przekroczenia.
 
-5. Dla stref, o których mowa w art. 89 ust. 1 pkt 4, zarząd województwa, w terminie 12 miesięcy od dnia otrzymania wyników oceny poziomów substancji w powietrzu i klasyfikacji stref, o których mowa w art. 89 ust. 1, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast i starostom projekt uchwały w sprawie programu ochrony powietrza, mającego na celu osiągnięcie poziomów docelowych substancji w powietrzu, którego integralną część stanowi plan działań krótkoterminowych, o którym mowa w art. 92. Przepis ust. 3 stosuje się odpowiednio.
+5. Dla stref, o których mowa w art. 89 ust. 1 pkt 4, zarząd województwa, w terminie 12 miesięcy od dnia otrzymania wyników oceny poziomów substancji w powietrzu i klasyfikacji stref, o których mowa w art. 89 ust. 1, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast, starostom oraz zarządowi związku metropolitalnego projekt uchwały w sprawie programu ochrony powietrza, mającego na celu osiągnięcie poziomów docelowych substancji w powietrzu, którego integralną część stanowi plan działań krótkoterminowych, o którym mowa w art. 92. Przepis ust. 3 stosuje się odpowiednio.
 
-6. Wójt, burmistrz lub prezydent miasta i starosta są obowiązani do wydania opinii w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie programu ochrony powietrza, o którym mowa w ust. 5.
+6. Wójt, burmistrz lub prezydent miasta, starosta oraz zarząd związku metropolitalnego są obowiązani wydać opinię w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie programu ochrony powietrza, o którym mowa w ust. 5.
 
 6a. Niewydanie opinii w terminie, o którym mowa w ust. 6, oznacza akceptację projektu uchwały w sprawie programu ochrony powietrza.
 
@@ -782,9 +798,9 @@ source: pdf
 - **2)** podział źródeł zanieczyszczeń;
 - **3)** scenariusze wielkości emisji w roku zakończenia realizacji programu;
 - **4)** harmonogram realizacji działań naprawczych określający działania:
-    - **a)** krótkoterminowe – na okres nie dłuższy niż 2 lata,
-    - **b)** średnioterminowe – na okres nie dłuższy niż 4 lata,
-    - **c)** długoterminowe – na okres nie dłuższy niż 6 lat;
+    - **a)** krótkoterminowe – na okres niedłuższy niż 2 lata,
+    - **b)** średnioterminowe – na okres niedłuższy niż 4 lata,
+    - **c)** długoterminowe – na okres niedłuższy niż 6 lat;
 
 - **5)** szacunkowe koszty realizacji działań naprawczych;
 - **6)** wskaźniki specyficzne dla planowanych działań naprawczych;
@@ -797,7 +813,7 @@ source: pdf
 
 9. Zarząd województwa, zgodnie z przepisami o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, zapewnia możliwość udziału społeczeństwa w postępowaniu, którego przedmiotem jest sporządzenie programu ochrony powietrza.
 
-9a. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien uwzględniać przeprowadzone przez zarząd województwa analizy udziału w przekroczeniach poziomów substancji w powietrzu poszczególnych grup źródeł emisji tych substancji i określać odpowiednie działania naprawcze w przypadku przekroczenia obowiązujących poziomów dopuszczalnych lub poziomów docelowych substancji. 9aa. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien uwzględniać przeprowadzoną przez zarząd województwa analizę w zakresie potrzeby ustalenia wielkości dopuszczalnych emisji niższych niż standardy emisyjne określone w przepisach wydanych na podstawie art. 146 ust. 3 dla źródeł spalania paliw objętych tymi standardami emisyjnymi o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, zlokalizowanych na obszarze, na którym został przekroczony poziom dopuszczalny substancji w powietrzu, wyznaczonym w ocenie poziomów substancji w powietrzu, o której mowa w art. 89, jeżeli emisja niższa od wynikającej ze standardów emisyjnych z tych źródeł przyczyniłaby się do odczuwalnej poprawy jakości powietrza na tym obszarze. 9ab. Przeprowadzając analizę, o której mowa w ust. 9aa, zarząd województwa uwzględnia udostępniane przez Komisję Europejską wyniki wymiany informacji z państwami członkowskimi Unii Europejskiej, zainteresowanymi branżami i organizacjami pozarządowymi na temat poziomów emisji, jakie mogą być osiągnięte przy zastosowaniu najlepszych dostępnych technik i nowo pojawiających się technologii, oraz na temat związanych z tym kosztów. 9ac. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien określać działania naprawcze, tak aby okresy, w których nie są dotrzymane poziomy dopuszczalne lub docelowe lub pułap stężenia ekspozycji, były jak najkrótsze.
+9a. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien uwzględniać przeprowadzone przez zarząd województwa analizy udziału w przekroczeniach poziomów substancji w powietrzu poszczególnych grup źródeł emisji tych substancji i określać odpowiednie działania naprawcze w przypadku przekroczenia obowiązujących poziomów dopuszczalnych lub poziomów docelowych substancji. 9aa. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien uwzględniać przeprowadzoną przez zarząd województwa analizę w zakresie potrzeby ustalenia wielkości dopuszczalnych emisji niższych niż standardy emisyjne określone w przepisach wydanych na podstawie art. 146 ust. 3 dla źródeł spalania paliw objętych tymi standardami emisyjnymi o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, zlokalizowanych na obszarze, na którym został przekroczony poziom dopuszczalny substancji w powietrzu, wyznaczonym w ocenie poziomów substancji w powietrzu, o której mowa w art. 89, jeżeli emisja niższa od wynikającej ze standardów emisyjnych z tych źródeł przyczyniłaby się do odczuwalnej poprawy jakości powietrza na tym obszarze. 9ab. Przeprowadzając analizę, o której mowa w ust. 9aa, zarząd województwa uwzględnia udostępniane przez Komisję Europejską wyniki wymiany informacji z państwami członkowskimi Unii Europejskiej, zainteresowanymi branżami i organizacjami pozarządowymi na temat poziomów emisji, jakie mogą być osiągnięte przy zastosowaniu najlepszych dostępnych technik i nowo pojawiających się technologii, oraz na temat związanych z tym kosztów. 9ac. Opracowany przez zarząd województwa projekt uchwały w sprawie programu ochrony powietrza powinien określać działania naprawcze, tak aby okresy, w których nie są dotrzymane poziomy dopuszczalne lub docelowe lub pułap stężenia ekspozycji, były jak najkrótsze.
 
 9b. Opracowany przez zarząd województwa projekt programu ochrony powietrza powinien uwzględniać cele zawarte w innych dokumentach planistycznych i strategicznych, w tym w krajowym programie ochrony powietrza, wojewódzkich programach ochrony środowiska i regionalnych programach operacyjnych.
 
@@ -827,12 +843,14 @@ source: pdf
 
 **Art. 92.**
 
-1. W przypadku ryzyka wystąpienia w danej strefie przekroczenia poziomu alarmowego, informowania, dopuszczalnego lub docelowego substancji w powietrzu zarząd województwa, w terminie 12 miesięcy od dnia otrzymania informacji o tym ryzyku od Głównego Inspektora Ochrony Środowiska, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast i starostom projekt uchwały w sprawie planu działań krótkotermino-wych, w którym ustala się działania mające na celu:
+1. W przypadku ryzyka wystąpienia w danej strefie przekroczenia poziomu alarmowego, informowania, dopuszczalnego lub docelowego substancji w powietrzu zarząd województwa, w terminie 12 miesięcy od dnia otrzymania informacji o tym ryzyku od Głównego Inspektora Ochrony Środowiska, opracowuje i przedstawia do zaopiniowania właściwym wójtom, burmistrzom lub prezydentom miast, starostom oraz zarządowi związku metropolitalnego projekt uchwały w sprawie planu działań krótkoterminowych, w którym ustala się działania mające na celu:
 
 - **1)** zmniejszenie ryzyka wystąpienia takich przekroczeń;
 - **2)** ograniczenie skutków i czasu trwania zaistniałych przekroczeń.
 
-1a. Wójt, burmistrz lub prezydent miasta i starosta są obowiązani do wydania opinii w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie planu działań krótkoterminowych, o którym mowa w ust. 1.
+1a. Wójt, burmistrz lub prezydent miasta, starosta oraz zarząd związku metropolitalnego są obowiązani wydać opinię w terminie miesiąca od dnia otrzymania projektu uchwały w sprawie planu działań krótkoterminowych, o którym mowa w ust.
+
+1.
 
 1b. Niewydanie opinii w terminie, o którym mowa w ust. 1a, oznacza akceptację projektu uchwały w sprawie planu działań krótkoterminowych.
 
@@ -944,9 +962,9 @@ source: pdf
 
 1. Sejmik województwa może, w drodze uchwały, w celu zapobieżenia negatywnemu oddziaływaniu na zdrowie ludzi lub na środowisko, wprowadzić ograniczenia lub zakazy w zakresie eksploatacji instalacji, w których następuje spalanie paliw.
 
-2. Projekt uchwały, o której mowa w ust. 1, opracowuje zarząd województwa. Zarząd województwa przedstawia projekt uchwały do zaopiniowania właściwym miejscowo wójtom, burmistrzom lub prezydentom miast i starostom.
+2. Projekt uchwały, o której mowa w ust. 1, opracowuje zarząd województwa. Zarząd województwa przedstawia projekt uchwały do zaopiniowania właściwym miejscowo wójtom, burmistrzom lub prezydentom miast, starostom oraz zarządowi związku metropolitalnego.
 
-3. Wójt, burmistrz lub prezydent miasta i starosta są obowiązani do wydania opinii w terminie miesiąca od dnia otrzymania projektu uchwały, o którym mowa w ust. 2.
+3. Wójt, burmistrz lub prezydent miasta, starosta oraz zarząd związku metropolitalnego są obowiązani wydać opinię w terminie miesiąca od dnia otrzymania projektu uchwały, o którym mowa w ust. 2.
 
 4. Niewydanie opinii w terminie, o którym mowa w ust. 3, oznacza akceptację projektu uchwały.
 
@@ -1066,7 +1084,7 @@ source: pdf
 - **7)** określenie przedmiotu działalności gospodarczej, zgodnie z Polską Klasyfikacją Działalności (PKD), wykonywanej na terenie, na którym występuje historyczne zanieczyszczenie powierzchni ziemi, przez obowiązanego do przeprowadzenia remediacji;
 - **8)** inne, niż wskazane w pkt 1–7, istotne informacje dotyczące historycznych zanieczyszczeń powierzchni ziemi, w szczególności o prowadzonych postępowaniach administracyjnych i sądowo-administracyjnych w sprawach historycznych zanieczyszczeń powierzchni ziemi.
 
-3. Regionalny dyrektor ochrony środowiska, w drodze decyzji skierowanej do władającego powierzchnią ziemi, dokonuje do rejestru wpisu o potencjalnym historycznym zanieczyszczeniu powierzchni ziemi, nie później niż w terminie 6 miesięcy od dnia otrzymania odpowiednio:
+3. Regionalny dyrektor ochrony środowiska, w drodze decyzji skierowanej do władającego powierzchnią ziemi, dokonuje do rejestru wpisu o potencjalnym historycznym zanieczyszczeniu powierzchni ziemi, niepóźniej niż w terminie 6 miesięcy od dnia otrzymania odpowiednio:
 
 - **1)** wykazu, o którym mowa w art. 101d ust. 6;
 - **2)** aktualizacji wykazu, o której mowa w art. 101d ust. 8;
@@ -1079,7 +1097,7 @@ source: pdf
 - **1)** aktualizacji wykazu, o której mowa w art. 101d ust. 8,
 - **2)** badań, o których mowa w art. 101f ust. 1 lub art. 101g ust. 1,
 - **3)** planu remediacji, o którym mowa w art. 101l ust. 1,
-- **4)** oceny przeprowadzenia remediacji, o której mowa w art. 101n ust. 1 – nie później niż w terminie 6 miesięcy odpowiednio od dnia ich otrzymania, wykonania, ustalenia lub dokonania.
+- **4)** oceny przeprowadzenia remediacji, o której mowa w art. 101n ust. 1 – niepóźniej niż w terminie 6 miesięcy odpowiednio od dnia ich otrzymania, wykonania, ustalenia lub dokonania.
 
 6. Regionalny dyrektor ochrony środowiska, dokonując wpisu do rejestru, aktualizując lub uzupełniając rejestr, oznacza aktualny status terenu jako teren, na którym:
 
@@ -1088,7 +1106,7 @@ source: pdf
 - **3)** występuje historyczne zanieczyszczenie powierzchni ziemi w trakcie remediacji – jeżeli dla danego terenu ustalono plan remediacji, o którym mowa w art. 101l ust. 1;
 - **4)** zakończono remediację – jeżeli ocena przeprowadzenia remediacji, o której mowa w art. 101n ust. 1, wykaże, że remediacja została przeprowadzona zgodnie z ustalonym planem remediacji.
 
-7. Regionalny dyrektor ochrony środowiska, w drodze decyzji skierowanej do władającego powierzchnią ziemi, doko-nuje wykreślenia wpisu do rejestru, jeżeli nie potwierdzono historycznego zanieczyszczenia powierzchni ziemi, w szczególności gdy badania zanieczyszczenia gleby i ziemi, o których mowa w art. 101f ust. 1 lub w art. 101g ust. 1, albo badania wykonywane przy opracowaniu planu remediacji, o którym mowa w art. 101l ust. 1, nie potwierdziły występowania na danym terenie historycznego zanieczyszczenia powierzchni ziemi.
+7. Regionalny dyrektor ochrony środowiska, w drodze decyzji skierowanej do władającego powierzchnią ziemi, doko-nuje wykreślenia wpisu do rejestru, jeżeli nie potwierdzono historycznego zanieczyszczenia powierzchni ziemi, w szczegól-ności gdy badania zanieczyszczenia gleby i ziemi, o których mowa w art. 101f ust. 1 lub w art. 101g ust. 1, albo badania wykonywane przy opracowaniu planu remediacji, o którym mowa w art. 101l ust. 1, nie potwierdziły występowania na danym terenie historycznego zanieczyszczenia powierzchni ziemi.
 
 8. Generalny Dyrektor Ochrony Środowiska może dokonywać zmian w rejestrze, jeżeli stwierdzi niezgodność zawartych w nim danych z posiadanymi informacjami, w szczególności wynikającymi z prowadzonych postępowań administracyjnych w zakresie historycznego zanieczyszczenia powierzchni ziemi.
 
@@ -1237,7 +1255,7 @@ source: pdf
 
 5. Roszczenia względem władającego powierzchnią ziemi lub innego sprawcy o zwrot kosztów remediacji przedawniają się z upływem 5 lat od dnia, w którym odpowiednio decyzja, o której mowa w ust. 2 albo 3, stała się ostateczna.
 
-6. Do należności z tytułu obowiązku zwrotu kosztów remediacji stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111 i 497), z tym że uprawnienia organów podatkowych przysługują regionalnemu dyrektorowi ochrony środowiska.
+6. Do należności z tytułu obowiązku zwrotu kosztów remediacji stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), z tym że uprawnienia organów podatkowych przysługują regionalnemu dyrektorowi ochrony środowiska.
 
 **Art. 101l.**
 
@@ -1416,8 +1434,8 @@ source: pdf
 
 **Art. 112a.** Ilekroć w przepisach niniejszego działu jest mowa o:
 
-- **1)** wskaźnikach hałasu – rozumie się przez to wskaźniki hałasu mające zastosowanie do: 22 ) oraz pory nocy (rozumianej jako przedział czasu od godz. 22 do godz. 6 ); wskaźnik ten służy do określenia ogólnej dokuczliwości hałasu, – L – długookresowy średni poziom dźwięku A, wyrażony w decybelach (dB), wyznaczony zgodnie z ISO 1996-2: 1987 w ciągu wszystkich pór nocy (rozumianych jako przedział czasu od godz. 22 do godz. 6 ) w roku (rozumianym jako dany rok kalendarzowy w odniesieniu do emisji dźwięku i średni rok w odniesieniu do warunków meteorologicznych); wskaźnik ten służy do określenia zaburzenia snu,
-    - **a)** sporządzania strategicznych map hałasu oraz programów ochrony środowiska przed hałasem: – L – długookresowy średni poziom dźwięku A wyrażony w decybelach (dB), wyznaczony zgodnie z ISO 1996-2: 1987 w ciągu wszystkich dób w roku (rozumianym jako dany rok kalendarzowy w odniesieniu do emisji dźwięku i średni rok w odniesieniu do warunków meteorologicznych), z uwzględnieniem pory dnia (rozumianej jako przedział czasu od godz. 6 do godz. 18 ), pory wieczoru (rozumianej jako przedział czasu od godz. 18 do godz.
+- **1)** wskaźnikach hałasu – rozumie się przez to wskaźniki hałasu mające zastosowanie do:
+    - **a)** sporządzania strategicznych map hałasu oraz programów ochrony środowiska przed hałasem: – L – długookresowy średni poziom dźwięku A wyrażony w decybelach (dB), wyznaczony zgodnie z ISO 1996-2: 1987 w ciągu wszystkich dób w roku (rozumianym jako dany rok kalendarzowy w odniesieniu do emisji dźwięku i średni rok w odniesieniu do warunków meteorologicznych), z uwzględnieniem pory dnia (rozumianej jako przedział czasu od godz. 6 do godz. 18 ), pory wieczoru (rozumianej jako przedział czasu od godz. 18 do godz. 22 ) oraz pory nocy (rozumianej jako przedział czasu od godz. 22 do godz. 6 ); wskaźnik ten służy do określenia ogólnej dokuczliwości hałasu, – L – długookresowy średni poziom dźwięku A, wyrażony w decybelach (dB), wyznaczony zgodnie z ISO 1996-2: 1987 w ciągu wszystkich pór nocy (rozumianych jako przedział czasu od godz. 22 do godz. 6 ) w roku (rozumianym jako dany rok kalendarzowy w odniesieniu do emisji dźwięku i średni rok w odniesieniu do warunków meteorologicznych); wskaźnik ten służy do określenia zaburzenia snu,
     - **b)** ustalania i kontroli warunków korzystania ze środowiska w odniesieniu do jednej doby: – L – równoważny poziom dźwięku A dla pory dnia (rozumianej jako przedział czasu od godz. 6 do godz. 22 ), – L – równoważny poziom dźwięku A dla pory nocy (rozumianej jako przedział czasu od godz. 22 do godz. 6 );
 
 - **2)** głównej drodze – rozumie się przez to drogę, po której przejeżdża rocznie więcej niż 3 miliony pojazdów;
@@ -1461,7 +1479,7 @@ source: pdf
 
 3. Jeżeli na terenach zamkniętych oraz na terenach przeznaczonych do działalności produkcyjnej, składowania i magazynowania znajduje się zabudowa mieszkaniowa, szpitale, domy pomocy społecznej lub budynki związane ze stałym albo czasowym pobytem dzieci i młodzieży, ochrona przed hałasem polega na stosowaniu rozwiązań technicznych zapewniających właściwe warunki akustyczne w budynkach.
 
-4. W przypadku zabudowy mieszkaniowej, szpitali, domów pomocy społecznej lub budynków związanych ze stałym albo czasowym pobytem dzieci i młodzieży, zlokalizowanych na granicy pasa drogowego lub przyległego pasa gruntu w rozumieniu ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731), ochrona przed hałasem polega na stosowaniu rozwiązań technicznych zapewniających właściwe warunki akustyczne w budynkach.
+4. W przypadku zabudowy mieszkaniowej, szpitali, domów pomocy społecznej lub budynków związanych ze stałym albo czasowym pobytem dzieci i młodzieży, zlokalizowanych na granicy pasa drogowego lub przyległego pasa gruntu w rozumieniu ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2026 r. poz. 1324), ochrona przed hałasem polega na stosowaniu rozwiązań technicznych zapewniających właściwe warunki akustyczne w budynkach.
 
 **Art. 115.** W razie braku miejscowego planu zagospodarowania przestrzennego oceny, czy teren należy do rodzajów terenów, o których mowa w art. 113 ust. 2 pkt 1, właściwe organy dokonują na podstawie faktycznego zagospodarowania i wykorzystywania tego i sąsiednich terenów; przepis art. 114 ust. 2 stosuje się odpowiednio.
 
@@ -1725,7 +1743,7 @@ source: pdf
 
 2. (uchylony)
 
-3. Marszałek województwa nie później niż w terminie 14 dni od dnia uchwalenia programu ochrony środowiska przed hałasem przekazuje:
+3. Marszałek województwa niepóźniej niż w terminie 14 dni od dnia uchwalenia programu ochrony środowiska przed hałasem przekazuje:
 
 - **1)** wojewódzkim inspektorom ochrony środowiska,
 - **2)** podmiotom i organom, o których mowa w art. 119a ust. 6,
@@ -1770,7 +1788,7 @@ source: pdf
 
 **Art. 122a.**
 
-1. Prowadzący instalację oraz użytkownik urządzenia emitującego pola elektromagnetyczne, które są stacjami elektroenergetycznymi lub napowietrznymi liniami elektroenergetycznymi o napięciu znamionowym nie niższym niż 110 kV, lub instalacjami radiokomunikacyjnymi, radionawigacyjnymi lub radiolokacyjnymi, emitującymi pola elektromagnetyczne, których równoważna moc promieniowana izotropowo wynosi nie mniej niż 15 W, emitującymi pola elektromagnetyczne o częstotliwościach od 30 kHz do 300 GHz, są obowiązani do wykonania pomiarów poziomów pól elektromagnetycznych w środowisku:
+1. Prowadzący instalację oraz użytkownik urządzenia emitującego pola elektromagnetyczne, które są stacjami elektroenergetycznymi lub napowietrznymi liniami elektroenergetycznymi o napięciu znamionowym nieniższym niż 110 kV, lub instalacjami radiokomunikacyjnymi, radionawigacyjnymi lub radiolokacyjnymi, emitującymi pola elektromagnetyczne, których równoważna moc promieniowana izotropowo wynosi niemniej niż 15 W, emitującymi pola elektromagnetyczne o częstotliwościach od 30 kHz do 300 GHz, są obowiązani do wykonania pomiarów poziomów pól elektromagnetycznych w środowisku:
 
 - **1)** bezpośrednio przed rozpoczęciem użytkowania instalacji lub urządzenia;
 - **2)** każdorazowo w przypadku zmiany warunków pracy instalacji lub urządzenia, w tym zmiany spowodowanej zmianami w wyposażeniu instalacji lub urządzenia, o ile zmiany te mogą mieć wpływ na zmianę poziomów pól elektromagnetycznych, których źródłem jest instalacja lub urządzenie;
@@ -1778,7 +1796,7 @@ source: pdf
 
 1a. Pomiarów, o których mowa w ust. 1 pkt 3, nie przeprowadza się, o ile ostatnie pomiary nie wykazały przekroczeń dopuszczalnych poziomów pól elektromagnetycznych na terenie objętym wnioskiem. O wynikach ostatnich pomiarów informuje się wnioskodawcę.
 
-1b. W przypadku wprowadzenia na części albo całym terytorium Rzeczypospolitej Polskiej stanu nadzwyczajnego, o którym mowa w art. 228 ust. 1 Konstytucji Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz. U. poz. 483, z 2001 r. poz. 319, z 2006 r. poz. 1471 oraz z 2009 r. poz. 946), lub stanu zagrożenia epidemicznego lub stanu epidemii, o których mowa w art. 46 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897), pomiarów, o których mowa w ust. 1, nie przeprowadza się w lokalach mieszkalnych oraz w lokalach użytkowych zlokalizowanych na terytorium objętym stanem nadzwyczajnym, stanem zagrożenia epidemicznego lub stanem epidemii.
+1b. W przypadku wprowadzenia na części albo całym terytorium Rzeczypospolitej Polskiej stanu nadzwyczajnego, o którym mowa w art. 228 ust. 1 Konstytucji Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz. U. poz. 483, z 2001 r. poz. 319, z 2006 r. poz. 1471 oraz z 2009 r. poz. 946), lub stanu zagrożenia epidemicznego lub stanu epidemii, o których mowa w art. 46 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791), pomiarów, o których mowa w ust. 1, nie przeprowadza się w lokalach mieszkalnych oraz w lokalach użytkowych zlokalizowanych na terytorium objętym stanem nadzwyczajnym, stanem zagrożenia epidemicznego lub stanem epidemii.
 
 2. Wyniki pomiarów, o których mowa w ust. 1, przekazuje się w postaci elektronicznej wojewódzkiemu inspektorowi ochrony środowiska i państwowemu wojewódzkiemu inspektorowi sanitarnemu w terminie 30 dni od dnia wykonania pomiarów.
 
@@ -1801,7 +1819,7 @@ source: pdf
 
 **Art. 124.**
 
-1. Główny Inspektor Ochrony Środowiska prowadzi, aktualizowany corocznie, rejestr zawierający infor-macje o terenach, na których stwierdzono przekroczenie dopuszczalnych poziomów pól elektromagnetycznych w środowisku, z wyszczególnieniem przekroczeń dotyczących:
+1. Główny Inspektor Ochrony Środowiska prowadzi, aktualizowany corocznie, rejestr zawierający infor-macje o terenach, na których stwierdzono przekroczenie dopuszczalnych poziomów pól elektromagnetycznych w środo-wisku, z wyszczególnieniem przekroczeń dotyczących:
 
 - **1)** terenów przeznaczonych pod zabudowę mieszkaniową;
 - **2)** miejsc dostępnych dla ludności.
@@ -1816,7 +1834,7 @@ source: pdf
 
 2. Zasady ochrony udokumentowanych złóż kopalin określają przepisy ustawy – Prawo geologiczne i górnicze.
 
-3. Nie narusza ochrony złóż kopalin lokalizowanie na obszarach występowania udokumentowanych złóż kopalin morskich farm wiatrowych w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498) oraz instalacji odnawialnych źródeł energii w rozumieniu ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303), jeżeli te instalacje nie są trwale związane z gruntem w sposób uniemożliwiający eksploatację złoża w przyszłości.
+3. Nie narusza ochrony złóż kopalin lokalizowanie na obszarach występowania udokumentowanych złóż kopalin morskich farm wiatrowych w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516) oraz instalacji odnawialnych źródeł energii w rozumieniu ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68, 516, 900 i 912), jeżeli te instalacje nie są trwale związane z gruntem w sposób uniemożliwiający eksploatację złoża w przyszłości.
 
 **Art. 126.**
 
@@ -1906,7 +1924,7 @@ source: pdf
 
 3. Wystąpienie na drogę sądową nie wstrzymuje wykonania decyzji, o której mowa w ust. 1.
 
-**Art. 132.** Do żądania wykupu nieruchomości w przypadkach ograniczenia sposobu korzystania z nieruchomości, o których mowa w art. 130 ust. 1, stosuje się odpowiednio zasady i tryb określone w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881).
+**Art. 132.** Do żądania wykupu nieruchomości w przypadkach ograniczenia sposobu korzystania z nieruchomości, o których mowa w art. 130 ust. 1, stosuje się odpowiednio zasady i tryb określone w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 **Art. 133.** Ustalenie wysokości odszkodowania oraz ceny wykupu nieruchomości następuje po uzyskaniu opinii rzeczoznawcy majątkowego, określającej wartość nieruchomości według zasad i trybu określonych w przepisach ustawy o gospodarce nieruchomościami.
 
@@ -1920,7 +1938,7 @@ source: pdf
 
 **Art. 135.**
 
-1. Jeżeli z przeglądu ekologicznego albo z oceny oddziaływania przedsięwzięcia na środowisko wymaganej przepisami ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, albo z analizy porealizacyjnej, albo z wniosku władającego terenem zamkniętym, o którym mowa w art. 3 ust. 1 ustawy z dnia 25 lipca 2025 r. o szczególnych zasadach przygotowania i realizacji strategicznych inwestycji w zakresie potrzeb obronności państwa lub kluczowych inwestycji w zakresie potrzeb obronności państwa lub bezpieczeństwa publicznego oraz ustanawiania stref ochronnych terenów zamkniętych (Dz. U. poz. 1080), wynika, że mimo zastosowania dostępnych rozwiązań technicznych, technologicznych i organizacyjnych nie mogą być dotrzymane standardy jakości środowiska poza terenem zakładu lub innego obiektu, to dla oczyszczalni ścieków, składowiska odpadów komunalnych, kompostowni, trasy komunikacyjnej, lotniska, linii i stacji elektroenergetycznej, obiektów sieci gazowej, instalacji radiokomunikacyjnej, radionawigacyjnej i radiolokacyjnej lub obiektów i instalacji na terenach zamkniętych, o których mowa w art. 3 ust. 1 ustawy z dnia 25 lipca 2025 r. o szczególnych zasadach przygotowania i realizacji strategicznych inwestycji w zakresie potrzeb obronności państwa lub kluczowych inwestycji w zakresie potrzeb obronności państwa lub bezpieczeństwa publicznego oraz ustanawiania stref ochronnych terenów zamkniętych, tworzy się obszar ograniczonego użytkowania.
+1. Jeżeli z przeglądu ekologicznego albo z oceny oddziaływania przedsięwzięcia na środowisko wymaganej przepisami ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, albo z analizy porealizacyjnej, albo z wniosku władającego terenem zamkniętym, o którym mowa w art. 3 ust. 1 ustawy z dnia 25 lipca 2025 r. o szczególnych zasadach przygotowania i realizacji strategicznych inwestycji w zakresie potrzeb obronności państwa lub kluczowych inwestycji w zakresie potrzeb obronności państwa lub bezpieczeństwa publicznego oraz ustanawiania stref ochronnych terenów zamkniętych (Dz. U. poz. 1080 oraz z 2026 r. poz. 864), wynika, że mimo zastosowania dostępnych rozwiązań technicznych, technologicznych i organizacyjnych nie mogą być dotrzymane standardy jakości środowiska poza terenem zakładu lub innego obiektu, to dla oczyszczalni ścieków, składowiska odpadów komunalnych, kompostowni, trasy komunikacyjnej, lotniska, linii i stacji elektroenergetycznej, obiektów sieci gazowej, instalacji radiokomunikacyjnej, radionawigacyjnej i radiolokacyjnej lub obiektów i instalacji na terenach zamkniętych, o których mowa w art. 3 ust. 1 ustawy z dnia 25 lipca 2025 r. o szczególnych zasadach przygotowania i realizacji strategicznych inwestycji w zakresie potrzeb obronności państwa lub kluczowych inwestycji w zakresie potrzeb obronności państwa lub bezpieczeństwa publicznego oraz ustanawiania stref ochronnych terenów zamkniętych, tworzy się obszar ograniczonego użytkowania.
 
 1a. Przy tworzeniu obszaru ograniczonego użytkowania dla lotniska innego niż lotnisko wojskowe nie uwzględnia się startów, lądowań i przelotów statków powietrznych wykorzystywanych przez Siły Zbrojne Rzeczypospolitej Polskiej oraz statków powietrznych sił zbrojnych innych państw realizujących operacje lotnicze w ramach zobowiązań sojuszniczych.
 
@@ -1938,7 +1956,7 @@ source: pdf
 
 5a. (uchylony) 5b. (uchylony)
 
-6. Obszar ograniczonego użytkowania tworzy się także dla instalacji wymagających pozwolenia zintegrowanego, innych niż wymienione w ust. 1, dla których pozwolenie na budowę zostało wydane przed dniem 1 października 2001 r., a których użytkowanie rozpoczęło się nie później niż do dnia 30 czerwca 2003 r., jeżeli, pomimo zastosowania najlepszych dostępnych technik, nie mogą być dotrzymane dopuszczalne poziomy hałasu poza terenem zakładu.
+6. Obszar ograniczonego użytkowania tworzy się także dla instalacji wymagających pozwolenia zintegrowanego, innych niż wymienione w ust. 1, dla których pozwolenie na budowę zostało wydane przed dniem 1 października 2001 r., a których użytkowanie rozpoczęło się niepóźniej niż do dnia 30 czerwca 2003 r., jeżeli, pomimo zastosowania najlepszych dostępnych technik, nie mogą być dotrzymane dopuszczalne poziomy hałasu poza terenem zakładu.
 
 **Art. 136.**
 
@@ -2136,11 +2154,11 @@ source: pdf
 
 **Art. 146a.**
 
-1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację złożył organowi właściwemu do wydania pozwolenia, w terminie do dnia 1 stycznia 2014 r., pisemną deklarację, że źródło będzie użytkowane nie dłużej niż do dnia 31 grudnia 2023 r., a czas użytkowania źródła, w okresie od dnia 1 stycznia 2016 r. do dnia 31 grudnia 2023 r., nie przekroczy 17 500 godzin, jeżeli spełnia ono następujące warunki:
+1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację złożył organowi właściwemu do wydania pozwolenia, w terminie do dnia 1 stycznia 2014 r., pisemną deklarację, że źródło będzie użytkowane niedłużej niż do dnia 31 grudnia 2023 r., a czas użytkowania źródła, w okresie od dnia 1 stycznia 2016 r. do dnia 31 grudnia 2023 r., nie przekroczy 17 500 godzin, jeżeli spełnia ono następujące warunki:
 
-- **1)** pozwolenie na budowę źródła wydano przed dniem 7 stycznia 2013 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania nie później niż w dniu 7 stycznia 2014 r.,
-- **2)** całkowita nominalna moc cieplna źródła, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest nie mniejsza niż 50 MW,
-- **3)** źródło ani żadna z jego części, które będą eksploatowane po dniu 31 grudnia 2015 r., nie zostały zgłoszone, do dnia 30 czerwca 2004 r., w pisemnej deklaracji złożonej organowi właściwemu do wydania pozwolenia, jako źródło, które będzie użytkowane nie dłużej niż do dnia 31 grudnia 2015 r., i którego czas użytkowania w okresie od dnia 1 stycznia 2008 r. do dnia 31 grudnia 2015 r. nie przekroczy 20 000 godzin – obowiązują – w okresie od dnia 1 stycznia 2016 r. do dnia 31 grudnia 2023 r. lub w okresie krótszym, jeżeli limit czasu użytkowania źródła wynoszący 17 500 godzin zostanie wykorzystany przed dniem 31 grudnia 2023 r. – wielkości dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu, wielkości dopuszczalnej emisji pyłu i wielkości dopuszczalnej emisji dwutlenku siarki lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
+- **1)** pozwolenie na budowę źródła wydano przed dniem 7 stycznia 2013 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania niepóźniej niż w dniu 7 stycznia 2014 r.,
+- **2)** całkowita nominalna moc cieplna źródła, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest niemniejsza niż 50 MW,
+- **3)** źródło ani żadna z jego części, które będą eksploatowane po dniu 31 grudnia 2015 r., nie zostały zgłoszone, do dnia 30 czerwca 2004 r., w pisemnej deklaracji złożonej organowi właściwemu do wydania pozwolenia, jako źródło, które będzie użytkowane niedłużej niż do dnia 31 grudnia 2015 r., i którego czas użytkowania w okresie od dnia 1 stycznia 2008 r. do dnia 31 grudnia 2015 r. nie przekroczy 20 000 godzin – obowiązują – w okresie od dnia 1 stycznia 2016 r. do dnia 31 grudnia 2023 r. lub w okresie krótszym, jeżeli limit czasu użytkowania źródła wynoszący 17 500 godzin zostanie wykorzystany przed dniem 31 grudnia 2023 r. – wielkości dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu, wielkości dopuszczalnej emisji pyłu i wielkości dopuszczalnej emisji dwutlenku siarki lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
 
 2. Czas użytkowania 17 500 godzin, o którym mowa w ust. 1, wynosi 32 000 godzin, w przypadku źródła spalania paliw o całkowitej nominalnej mocy cieplnej większej niż 1500 MW, ustalonej z uwzględnieniem pierwszej zasady łączenia, którego użytkowanie rozpoczęto przed dniem 31 grudnia 1986 r. i które jest opalane lokalnymi paliwami stałymi o wartości opałowej poniżej 5800 kJ/kg, zawartości wilgoci powyżej 45 % wagowo, połączonej zawartości wilgoci i popiołu powyżej 60 % wagowo i zawartości tlenku wapnia w popiele powyżej 10 %.
 
@@ -2154,9 +2172,9 @@ source: pdf
 
 1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację złożył organowi właściwemu do wydania pozwolenia, w terminie do dnia 30 czerwca 2015 r., dokumenty potwierdzające spełnianie przez źródło spalania paliw następujących warunków:
 
-- **1)** pierwsze pozwolenie na budowę źródła wydano przed dniem 27 listopada 2002 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania nie później niż w dniu 27 listopada 2003 r.,
-- **2)** całkowita nominalna moc cieplna, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest nie mniejsza niż 50 MW i nie większa niż 200 MW,
-- **3)** co najmniej 50 % produkcji ciepła użytkowego wytwarzanego w tym źródle, stanowi ciepło dostarczone do publicznej sieci ciepłowniczej w postaci pary lub gorącej wody – obowiązują – w okresie od dnia 1 stycznia 2016 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak nie dłużej niż do dnia 31 grudnia 2022 r. – wielkości dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu, wielkości dopuszczalnej emisji pyłu i wielkości dopuszczalnej emisji dwutlenku siarki lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
+- **1)** pierwsze pozwolenie na budowę źródła wydano przed dniem 27 listopada 2002 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania niepóźniej niż w dniu 27 listopada 2003 r.,
+- **2)** całkowita nominalna moc cieplna, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest niemniejsza niż 50 MW i niewiększa niż 200 MW,
+- **3)** co najmniej 50 % produkcji ciepła użytkowego wytwarzanego w tym źródle, stanowi ciepło dostarczone do publicznej sieci ciepłowniczej w postaci pary lub gorącej wody – obowiązują – w okresie od dnia 1 stycznia 2016 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak niedłużej niż do dnia 31 grudnia 2022 r. – wielkości dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu, wielkości dopuszczalnej emisji pyłu i wielkości dopuszczalnej emisji dwutlenku siarki lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
 
 2. Dokumenty potwierdzające spełnianie warunków, o których mowa w ust. 1, zawierają informacje lub dane dotyczące w szczególności:
 
@@ -2174,11 +2192,11 @@ source: pdf
 
 1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację wystąpił w 2012 r. do ministra właściwego do spraw klimatu, z wnioskiem o objęcie Przejściowym Planem Krajowym, które zostało uwzględnione w wykazie, o którym mowa w przepisach wydanych na podstawie art. 146h, i które spełnia następujące warunki:
 
-- **1)** pierwsze pozwolenie na budowę źródła wydano przed dniem 27 listopada 2002 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania nie później niż w dniu 27 listopada 2003 r.,
-- **2)** całkowita nominalna moc cieplna źródła, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest nie mniejsza niż 50 MW,
-- **3)** źródło ani żadna z jego części, które będą eksploatowane po dniu 31 grudnia 2015 r., nie zostały zgłoszone, do dnia 30 czerwca 2004 r., w pisemnej deklaracji złożonej organowi właściwemu do wydania pozwolenia, jako źródło, które będzie użytkowane nie dłużej niż do dnia 31 grudnia 2015 r., i którego czas użytkowania w okresie od dnia 1 stycznia 2008 r. do dnia 31 grudnia 2015 r. nie przekroczy 20 000 godzin,
+- **1)** pierwsze pozwolenie na budowę źródła wydano przed dniem 27 listopada 2002 r. lub wniosek o wydanie takiego pozwolenia został złożony przed tym dniem, i źródło zostało oddane do użytkowania niepóźniej niż w dniu 27 listo-pada 2003 r.,
+- **2)** całkowita nominalna moc cieplna źródła, ustalona z uwzględnieniem pierwszej i drugiej zasady łączenia, jest niemniejsza niż 50 MW,
+- **3)** źródło ani żadna z jego części, które będą eksploatowane po dniu 31 grudnia 2015 r., nie zostały zgłoszone, do dnia 30 czerwca 2004 r., w pisemnej deklaracji złożonej organowi właściwemu do wydania pozwolenia, jako źródło, które będzie użytkowane niedłużej niż do dnia 31 grudnia 2015 r., i którego czas użytkowania w okresie od dnia 1 stycznia 2008 r. do dnia 31 grudnia 2015 r. nie przekroczy 20 000 godzin,
 - **4)** (uchylony)
-- **5)** źródło nie jest opalane gazami o niskiej wartości opałowej pozyskiwanymi z pozostałości po procesach zgazowania lub rafinacji albo z pozostałości po destylacji i konwersji w procesie rafinacji ropy naftowej – jeżeli jest eksploatowane w rafinerii ropy naftowej – obowiązują – w okresie od dnia 1 stycznia 2016 r. do dnia spełniania warunków, o których mowa w pkt 2–5, jednak nie dłużej niż do dnia 30 czerwca 2020 r. – w odniesieniu do substancji, ze względu na które źródło zostało objęte Przejściowym Planem Krajowym, wielkości dopuszczalnej emisji lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
+- **5)** źródło nie jest opalane gazami o niskiej wartości opałowej pozyskiwanymi z pozostałości po procesach zgazowania lub rafinacji albo z pozostałości po destylacji i konwersji w procesie rafinacji ropy naftowej – jeżeli jest eksploatowane w rafinerii ropy naftowej – obowiązują – w okresie od dnia 1 stycznia 2016 r. do dnia spełniania warunków, o których mowa w pkt 2–5, jednak niedłużej niż do dnia 30 czerwca 2020 r. – w odniesieniu do substancji, ze względu na które źródło zostało objęte Przejściowym Planem Krajowym, wielkości dopuszczalnej emisji lub stopnie odsiarczania, które zostały określone w pozwoleniu zintegrowanym jako obowiązujące w dniu 31 grudnia 2015 r.
 
 2. W przypadku, o którym mowa w ust. 1, dla źródła spalania paliw o całkowitej nominalnej mocy cieplnej większej niż 500 MW, ustalonej z uwzględnieniem pierwszej i drugiej zasady łączenia, opalanego paliwem stałym, dla którego pierwsze pozwolenie na budowę wydano po dniu 1 lipca 1987 r., wielkość dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu, w okresie od dnia 1 stycznia 2016 r. do dnia 30 czerwca 2020 r., nie może być wyższa niż 200 mg/m .
 
@@ -2243,9 +2261,9 @@ source: pdf
 
 1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację złożył organowi właściwemu do wydania pozwolenia lub do przyjęcia zgłoszenia, w terminie do dnia 1 stycznia 2024 r., dokumenty potwierdzające spełnianie przez źródło spalania paliw następujących warunków:
 
-- **1)** źródło zostało oddane do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r. – zostało oddane do użytkowania nie później niż w dniu 20 grudnia 2018 r.,
+- **1)** źródło zostało oddane do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r. – zostało oddane do użytkowania niepóźniej niż w dniu 20 grudnia 2018 r.,
 - **2)** nominalna moc cieplna źródła jest większa niż 5 MW i mniejsza niż 50 MW,
-- **3)** co najmniej 50 % produkcji ciepła użytkowego wytwarzanego w źródle, określone jako średnia krocząca z pięciu lat, stanowi ciepło dostarczone do publicznej sieci ciepłowniczej w postaci pary lub gorącej wody – obowiązują – w okresie od dnia 1 stycznia 2025 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak nie dłużej niż do dnia 31 grudnia 2029 r., w przypadku źródła będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego – określone w tym pozwoleniu wielkości dopusz-czalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu oraz pyłu, nie wyższe niż wielkości dopusz-czalnej emisji tych substancji obowiązujące w dniu 31 grudnia 2024 r., a także wielkość dopuszczalnej emisji dwutlenku siarki nie wyższa niż wielkość dopuszczalnej emisji tej substancji obowiązująca w dniu 31 grudnia 2024 r. albo wartość 1100 mg/m , w zależności od tego, która z tych wartości jest niższa, a w przypadku źródła będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1 – określone w decyzji, o której mowa w art. 154 ust. 1a, wielkości emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu oraz pyłu, nie wyższe niż standardy emisyjne tych substancji obowiązujące w dniu 31 grudnia 2024 r., a także wielkość emisji dwutlenku siarki nie wyższa niż standard emisyjny tej substancji obowiązujący w dniu 31 grudnia 2024 r. albo wartość 1100 mg/m , w zależności od tego, która z tych wartości jest niższa.
+- **3)** co najmniej 50 % produkcji ciepła użytkowego wytwarzanego w źródle, określone jako średnia krocząca z pięciu lat, stanowi ciepło dostarczone do publicznej sieci ciepłowniczej w postaci pary lub gorącej wody – obowiązują – w okresie od dnia 1 stycznia 2025 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak niedłużej niż do dnia 31 grudnia 2029 r., w przypadku źródła będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego – określone w tym pozwoleniu wielkości dopusz-czalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu oraz pyłu, niewyższe niż wielkości dopusz-czalnej emisji tych substancji obowiązujące w dniu 31 grudnia 2024 r., a także wielkość dopuszczalnej emisji dwutlenku siarki niewyższa niż wielkość dopuszczalnej emisji tej substancji obowiązująca w dniu 31 grudnia 2024 r. albo wartość 1100 mg/m , w zależności od tego, która z tych wartości jest niższa, a w przypadku źródła będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1 – określone w decyzji, o której mowa w art. 154 ust. 1a, wielkości emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu oraz pyłu, niewyższe niż standardy emisyjne tych substancji obowiązujące w dniu 31 grudnia 2024 r., a także wielkość emisji dwutlenku siarki niewyższa niż standard emisyjny tej substancji obowiązujący w dniu 31 grudnia 2024 r. albo wartość 1100 mg/m , w zależności od tego, która z tych wartości jest niższa.
 
 2. Dokumenty potwierdzające spełnianie warunków, o których mowa w ust. 1, zawierają informacje lub dane dotyczące w szczególności:
 
@@ -2272,9 +2290,9 @@ source: pdf
 
 1. Dla źródła spalania paliw, w przypadku którego prowadzący instalację złożył organowi właściwemu do wydania pozwolenia lub do przyjęcia zgłoszenia, w terminie do dnia 1 stycznia 2024 r., dokumenty potwierdzające spełnianie przez źródło spalania paliw następujących warunków:
 
-- **1)** źródło zostało oddane do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r. – zostało oddane do użytkowania nie później niż w dniu 20 grudnia 2018 r.,
+- **1)** źródło zostało oddane do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r. – zostało oddane do użytkowania niepóźniej niż w dniu 20 grudnia 2018 r.,
 - **2)** nominalna moc cieplna źródła jest większa niż 5 MW i mniejsza niż 50 MW,
-- **3)** źródło jest wykorzystywane do napędzania tłoczni gazu niezbędnej do zapewnienia bezpieczeństwa i ochrony krajowego systemu przesyłu gazu rozumianej jako tłocznia eksploatowana na potrzeby sieci gazowej wysokich ciśnień, z wyłączeniem gazociągów kopalnianych i bezpośrednich, za której ruch sieciowy jest odpowiedzialny operator systemu przesyłowego wyznaczony na podstawie art. 9h ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834, 859, 1847 i 1881 oraz z 2025 r. poz. 303) – obowiązują – w okresie od dnia 1 stycznia 2025 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak nie dłużej niż do dnia 31 grudnia 2029 r., w przypadku źródła będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego – określone w tym pozwoleniu wielkości dopuszczalnej emisji dwutlenku siarki i pyłu, nie wyższe niż obowiązujące w tym okresie standardy emisyjne tych substancji oraz wielkość dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu nie wyższa niż wielkość dopuszczalnej emisji tych substancji określona w pozwoleniu jako obowiązująca w dniu 31 grudnia 2024 r., a w przypadku źródła będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1 – określone w decyzji, o której mowa w art. 154 ust. 1a, wielkości emisji dwutlenku siarki i pyłu, nie wyższe niż standardy emisyjne tych substancji obowiązujące w tym okresie oraz wielkość emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu nie wyższa niż standard emisyjny tych substancji obowiązujący w dniu 31 grudnia 2024 r.
+- **3)** źródło jest wykorzystywane do napędzania tłoczni gazu niezbędnej do zapewnienia bezpieczeństwa i ochrony krajowego systemu przesyłu gazu rozumianej jako tłocznia eksploatowana na potrzeby sieci gazowej wysokich ciśnień, z wyłączeniem gazociągów kopalnianych i bezpośrednich, za której ruch sieciowy jest odpowiedzialny operator systemu przesyłowego wyznaczony na podstawie art. 9h ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900) – obowiązują – w okresie od dnia 1 stycznia 2025 r. do czasu spełniania warunków, o których mowa w pkt 2 i 3, jednak niedłużej niż do dnia 31 grudnia 2029 r., w przypadku źródła będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego – określone w tym pozwoleniu wielkości dopuszczalnej emisji dwutlenku siarki i pyłu, niewyższe niż obowiązujące w tym okresie standardy emisyjne tych substancji oraz wielkość dopuszczalnej emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu niewyższa niż wielkość dopuszczalnej emisji tych substancji określona w pozwoleniu jako obowiązująca w dniu 31 grudnia 2024 r., a w przypadku źródła będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1 – określone w decyzji, o której mowa w art. 154 ust. 1a, wielkości emisji dwutlenku siarki i pyłu, niewyższe niż standardy emisyjne tych substancji obowiązujące w tym okresie oraz wielkość emisji tlenku azotu i dwutlenku azotu w przeliczeniu na dwutlenek azotu niewyższa niż standard emisyjny tych substancji obowiązujący w dniu 31 grudnia 2024 r.
 
 2. Dokumenty potwierdzające spełnianie warunków, o których mowa w ust. 1, zawierają w szczególności informacje lub dane:
 
@@ -2304,7 +2322,7 @@ source: pdf
 
 4. Prowadzący instalację nowo zbudowaną lub zmienioną w istotny sposób, z której emisja wymaga pozwolenia, jest obowiązany do przeprowadzenia wstępnych pomiarów wielkości emisji z tej instalacji.
 
-4a. Przepis ust. 4 stosuje się odpowiednio do nowo zbudowanego lub zmienionego w sposób istotny źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1.
+4a. Przepis ust. 4 stosuje się odpowiednio do nowo zbudowanego lub zmienionego w sposób istotny źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1.
 
 5. Obowiązek, o którym mowa w ust. 4, należy zrealizować najpóźniej w ciągu 14 dni od zakończenia rozruchu instalacji lub uruchomienia urządzenia, chyba że organ właściwy do wydania pozwolenia określił w pozwoleniu inny termin.
 
@@ -2316,7 +2334,7 @@ source: pdf
 
 1. Prowadzący instalację oraz użytkownik urządzenia są obowiązani zapewnić wykonanie pomiarów wielkości emisji lub innych warunków korzystania ze środowiska, w tym pobieranie próbek przez:
 
-- **1)** akredytowane laboratorium w rozumieniu ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2023 r. poz. 215) lub
+- **1)** akredytowane laboratorium w rozumieniu ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2023 r. poz. 215 oraz z 2025 r. poz. 1826) lub
 - **2)** certyfikowane jednostki badawcze, o których mowa w art. 16 ust. 1 ustawy z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach (Dz. U. z 2022 r. poz. 1816) – w zakresie badań, do których wykonywania są obowiązani.
 
 1a. Prowadzący instalację oraz użytkownik urządzenia, posiadający certyfikat systemu zarządzania jakością, mogą wykonywać pomiary wielkości emisji lub innych warunków korzystania ze środowiska, do których wykonania są obowiązani, w tym pobieranie próbek, we własnym laboratorium, pod warunkiem że laboratorium to jest również objęte systemem zarządzania jakością lub jest zapewniony automatyczny pobór prób przy użyciu próbobierni objętej nadzorem metrologicznym.
@@ -2324,7 +2342,7 @@ source: pdf
 1b. Przepisów ust. 1 i 1a nie stosuje się do wykonywania pomiarów:
 
 - **1)** ilości pobieranej wody, do których są obowiązani prowadzący instalację oraz użytkownik urządzenia;
-- **2)** wielkości emisji, do których jest obowiązana służba radiokomunikacyjna amatorska w rozumieniu art. 2 pkt 60 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221).
+- **2)** wielkości emisji, do których jest obowiązana służba radiokomunikacyjna amatorska w rozumieniu art. 2 pkt 60 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252, 815 i 1296).
 
 2. Jeżeli prowadzący instalację jest obowiązany do prowadzenia ciągłych pomiarów wielkości emisji, powinien zapewnić możliwość automatycznego ciągłego zapisu wyników przez przyrząd pomiarowy.
 
@@ -2404,7 +2422,7 @@ source: pdf
 - **8)** (uchylony)
 - **9)** sprawozdanie z wykonanych pomiarów poziomów pól elektromagnetycznych, o których mowa w art. 122a ust. 1 pkt 1.
 
-2a. (uchylony) 2b. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, zgłoszenie powinno zawierać także informacje o:
+2a. (uchylony) 2b. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, zgłoszenie powinno zawierać także informacje o:
 
 - **1)** sektorze, w którym działa dane źródło spalania paliw lub zakład, w którym to źródło jest eksploatowane (kod Polskiej Klasyfikacji Działalności);
 - **2)** numerze REGON prowadzącego instalację;
@@ -2415,10 +2433,10 @@ source: pdf
 - **7)** dacie oddania źródła spalania paliw do użytkowania, a jeżeli ta data nie jest znana – dowód na to, że użytkowanie źródła spalania paliw rozpoczęto przed dniem 20 grudnia 2018 r. albo po dniu 19 grudnia 2018 r.;
 - **8)** przewidywanym czasie użytkowania źródła spalania paliw w ciągu roku oraz przewidywanym średnim obciążeniu podczas użytkowania wyrażonym w procentach.
 
-2c. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, którego czas użytkowania liczony jako średnia krocząca:
+2c. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, którego czas użytkowania liczony jako średnia krocząca:
 
-- **1)** z pięciu lat – dla źródła spalania paliw oddanego do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r., oddanego do użytkowania nie później niż w dniu 20 grudnia 2018 r. – wynosi nie więcej niż 500 godzin w ciągu roku, a jeżeli jest to źródło służące wyłącznie do wytwarzania ciepła w razie wystąpienia nadzwyczajnie niskich temperatur, nie więcej niż 1000 godzin w ciągu roku,
-- **2)** z trzech lat – dla źródła spalania paliw oddanego do użytkowania po dniu 19 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano po dniu 18 grudnia 2017 r., oddanego do użytkowania po dniu 20 grudnia 2018 r. – wynosi nie więcej niż 500 godzin w ciągu roku – do zgłoszenia należy dołączyć także oświadczenie o nieprzekraczaniu tego czasu użytkowania.
+- **1)** z pięciu lat – dla źródła spalania paliw oddanego do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r., oddanego do użytkowania niepóźniej niż w dniu 20 grudnia 2018 r. – wynosi niewięcej niż 500 godzin w ciągu roku, a jeżeli jest to źródło służące wyłącznie do wytwarzania ciepła w razie wystąpienia nadzwyczajnie niskich temperatur, niewięcej niż 1000 godzin w ciągu roku,
+- **2)** z trzech lat – dla źródła spalania paliw oddanego do użytkowania po dniu 19 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano po dniu 18 grudnia 2017 r., oddanego do użytkowania po dniu 20 grudnia 2018 r. – wynosi niewięcej niż 500 godzin w ciągu roku – do zgłoszenia należy dołączyć także oświadczenie o nieprzekraczaniu tego czasu użytkowania.
 
 3. Prowadzący instalację, o której mowa w ust. 1, jest obowiązany do dokonania zgłoszenia przed rozpoczęciem jej eksploatacji, z zastrzeżeniem ust. 5. Przepis art. 64 § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.
 
@@ -2431,7 +2449,7 @@ source: pdf
 
 4b. Organ właściwy do przyjęcia zgłoszenia może z urzędu, przed upływem terminu, o którym mowa w ust. 4, wydać zaświadczenie o braku podstaw do wniesienia sprzeciwu. Wydanie zaświadczenia wyłącza możliwość wniesienia sprzeciwu, o którym mowa w ust. 4, oraz uprawnia zgłaszającego do rozpoczęcia eksploatacji instalacji.
 
-4c. Do rozpoczęcia eksploatacji instalacji lub urządzenia, o którym mowa w art. 122a ust. 1, zmienionego w sposób istotny lub będącego przenośnym wolnostojącym masztem antenowym w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418) można przystąpić bezpośrednio po doręczeniu zgłoszenia, o którym mowa w ust. 1. W przypadku gdy organ właściwy do przyjęcia zgłoszenia w terminie 30 dni od dnia doręczenia zgłoszenia wniesie sprzeciw w drodze decyzji w zakresie, o którym mowa w ust. 4a, prowadzący tę instalację lub użytkownik tego urządzenia wstrzymuje jego eksploatację.
+4c. Do rozpoczęcia eksploatacji instalacji lub urządzenia, o którym mowa w art. 122a ust. 1, zmienionego w sposób istotny lub będącego przenośnym wolnostojącym masztem antenowym w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161) można przystąpić bezpośrednio po doręczeniu zgłoszenia, o którym mowa w ust. 1. W przypadku gdy organ właściwy do przyjęcia zgłoszenia w terminie 30 dni od dnia doręczenia zgłoszenia wniesie sprzeciw w drodze decyzji w zakresie, o którym mowa w ust. 4a, prowadzący tę instalację lub użytkownik tego urządzenia wstrzymuje jego eksploatację.
 
 5. Instalację, o której mowa w ust. 1, objętą obowiązkiem zgłoszenia w okresie, gdy jest już ona eksploatowana, prowadzący ją jest obowiązany zgłosić w terminie 6 miesięcy od dnia, w którym została ona objęta tym obowiązkiem.
 
@@ -2444,7 +2462,7 @@ source: pdf
 
 - **2)** dokonać ponownego zgłoszenia instalacji, jeżeli zmiana wprowadzona w instalacji ma charakter istotnej zmiany lub w przypadku nierozpoczęcia eksploatacji instalacji przed upływem 12 miesięcy od dnia upływu terminu do wniesienia sprzeciwu, o którym mowa w ust. 4, albo od dnia wydania zaświadczenia, o którym mowa w ust. 4b.
 
-6a. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, prowadzący instalację jest obowiązany do przechowywania:
+6a. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w ust. 1, prowadzący instalację jest obowiązany do przechowywania:
 
 - **1)** informacji, o których mowa w ust. 6 pkt 1 i art. 152a ust. 1 pkt 1, oraz decyzji, o której mowa w art. 154 ust. 1a – przez okres eksploatacji źródła spalania paliw;
 - **2)** informacji lub dokumentów dotyczących:
@@ -2474,10 +2492,11 @@ source: pdf
 
 **Art. 152a.**
 
-1. Organ właściwy do przyjęcia zgłoszenia, w terminie 30 dni od dnia doręczenia zgłoszenia dotyczącego źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3:
+1. Organ właściwy do przyjęcia zgłoszenia, w terminie 30 dni od dnia doręczenia zgłoszenia dotyczącego źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3:
 
 - **1)** informuje w formie pisemnej prowadzącego instalację o przyjęciu zgłoszenia oraz wszczyna postępowanie o wydanie decyzji, o której mowa w art. 154 ust. 1a;
-- **2)** przekazuje w postaci elektronicznej informacje, o których mowa w art. 152 ust. 2 pkt 1 i 2 oraz ust. 2b, a także wynikające z oświadczenia, o którym mowa w art. 152 ust. 2c, do Krajowego ośrodka bilansowania i zarządzania emisjami, o którym mowa w art. 3 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2022 r. poz. 673 oraz z 2024 r. poz. 834 i 1940).
+- **2)** przekazuje w postaci elektronicznej informacje, o których mowa w art. 152 ust. 2 pkt 1 i 2 oraz ust. 2b, a także wynikające z oświadczenia, o którym mowa w art. 152 ust. 2c, do Krajowego ośrodka bilansowania i zarządzania emisjami, o którym mowa w art. 3 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526 i
+- **1157)** .
 
 2. W przypadku instalacji nowo zbudowanej lub zmienionej w sposób istotny termin, o którym mowa w ust. 1, jest liczony od upływu terminu do wniesienia sprzeciwu, o którym mowa w art. 152 ust. 4.
 
@@ -2492,9 +2511,9 @@ source: pdf
 - **3)** sprzeciw, o którym mowa w art. 152 ust. 4 lub 4c, a w przypadku jego braku zaświadczenie, o którym mowa w art. 152 ust. 4b;
 - **4)** uwagi, o których mowa w ust. 3, oraz odpowiedzi na wniesione uwagi, o których mowa w ust. 6.
 
-2. Informacje, o których mowa w ust. 1, udostępnia się nie później niż w terminie 3 dni roboczych od dnia dokonania zgłoszenia, przedłożenia informacji, wniesienia sprzeciwu, upływu terminu do wniesienia sprzeciwu, wydania zaświadczenia, wniesienia uwag oraz odpowiedzi na uwagi.
+2. Informacje, o których mowa w ust. 1, udostępnia się niepóźniej niż w terminie 3 dni roboczych od dnia dokonania zgłoszenia, przedłożenia informacji, wniesienia sprzeciwu, upływu terminu do wniesienia sprzeciwu, wydania zaświadczenia, wniesienia uwag oraz odpowiedzi na uwagi.
 
-3. Organizacja pozarządowa w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940) prowadząca działalność w zakresie, o którym mowa w art. 4 ust. 1 pkt 6 lub 18 tej ustawy, lub osoba zamieszkała w gminie, na terenie której ma być lub jest eksploatowana instalacja, o której mowa w ust. 1, może wnieść do organu ochrony środowiska właściwego do przyjęcia zgłoszenia uwagi dotyczące okoliczności, o których mowa w art. 152 ust. 4a, wraz z ich szczegółowym uzasadnieniem uprawdopodabniającym zasadność ich wniesienia.
+3. Organizacja pozarządowa w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) prowadząca działalność w zakresie, o którym mowa w art. 4 ust. 1 pkt 6 lub 18 tej ustawy, lub osoba zamieszkała w gminie, na terenie której ma być lub jest eksploatowana instalacja, o której mowa w ust. 1, może wnieść do organu ochrony środowiska właściwego do przyjęcia zgłoszenia uwagi dotyczące okoliczności, o których mowa w art. 152 ust. 4a, wraz z ich szczegółowym uzasadnieniem uprawdopodabniającym zasadność ich wniesienia.
 
 4. Uwagi, o których mowa w ust. 3, wnosi się w terminie 14 dni od dnia udostępnienia zgłoszenia lub informacji, o których mowa w ust. 1 pkt 1 i 2.
 
@@ -2522,7 +2541,7 @@ source: pdf
 
 1. Organ ochrony środowiska może ustalić, w drodze decyzji, wymagania w zakresie ochrony środowiska dotyczące eksploatacji instalacji, z której emisja nie wymaga pozwolenia, o ile jest to uzasadnione koniecznością ochrony środowiska.
 
-1a. W przypadku instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1, której częścią jest źródło spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, organ właściwy do przyjęcia zgłoszenia ustala, w drodze decyzji, wymagania w zakresie ochrony środowiska dotyczące eksploatacji tej instalacji, w szczególności warunki i wielkości emisji.
+1a. W przypadku instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1, której częścią jest źródło spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, organ właściwy do przyjęcia zgłoszenia ustala, w drodze decyzji, wymagania w zakresie ochrony środowiska dotyczące eksploatacji tej instalacji, w szczególności warunki i wielkości emisji.
 
 2. Do decyzji, o których mowa w ust. 1 i 1a, przepisy art. 188 stosuje się odpowiednio.
 
@@ -2556,9 +2575,9 @@ source: pdf
 
 2. Źródłem spalania paliw jest także zespół dwóch lub większej liczby źródeł spalania paliw, o których mowa w ust. 1 pkt 7, dla których standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, w przypadkach gdy:
 
-- **1)** gazy odlotowe z tych źródeł spalania paliw są odprowadzane do powietrza przez wspólny komin i całkowita nominalna moc cieplna jest nie mniejsza niż 50 MW; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spalania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych tych części źródła spalania paliw, których nominalna moc cieplna jest nie mniejsza niż 15 MW (pierwsza zasada łączenia);
-- **2)** dwa lub więcej źródeł spalania paliw, dla których pierwsze pozwolenie na budowę wydano po dniu 30 czerwca 1987 r., lub dla których wniosek o wydanie takiego pozwolenia został złożony po tym dniu, i dla których całkowita nominalna moc cieplna jest nie mniejsza niż 50 MW, zostały zainstalowane w taki sposób, że uwzględniając parametry techniczne i czynniki ekonomiczne, ich gazy odlotowe mogłyby być, w ocenie organu właściwego do wydania pozwolenia, odprowadzane przez wspólny komin; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spa-lania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych tych części źródła spalania paliw, których nominalna moc cieplna jest nie mniejsza niż 15 MW (druga zasada łączenia);
-- **3)** dwa lub więcej źródeł spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, oddanych do użytkowania po dniu 19 grudnia 2018 r., a jeżeli pozwolenie na ich budowę wydano po dniu 18 grudnia 2017 r. – oddanych do użytkowania po dniu 20 grudnia 2018 r., do których nie ma zastosowania pkt 1 albo 2, i które odprowadzają gazy odlotowe przez wspólny komin lub zostały zainstalowane w taki sposób, że uwzględniając parametry techniczne i czynniki ekonomiczne, ich gazy odlotowe mogłyby być, w ocenie organu właściwego do wydania pozwolenia lub przyjęcia zgłoszenia, odprowadzane przez wspólny komin; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spalania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych poszczególnych części, przy czym w przypadku, gdy suma ta wynosi nie mniej niż 50 MW, przyjmuje się, że całkowita nominalna moc cieplna źródła nie osiąga wartości 50 MW (trzecia zasada łączenia).
+- **1)** gazy odlotowe z tych źródeł spalania paliw są odprowadzane do powietrza przez wspólny komin i całkowita nominalna moc cieplna jest niemniejsza niż 50 MW; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spalania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych tych części źródła spalania paliw, których nominalna moc cieplna jest niemniejsza niż 15 MW (pierwsza zasada łączenia);
+- **2)** dwa lub więcej źródeł spalania paliw, dla których pierwsze pozwolenie na budowę wydano po dniu 30 czerwca 1987 r., lub dla których wniosek o wydanie takiego pozwolenia został złożony po tym dniu, i dla których całkowita nominalna moc cieplna jest niemniejsza niż 50 MW, zostały zainstalowane w taki sposób, że uwzględniając parametry techniczne i czynniki ekonomiczne, ich gazy odlotowe mogłyby być, w ocenie organu właściwego do wydania pozwolenia, odprowadzane przez wspólny komin; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spa-lania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych tych części źródła spalania paliw, których nominalna moc cieplna jest niemniejsza niż 15 MW (druga zasada łączenia);
+- **3)** dwa lub więcej źródeł spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, oddanych do użytkowania po dniu 19 grudnia 2018 r., a jeżeli pozwolenie na ich budowę wydano po dniu 18 grudnia 2017 r. – oddanych do użytkowania po dniu 20 grudnia 2018 r., do których nie ma zastosowania pkt 1 albo 2, i które odprowadzają gazy odlotowe przez wspólny komin lub zostały zainstalowane w taki sposób, że uwzględniając parametry techniczne i czynniki ekonomiczne, ich gazy odlotowe mogłyby być, w ocenie organu właściwego do wydania pozwolenia lub przyjęcia zgłoszenia, odprowadzane przez wspólny komin; w takim przypadku zespół źródeł spalania paliw uważa się za jedno źródło spalania paliw złożone z dwóch lub większej liczby części, którego całkowita nominalna moc cieplna stanowi sumę nominalnych mocy cieplnych poszczególnych części, przy czym w przypadku, gdy suma ta wynosi niemniej niż 50 MW, przyjmuje się, że całkowita nominalna moc cieplna źródła nie osiąga wartości 50 MW (trzecia zasada łączenia).
 
 #### Rozdział 2 Substancje
 
@@ -2603,9 +2622,7 @@ source: pdf
 
 2. Wykorzystujący substancje stwarzające szczególne zagrożenie dla środowiska jest obowiązany do dokumentowania rodzaju, ilości i miejsc ich występowania oraz sposobu ich eliminowania.
 
-3. Wykorzystujący substancje stwarzające szczególne zagrożenie dla środowiska powinien okresowo przedkładać marszałkowi województwa informacje o rodzaju, ilości i miejscach ich występowania, z zastrzeżeniem ust. 4–
-
-6.
+3. Wykorzystujący substancje stwarzające szczególne zagrożenie dla środowiska powinien okresowo przedkładać marszałkowi województwa informacje o rodzaju, ilości i miejscach ich występowania, z zastrzeżeniem ust. 4–6.
 
 4. Osoby fizyczne niebędące przedsiębiorcami przedkładają informacje o rodzaju, ilości i miejscach występowania substancji stwarzających szczególne zagrożenie dla środowiska w formie uproszczonej; w tym przypadku przepisów ust. 2 nie stosuje się.
 
@@ -2739,13 +2756,13 @@ source: pdf
 
 **Art. 168b.**
 
-1. Kontrolę spełniania przez wprowadzony do obrotu kocioł na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW wymagań określonych w przepisach wydanych na podstawie art. 169 ust. 1 prowadzą właściwe organy Inspekcji Handlowej na zasadach określonych w przepisach ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2025 r. poz. 229).
+1. Kontrolę spełniania przez wprowadzony do obrotu kocioł na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW wymagań określonych w przepisach wydanych na podstawie art. 169 ust. 1 prowadzą właściwe organy Inspekcji Handlowej na zasadach określonych w przepisach ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2026 r. poz. 656).
 
 2. Organy, o których mowa w ust. 1, przekazują do Prezesa Urzędu Ochrony Konkurencji i Konsumentów wyniki przeprowadzonych kontroli zawierające następujące dane:
 
 - **1)** liczbę przeprowadzonych kontroli;
 - **2)** liczbę skontrolowanych podmiotów;
-- **3)** liczbę skontrolowanych kotłów na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW;
+- **3)** liczbę skontrolowanych kotłów na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW;
 - **4)** liczbę i rodzaj stwierdzonych nieprawidłowości;
 - **5)** liczbę wydanych zaleceń pokontrolnych oraz liczbę i wartość nałożonych administracyjnych kar pieniężnych.
 
@@ -2825,14 +2842,14 @@ source: pdf
 - **1)** zgodnie z prawem wyprodukowane lub dopuszczone do obrotu w innym państwie członkowskim Unii Europejskiej albo w Republice Turcji;
 - **2)** zgodnie z prawem wyprodukowane w państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) będącym stroną umowy o Europejskim Obszarze Gospodarczym.
 
-2. Uwzględniając potrzebę ograniczania negatywnego wpływu na środowisko oraz zdrowie i życie ludzi, przepisu ust. 1 nie stosuje się do kotłów na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW, które nie spełniają wymagań określonych w przepisach wydanych na podstawie art. 169 ust. 1.
+2. Uwzględniając potrzebę ograniczania negatywnego wpływu na środowisko oraz zdrowie i życie ludzi, przepisu ust. 1 nie stosuje się do kotłów na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW, które nie spełniają wymagań określonych w przepisach wydanych na podstawie art. 169 ust. 1.
 
 **Art. 172.** Opakowania powinny spełniać wymagania ochrony środowiska określone w przepisach odrębnych.
 
 **Art. 172a.** Ilekroć w niniejszym rozdziale jest mowa o:
 
-- **1)** kotle na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW – rozumie się przez to kocioł na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW, w tym kocioł wchodzący w skład zestawów zawiera-jących kocioł na paliwo stałe, ogrzewacze dodatkowe, regulatory temperatury i urządzenia słoneczne, o którym mowa w art. 1 ust. 2 lit. a i d rozporządzenia Komisji (UE) 2015/1189 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla kotłów na paliwo stałe (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 193 z 21.07.2015, str. 100, z późn. zm. ), z wyłączeniem kotła o znamionowej mocy cieplnej większej niż 100 kW z ręcznym zasilaniem balotami słomy;
-- **2)** wprowadzeniu do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW – rozumie się przez to każde rozporządzenie kotłem na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW na terytorium Rzeczypospolitej Polskiej przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej, w tym najem oraz sprzedaż za pomocą środków porozumiewania się na odległość, w ramach prowadzonej działalności gospodarczej lub realizowane w innej formie niż w ramach prowadzonej działalności gospodarczej.
+- **1)** kotle na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW – rozumie się przez to kocioł na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW, w tym kocioł wchodzący w skład zestawów zawierających kocioł na paliwo stałe, ogrzewacze dodatkowe, regulatory temperatury i urządzenia słoneczne, o którym mowa w art. 1 ust. 2 lit. a i d rozporządzenia Komisji (UE) 2015/1189 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla kotłów na paliwo stałe (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 193 z 21.07.2015, str. 100, z późn. zm. ), z wy-łączeniem kotła o znamionowej mocy cieplnej większej niż 100 kW z ręcznym zasilaniem balotami słomy;
+- **2)** wprowadzeniu do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW – rozumie się przez to każde rozporządzenie kotłem na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW na terytorium Rzeczypospolitej Polskiej przez dokonanie jakiejkolwiek czynności prawnej lub faktycznej, w tym najem oraz sprzedaż za pomocą środków porozumiewania się na odległość, w ramach prowadzonej działalności gospodarczej lub realizowane w innej formie niż w ramach prowadzonej działalności gospodarczej.
 
 ### DZIAŁ III Drogi, linie kolejowe, linie tramwajowe, lotniska oraz porty
 
@@ -2995,7 +3012,7 @@ source: pdf
 
 4. W przypadku postanowienia komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej negatywnie opiniującego spełnienie wymagań określonych w przepisach o ochronie przeciwpożarowej oraz zgodność z warunkami ochrony przeciwpożarowej, o których mowa w operacie przeciwpożarowym, o którym mowa w art. 42 ust. 4b pkt 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, wraz z postanowieniem, o którym mowa w art. 42 ust. 4c tej ustawy, właściwy organ odmawia wydania pozwolenia na wytwarzanie odpadów.
 
-5. Do kontroli, o których mowa w ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 1443, 1473, 1717, 1871 i 1907) dotyczące czynności kontrolno-rozpoznawczych.
+5. Do kontroli, o których mowa w ust. 1, stosuje się odpowiednio przepisy ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646, 821 i 1123) dotyczące czynności kontrolno-rozpoznawczych.
 
 6. Przepisów dotyczących przeprowadzania kontroli przez komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej oraz wykonania operatu przeciwpożarowego, o którym mowa w art. 42 ust. 4b pkt 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, nie stosuje się w przypadku pozwoleń na wytwarzanie odpadów, które dotyczą wyłącznie odpadów niepalnych.
 
@@ -3043,7 +3060,7 @@ source: pdf
 - **5)** opis dalszego sposobu gospodarowania odpadami, z uwzględnieniem zbierania, transportu, odzysku i unieszkodliwiania odpadów;
 - **6)** wskazanie miejsca i sposobu oraz rodzajów magazynowanych odpadów.
 
-2c. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, wniosek o wydanie pozwolenia zawiera dodatkowo informacje o:
+2c. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, wniosek o wydanie pozwolenia zawiera dodatkowo informacje o:
 
 - **1)** sektorze, w którym działa dane źródło spalania paliw lub zakład, w którym to źródło jest eksploatowane (kod Polskiej Klasyfikacji Działalności);
 - **2)** numerze REGON prowadzącego instalację;
@@ -3054,12 +3071,12 @@ source: pdf
 - **7)** dacie oddania źródła spalania paliw do użytkowania, a jeżeli ta data nie jest znana – dowód na to, że użytkowanie źródła spalania paliw rozpoczęto przed dniem 20 grudnia 2018 r. albo po dniu 19 grudnia 2018 r.;
 - **8)** przewidywanym czasie użytkowania źródła spalania paliw w ciągu roku oraz przewidywanym średnim obciążeniu podczas użytkowania wyrażonym w procentach.
 
-2d. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, którego czas użytkowania liczony jako średnia krocząca:
+2d. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, którego czas użytkowania liczony jako średnia krocząca:
 
-- **1)** z pięciu lat – dla źródła spalania paliw oddanego do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r., oddanego do użytkowania nie później niż w dniu 20 grudnia 2018 r. – wynosi nie więcej niż 500 godzin w ciągu roku, a jeżeli jest to źródło służące wyłącznie do wytwarzania ciepła w razie wystąpienia nadzwyczajnie niskich temperatur, nie więcej niż 1000 godzin w ciągu roku,
-- **2)** z trzech lat – dla źródła spalania paliw oddanego do użytkowania po dniu 19 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano po dniu 18 grudnia 2017 r., oddanego do użytkowania po dniu 20 grudnia 2018 r. – wynosi nie więcej niż 500 godzin w ciągu roku – do wniosku o wydanie pozwolenia należy dołączyć oświadczenie o nieprzekraczaniu tego czasu użytkowania.
+- **1)** z pięciu lat – dla źródła spalania paliw oddanego do użytkowania przed dniem 20 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano przed dniem 19 grudnia 2017 r., oddanego do użytkowania niepóźniej niż w dniu 20 grudnia 2018 r. – wynosi niewięcej niż 500 godzin w ciągu roku, a jeżeli jest to źródło służące wyłącznie do wytwarzania ciepła w razie wystąpienia nadzwyczajnie niskich temperatur, niewięcej niż 1000 godzin w ciągu roku,
+- **2)** z trzech lat – dla źródła spalania paliw oddanego do użytkowania po dniu 19 grudnia 2018 r., a w przypadku gdy pozwolenie na budowę źródła wydano po dniu 18 grudnia 2017 r., oddanego do użytkowania po dniu 20 grudnia 2018 r. – wynosi niewięcej niż 500 godzin w ciągu roku – do wniosku o wydanie pozwolenia należy dołączyć oświadczenie o nieprzekraczaniu tego czasu użytkowania.
 
-2e. W przypadku źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, prowadzący instalację jest obowiązany do przechowywania:
+2e. W przypadku źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, prowadzący instalację jest obowiązany do przechowywania:
 
 - **1)** decyzji w sprawie wydania i zmiany pozwolenia – przez okres, na jaki zostało wydane pozwolenie;
 - **2)** informacji lub dokumentów dotyczących:
@@ -3083,9 +3100,9 @@ source: pdf
 - **4)** (uchylony)
 - **5)** w przypadku pozwolenia na wytwarzanie odpadów – operat przeciwpożarowy spełniający wymagania określone w art. 42 ust. 4b pkt 1 ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **6)** postanowienie, o którym mowa w art. 42 ust. 4c ustawy z dnia 14 grudnia 2012 r. o odpadach;
-- **7)** zaświadczenie o niekaralności prowadzącego instalację:
+- **7)** zaświadczenie o niekaralności prowadzącego instalację: z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) – w przypadku pozwolenia na wytwarzanie odpadów.
     - **a)** za przestępstwa przeciwko środowisku,
-    - **b)** będącego osobą fizyczną albo wspólnika, prokurenta, członka rady nadzorczej lub członka zarządu prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej za przestępstwa, o których mowa w art. 163, art. 164 lub art. 168 w związku z art. 163 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383) – w przypadku pozwolenia na wytwarzanie odpadów.
+    - **b)** będącego osobą fizyczną albo wspólnika, prokurenta, członka rady nadzorczej lub członka zarządu prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej za przestępstwa, o których mowa w art. 163, art. 164 lub art. 168 w związku z art. 163 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U.
 
 4a. Do wniosku o wydanie pozwolenia dla prowadzącego zakład recyklingu statków należy dołączyć informacje oraz zaświadczenie, o których mowa w art. 102a ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach.
 
@@ -3117,7 +3134,7 @@ source: pdf
 - **6)** eksploatacja instalacji położonej w granicach strefy przemysłowej powodowałaby naruszenie ustaleń zawartych w uchwale o jej utworzeniu;
 - **7)** instalacja komunalna nie spełnia wymagań ochrony środowiska lub wymagań określonych dla takiej instalacji;
 - **8)** prowadzący instalację będący osobą fizyczną albo wspólnik, prokurent, członek zarządu lub członek rady nadzorczej prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej został skazany prawomocnym wyrokiem sądu za przestępstwa przeciwko środowisku;
-- **9)** wobec prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej prawomocnie orzeczono karę pieniężną za przestępstwa przeciwko środowisku na podstawie przepisów ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2024 r. poz. 1822);
+- **9)** wobec prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej prawomocnie orzeczono karę pieniężną za przestępstwa przeciwko środowisku na podstawie przepisów ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2024 r. poz. 1822 oraz z 2026 r. poz. 516);
 - **10)** prowadzący instalację będący osobą fizyczną albo wspólnik, prokurent, członek zarządu lub członek rady nadzorczej prowadzącego instalację będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej został skazany prawomocnym wyrokiem sądu za przestępstwa, o których mowa w art. 163, art. 164 lub art. 168 w związku z art. 163 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
 
 2. Przepisy ust. 1 stosuje się odpowiednio do odmowy przedłużenia pozwolenia dla prowadzącego zakład recyklingu statków.
@@ -3144,16 +3161,16 @@ source: pdf
 
 **Art. 188.**
 
-1. Pozwolenie jest wydawane na czas oznaczony, nie dłuższy niż 10 lat, z wyjątkiem pozwolenia zintegrowanego, które jest wydawane na czas nieoznaczony. Na wniosek prowadzącego instalację pozwolenie zintegrowane może być wydane na czas oznaczony.
+1. Pozwolenie jest wydawane na czas oznaczony, niedłuższy niż 10 lat, z wyjątkiem pozwolenia zintegrowanego, które jest wydawane na czas nieoznaczony. Na wniosek prowadzącego instalację pozwolenie zintegrowane może być wydane na czas oznaczony.
 
-1a. Pozwolenie na wytwarzanie odpadów dla prowadzącego zakład recyklingu statków oraz pozwolenie zintegrowane dla prowadzącego zakład recyklingu statków wydaje się na czas oznaczony, nie dłuższy niż 5 lat.
+1a. Pozwolenie na wytwarzanie odpadów dla prowadzącego zakład recyklingu statków oraz pozwolenie zintegrowane dla prowadzącego zakład recyklingu statków wydaje się na czas oznaczony, niedłuższy niż 5 lat.
 
-1b. Pozwolenia, o których mowa w ust. 1a, mogą być przedłużone na czas oznaczony, nie dłuższy niż kolejne 5 lat.
+1b. Pozwolenia, o których mowa w ust. 1a, mogą być przedłużone na czas oznaczony, niedłuższy niż kolejne 5 lat.
 
 2. Pozwolenie określa:
 
 - **1)** rodzaj i parametry instalacji istotne z punktu widzenia przeciwdziałania zanieczyszczeniom;
-- **2)** wielkość dopuszczalnej emisji w warunkach normalnego funkcjonowania instalacji, nie większą niż wynikająca z prawidłowej eksploatacji instalacji, dla poszczególnych wariantów funkcjonowania;
+- **2)** wielkość dopuszczalnej emisji w warunkach normalnego funkcjonowania instalacji, niewiększą niż wynikająca z prawidłowej eksploatacji instalacji, dla poszczególnych wariantów funkcjonowania;
 - **3)** maksymalny dopuszczalny czas utrzymywania się uzasadnionych technologicznie warunków eksploatacyjnych odbiegających od normalnych, w szczególności w przypadku rozruchu i wyłączania instalacji, a także warunki lub parametry charakteryzujące pracę instalacji, określające moment zakończenia rozruchu i moment rozpoczęcia wyłączania instalacji oraz warunki wprowadzania do środowiska substancji lub energii w takich przypadkach;
 - **4)** jeżeli ma to wpływ na określenie wymagań ochrony środowiska:
     - **a)** wymagany termin zakończenia eksploatacji instalacji,
@@ -3191,7 +3208,7 @@ source: pdf
 
 5. Dodatkowe wymagania dotyczące pozwolenia określają przepisy art. 211 i art. 224.
 
-**Art. 188a.** Organ właściwy do wydania pozwolenia, w terminie 30 dni od dnia, w którym ostateczna stała się decyzja o wydaniu albo zmianie pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, dotyczącego źródła spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, przekazuje w postaci elektronicznej informacje, o których mowa w art. 184 ust. 2 pkt 1 i 2 oraz ust. 2c, a także wynikające z oświadczenia, o którym mowa w art. 184 ust. 2d, do Krajowego ośrodka bilansowania i zarządzania emisjami.
+**Art. 188a.** Organ właściwy do wydania pozwolenia, w terminie 30 dni od dnia, w którym ostateczna stała się decyzja o wydaniu albo zmianie pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego, dotyczącego źródła spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla którego standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3, przekazuje w postaci elektronicznej informacje, o których mowa w art. 184 ust. 2 pkt 1 i 2 oraz ust. 2c, a także wynikające z oświadczenia, o którym mowa w art. 184 ust. 2d, do Krajowego ośrodka bilansowania i zarządzania emisjami.
 
 **Art. 189.**
 
@@ -3224,7 +3241,7 @@ source: pdf
 
 1a. (uchylony) 1b. W przypadku, o którym mowa w art. 191a, pozwolenie wygasa, jeżeli prowadzący instalację nie rozpoczął działalności objętej pozwoleniem w terminie dwóch lat od określonego w pozwoleniu dnia, od którego jest dopuszczalna emisja.
 
-1c. W okresie do dnia 31 grudnia 2026 r. pozwolenie, o którym mowa w art. 180a, nie wygasa, jeżeli posiadacz odpadów w terminie nie później niż trzy miesiące przed upływem czasu, na jaki zostało wydane to pozwolenie, złoży wniosek o wydanie nowego pozwolenia na wytwarzanie odpadów.
+1c. W okresie do dnia 31 grudnia 2026 r. pozwolenie, o którym mowa w art. 180a, nie wygasa, jeżeli posiadacz odpadów w terminie niepóźniej niż trzy miesiące przed upływem czasu, na jaki zostało wydane to pozwolenie, złoży wniosek o wydanie nowego pozwolenia na wytwarzanie odpadów.
 
 1d. Dotychczasowe pozwolenie, o którym mowa w art. 180a, wygasa w dniu następującym po dniu, w którym:
 
@@ -3239,7 +3256,7 @@ source: pdf
 
 4. (uchylony)
 
-5. Pozwolenie nie wygasa, jeżeli nastąpiło przejęcie praw i obowiązków, o którym mowa w art. 189, albo przejęcie na podstawie innych przepisów, praw i obowiązków wynikających z decyzji, w tym w szczególności przepisów tytułu IV ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), w przypadku łączenia, podziału lub przekształcania spółek handlowych, albo przepisów ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2024 r. poz. 1198 i 1925).
+5. Pozwolenie nie wygasa, jeżeli nastąpiło przejęcie praw i obowiązków, o którym mowa w art. 189, albo przejęcie na podstawie innych przepisów, praw i obowiązków wynikających z decyzji, w tym w szczególności przepisów tytułu IV ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644), w przypadku łączenia, podziału lub przekształcania spółek handlowych, albo przepisów ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2026 r. poz. 809).
 
 **Art. 194.**
 
@@ -3486,7 +3503,7 @@ source: pdf
 
 **Art. 211a.**
 
-1. W celu prowadzenia badań nad nową techniką organ właściwy do wydania pozwolenia może, na wniosek prowadzącego instalację, wydać pozwolenie zintegrowane, określając wariant funkcjonowania instalacji zawierający dopuszczalne wielkości emisji przekraczające graniczne wielkości emisyjne oraz zezwalając na odstąpienie od wymagań ochrony środowiska wynikających z najlepszych dostępnych technik, na łączny czas nie dłuższy niż 30 miesięcy.
+1. W celu prowadzenia badań nad nową techniką organ właściwy do wydania pozwolenia może, na wniosek prowadzącego instalację, wydać pozwolenie zintegrowane, określając wariant funkcjonowania instalacji zawierający dopuszczalne wielkości emisji przekraczające graniczne wielkości emisyjne oraz zezwalając na odstąpienie od wymagań ochrony środowiska wynikających z najlepszych dostępnych technik, na łączny czas niedłuższy niż 30 miesięcy.
 
 2. Przez nową technikę, o której mowa w ust. 1, rozumie się nową technikę w działalności przemysłowej, której zastosowanie mogłoby zapewnić wyższy lub co najmniej ten sam poziom ochrony środowiska i większą oszczędność kosztów niż obecnie istniejące najlepsze dostępne techniki, o ile będzie ona mogła mieć zastosowanie na skalę przemysłową.
 
@@ -3514,7 +3531,7 @@ source: pdf
 
 3. Ustalając warunki przetargu na wykonanie zadań, minister uwzględnia wymagania, o których mowa w ust. 1, a także konieczność zapewnienia przez wybrany podmiot bezpieczeństwa powierzonych oraz sporządzonych w związku z wykonywaniem zadań dokumentów i baz danych.
 
-4. Informacja o zawarciu umowy zlecającej wykonywanie zadań, jej wypowiedzeniu albo wygaśnięciu jest publikowana, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” nie później niż na 60 dni przed terminem odpowiednio wejścia w życie umowy, jej wypowiedzenia albo wygaśnięcia.
+4. Informacja o zawarciu umowy zlecającej wykonywanie zadań, jej wypowiedzeniu albo wygaśnięciu jest publikowana, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” niepóźniej niż na 60 dni przed terminem odpowiednio wejścia w życie umowy, jej wypowiedzenia albo wygaśnięcia.
 
 5. W obwieszczeniu, o którym mowa w ust. 4, podaje się do wiadomości:
 
@@ -3531,7 +3548,7 @@ source: pdf
 
 1. Przed dokonaniem zmiany w instalacji objętej pozwoleniem zintegrowanym, polegającej na zmianie sposobu funkcjonowania instalacji lub jej rozbudowie, która może mieć wpływ na środowisko, prowadzący instalację jest obowiązany poinformować o planowanych zmianach organ właściwy do wydania pozwolenia lub złożyć wniosek o zmianę pozwolenia zintegrowanego.
 
-2. Jeżeli organ, o którym mowa w ust. 1, stwierdzi, że planowana zmiana w instalacji wymaga zmiany niektórych warunków wydanego pozwolenia zintegrowanego, informuje, w terminie 30 dni od dnia otrzymania informacji, prowa-dzącego instalację o konieczności złożenia wniosku o zmianę pozwolenia zintegrowanego. W takim przypadku organ stwierdza, czy planowana zmiana ma charakter istotnej zmiany.
+2. Jeżeli organ, o którym mowa w ust. 1, stwierdzi, że planowana zmiana w instalacji wymaga zmiany niektórych warunków wydanego pozwolenia zintegrowanego, informuje, w terminie 30 dni od dnia otrzymania informacji, prowadzącego instalację o konieczności złożenia wniosku o zmianę pozwolenia zintegrowanego. W takim przypadku organ stwierdza, czy planowana zmiana ma charakter istotnej zmiany.
 
 3. Zmianę w instalacji uważa się za istotną w szczególności, gdy zwiększana skala działalności wynikająca z tej zmiany, sama w sobie, kwalifikowałaby ją jako instalację, o której mowa w przepisach wydanych na podstawie art. 201 ust. 2.
 
@@ -3541,7 +3558,7 @@ source: pdf
 
 **Art. 215.**
 
-1. Organ właściwy do wydania pozwolenia dokonuje analizy warunków pozwolenia zintegrowanego niezwłocznie po publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT odnoszących się do głównej działalności danej instalacji, lecz nie później niż w terminie 6 miesięcy od dnia publikacji.
+1. Organ właściwy do wydania pozwolenia dokonuje analizy warunków pozwolenia zintegrowanego niezwłocznie po publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT odnoszących się do głównej działalności danej instalacji, lecz niepóźniej niż w terminie 6 miesięcy od dnia publikacji.
 
 2. Organ właściwy do wydania pozwolenia informuje prowadzącego instalację o rozpoczęciu analizy, a w trakcie jej przeprowadzania:
 
@@ -3553,10 +3570,10 @@ source: pdf
 
 4. W przypadku gdy analiza dokonana na podstawie ust. 1 wykazała konieczność zmiany pozwolenia zintegrowanego, organ właściwy do wydania pozwolenia niezwłocznie:
 
-- **1)** przekazuje prowadzącemu instalację informację o konieczności dostosowania instalacji, w terminie nie dłuższym niż 4 lata od dnia publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT, do wymagań określonych w konkluzjach BAT;
+- **1)** przekazuje prowadzącemu instalację informację o konieczności dostosowania instalacji, w terminie niedłuższym niż 4 lata od dnia publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT, do wymagań określonych w konkluzjach BAT;
 - **2)** wzywa prowadzącego instalację do wystąpienia z wnioskiem o zmianę pozwolenia w terminie roku od dnia doręczenia wezwania, określając zakres tego wniosku mający związek ze zmianami wynikającymi z dokonanej analizy.
 
-5. W decyzji o zmianie pozwolenia wydanej na wniosek, o którym mowa w ust. 4 pkt 2, organ właściwy do wydania pozwolenia określa termin, nie dłuższy niż 4 lata od dnia publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT, dostosowania instalacji do nowych wymagań określonych w tej decyzji.
+5. W decyzji o zmianie pozwolenia wydanej na wniosek, o którym mowa w ust. 4 pkt 2, organ właściwy do wydania pozwolenia określa termin, niedłuższy niż 4 lata od dnia publikacji w Dzienniku Urzędowym Unii Europejskiej konkluzji BAT, dostosowania instalacji do nowych wymagań określonych w tej decyzji.
 
 6. Udzielając odstępstwa, o którym mowa w art. 204 ust. 2, organ właściwy do wydania pozwolenia może określić późniejszy termin dostosowania instalacji do nowych wymagań.
 
@@ -3607,7 +3624,7 @@ source: pdf
 
 1. Przed przystąpieniem do zakończenia eksploatacji instalacji, dla której wymagany był raport początkowy, prowadzący instalację sporządza i przedkłada organowi właściwemu do wydania pozwolenia raport końcowy o stanie końcowym zanieczyszczenia gleby, ziemi i wód gruntowych na terenie zakładu substancjami powodującymi ryzyko, zwany dalej „raportem końcowym”.
 
-2. Jeżeli prowadzący instalację nie przedłożył raportu końcowego, to w przypadkach, o których mowa w art. 193 ust. 1 pkt 2, 5, 7 i 8, organ właściwy do wydania decyzji stwierdzającej wygaśnięcie pozwolenia zintegrowanego nakłada na dotychczasowego prowadzącego instalację, dla której wymagany był raport początkowy, obowiązek sporządzenia i przed-łożenia raportu końcowego, określając termin wykonania tego obowiązku nie dłuższy niż 12 miesięcy od dnia stwierdzenia wygaśnięcia pozwolenia.
+2. Jeżeli prowadzący instalację nie przedłożył raportu końcowego, to w przypadkach, o których mowa w art. 193 ust. 1 pkt 2, 5, 7 i 8, organ właściwy do wydania decyzji stwierdzającej wygaśnięcie pozwolenia zintegrowanego nakłada na dotychczasowego prowadzącego instalację, dla której wymagany był raport początkowy, obowiązek sporządzenia i przed-łożenia raportu końcowego, określając termin wykonania tego obowiązku niedłuższy niż 12 miesięcy od dnia stwierdzenia wygaśnięcia pozwolenia.
 
 3. Raport końcowy zawiera:
 
@@ -3690,7 +3707,7 @@ source: pdf
 - **1)** w art. 184 ust. 2 pkt 10, powinny zawierać określenie wielkości emisji w zakresie gazów lub pyłów wprowadzanych do powietrza, wyrażonej w kg/h i w Mg/rok, a w przypadku instalacji, dla której są ustalone standardy emisyjne, także w jednostkach, w jakich wyrażone są te standardy;
 - **2)** w art. 184 ust. 2 pkt 16, powinny wskazywać usytuowanie stanowisk do pomiaru wielkości emisji w zakresie gazów lub pyłów wprowadzanych do powietrza oraz proponowany zakres, metodykę i sposób wykonywania tych pomiarów.
 
-3. Minister właściwy do spraw klimatu określi wzór wniosku, o którym mowa w ust. 1, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717).
+3. Minister właściwy do spraw klimatu określi wzór wniosku, o którym mowa w ust. 1, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241).
 
 **Art. 222.**
 
@@ -3788,7 +3805,7 @@ source: pdf
 
 **Art. 229.**
 
-1. Pozwolenie na wprowadzanie do powietrza gazów lub pyłów z instalacji nowo zbudowanej lub zmienionej w sposób istotny jest wykonalne nie wcześniej niż od dnia, w którym:
+1. Pozwolenie na wprowadzanie do powietrza gazów lub pyłów z instalacji nowo zbudowanej lub zmienionej w sposób istotny jest wykonalne niewcześniej niż od dnia, w którym:
 
 - **1)** ostateczne staną się decyzje, o których mowa w ust. 2 – w przypadku gdy innymi instalacjami, o których mowa w art. 225 ust. 1, są instalacje wymagające pozwolenia;
 - **2)** ostateczne staną się decyzje, o których mowa w ust. 3 – w przypadku gdy innymi instalacjami, o których mowa w art. 225 ust. 1, są instalacje niewymagające pozwolenia, które będą eksploatowane po dokonaniu redukcji ilości substancji wprowadzanej do powietrza, dla której standard jakości powietrza został przekroczony;
@@ -3860,7 +3877,7 @@ source: pdf
 
 1. Wojewódzki inspektor ochrony środowiska nakłada na prowadzącego instalację, w drodze decyzji, administracyjną karę pieniężną w przypadku niewypełnienia obowiązku, o którym mowa:
 
-- **1)** w art. 236b ust. 1 pkt 1 – w wysokości 200 zł za każdy dzień opóźnienia, nie więcej jednak niż za 365 dni;
+- **1)** w art. 236b ust. 1 pkt 1 – w wysokości 200 zł za każdy dzień opóźnienia, niewięcej jednak niż za 365 dni;
 - **2)** w art. 236b ust. 1 pkt 2 – w wysokości 5000 zł.
 
 2. W przypadku niezapewnienia przez prowadzącego instalację, wbrew art. 9 ust. 1 rozporządzenia 166/2006, jakości przekazywanych danych, o których mowa w art. 236b ust. 1 pkt 1, wojewódzki inspektor ochrony środowiska nakłada na prowadzącego instalację, w drodze decyzji, administracyjną karę pieniężną w wysokości od 500 zł do 25 000 zł.
@@ -3879,7 +3896,7 @@ source: pdf
 
 1. Krajowy ośrodek bilansowania i zarządzania emisjami prowadzi, w postaci elektronicznej, Rejestr średnich źródeł spalania paliw.
 
-2. W Rejestrze średnich źródeł spalania paliw gromadzi się informacje dotyczące źródeł spalania paliw o nominalnej mocy cieplnej nie mniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla których standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3:
+2. W Rejestrze średnich źródeł spalania paliw gromadzi się informacje dotyczące źródeł spalania paliw o nominalnej mocy cieplnej niemniejszej niż 1 MW i mniejszej niż 50 MW, ustalonej z uwzględnieniem trzeciej zasady łączenia, o której mowa w art. 157a ust. 2 pkt 3, dla których standardy emisyjne są określone w przepisach wydanych na podstawie art. 146 ust. 3:
 
 - **1)** o których mowa w art. 152 ust. 2 pkt 1 i 2 oraz ust. 2b, z wyjątkiem adresu zamieszkania prowadzącego instalację, a także wynikające z oświadczenia, o którym mowa w art. 152 ust. 2c – w przypadku źródła spalania paliw będącego częścią instalacji wymagającej zgłoszenia, o którym mowa w art. 152 ust. 1;
 - **2)** o których mowa w art. 184 ust. 2 pkt 1 i 2 oraz ust. 2c, z wyjątkiem adresu zamieszkania prowadzącego instalację, a także wynikające z oświadczenia, o którym mowa w art. 184 ust. 2d – w przypadku źródła spalania paliw będącego częścią instalacji wymagającej pozwolenia na wprowadzanie gazów lub pyłów do powietrza albo pozwolenia zintegrowanego.
@@ -3943,8 +3960,8 @@ source: pdf
 - **1)** efekcie domina – rozumie się przez to potencjalne oddziaływanie instalacji lub zakładów, których zlokalizowanie może zwiększyć prawdopodobieństwo wystąpienia awarii lub pogłębić jej skutki, w szczególności ze względu na skoncentrowanie posiadanych rodzajów i ilości składowanych substancji niebezpiecznych, a także ze względu na położenie geograficzne;
 - **2)** składowanej substancji niebezpiecznej – rozumie się przez to substancję niebezpieczną pozostającą pod nadzorem zakładu lub przechowywaną na jego terenie;
 - **3)** uruchomieniu zakładu lub jego części – rozumie się przez to moment rozpoczęcia eksploatacji położonych na terenie zakładu instalacji lub urządzeń, w których znajduje się lub może znajdować się substancja niebezpieczna w ilości decydującej o zaliczeniu zakładu do zakładu o zwiększonym ryzyku lub zakładu o dużym ryzyku wystąpienia poważnej awarii przemysłowej;
-- **4)** zakładzie nowym – rozumie się przez to: albo po tej dacie,
-    - **a)** zakład o zwiększonym ryzyku lub zakład o dużym ryzyku wystąpienia poważnej awarii przemysłowej, uruchomiony dnia 1 czerwca 2015 r.
+- **4)** zakładzie nowym – rozumie się przez to:
+    - **a)** zakład o zwiększonym ryzyku lub zakład o dużym ryzyku wystąpienia poważnej awarii przemysłowej, uruchomiony dnia 1 czerwca 2015 r. albo po tej dacie,
     - **b)** zakład niebędący zakładem o zwiększonym ryzyku lub zakładem o dużym ryzyku wystąpienia poważnej awarii przemysłowej lub zakład o zwiększonym ryzyku wystąpienia poważnej awarii przemysłowej, który z dniem 1 czerwca 2015 r. albo po tej dacie staje się zakładem o dużym ryzyku wystąpienia poważnej awarii przemysłowej ze względu na zmiany w instalacjach lub działalności powodujące zmianę w ilości lub rodzaju substancji niebezpiecznych,
     - **c)** zakład niebędący zakładem o zwiększonym ryzyku lub zakładem o dużym ryzyku wystąpienia poważnej awarii przemysłowej lub zakład o dużym ryzyku wystąpienia poważnej awarii przemysłowej, który z dniem 1 czerwca 2015 r. albo po tej dacie staje się zakładem o zwiększonym ryzyku wystąpienia poważnej awarii przemysłowej ze względu na zmiany w instalacjach lub działalności powodujące zmianę w ilości lub rodzaju substancji niebezpiecznych;
 
@@ -3984,7 +4001,7 @@ source: pdf
 
 4. Na wniosek zobowiązanego decyzję ogłoszoną ustnie doręcza się na piśmie niezwłocznie, gdy jest to możliwe; wniosek należy złożyć w terminie 7 dni od ogłoszenia decyzji.
 
-5. W zakresie egzekwowania obowiązków wynikających z decyzji, o której mowa w ust. 1, wojewódzkiemu inspektorowi ochrony środowiska przysługuje uprawnienie egzekwowania ustnych poleceń w granicach określonych ustawą z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132).
+5. W zakresie egzekwowania obowiązków wynikających z decyzji, o której mowa w ust. 1, wojewódzkiemu inspektorowi ochrony środowiska przysługuje uprawnienie egzekwowania ustnych poleceń w granicach określonych ustawą z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 ### DZIAŁ II Instrumenty prawne służące przeciwdziałaniu poważnej awarii przemysłowej
 
@@ -4139,7 +4156,7 @@ source: pdf
 - **1)** co najmniej na 30 dni przed dniem uruchomienia zakładu nowego lub jego części;
 - **2)** 2 lat od dnia zaliczenia zakładu innego do zakładu o dużym ryzyku.
 
-2. Prowadzący zakład o dużym ryzyku wnosi opłatę za zatwierdzenie raportu o bezpieczeństwie i opłatę za zatwierdzenie zmian w raporcie o bezpieczeństwie zgodnie z ustawą z dnia 16 listopada 2006 r. o opłacie skarbowej (Dz. U. z 2023 r. poz. 2111 oraz z 2024 r. poz. 1222 i 1757).
+2. Prowadzący zakład o dużym ryzyku wnosi opłatę za zatwierdzenie raportu o bezpieczeństwie i opłatę za zatwierdzenie zmian w raporcie o bezpieczeństwie zgodnie z ustawą z dnia 16 listopada 2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154, z późn. zm. ).
 
 **Art. 255.**
 
@@ -4307,7 +4324,7 @@ source: pdf
 
 3. Wysokość kosztów opracowania i zmiany zewnętrznego planu operacyjno-ratowniczego określa się następująco:
 
-- **1)** w przypadku opracowania zewnętrznego planu operacyjno-ratowniczego – jako kwotę równą wysokości przeciętnego wynagrodzenia w gospodarce narodowej w roku kalendarzowym poprzedzającym rok przyjęcia zewnętrznego planu operacyjno-ratowniczego, ogłaszanej przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674);
+- **1)** w przypadku opracowania zewnętrznego planu operacyjno-ratowniczego – jako kwotę równą wysokości przeciętnego wynagrodzenia w gospodarce narodowej w roku kalendarzowym poprzedzającym rok przyjęcia zewnętrznego planu operacyjno-ratowniczego, ogłaszanej przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425);
 - **2)** w przypadku zmiany zewnętrznego planu operacyjno-ratowniczego – 50 % kwoty, o której mowa w pkt 1.
 
 4. Koszty, o których mowa w ust. 3, stanowią przychód funduszu wojewódzkiego będącego częścią Funduszu Wsparcia Państwowej Straży Pożarnej, o którym mowa w art. 19e ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej.
@@ -4453,7 +4470,7 @@ source: pdf
 - **3)** zakładach mogących powodować awarie;
 - **4)** substancjach niebezpiecznych, które mogą zostać uznane za substancje niepowodujące zagrożenia awarią przemysłową wraz z uzasadnieniem.
 
-2. Informacje, o których mowa w ust. 1 pkt 1, przekazuje się nie później niż w terminie roku od dnia wystąpienia awarii objętej obowiązkiem zgłoszenia.
+2. Informacje, o których mowa w ust. 1 pkt 1, przekazuje się niepóźniej niż w terminie roku od dnia wystąpienia awarii objętej obowiązkiem zgłoszenia.
 
 **Art. 271b.** Główny Inspektor Ochrony Środowiska jest organem właściwym do realizacji zadań ministra właściwego do spraw klimatu w sprawach przeciwdziałania poważnym awariom, transgranicznym skutkom awarii przemysłowych oraz awaryjnym zanieczyszczeniom wód granicznych.
 
@@ -4475,7 +4492,7 @@ source: pdf
 1. Opłata za korzystanie ze środowiska jest ponoszona za:
 
 - **1)** wprowadzanie gazów lub pyłów do powietrza;
-- **1a)** wydane uprawnienia do emisji na zasadach określonych w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2024 r. poz. 1505 oraz z 2025 r. poz. 303);
+- **1a)** wydane uprawnienia do emisji na zasadach określonych w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2025 r. poz. 1685 i 1863 oraz z 2026 r. poz. 1157);
 - **2)** (uchylony)
 - **3)** (uchylony)
 - **4)** składowanie odpadów.
@@ -4491,7 +4508,7 @@ source: pdf
 1. Wysokość opłat za korzystanie ze środowiska i administracyjnych kar pieniężnych zależy odpowiednio od:
 
 - **1)** ilości i rodzaju gazów lub pyłów wprowadzanych do powietrza.
-- **2)** (uchylony) 1a. Wysokość opłaty za korzystanie ze środowiska w przypadku uprawnień do emisji wydanych na zasadach określonych w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych ustala się jako iloczyn liczby uprawnień do emisji wydanych w danym roku na rachunek posiadania operatora albo na rachunek posiadania operatora statków powietrznych w rejestrze Unii, o którym mowa w art. 8 ust. 1 tej ustawy, i obowiązującej stawki opłat za wprowadzanie gazów lub pyłów do powietrza w zakresie emisji dwutlenku węgla w roku, w którym wydano uprawnienia do emisji.
+- **2)** (uchylony) 1a. Wysokość opłaty za korzystanie ze środowiska w przypadku uprawnień do emisji wydanych na zasadach określonych w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych ustala się jako iloczyn liczby uprawnień do emisji wydanych w danym roku na rachunek posiadania operatora w rejestrze Unii, o którym mowa w art. 8 ust. 1 tej ustawy, i obowiązującej stawki opłat za wprowadzanie gazów lub pyłów do powietrza w zakresie emisji dwutlenku węgla w roku, w którym wydano uprawnienia do emisji.
 
 2. (uchylony)
 
@@ -4603,11 +4620,11 @@ source: pdf
 
 **Art. 285b.**
 
-1. Prowadzący instalację albo operator statku powietrznego, który zwrócił nadmiarowo wydane uprawnienia do emisji, o których mowa w art. 18 ust. 1 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, pomniejsza wysokość opłaty, o której mowa w art. 274 ust. 1a, wnoszonej w danym roku o kwotę równą kwocie wniesionej za zwrócone nadmiarowo wydane uprawnienia do emisji.
+1. Prowadzący instalację, który zwrócił nadmiarowo wydane uprawnienia do emisji, o których mowa w art. 18 ust. 1 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, pomniejsza wysokość opłaty, o której mowa w art. 274 ust. 1a, wnoszonej w danym roku o kwotę równą kwocie wniesionej za zwrócone nadmiarowo wydane uprawnienia do emisji.
 
 2. Jeżeli po dokonaniu pomniejszenia, o którym mowa w ust. 1, kwota wniesiona za nadmiarowo wydane uprawnienia do emisji, które następnie zostały zwrócone, przekracza kwotę należną za wydanie uprawnień do emisji w roku następnym, resztę kwoty zalicza się na poczet opłaty, o której mowa w art. 274 ust. 1a, należnej za kolejne lata aż do wyczerpania tej kwoty.
 
-3. Jeżeli prowadzący instalację albo operator statku powietrznego nie dokona pomniejszeń, o których mowa w ust. 1 albo 2, ze względu na swoją śmierć albo likwidację, kwotę wniesioną za nadmiarowo wydane uprawnienia do emisji zwraca się jego następcy prawnemu w roku następnym.
+3. Jeżeli prowadzący instalację nie dokona pomniejszeń, o których mowa w ust. 1 albo 2, ze względu na swoją śmierć albo likwidację, kwotę wniesioną za nadmiarowo wydane uprawnienia do emisji zwraca się jego następcy prawnemu w roku następnym.
 
 **Art. 286.**
 
@@ -4627,7 +4644,7 @@ source: pdf
 3. Wykazy, o których mowa w ust. 1, są sporządzane na podstawie:
 
 - **1)** raportu, o którym mowa w art. 7 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, lub
-- **2)** informacji, o której mowa w art. 64b ust. 8 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, z uwzględnieniem zmian tej informacji, lub informacji, o której mowa w art. 48 ust. 1 pkt 2 tej ustawy, lub
+- **2)** informacji, o której mowa w art. 64b ust. 8 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, z uwzględnieniem zmian tej informacji, lub
 - **3)** dokumentów ewidencji odpadów, o której mowa w art. 66 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach.
 
 4. Informacje o wysokości należnych opłat zawarte w wykazach, o których mowa w ust. 1, stanowią podstawę do wystawienia tytułu wykonawczego. Wykazy, o których mowa w ust. 1, zawierają pouczenie, że informacje w nich zawarte stanowią podstawę do wystawienia tytułu wykonawczego.
@@ -4667,7 +4684,7 @@ source: pdf
 
 1. Nie wnosi się opłat z tytułu tych rodzajów korzystania ze środowiska spośród wymienionych w art. 273 ust. 1, których roczna wysokość wnoszona na rachunek urzędu marszałkowskiego nie przekracza 800 zł. W przypadku gdy roczna wysokość opłaty z tytułu każdego z rodzajów korzystania ze środowiska spośród wymienionych w art. 273 ust. 1 nie przekracza 100 zł, nie przedkłada się także wykazów, o których mowa w art. 286 ust. 1.
 
-2. Sejmik województwa może, w drodze aktu prawa miejscowego, uchwalić podwyższenie kwoty, o której mowa w ust. 1, jednak nie więcej niż do 50 %.
+2. Sejmik województwa może, w drodze aktu prawa miejscowego, uchwalić podwyższenie kwoty, o której mowa w ust. 1, jednak niewięcej niż do 50 %.
 
 #### Rozdział 2 Stawki opłat za korzystanie ze środowiska
 
@@ -4709,7 +4726,7 @@ source: pdf
 
 1. Stawki opłat, ustalone w art. 290 ust. 1 oraz określone na podstawie art. 290 ust. 2, za rok poprzedni, podlegają z dniem 1 stycznia każdego roku podwyższeniu w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-2. Minister właściwy do spraw klimatu, nie później niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłat na rok następny, uwzględniając dotychczasowe zmiany wysokości stawek oraz zasadę, o której mowa w ust. 1.
+2. Minister właściwy do spraw klimatu, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłat na rok następny, uwzględniając dotychczasowe zmiany wysokości stawek oraz zasadę, o której mowa w ust. 1.
 
 #### Rozdział 3 Opłaty podwyższone
 
@@ -4990,7 +5007,7 @@ source: pdf
 
 2. Odroczenie terminu płatności kary pieniężnej może dotyczyć części albo całości płatności kary.
 
-3. Termin płatności kary pieniężnej może być odroczony wyłącznie na okres niezbędny do sporządzenia strategicznej mapy hałasu, nie dłuższy jednak niż rok od upływu terminu, w którym mapa ta powinna być sporządzona.
+3. Termin płatności kary pieniężnej może być odroczony wyłącznie na okres niezbędny do sporządzenia strategicznej mapy hałasu, niedłuższy jednak niż rok od upływu terminu, w którym mapa ta powinna być sporządzona.
 
 4. Wniosek o odroczenie terminu płatności kary pieniężnej składa się do właściwego wojewódzkiego inspektora ochrony środowiska przed upływem terminu, w którym płatność ta powinna być uiszczona.
 
@@ -5025,7 +5042,7 @@ source: pdf
 
 **Art. 317.**
 
-1. Termin płatności opłaty za korzystanie ze środowiska oraz administracyjnej kary pieniężnej odracza się na wniosek podmiotu korzystającego ze środowiska obowiązanego do ich uiszczenia, jeżeli realizuje on terminowo przedsięwzięcie, którego wykonanie zapewni usunięcie przyczyn ponoszenia podwyższonych opłat albo kar w okresie nie dłuższym niż 5 lat od dnia złożenia wniosku.
+1. Termin płatności opłaty za korzystanie ze środowiska oraz administracyjnej kary pieniężnej odracza się na wniosek podmiotu korzystającego ze środowiska obowiązanego do ich uiszczenia, jeżeli realizuje on terminowo przedsięwzięcie, którego wykonanie zapewni usunięcie przyczyn ponoszenia podwyższonych opłat albo kar w okresie niedłuższym niż 5 lat od dnia złożenia wniosku.
 
 1a. (uchylony)
 
@@ -5046,7 +5063,7 @@ source: pdf
 - **1)** wskazanie wysokości opłaty lub kary, o której odroczenie terminu płatności występuje strona;
 - **2)** opis realizowanego przedsięwzięcia;
 - **2a)** (uchylony)
-- **3)** harmonogram realizacji przedsięwzięcia ze wskazaniem etapów nie dłuższych niż 6 miesięcy.
+- **3)** harmonogram realizacji przedsięwzięcia ze wskazaniem etapów niedłuższych niż 6 miesięcy.
 
 3a. (uchylony)
 
@@ -5106,7 +5123,7 @@ source: pdf
 - **1)** benzyny silnikowe o kodach CN 2710 12 45, CN 2710 12 49;
 - **2)** oleje napędowe o kodach CN: 2710 19 42, 2710 19 44, 2710 20 11.
 
-**Art. 321b.** Opłata emisyjna stanowi przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej oraz Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2024 r. poz. 402 i 1572 oraz z 2025 r. poz. 303), z tym że kwota stanowiąca 95 % opłaty emisyjnej stanowi przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, a kwota 5 % tej opłaty – Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej.
+**Art. 321b.** Opłata emisyjna stanowi przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej oraz Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2026 r. poz. 756 i 912), z tym że kwota stanowiąca 95 % opłaty emisyjnej stanowi przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, a kwota 5 % tej opłaty – Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej.
 
 **Art. 321c.**
 
@@ -5125,7 +5142,7 @@ source: pdf
 
 1. Obowiązek zapłaty opłaty emisyjnej powstaje z dniem powstania zobowiązania podatkowego w podatku akcyzowym od paliw silnikowych, o których mowa w art. 321a ust. 3.
 
-1a. Do określania wysokości opłaty emisyjnej ciążącej na podmiocie, o którym mowa w art. 321c ust. 1 pkt 2, oraz na podmiocie, o którym mowa w art. 321c ust. 1 pkt 4 – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu, stosuje się odpowiednio przepisy art. 27 ust. 4–6a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, 222 i 340).
+1a. Do określania wysokości opłaty emisyjnej ciążącej na podmiocie, o którym mowa w art. 321c ust. 1 pkt 2, oraz na podmiocie, o którym mowa w art. 321c ust. 1 pkt 4 – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu, stosuje się odpowiednio przepisy art. 27 ust. 4–6a ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r. poz. 412, 414, 846 i 1206).
 
 2. W przypadku poddania danej ilości paliwa silnikowego, od której zapłacono opłatę emisyjną, dalszym procesom, w wyniku których nastąpiło zwiększenie ilości tego paliwa, opłacie emisyjnej podlega uzyskana nadwyżka tego paliwa.
 
@@ -5168,7 +5185,7 @@ source: pdf
 
 **Art. 321j.**
 
-1. Do opłaty emisyjnej stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z tym że do określania wysokości opłaty emisyjnej ciążącej na podmiocie, o którym mowa w art. 321c ust. 1 pkt 2, oraz na podmiocie, o którym mowa w art. 321c ust. 1 pkt 4 – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu, w zakresie działu IV tej ustawy stosuje się przepisy art. 138a § 4, art. 141– 143, art. 168, art. 170, art. 215 § 1 oraz rozdziałów 2, 5, 6, 9 i 10, rozdziału 11 – z wyłączeniem art. 200, rozdziałów 16a i 21–23, a do odwołań stosuje się także przepisy art. 140 § 1, art. 162 § 1–3, art. 163 § 2, art. 169, art. 208, art. 210 § 1 pkt 1–6 i 8 oraz § 2, art. 220, art. 221, art. 222, art. 223, art. 226–229, art. 232, art. 233 § 1 i 2, art. 234 oraz art. 234a tej ustawy.
+1. Do opłaty emisyjnej stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z tym że do określania wysokości opłaty emisyjnej ciążącej na podmiocie, o którym mowa w art. 321c ust. 1 pkt 2, oraz na podmiocie, o którym mowa w art. 321c ust. 1 pkt 4 – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu, w zakresie działu IV tej ustawy stosuje się przepisy art. 138a § 4, art. 141–143, art. 168, art. 170, art. 215 § 1 oraz rozdziałów 2, 5, 6, 9 i 10, rozdziału 11 – z wyłączeniem art. 200, rozdziałów 16a i 21– 23, a do odwołań stosuje się także przepisy art. 140 § 1, art. 162 § 1–3, art. 163 § 2, art. 169, art. 208, art. 210 § 1 pkt 1–6 i 8 oraz § 2, art. 220, art. 221, art. 222, art. 223, art. 226–229, art. 232, art. 233 § 1 i 2, art. 234 oraz art. 234a tej ustawy.
 
 2. Do postępowania w sprawie określenia wysokości opłaty emisyjnej ciążącej na podmiocie, o którym mowa w art. 321c ust. 1 pkt 2, oraz na podmiocie, o którym mowa w art. 321c ust. 1 pkt 4 – jeżeli podlega on na podstawie przepisów o podatku akcyzowym obowiązkowi podatkowemu w zakresie podatku akcyzowego od paliw silnikowych z tytułu importu, stosuje się odpowiednio przepisy:
 
@@ -5180,13 +5197,13 @@ source: pdf
 - **1)** nie są uznawane za decyzje w rozumieniu przepisów prawa celnego;
 - **2)** są zaskarżalne tylko w odwołaniu od decyzji.
 
-### DZIAŁ VI Administracyjne kary pieniężne za naruszenie zakazu wprowadzania do obrotu kotłów na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW niespełniających wymagań
+### DZIAŁ VI Administracyjne kary pieniężne za naruszenie zakazu wprowadzania do obrotu kotłów na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW niespełniających wymagań
 
 **Art. 321k.**
 
-1. Przedsiębiorca, który narusza zakaz określony w art. 171 przez wprowadzenie do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW w rozumieniu art. 172a pkt 2, który nie odpowiada wymaganiom określonym w przepisach wydanych na podstawie art. 169 ust. 1, podlega administracyjnej karze pieniężnej.
+1. Przedsiębiorca, który narusza zakaz określony w art. 171 przez wprowadzenie do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW w rozumieniu art. 172a pkt 2, który nie odpowiada wymaganiom określonym w przepisach wydanych na podstawie art. 169 ust. 1, podlega administracyjnej karze pieniężnej.
 
-2. Administracyjna kara pieniężna wynosi do 5 % przychodu przedsiębiorcy osiągniętego w poprzednim roku kalendarzowym, jednak nie mniej niż 10 000 zł.
+2. Administracyjna kara pieniężna wynosi do 5 % przychodu przedsiębiorcy osiągniętego w poprzednim roku kalendarzowym, jednak niemniej niż 10 000 zł.
 
 3. Jeżeli przedsiębiorca w poprzednim roku kalendarzowym nie osiągnął przychodu albo nie prowadził działalności gospodarczej, administracyjna kara pieniężna wynosi 10 000 zł.
 
@@ -5244,7 +5261,7 @@ source: pdf
 
 **Art. 334.**
 
-- **17)** Kto nie przestrzega ograniczeń, nakazów lub zakazów, określonych w uchwale sejmiku województwa przyjętej na podstawie art. 96, podlega karze grzywny.
+- **19)** Kto nie przestrzega ograniczeń, nakazów lub zakazów, określonych w uchwale sejmiku województwa przyjętej na podstawie art. 96, podlega karze grzywny.
 
 **Art. 335.** (uchylony)
 
@@ -5306,7 +5323,7 @@ source: pdf
 2. Tej samej karze podlega kto:
 
 - **1)** będąc obowiązany do zapewnienia wykonania pomiarów wielkości emisji lub innych warunków korzystania ze środowiska, w tym pobierania próbek, przez laboratorium lub certyfikowane jednostki badawcze, o których mowa w art. 147a ust. 1, nie spełnia tego obowiązku;
-- **2)** będąc obowiązany w drodze decyzji wydanej na podstawie art. 150 ust. 1– 3 do prowadzenia w określonym czasie pomiarów wielkości emisji lub przedkładania wyników tych pomiarów, nie spełnia tego obowiązku;
+- **2)** będąc obowiązany w drodze decyzji wydanej na podstawie art. 150 ust. 1–3 do prowadzenia w określonym czasie pomiarów wielkości emisji lub przedkładania wyników tych pomiarów, nie spełnia tego obowiązku;
 - **3)** nie przechowuje wyników przeprowadzonych pomiarów w okresie, o którym mowa w art. 147 ust. 6.
 
 **Art. 341.** Kto, będąc do tego obowiązany na podstawie art. 149 ust. 1, nie przedkłada właściwym organom wyników pomiarów, podlega karze grzywny.
@@ -5349,7 +5366,7 @@ source: pdf
 
 2. Tej samej karze podlega, kto narusza obowiązek, o którym mowa w art. 167 ust. 2, nie spełniając wymagań, o których mowa w art. 167 ust. 3, lub kto narusza obowiązek, o którym mowa w art. 167 ust. 5.
 
-3. Przepisu ust. 1 nie stosuje się do osoby fizycznej będącej przedsiębiorcą, która dokonuje wprowadzenia do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej nie większej niż 500 kW w rozumieniu art. 172a pkt 2, który nie odpowiada wymaganiom określonym w przepisach wydanych na podstawie art. 169 ust. 1.
+3. Przepisu ust. 1 nie stosuje się do osoby fizycznej będącej przedsiębiorcą, która dokonuje wprowadzenia do obrotu kotła na paliwo stałe o znamionowej mocy cieplnej niewiększej niż 500 kW w rozumieniu art. 172a pkt 2, który nie odpowiada wymaganiom określonym w przepisach wydanych na podstawie art. 169 ust. 1.
 
 **Art. 349.**
 
@@ -5494,7 +5511,7 @@ source: pdf
 
 **Art. 369a.**
 
-1. Przepisów art. 367 ust. 1 pkt 1, w zakresie wprowadzania przez podmiot korzystający ze środowiska substancji lub energii z naruszeniem warunków wymaganego pozwolenia, lub art. 368 nie stosuje się do jednostek rynku mocy, o których mowa w art. 2 ust. 1 pkt 12 ustawy z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2023 r. poz. 2131 oraz z 2025 r. poz. 159 i 290), pracujących w okresach zagrożenia, o których mowa w art. 2 ust. 1 pkt 26 tej ustawy.
+1. Przepisów art. 367 ust. 1 pkt 1, w zakresie wprowadzania przez podmiot korzystający ze środowiska substancji lub energii z naruszeniem warunków wymaganego pozwolenia, lub art. 368 nie stosuje się do jednostek rynku mocy, o których mowa w art. 2 ust. 1 pkt 12 ustawy z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2025 r. poz. 610 i 1302), pracujących w okresach zagrożenia, o których mowa w art. 2 ust. 1 pkt 26 tej ustawy.
 
 2. Przepisu ust. 1 w zakresie art. 367 ust. 1 pkt 1 nie stosuje się, w przypadku gdy w ocenie wojewódzkiego inspektora ochrony środowiska wprowadzanie przez podmiot korzystający ze środowiska substancji lub energii do środowiska z naruszeniem warunków wymaganego pozwolenia może spowodować zagrożenie dla zdrowia ludzi lub grozi znaczącym bezpośrednim negatywnym skutkiem dla środowiska.
 
@@ -5561,8 +5578,8 @@ source: pdf
 - **4)** o których mowa w art. 237 i art. 362 ust. 1–3, w zakresie dróg innych niż autostrady i drogi ekspresowe, usytuowanych w miastach na prawach powiatu. 2aa. Organem ochrony środowiska właściwym w sprawie:
 - **1)** pozwolenia na wytwarzanie odpadów dla odpadów innych niż wydobywcze wytworzonych w miejscu poszukiwania, rozpoznawania i wydobywania kopalin ze złóż oraz ich magazynowania i przeróbki,
 - **2)** pozwolenia zintegrowanego dla odpadów, o których mowa w pkt 1 – jest organ właściwy do wydania decyzji zatwierdzającej program gospodarowania odpadami wydobywczymi, o której mowa w art. 11 ustawy z dnia 10 lipca 2008 r. o odpadach wydobywczych (Dz. U. z 2022 r. poz. 2336). 2ab. Organem ochrony środowiska właściwym w sprawie:
-- **1)** pozwolenia zintegrowanego dla instalacji, o której mowa w art. 201 ust. 1, wchodzącej w skład obiektu energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2024 r. poz. 1410 i 1572 oraz z 2025 r. poz. 393),
-- **2)** pozwolenia zintegrowanego dla instalacji regazyfikacji skroplonego gazu ziemnego, o której mowa w art. 38 pkt 2 lit. zk ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2024 r. poz. 1286 i 1881) – jest minister właściwy do spraw klimatu.
+- **1)** pozwolenia zintegrowanego dla instalacji, o której mowa w art. 201 ust. 1, wchodzącej w skład obiektu energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156 oraz z 2026 r. poz. 1097),
+- **2)** pozwolenia zintegrowanego dla instalacji regazyfikacji skroplonego gazu ziemnego, o której mowa w art. 38 pkt 2 lit. zk ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2025 r. poz. 1222) – jest minister właściwy do spraw klimatu.
 
 2b. Przy ustalaniu właściwości organów ochrony środowiska instalacje powiązane technologicznie, eksploatowane przez różne podmioty, kwalifikuje się jako jedną instalację.
 
@@ -5687,11 +5704,11 @@ source: pdf
 
 **Art. 400.**
 
-1. Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej, zwany dalej „Narodowym Funduszem”, jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+1. Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej, zwany dalej „Narodowym Funduszem”, jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 2. Wojewódzkie fundusze ochrony środowiska i gospodarki wodnej, zwane dalej „wojewódzkimi funduszami”, są samorządowymi osobami prawnymi w rozumieniu art. 9 pkt 14 ustawy, o której mowa w ust. 1.
 
-3. Wojewódzkie fundusze nie są wojewódzkimi samorządowymi jednostkami organizacyjnymi, o których mowa w art. 8 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2024 r. poz. 566, 1907 i 1940).
+3. Wojewódzkie fundusze nie są wojewódzkimi samorządowymi jednostkami organizacyjnymi, o których mowa w art. 8 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720).
 
 **Art. 400a.**
 
@@ -5713,10 +5730,10 @@ source: pdf
 - **8a)** wykonywanie badań i pomiarów związanych z odpadami przez organy Inspekcji Ochrony Środowiska oraz badań laboratoryjnych w zakresie zawartości metali ciężkich w bateriach lub akumulatorach przez Inspekcję Handlową;
 - **8b)** finansowanie w całości lub w części wpisów w sprawach prowadzonych przez Głównego Inspektora Ochrony Środowiska przed sądami administracyjnymi;
 - **8c)** koszty usunięcia odpadów i gospodarowania nimi w przypadku, o którym mowa w art. 26a ustawy z dnia 14 grudnia 2012 r. o odpadach;
-- **8d)** koszty przeprowadzania czynności, o których mowa w art. 10b ust. 2 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425), i kontroli, o których mowa w art. 9 ust. 1 tej ustawy, w tym pobierania próbek oraz wykonywania pomiarów i analiz na potrzeby działań kontrolnych, o których mowa w art. 2 ust. 1 pkt 2a lit. a, na zasadach określonych w art. 28f ust. 3 i 4 tej ustawy;
+- **8d)** koszty przeprowadzania czynności, o których mowa w art. 10b ust. 2 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863 oraz z 2026 r. poz. 1157), i kontroli, o których mowa w art. 9 ust. 1 tej ustawy, w tym pobierania próbek oraz wykonywania pomiarów i analiz na potrzeby działań kontrolnych, o których mowa w art. 2 ust. 1 pkt 2a lit. a, na zasadach określonych w art. 28f ust. 3 i 4 tej ustawy;
 - **9)** przedsięwzięcia związane z ochroną powierzchni ziemi, z wyłączeniem remediacji polegających na samooczyszczaniu;
 - **9a)** przedsięwzięcia związane z niepolegającą na samooczyszczaniu remediacją historycznego zanieczyszczenia powierzchni ziemi, jeżeli obowiązanym do przeprowadzenia remediacji jest regionalny dyrektor ochrony środowiska lub władająca powierzchnią ziemi jednostka samorządu terytorialnego;
-- **9b)** realizację zadań wyspecjalizowanej jednostki, o której mowa w art. 16 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. z 2020 r. poz. 2065);
+- **9b)** realizację zadań wyspecjalizowanej jednostki, o której mowa w art. 16 ustawy z dnia 15 maja 2015 r. o substancjach zubożających warstwę ozonową oraz o niektórych fluorowanych gazach cieplarnianych (Dz. U. z 2020 r. poz. 2065 oraz z 2025 r. poz. 1863);
 - **10)** wydatki na prace, o których mowa w art. 7 ust. 2 ustawy z dnia 14 lipca 2000 r. o restrukturyzacji finansowej górnictwa siarki (Dz. U. z 2024 r. poz. 1835);
 - **10a)** wspomaganie energooszczędnego budownictwa drewnianego;
 - **11)** badania i upowszechnianie ich wyników oraz postęp techniczny w zakresie ochrony środowiska i gospodarki wodnej;
@@ -5728,10 +5745,7 @@ source: pdf
 - **17)** działania polegające na zapobieganiu i likwidowaniu poważnych awarii oraz szkód górniczych, a także ich skutków;
 - **18)** prowadzenie obserwacji terenów zagrożonych ruchami masowymi ziemi oraz terenów, na których występują te ruchy;
 - **19)** przeciwdziałanie klęskom żywiołowym i likwidowanie ich skutków dla środowiska;
-- **19a)** zapobieganie wprowadzaniu do środowiska i przeciwdziałanie rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych w rozumieniu art. 3 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych (Dz. Urz. UE L 317 z
-
-04. 11.2014, str. 35, z późn. zm. );
-
+- **19a)** zapobieganie wprowadzaniu do środowiska i przeciwdziałanie rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych w rozumieniu art. 3 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych (Dz. Urz. UE L 317 z 04.11.2014, str. 35, z późn. zm. );
 - **20)** zapobieganie skutkom zanieczyszczenia środowiska lub usuwanie tych skutków, w przypadku gdy nie można ustalić podmiotu za nie odpowiedzialnego;
 - **20a)** działania związane z poprawą stanu środowiska na wielkoobszarowych terenach zdegradowanych, o których mowa w ustawie z dnia 16 czerwca 2023 r. o wielkoobszarowych terenach zdegradowanych;
 - **21)** przedsięwzięcia związane z ochroną powietrza;
@@ -5757,16 +5771,16 @@ source: pdf
 - **38)** współfinansowanie projektów inwestycyjnych, kosztów operacyjnych i działań realizowanych z udziałem środków pochodzących z Unii Europejskiej niepodlegających zwrotowi;
 - **39)** przygotowywanie dokumentacji przedsięwzięć z zakresu ochrony środowiska i gospodarki wodnej, które mają być współfinansowane ze środków pochodzących z Unii Europejskiej niepodlegających zwrotowi;
 - **40)** współfinansowanie projektów inwestycyjnych, kosztów operacyjnych i działań realizowanych z udziałem środków bezzwrotnych pozyskiwanych w ramach współpracy z organizacjami międzynarodowymi oraz współpracy dwustronnej;
-- **41)** współfinansowanie przedsięwzięć z zakresu ochrony środowiska i gospodarki wodnej realizowanych na zasadach określonych w ustawie z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637);
+- **41)** współfinansowanie przedsięwzięć z zakresu ochrony środowiska i gospodarki wodnej realizowanych na zasadach określonych w ustawie z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426);
 - **41a)** przedsięwzięcia związane z wdrażaniem i funkcjonowaniem systemu ekozarządzania i audytu (EMAS) oraz systemu weryfikacji technologii środowiskowych (ETV);
-- **41b)** finansowanie, w części, funkcjonowania azyli dla zwierząt w rozumieniu art. 5 pkt 1e ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody oraz Centralnego Azylu dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. poz. 2375);
+- **41b)** finansowanie, w części, funkcjonowania azyli dla zwierząt w rozumieniu art. 5 pkt 1e ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody oraz Centralnego Azylu dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. z 2026 r. poz. 1049);
 - **42)** inne zadania służące ochronie środowiska i gospodarce wodnej, wynikające z zasady zrównoważonego rozwoju i zgodne z polityką ochrony środowiska.
 
 2. Minister właściwy do spraw klimatu może określić, w drodze rozporządzenia, szczegółowe warunki udzielania pomocy publicznej na cele z zakresu ochrony środowiska i gospodarki wodnej ze środków pozostających w dyspozycji Narodowego Funduszu oraz wojewódzkich funduszy, uwzględniając konieczność zapewnienia przejrzystości udzielania tej pomocy oraz zapewnienia zgodności udzielanej pomocy z warunkami jej dopuszczalności.
 
 **Art. 400b.**
 
-1. Celem działania Narodowego Funduszu jest finansowanie ochrony środowiska i gospodarki wodnej w zakresie określonym w art. 400a ust. 1 pkt 1a‒2c, 5–9b, 11–22 i 24–42 oraz art. 410a ust. 4–6.
+1. Celem działania Narodowego Funduszu jest finansowanie ochrony środowiska i gospodarki wodnej w zakresie określonym w art. 400a ust. 1 pkt 1a‒2d, 5–9b, 11–22 i 24–42 oraz art. 410a ust. 4–6.
 
 2. Celem działania wojewódzkich funduszy jest finansowanie ochrony środowiska i gospodarki wodnej w zakresie określonym w art. 400a ust. 1 pkt 2, 2a, 2d, 5–9a, 11–22 i 24–42.
 
@@ -5778,7 +5792,7 @@ source: pdf
 
 5. Porozumienia, o których mowa w ust. 4, określają w szczególności zakres czynności wykonywanych przez wojewódzkie fundusze oraz sposób pokrywania przez Krajowego operatora systemu zielonych inwestycji oraz Krajowego operatora Funduszu Modernizacyjnego kosztów ponoszonych przez wojewódzkie fundusze na wykonywanie tych czynności.
 
-5a. (uchylony) 5b. Narodowy Fundusz wykonuje zadania dotyczące przedsięwzięć niskoemisyjnych, określone w rozdziałach 4a i 5 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2024 r. poz. 1446, 1473, 1572, 1635 i 1940).
+5a. (uchylony) 5b. Narodowy Fundusz wykonuje zadania dotyczące przedsięwzięć niskoemisyjnych, określone w rozdziałach 4a i 5 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2026 r. poz. 920).
 
 5c. Narodowy Fundusz może wykonywać zadania określone w programie rządowym przyjętym przez Radę Ministrów.
 
@@ -5788,7 +5802,7 @@ source: pdf
 
 7. Wojewódzkie fundusze mogą pełnić rolę pośredników finansowych, o których mowa w art. 38 ust. 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006.
 
-8. Za zgodą instytucji zarządzającej lub instytucji pośredniczącej w rozumieniu ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014– 2020 (Dz. U. z 2020 r. poz. 818) i ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717) Narodowy Fundusz może powierzać wojewódzkim funduszom, na podstawie porozumień, zadania związane z realizacją krajowego programu operacyjnego lub krajowego programu w rozumieniu tych ustaw.
+8. Za zgodą instytucji zarządzającej lub instytucji pośredniczącej w rozumieniu ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) i ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021– 2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912) Narodowy Fundusz może powierzać wojewódzkim funduszom, na podstawie porozumień, zadania związane z realizacją krajowego programu operacyjnego lub krajowego programu w rozumieniu tych ustaw.
 
 9. Powierzenie wojewódzkim funduszom zadań, o których mowa w ust. 8, nie wyłącza odpowiedzialności Narodowego Funduszu za ich realizację.
 
@@ -5802,7 +5816,7 @@ source: pdf
 
 **Art. 400d.**
 
-1. Rada Nadzorcza Narodowego Funduszu liczy nie więcej niż 12 członków.
+1. Rada Nadzorcza Narodowego Funduszu liczy niewięcej niż 12 członków.
 
 2. Skład i strukturę Rady Nadzorczej Narodowego Funduszu ustala, w drodze zarządzenia, minister właściwy do spraw klimatu, uwzględniając w składzie Rady Nadzorczej:
 
@@ -5812,7 +5826,7 @@ source: pdf
 - **4)** przedstawiciela ministra właściwego do spraw rozwoju regionalnego;
 - **5)** przedstawiciela organizacji pozarządowych w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, o zasięgu ogólnokrajowym, działających na rzecz ochrony klimatu, ochrony środowiska lub odnawialnych źródeł energii, w rozumieniu art. 2 pkt 22 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
 
-2a. Członkiem Rady Nadzorczej Narodowego Funduszu może być osoba, która nie pracowała lub nie pełniła służby w organach bezpieczeństwa państwa lub nie była współpracownikiem tych organów w rozumieniu przepisów ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940).
+2a. Członkiem Rady Nadzorczej Narodowego Funduszu może być osoba, która nie pracowała lub nie pełniła służby w organach bezpieczeństwa państwa lub nie była współpracownikiem tych organów w rozumieniu przepisów ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519).
 
 3. Rada Działalności Pożytku Publicznego, o której mowa w art. 35 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, na wniosek ministra właściwego do spraw klimatu, przeprowadza postępowanie konkursowe w celu wyłonienia kandydatów na przedstawiciela, o którym mowa w ust. 2 pkt 5.
 
@@ -5821,7 +5835,7 @@ source: pdf
 - **1)** posiadających wiedzę i doświadczenie niezbędne do realizacji zadań Rady Nadzorczej Narodowego Funduszu;
 - **2)** posiadających poparcie co najmniej pięciu organizacji pozarządowych o zasięgu ogólnokrajowym.
 
-4a. Rada Działalności Pożytku Publicznego w wyniku przeprowadzenia postępowania konkursowego wyłania od trzech do pięciu kandydatów na przedstawiciela, o którym mowa w ust. 2 pkt 5, i przekazuje informację o tych kandydatach ministrowi właściwemu do spraw klimatu nie później niż w terminie 45 dni od dnia otrzymania wniosku, o którym mowa w ust. 3.
+4a. Rada Działalności Pożytku Publicznego w wyniku przeprowadzenia postępowania konkursowego wyłania od trzech do pięciu kandydatów na przedstawiciela, o którym mowa w ust. 2 pkt 5, i przekazuje informację o tych kandydatach ministrowi właściwemu do spraw klimatu niepóźniej niż w terminie 45 dni od dnia otrzymania wniosku, o którym mowa w ust. 3.
 
 4b. W przypadku:
 
@@ -5910,7 +5924,7 @@ source: pdf
 - **6)** uchwalanie planu finansowego w układzie zadaniowym;
 - **7)** ustalanie zasad udzielania i umarzania pożyczek oraz trybu i zasad udzielania i rozliczania dotacji;
 - **8)** zatwierdzanie wniosków Zarządu Narodowego Funduszu o udzielenie poręczeń, jeżeli zobowiązanie z tego tytułu przekracza równowartość kwoty 1 000 000 euro;
-- **9)** zatwierdzanie wniosków Zarządu Narodowego Funduszu w sprawach nabywania obligacji, obejmowania lub nabywania akcji i udziałów w spółkach, wnoszenia udziałów do spółek, a także obejmowania lub nabywania jednostek uczestnictwa lub certyfikatów inwestycyjnych funduszy inwestycyjnych oraz prawa uczestnictwa alternatywnej spółki inwestycyjnej lub instytucji wspólnego inwestowania, o których mowa w przepisach ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034 i 1863 oraz z 2025 r. poz. 146);
+- **9)** zatwierdzanie wniosków Zarządu Narodowego Funduszu w sprawach nabywania obligacji, obejmowania lub nabywania akcji i udziałów w spółkach, wnoszenia udziałów do spółek, a także obejmowania lub nabywania jednostek uczestnictwa lub certyfikatów inwestycyjnych funduszy inwestycyjnych oraz prawa uczestnictwa alternatywnej spółki inwestycyjnej lub instytucji wspólnego inwestowania, o których mowa w przepisach ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, z późn. zm. );
 - **10)** dokonywanie wyboru firmy audytorskiej.
 
 3. (uchylony)
@@ -5970,13 +5984,13 @@ source: pdf
 
 9. Członek Rady Nadzorczej Narodowego Funduszu oraz osoba, o której mowa w ust. 8, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-10. W toku naboru Rada Nadzorcza Narodowego Funduszu wyłania nie więcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw klimatu.
+10. W toku naboru Rada Nadzorcza Narodowego Funduszu wyłania niewięcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw klimatu.
 
 11. Z przeprowadzonego naboru Rada Nadzorcza Narodowego Funduszu sporządza protokół zawierający:
 
 - **1)** nazwę i adres Narodowego Funduszu;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata.
 
@@ -5998,7 +6012,7 @@ source: pdf
 
 18. Prezes Zarządu Narodowego Funduszu zatrudnia pracowników Biura Narodowego Funduszu na stanowiskach kierowniczych po zasięgnięciu opinii Zarządu Narodowego Funduszu.
 
-19. Prezesa Zarządu Narodowego Funduszu w przypadku jego nieobecności lub czasowej niemożności sprawowania przez niego funkcji, na podstawie jego pisemnego upoważnienia i przez okres nie dłuższy niż 6 miesięcy, zastępuje jeden z zastępców Prezesa Zarządu Narodowego Funduszu. W przypadku gdy udzielenie upoważnienia przez Prezesa Zarządu Narodowego Funduszu nie jest możliwe – upoważnienia udziela minister właściwy do spraw klimatu.
+19. Prezesa Zarządu Narodowego Funduszu w przypadku jego nieobecności lub czasowej niemożności sprawowania przez niego funkcji, na podstawie jego pisemnego upoważnienia i przez okres niedłuższy niż 6 miesięcy, zastępuje jeden z zastępców Prezesa Zarządu Narodowego Funduszu. W przypadku gdy udzielenie upoważnienia przez Prezesa Zarządu Narodowego Funduszu nie jest możliwe – upoważnienia udziela minister właściwy do spraw klimatu.
 
 20. W przypadku śmierci Prezesa Zarządu Narodowego Funduszu albo odwołania go ze sprawowanej funkcji do czasu powołania nowego Prezesa Zarządu Narodowego Funduszu jego obowiązki pełni zastępca Prezesa Zarządu Narodowego Funduszu wyznaczony przez ministra właściwego do spraw klimatu.
 
@@ -6042,12 +6056,12 @@ source: pdf
 - **1b)** przyjmowanie programów priorytetowych, po uprzednim ich zaopiniowaniu przez ministra właściwego do spraw klimatu, a w przypadku programów priorytetowych dotyczących przedsięwzięć i zadań w zakresie wytwarzania zrównoważonych paliw lotniczych (SAF) w rozumieniu art. 3 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2405 z dnia 18 października 2023 r. w sprawie zapewnienia równych warunków działania dla zrównoważonego transportu lotniczego (ReFuelEU Aviation) (Dz. Urz. UE L 2023/2405 z 31.10.2023, z późn. zm. ), zwanego dalej „rozporządzeniem 2023/2405”, oraz badań naukowych i innowacji mających na celu rozwój takich paliw – także przez ministra właściwego do spraw energii oraz ministra właściwego do spraw transportu;
 - **2)** opracowywanie projektów planów finansowych w układzie zadaniowym;
 - **3)** sporządzanie i przekazywanie Głównemu Inspektorowi Ochrony Środowiska kwartalnych informacji o podmiotach uiszczających opłaty, o których mowa w art. 14 ust. 1 oraz art. 17 ust. 1 i 2 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji (Dz. U. z 2020 r. poz. 2056), z podaniem nazwy, siedziby i adresu albo imienia, nazwiska i adresu tych podmiotów, wysokości kwoty wpłaconej z tytułu opłaty oraz daty dokonania zapłaty w rozumieniu art. 60 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, w terminie do końca miesiąca po zakończeniu kwartału, którego dotyczą te informacje;
-- **4)** sporządzanie i przekazywanie ministrowi właściwemu do spraw klimatu, w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy, zbiorczej informacji o: o recyklingu pojazdów wycofanych z eksploatacji,
-    - **a)** zgromadzonych wpływach z tytułu opłat, o których mowa w art. 14 ust. 1 oraz art. 17 ust. 1 i 2 ustawy z dnia 20 stycznia 2005 r.
+- **4)** sporządzanie i przekazywanie ministrowi właściwemu do spraw klimatu, w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy, zbiorczej informacji o:
+    - **a)** zgromadzonych wpływach z tytułu opłat, o których mowa w art. 14 ust. 1 oraz art. 17 ust. 1 i 2 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji,
     - **b)** gminach, które uzyskały dofinansowanie w zakresie zbierania porzuconych pojazdów wycofanych z eksploatacji,
     - **c)** powiatach, które uzyskały dofinansowanie w zakresie zbierania pojazdów wycofanych z eksploatacji;
 
-- **5)** sporządzanie i przekazywanie ministrowi właściwemu do spraw klimatu zbiorczej informacji o zgromadzonych wpływach z tytułu środków, o których mowa w art. 15 ust. 3 pkt 2, art. 62 ust. 6 oraz wpływach z tytułu opłat, o których mowa w art. 72 ust. 2 i art. 77 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. z 2024 r. poz. 573), w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy;
+- **5)** sporządzanie i przekazywanie ministrowi właściwemu do spraw klimatu zbiorczej informacji o zgromadzonych wpływach z tytułu środków, o których mowa w art. 15 ust. 3 pkt 2, art. 62 ust. 6 oraz wpływach z tytułu opłat, o których mowa w art. 72 ust. 2 i art. 77 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. z 2024 r. poz. 573 oraz z 2026 r. poz. 176), w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy;
 - **6)** sporządzanie sprawozdania i informacji, o których mowa w art. 12 ust. 10 akapit trzeci rozporządzenia 2023/2405, oraz przekazywanie ich do wiadomości publicznej w terminach, o których mowa w tym przepisie.
 
 3. Do zadań zarządów wojewódzkich funduszy należy także:
@@ -6103,7 +6117,7 @@ source: pdf
 
 8. Protokół, o którym mowa w ust. 7, zawiera w szczególności:
 
-- **1)** określenie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy nie więcej niż 5 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **1)** określenie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy niewięcej niż 5 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **2)** informację o zastosowanych metodach i technikach naboru;
 - **3)** uzasadnienie dokonanego wyboru.
 
@@ -6208,7 +6222,7 @@ source: pdf
 - **2)** wpływy z opłat, o których mowa w dziale VII ustawy – Prawo geologiczne i górnicze;
 - **2a)** wpływy z opłat gwarancyjnych i uzupełniających opłat gwarancyjnych, o których mowa w art. 28e ust. 4 i art. 28f ust. 1 ustawy – Prawo geologiczne i górnicze;
 - **3)** (uchylony)
-- **4)** (uchylony) 4a) wpływy z opłaty zastępczej, o której mowa w art. 11 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2024 r. poz. 1047 i 1946);
+- **4)** (uchylony) 4a) wpływy z opłaty zastępczej, o której mowa w art. 11 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711);
 - **4b)** wpływy z opłaty zastępczej, opłaty wyrównawczej oraz ze zwrotu nienależnie wypłaconej pomocy publicznej, o których mowa odpowiednio w art. 52 ust. 1 pkt 2, art. 53a ust. 1 i art. 55 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 - **4c)** (uchylony)
 - **5)** (uchylony)
@@ -6216,9 +6230,9 @@ source: pdf
 - **7)** wpływy z opłat, o których mowa w art. 13 ust. 1 i 2 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych;
 - **7a)** kwoty pomniejszeń, o których mowa w art. 402 ust. 4a;
 - **7b)** środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji, o których mowa w art. 49 ust. 2b ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych;
-- **7c)** wpływy, o których mowa w art. 3f ust. 2, art. 3n ust. 2 i art. 11b ust. 10 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz. U. z 2024 r. poz. 433);
+- **7c)** wpływy, o których mowa w art. 3f ust. 2, art. 3n ust. 2 i art. 11b ust. 10 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz. U. z 2024 r. poz. 433 oraz z 2026 r. poz. 176);
 - **8)** wpływy z opłat produktowych pobieranych na podstawie przepisów o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej;
-- **8a)** środki, o których mowa w art. 19 ust. 4c ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2024 r. poz. 927 i 1911);
+- **8a)** środki, o których mowa w art. 19 ust. 4c ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2026 r. poz. 619);
 - **8b)** wpływy z opłat produktowych, o których mowa w art. 34 ust. 2 i art. 37 ust. 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi;
 - **9)** wpływy z opłat, o których mowa w art. 14 ust. 1, art. 17 ust. 1 i 2 oraz art. 43a ust. 2 ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji;
 - **10)** wpływy z opłat, o których mowa w art. 72 ust. 2 i art. 77 ust. 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym;
@@ -6226,19 +6240,18 @@ source: pdf
 - **11a)** wpływy z administracyjnych kar pieniężnych wymierzanych na podstawie ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **11b)** (uchylony)
 - **12)** wpływy z kar pieniężnych wymierzanych na podstawie art. 32 i 33 ustawy z dnia 29 czerwca 2007 r. o międzynarodowym przemieszczaniu odpadów (Dz. U. z 2024 r. poz. 746);
-- **13)** (uchylony) 13a) wpływy z opłat, o których mowa w art. 65 ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach (Dz. U. z 2024 r. poz. 1004 i 1635);
+- **13)** (uchylony) 13a) wpływy z opłat, o których mowa w art. 65 ust. 1 ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach (Dz. U. z 2025 r. poz. 809);
 - **13b)** środki przekazane przez organ, o którym mowa w art. 26a ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, z tytułu zwrotu kosztów, o których mowa w art. 400a ust. 1 pkt 8c, w przypadku gdy koszty te zostały sfinansowane w formie dotacji, o której mowa w art. 411 ust. 1 pkt 2, lub przez przekazanie środków zgodnie z art. 410c ust. 1;
 - **14)** wpływy z nawiązek wymierzanych na podstawie art. 47 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny;
 - **15)** wpływy z tytułu opłaty emisyjnej, o której mowa w art. 321a, w części przypadającej Narodowemu Funduszowi;
-- **16)** wpływy z tytułu opłaty zastępczej, o której mowa w art. 35d ust. 2 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2024 r. poz. 20, 834 i 1946 oraz z 2025 r. poz. 303);
-- **17)** środki przekazywane przez operatora systemu przesyłowego elektroenergetycznego w wysokości 0,1 % uzasadnionego zwrotu z kapitału zaangażowanego w wykonywaną działalność gospodarczą w zakresie przesyłania energii elektrycznej, o których mowa w art. 16b ust. 3 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne; [18) wpływy z tytułu opłaty zastępczej, o której mowa w art. 37a ust. 1 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2024 r. poz. 1209, 1940 i 1946 oraz z 2025 r. poz. 303);
-- **19)** wpływy z kar pieniężnych wymierzanych na podstawie art. 35a pkt 7 i 8 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw;]
+- **16)** wpływy z tytułu opłaty zastępczej, o której mowa w art. 35d ust. 2 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901 oraz z 2026 r. poz. 607);
+- **17)** środki przekazywane przez operatora systemu przesyłowego elektroenergetycznego w wysokości 0,1 % uzasadnionego zwrotu z kapitału zaangażowanego w wykonywaną działalność gospodarczą w zakresie przesyłania energii elektrycznej, o których mowa w art. 16b ust. 3 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne; [18) wpływy z tytułu opłaty zastępczej, o której mowa w art. 37a ust. 1 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2025 r. poz. 1529);] [19) wpływy z kar pieniężnych wymierzanych na podstawie art. 35a pkt 7 i 8 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw;]
 - **20)** wpływy z tytułu:
     - **a)** zwrotu środków finansowych, o których mowa w art. 16 ust. 2 ustawy z dnia 16 czerwca 2023 r. o wielkoobszarowych terenach zdegradowanych,
     - **b)** zwrotu kosztów, o których mowa w art. 19 ust. 1 ustawy z dnia 16 czerwca 2023 r. o wielkoobszarowych terenach zdegradowanych,
     - **c)** opłat, o których mowa w art. 20 ust. 1 i art. 25 ust. 5 ustawy z dnia 16 czerwca 2023 r. o wielkoobszarowych terenach zdegradowanych;
 
-- **21)** wpływy z kar pieniężnych wymierzanych na podstawie art. 33 ust. 1 pkt 10– 14 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz art. 209uo ust. 1, 4–7 i 9 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176 i 607);
+- **21)** wpływy z kar pieniężnych wymierzanych na podstawie art. 33 ust. 1 pkt 10–14 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz art. 209uo ust. 1, 4–7 i 9 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607, 864 i 1157);
 - **22)** wpływy z kar pieniężnych wymierzanych na podstawie art. 33 ust. 1 pkt 15 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych.
 
 7a. Przychody, o których mowa w ust. 7 pkt 14, przeznacza się wyłącznie na cele związane z ochroną środowiska.
@@ -6248,7 +6261,7 @@ source: pdf
 8. Przychodami wojewódzkich funduszy są także:
 
 - **1)** (uchylony)
-- **2)** wpływy z kar pieniężnych, o których mowa w art. 9y ust. 1 i 2, art. 9z ust. 1, 2 i 4 oraz art. 9za ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2024 r. poz. 399 i 1717).
+- **2)** wpływy z kar pieniężnych, o których mowa w art. 9y ust. 1 i 2, art. 9z ust. 1, 2 i 4 oraz art. 9za ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733 oraz z 2026 r. poz. 912).
 
 **Art. 401a.** (uchylony)
 
@@ -6256,21 +6269,21 @@ source: pdf
 
 **Art. 401c.**
 
-1. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 1, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie zadań ministra właściwego do spraw klimatu, o których mowa w art. 206 i 212.
+1. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 1, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie zadań ministra właściwego do spraw klimatu, o których mowa w art. 206 i 212.
 
-2. Środki Narodowego Funduszu w wysokości nie mniejszej niż połowa kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 2, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
+2. Środki Narodowego Funduszu w wysokości niemniejszej niż połowa kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 2, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
 
 - **1)** finansowanie potrzeb geologii na rzecz kraju;
 - **2)** (uchylony)
 - **3)** finansowanie realizacji zadań Krajowego Administratora Podziemnych Składowisk Dwutlenku Węgla, z wyjątkiem zadań, o których mowa w art. 28e ust. 2 ustawy – Prawo geologiczne i górnicze.
 
-2a. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 2a, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie realizacji zadań Krajowego Administratora Podziemnych Składowisk Dwutlenku Węgla, o których mowa w art. 28e ust. 2 ustawy – Prawo geologiczne i górnicze.
+2a. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 2a, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie realizacji zadań Krajowego Administratora Podziemnych Składowisk Dwutlenku Węgla, o których mowa w art. 28e ust. 2 ustawy – Prawo geologiczne i górnicze.
 
-3. Środki Narodowego Funduszu w wysokości nie mniejszej niż połowa kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 2, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie potrzeb górnictwa służących ograniczeniu negatywnego oddziaływania na środowisko wynikającego z wydobywania kopalin i likwidacji zakładów górniczych.
+3. Środki Narodowego Funduszu w wysokości niemniejszej niż połowa kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 2, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie potrzeb górnictwa służących ograniczeniu negatywnego oddziaływania na środowisko wynikającego z wydobywania kopalin i likwidacji zakładów górniczych.
 
 4. (uchylony)
 
-5. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 4a i 4b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na wspieranie:
+5. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 4a i 4b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na wspieranie:
 
 - **1)** poprawy efektywności energetycznej, w tym wysokosprawnej kogeneracji, w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
 - **2)** przedsięwzięć termomodernizacyjnych w rozumieniu ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków;
@@ -6296,15 +6309,15 @@ source: pdf
 
 7. (uchylony)
 
-8. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 7–7b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie zadań Krajowego ośrodka bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji.
+8. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 7–7b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na finansowanie zadań Krajowego ośrodka bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji.
 
-9. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 7c–11a, 12, 13a i 13b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
+9. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 7c–11a, 12, 13a i 13b, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
 
 - **1)** dofinansowanie przedsięwzięć i zadań związanych z gospodarowaniem odpadami, zapobieganiem powstawaniu odpadów oraz edukację ekologiczną;
 - **2)** (uchylony) 2a) wspieranie działań mających na celu przeciwdziałanie nielegalnej działalności w zakresie przetwarzania pojazdów wycofanych z eksploatacji;
 - **3)** administrowanie Bazą danych o produktach i opakowaniach oraz o gospodarce odpadami, o której mowa w art. 79 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach, w tym na jej utworzenie, wdrażanie i utrzymywanie;
 - **4)** dofinansowanie działań w zakresie:
-    - **a)** gospodarowania odpadami w przypadkach, o których mowa w art. 23– 25, rozporządzenia (WE) nr 1013/2006 Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie przemieszczania odpadów,
+    - **a)** gospodarowania odpadami w przypadkach, o których mowa w art. 23–25, rozporządzenia (WE) nr 1013/2006 Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie przemieszczania odpadów,
     - **b)** szkolenia organów administracji publicznej wykonujących obowiązki Rzeczypospolitej Polskiej związane z kontrolą i nadzorem nad międzynarodowym przemieszczaniem odpadów,
     - **c)** zakupu sprzętu i oprogramowania dla organów, o których mowa w lit. b;
 
@@ -6318,16 +6331,16 @@ source: pdf
     - **a)** możliwości stosowania, wykorzystywania lub użytkowania opakowań i produktów z materiałów innych niż tworzywa sztuczne lub opakowań i produktów wielokrotnego użytku,
     - **b)** podnoszenia świadomości ekologicznej społeczeństwa w zakresie prawidłowego postępowania z odpadami powsta-łymi z produktów jednorazowego użytku z tworzyw sztucznych oraz narzędziami połowowymi stanowiącymi odpady zawierającymi tworzywa sztuczne.
 
-9a. Środki Narodowego Funduszu w wysokości nie mniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 1a, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
+9a. Środki Narodowego Funduszu w wysokości niemniejszej niż kwota przychodów, o których mowa w art. 401 ust. 7 pkt 1a, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na:
 
 - **1)** przygotowanie, opracowanie i aktualizację programów ochrony powietrza i planów działań krótkoterminowych;
 - **2)** realizację programów ochrony powietrza i planów działań krótkoterminowych;
 - **3)** pomiary i oceny jakości powietrza w strefach, w których przekraczane są poziomy dopuszczalne lub poziomy docelowe substancji w powietrzu;
 - **4)** zadania Instytutu Ochrony Środowiska, o których mowa w art. 18c ust. 5.
 
-9b. Środki Narodowego Funduszu w wysokości nie mniejszej niż 80 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na przedsięwzięcia mające na celu zmniejszenie lub uniknięcie szkodliwej emisji substancji gazowych, stałych lub ciekłych powodujących zanieczyszczenie powietrza.
+9b. Środki Narodowego Funduszu w wysokości niemniejszej niż 80 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, po pomniejszeniu o koszty obsługi tych przychodów, przeznacza się na przedsięwzięcia mające na celu zmniejszenie lub uniknięcie szkodliwej emisji substancji gazowych, stałych lub ciekłych powodujących zanieczyszczenie powietrza.
 
-9c. [Środki Narodowego Funduszu w wysokości nie mniejszej niż 15 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, i kwota przychodów, o których mowa w art. 401 ust. 7 pkt 16–19 i 22, po pomniejszeniu o koszty obsługi tych przychodów, jednak nie więcej niż o 2 % tych przychodów, przeznacza się na:] <Środki Narodowego Funduszu w wysokości nie mniejszej niż 15 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, i kwota przychodów, o których mowa w art. 401 ust. 7 pkt 16 i 17, po pomniejszeniu o koszty obsługi tych przychodów, jednak nie więcej niż o 2 % tych przychodów, przeznacza się na:>
+9c. [Środki Narodowego Funduszu w wysokości niemniejszej niż 15 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, i kwota przychodów, o których mowa w art. 401 ust. 7 pkt 16–19 i 22, po pomniejszeniu o koszty obsługi tych przychodów, jednak niewięcej niż o 2 % tych przychodów, przeznacza się na:] <Środki Narodowego Funduszu w wysokości niemniejszej niż 15 % kwoty przychodów, o których mowa w art. 401 ust. 7 pkt 15, i kwota przychodów, o których mowa w art. 401 ust. 7 pkt 16 i 17 i 22, po pomniejszeniu o koszty obsługi tych przychodów, jednak niewięcej niż o 2 % tych przychodów, przeznacza się na:>
 
 - **1)** dofinansowanie inwestycji w zakresie wytwarzania biokomponentów, biopaliw ciekłych lub innych paliw odnawialnych;
 - **2)** dofinansowanie budowy lub rozbudowy infrastruktury dla dystrybucji lub sprzedaży sprężonego gazu ziemnego (CNG) lub skroplonego gazu ziemnego (LNG), w tym pochodzącego z biometanu, lub wodoru lub budowy lub rozbudowy infrastruktury do ładowania pojazdów energią elektryczną, wykorzystywanych w transporcie;
@@ -6356,7 +6369,7 @@ source: pdf
 
 11. Wysokości zobowiązań określonych w ust. 1–5 i 8–9d mogą być zmniejszane za zgodą ministra właściwego do spraw klimatu. Przy udzielaniu zgody minister właściwy do spraw klimatu uwzględnia w szczególności potrzeby realizacji zasady zrównoważonego rozwoju, strategii, programów i dokumentów programowych, o których mowa w art. 14 ust. 1, oraz zobowiązań określonych w przepisach prawa Unii Europejskiej i umowach międzynarodowych, których stroną jest Rzeczpospolita Polska.
 
-11a. Narodowy Fundusz corocznie dokonuje wpłat na rzecz Rządowego Funduszu Rozwoju Dróg w wysokości i na zasadach określonych w przepisach ustawy z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg (Dz. U. z 2025 r. poz. 94).
+11a. Narodowy Fundusz corocznie dokonuje wpłat na rzecz Rządowego Funduszu Rozwoju Dróg w wysokości i na zasadach określonych w przepisach ustawy z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg (Dz. U. z 2025 r. poz. 94 oraz z 2026 r. poz. 635).
 
 11b. Środki otrzymane przez Narodowy Fundusz w związku z realizacją Inwestycji E.1.1.1 „Wsparcie dla gospodarki niskoemisyjnej” w ramach Krajowego Planu Odbudowy i Zwiększania Odporności, wykorzystane w celu ustanowienia instrumentu finansowego na rzecz mobilności zeroemisyjnej i niskoemisyjnej oraz energii i zwrócone do Narodowego Funduszu, przeznacza się, wraz z pobranymi od nich odsetkami i innymi pożytkami, po pomniejszeniu o koszty realizacji zadań związanych z ustanowieniem i obsługą instrumentu finansowego na rzecz mobilności zeroemisyjnej i niskoemisyjnej oraz energii, wyłącznie na spłatę pożyczki udzielonej Rzeczypospolitej Polskiej z Instrumentu na rzecz Odbudowy i Zwiększania Odporności lub na wsparcie przez Narodowy Fundusz rozwoju przemysłu dla rozwiązań zeroemisyjnych i niskoemisyjnych w zakresie zrównoważonej mobilności i energii, w tym:
 
@@ -6370,7 +6383,7 @@ source: pdf
 
 13. W przypadku gdy w ramach zobowiązania, o którym mowa w ust. 5, środki są przeznaczone na wspieranie rozwoju:
 
-- **1)** instalacji wykorzystujących do wytwarzania energii biomasę, wsparciem obejmuje się w szczególności technologie o sprawności przemiany energetycznej wynoszącej co najmniej 85 % w przypadku ich zastosowania w samodzielnych lokalach mieszkalnych lub lokalach o innym przeznaczeniu w rozumieniu ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), a w przypadku zastosowania ich w instalacjach przemysłowych co najmniej 70 %;
+- **1)** instalacji wykorzystujących do wytwarzania energii biomasę, wsparciem obejmuje się w szczególności technologie o sprawności przemiany energetycznej wynoszącej co najmniej 85 % w przypadku ich zastosowania w samodzielnych lokalach mieszkalnych lub lokalach o innym przeznaczeniu w rozumieniu ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), a w przypadku zastosowania ich w instalacjach przemysłowych co najmniej 70 %;
 - **2)** pomp ciepła, wsparciem obejmuje się w szczególności pompy ciepła spełniające minimalne wymagania dotyczące oznakowania ekologicznego określone w decyzji Komisji 2007/742/WE z dnia 9 listopada 2007 r. określającej kryteria ekologiczne dotyczące przyznawania wspólnotowego oznakowania ekologicznego pompom ciepła zasilanym elektrycznie, gazowo lub absorpcyjnym pompom ciepła (Dz. Urz. UE L 301 z 20.11.2007, str. 14, z późn. zm.);
 - **3)** instalacji wykorzystujących do wytwarzania ciepła energię promieniowania słonecznego, wsparciem obejmuje się w szczególności technologie oparte na normach europejskich, w tym instalacje podlegające oznakowaniu ekologicznemu, etykietowaniu etykietami energetycznymi.
 
@@ -6461,9 +6474,9 @@ source: pdf
 
 **Art. 403.**
 
-1. Do zadań powiatów należy finansowanie ochrony środowiska w zakresie określonym w art. 400a ust. 1 pkt 2, 5, 8, 9, 15, 16, 18, 21–25, 29, 31, 32 i 38–42 w wysokości nie mniejszej niż kwota wpływów z tytułu opłat i kar, o których mowa w art. 402 ust. 4, 5 i 6, stanowiących dochody budżetów powiatów, pomniejszona o nadwyżkę z tytułu tych dochodów przekazywaną do wojewódzkich funduszy.
+1. Do zadań powiatów należy finansowanie ochrony środowiska w zakresie określonym w art. 400a ust. 1 pkt 2, 5, 8, 9, 15, 16, 18, 21–25, 29, 31, 32 i 38–42 w wysokości niemniejszej niż kwota wpływów z tytułu opłat i kar, o których mowa w art. 402 ust. 4, 5 i 6, stanowiących dochody budżetów powiatów, pomniejszona o nadwyżkę z tytułu tych dochodów przekazywaną do wojewódzkich funduszy.
 
-2. Do zadań własnych gmin należy finansowanie ochrony środowiska w zakresie określonym w art. 400a ust. 1 pkt 2, 5, 8, 9, 15, 16, 21–25, 29, 31, 32 i 38–42 w wysokości nie mniejszej niż kwota wpływów z tytułu opłat i kar, o których mowa w art. 402 ust. 4, 5 i 6, stanowiących dochody budżetów gmin, pomniejszona o nadwyżkę z tytułu tych dochodów prze-kazywaną do wojewódzkich funduszy.
+2. Do zadań własnych gmin należy finansowanie ochrony środowiska w zakresie określonym w art. 400a ust. 1 pkt 2, 5, 8, 9, 15, 16, 21–25, 29, 31, 32 i 38–42 w wysokości niemniejszej niż kwota wpływów z tytułu opłat i kar, o których mowa w art. 402 ust. 4, 5 i 6, stanowiących dochody budżetów gmin, pomniejszona o nadwyżkę z tytułu tych dochodów prze-kazywaną do wojewódzkich funduszy.
 
 3. Finansowanie ochrony środowiska i gospodarki wodnej, o którym mowa w ust. 1 i 2, odbywa się w trybie określonym w przepisach odrębnych, z zastrzeżeniem ust. 4–6.
 
@@ -6483,7 +6496,7 @@ source: pdf
 
 5b. W przypadku gdy uchwała, o której mowa w ust. 5, określa kryteria lub warunki, o których mowa w ust. 5a pkt 2, dotyczące dochodów osoby fizycznej ubiegającej się o udzielenie dotacji celowej z budżetu gminy albo budżetu powiatu, przepisy art. 411 ust. 10g–10r i 10sa stosuje się odpowiednio.
 
-6. Udzielenie dotacji celowej, o której mowa w ust. 4, następuje na podstawie umowy zawartej z podmiotem nie-zaliczonym do sektora finansów publicznych albo z jednostką, o których mowa w ust. 4. W przypadku gdy dotacja celowa stanowi pomoc publiczną lub pomoc de minimis jej udzielenie następuje z uwzględnieniem warunków dopuszczalności tej pomocy określonych w przepisach prawa Unii Europejskiej.
+6. Udzielenie dotacji celowej, o której mowa w ust. 4, następuje na podstawie umowy zawartej z podmiotem niezaliczonym do sektora finansów publicznych albo z jednostką, o których mowa w ust. 4. W przypadku gdy dotacja celowa stanowi pomoc publiczną lub pomoc de minimis jej udzielenie następuje z uwzględnieniem warunków dopuszczalności tej pomocy określonych w przepisach prawa Unii Europejskiej.
 
 **Art. 404.**
 
@@ -6561,7 +6574,7 @@ source: pdf
 1. Finansowanie działalności, o której mowa w art. 400a ust. 1 oraz art. 410a ust. 4–6, ze środków Narodowego Funduszu i wojewódzkich funduszy odbywa się przez:
 
 - **1)** udzielanie oprocentowanych pożyczek, w tym pożyczek przeznaczonych na zachowanie płynności finansowej;
-- **2)** udzielanie dotacji, w tym: o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340 i 368) i art. 17a pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340);
+- **2)** udzielanie dotacji, w tym: o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm. ) i art. 17a pkt 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912, 1123 i 1287);
     - **a)** dopłaty do oprocentowania kredytów bankowych,
     - **b)** dokonywanie częściowych spłat kapitału kredytów bankowych,
     - **c)** dopłaty do oprocentowania lub ceny wykupu obligacji,
@@ -6633,7 +6646,7 @@ source: pdf
 
 10h. Zaświadczenie, o którym mowa w ust. 10g, wydaje wójt, burmistrz lub prezydent miasta właściwy ze względu na miejsce zamieszkania osoby fizycznej, o której mowa w ust. 10g.
 
-10i. Dochodem, o którym mowa w ust. 10g, jest dochód w rozumieniu art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871).
+10i. Dochodem, o którym mowa w ust. 10g, jest dochód w rozumieniu art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240).
 
 10j. Gospodarstwo domowe tworzą:
 
@@ -6647,9 +6660,9 @@ source: pdf
 
 10l. Do ustalania wysokości przeciętnego miesięcznego dochodu, o którym mowa w ust. 10g, z gospodarstwa rolnego stosuje się przepisy art. 5 ust. 8–9 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych, przy czym:
 
-- **1)** ilekroć w tych przepisach jest mowa o: o podatku rolnym (Dz. U. z 2024 r. poz. 1176, 1635 i 1757);
+- **1)** ilekroć w tych przepisach jest mowa o:
     - **a)** rodzinie – rozumie się przez to gospodarstwo domowe, o którym mowa w ust. 10j,
-    - **b)** gospodarstwie rolnym – rozumie się przez to gospodarstwo rolne, o którym mowa w art. 2 ust. 1 ustawy z dnia 15 listopada 1984 r.
+    - **b)** gospodarstwie rolnym – rozumie się przez to gospodarstwo rolne, o którym mowa w art. 2 ust. 1 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2025 r. poz. 1344 oraz z 2026 r. poz. 875);
 
 - **2)** wysokość przeciętnego miesięcznego dochodu, o którym mowa w ust. 10g, z gospodarstwa rolnego jest ustalana na podstawie dochodów osiągniętych w:
     - **a)** przedostatnim roku kalendarzowym poprzedzającym rok, w którym złożono żądanie wydania zaświadczenia, o którym mowa w ust. 10g – w przypadku żądania złożonego w okresie od dnia 1 stycznia danego roku do dnia ogłoszenia w danym roku, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” wysokości przeciętnego dochodu z pracy w indywidualnych gospodarstwach rolnych z 1 ha przeliczeniowego,
@@ -6673,9 +6686,7 @@ source: pdf
 
 10q. W zaświadczeniu, o którym mowa w ust. 10g, podaje się dane, o których mowa w ust. 10o pkt 1–3, i wysokość przeciętnego miesięcznego dochodu przypadającego na jednego członka gospodarstwa domowego osoby fizycznej, o której mowa w ust. 10g, oraz wskazuje się, czy dochód ten dotyczy członka gospodarstwa domowego jednoosobowego czy gospodarstwa domowego wieloosobowego.
 
-10r. Wójt, burmistrz lub prezydent miasta może, w formie pisemnej, upoważnić swojego zastępcę, pracownika urzędu gminy albo kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz.
-
-- **1818)** – dyrektora centrum usług społecznych, lub kierownika innej jednostki organizacyjnej gminy, a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach, o których mowa w ust. 10g, w tym do wydawania w tych sprawach zaświadczeń.
+10r. Wójt, burmistrz lub prezydent miasta może, w formie pisemnej, upoważnić swojego zastępcę, pracownika urzędu gminy albo kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165 i 912) – dyrektora centrum usług społecznych, lub kierownika innej jednostki organizacyjnej gminy, a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach, o których mowa w ust. 10g, w tym do wydawania w tych sprawach zaświadczeń.
 
 10s. (uchylony) 10sa. Żądanie wydania zaświadczenia oraz zaświadczenie, o których mowa w ust. 10g, sporządza się zgodnie ze wzorami udostępnionymi w Biuletynie Informacji Publicznej na stronie podmiotowej ministra właściwego do spraw klimatu.
 
@@ -6687,7 +6698,7 @@ source: pdf
 - **2)** szczegółowe warunki i tryb udzielania poręczeń lub gwarancji w ramach Ekologicznego Funduszu Poręczeń i Gwarancji;
 - **3)** wysokość, warunki i tryb pobierania opłat prowizyjnych z tytułu udzielonych poręczeń lub gwarancji w ramach Ekologicznego Funduszu Poręczeń i Gwarancji.
 
-10v. Przepisów art. 34c ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291) nie stosuje się.
+10v. Przepisów art. 34c ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) nie stosuje się.
 
 11. Środki powierzone Narodowemu Funduszowi i wojewódzkim funduszom, pochodzące z pomocy zagranicznej, są wykorzystywane na dofinansowanie przedsięwzięć z zakresu ochrony środowiska i gospodarki wodnej zgodnie z umowami, na podstawie których środki te przekazano, oraz zgodnie z procedurami obowiązującymi w tych funduszach.
 
@@ -6704,13 +6715,13 @@ source: pdf
 
 2. Narodowy Fundusz może obejmować udziały lub akcje w spółkach innych niż określone w ust. 1 i art. 421a ust. 1 wyłącznie w zamian za nieściągalne wierzytelności wynikające z umów zawartych z tym Funduszem.
 
-3. Objęcie, nabycie lub zbycie udziałów lub akcji w spółkach oraz objęcie, nabycie lub zbycie obligacji, których emitentem jest podmiot inny niż Skarb Państwa, przez Narodowy Fundusz wymaga zgody ministra właściwego do spraw klimatu. Przepisu art. 15 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940) nie stosuje się.
+3. Objęcie, nabycie lub zbycie udziałów lub akcji w spółkach oraz objęcie, nabycie lub zbycie obligacji, których emitentem jest podmiot inny niż Skarb Państwa, przez Narodowy Fundusz wymaga zgody ministra właściwego do spraw klimatu. Przepisu art. 15 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373) nie stosuje się.
 
 4. Zbycie udziałów lub akcji w spółkach oraz zbycie obligacji, których emitentem jest podmiot inny niż Skarb Państwa, przez wojewódzki fundusz wymaga zgody zarządu województwa.
 
-5. Zarząd Narodowego Funduszu przedstawia ministrowi właściwemu do spraw klimatu, raz w roku, nie później niż do dnia 30 czerwca, informację o posiadanych udziałach, akcjach i obligacjach.
+5. Zarząd Narodowego Funduszu przedstawia ministrowi właściwemu do spraw klimatu, raz w roku, niepóźniej niż do dnia 30 czerwca, informację o posiadanych udziałach, akcjach i obligacjach.
 
-6. Zarządy wojewódzkich funduszy przedstawiają zarządom województw oraz ministrowi właściwemu do spraw klimatu, raz w roku, nie później niż do dnia 30 czerwca, informację o posiadanych udziałach, akcjach i obligacjach.
+6. Zarządy wojewódzkich funduszy przedstawiają zarządom województw oraz ministrowi właściwemu do spraw klimatu, raz w roku, niepóźniej niż do dnia 30 czerwca, informację o posiadanych udziałach, akcjach i obligacjach.
 
 **Art. 412.** (uchylony)
 
@@ -6772,7 +6783,7 @@ source: pdf
 
 3. Szczegółowy przedmiot działalności Spółki określa jej statut.
 
-**Art. 421d.** [1. Akcje Spółki mogą być akcjami imiennymi lub akcjami na okaziciela.] 2. Łączny udział Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej oraz Banku Ochrony Środowiska Spółki Akcyjnej, zwanych dalej „Założycielami”, w kapitale zakładowym Spółki oraz w sumie głosów przypadających na wszystkie akcje Spółki wynosi powyżej 50 %. 3. Akcje [imienne] należące do Założycieli nie mogą być zbywane ani obciążane, z wyjątkiem zbycia lub obciążenia na rzecz Skarbu Państwa. 4. Przepisy [ust. 1–3] <ust. 2 i 3> stosuje się także w przypadku, gdy Spółka jest spółką publiczną w rozumieniu art. 4 pkt 20 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2024 r. poz. 620 i 1863 oraz z 2025 r. poz. 146). 5. Uprzywilejowanie akcji [imiennych] należących do Założycieli, w tym w zakresie prawa głosu, oraz uprawnienia osobiste Założycieli nie wygasają z chwilą uzyskania przez Spółkę statusu spółki publicznej. 6. Czynność prawna dokonana niezgodnie z przepisami ust. 2–5 jest nieważna.
+**Art. 421d.** [1. Akcje Spółki mogą być akcjami imiennymi lub akcjami na okaziciela.] 2. Łączny udział Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej oraz Banku Ochrony Środowiska Spółki Akcyjnej, zwanych dalej „Założycielami”, w kapitale zakładowym Spółki oraz w sumie głosów przypadających na wszystkie akcje Spółki wynosi powyżej 50 %. [3. Akcje imienne należące do Założycieli nie mogą być zbywane ani obciążane, z wyjątkiem zbycia lub obciążenia na rzecz Skarbu Państwa.] <3. Akcje należące do Założycieli nie mogą być zbywane ani obciążane, z wyjątkiem zbycia lub obciążenia na rzecz Skarbu Państwa.> [4. Przepisy ust. 1–3 stosuje się także w przypadku, gdy Spółka jest spółką publiczną w rozumieniu art. 4 pkt 20 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206).] <4. Przepisy ust. 2 i 3 stosuje się także w przypadku, gdy Spółka jest spółką publiczną w rozumieniu art. 4 pkt 20 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206).> [5. Uprzywilejowanie akcji imiennych należących do Założycieli, w tym w zakresie prawa głosu, oraz uprawnienia osobiste Założycieli nie wygasają z chwilą uzyskania przez Spółkę statusu spółki publicznej.] <5. Uprzywilejowanie akcji należących do Założycieli, w tym w zakresie prawa głosu, oraz uprawnienia osobiste Założycieli nie wygasają z chwilą uzyskania przez Spółkę statusu spółki publicznej.> 6. Czynność prawna dokonana niezgodnie z przepisami ust. 2–5 jest nieważna.
 
 **Art. 421e.** Spółka może emitować obligacje, z tym że obligacje zamienne oraz obligacje z prawem pierwszeństwa mogą być skierowane wyłącznie do każdoczesnych akcjonariuszy Spółki. Obligacje zamienne oraz obligacje z prawem pierwszeństwa nie mogą być przedmiotem obrotu.
 
@@ -6804,7 +6815,7 @@ source: pdf
 
 2. Środki Ekologicznego Funduszu Poręczeń i Gwarancji przeznacza się na pokrycie kosztów i wydatków związanych z udzielaniem poręczeń lub gwarancji, w tym wypłat z tytułu udzielonych poręczeń lub gwarancji, na rzecz kredytobiorców lub pożyczkobiorców w ramach wskazanych przez Narodowy Fundusz rządowych programów poręczeniowo-gwarancyjnych obejmujących projekty z zakresu ochrony środowiska, o których mowa w art. 34a ust. 1 pkt 4 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne.
 
-3. Poręczenie lub gwarancja, udzielone w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, obejmują nie więcej niż 80 % pozostającej do spłaty kwoty pożyczki lub kredytu, objętej poręczeniem lub gwarancją.
+3. Poręczenie lub gwarancja, udzielone w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, obejmują niewięcej niż 80 % pozostającej do spłaty kwoty pożyczki lub kredytu, objętej poręczeniem lub gwarancją.
 
 4. Środki Ekologicznego Funduszu Poręczeń i Gwarancji pochodzą z:
 
@@ -6819,9 +6830,7 @@ source: pdf
 
 5. Minister właściwy do spraw klimatu przekazuje do Ekologicznego Funduszu Poręczeń i Gwarancji środki na pokrycie kosztów i wydatków, o których mowa w ust. 2, które nie znajdują pokrycia ze środków, o których mowa w ust. 4 pkt 1–4 i 6.
 
-6. Minister właściwy do spraw klimatu zawiera z Bankiem Gospodarstwa Krajowego umowę określającą warunki i tryb przekazywania środków, o których mowa w ust. 5.
-
-7. W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu poręczenia lub gwarancji udzielonych w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.
+6. Minister właściwy do spraw klimatu zawiera z Bankiem Gospodarstwa Krajowego umowę określającą warunki i tryb przekazywania środków, o których mowa w ust. 5. [7. W przypadku zapłaty przez Bank Gospodarstwa Krajowego kwoty z tytułu poręczenia lub gwarancji udzielonych w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, Bank Gospodarstwa Krajowego wstępuje, z chwilą zapłaty, w prawa beneficjenta poręczenia lub gwarancji do wysokości dokonanej zapłaty.]
 
 8. Jeżeli odzyskanie wierzytelności powstałej z tytułu poręczenia lub gwarancji, udzielonych w ramach Ekologicznego Funduszu Poręczeń i Gwarancji, nie jest możliwe, Bank Gospodarstwa Krajowego może umorzyć tę wierzytelność w całości albo w części.
 
@@ -6844,5 +6853,5 @@ source: pdf
 
 ## TYTUŁ IX Przepis końcowy
 
-**Art. 442.** Ustawa wchodzi w życie w terminie i na zasadach określonych w odrębnej ustawie.
+**Art. 442.** Ustawa wchodzi w życie w terminie i na zasadach określonych w odrębnej ustawie. Załącznik do ustawy z dnia 27 kwietnia 2001 r. (Dz. U. z 2026 r. poz. 1453) STREFY, W KTÓRYCH DOKONUJE SIĘ OCENY JAKOŚCI POWIETRZA, ORAZ ICH NAZWY, KODY I OBSZARY
 

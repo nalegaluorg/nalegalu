@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 marca 2020 r. w sprawie ogłoszenia jednolitego tekstu ustawy o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej
 
+*USTAWA z dnia 5 lipca 2002 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2020 poz. 823 |
@@ -22,14 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2020-03-26 |
 | Data wydania | 2020-05-08 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200000823) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/823/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej (Dz. U. z 2016 r. poz. 1874), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 21 lutego 2019 r.
-o zmianie niektórych ustaw w związku z zapewnieniem stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. U. poz. 730) oraz zmian wynikających z przepisów ogłoszonych przed dniem 24 marca 2020 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje odnośnika nr 1 oraz art. 173 ustawy z dnia 21 lutego 2019 r. o zmianie niektórych ustaw w związku z zapewnieniem stosowania rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. U. poz. 730), które stanowią: „ Niniejsza ustawa służy stosowaniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1 oraz Dz. Urz. UE L 127 z 23.05.2018, str. 2).” „Art. 173. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 87 pkt 1, który wchodzi w życie po upływie 90 dni od dnia ogłoszenia; 2) art. 107 pkt 7 i 8, które wchodzą w życie z dniem 1 maja 2019 r.; 3) art. 157 pkt 2, który wchodzi w życie z dniem 13 października 2019 r.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 5 lipca 2002 r.
-o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -92,7 +88,9 @@ o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej 
 
 1. O wpisie na listę, a także o skreśleniu z listy decyduje okręgowa rada adwokacka lub rada okręgowej izby radców prawnych. Odmowa wpisu może nastąpić tylko wtedy, gdy zainteresowany nie spełnia wymogów określonych w ustawie.
 
-2. Do postępowania i uchwał podejmowanych przez okręgową radę adwokacką w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio art. 12, art. 46, art. 68, art. 69 i art. 69a oraz przepisy działu VI ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2019 r. poz. 1513, 1673 i 2020). Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29 1 , art. 31, art. 31 i art. 31 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
+2. Do postępowania i uchwał podejmowanych przez okręgową radę adwokacką w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio art. 12, art. 46, art. 68, art. 69 i art. 69a oraz przepisy działu VI ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2019 r. poz. 1513, 1673 i
+
+- **2020)** . Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29¹, art. 31, art. 31¹ i art. 31² ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
 
 3. Skreślenie z listy, niezależnie od przyczyn określonych w przepisach wymienionych w ust. 2, następuje także wtedy, gdy prawnik zagraniczny utracił na stałe lub czasowo w państwie macierzystym uprawnienie do wykonywania zawodu, o którym mowa w art. 2 pkt 2 lub 3, albo gdy został wpisany na listę adwokatów lub na listę radców prawnych.
 
@@ -122,7 +120,7 @@ o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej 
 
 4. Organ, o którym mowa w ust. 3, na każdym etapie postępowania dyscyplinarnego może przedstawiać sądowi dyscyplinarnemu swoje stanowisko w sprawie, a jego przedstawiciel może brać udział w rozprawie także wówczas, gdy prowadzona jest z wyłączeniem jawności.
 
-5. W przypadkach, o których mowa w art. 85 ust. 1 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze i w art. 66 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, dziekan rady adwokackiej, który wymierzył prawnikowi zagranicznemu karę upomnienia lub dziekan rady okręgowej izby radców prawnych, który udzielił ostrzeżenia, doręcza organowi, o którym mowa w ust. 3, odpis zawiadomienia o wymierzeniu kary upomnienia lub udzieleniu ostrzeżenia oraz odpis odwołania, jeżeli zostało wniesione.
+5. W przypadkach, o których mowa w art. 66 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, dziekan rady okręgowej izby radców prawnych, który udzielił ostrzeżenia, doręcza organowi, o którym mowa w ust. 3, odpis zawiadomienia o udzieleniu ostrzeżenia oraz odpis odwołania, jeżeli zostało wniesione.
 
 **Art. 11.**
 
@@ -230,7 +228,7 @@ o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej 
 
 **Art. 26.**
 
-1. Test umiejętności dla kandydatów, którzy ubiegają się o wpis na listę adwokatów, przeprowadzają komisje egzaminacyjne, o których mowa w art. 75a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, a dla kandydatów, którzy ubiegają się o wpis na listę radców prawnych – komisje egzaminacyjne, o których mowa w art. 33 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
+1. Test umiejętności dla kandydatów, którzy ubiegają się o wpis na listę adwokatów, przeprowadzają komisje egzaminacyjne, o których mowa w art. 75a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, a dla kandydatów, którzy ubiegają się o wpis na listę radców prawnych – komisje egzaminacyjne, o których mowa w art. 33¹ ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
 
 1a. W celu przeprowadzenia testu umiejętności, komisje egzaminacyjne sporządzają listę zagadnień ustaloną w wyniku porównania zakresu kształcenia wymaganego w Rzeczypospolitej Polskiej z zakresem kształcenia odbytego przez kandydata, których nie obejmuje posiadany przez niego dyplom lub inny dokument potwierdzający posiadanie kwalifikacji zawodowych. Test umiejętności obejmuje zagadnienia niezbędne do wykonywania zawodów adwokata lub radcy prawnego w Rzeczypospolitej Polskiej, których znajomości kandydat nie wykazał. Wyboru zagadnień dokonuje się z uwzględnieniem posiadanych przez kandydata kwalifikacji zawodowych wymaganych w państwie członkowskim Unii Europejskiej do wykonywania zawodu przy użyciu jednego z tytułów, o których mowa w art. 2 pkt 2.
 
@@ -367,7 +365,7 @@ o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej 
 
 **Art. 43.** Do prawnika spoza Unii Europejskiej, świadczącego usługę zgodnie z art. 42, stosuje się odpowiednio przepisy art. 35 ust. 1 oraz art. 36–41.
 
-### DZIAŁ IVa Przetwarzanie danych osobowych
+### DZIAŁ IVA Przetwarzanie danych osobowych
 
 **Art. 43a.** Do przetwarzania danych osobowych w celu realizacji zadań, obowiązków lub uprawnień wynikających z ustawy stosuje się odpowiednio przepisy działu Ia ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze i rozdziału 1a ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
 
@@ -391,5 +389,5 @@ o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej 
 
 **Art. 50.** W przypadku prowadzenia przez spółkę, utworzoną w celu świadczenia pomocy prawnej na podstawie ustawy o spółkach z udziałem zagranicznym, działalności z naruszeniem art. 49, sąd na żądanie okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych orzeka wyrokiem o rozwiązaniu spółki.
 
-**Art. 51.** Ustawa wchodzi w życie po upływie sześciu miesięcy od dnia ogłoszenia , z wyjątkiem art. 13–17, art. 21–41, art. 43, art. 45 pkt 5 i 6 i art. 46 pkt 4 i 6, które wchodzą w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej . WYKAZ TYTUŁÓW ZAWODOWYCH UZYSKANYCH W PAŃSTWACH CZŁONKOWSKICH UNII EUROPEJSKIEJ ODPOWIADAJĄCYCH ZAWODOWI ADWOKATA LUB RADCY PRAWNEGO – w Republice Austrii – Rechtsanwalt, – w Królestwie Belgii – Avocat/Advocaat/Rechtsanwalt, – w Bułgarii – Адвокат, – w Republice Chorwacji – Odvjetnik/Odvjetnica, – w Republice Cypryjskiej – ó, – w Republice Czeskiej – Advokát, – w Królestwie Danii – Advokat, – w Republice Estońskiej – Vandeadvokaat, – w Republice Finlandii – Asianajaja/Advocat, – w Republice Francuskiej – Avocat, – w Republice Greckiej – ó, – w Królestwie Hiszpanii – Abogado/Advocat/Advogad/Abokatu, – w Królestwie Niderlandów – Advocaat, – w Republice Irlandii – Barrister/Solicitor, – w Republice Litewskiej – Advokatas, – w Republice Łotewskiej – Zvērināts advokāts, – w Wielkim Księstwie Luksemburga – Avocat, – w Republice Federalnej Niemiec – Rechtsanwalt, – w Republice Malty – Avukat/Prokuratur Legali, – w Republice Portugalii – Advogado, – w Rumunii – Avocat, – w Republice Słowackiej – Advokát/Komerčný právnik, – w Republice Słowenii – Odvetnik/Odvetnica, – w Królestwie Szwecji – Advokat, – w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej – Advocate/Barrister/Solicitor, – w Republice Węgierskiej – Ügyvéd, – w Republice Włoskiej – Avvocato. WYKAZ TYTUŁÓW ZAWODOWYCH UZYSKANYCH W PAŃSTWACH CZŁONKOWSKICH EUROPEJSKIEGO POROZUMIENIA O WOLNYM HANDLU (EFTA) – STRONACH UMOWY O EUROPEJSKIM OBSZARZE GOSPODARCZYM LUB W KONFEDERACJI SZWAJCARSKIEJ, ODPOWIADAJĄCYCH ZAWODOWI ADWOKATA LUB RADCY PRAWNEGO – w Republice Islandii – Lögmaur, – w Księstwie Liechtensteinu – Rechtsanwalt, – w Królestwie Norwegii – Advokat, – w Konfederacji Szwajcarskiej – Avocat/Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech Avvocato.
+**Art. 51.** Ustawa wchodzi w życie po upływie sześciu miesięcy od dnia ogłoszenia , z wyjątkiem art. 13–17, art. 21–41, art. 43, art. 45 pkt 5 i 6 i art. 46 pkt 4 i 6, które wchodzą w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej . Załączniki do ustawy z dnia 5 lipca 2002 r. Załącznik nr Załącznik nr
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-03-13 |
 | Data wydania | 2003-05-22 |
-| Ostatnia zmiana | 2025-12-10 |
+| Ostatnia zmiana | 2026-09-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030900844) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/844/text.pdf) |
 
 **Art. 1.**
@@ -57,11 +57,11 @@ source: pdf
 
 **Art. 3.**
 
-1. W terminie nie dłuższym niż 20 dni od dnia zawiadomienia, o którym mowa w art. 2 ust. 3, pracodawca i zakładowe organizacje związkowe zawierają porozumienie.
+1. W terminie niedłuższym niż 20 dni od dnia zawiadomienia, o którym mowa w art. 2 ust. 3, pracodawca i zakładowe organizacje związkowe zawierają porozumienie.
 
 2. W porozumieniu, o którym mowa w ust. 1, określa się zasady postępowania w sprawach dotyczących pracowników objętych zamiarem grupowego zwolnienia, a także obowiązki pracodawcy w zakresie niezbędnym do rozstrzygnięcia innych spraw pracowniczych związanych z zamierzonym grupowym zwolnieniem.
 
-3. Jeżeli nie jest możliwe uzgodnienie treści porozumienia ze wszystkimi zakładowymi organizacjami związkowymi, pracodawca uzgadnia treść porozumienia z organizacjami związkowymi reprezentatywnymi w rozumieniu art. 25 ust. 1 lub 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440), z których każda zrzesza co najmniej 5 % pracowników zatrudnionych u pracodawcy.
+3. Jeżeli nie jest możliwe uzgodnienie treści porozumienia ze wszystkimi zakładowymi organizacjami związkowymi, pracodawca uzgadnia treść porozumienia z organizacjami związkowymi reprezentatywnymi w rozumieniu art. 25 ust. 1 lub 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549), z których każda zrzesza co najmniej 5 % pracowników zatrudnionych u pracodawcy.
 
 4. Jeżeli nie jest możliwe zawarcie porozumienia zgodnie z ust. 1 i 3, zasady postępowania w sprawach dotyczących pracowników objętych zamiarem grupowego zwolnienia ustala pracodawca w regulaminie, uwzględniając, w miarę możliwości, propozycje przedstawione w ramach konsultacji przez zakładowe organizacje związkowe.
 
@@ -93,7 +93,7 @@ source: pdf
 
 5. W okresie objęcia szczególną ochroną przed wypowiedzeniem lub rozwiązaniem stosunku pracy pracodawca może jedynie wypowiedzieć dotychczasowe warunki pracy i płacy pracownikowi:
 
-- **1)** któremu brakuje nie więcej niż 4 lata do osiągnięcia wieku emerytalnego, pracownicy w ciąży, pracownikowi od dnia złożenia wniosku o udzielenie urlopu macierzyńskiego albo jego części, urlopu na warunkach urlopu macierzyńskiego albo jego części, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego albo jego części, urlopu ojcowskiego albo jego części oraz urlopu opiekuńczego – do dnia zakończenia tego urlopu;
+- **1)** któremu brakuje niewięcej niż 4 lata do osiągnięcia wieku emerytalnego, pracownicy w ciąży, pracownikowi od dnia złożenia wniosku o udzielenie urlopu macierzyńskiego albo jego części, urlopu na warunkach urlopu macierzyńskiego albo jego części, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego albo jego części, urlopu ojcowskiego albo jego części oraz urlopu opiekuńczego – do dnia zakończenia tego urlopu;
 - **2)** będącemu członkiem rady pracowniczej przedsiębiorstwa państwowego;
 - **3)** będącemu członkiem zarządu zakładowej organizacji związkowej;
 - **4)** będącemu członkiem zakładowej organizacji związkowej, upoważnionemu do reprezentowania tej organizacji wobec pracodawcy albo organu lub osoby dokonującej za pracodawcę czynności w sprawach z zakresu prawa pracy;
@@ -113,9 +113,9 @@ source: pdf
 
 **Art. 6.**
 
-1. Wypowiedzenie pracownikowi stosunku pracy w ramach grupowego zwolnienia może nastąpić nie wcześniej niż po dokonaniu przez pracodawcę zawiadomienia, o którym mowa w art. 4 ust. 1, a w przypadku gdy nie jest ono wymagane – nie wcześniej niż po zawarciu porozumienia lub spełnieniu obowiązku, o którym mowa w art. 3 ust. 4 lub 5.
+1. Wypowiedzenie pracownikowi stosunku pracy w ramach grupowego zwolnienia może nastąpić niewcześniej niż po dokonaniu przez pracodawcę zawiadomienia, o którym mowa w art. 4 ust. 1, a w przypadku gdy nie jest ono wymagane – niewcześniej niż po zawarciu porozumienia lub spełnieniu obowiązku, o którym mowa w art. 3 ust. 4 lub 5.
 
-2. Rozwiązanie z pracownikiem stosunku pracy w ramach grupowego zwolnienia może nastąpić nie wcześniej niż po upływie 30 dni od dnia zawiadomienia, o którym mowa w art. 4 ust. 1, a w przypadku gdy nie jest ono wymagane – nie wcześniej niż po upływie 30 dni od dnia zawarcia porozumienia lub spełnienia obowiązku, o którym mowa w art. 3 ust. 4 lub 5. Nie dotyczy to przypadków rozwiązania z pracownikami stosunków pracy w razie zakończenia działalności pracodawcy wskutek prawomocnego orzeczenia sądowego.
+2. Rozwiązanie z pracownikiem stosunku pracy w ramach grupowego zwolnienia może nastąpić niewcześniej niż po upływie 30 dni od dnia zawiadomienia, o którym mowa w art. 4 ust. 1, a w przypadku gdy nie jest ono wymagane – niewcześniej niż po upływie 30 dni od dnia zawarcia porozumienia lub spełnienia obowiązku, o którym mowa w art. 3 ust. 4 lub 5. Nie dotyczy to przypadków rozwiązania z pracownikami stosunków pracy w razie zakończenia działalności pracodawcy wskutek prawomocnego orzeczenia sądowego.
 
 **Art. 7.** Przy rozwiązywaniu z pracownikami stosunków pracy w ramach grupowego zwolnienia z powodu ogłoszenia upadłości lub likwidacji pracodawcy stosuje się przepisy art. 41 § 1, art. 177 § 4, art. 186 i art. 196 pkt 2 Kodeksu pracy, a także odrębne przepisy regulujące rozwiązywanie z pracownikami stosunków pracy z takiego powodu.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-03-22 |
 | Data wydania | 2018-04-25 |
-| Ostatnia zmiana | 2026-07-02 |
+| Ostatnia zmiana | 2026-07-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000771) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/771/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -57,7 +57,7 @@ source: pdf
 
 3. Komornikom powierza się następujące zadania:
 
-- **1)** wykonywanie orzeczeń sądowych w sprawach o roszczenia pieniężne i niepieniężne oraz zabezpieczenie roszczeń, w tym europejskich nakazów zabezpieczenia na rachunku bankowym, z uwzględnieniem wyjątków przewidzianych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. );
+- **1)** wykonywanie orzeczeń sądowych w sprawach o roszczenia pieniężne i niepieniężne oraz zabezpieczenie roszczeń, w tym europejskich nakazów zabezpieczenia na rachunku bankowym, z uwzględnieniem wyjątków przewidzianych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468 i 473);
 - **2)** wykonywanie innych tytułów wykonawczych oraz tytułów egzekucyjnych, które podlegają wykonaniu w drodze egzekucji sądowej bez zaopatrywania ich w klauzulę wykonalności;
 - **2a)** wykonywanie postanowień o zabezpieczeniu środka dowodowego oraz postanowień nakazujących wydanie środka dowodowego w postępowaniu w sprawach własności intelektualnej;
 - **3)** wykonywanie postanowień o zabezpieczeniu spadku lub sporządzanie spisu inwentarza;
@@ -65,12 +65,12 @@ source: pdf
 
 4. Komornik, poza zadaniami określonymi w ust. 3, wykonuje następujące czynności:
 
-- **1)** na zlecenie sądu albo wniosek powoda zobowiązanego przez sąd na podstawie art. 139 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego – osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i oznaczeniem daty, albo stwierdza, że adresat pod podanym adresem nie zamieszkuje;
+- **1)** na zlecenie sądu albo wniosek powoda zobowiązanego przez sąd na podstawie art. 139¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego – osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i oznaczeniem daty, albo stwierdza, że adresat pod podanym adresem nie zamieszkuje;
 - **1a)** na zlecenie podmiotu, o którym mowa w pkt 1, podejmuje czynności zmierzające do ustalenia aktualnego adresu zamieszkania adresata;
 - **2)** sporządza protokół stanu faktycznego;
 - **3)** na wniosek organizatora licytacji – sprawuje urzędowy nadzór nad dobrowolnymi publicznymi licytacjami, z przybiciem najniższej lub najwyższej oferty.
 
-5. Na czynności komornika, o których mowa w ust. 4 pkt 1–2, przysługuje skarga do sądu rejonowego. Przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w szczególności art. 759 § 2 i art. 767–767 , stosuje się odpowiednio. Zażalenie na postanowienie sądu nie przysługuje, z wyjątkiem postanowień w przedmiocie kosztów komorniczych.
+5. Na czynności komornika, o których mowa w ust. 4 pkt 1–2, przysługuje skarga do sądu rejonowego. Przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w szczególności art. 759 § 2 i art. 767–767⁴, stosuje się odpowiednio. Zażalenie na postanowienie sądu nie przysługuje, z wyjątkiem postanowień w przedmiocie kosztów komorniczych.
 
 6. Czynności sądu, o których mowa w ust. 5, może wykonywać także referendarz sądowy.
 
@@ -78,11 +78,11 @@ source: pdf
 
 1. Doręczenia, o którym mowa w art. 3 ust. 4 pkt 1, komornik dokonuje w terminie 14 dni od dnia otrzymania zlecenia.
 
-1a. Wraz z wnioskiem, o którym mowa w art. 3 ust. 4 pkt 1, przedkłada się komornikowi zobowiązanie do dokonania doręczenia, o którym mowa w art. 139 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Przedłożenie zobowiązania adresowanego do pełnomocnika procesowego jest równoznaczne z wykazaniem przez pełnomocnika procesowego umocowania do wystąpienia z wnioskiem o dokonanie doręczenia.
+1a. Wraz z wnioskiem, o którym mowa w art. 3 ust. 4 pkt 1, przedkłada się komornikowi zobowiązanie do dokonania doręczenia, o którym mowa w art. 139¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Przedłożenie zobowiązania adresowanego do pełnomocnika procesowego jest równoznaczne z wykazaniem przez pełnomocnika procesowego umocowania do wystąpienia z wnioskiem o dokonanie doręczenia.
 
 1b. Jeżeli z informacji posiadanych przez komornika przed próbą doręczenia wynika, że podany adres jest nieaktualny, komornik doręcza pismo adresatowi pod znanym mu adresem, o ile komornik ten jest właściwy do dokonania doręczenia, albo zwraca pismo podmiotowi zlecającemu doręczenie, informując o dokonanych ustaleniach.
 
-2. Jeżeli adresata nie zastano przy próbie doręczenia, komornik ustala, czy adresat zamieszkuje pod wskazanym adresem. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1 pkt 13 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego pod rygorem przewidzianym w art. 762 tej ustawy. Treść dokonanych ustaleń komornik wciąga do protokołu, do którego przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
+2. Jeżeli adresata nie zastano przy próbie doręczenia, komornik ustala, czy adresat zamieszkuje pod wskazanym adresem. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1¹ pkt 13 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego pod rygorem przewidzianym w art. 762 tej ustawy. Treść dokonanych ustaleń komornik wciąga do protokołu, do którego przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
 
 3. Jeżeli próba doręczenia okaże się bezskuteczna, a zgodnie z ustaleniami komornika adresat zamieszkuje pod podanym adresem, w oddawczej skrzynce pocztowej adresata, w drzwiach lub w innym odpowiednim miejscu umieszcza się zawiadomienie o podjętej próbie doręczenia wraz z informacją o możliwości odbioru pisma w kancelarii komornika oraz pouczeniem, że należy je odebrać w terminie 14 dni od dnia umieszczenia zawiadomienia. Jeżeli pod podanym adresem zastano dorosłego domownika adresata, komornik może doręczyć pismo temu domownikowi, chyba że z posiadanych informacji wynika, że pismo powinno zostać doręczone do rąk własnych adresata. W przypadku bezskutecznego upływu terminu do odbioru pisma, pismo uważa się za doręczone w ostatnim dniu tego terminu, a komornik zwraca pismo podmiotowi zlecającemu doręczenie, informując go o dokonanych ustaleniach oraz o dacie doręczenia.
 
@@ -90,7 +90,7 @@ source: pdf
 
 5. W przypadkach, o których mowa w ust. 1b, 3 i 4, komornik udziela podmiotowi zlecającemu informacji o dokonanych ustaleniach przez nadesłanie kopii protokołu.
 
-**Art. 3b.** W przypadku zwrotu przez komornika pisma, o którym mowa w art. 3a ust. 4, podmiot zlecający może wystąpić do tego komornika z wnioskiem o podjęcie czynności zmierzających do ustalenia aktualnego adresu zamieszkania adresata. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1 pkt 3–6 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Komornik może także korzystać z informacji posiadanych z urzędu, jeżeli aktualny adres zamieszkania adresata jest mu znany.
+**Art. 3b.** W przypadku zwrotu przez komornika pisma, o którym mowa w art. 3a ust. 4, podmiot zlecający może wystąpić do tego komornika z wnioskiem o podjęcie czynności zmierzających do ustalenia aktualnego adresu zamieszkania adresata. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1¹ pkt 3–6 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Komornik może także korzystać z informacji posiadanych z urzędu, jeżeli aktualny adres zamieszkania adresata jest mu znany.
 
 **Art. 4.** Protokół stanu faktycznego, o którym mowa w art. 3 ust. 4 pkt 2, jest zapisem naocznych spostrzeżeń komornika poczynionych w toku osobistych oględzin. Przedmiotem protokołu nie mogą być spostrzeżenia poczynione na podstawie dostępnych komornikowi rejestrów i innych publicznych źródeł informacji, jak też hipotezy dotyczące określonych zjawisk, relacji oraz związków przyczynowo-skutkowych. W toku osobistych oględzin komornikowi nie wolno stosować środków przymusu ani przełamywać oporu osób uczestniczących w czynnościach. Przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
 
@@ -185,7 +185,7 @@ source: pdf
 
 10. Jeżeli po wszczęciu postępowania komornik stwierdzi, że w momencie złożenia wniosku przez wierzyciela dłużnik zamieszkiwał poza jego rewirem, a zachodziły przesłanki do odmowy wszczęcia postępowania, o których mowa w ust. 4, komornik wyda postanowienie o przekazaniu sprawy komornikowi właściwości ogólnej dłużnika. W przypadku gdy w rewirze właściwości ogólnej dłużnika działa kilku komorników, przed wydaniem postanowienia komornik wezwie wierzyciela do wskazania w terminie 7 dni komornika właściwego, któremu sprawa ma zostać przekazana. Jeżeli wierzyciel w zakreślonym terminie nie wskaże komornika właściwego, komornik przekaże sprawę komornikowi właściwemu wybranemu według własnego uznania.
 
-11. Przepisu art. 775 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się.
+11. Przepisu art. 775¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się.
 
 12. W przypadku odmowy wszczęcia egzekucji, wykonania postanowienia o udzieleniu zabezpieczenia albo wykonania europejskiego nakazu zabezpieczenia na rachunku bankowym, komornik wydaje postanowienie. Postanowienie to doręcza się tylko wierzycielowi wraz z tytułem wykonawczym i wnioskiem egzekucyjnym. W przypadkach, o których mowa w ust. 4 i 8, skarga na postanowienie nie przysługuje.
 
@@ -210,7 +210,7 @@ source: pdf
 2. Wymogi, o których mowa w ust. 1 pkt 8–10, nie dotyczą osób, które:
 
 - **1)** uzyskały tytuł naukowy profesora lub stopień naukowy doktora habilitowanego nauk prawnych;
-- **2)** po uzyskaniu stopnia naukowego doktora nauk prawnych przez okres co najmniej 4 lat, w okresie nie dłuższym niż 6 lat przed dniem złożenia wniosku o powołanie na stanowisko komornika, były zatrudnione na podstawie umowy o pracę na stanowiskach związanych ze stosowaniem lub tworzeniem prawa;
+- **2)** po uzyskaniu stopnia naukowego doktora nauk prawnych przez okres co najmniej 4 lat, w okresie niedłuższym niż 6 lat przed dniem złożenia wniosku o powołanie na stanowisko komornika, były zatrudnione na podstawie umowy o pracę na stanowiskach związanych ze stosowaniem lub tworzeniem prawa;
 - **3)** zajmowały stanowisko sędziego lub prokuratora;
 - **4)** zajmowały stanowisko asesora sądowego przez okres co najmniej 2 lat;
 - **5)** zajmowały stanowisko referendarza sądowego przez okres co najmniej 2 lat;
@@ -221,9 +221,9 @@ source: pdf
 
 4. Wymóg, o którym mowa w ust. 1 pkt 8, nie dotyczy osób:
 
-- **1)** które w okresie nie dłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego przez okres co najmniej 3 lat wykonywały obowiązki aplikanta sądowego i aplikanta prokuratorskiego lub były zatrudnione na stanowisku asystenta prokuratora, starszego asystenta prokuratora, asystenta sędziego, starszego asystenta sędziego lub były zatrudnione w Sądzie Najwyższym, Naczelnym Sądzie Administracyjnym, Trybunale Konstytucyjnym lub międzynarodowym organie sądowym, w szczególności Trybunale Sprawiedliwości Unii Europejskiej lub Europejskim Trybunale Praw Człowieka, i wykonywały zadania odpowiadające czynnościom asystenta sędziego;
-- **2)** które po ukończeniu wyższych studiów prawniczych przez okres co najmniej 3 lat, w okresie nie dłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego, wykonywały, na podstawie umowy o pracę lub umowy cywilnoprawnej, wymagające wiedzy prawniczej czynności bezpośrednio związane ze świadczeniem pomocy prawnej przez adwokata lub radcę prawnego w kancelarii adwokackiej, zespole adwokackim, spółce cywilnej, jawnej, partnerskiej, komandytowej lub komandytowo-akcyjnej, o której mowa w art. 4a ust. 1 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2022 r. poz. 1184 i 1268 oraz z 2023 r. poz. 1860), lub kancelarii radcy prawnego, spółce cywilnej, jawnej, partnerskiej, komandytowej lub komandytowo-akcyjnej, o której mowa w art. 8 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499);
-- **3)** które po ukończeniu wyższych studiów prawniczych przez okres co najmniej 3 lat, w okresie nie dłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego, wykonywały, na podstawie umowy o pracę lub umowy cywilnoprawnej, wymagające wiedzy prawniczej czynności bezpośrednio związane z czynnościami wykonywanymi przez notariusza w kancelarii notarialnej;
+- **1)** które w okresie niedłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego przez okres co najmniej 3 lat wykonywały obowiązki aplikanta sądowego i aplikanta prokuratorskiego lub były zatrudnione na stanowisku asystenta prokuratora, starszego asystenta prokuratora, asystenta sędziego, starszego asystenta sędziego lub były zatrudnione w Sądzie Najwyższym, Naczelnym Sądzie Administracyjnym, Trybunale Konstytucyjnym lub międzynarodowym organie sądowym, w szczególności Trybunale Sprawiedliwości Unii Europejskiej lub Europejskim Trybunale Praw Człowieka, i wykonywały zadania odpowiadające czynnościom asystenta sędziego;
+- **2)** które po ukończeniu wyższych studiów prawniczych przez okres co najmniej 3 lat, w okresie niedłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego, wykonywały, na podstawie umowy o pracę lub umowy cywilnoprawnej, wymagające wiedzy prawniczej czynności bezpośrednio związane ze świadczeniem pomocy prawnej przez adwokata lub radcę prawnego w kancelarii adwokackiej, zespole adwokackim, spółce cywilnej, jawnej, partnerskiej, komandytowej lub komandytowo-akcyjnej, o której mowa w art. 4a ust. 1 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370), lub kancelarii radcy prawnego, spółce cywilnej, jawnej, partnerskiej, komandytowej lub komandytowo-akcyjnej, o której mowa w art. 8 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370 i 731);
+- **3)** które po ukończeniu wyższych studiów prawniczych przez okres co najmniej 3 lat, w okresie niedłuższym niż 6 lat przed dniem złożenia wniosku o dopuszczenie do egzaminu komorniczego, wykonywały, na podstawie umowy o pracę lub umowy cywilnoprawnej, wymagające wiedzy prawniczej czynności bezpośrednio związane z czynnościami wykonywanymi przez notariusza w kancelarii notarialnej;
 - **4)** (uchylony)
 
 5. Okresy zatrudnienia, o których mowa w ust. 4 pkt 1–3, ustala się jako sumę okresów obliczonych z zachowaniem proporcjonalności ich wymiaru.
@@ -259,7 +259,7 @@ source: pdf
 
 4. Do wniosku, o którym mowa w ust. 1, zainteresowany może załączyć opinie, świadectwa i zaświadczenia.
 
-5. Do wniosku, o którym mowa w ust. 1, zainteresowany urodzony przed dniem 1 sierpnia 1972 r. załącza również oświadczenie, o którym mowa w art. 7 ust. 1 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 273 i 834), albo informację, o której mowa w art. 7 ust. 3a tej ustawy.
+5. Do wniosku, o którym mowa w ust. 1, zainteresowany urodzony przed dniem 1 sierpnia 1972 r. załącza również oświadczenie, o którym mowa w art. 7 ust. 1 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519), albo informację, o której mowa w art. 7 ust. 3a tej ustawy.
 
 **Art. 14.** Minister Sprawiedliwości zasięga z Krajowego Rejestru Karnego aktualnej informacji o zainteresowanym powołaniem na stanowisko komornika.
 
@@ -303,7 +303,7 @@ source: pdf
 
 - **1)** wniósł o to sam komornik z powodu długotrwałej choroby lub innych ważnych przyczyn;
 - **2)** przeciwko komornikowi wszczęto postępowanie o nieumyślne przestępstwo ścigane z oskarżenia publicznego lub nieumyślne przestępstwo skarbowe;
-- **3)** przeciwko komornikowi wniesiono akt oskarżenia w trybie art. 55 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2024 r. poz. 37, 1222 i 1248), w którym zarzucono mu popełnienie przestępstwa, o którym mowa w ust. 1 pkt 1;
+- **3)** przeciwko komornikowi wniesiono akt oskarżenia w trybie art. 55 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421 i 638), w którym zarzucono mu popełnienie przestępstwa, o którym mowa w ust. 1 pkt 1;
 - **4)** prezes właściwego sądu złożył wniosek o odwołanie komornika z zajmowanego stanowiska lub Minister Sprawiedliwości z urzędu wszczął postępowanie w przedmiocie odwołania komornika z zajmowanego stanowiska w przypadkach, o których mowa w art. 19 ust. 1 pkt 3 i 4;
 - **5)** przeciwko komornikowi wszczęto postępowanie dyscyplinarne, w którym zażądano orzeczenia kary wydalenia ze służby komorniczej albo mimo braku wniosku orzeczono wobec komornika taką karę.
 
@@ -398,7 +398,7 @@ source: pdf
 
 2. Minister Sprawiedliwości, po zasięgnięciu opinii Dyrektora Krajowej Szkoły Sądownictwa i Prokuratury oraz Krajowej Rady Komorniczej, określi, w drodze rozporządzenia, minimum szkoleniowe komorników i asesorów oraz sposób dokumentowania wykonywania przez nich obowiązku podnoszenia kwalifikacji zawodowych, uwzględniając efektywność wykonywania tego obowiązku oraz funkcjonujące systemy punktowe.
 
-**Art. 26.** Minister Sprawiedliwości, prezes właściwego sądu rejonowego, prezes właściwego sądu okręgowego, prezes właściwego sądu apelacyjnego albo rada właściwej izby komorniczej, z urzędu lub na wniosek zainteresowanego, może skierować komornika na badanie przeprowadzane przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych w celu ustalenia trwałej niezdolności do pełnienia obowiązków komornika. Orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych jest wydawane na zasadach i w trybie określonych w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ). Koszty badania pokrywa podmiot kierujący na badanie.
+**Art. 26.** Minister Sprawiedliwości, prezes właściwego sądu rejonowego, prezes właściwego sądu okręgowego, prezes właściwego sądu apelacyjnego albo rada właściwej izby komorniczej, z urzędu lub na wniosek zainteresowanego, może skierować komornika na badanie przeprowadzane przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych w celu ustalenia trwałej niezdolności do pełnienia obowiązków komornika. Orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych jest wydawane na zasadach i w trybie określonych w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734). Koszty badania pokrywa podmiot kierujący na badanie.
 
 **Art. 27.**
 
@@ -436,7 +436,7 @@ source: pdf
 
 **Art. 31.**
 
-1. Należności wyegzekwowane z rachunku bankowego, rachunku prowadzonego przez spółdzielczą kasę oszczędnościowo-kredytową albo rachunku prowadzonego przez podmiot prowadzący działalność maklerską, uzyskane w wyniku pierwszej wpłaty dokonanej przez dłużnika zajętej wierzytelności, komornik przekazuje wierzycielowi nie wcześniej niż w 7 dniu i nie później niż w 14 dniu od dnia ich otrzymania. W takim przypadku przepisu art. 808 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się. Pozostałe wyegzekwowane należności komornik przekazuje wierzycielowi w terminie 4 dni od dnia ich otrzymania. W przypadku egzekucji świadczeń alimentacyjnych i rentowych komornik przekazuje wierzycielowi wyegzekwowane należności niezwłocznie, niezależnie od sposobu ich wyegzekwowania.
+1. Należności wyegzekwowane z rachunku bankowego, rachunku prowadzonego przez spółdzielczą kasę oszczędnościowo-kredytową albo rachunku prowadzonego przez podmiot prowadzący działalność maklerską, uzyskane w wyniku pierwszej wpłaty dokonanej przez dłużnika zajętej wierzytelności, komornik przekazuje wierzycielowi niewcześniej niż w 7 dniu i niepóźniej niż w 14 dniu od dnia ich otrzymania. W takim przypadku przepisu art. 808 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się. Pozostałe wyegzekwowane należności komornik przekazuje wierzycielowi w terminie 4 dni od dnia ich otrzymania. W przypadku egzekucji świadczeń alimentacyjnych i rentowych komornik przekazuje wierzycielowi wyegzekwowane należności niezwłocznie, niezależnie od sposobu ich wyegzekwowania.
 
 2. Jeżeli komornik dopuści do opóźnienia w przekazaniu wyegzekwowanych należności, jest obowiązany zapłacić uprawnionemu odsetki ustawowe za opóźnienie od kwot otrzymanych i nierozliczonych w terminie, chyba że nieprzekazanie należności było spowodowane zdarzeniami przewidzianymi w ustawie, a w szczególności zawieszeniem postępowania egzekucyjnego lub wstrzymaniem wykonalności tytułu wykonawczego przez sąd. O każdym przypadku opóźnienia przekazania należności przekraczającego 7 dni komornik zawiadamia prezesa właściwego sądu rejonowego.
 
@@ -450,7 +450,7 @@ source: pdf
 - **2)** posiadanych nieruchomościach i tytułach prawnych do ich posiadania;
 - **3)** posiadanych rzeczach ruchomych o wartości jednostkowej powyżej 10 000 złotych;
 - **4)** posiadanych udziałach i akcjach w spółkach prawa handlowego;
-- **5)** posiadanych instrumentach finansowych w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722), innych niż wskazane w pkt 4;
+- **5)** posiadanych instrumentach finansowych w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), innych niż wskazane w pkt 4;
 - **6)** dochodach podlegających opodatkowaniu podatkiem dochodowym od osób fizycznych, uzyskanych w okresie roku przed dniem, na który składane jest oświadczenie, o ile ich łączna wartość przekracza 10 000 złotych, i ich źródłach;
 - **7)** nabytym przez składającego oświadczenie albo jego małżonka od Skarbu Państwa, innej państwowej osoby prawnej, jednostek samorządu terytorialnego, ich związków lub samorządowej osoby prawnej, mieniu, które podlegało zbyciu w drodze przetargu;
 - **8)** wierzytelnościach i zobowiązaniach pieniężnych o wartości powyżej 10 000 złotych.
@@ -465,9 +465,9 @@ source: pdf
 
 7. Informacje zawarte w oświadczeniu majątkowym są jawne, także co do imienia i nazwiska, z wyjątkiem danych adresowych, informacji o miejscu położenia nieruchomości, a także informacji umożliwiających identyfikację ruchomości komornika.
 
-8. Na wniosek komornika, który złożył oświadczenie majątkowe, prezes właściwego sądu apelacyjnego może zdecydować o objęciu informacji zawartych w tym oświadczeniu ochroną przewidzianą dla informacji niejawnych o klauzuli „zastrzeżone”, określoną w przepisach ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632 i 1222), jeżeli ujawnienie tych informacji mogłoby powodować zagrożenie dla komornika lub osób dla niego najbliższych. Do zniesienia tej klauzuli uprawnieni są prezes właściwego sądu apelacyjnego oraz Minister Sprawiedliwości. Przepisu art. 6 ust. 3 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych nie stosuje się.
+8. Na wniosek komornika, który złożył oświadczenie majątkowe, prezes właściwego sądu apelacyjnego może zdecydować o objęciu informacji zawartych w tym oświadczeniu ochroną przewidzianą dla informacji niejawnych o klauzuli „zastrzeżone”, określoną w przepisach ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2025 r. poz. 1209), jeżeli ujawnienie tych informacji mogłoby powodować zagrożenie dla komornika lub osób dla niego najbliższych. Do zniesienia tej klauzuli uprawnieni są prezes właściwego sądu apelacyjnego oraz Minister Sprawiedliwości. Przepisu art. 6 ust. 3 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych nie stosuje się.
 
-9. Jawne informacje zawarte w oświadczeniach majątkowych prezes właściwego sądu apelacyjnego udostępnia w Biuletynie Informacji Publicznej, nie później niż do dnia 30 czerwca każdego roku.
+9. Jawne informacje zawarte w oświadczeniach majątkowych prezes właściwego sądu apelacyjnego udostępnia w Biuletynie Informacji Publicznej, niepóźniej niż do dnia 30 czerwca każdego roku.
 
 10. Oświadczenie majątkowe przechowuje się przez 6 lat.
 
@@ -481,9 +481,7 @@ source: pdf
 
 2. Komornik nie może prowadzić działalności gospodarczej.
 
-3. Do komornika stosuje się przepisy ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2024 r. poz. 226, 232, 854, 858, 859 i
-
-- **863)** , ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497, 863 i 1243) oraz ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, 858 i 1222), dotyczące osób prowadzących pozarolniczą działalność gospodarczą.
+3. Do komornika stosuje się przepisy ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592), ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734) oraz ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26 i 203), dotyczące osób prowadzących pozarolniczą działalność gospodarczą.
 
 4. Komornik nie może:
 
@@ -514,7 +512,7 @@ source: pdf
 
 2. W przypadku wszczęcia przeciwko komornikowi postępowania karnego, komornik zawiadamia o tym fakcie prezesa właściwego sądu rejonowego oraz Ministra Sprawiedliwości.
 
-**Art. 35a.** Komornik jest obowiązany posiadać konto w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334 i 1907 oraz z 2025 r. poz. 526, 820 i 1172).
+**Art. 35a.** Komornik jest obowiązany posiadać konto w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ).
 
 **Art. 36.**
 
@@ -540,11 +538,11 @@ source: pdf
 
 1. Komornicy opłacają, na potrzeby organów samorządu komorniczego, składki miesięczne, których procentową wysokość ustala corocznie walne zgromadzenie izby komorniczej. Wysokość składek różnicuje wyłącznie liczba spraw wpływających w danym roku do prowadzonej przez komornika kancelarii. Wysokość składki miesięcznej nie może być niższa niż 0,3 % i wyższa niż 1 % wynagrodzenia prowizyjnego, uzyskanego w poprzednim miesiącu.
 
-2. Komornicy w pierwszym roku działalności kancelarii oraz komornicy, do których kancelarii w poprzednim roku kalendarzowym wpłynęło nie więcej niż 1000 spraw, uiszczają składkę miesięczną w wysokości nie większej niż 100 złotych.
+2. Komornicy w pierwszym roku działalności kancelarii oraz komornicy, do których kancelarii w poprzednim roku kalendarzowym wpłynęło niewięcej niż 1000 spraw, uiszczają składkę miesięczną w wysokości niewiększej niż 100 złotych.
 
 **Art. 39.**
 
-1. Komornikowi przysługuje uprawnienie do wypoczynku w wymiarze 26 dni w roku. Przepisy art. 152, art. 154 2 , art. 155 1 –155 , art. 158, art. 161, art. 162 i art. 164–167 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465 oraz z 2024 r. poz. 878 i 1222) stosuje się odpowiednio, o ile nie są one sprzeczne z przepisami regulującymi pełnienie służby przez komornika.
+1. Komornikowi przysługuje uprawnienie do wypoczynku w wymiarze 26 dni w roku. Przepisy art. 152, art. 154², art. 155¹ –155 , art. 158, art. 161, art. 162 i art. 164–167³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473) stosuje się odpowiednio, o ile nie są one sprzeczne z przepisami regulującymi pełnienie służby przez komornika.
 
 2. Po dziesięciu latach pełnienia służby komornikowi przysługuje corocznie dodatkowe uprawnienie do wypoczynku w wymiarze 6 dni.
 
@@ -562,7 +560,7 @@ source: pdf
 
 2. Komornikowi przysługuje uprawnienie do nieobecności na analogicznych zasadach i w wymiarze jak przysługujące pracownikowi w związku z usprawiedliwioną nieobecnością w pracy.
 
-3. W zakresie sposobu i przyczyn usprawiedliwiania nieobecności komornika przepisy wykonawcze wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+3. W zakresie sposobu i przyczyn usprawiedliwiania nieobecności komornika przepisy wykonawcze wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 #### Rozdział 4 Zastępstwo komornika
 
@@ -619,7 +617,7 @@ source: pdf
 
 1. W braku odmiennej umowy między komornikiem a zastępcą komornika, zastępca komornika pobiera 25 % dochodu zastępowanego komornika w pierwszym miesiącu zastępstwa, a w następnych miesiącach – 50 % tego dochodu. Po 6 miesiącach zastępstwa zastępca komornika pobiera 75 % dochodu zastępowanego komornika.
 
-2. Zastępca komornika wyznaczony w związku z zawieszeniem komornika w czynnościach pobiera 75 % dochodu zastępowanego komornika, do czasu ustania zawieszenia komornika w czynnościach, nie dłużej jednak niż przez okres roku od dnia zawieszenia komornika w czynnościach. Po upływie tego okresu zastępca komornika pobiera 100 % dochodu zastępowanego komornika.
+2. Zastępca komornika wyznaczony w związku z zawieszeniem komornika w czynnościach pobiera 75 % dochodu zastępowanego komornika, do czasu ustania zawieszenia komornika w czynnościach, niedłużej jednak niż przez okres roku od dnia zawieszenia komornika w czynnościach. Po upływie tego okresu zastępca komornika pobiera 100 % dochodu zastępowanego komornika.
 
 3. Zastępca komornika wyznaczony w związku z odwołaniem komornika z zajmowanego stanowiska, wygaśnięciem powołania na stanowisko komornika z mocy prawa albo przeniesieniem komornika, zwany dalej „kuratorem kancelarii”, pobiera 100 % dochodu zastępowanego komornika.
 
@@ -663,7 +661,7 @@ source: pdf
 
 **Art. 53.**
 
-1. Kurator kancelarii jest uprawniony do korzystania z pomieszczeń kancelarii na dotychczasowych zasadach do czasu powołania nowego komornika na zwolnione stanowisko, nie dłużej jednak niż przez 3 miesiące od dnia wyznaczenia zastępcy. Jeżeli osoba, która zajmowała stanowisko komornika, była uprawniona do korzystania z pomieszczeń kancelarii jako właściciel albo uprawniony z tytułu ograniczonego prawa rzeczowego, wysokość wynagrodzenia za korzystanie z pomieszczeń kancelarii określa umowa między kuratorem kancelarii a osobą, której przysługuje prawo do korzystania z pomieszczeń kancelarii. W braku porozumienia wynagrodzenie należy się według cen rynkowych.
+1. Kurator kancelarii jest uprawniony do korzystania z pomieszczeń kancelarii na dotychczasowych zasadach do czasu powołania nowego komornika na zwolnione stanowisko, niedłużej jednak niż przez 3 miesiące od dnia wyznaczenia zastępcy. Jeżeli osoba, która zajmowała stanowisko komornika, była uprawniona do korzystania z pomieszczeń kancelarii jako właściciel albo uprawniony z tytułu ograniczonego prawa rzeczowego, wysokość wynagrodzenia za korzystanie z pomieszczeń kancelarii określa umowa między kuratorem kancelarii a osobą, której przysługuje prawo do korzystania z pomieszczeń kancelarii. W braku porozumienia wynagrodzenie należy się według cen rynkowych.
 
 2. Do czasu powołania nowego komornika na zwolnione stanowisko, a w przypadku zarządzenia likwidacji kancelarii – do dnia jej zakończenia, kurator kancelarii ma prawo korzystania z ruchomości stanowiących wyposażenie kancelarii, o ile są one niezbędne dla zapewnienia ciągłości wykonywania zadań i czynności, o których mowa w art. 3 ust. 3 i 4.
 
@@ -784,7 +782,7 @@ source: pdf
 - **10)** oświadczenie, że nie jest przeciwko kandydatowi prowadzone postępowanie o przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe;
 - **11)** oświadczenie o wyrażeniu zgody na przetwarzanie danych osobowych w zakresie niezbędnym do przeprowadzenia egzaminu wstępnego.
 
-3. Zamiast dokumentów, o których mowa w ust. 2 pkt 4, kandydat może złożyć zaświadczenie, z którego wynika, iż zdał wszystkie egzaminy i odbył praktyki przewidziane w planie wyższych studiów prawniczych oraz ma wyznaczony termin egzaminu magisterskiego. Warunkiem dopuszczenia do egzaminu wstępnego takiego kandydata jest złożenie przez niego w siedzibie komisji kwalifikacyjnej, nie później niż 7 dni przed terminem egzaminu wstępnego, dokumentów, o których mowa w ust. 2 pkt 4.
+3. Zamiast dokumentów, o których mowa w ust. 2 pkt 4, kandydat może złożyć zaświadczenie, z którego wynika, iż zdał wszystkie egzaminy i odbył praktyki przewidziane w planie wyższych studiów prawniczych oraz ma wyznaczony termin egzaminu magisterskiego. Warunkiem dopuszczenia do egzaminu wstępnego takiego kandydata jest złożenie przez niego w siedzibie komisji kwalifikacyjnej, niepóźniej niż 7 dni przed terminem egzaminu wstępnego, dokumentów, o których mowa w ust. 2 pkt 4.
 
 4. Wskazanie adresu poczty elektronicznej jest równoznaczne z wyrażeniem zgody na dokonywanie kandydatowi doręczeń za pośrednictwem poczty elektronicznej.
 
@@ -794,7 +792,7 @@ source: pdf
 
 **Art. 69.**
 
-1. Zgłoszenie składa się do komisji kwalifikacyjnej, nie później niż 45 dni przed dniem rozpoczęcia egzaminu wstępnego. Termin do złożenia zgłoszenia nie podlega przywróceniu.
+1. Zgłoszenie składa się do komisji kwalifikacyjnej, niepóźniej niż 45 dni przed dniem rozpoczęcia egzaminu wstępnego. Termin do złożenia zgłoszenia nie podlega przywróceniu.
 
 2. Jeżeli zgłoszenie nie spełnia wymagań formalnych określonych w art. 68 ust. 2 i 3, przewodniczący komisji kwalifikacyjnej wzywa kandydata do uzupełnienia braków formalnych w terminie 7 dni pod rygorem pozostawienia zgłoszenia bez rozpoznania.
 
@@ -806,13 +804,13 @@ source: pdf
 
 1. Kandydat uiszcza opłatę za udział w egzaminie wstępnym, która stanowi dochód budżetu państwa.
 
-2. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Komorniczej, określi, w drodze rozporządzenia, wysokość opłaty za udział w egzaminie wstępnym – nie wyższą niż równowartość minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2020 r. poz. 2207 oraz z 2023 r. poz. 1667), zwanego dalej „minimalnym wynagrodzeniem” – uwzględniając konieczność prawidłowego i sprawnego przeprowadzenia egzaminu wstępnego.
+2. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Komorniczej, określi, w drodze rozporządzenia, wysokość opłaty za udział w egzaminie wstępnym – niewyższą niż równowartość minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), zwanego dalej „minimalnym wynagrodzeniem” – uwzględniając konieczność prawidłowego i sprawnego przeprowadzenia egzaminu wstępnego.
 
 **Art. 71.**
 
-1. W przypadku wydania postanowienia o pozostawieniu zgłoszenia bez rozpoznania, wydania decyzji odmawiającej dopuszczenia kandydata do udziału w egzaminie wstępnym albo złożenia nie później niż 14 dni przed terminem egzaminu wstępnego pisemnego oświadczenia kandydata o odstąpieniu od udziału w egzaminie wstępnym, dwie trzecie uiszczonej opłaty podlega zwrotowi na pisemny wniosek kandydata złożony przewodniczącemu komisji kwalifikacyjnej w terminie 30 dni od dnia złożenia tego wniosku.
+1. W przypadku wydania postanowienia o pozostawieniu zgłoszenia bez rozpoznania, wydania decyzji odmawiającej dopuszczenia kandydata do udziału w egzaminie wstępnym albo złożenia niepóźniej niż 14 dni przed terminem egzaminu wstępnego pisemnego oświadczenia kandydata o odstąpieniu od udziału w egzaminie wstępnym, dwie trzecie uiszczonej opłaty podlega zwrotowi na pisemny wniosek kandydata złożony przewodniczącemu komisji kwalifikacyjnej w terminie 30 dni od dnia złożenia tego wniosku.
 
-2. W szczególnie uzasadnionych przypadkach przewodniczący komisji kwalifikacyjnej może przywrócić termin do złożenia oświadczenia, o którym mowa w ust. 1. Przepis art. 58 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) stosuje się odpowiednio. Na postanowienie o odmowie przywrócenia terminu przysługuje zażalenie do Ministra Sprawiedliwości.
+2. W szczególnie uzasadnionych przypadkach przewodniczący komisji kwalifikacyjnej może przywrócić termin do złożenia oświadczenia, o którym mowa w ust. 1. Przepis art. 58 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) stosuje się odpowiednio. Na postanowienie o odmowie przywrócenia terminu przysługuje zażalenie do Ministra Sprawiedliwości.
 
 **Art. 72.** O terminie i miejscu przeprowadzenia egzaminu wstępnego przewodniczący komisji kwalifikacyjnej zawiadamia kandydata, który został zakwalifikowany do udziału w egzaminie wstępnym, co najmniej 14 dni przed dniem rozpoczęcia egzaminu wstępnego.
 
@@ -847,13 +845,13 @@ source: pdf
 
 **Art. 75.**
 
-1. Nie później niż 90 dni przed terminem egzaminu wstępnego przewodniczący zespołu do przygotowania pytań testowych zamieszcza na stronie internetowej Ministerstwa Sprawiedliwości oraz udostępnia w Biuletynie Informacji Publicznej ustalony przez zespół do przygotowania pytań testowych i zatwierdzony przez Ministra Sprawiedliwości wykaz tytułów aktów prawnych, według stanu prawnego obowiązującego w dniu ogłoszenia, z których wybrane stanowią podstawę opracowania pytań testowych na egzamin wstępny.
+1. Niepóźniej niż 90 dni przed terminem egzaminu wstępnego przewodniczący zespołu do przygotowania pytań testowych zamieszcza na stronie internetowej Ministerstwa Sprawiedliwości oraz udostępnia w Biuletynie Informacji Publicznej ustalony przez zespół do przygotowania pytań testowych i zatwierdzony przez Ministra Sprawiedliwości wykaz tytułów aktów prawnych, według stanu prawnego obowiązującego w dniu ogłoszenia, z których wybrane stanowią podstawę opracowania pytań testowych na egzamin wstępny.
 
 2. Zespół do przygotowania pytań testowych sporządza zestaw 150 pytań w formie testu jednokrotnego wyboru na egzamin wstępny wraz z wykazem prawidłowych odpowiedzi, w sposób uwzględniający konieczność zabezpieczenia przed ich nieuprawnionym ujawnieniem. Zespół do przygotowania pytań testowych zapewnia zgodność wykazu prawidłowych odpowiedzi z obowiązującym stanem prawnym.
 
 3. Dyrektor Krajowej Szkoły Sądownictwa i Prokuratury może zgłaszać zespołowi do przygotowania pytań testowych propozycje pytań testowych wraz z wykazem prawidłowych odpowiedzi.
 
-4. Sporządzony przez zespół do przygotowania pytań testowych zestaw pytań testowych wraz z wykazem prawidłowych odpowiedzi przewodniczący zespołu do przygotowania pytań testowych przekazuje Ministrowi Sprawiedliwości nie później niż 50 dni przed wyznaczonym terminem egzaminu wstępnego. Minister Sprawiedliwości zapewnia wydrukowanie odpowiedniej liczby egzemplarzy zestawu pytań testowych wraz z kartami odpowiedzi, wraz z wykazem prawidłowych odpowiedzi zgodnym ze stanem prawnym obowiązującym na dzień egzaminu, oraz ich doręczenie poszczególnym komisjom kwalifikacyjnym w sposób uwzględniający konieczność zabezpieczenia przed ich nieuprawnionym ujawnieniem.
+4. Sporządzony przez zespół do przygotowania pytań testowych zestaw pytań testowych wraz z wykazem prawidłowych odpowiedzi przewodniczący zespołu do przygotowania pytań testowych przekazuje Ministrowi Sprawiedliwości niepóźniej niż 50 dni przed wyznaczonym terminem egzaminu wstępnego. Minister Sprawiedliwości zapewnia wydrukowanie odpowiedniej liczby egzemplarzy zestawu pytań testowych wraz z kartami odpowiedzi, wraz z wykazem prawidłowych odpowiedzi zgodnym ze stanem prawnym obowiązującym na dzień egzaminu, oraz ich doręczenie poszczególnym komisjom kwalifikacyjnym w sposób uwzględniający konieczność zabezpieczenia przed ich nieuprawnionym ujawnieniem.
 
 5. Ostateczną treść wykazu tytułów aktów prawnych oraz pytań testowych zespół do przygotowania pytań testowych ustala większością głosów w obecności co najmniej 4 członków. W przypadku równej liczby głosów rozstrzyga głos przewodniczącego zespołu do przygotowania pytań testowych.
 
@@ -861,7 +859,7 @@ source: pdf
 
 **Art. 76.**
 
-1. Do wydrukowania i doręczenia zestawów pytań testowych wraz z wykazem prawidłowych odpowiedzi poszczególnym komisjom kwalifikacyjnym nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320), jeżeli wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 tej ustawy.
+1. Do wydrukowania i doręczenia zestawów pytań testowych wraz z wykazem prawidłowych odpowiedzi poszczególnym komisjom kwalifikacyjnym nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ), jeżeli wartość zamówienia jest mniejsza niż progi unijne, o których mowa w art. 3 ust. 1 tej ustawy.
 
 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb i sposób udzielenia zamówienia, o którym mowa w ust. 1, zapewniając zachowanie uczciwej konkurencji i równe traktowanie wykonawców oraz mając na uwadze konieczność zabezpieczenia pytań testowych wraz z wykazem prawidłowych odpowiedzi przed ich nieuprawnionym ujawnieniem.
 
@@ -879,7 +877,7 @@ source: pdf
 
 1. Komisje kwalifikacyjne powołuje Minister Sprawiedliwości, w drodze zarządzenia, określając ich właściwość miejscową. Właściwość miejscowa komisji kwalifikacyjnej obejmuje obszar właściwości jednej lub kilku izb komorniczych.
 
-2. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości izby komorniczej jedną lub więcej dodatkowych komisji kwalifikacyjnych, jeżeli przemawiają za tym względy organizacyjne, a w szczególności liczba kandydatów przystępujących do egzaminu wstępnego. Do dodatkowej komisji kwalifikacyjnej przepisu art. 79 ust. 5 nie stosuje się.
+2. Minister Sprawiedliwości, niepóźniej niż 21 dni przed wyznaczonym terminem egzaminu wstępnego, może powołać na obszarze właściwości izby komorniczej jedną lub więcej dodatkowych komisji kwalifikacyjnych, jeżeli przemawiają za tym względy organizacyjne, a w szczególności liczba kandydatów przystępujących do egzaminu wstępnego. Do dodatkowej komisji kwalifikacyjnej przepisu art. 79 ust. 5 nie stosuje się.
 
 3. Minister Sprawiedliwości jest organem wyższego stopnia w stosunku do komisji kwalifikacyjnej.
 
@@ -1013,7 +1011,7 @@ source: pdf
 
 2. Wpis na listę aplikantów komorniczych następuje na wniosek kandydata, na podstawie uchwały rady izby komorniczej właściwej ze względu na miejsce złożenia zgłoszenia. W uchwale o wpisie na listę aplikantów komorniczych rada izby komorniczej jest obowiązana wskazać komornika, w którego kancelarii aplikant jest albo zostanie zatrudniony.
 
-3. Wniosek o wpis na listę aplikantów komorniczych może zostać złożony w ciągu 2 lat od dnia doręczenia uchwały o wyniku egzaminu wstępnego. Do wniosku kandydat załącza informację o niekaralności z Krajowego Rejestru Karnego opatrzoną datą nie wcześniejszą niż miesiąc przed dniem złożenia wniosku oraz oświadczenie, że nie jest przeciwko niemu prowadzone postępowanie o przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe.
+3. Wniosek o wpis na listę aplikantów komorniczych może zostać złożony w ciągu 2 lat od dnia doręczenia uchwały o wyniku egzaminu wstępnego. Do wniosku kandydat załącza informację o niekaralności z Krajowego Rejestru Karnego opatrzoną datą niewcześniejszą niż miesiąc przed dniem złożenia wniosku oraz oświadczenie, że nie jest przeciwko niemu prowadzone postępowanie o przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe.
 
 4. Oświadczenie, o którym mowa w ust. 3, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie zamieszcza w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
@@ -1055,7 +1053,7 @@ source: pdf
 
 3. Krajowa Rada Komornicza zawiera co roku z Dyrektorem Krajowej Szkoły Sądownictwa i Prokuratury porozumienie w sprawie odbywania przez aplikantów szkolenia z zakresu działania sądownictwa powszechnego, w którym ustala się plan szkolenia, mając na uwadze zarówno praktyczne, jak i teoretyczne zapoznanie aplikantów ze sposobem funkcjonowania sądów powszechnych, sposób jego odbywania i czas trwania, a także wysokość wynagrodzenia za przeprowadzenie szkolenia.
 
-4. Aplikantowi, który odbył aplikację, rada właściwej izby komorniczej wydaje niezwłocznie, nie później niż w terminie 14 dni od dnia zakończenia aplikacji, zaświadczenie o jej odbyciu.
+4. Aplikantowi, który odbył aplikację, rada właściwej izby komorniczej wydaje niezwłocznie, niepóźniej niż w terminie 14 dni od dnia zakończenia aplikacji, zaświadczenie o jej odbyciu.
 
 **Art. 94.**
 
@@ -1117,7 +1115,7 @@ source: pdf
 - **4)** zwracania się do osób i instytucji o nadesłanie informacji lub dokumentów niezbędnych do przeprowadzenia postępowania;
 - **5)** ustalania, czy dłużnik faktycznie zamieszkuje lub prowadzi działalność pod wskazanym adresem albo czy we wskazanym miejscu znajduje się majątek dłużnika, przy czym czynności te nie mogą się wiązać z zastosowaniem środków przymusu oraz działaniami, o których mowa w art. 814 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
 
-4. W przypadku wykonywania czynności wskazanych w ust. 3 pkt 1– 4 aplikant powołuje się w treści swych wystąpień na upoważnienie komornika. Upoważnienie wystawia się na piśmie i określa w nim zakres czynności, do których aplikant został upoważniony.
+4. W przypadku wykonywania czynności wskazanych w ust. 3 pkt 1–4 aplikant powołuje się w treści swych wystąpień na upoważnienie komornika. Upoważnienie wystawia się na piśmie i określa w nim zakres czynności, do których aplikant został upoważniony.
 
 5. Komornik w każdym stanie sprawy ma obowiązek badania prawidłowości czynności podjętych przez aplikanta w ramach upoważnienia, o którym mowa w ust. 2 i 3, a w przypadku stwierdzenia uchybień, podjęcia niezbędnych czynności – w zakresie przewidzianym przepisami prawa – mających na celu uchylenie lub zmianę wadliwie dokonanych czynności.
 
@@ -1238,7 +1236,7 @@ source: pdf
 
 1. Egzamin komorniczy przeprowadzają komisje egzaminacyjne, które powołuje Minister Sprawiedliwości, w drodze zarządzenia, określając ich właściwość miejscową. Właściwość miejscowa komisji egzaminacyjnej obejmuje obszar właściwości jednej lub kilku izb komorniczych.
 
-2. Minister Sprawiedliwości, nie później niż 21 dni przed wyznaczonym terminem egzaminu komorniczego, może powołać na obszarze właściwości izby komorniczej jedną lub więcej dodatkowych komisji egzaminacyjnych, jeżeli przemawiają za tym względy organizacyjne, a w szczególności liczba zdających. Do dodatkowej komisji egzaminacyjnej przepisu art. 79 ust. 5 nie stosuje się.
+2. Minister Sprawiedliwości, niepóźniej niż 21 dni przed wyznaczonym terminem egzaminu komorniczego, może powołać na obszarze właściwości izby komorniczej jedną lub więcej dodatkowych komisji egzaminacyjnych, jeżeli przemawiają za tym względy organizacyjne, a w szczególności liczba zdających. Do dodatkowej komisji egzaminacyjnej przepisu art. 79 ust. 5 nie stosuje się.
 
 **Art. 110.**
 
@@ -1247,7 +1245,7 @@ source: pdf
 - **1)** 4 przedstawicieli Ministra Sprawiedliwości, spełniających wymagania, o których mowa w art. 104 ust. 4,
 - **2)** 2 komorników wskazanych przez Krajową Radę Komorniczą spełniających wymagania, o których mowa w art. 73 ust. 3 – których wiedza i doświadczenie dają rękojmię prawidłowego przebiegu egzaminu komorniczego.
 
-2. Do członków komisji egzaminacyjnej przepisy art. 73 ust. 4, art. 79 ust. 3– 8 oraz art. 80 i art. 81 ust. 1 i 2 stosuje się odpowiednio.
+2. Do członków komisji egzaminacyjnej przepisy art. 73 ust. 4, art. 79 ust. 3–8 oraz art. 80 i art. 81 ust. 1 i 2 stosuje się odpowiednio.
 
 3. Członkowie komisji egzaminacyjnych składają pisemne oświadczenia, iż nie pozostają z żadnym ze zdających w stosunku, o którym mowa w art. 81 ust. 1, w terminie 7 dni od dnia upływu terminu do złożenia wniosku o dopuszczenie do egzaminu komorniczego.
 
@@ -1259,7 +1257,7 @@ source: pdf
 
 2. Koszty przeprowadzenia egzaminu komorniczego oraz wydatki związane z działalnością komisji egzaminacyjnej pokrywają rady właściwych izb komorniczych ze środków pochodzących z części budżetu państwa, która pozostaje w dyspozycji Ministra Sprawiedliwości, przekazanych na zadanie zlecone, o którym mowa w ust. 1, z wyjątkiem wynagrodzeń przewodniczącego, zastępcy przewodniczącego i członków komisji egzaminacyjnej, które są pokrywane bezpośrednio przez Ministra Sprawiedliwości.
 
-**Art. 112.** Minister Sprawiedliwości udostępnia w Biuletynie Informacji Publicznej, nie później niż 90 dni przed terminem egzaminu komorniczego, ogłoszenie o egzaminie komorniczym, w którym podaje w szczególności:
+**Art. 112.** Minister Sprawiedliwości udostępnia w Biuletynie Informacji Publicznej, niepóźniej niż 90 dni przed terminem egzaminu komorniczego, ogłoszenie o egzaminie komorniczym, w którym podaje w szczególności:
 
 - **1)** termin złożenia wniosku o dopuszczenie do egzaminu komorniczego;
 - **2)** właściwość miejscową każdej komisji egzaminacyjnej i adres jej siedziby;
@@ -1293,7 +1291,7 @@ source: pdf
 - **11)** oświadczenie, że nie jest przeciwko niemu prowadzone postępowanie o przestępstwo ścigane z oskarżenia publicznego lub przestępstwo skarbowe;
 - **12)** oświadczenie o wyrażeniu zgody na przetwarzanie danych osobowych w zakresie niezbędnym do przeprowadzenia egzaminu komorniczego.
 
-3. Wniosek o dopuszczenie do egzaminu komorniczego składa się nie później niż 50 dni przed dniem rozpoczęcia egzaminu komorniczego. Przepisy art. 68 ust. 2 pkt 8 i ust. 4–6, art. 69 ust. 1–3 i art. 72 stosuje się odpowiednio.
+3. Wniosek o dopuszczenie do egzaminu komorniczego składa się niepóźniej niż 50 dni przed dniem rozpoczęcia egzaminu komorniczego. Przepisy art. 68 ust. 2 pkt 8 i ust. 4–6, art. 69 ust. 1–3 i art. 72 stosuje się odpowiednio.
 
 4. W przypadku niespełniania przez osobę uprawnioną do przystąpienia do egzaminu komorniczego wymogów, o których mowa w art. 11 ust. 1 pkt 1–6 oraz art. 108 ust. 1, albo złożenia wniosku o dopuszczenie do egzaminu komorniczego po terminie, o którym mowa w ust. 3, przewodniczący komisji egzaminacyjnej wydaje decyzję odmawiającą dopuszczenia osoby do udziału w egzaminie komorniczym. Od decyzji tej przysługuje odwołanie do Ministra Sprawiedliwości.
 
@@ -1303,7 +1301,7 @@ source: pdf
 
 2. Przepis art. 71 stosuje się odpowiednio.
 
-3. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Komorniczej, określi, w drodze rozporządzenia, wysokość opłaty za udział w egzaminie komorniczym – nie wyższą niż równowartość minimalnego wynagrodzenia – uwzględniając konieczność prawidłowego i sprawnego przeprowadzenia egzaminu komorniczego.
+3. Minister Sprawiedliwości, po zasięgnięciu opinii Krajowej Rady Komorniczej, określi, w drodze rozporządzenia, wysokość opłaty za udział w egzaminie komorniczym – niewyższą niż równowartość minimalnego wynagrodzenia – uwzględniając konieczność prawidłowego i sprawnego przeprowadzenia egzaminu komorniczego.
 
 **Art. 116.**
 
@@ -1623,7 +1621,9 @@ source: pdf
 
 1. Opłata egzekucyjna stanowi niepodatkową należność budżetową o charakterze publicznoprawnym pobieraną za czynności, o których mowa w art. 3 ust. 3 pkt 1–2a, na zasadach określonych w ustawie z dnia 28 lutego 2018 r. o kosztach komorniczych (Dz. U. z 2024 r. poz. 377).
 
-2. Uzyskane opłaty egzekucyjne, po potrąceniu wynagrodzenia prowizyjnego komornika, stanowią dochód budżetu państwa i podlegają przekazaniu na rachunek, o którym mowa w art. 196 ust. 1 pkt 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2023 r. poz. 1270, z późn. zm. ), urzędu skarbowego właściwego ze względu na siedzibę kancelarii, w terminie do 10 dnia miesiąca kalendarzowego następującego po miesiącu, w którym zostały uzyskane.
+2. Uzyskane opłaty egzekucyjne, po potrąceniu wynagrodzenia prowizyjnego komornika, stanowią dochód budżetu państwa i podlegają przekazaniu na rachunek, o którym mowa w art. 196 ust. 1 pkt 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i
+
+- **680)** , urzędu skarbowego właściwego ze względu na siedzibę kancelarii, w terminie do 10 dnia miesiąca kalendarzowego następującego po miesiącu, w którym zostały uzyskane.
 
 3. Przez uzyskane opłaty egzekucyjne rozumie się opłaty faktycznie pobrane lub ściągnięte na podstawie przepisów ustawy z dnia 28 lutego 2018 r. o kosztach komorniczych.
 
@@ -1631,7 +1631,7 @@ source: pdf
 
 5. Komornik jest obowiązany złożyć do urzędu skarbowego, o którym mowa w ust. 2, miesięczną informację o uzyskanych opłatach egzekucyjnych oraz opłatach egzekucyjnych podlegających przekazaniu zgodnie z ust. 2, w terminie do 10 dnia miesiąca kalendarzowego następującego po miesiącu, w którym zostały uzyskane. Informacja ta stanowi dowód księgowy.
 
-6. W przypadku uprawomocnienia się orzeczenia sądu skutkującego koniecznością zwrotu całości lub części uzyskanej opłaty egzekucyjnej, proporcjonalna część przekazanej opłaty egzekucyjnej stanowi nadpłatę w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760 oraz z 2024 r. poz. 879).
+6. W przypadku uprawomocnienia się orzeczenia sądu skutkującego koniecznością zwrotu całości lub części uzyskanej opłaty egzekucyjnej, proporcjonalna część przekazanej opłaty egzekucyjnej stanowi nadpłatę w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622).
 
 7. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw finansów publicznych określi, w drodze rozporządzenia, wzór informacji o uzyskanych opłatach egzekucyjnych oraz opłatach egzekucyjnych podlegających przekazaniu zgodnie z ust. 2, mając na uwadze zapewnienie kompletności tej informacji oraz możliwość weryfikacji prawidłowości przekazywania opłat egzekucyjnych podlegających przekazaniu zgodnie z ust. 2.
 
@@ -1762,7 +1762,7 @@ source: pdf
     - **d)** rozpowszechnianie, w tym użyczenie lub najem, programu komputerowego lub jego kopii,
     - **e)** zwielokrotnianie kodu lub tłumaczenie jego formy;
 
-- **2)** czas korzystania z uprawnień nie dłuższy niż 20 lat.
+- **2)** czas korzystania z uprawnień niedłuższy niż 20 lat.
 
 4. W decyzji, o której mowa w ust. 1, Minister Sprawiedliwości może nałożyć na osobę, której przysługują autorskie prawa majątkowe do programu komputerowego, obowiązek wydania dokumentacji i kodów źródłowych tego programu, w tym bibliotek i instrukcji niezbędnych do osiągnięcia kodu wynikowego. W takim przypadku decyzja może określać format i formę przekazania dokumentacji i kodów źródłowych.
 
@@ -1780,7 +1780,7 @@ source: pdf
 
 **Art. 164.**
 
-1. Akta spraw, w których postępowanie zostało zakończone, oraz zamknięte urządzenia ewidencyjne przechowuje Krajowa Rada Komornicza przez okres konieczny ze względu na rodzaj i charakter sprawy, terminy przedawnienia, interesy osób biorących udział w postępowaniu oraz znaczenie materiałów zawartych w aktach jako źródło informacji. Do przechowywania akt spraw i urządzeń ewidencyjnych stosuje się odpowiednio przepisy art. 34 ust. 1 i art. 35 ust. 3 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164).
+1. Akta spraw, w których postępowanie zostało zakończone, oraz zamknięte urządzenia ewidencyjne przechowuje Krajowa Rada Komornicza przez okres konieczny ze względu na rodzaj i charakter sprawy, terminy przedawnienia, interesy osób biorących udział w postępowaniu oraz znaczenie materiałów zawartych w aktach jako źródło informacji. Do przechowywania akt spraw i urządzeń ewidencyjnych stosuje się odpowiednio przepisy art. 34 ust. 1 i art. 35 ust. 3 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173).
 
 2. Krajowa Rada Komornicza określa, w drodze uchwały, wysokość ponoszonych przez komorników zryczałtowanych opłat za przechowywanie akt spraw i urządzeń ewidencyjnych, o których mowa w ust. 1, mając na względzie konieczność pokrycia wyłącznie rzeczywistych kosztów z tym związanych. Środki pochodzące z opłat stanowią odrębny fundusz pozostający w dyspozycji Krajowej Rady Komorniczej.
 
@@ -1821,7 +1821,7 @@ source: pdf
 
 4. Sąd, rozpoznając sprawę w ramach nadzoru judykacyjnego, w przypadku stwierdzenia rażącej obrazy przepisów, niezależnie od innych uprawnień, wytyka uchybienie komornikowi. Przed wytknięciem uchybienia sąd poucza komornika o możliwości złożenia na piśmie wyjaśnień w terminie 7 dni. Wytknięcie uchybienia wymaga uzasadnienia, a odpis postanowienia, w którym je zawarto, doręcza się komornikowi. W przypadku gdy uchybienie wytknął sąd pierwszej instancji, a sprawa, w której wytknięto uchybienie, jest przedmiotem postępowania odwoławczego, sąd drugiej instancji może z urzędu zmienić treść wytknięcia lub je uchylić.
 
-5. Uprawnienie, o którym mowa w ust. 4, nie przysługuje referendarzowi sądowemu orzekającemu na podstawie art. 759 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Dostrzegając potrzebę wytknięcia uchybienia komornikowi, referendarz sądowy przekazuje sprawę sądowi.
+5. Uprawnienie, o którym mowa w ust. 4, nie przysługuje referendarzowi sądowemu orzekającemu na podstawie art. 759 § 1¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Dostrzegając potrzebę wytknięcia uchybienia komornikowi, referendarz sądowy przekazuje sprawę sądowi.
 
 6. Odpis postanowienia, zawierającego wytknięcie uchybienia, przesyła się prezesowi właściwego sądu rejonowego, radzie właściwej izby komorniczej, Krajowej Radzie Komorniczej oraz Ministrowi Sprawiedliwości. Do odpisu postanowienia dołącza się także złożone przez komornika wyjaśnienia. Odpis postanowienia wraz z wyjaśnieniami Minister Sprawiedliwości dołącza do akt osobowych komornika.
 
@@ -1888,7 +1888,7 @@ source: pdf
 - **5)** zawieszenie asesora lub aplikanta w czynnościach;
 - **6)** inne środki określone w przepisach prawa.
 
-3. Czynności w sprawach odwołania komornika z zajmowanego stanowiska z przyczyn, o których mowa w art. 19 ust. 2 pkt 1–4, oraz sprawach dyscyplinarnych są podejmowane przez sędziów i referendarzy sądowych delegowanych do Ministerstwa Sprawiedliwości w trybie art. 77 § 1 pkt 2 i art. 151a § 5 pkt 2 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334) oraz prokuratorów delegowanych do Ministerstwa Sprawiedliwości w trybie art. 106 § 1 ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390).
+3. Czynności w sprawach odwołania komornika z zajmowanego stanowiska z przyczyn, o których mowa w art. 19 ust. 2 pkt 1–4, oraz sprawach dyscyplinarnych są podejmowane przez sędziów i referendarzy sądowych delegowanych do Ministerstwa Sprawiedliwości w trybie art. 77 § 1 pkt 2 i art. 151a § 5 pkt 2 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ) oraz prokuratorów delegowanych do Ministerstwa Sprawiedliwości w trybie art. 106 § 1 ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390, z 2025 r. poz. 304 i 1178 oraz z 2026 r. poz. 26 i 370).
 
 4. Wgląd do akt spraw egzekucyjnych udostępnianych Ministrowi Sprawiedliwości mają wyłącznie osoby, o których mowa w ust. 3.
 
@@ -1933,7 +1933,7 @@ source: pdf
 
 **Art. 176.**
 
-1. W zakresie nadzoru odpowiedzialnego prezes właściwego sądu rejonowego, w razie potrzeby, nie rzadziej jednak niż raz na 2 lata, przeprowadza kontrolę kancelarii osobiście lub przez wyznaczonego sędziego wykazującego szczególną znajomość spraw z zakresu postępowania egzekucyjnego i przy pomocy księgowego, a w zakresie kontroli finansowej – przez upoważnioną osobę lub wyspecjalizowaną instytucję.
+1. W zakresie nadzoru odpowiedzialnego prezes właściwego sądu rejonowego, w razie potrzeby, nierzadziej jednak niż raz na 2 lata, przeprowadza kontrolę kancelarii osobiście lub przez wyznaczonego sędziego wykazującego szczególną znajomość spraw z zakresu postępowania egzekucyjnego i przy pomocy księgowego, a w zakresie kontroli finansowej – przez upoważnioną osobę lub wyspecjalizowaną instytucję.
 
 2. Komornika, którego kancelaria ma być poddana okresowej kontroli, zawiadamia się o jej terminie, co najmniej na 3 dni przed jej rozpoczęciem. W pozostałych przypadkach komornik nie jest zawiadamiany o terminie kontroli.
 
@@ -2394,7 +2394,7 @@ source: pdf
 
 1. Krajowa Rada Komornicza na podstawie informacji przekazanych przez komisję dyscyplinarną oraz informacji przekazanych w trybie art. 166 ust. 6 ujawnia na liście komorników dane o niezatartych karach dyscyplinarnych oraz pozostających w aktach osobowych komornika odpisach postanowień zawierających wytknięcie uchybienia udzielonych w trybie art. 166 ust. 4.
 
-2. Krajowa Rada Komornicza zapewnia sądom prowadzącym postępowania wieczystoksięgowe oraz sądom prowadzącym postępowania, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych (Dz. U. z 2021 r. poz. 1909), dostęp do list oraz wykazu, o których mowa w art. 217–219, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji komorników, zastępców komorników oraz asesorów komorniczych.
+2. Krajowa Rada Komornicza zapewnia sądom prowadzącym postępowania wieczystoksięgowe oraz sądom prowadzącym postępowania, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych (Dz. U. z 2025 r. poz. 1584 i 1792), dostęp do list oraz wykazu, o których mowa w art. 217– 219, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji komorników, zastępców komorników oraz asesorów komorniczych.
 
 2a. Krajowa Rada Komornicza zapewnia sądom dostęp do list oraz wykazu, o których mowa w art. 217–219, za pośrednictwem systemu teleinformatycznego w celu automatycznej weryfikacji komorników, zastępców komorników i asesorów komorniczych wykonujących w Krajowym Rejestrze Zadłużonych zadania, o których mowa w art. 9 ust. 3 i 4 oraz art. 11 ust. 8 i 9 ustawy z dnia 6 grudnia 2018 r. o Krajowym Rejestrze Zadłużonych.
 
@@ -2422,7 +2422,7 @@ source: pdf
 
 **Art. 223.**
 
-1. W zakresie nieuregulowanym w ustawie do odpowiedzialności dyscyplinarnej komornika stosuje się odpowiednio przepisy rozdziałów I–III ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17 i 1228).
+1. W zakresie nieuregulowanym w ustawie do odpowiedzialności dyscyplinarnej komornika stosuje się odpowiednio przepisy rozdziałów I–III ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872).
 
 2. Do postępowania dyscyplinarnego w zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
@@ -2468,7 +2468,7 @@ source: pdf
 
 2. Ukarany karą nagany lub karą pieniężną nie może być powołany na stanowisko komornika w ciągu roku od dnia uprawomocnienia się orzeczenia dyscyplinarnego.
 
-3. Ukarany karą wydalenia z aplikacji może ponownie przystąpić do egzaminu wstępnego nie wcześniej niż po upływie 5 lat od dnia uprawomocnienia się orzeczenia dyscyplinarnego.
+3. Ukarany karą wydalenia z aplikacji może ponownie przystąpić do egzaminu wstępnego niewcześniej niż po upływie 5 lat od dnia uprawomocnienia się orzeczenia dyscyplinarnego.
 
 4. Ukarany karą skreślenia z wykazu asesorów komorniczych może zostać ponownie powołany na stanowisko asesora po upływie 5 lat od dnia uprawomocnienia się orzeczenia dyscyplinarnego.
 
@@ -2562,7 +2562,7 @@ source: pdf
 
 2. Rzecznik dyscyplinarny może wykonywać czynności przy pomocy swoich zastępców.
 
-3. Minister Sprawiedliwości powołuje zastępców rzecznika dyscyplinarnego w liczbie nie większej niż 3 spośród kandydatów przedstawionych przez rzecznika dyscyplinarnego po zasięgnięciu opinii Krajowej Rady Komorniczej.
+3. Minister Sprawiedliwości powołuje zastępców rzecznika dyscyplinarnego w liczbie niewiększej niż 3 spośród kandydatów przedstawionych przez rzecznika dyscyplinarnego po zasięgnięciu opinii Krajowej Rady Komorniczej.
 
 4. Kadencja rzecznika dyscyplinarnego i jego zastępców trwa 4 lata, licząc od dnia powołania.
 
@@ -2632,7 +2632,7 @@ source: pdf
 
 **Art. 245.**
 
-1. Przewodniczący komisji dyscyplinarnej, w terminie 7 dni od dnia złożenia wniosku o ukaranie, wyznacza skład orzekający i przewodniczącego spośród jego członków oraz termin pierwszej rozprawy nie później jednak niż w terminie 30 dni od dnia wyznaczenia składu orzekającego.
+1. Przewodniczący komisji dyscyplinarnej, w terminie 7 dni od dnia złożenia wniosku o ukaranie, wyznacza skład orzekający i przewodniczącego spośród jego członków oraz termin pierwszej rozprawy niepóźniej jednak niż w terminie 30 dni od dnia wyznaczenia składu orzekającego.
 
 2. Postępowanie przed komisją dyscyplinarną jest jawne.
 
@@ -2650,7 +2650,7 @@ source: pdf
 
 1. Komisja dyscyplinarna dąży do tego, aby sprawa została rozpoznana na pierwszej rozprawie.
 
-2. Z ważnych powodów przewodniczący składu orzekającego może odroczyć rozprawę na czas nie dłuższy niż 30 dni.
+2. Z ważnych powodów przewodniczący składu orzekającego może odroczyć rozprawę na czas niedłuższy niż 30 dni.
 
 3. Rozprawę odroczoną prowadzi się w dalszym ciągu, chyba że skład komisji dyscyplinarnej uległ zmianie.
 
@@ -2706,7 +2706,7 @@ source: pdf
 
 1. Od orzeczeń i postanowień kończących postępowanie w sprawie przysługuje stronom, rzecznikowi dyscyplinarnemu, Ministrowi Sprawiedliwości i Prezesowi Krajowej Rady Komorniczej odwołanie do sądu apelacyjnego właściwego według siedziby kancelarii obwinionego komornika lub siedziby kancelarii, w której obwiniony aplikant albo asesor był lub jest zatrudniony, w terminie 21 dni od dnia doręczenia orzeczenia albo postanowienia, wraz z uzasadnieniem.
 
-2. Odwołanie wnosi się za pośrednictwem komisji dyscyplinarnej, która wydała zaskarżone orzeczenie albo postanowienie. Komisja dyscyplinarna przekazuje odwołanie sądowi apelacyjnemu w terminie nie dłuższym niż 14 dni od dnia wpływu środka zaskarżenia.
+2. Odwołanie wnosi się za pośrednictwem komisji dyscyplinarnej, która wydała zaskarżone orzeczenie albo postanowienie. Komisja dyscyplinarna przekazuje odwołanie sądowi apelacyjnemu w terminie niedłuższym niż 14 dni od dnia wpływu środka zaskarżenia.
 
 3. Sąd apelacyjny rozpoznaje odwołanie na rozprawie w składzie trzech sędziów.
 
@@ -2824,7 +2824,7 @@ source: pdf
 
 1. W 2019 r. egzamin komorniczy odbywa się na dotychczasowych zasadach. Komisje do spraw przeprowadzenia egzaminu konkursowego i komorniczego oraz zespół do przygotowywania pytań testowych i zadań na egzaminy konkursowy i komorniczy powołane na podstawie przepisów dotychczasowych pozostają właściwe w sprawach egzaminu konkursowego i komorniczego w 2019 r.
 
-2. Komisja egzaminacyjna II stopnia przy Ministrze Sprawiedliwości powołana na podstawie dotychczasowych przepisów pozostaje właściwa do rozpoznania odwołań od wyniku egzaminu komorniczego do czasu powołania komisji odwoławczej na podstawie przepisów niniejszej ustawy, nie dłużej jednak niż przez 6 miesięcy od dnia jej wejścia w życie.
+2. Komisja egzaminacyjna II stopnia przy Ministrze Sprawiedliwości powołana na podstawie dotychczasowych przepisów pozostaje właściwa do rozpoznania odwołań od wyniku egzaminu komorniczego do czasu powołania komisji odwoławczej na podstawie przepisów niniejszej ustawy, niedłużej jednak niż przez 6 miesięcy od dnia jej wejścia w życie.
 
 **Art. 289.** Postępowania administracyjne wszczęte na podstawie ustawy uchylanej w art. 305 i niezakończone przed dniem wejścia w życie niniejszej ustawy są prowadzone na podstawie dotychczasowych przepisów, z tym że do tych postępowań stosuje się przepis art. 12 ust. 1.
 
@@ -2873,7 +2873,7 @@ source: pdf
 
 4. Do skarg na czynności komornika składanych po dniu wejścia w życie niniejszej ustawy stosuje się przepis art. 767 § 5 ustawy zmienianej w art. 261 , z tym że skargi na czynność komornika dotyczące postępowań egzekucyjnych wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy komornik, w przypadku braku podstaw do ich uwzględnienia, przekazuje sądowi właściwemu zgodnie z przepisami dotychczasowymi.
 
-5. Postanowienia o zastosowaniu aresztu wydane przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 801 § 2 ustawy zmienianej w art. 261 w brzmieniu dotychczasowym, nie podlegają wykonaniu.
+5. Postanowienia o zastosowaniu aresztu wydane przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 801¹ § 2 ustawy zmienianej w art. 261 w brzmieniu dotychczasowym, nie podlegają wykonaniu.
 
 6. Przepis art. 1003 § 2 ustawy zmienianej w art. 261 , w brzmieniu nadanym niniejszą ustawą, stosuje się do postanowień o przysądzeniu własności wydanych po dniu wejścia w życie niniejszej ustawy.
 
@@ -2881,9 +2881,9 @@ source: pdf
 
 1. Do postępowań wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 276 w brzmieniu dotychczasowym.
 
-2. Podmiotom, o których mowa w art. 46 ust. 1 ustawy zmienianej w art. 276 , w brzmieniu nadanym niniejszą ustawą, którym do dnia wejścia w życie niniejszej ustawy nie wydano decyzji o wyrażeniu zgody na udostępnianie danych za pomocą urządzeń teletransmisji danych, udostępnia się dane jednostkowe w sposób określony w art. 47 ustawy zmienianej w art. 276 , w brzmieniu dotychczasowym, nie dłużej jednak niż przez 4 miesiące od dnia wejścia z życie niniejszej ustawy.
+2. Podmiotom, o których mowa w art. 46 ust. 1 ustawy zmienianej w art. 276 , w brzmieniu nadanym niniejszą ustawą, którym do dnia wejścia w życie niniejszej ustawy nie wydano decyzji o wyrażeniu zgody na udostępnianie danych za pomocą urządzeń teletransmisji danych, udostępnia się dane jednostkowe w sposób określony w art. 47 ustawy zmienianej w art. 276 , w brzmieniu dotychczasowym, niedłużej jednak niż przez 4 miesiące od dnia wejścia z życie niniejszej ustawy.
 
-**Art. 300.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 17a ust. 3, art. 17b ust. 2, art. 17c ust. 2, art. 24 ust. 2, art. 29b ust. 13, art. 29l ust. 3, art. 31i, art. 37b ust. 4, art. 66 ust. 3 i art. 69 ustawy uchylanej w art. 305, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 29 ust. 4, art. 37 ust. 4, art. 76 ust. 2, art. 87, art. 95 ust. 5, art. 103, art. 106 ust. 2, art. 107, art. 123, art. 128, art. 162 ust. 2, art. 164 ust. 5, art. 186 ust. 3, art. 187 i art. 203 ust. 2 niniejszej ustawy, jednak nie dłużej niż przez 12 miesięcy od dnia jej wejścia w życie.
+**Art. 300.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 17a ust. 3, art. 17b ust. 2, art. 17c ust. 2, art. 24 ust. 2, art. 29b ust. 13, art. 29l ust. 3, art. 31i, art. 37b ust. 4, art. 66 ust. 3 i art. 69 ustawy uchylanej w art. 305, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 29 ust. 4, art. 37 ust. 4, art. 76 ust. 2, art. 87, art. 95 ust. 5, art. 103, art. 106 ust. 2, art. 107, art. 123, art. 128, art. 162 ust. 2, art. 164 ust. 5, art. 186 ust. 3, art. 187 i art. 203 ust. 2 niniejszej ustawy, jednak niedłużej niż przez 12 miesięcy od dnia jej wejścia w życie.
 
 **Art. 301.**
 
@@ -2893,7 +2893,7 @@ source: pdf
 
 3. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują się do zakazów, o których mowa w art. 33 ust. 2 i 4 oraz art. 34 ust. 1 i 2. Przepis stosuje się odpowiednio do asesorów.
 
-4. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują urządzenia informatyczne kancelarii w celu umożliwienia należytego wywiązywania się z obowiązku, o którym mowa w art. 761 § 2 ustawy zmienianej w art. 261 .
+4. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują urządzenia informatyczne kancelarii w celu umożliwienia należytego wywiązywania się z obowiązku, o którym mowa w art. 761 § 2² ustawy zmienianej w art. 261 .
 
 **Art. 302.**
 
@@ -2915,7 +2915,7 @@ source: pdf
 
 1. W terminie 18 miesięcy od dnia wejścia w życie niniejszej ustawy komornicy złożą we właściwych sądach rejonowych wnioski o wykreślenie w księdze wieczystej wpisu o wszczęciu egzekucji lub usunięcie wniosku o wszczęcie egzekucji ze zbioru dokumentów również w zakończonych postępowaniach, w których ze względu na datę wszczęcia postępowania nie stosuje się przepisu art. 924 § 2 ustawy zmienianej w art. 261 . Obowiązek poprawienia lub uzupełnienia wniosku spoczywa na komorniku.
 
-2. Czynności, o których mowa w ust. 1, komornicy podejmują z urzędu w sprawach, w których egzekucję z nieruchomości zakończono nie wcześniej niż 6 lat przed dniem wejścia w życie niniejszej ustawy. W pozostałych sprawach komornicy podejmują czynności, o których mowa w ust. 1, na wniosek dłużnika albo wierzyciela wszczynającego egzekucję z tej samej nieruchomości.
+2. Czynności, o których mowa w ust. 1, komornicy podejmują z urzędu w sprawach, w których egzekucję z nieruchomości zakończono niewcześniej niż 6 lat przed dniem wejścia w życie niniejszej ustawy. W pozostałych sprawach komornicy podejmują czynności, o których mowa w ust. 1, na wniosek dłużnika albo wierzyciela wszczynającego egzekucję z tej samej nieruchomości.
 
 3. W terminie do 15. dnia miesiąca następującego po upływie każdego półrocza komornicy przekazują prezesom właściwych sądów rejonowych sprawozdania półroczne z wykonania obowiązku, o którym mowa w ust. 1.
 

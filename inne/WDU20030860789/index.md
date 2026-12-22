@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-03-28 |
 | Data wydania | 2003-05-17 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030860789) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/789/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -111,7 +111,7 @@ source: pdf
 - **3)** przyległy pas gruntu – grunty wzdłuż linii kolejowych, usytuowane po obu ich stronach, przeznaczone do zapewnienia bezpiecznego prowadzenia ruchu kolejowego;
 - **3a)** pas gruntu pod linię kolejową – powierzchnię gruntu wykorzystywaną do budowy lub przebudowy linii kolejowej określoną w decyzji o ustaleniu lokalizacji linii kolejowej;
 - **4)** sieć kolejowa – linie kolejowe, stacje pasażerskie, stacje rozrządowe, terminale towarowe i wszystkie inne elementy infrastruktury kolejowej niezbędne do zapewnienia bezpiecznej i ciągłej eksploatacji systemu kolei Unii;
-- **4a)** plan transportowy – plan zrównoważonego rozwoju publicznego transportu zbiorowego opracowany przez organizatora publicznego transportu zbiorowego i ogłoszony zgodnie z ustawą z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285 i 1173);
+- **4a)** plan transportowy – plan zrównoważonego rozwoju publicznego transportu zbiorowego opracowany przez organizatora publicznego transportu zbiorowego i ogłoszony zgodnie z ustawą z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912);
 - **5)** odcinek linii kolejowej – część linii kolejowej zawartą między stacjami węzłowymi albo między punktem początkowym lub końcowym linii kolejowej i najbliższą stacją węzłową;
 - **6)** pojazd kolejowy – pojazd dostosowany do poruszania się na własnych kołach po torach kolejowych, napędzany w inny sposób niż siłą ludzkich mięśni lub bez napędu;
 - **6a)** (uchylony) 6b) dysponent – podmiot będący właścicielem pojazdu kolejowego lub posiadający prawo do korzystania z niego jako środka transportu, wpisany do europejskiego rejestru pojazdów kolejowych (EVR);
@@ -120,7 +120,7 @@ source: pdf
 - **6e)** (uchylony) 6f) pojazd kolejowy specjalny – pojazd kolejowy przeznaczony do utrzymania, naprawy lub budowy infrastruktury kolejowej, lub przeznaczony do prowadzenia działań ratowniczych;
 - **6g)** krajowy rejestr infrastruktury (RINF) – rejestr infrastruktury kolejowej, a także bocznic kolejowych eksploatowanych na terytorium Rzeczypospolitej Polskiej;
 - **6h)** pojazd historyczny – pojazd kolejowy:
-    - **a)** wpisany do inwentarza muzealiów, o którym mowa w ustawie z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2022 r. poz. 385), lub do inwentarza muzeum lub rejestru zabytków, lub wojewódzkiej ewidencji zabytków, o których mowa w ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907 oraz z 2025 r. poz. 1168), lub
+    - **a)** wpisany do inwentarza muzealiów, o którym mowa w ustawie z dnia 21 listopada 1996 r. o muzeach (Dz. U. z 2022 r. poz. 385), lub do inwentarza muzeum lub rejestru zabytków, lub wojewódzkiej ewidencji zabytków, o których mowa w ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875), lub
     - **b)** będący lokomotywą parową eksploatowaną przed dniem 14 listopada 1997 r., lub
     - **c)** spełniający co najmniej jeden z następujących warunków: – zawiera rozwiązania konstrukcyjne o charakterze unikatowym dokumentujące etapy rozwoju techniki kolejowej, – jest związany z wydarzeniami historycznymi lub był użytkowany przez znane postacie historyczne;
 
@@ -214,7 +214,7 @@ source: pdf
 - **47)** incydent – każde zdarzenie, inne niż wypadek lub poważny wypadek, mające wpływ na bezpieczeństwo ruchu kolejowego;
 - **48)** postępowanie – proces mający na celu zapobieganie wypadkom i incydentom obejmujący zbieranie i analizę informacji, wyciąganie wniosków dotyczących przyczyn wypadków i incydentów oraz w uzasadnionych przypadkach opracowanie zaleceń dotyczących bezpieczeństwa;
 - **49)** interoperacyjne usługi transgraniczne – usługi, których świadczenie wiąże się z przekroczeniem granic Rzeczypospolitej Polskiej i wymaga uprawnień do prowadzenia działalności obejmujących przynajmniej dwa państwa członkowskie Unii Europejskiej;
-- **50)** tajemnica przedsiębiorstwa – tajemnica przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233 oraz z 2025 r. poz. 794);
+- **50)** tajemnica przedsiębiorstwa – tajemnica przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85);
 - **51)** obiekt infrastruktury usługowej – obiekt budowlany wraz z gruntem, na którym jest usytuowany, oraz instalacjami i urządzeniami, przeznaczony w całości lub w części do świadczenia jednej lub większej liczby usług, o których mowa w ust. 2 i 3 załącznika nr 2 do ustawy;
 - **52)** operator obiektu infrastruktury usługowej – podmiot wykonujący działalność polegającą na zarządzaniu obiektem infrastruktury usługowej lub świadczeniu na rzecz przewoźników kolejowych co najmniej jednej z usług, o których mowa w ust. 2 i 3 załącznika nr 2 do ustawy;
 - **53)** stacja pasażerska – obiekt infrastruktury usługowej obejmujący dworzec kolejowy wraz z infrastrukturą umożliwiającą pasażerom dostęp do peronu, pieszo lub pojazdem, z drogi publicznej lub dworca kolejowego;
@@ -225,11 +225,12 @@ source: pdf
     - **a)** podmiot lub grupę podmiotów, w których zarządca infrastruktury: – jest kontrolowany przez podmiot, który jednocześnie kontroluje co najmniej jednego przewoźnika kolejowego wykonującego przewozy na sieci kolejowej tego zarządcy, – jest kontrolowany przez co najmniej jednego przewoźnika kolejowego, który wykonuje przewozy na jego sieci kolejowej, – kontroluje co najmniej jednego przewoźnika kolejowego, który wykonuje przewozy na jego sieci kolejowej – na podstawie praw, umów lub jakichkolwiek innych środków prawnych lub faktycznych, o których mowa w art. 3 ust. 2 rozporządzenia Rady (WE) nr 139/2004 z dnia 20 stycznia 2004 r. w sprawie kontroli koncentracji przedsiębiorstw (rozporządzenie WE w sprawie kontroli łączenia przedsiębiorstw) (Dz. Urz. UE L 24 z 29.01.2004, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 8, t. 3, str. 40), zwanego dalej „rozporządzeniem (WE) nr 139/2004”,
     - **b)** podmiot, w którego skład wchodzi zarządca infrastruktury oraz wyodrębnione organizacyjnie części tego podmiotu, nieposiadające odrębnej osobowości prawnej, wykonujące przewozy kolejowe;
 
-- **58)** przewozy pasażerskie kolejami dużych prędkości – przewozy pasażerskie wykonywane bez przystanków pośrednich między dwoma miejscami położonymi od siebie w odległości większej niż 200 km, na liniach kolejowych specjalnie przystosowanych do prędkości nie mniejszej niż 250 km/h, wykonywane średnio z taką prędkością;
+- **58)** przewozy pasażerskie kolejami dużych prędkości – przewozy pasażerskie wykonywane bez przystanków pośrednich między dwoma miejscami położonymi od siebie w odległości większej niż 200 km, na liniach kolejowych specjalnie przystosowanych do prędkości niemniejszej niż 250 km/h, wykonywane średnio z taką prędkością;
 - **59)** funkcje podstawowe – podejmowanie przez zarządcę infrastruktury decyzji dotyczących udostępniania infrastruktury kolejowej i pobierania opłat za korzystanie z infrastruktury kolejowej, w tym ich ustalania, zgodnie z przepisami rozdziału 6;
 - **60)** rodzaj działalności – przewozy pasażerskie, w tym przewozy kolejami dużych prędkości, przewozy towarowe, w tym przewozy towarów niebezpiecznych, lub wyłącznie manewry;
 - **61)** zakres działalności – zakres określany w kategoriach liczby pasażerów lub wolumenu towarów oraz szacunkowej wielkości przewoźnika kolejowego wyrażonej liczbą osób zatrudnionych w sektorze kolejowym;
-- **62)** obszar działalności – sieć kolejowa lub sieci kolejowe na terytorium państwa członkowskiego Unii Europejskiej lub państw członkowskich Unii Europejskiej, gdzie przewoźnik kolejowy zamierza prowadzić działalność.
+- **62)** obszar działalności – sieć kolejowa lub sieci kolejowe na terytorium państwa członkowskiego Unii Europejskiej lub państw członkowskich Unii Europejskiej, gdzie przewoźnik kolejowy zamierza prowadzić działalność;
+- **63)** jednostka samorządu terytorialnego – gmina, powiat, województwo, związek metropolitalny.
 
 #### Rozdział 2 Infrastruktura kolejowa
 
@@ -288,7 +289,7 @@ source: pdf
 
 6. Rada Ministrów określi, w drodze rozporządzenia, zasady współdziałania Ministra Obrony Narodowej z zarządcami i przewoźnikami kolejowymi w zakresie dostosowania infrastruktury kolejowej do wymogów obronności państwa, uwzględniając wymagania związane z obronnością państwa.
 
-**Art. 5a.** Do wykonywania zadań zarządcy, o których mowa w art. 5 ust. 1, w odniesieniu do infrastruktury kolejowej o znaczeniu obronnym, przepisów ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637) nie stosuje się.
+**Art. 5a.** Do wykonywania zadań zarządcy, o których mowa w art. 5 ust. 1, w odniesieniu do infrastruktury kolejowej o znaczeniu obronnym, przepisów ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426) nie stosuje się.
 
 **Art. 5b.** Na wniosek organizatora publicznego transportu kolejowego zarządca przygotowuje i przedstawia informacje:
 
@@ -433,29 +434,29 @@ source: pdf
 
 1. Przepisy niniejszego rozdziału określają szczególne zasady i warunki przygotowania inwestycji dotyczących linii kolejowych, w tym warunki lokalizacji i nabywania nieruchomości na ten cel oraz organy właściwe w tych sprawach.
 
-2. Inwestor może złożyć wniosek o uzyskanie decyzji o ustaleniu lokalizacji linii kolejowej w trybie niniejszego rozdziału albo o uzyskanie decyzji o ustaleniu lokalizacji inwestycji celu publicznego w trybie ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680).
+2. Inwestor może złożyć wniosek o uzyskanie decyzji o ustaleniu lokalizacji linii kolejowej w trybie niniejszego rozdziału albo o uzyskanie decyzji o ustaleniu lokalizacji inwestycji celu publicznego w trybie ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912).
 
 **Art. 9o.**
 
 1. Decyzję o ustaleniu lokalizacji linii kolejowej wydaje wojewoda, na wniosek:
 
 - **1)** PKP Polskich Linii Kolejowych Spółki Akcyjnej, zwanych dalej „PLK S.A.”, lub
-- **2)** Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747), lub spółki, o której mowa w art. 15 ust. 1 tej ustawy, zwanych dalej „CPK”, lub
+- **2)** Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531), lub spółki, o której mowa w art. 15 ust. 1 tej ustawy, zwanych dalej „CPK”, lub
 - **3)** właściwej jednostki samorządu terytorialnego.
 
-2. Do postępowania w sprawach o wydanie decyzji o ustaleniu lokalizacji linii kolejowej stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), zwanej dalej „Kodeksem postępowania administracyjnego”, z zastrzeżeniem przepisów niniejszej ustawy.
+2. Do postępowania w sprawach o wydanie decyzji o ustaleniu lokalizacji linii kolejowej stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kodeksem postępowania administracyjnego”, z zastrzeżeniem przepisów niniejszej ustawy.
 
 2a. Jeżeli wniosek, o którym mowa w ust. 1, nie czyni zadość wymaganiom ustalonym w przepisach prawa, wojewoda wzywa wnioskodawcę do usunięcia braków w terminie 14 dni, z pouczeniem, że nieusunięcie tych braków spowoduje pozostawienie wniosku bez rozpoznania.
 
 3. Wniosek o wydanie decyzji o ustaleniu lokalizacji linii kolejowej zawiera w szczególności:
 
-- **1)** mapę w skali co najmniej 1 : 5000, opracowaną z wykorzystaniem treści mapy zasadniczej, a w razie jej braku – innej mapy sytuacyjno-wysokościowej w tej samej skali, a w przypadku terenów zamkniętych z wykorzystaniem treści mapy, o której mowa w art. 4 ust. 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne: 9q ust. 1 pkt 7 i art. 9s ust. 6, oraz oznaczenie nieruchomości, w stosunku do których decyzja o ustaleniu lokalizacji linii kolejowej ma wywołać skutek w postaci ograniczenia w korzystaniu z nieruchomości, o którym mowa w art. 9q ust. 1 pkt 6 i art. 9s ust. 9, a także terenów, o których mowa w art. 9ya ust. 1,
+- **1)** mapę w skali co najmniej 1 : 5000, opracowaną z wykorzystaniem treści mapy zasadniczej, a w razie jej braku – innej mapy sytuacyjno-wysokościowej w tej samej skali, a w przypadku terenów zamkniętych z wykorzystaniem treści mapy, o której mowa w art. 4 ust. 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792): 9q ust. 1 pkt 7 i art. 9s ust. 6, oraz oznaczenie nieruchomości, w stosunku do których decyzja o ustaleniu lokalizacji linii kolejowej ma wywołać skutek w postaci ograniczenia w korzystaniu z nieruchomości, o którym mowa w art. 9q ust. 1 pkt 6 i art. 9s ust. 9, a także terenów, o których mowa w art. 9ya ust. 1,
     - **a)** przedstawiającą proponowany przebieg linii kolejowej, z zaznaczeniem terenu niezbędnego dla planowanych obiektów budowlanych,
     - **b)** określającą oznaczenie terenu objętego inwestycją, w tym przebieg linii rozgraniczającej teren obejmujący nieruchomości, o których mowa w art.
     - **c)** przedstawiającą proponowane linie wydzielenia pasów drogowych dróg różnych kategorii;
 
-- **2)** określenie zmian w dotychczasowym przeznaczeniu, zagospodarowaniu i uzbrojeniu terenu, przy czym przez uzbrojenie terenu należy rozumieć wybudowane urządzenia, o których mowa w art. 143 ust. 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080);
-- **3)** mapę z rejestrem nieruchomości objętych wnioskiem, a – w przypadku konieczności dokonania podziału nieruchomości – mapę do celów prawnych, w tym z projektem podziału nieruchomości, sporządzone zgodnie z przepisami wydanymi na podstawie art. 19 ust. 1 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019);
+- **2)** określenie zmian w dotychczasowym przeznaczeniu, zagospodarowaniu i uzbrojeniu terenu, przy czym przez uzbrojenie terenu należy rozumieć wybudowane urządzenia, o których mowa w art. 143 ust. 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912);
+- **3)** mapę z rejestrem nieruchomości objętych wnioskiem, a – w przypadku konieczności dokonania podziału nieruchomości – mapę do celów prawnych, w tym z projektem podziału nieruchomości, sporządzone zgodnie z przepisami wydanymi na podstawie art. 19 ust. 1 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;
 - **3a)** wykaz nieruchomości lub ich części, które planowane są do przejęcia na rzecz Skarbu Państwa lub jednostki samorządu terytorialnego albo stanowią ich własność, w stosunku do których decyzja o ustaleniu lokalizacji linii kolejowej ma wywołać skutek, o którym mowa w art. 9s ust. 3b i 3e, zawierający oznaczenia działek według katastru nieruchomości lub map do celów prawnych z projektem podziału nieruchomości oraz powierzchnie tych działek;
 - **3b)** wykaz nieruchomości, zawierający oznaczenia działek według katastru nieruchomości lub map do celów prawnych z projektem podziału nieruchomości, w stosunku do których decyzja o ustaleniu lokalizacji linii kolejowej ma wywołać skutki w postaci: ograniczenia sposobu korzystania z nieruchomości, o którym mowa w art. 9q ust. 1 pkt 6 lub art. 9s ust. 9, oraz uprawnienia, o którym mowa w art. 9ya ust. 1;
 - **3c)** określenie podmiotów, na rzecz których planowane jest ustalenie ograniczenia w korzystaniu z nieruchomości, o którym mowa w art. 9q ust. 1 pkt 6;
@@ -471,13 +472,13 @@ source: pdf
     - **i)** właściwego zarządcy drogi publicznej – w odniesieniu do drogi publicznej, która krzyżuje się z linią kolejową,
     - **j)** właściwego zarządcy infrastruktury kolejowej – w odniesieniu do projektowanej linii kolejowej, która krzyżuje się z linią kolejową tego zarządcy lub jest lokalizowana w obszarze kolejowym jego linii.
 
-4. Właściwy organ, na wniosek PLK S.A., CPK lub właściwej jednostki samorządu terytorialnego, wydaje opinie, o których mowa w ust. 3 pkt 4, w terminie nie dłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie decyzji o ustaleniu lokalizacji linii kolejowej.
+4. Właściwy organ, na wniosek PLK S.A., CPK lub właściwej jednostki samorządu terytorialnego, wydaje opinie, o których mowa w ust. 3 pkt 4, w terminie niedłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie decyzji o ustaleniu lokalizacji linii kolejowej.
 
 5. Z zastrzeżeniem ust. 5a i 5b, opinie, o których mowa w ust. 3 pkt 4, zastępują uzgodnienia, pozwolenia, opinie bądź stanowiska właściwych organów wymagane odrębnymi przepisami.
 
 5a. Wojewoda uzgadnia projekt decyzji o ustaleniu lokalizacji inwestycji linii kolejowej z dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania przestrzennego terenu położonego na obszarach szczególnego zagrożenia powodzią.
 
-5b. Uzgodnienia projektu decyzji o ustaleniu lokalizacji inwestycji linii kolejowej, o którym mowa w ust. 5a, dokonuje się w drodze decyzji, o której mowa w art. 166 ust. 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960), w terminie 14 dni od dnia doręczenia projektu decyzji o ustaleniu lokalizacji linii kolejowej. W przypadku niezajęcia stanowiska przez dyrektora regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie we wskazanym terminie uzgodnienie uznaje się za dokonane.
+5b. Uzgodnienia projektu decyzji o ustaleniu lokalizacji inwestycji linii kolejowej, o którym mowa w ust. 5a, dokonuje się w drodze decyzji, o której mowa w art. 166 ust. 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445, 605, 815 i 1033), w terminie 14 dni od dnia doręczenia projektu decyzji o ustaleniu lokalizacji linii kolejowej. W przypadku niezajęcia stanowiska przez dyrektora regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie we wskazanym terminie uzgodnienie uznaje się za dokonane.
 
 5c. Stronami postępowania w sprawie wydania decyzji o uzgodnieniu projektu decyzji o ustaleniu lokalizacji inwestycji linii kolejowej są wnioskodawca oraz inwestor.
 
@@ -493,8 +494,8 @@ source: pdf
 
 10. Przepisu ust. 8 nie stosuje się do:
 
-- **1)** nieruchomości wnoszonych przez Polskie Koleje Państwowe Spółkę Akcyjną, zwane dalej „PKP S.A.”, w formie wkładu niepieniężnego do PLK S.A. na podstawie art. 17 ust. 1 ustawy z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2024 r. poz. 561);
-- **2)** obrotu nieruchomościami, dokonywanego przez PLK S.A., CPK albo jednostkę samorządu terytorialnego, na rzecz których została wydana decyzja o ustaleniu lokalizacji linii kolejowej, albo dokonywanego za ich zgodą wydaną nie wcześniej niż po upływie dnia, w którym decyzja o pozwoleniu na budowę dotycząca nieruchomości stała się ostateczna;
+- **1)** nieruchomości wnoszonych przez Polskie Koleje Państwowe Spółkę Akcyjną, zwane dalej „PKP S.A.”, w formie wkładu niepieniężnego do PLK S.A. na podstawie art. 17 ust. 1 ustawy z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2026 r. poz. 967);
+- **2)** obrotu nieruchomościami, dokonywanego przez PLK S.A., CPK albo jednostkę samorządu terytorialnego, na rzecz których została wydana decyzja o ustaleniu lokalizacji linii kolejowej, albo dokonywanego za ich zgodą wydaną niewcześniej niż po upływie dnia, w którym decyzja o pozwoleniu na budowę dotycząca nieruchomości stała się ostateczna;
 - **3)** obrotu nieruchomościami, o których mowa w art. 9s ust. 9, który jest dokonywany z dniem, w którym decyzja o pozwoleniu na budowę dotycząca tej nieruchomości stała się ostateczna.
 
 11. W przypadku zbycia własności lub prawa użytkowania wieczystego nieruchomości innej niż wymieniona w ust. 8, objętej wnioskiem o wydanie decyzji o ustaleniu lokalizacji linii kolejowej, po doręczeniu zawiadomienia, o którym mowa w ust. 6, nabywca i zbywca są zobowiązani do zgłoszenia właściwemu wojewodzie danych nowego właściciela lub użytkownika wieczystego w terminie 7 dni od dnia zbycia. Brak terminowego dokonania powyższego zgłoszenia i prowadzenie postępowania bez udziału nowego właściciela lub użytkownika wieczystego nie stanowi podstawy do wznowienia postępowania na podstawie art. 145 § 1 pkt 4 Kodeksu postępowania administracyjnego.
@@ -515,7 +516,7 @@ source: pdf
 
 **Art. 9p.** Decyzji o ustaleniu lokalizacji linii kolejowej nie wydaje się w przypadku robót budowlanych:
 
-- **1)** polegających na remoncie, przebudowie lub rozbudowie linii kolejowej, jeżeli nie powodują zmiany sposobu zagospodarowania terenu i użytkowania obiektu budowlanego oraz nie zmieniają jego formy architektonicznej, a także nie są zaliczone do przedsięwzięć wymagających przeprowadzenia postępowania w sprawie oceny oddziaływania na środowisko, w rozumieniu przepisów ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i 1080) lub
+- **1)** polegających na remoncie, przebudowie lub rozbudowie linii kolejowej, jeżeli nie powodują zmiany sposobu zagospodarowania terenu i użytkowania obiektu budowlanego oraz nie zmieniają jego formy architektonicznej, a także nie są zaliczone do przedsięwzięć wymagających przeprowadzenia postępowania w sprawie oceny oddziaływania na środowisko, w rozumieniu przepisów ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ) lub
 - **2)** niewymagających pozwolenia na budowę.
 
 **Art. 9q.**
@@ -550,7 +551,7 @@ source: pdf
 
 7. Do zmiany decyzji o ustaleniu lokalizacji linii kolejowej stosuje się odpowiednio przepis art. 155 Kodeksu postępowania administracyjnego, z zastrzeżeniem że zgodę wyraża wyłącznie strona, która złożyła wniosek o wydanie decyzji o ustaleniu lokalizacji linii kolejowej.
 
-8. Do decyzji o ustaleniu lokalizacji linii kolejowej, poprzedzonej decyzją o środowiskowych uwarunkowaniach, stosuje się przepisy art. 72 ust. 6 i 6a ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940).
+8. Do decyzji o ustaleniu lokalizacji linii kolejowej, poprzedzonej decyzją o środowiskowych uwarunkowaniach, stosuje się przepisy art. 72 ust. 6 i 6a ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670 i 875).
 
 **Art. 9r.**
 
@@ -593,13 +594,13 @@ source: pdf
 
 7. Do dnia uzyskania pozwolenia na budowę, nieruchomości, o których mowa w ust. 3, mogą być użytkowane nieodpłatnie przez dotychczasowych właścicieli lub osoby, które posiadały inne tytuły prawne do nieruchomości, z zastrzeżeniem art. 9w.
 
-8. Z dniem, w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna, PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego uzyskuje prawo do dysponowania nieruchomościami, stanowiącymi teren objęty inwestycją, o którym mowa w art. 9q ust. 1 pkt 1, na cele budowlane w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080), zwanej dalej „Prawem budowlanym”, z uwzględnieniem art. 9w ust. 4.
+8. Z dniem, w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna, PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego uzyskuje prawo do dysponowania nieruchomościami, stanowiącymi teren objęty inwestycją, o którym mowa w art. 9q ust. 1 pkt 1, na cele budowlane w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), zwanej dalej „Prawem budowlanym”, z uwzględnieniem art. 9w ust. 4.
 
-9. W odniesieniu do nieruchomości objętych decyzją o ustaleniu lokalizacji linii kolejowej, oznaczonych zgodnie z art. 9q ust. 1 pkt 8, w celu zapewnienia prawa do wejścia na teren nieruchomości w związku z prowadzeniem inwestycji kolejowej obejmującej budowę lub przebudowę tunelu, a także prace związane z jego konserwacją, utrzymaniem lub usuwaniem awarii, wojewoda w decyzji o ustaleniu lokalizacji linii kolejowej ograniczy, za odszkodowaniem, sposób korzystania z nieruchomości przez udzielenie zezwolenia na budowę lub przebudowę tunelu oraz związanych z nim układu drogowego lub urządzeń wodnych, ciągów drenażowych, przewodów i urządzeń służących do przesyłania płynów, pary, gazów i energii elektrycznej oraz urządzeń łączności publicznej i sygnalizacji, a także innych podziemnych, naziemnych lub nadziemnych obiektów i urządzeń niezbędnych do korzystania z tych przewodów i urządzeń.
+9. W odniesieniu do nieruchomości objętych decyzją o ustaleniu lokalizacji linii kolejowej, oznaczonych zgodnie z art. 9q ust. 1 pkt 8, w celu zapewnienia prawa do wejścia na teren nieruchomości w związku z prowadzeniem inwestycji kolejowej obejmującej budowę lub przebudowę tunelu, w tym budowanego metodą odkrywkową, wykopu przekrytego, estakady, wiaduktu lub mostu, a także prace związane z jego konserwacją, utrzymaniem lub usuwaniem awarii, wojewoda w decyzji o ustaleniu lokalizacji linii kolejowej ograniczy, za odszkodowaniem, sposób korzystania z nieruchomości przez udzielenie zezwolenia na budowę lub przebudowę tunelu, w tym budowanego metodą odkrywkową, wykopu przekrytego, estakady, wiaduktu lub mostu, oraz związanych z nim układu drogowego lub urządzeń wodnych, ciągów drenażowych, przewodów i urządzeń służących do przesyłania płynów, pary, gazów i energii elektrycznej oraz urządzeń łączności publicznej i sygnalizacji, a także innych podziemnych, naziemnych lub nadziemnych obiektów i urządzeń niezbędnych do korzystania z tych przewodów i urządzeń.
 
 10. Odszkodowanie, o którym mowa w ust. 9, przysługuje właścicielom lub użytkownikom wieczystym nieruchomości, oznaczonych zgodnie z art. 9q ust. 1 pkt 8, od podmiotu, na rzecz którego wydawana jest decyzja o ustaleniu lokalizacji linii kolejowej.
 
-10a. Wysokość odszkodowania, o którym mowa w ust. 9, ustala wojewoda, w drodze decyzji, w terminie nie dłuższym niż 180 dni od dnia, w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna.
+10a. Wysokość odszkodowania, o którym mowa w ust. 9, ustala wojewoda, w drodze decyzji, w terminie niedłuższym niż 180 dni od dnia, w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna.
 
 11. Do ustalenia odszkodowań, o których mowa w ust. 9, stosuje się przepisy art. 9y ust. 3 i 4. Koszty ustalenia wysokości odszkodowania pokrywa podmiot, na rzecz którego wydawana jest decyzja o ustaleniu lokalizacji linii kolejowej.
 
@@ -699,7 +700,7 @@ source: pdf
 
 2. Wysokość odszkodowania ustala wojewoda w drodze decyzji, w terminie 30 dni od dnia, w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna.
 
-2a. Jeżeli decyzji o ustaleniu lokalizacji linii kolejowej został nadany rygor natychmiastowej wykonalności, wysokość odszkodowania, o którym mowa w ust. 1 oraz w art. 9s ust. 9, ustala wojewoda w drodze decyzji, w terminie nie dłuższym niż 60 dni od dnia nadania decyzji o ustaleniu lokalizacji linii kolejowej rygoru natychmiastowej wykonalności.
+2a. Jeżeli decyzji o ustaleniu lokalizacji linii kolejowej został nadany rygor natychmiastowej wykonalności, wysokość odszkodowania, o którym mowa w ust. 1 oraz w art. 9s ust. 9, ustala wojewoda w drodze decyzji, w terminie niedłuższym niż 60 dni od dnia nadania decyzji o ustaleniu lokalizacji linii kolejowej rygoru natychmiastowej wykonalności.
 
 3. Wysokość odszkodowania ustala się na podstawie operatu szacunkowego sporządzonego przez rzeczoznawcę majątkowego, według stanu nieruchomości w dniu wydania decyzji o ustaleniu lokalizacji linii kolejowej przez organ pierwszej instancji oraz według jej wartości w dniu wydania decyzji ustalającej wysokość odszkodowania. Odszkodowanie podlega waloryzacji na dzień wypłaty według zasad obowiązujących w przypadku zwrotu wywłaszczonych nieruchomości.
 
@@ -711,15 +712,15 @@ source: pdf
 
 3d. Odszkodowanie z tytułu wygaśnięcia ograniczonych praw rzeczowych w wysokości ustalonej na dzień, o którym mowa w ust. 3, wypłaca się osobom, którym te prawa przysługiwały.
 
-3e. Jeżeli dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji linii kolejowej odpowiednio wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz nie później niż w terminie 28 dni od dnia:
+3e. Jeżeli dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji linii kolejowej odpowiednio wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz niepóźniej niż w terminie 28 dni od dnia:
 
 - **1)** doręczenia zawiadomienia o wydaniu decyzji, o którym mowa w art. 9q ust. 2,
 - **2)** doręczenia postanowienia o nadaniu decyzji o ustaleniu lokalizacji linii kolejowej rygoru natychmiastowej wykonalności albo
-- **3)** w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna – wysokość odszkodowania powiększa się o kwotę równą 5% wartości nieruchomości lub wartości prawa użytkowania wieczystego.
+- **3)** w którym decyzja o ustaleniu lokalizacji linii kolejowej stała się ostateczna – wysokość odszkodowania powiększa się o kwotę równą 5 % wartości nieruchomości lub wartości prawa użytkowania wieczystego.
 
 3f. W przypadku gdy decyzja o ustaleniu lokalizacji linii kolejowej dotyczy nieruchomości zabudowanej budynkiem mieszkalnym albo budynkiem, w którym został wyodrębniony lokal mieszkalny, wysokość odszkodowania przysługującego dotychczasowemu właścicielowi lub użytkownikowi wieczystemu zamieszkałemu w tym budynku albo lokalu powiększa się o kwotę 10 000 zł w odniesieniu do tej nieruchomości.
 
-3g. Jeżeli decyzja o ustaleniu lokalizacji linii kolejowej dotyczy nieruchomości, o której mowa w art. 9s ust. 9, zabudowanej budynkiem mieszkalnym albo budynkiem w którym został wyodrębniony lokal mieszkalny zajmowanych na podstawie umowy najmu zawartej nie później niż 12 miesięcy przed dniem złożenia do wojewody wniosku, o którym mowa w art. 9o ust. 1, PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego, działający jako inwestor, mogą, po ustaleniu terminu wydania takiej nieruchomości przez jej właściciela lub użytkownika wieczystego, w celu opróżnienia budynku albo lokalu, pokryć koszt najmu lokalu spełniającego wymagania lokalu zamiennego w rozumieniu przepisów ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, przez okres do 12 miesięcy, pod warunkiem że najemcy zamieszkują w tym budynku albo lokalu przez okres co najmniej 6 miesięcy przed dniem wszczęcia postępowania w sprawie wydania decyzji o ustaleniu lokalizacji linii kolejowej.
+3g. Jeżeli decyzja o ustaleniu lokalizacji linii kolejowej dotyczy nieruchomości, o której mowa w art. 9s ust. 9, zabudowanej budynkiem mieszkalnym albo budynkiem w którym został wyodrębniony lokal mieszkalny zajmowanych na podstawie umowy najmu zawartej niepóźniej niż 12 miesięcy przed dniem złożenia do wojewody wniosku, o którym mowa w art. 9o ust. 1, PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego, działający jako inwestor, mogą, po ustaleniu terminu wydania takiej nieruchomości przez jej właściciela lub użytkownika wieczystego, w celu opróżnienia budynku albo lokalu, pokryć koszt najmu lokalu spełniającego wymagania lokalu zamiennego w rozumieniu przepisów ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, przez okres do 12 miesięcy, pod warunkiem że najemcy zamieszkują w tym budynku albo lokalu przez okres co najmniej 6 miesięcy przed dniem wszczęcia postępowania w sprawie wydania decyzji o ustaleniu lokalizacji linii kolejowej.
 
 3h. Wysokość czynszu najmu, o którym mowa w ust. 3g, nie może przekroczyć wysokości czynszu za lokal mieszkalny spełniający wymagania lokalu zamiennego w rozumieniu przepisów ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, na terenie gminy właściwej ze względu na położenie nieruchomości, o której mowa w ust. 3g, według stanu na dzień dokonywania zapłaty przez PLK S.A., CPK lub właściwą jednostkę samorządu terytorialnego. Ustalenia wysokości czynszu, o którym mowa w zdaniu poprzednim, dokonuje PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego w porozumieniu z najemcami.
 
@@ -740,11 +741,11 @@ source: pdf
 
 1. W przypadku gdy realizacja inwestycji kolejowej wymaga przejścia przez tereny wód płynących bądź dróg publicznych, PLK S.A., CPK lub właściwa jednostka samorządu terytorialnego są uprawnione do ich nieodpłatnego zajęcia na czas realizacji inwestycji.
 
-2. Decyzję o zezwoleniu na nieodpłatne zajęcie pasa drogowego, o której mowa w art. 40 ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889), wydaje zarządca drogi w terminie 30 dni od dnia złożenia wniosku.
+2. Decyzję o zezwoleniu na nieodpłatne zajęcie pasa drogowego, o której mowa w art. 40 ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982), wydaje zarządca drogi w terminie 30 dni od dnia złożenia wniosku.
 
 3. Jeżeli decyzji o ustaleniu lokalizacji linii kolejowej został nadany rygor natychmiastowej wykonalności decyzję o zezwoleniu na nieodpłatne zajęcie pasa drogowego wydaje się niezwłocznie.
 
-4. PLK S.A., CPK albo jednostka samorządu terytorialnego nie później niż w terminie 30 dni przed planowanym zajęciem terenu wód płynących uzgadnia, w drodze pisemnego porozumienia z odpowiednimi podmiotami, o których mowa w art. 212 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, zakres, warunki i termin tego zajęcia.
+4. PLK S.A., CPK albo jednostka samorządu terytorialnego niepóźniej niż w terminie 30 dni przed planowanym zajęciem terenu wód płynących uzgadnia, w drodze pisemnego porozumienia z odpowiednimi podmiotami, o których mowa w art. 212 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, zakres, warunki i termin tego zajęcia.
 
 5. W przypadku gdy decyzji o ustaleniu lokalizacji linii kolejowej został nadany rygor natychmiastowej wykonalności, porozumienie, o którym mowa w ust. 4, zawiera się niezwłocznie.
 
@@ -752,7 +753,7 @@ source: pdf
 
 **Art. 9yb.**
 
-1. Państwowe Gospodarstwo Leśne Lasy Państwowe (Lasy Państwowe) zarządzające nieruchomościami, o których mowa w art. 9q ust. 1 pkt 7, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567) są obowiązane do dokonania nieodpłatnie wycinki drzew i krzewów oraz ich uprzątnięcia w terminie ustalonym w odrębnym porozumieniu między Lasami Państwowymi a PLK S.A., CPK lub właściwą jednostką samorządu terytorialnego.
+1. Państwowe Gospodarstwo Leśne Lasy Państwowe (Lasy Państwowe) zarządzające nieruchomościami, o których mowa w art. 9q ust. 1 pkt 7, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663) są obowiązane do dokonania nieodpłatnie wycinki drzew i krzewów oraz ich uprzątnięcia w terminie ustalonym w odrębnym porozumieniu między Lasami Państwowymi a PLK S.A., CPK lub właściwą jednostką samorządu terytorialnego.
 
 2. Drewno pozyskane z wycinki drzew i krzewów, o której mowa w ust. 1, staje się nieodpłatnie własnością Lasów Państwowych.
 
@@ -770,7 +771,7 @@ source: pdf
 
 1. Do gruntów rolnych i leśnych objętych decyzją o ustaleniu lokalizacji linii kolejowej nie stosuje się przepisów ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych.
 
-2. Do usuwania drzew i krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji linii kolejowej, z wyjątkiem drzew i krzewów wpisanych do rejestru zabytków, nie stosuje się przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884) w zakresie obowiązku uzyskiwania zezwoleń na ich usunięcie oraz opłat z tym związanych.
+2. Do usuwania drzew i krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji linii kolejowej, z wyjątkiem drzew i krzewów wpisanych do rejestru zabytków, nie stosuje się przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912) w zakresie obowiązku uzyskiwania zezwoleń na ich usunięcie oraz opłat z tym związanych.
 
 **Art. 9yca.** PLK S.A. lub właściwa jednostka samorządu terytorialnego dysponuje na cele budowlane w rozumieniu przepisów Prawa budowlanego nieruchomością lub częścią nieruchomości, na której niezbędne jest wykonanie robót budowlanych niewymagających decyzji o pozwoleniu na budowę, o której mowa w art. 28 ust. 1 Prawa budowlanego, w ramach inwestycji dotyczących linii kolejowych.
 
@@ -828,11 +829,11 @@ source: pdf
 
 2. (uchylony)
 
-3. W sprawach dotyczących lokalizacji linii kolejowych, realizowanych w trybie niniejszego rozdziału, nie stosuje się przepisów o planowaniu i zagospodarowaniu przestrzennym, z zastrzeżeniem art. 9n ust. 2 i art. 9o ust. 3 pkt 4 lit. g, oraz przepisów ustawy z dnia 9 października 2015 r. o rewitalizacji (Dz. U. z 2024 r. poz. 278).
+3. W sprawach dotyczących lokalizacji linii kolejowych, realizowanych w trybie niniejszego rozdziału, nie stosuje się przepisów o planowaniu i zagospodarowaniu przestrzennym, z zastrzeżeniem art. 9n ust. 2 i art. 9o ust. 3 pkt 4 lit. g, oraz przepisów ustawy z dnia 9 października 2015 r. o rewitalizacji (Dz. U. z 2024 r. poz. 278 oraz z 2026 r. poz. 912).
 
 **Art. 9ae.** Nie można uzależnić wydania decyzji o ustaleniu lokalizacji linii kolejowej lub decyzji o pozwoleniu na budowę linii kolejowej od spełnienia świadczeń lub warunków nieprzewidzianych obowiązującymi przepisami.
 
-**Art. 9af.** Jeżeli realizacja inwestycji kolejowej wymaga zgody wodnoprawnej, odpowiednio Państwowe Gospodarstwo Wodne Wody Polskie albo minister właściwy do spraw gospodarki wodnej udzielają tej zgody w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne. Dla ustalenia stanu prawnego nieruchomości, o których mowa w art. 409 ust. 1 pkt 2 lit. e ustawy z dnia 20 lipca 2017 r. – Prawo wodne, siedziby i adresy właścicieli tych nieruchomości określa się według katastru nieruchomości.
+**Art. 9af.** Jeżeli realizacja inwestycji kolejowej wymaga zgody wodnoprawnej, odpowiednio Państwowe Gospodarstwo Wodne Wody Polskie albo minister właściwy do spraw gospodarki wodnej udzielają tej zgody w terminie niedłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne. Dla ustalenia stanu prawnego nieruchomości, o których mowa w art. 409 ust. 1 pkt 2 lit. e ustawy z dnia 20 lipca 2017 r. – Prawo wodne, siedziby i adresy właścicieli tych nieruchomości określa się według katastru nieruchomości.
 
 **Art. 9ag.**
 
@@ -920,7 +921,7 @@ source: pdf
 
 - **1)** nazwę i adres Urzędu Transportu Kolejowego;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata;
 - **6)** skład zespołu.
@@ -951,7 +952,7 @@ source: pdf
 
 1. Kadencja Prezesa UTK trwa 5 lat od dnia powołania.
 
-2. Procedurę naboru na stanowisko Prezesa UTK na kolejną kadencję przeprowadza się nie później niż 60 dni przed zakończeniem obowiązującej kadencji.
+2. Procedurę naboru na stanowisko Prezesa UTK na kolejną kadencję przeprowadza się niepóźniej niż 60 dni przed zakończeniem obowiązującej kadencji.
 
 3. Po upływie kadencji Prezes UTK pełni swoją funkcję do czasu powołania następcy.
 
@@ -1072,7 +1073,7 @@ source: pdf
 - **5)** nadzoruje przebieg negocjacji między aplikantami a zarządcami dotyczących poziomu opłat za dostęp do infrastruktury kolejowej, mając na względzie zapewnienie niedyskryminującego traktowania aplikantów, jeżeli takie negocjacje są prowadzone;
 - **6)** sprawuje nadzór nad zawarciem i monitoruje wykonanie umowy, o której mowa w art. 9mm ust. 1.
 
-3b. Informacji, o których mowa w ust. 3a pkt 3 i 4, udziela się w terminie wskazanym przez Prezesa UTK, nie krótszym niż 7 dni od dnia doręczenia żądania. Na uzasadniony wniosek podmiotu, do którego zostało skierowane żądanie, Prezes UTK może przedłużyć termin udzielenia informacji o 14 dni.
+3b. Informacji, o których mowa w ust. 3a pkt 3 i 4, udziela się w terminie wskazanym przez Prezesa UTK, niekrótszym niż 7 dni od dnia doręczenia żądania. Na uzasadniony wniosek podmiotu, do którego zostało skierowane żądanie, Prezes UTK może przedłużyć termin udzielenia informacji o 14 dni.
 
 3c. Prezes UTK rozpatruje skargi:
 
@@ -1193,7 +1194,7 @@ source: pdf
 
 3. Do postanowień wydanych przez Prezesa UTK w sprawach, o których mowa w art. 29e ust. 3, art. 30d ust. 3, art. 33 ust. 15 oraz art. 66 ust. 1–2aa i 3, na które służy zażalenie, przepis ust. 2 stosuje się odpowiednio, z tym że zażalenie wnosi się w terminie 7 dni od dnia doręczenia postanowienia.
 
-4. Postępowanie w sprawie odwołania od decyzji lub zażalenia na postanowienie Prezesa UTK, o których mowa w ust. 2 i 3, toczy się według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620 i 1172) o postępowaniu w sprawach z zakresu regulacji transportu kolejowego.
+4. Postępowanie w sprawie odwołania od decyzji lub zażalenia na postanowienie Prezesa UTK, o których mowa w ust. 2 i 3, toczy się według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) o postępowaniu w sprawach z zakresu regulacji transportu kolejowego.
 
 **Art. 13c.**
 
@@ -1249,7 +1250,7 @@ source: pdf
 
 5. Do skargi, o której mowa w art. 13 ust. 3c pkt 4, pasażer powinien dołączyć następujące dokumenty:
 
-- **1)** kopię skargi lub reklamacji skierowanej do przewoźnika kolejowego, operatora stacji pasażerskiej, zarządzającego peronem, sprzedawcy biletów, organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych w rozumieniu przepisów ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2023 r. poz. 2211);
+- **1)** kopię skargi lub reklamacji skierowanej do przewoźnika kolejowego, operatora stacji pasażerskiej, zarządzającego peronem, sprzedawcy biletów, organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych w rozumieniu przepisów ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2026 r. poz. 925 i 1006);
 - **2)** odpowiedź podmiotu, o którym mowa w pkt 1, na skargę lub reklamację, jeżeli została udzielona;
 - **3)** bilet na daną trasę, a w przypadku biletu elektronicznego – dane umożliwiające identyfikację warunków zawartej umowy przewozu, w szczególności numer biletu, datę i godziny przewozu oraz rodzaj pociągu, lub potwierdzenie rezerwacji;
 - **4)** inne istotne dokumenty potwierdzające naruszenie prawa pasażerów w ruchu kolejowym.
@@ -1272,7 +1273,7 @@ source: pdf
 
 **Art. 14b.**
 
-1. Zakazane jest stosowanie bezprawnych praktyk naruszających zbiorowe interesy pasażerów w transporcie kolejowym, w szczególności naruszających przepisy ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2024 r. poz. 1262) w zakresie wymogu podawania do publicznej wiadomości rozkładu jazdy dla przewozu osób, taryf i cenników, wykonywania umowy przewozu z uwzględnieniem obowiązku zapewnienia podróżnym odpowiednich warunków bezpieczeństwa i higieny oraz użycia środków transportowych odpowiednich do danego przewozu.
+1. Zakazane jest stosowanie bezprawnych praktyk naruszających zbiorowe interesy pasażerów w transporcie kolejowym, w szczególności naruszających przepisy ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2024 r. poz. 1262 oraz z 2026 r. poz. 912) w zakresie wymogu podawania do publicznej wiadomości rozkładu jazdy dla przewozu osób, taryf i cenników, wykonywania umowy przewozu z uwzględnieniem obowiązku zapewnienia podróżnym odpowiednich warunków bezpieczeństwa i higieny oraz użycia środków transportowych odpowiednich do danego przewozu.
 
 2. (uchylony)
 
@@ -1290,7 +1291,7 @@ source: pdf
 
 1b. Uprawnienia, o których mowa w ust. 1 pkt 1 i 2, przysługują także pracownikom Agencji w związku z wykonywaniem zadań, o których mowa w art. 14 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/796 z dnia 11 maja 2016 r. w sprawie Agencji Kolejowej Unii Europejskiej i uchylenia rozporządzenia (WE) nr 881/2004.
 
-2. Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ).
+2. Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 3. Wystąpienie z żądaniem, o którym mowa w art. 18 ust. 1 rozporządzenia 2016/679 przez osobę, której dane dotyczą, nie wpływa na przebieg kontroli prowadzonych przez Prezesa UTK ani na uprawnienie tego organu do nałożenia kary.
 
@@ -1368,7 +1369,7 @@ source: pdf
     - **f)** europejskiego numeru pojazdu kolejowego (EVN) – nie może być wyższa niż 100 złotych,
     - **g)** wydania decyzji, o których mowa w art. 25f ust. 6 – nie może być wyższa niż 10 000 złotych,
     - **h)** autoryzacji jednostki oceniającej zgodność ubiegającej się o notyfikację, wyznaczania podmiotu wnioskującego o wykonywanie zadań jednostki wyznaczonej oraz rozszerzania zakresu uprawnień jednostki wyznaczonej – nie może być wyższa niż 10 000 złotych,
-    - **i)** przeprowadzania egzaminu na licencję maszynisty albo egzaminu na świadectwo maszynisty – nie może być wyższa niż równowartość 20 % przeciętnego miesięcznego wynagrodzenia w pierwszym kwartale roku poprzedniego, ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i 1159);
+    - **i)** przeprowadzania egzaminu na licencję maszynisty albo egzaminu na świadectwo maszynisty – nie może być wyższa niż równowartość 20 % przeciętnego miesięcznego wynagrodzenia w pierwszym kwartale roku poprzedniego, ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425);
 
 - **2)** nadzoru nad:
     - **a)** ośrodkami szkolenia,
@@ -1829,7 +1830,7 @@ source: pdf
 - **3)** ma co najmniej wykształcenie zasadnicze zawodowe lub zasadnicze branżowe;
 - **4)** spełnia wymagania zdrowotne, fizyczne i psychiczne określone w przepisach wydanych na podstawie art. 22a ust. 11 pkt 2;
 - **5)** odbyła szkolenie na licencję maszynisty;
-- **6)** zdała egzamin na licencję maszynisty nie później niż w terminie 24 miesięcy od dnia ukończenia szkolenia, o którym mowa w pkt 5.
+- **6)** zdała egzamin na licencję maszynisty niepóźniej niż w terminie 24 miesięcy od dnia ukończenia szkolenia, o którym mowa w pkt 5.
 
 2a. Z obowiązku odbycia szkolenia, o którym mowa w ust. 2 pkt 5, zwolnieni są kandydaci na maszynistów ubiegający się o uzyskanie licencji maszynisty, którzy:
 
@@ -2042,7 +2043,7 @@ source: pdf
 
 1. Prezes UTK jest obowiązany dokonać wpisu przedsiębiorcy do rejestru, o którym mowa w art. 22a ust. 1 pkt 2, w terminie 7 dni od dnia wpływu do niego wniosku o wpis wraz z oświadczeniem o spełnieniu warunków wymaganych prawem do wykonywania działalności, dla której rejestr jest prowadzony.
 
-2. Jeżeli Prezes UTK nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy Prezes UTK wezwał przedsiębiorcę do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+2. Jeżeli Prezes UTK nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy Prezes UTK wezwał przedsiębiorcę do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
 
 **Art. 22ac.**
 
@@ -2056,7 +2057,7 @@ source: pdf
 
 **Art. 22ad.**
 
-1. Przedsiębiorca, którego wykreślono z rejestru, o którym mowa w art. 22a ust. 1 pkt 2, może uzyskać ponowny wpis do rejestru nie wcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 22ac ust. 1.
+1. Przedsiębiorca, którego wykreślono z rejestru, o którym mowa w art. 22a ust. 1 pkt 2, może uzyskać ponowny wpis do rejestru niewcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 22ac ust. 1.
 
 2. Przepis ust. 1 stosuje się odpowiednio do przedsiębiorcy, który wykonywał działalność gospodarczą bez wpisu do rejestru. Nie dotyczy to sytuacji określonej w art. 22ab ust. 2.
 
@@ -2107,7 +2108,7 @@ source: pdf
 - **5)** w przypadku określonym w ust. 16;
 - **6)** w innych przypadkach określonych w przepisach dotyczących profilaktycznej ochrony zdrowia pracowników.
 
-7c. Badania, o których mowa w ust. 1a pkt 4, ust. 7 i 7b, są wykonywane, z zastrzeżeniem ust. 7a oraz przepisów wydanych na podstawie ust. 22, w zakresie i na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807).
+7c. Badania, o których mowa w ust. 1a pkt 4, ust. 7 i 7b, są wykonywane, z zastrzeżeniem ust. 7a oraz przepisów wydanych na podstawie ust. 22, w zakresie i na zasadach określonych w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 7d. Przejście przez maszynistę badań, o których mowa w ust. 1a pkt 4, ust. 7 i 7b, uznaje się za równoznaczne ze spełnieniem obowiązków pracownika w zakresie wykonywania wstępnych, okresowych i kontrolnych badań lekarskich, o których mowa w art. 229 § 1 i 2 Kodeksu pracy.
 
@@ -2203,7 +2204,7 @@ source: pdf
 
 10. Prezes UTK opracowuje i ustala wykaz pytań na egzamin na licencję maszynisty.
 
-11. Pytania, o których mowa w ust. 10, nie stanowią informacji publicznej w rozumieniu przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+11. Pytania, o których mowa w ust. 10, nie stanowią informacji publicznej w rozumieniu przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
 12. Kandydat na maszynistę może złożyć do Prezesa UTK odwołanie od negatywnego wyniku egzaminu na licencję maszynisty.
 
@@ -2285,7 +2286,7 @@ source: pdf
 
 2. Egzaminatorzy są obowiązani do ustawicznego doskonalenia i aktualizowania kompetencji zawodowych przez udział w co najmniej jednym, w ciągu 3 lat, szkoleniu doskonalącym w zakresie wiedzy i metodyki egzaminowania kandydatów na maszynistów organizowanym przez Prezesa UTK.
 
-3. Prezes UTK organizuje szkolenia, o których mowa w ust. 2, nie rzadziej niż raz na trzy lata.
+3. Prezes UTK organizuje szkolenia, o których mowa w ust. 2, nierzadziej niż raz na trzy lata.
 
 **Art. 22be.**
 
@@ -2352,7 +2353,7 @@ source: pdf
 
 3. Oświadczenie, o którym mowa w ust. 1 pkt 1, powinno zawierać informację dotyczącą przeciętnej tygodniowej liczby godzin prowadzenia pojazdu kolejowego lub pociągu u innego przewoźnika kolejowego, zarządcy, użytkownika bocznicy kolejowej lub przedsiębiorcy wykonującego przewozy w obrębie bocznicy kolejowej.
 
-4. Jeżeli zostało złożone oświadczenie, o którym mowa w ust. 1 pkt 1, przewoźnik kolejowy lub zarządca, przekazuje je Prezesowi UTK, nie później niż w terminie 14 dni od dnia jego otrzymania.
+4. Jeżeli zostało złożone oświadczenie, o którym mowa w ust. 1 pkt 1, przewoźnik kolejowy lub zarządca, przekazuje je Prezesowi UTK, niepóźniej niż w terminie 14 dni od dnia jego otrzymania.
 
 5. Przepisy ust. 1–4 stosuje się odpowiednio do prowadzącego pojazdy kolejowe, który świadczy pracę lub usługi na rzecz użytkownika bocznicy kolejowej lub przedsiębiorcy wykonującego przewozy w obrębie bocznicy kolejowej.
 
@@ -2376,7 +2377,7 @@ source: pdf
 
 **Art. 22e.**
 
-1. Minister właściwy do spraw transportu przeprowadza, nie rzadziej niż raz na 5 lat, ocenę systemu uzyskiwania licencji maszynisty i świadectwa maszynisty, biorąc pod uwagę konieczność zapewnienia sprawności i przejrzystości tego systemu oraz bezpieczeństwo w ruchu kolejowym. Wyniki oceny są jawne.
+1. Minister właściwy do spraw transportu przeprowadza, nierzadziej niż raz na 5 lat, ocenę systemu uzyskiwania licencji maszynisty i świadectwa maszynisty, biorąc pod uwagę konieczność zapewnienia sprawności i przejrzystości tego systemu oraz bezpieczeństwo w ruchu kolejowym. Wyniki oceny są jawne.
 
 2. Minister właściwy do spraw transportu, w celu dokonania oceny, o której mowa w ust. 1, może żądać od Prezesa UTK, przewoźników kolejowych, zarządców infrastruktury kolejowej udzielenia informacji oraz wyjaśnień niezbędnych do dokonania oceny.
 
@@ -2540,9 +2541,9 @@ source: pdf
 - **2)** posiadania identyfikatora literowego dysponenta (VKM);
 - **3)** wskazania podmiotu odpowiedzialnego za utrzymanie pojazdu kolejowego (ECM).
 
-3. Wnioski, o których mowa w ust. 1 pkt 1, 1a i 4, są rozpatrywane nie później niż w terminie miesiąca od dnia złożenia kompletnego wniosku.
+3. Wnioski, o których mowa w ust. 1 pkt 1, 1a i 4, są rozpatrywane niepóźniej niż w terminie miesiąca od dnia złożenia kompletnego wniosku.
 
-4. W przypadku gdy pojazd kolejowy nie spełnia warunków, o których mowa w ust. 2, Prezes UTK wzywa wnioskodawcę do uzupełnienia braków w terminie nie dłuższym niż 30 dni od dnia otrzymania wezwania, z pouczeniem, że nieusunięcie tych braków spowoduje wydanie decyzji o odmowie:
+4. W przypadku gdy pojazd kolejowy nie spełnia warunków, o których mowa w ust. 2, Prezes UTK wzywa wnioskodawcę do uzupełnienia braków w terminie niedłuższym niż 30 dni od dnia otrzymania wezwania, z pouczeniem, że nieusunięcie tych braków spowoduje wydanie decyzji o odmowie:
 
 - **1)** rejestracji pojazdu kolejowego w europejskim rejestrze pojazdów kolejowych (EVR);
 - **2)** wprowadzenia zmiany danych rejestrowych w europejskim rejestrze pojazdów kolejowych (EVR).
@@ -2566,9 +2567,9 @@ source: pdf
 
 7. Jeżeli potwierdzenie spełnienia przesłanek, o których mowa w dokumentacji danego postępowania, wymaga przeprowadzenia testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany, wnioskodawca, o którym mowa w ust. 2, może zwrócić się do Prezesa UTK z wnioskiem o wydanie tymczasowego zezwolenia na użytkowanie pojazdu kolejowego do celów testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany, oraz, w terminie 7 dni od dnia złożenia wniosku, informuje zarządcę o jego złożeniu. Prezes UTK, w drodze decyzji, wydaje zezwolenie albo odmawia jego wydania w terminie miesiąca od dnia złożenia wniosku oraz jednocześnie pisemnie informuje zarządcę o wydanej decyzji. W zezwoleniu Prezes UTK może określić warunki przeprowadzania testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany.
 
-8. Zarządca umożliwia przeprowadzenie testów, o których mowa w ust. 7, nie później niż w terminie 3 miesięcy od dnia złożenia przez wnioskodawcę, o którym mowa w ust. 2, do Prezesa UTK wniosku o wydanie tymczasowego zezwolenia na użytkowanie pojazdu kolejowego do celów testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany.
+8. Zarządca umożliwia przeprowadzenie testów, o których mowa w ust. 7, niepóźniej niż w terminie 3 miesięcy od dnia złożenia przez wnioskodawcę, o którym mowa w ust. 2, do Prezesa UTK wniosku o wydanie tymczasowego zezwolenia na użytkowanie pojazdu kolejowego do celów testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany.
 
-9. Niezależnie od przeprowadzenia testów w przypadku, o którym mowa w ust. 7, jeżeli w ramach oceny wniosku o wydanie zezwolenia na wprowadzenie pojazdu kolejowego do obrotu wystąpi uzasadniona wątpliwość, Agencja albo, w przypadku, o którym mowa w ust. 1 pkt 2, Prezes UTK może zażądać przeprowadzenia testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany. Wnioskodawca, o którym mowa w ust. 2, może zwrócić się do Prezesa UTK z wnioskiem o wydanie tymczasowego zezwolenia na użytkowanie pojazdu kolejowego do celów testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany, oraz, w terminie 7 dni od dnia złożenia wniosku, informuje zarządcę o jego złożeniu. Prezes UTK, w drodze decyzji, wydaje zezwolenie albo odmawia jego wydania w terminie miesiąca od dnia złożenia wniosku oraz jednocześnie pisemnie informuje zarządcę o wydanej decyzji. W zezwoleniu Prezes UTK może określić warunki przeprowadzania testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany. Zarządca umożliwia przeprowadzenie takich testów nie później niż w terminie 3 miesięcy od dnia, w którym Agencja albo, w przypadku, o którym mowa w ust. 1 pkt 2, Prezes UTK zażądał ich przeprowadzenia.
+9. Niezależnie od przeprowadzenia testów w przypadku, o którym mowa w ust. 7, jeżeli w ramach oceny wniosku o wydanie zezwolenia na wprowadzenie pojazdu kolejowego do obrotu wystąpi uzasadniona wątpliwość, Agencja albo, w przypadku, o którym mowa w ust. 1 pkt 2, Prezes UTK może zażądać przeprowadzenia testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany. Wnioskodawca, o którym mowa w ust. 2, może zwrócić się do Prezesa UTK z wnioskiem o wydanie tymczasowego zezwolenia na użytkowanie pojazdu kolejowego do celów testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany, oraz, w terminie 7 dni od dnia złożenia wniosku, informuje zarządcę o jego złożeniu. Prezes UTK, w drodze decyzji, wydaje zezwolenie albo odmawia jego wydania w terminie miesiąca od dnia złożenia wniosku oraz jednocześnie pisemnie informuje zarządcę o wydanej decyzji. W zezwoleniu Prezes UTK może określić warunki przeprowadzania testów na sieci kolejowej, na której pojazd kolejowy ma być użytkowany. Zarządca umożliwia przeprowadzenie takich testów niepóźniej niż w terminie 3 miesięcy od dnia, w którym Agencja albo, w przypadku, o którym mowa w ust. 1 pkt 2, Prezes UTK zażądał ich przeprowadzenia.
 
 10. Agencja albo, w przypadku, o którym mowa w ust. 1 pkt 2, Prezes UTK w terminie miesiąca od dnia otrzymania wniosku, o którym mowa w ust. 2:
 
@@ -2626,9 +2627,9 @@ source: pdf
 
 **Art. 23fa.**
 
-1. W przypadku gdy przewoźnik kolejowy uzyska wiedzę, że użytkowany przez niego pojazd kolejowy nie spełnia jednego z mających zastosowanie zasadniczych wymagań systemu kolei, przyjmuje niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu z zasadniczymi wymaganiami systemu kolei. Przewoźnik kolejowy informuje o przyjętych środkach naprawczych Agencję i Prezesa UTK nie później niż w terminie 30 dni od dnia ich przyjęcia.
+1. W przypadku gdy przewoźnik kolejowy uzyska wiedzę, że użytkowany przez niego pojazd kolejowy nie spełnia jednego z mających zastosowanie zasadniczych wymagań systemu kolei, przyjmuje niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu z zasadniczymi wymaganiami systemu kolei. Przewoźnik kolejowy informuje o przyjętych środkach naprawczych Agencję i Prezesa UTK niepóźniej niż w terminie 30 dni od dnia ich przyjęcia.
 
-2. Jeżeli przewoźnik kolejowy uzyska dowody potwierdzające, że niezgodność z zasadniczymi wymaganiami systemu kolei istniała w momencie wydawania zezwolenia na wprowadzenie pojazdu kolejowego do obrotu, przekazuje je Agencji i Prezesowi UTK nie później niż w terminie 30 dni od dnia ich uzyskania oraz przyjmuje niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu kolejowego z zasadniczymi wymaganiami systemu kolei.
+2. Jeżeli przewoźnik kolejowy uzyska dowody potwierdzające, że niezgodność z zasadniczymi wymaganiami systemu kolei istniała w momencie wydawania zezwolenia na wprowadzenie pojazdu kolejowego do obrotu, przekazuje je Agencji i Prezesowi UTK niepóźniej niż w terminie 30 dni od dnia ich uzyskania oraz przyjmuje niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu kolejowego z zasadniczymi wymaganiami systemu kolei.
 
 3. Jeżeli Prezes UTK w wyniku prowadzonych działań nadzorczych lub z innych źródeł uzyska wiedzę, że pojazd kolejowy lub typ pojazdu, posiadający zezwolenie na wprowadzenie pojazdu kolejowego do obrotu lub zezwolenie dla typu pojazdu, mimo użytkowania go zgodnie z przeznaczeniem, nie spełnia jednego z mających zastosowanie zasadniczych wymagań systemu kolei, niezwłocznie wzywa przewoźnika kolejowego eksploatującego taki pojazd lub typ pojazdu do przyjęcia niezbędnych środków naprawczych w celu zapewnienia zgodności z zasadniczymi wymaganiami systemu kolei.
 
@@ -2646,11 +2647,11 @@ source: pdf
 
 10. Jeżeli w wyniku ponownego rozpatrzenia sprawy Prezes UTK podtrzyma dotychczasową decyzję, podmiot posiadający zezwolenie na wprowadzenie pojazdu kolejowego do obrotu lub zezwolenie dla typu pojazdu może w terminie 2 miesięcy od dnia doręczenia decyzji wnieść skargę do sądu administracyjnego.
 
-11. Prezes UTK przesyła Agencji kopię decyzji, o której mowa w ust. 6, nie później niż w terminie 14 dni od dnia jej wydania.
+11. Prezes UTK przesyła Agencji kopię decyzji, o której mowa w ust. 6, niepóźniej niż w terminie 14 dni od dnia jej wydania.
 
 12. Informacja o wydaniu decyzji, o której mowa w ust. 6, jest zamieszczana odpowiednio w europejskim rejestrze pojazdów kolejowych (EVR) albo europejskim rejestrze typów pojazdów dopuszczonych do eksploatacji.
 
-13. W przypadku podjęcia przez Agencję albo, w stosownych przypadkach, Prezesa UTK decyzji, o której mowa w ust. 6, przewoźnicy kolejowi, którzy użytkują typ pojazdu objęty decyzją, przyjmują niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu z zasadniczymi wymaganiami systemu kolei. Przewoźnik kolejowy informuje o przyjętych środkach naprawczych Agencję i Prezesa UTK nie później niż w terminie 30 dni od dnia ich przyjęcia.
+13. W przypadku podjęcia przez Agencję albo, w stosownych przypadkach, Prezesa UTK decyzji, o której mowa w ust. 6, przewoźnicy kolejowi, którzy użytkują typ pojazdu objęty decyzją, przyjmują niezbędne środki naprawcze w celu zapewnienia zgodności pojazdu z zasadniczymi wymaganiami systemu kolei. Przewoźnik kolejowy informuje o przyjętych środkach naprawczych Agencję i Prezesa UTK niepóźniej niż w terminie 30 dni od dnia ich przyjęcia.
 
 14. W przypadku podjęcia przez Agencję albo, w stosownych przypadkach, Prezesa UTK decyzji, o której mowa w ust. 6, żaden pojazd kolejowy typu objętego taką decyzją nie może być użytkowany na terytorium Rzeczypospolitej Polskiej. W celu przywrócenia takich pojazdów do użytkowania należy ponownie złożyć wniosek, o którym mowa w art. 23b ust. 2 lub art. 23d ust. 1.
 
@@ -2742,7 +2743,7 @@ source: pdf
 - **2)** pojazdów kolejowych eksploatowanych na liniach kolejowych, na których szerokość torów różni się od szerokości torów wynoszącej 1435 mm, i w przypadku gdy spełnienie warunków określonych w ust. 1 zapewnia się w drodze umów międzynarodowych z państwami innymi niż państwo członkowskie Unii Europejskiej,
 - **3)** wagonów towarowych i wagonów pasażerskich użytkowanych wspólnie z państwami trzecimi, w których szerokość torów różni się od szerokości torów wynoszącej 1435 mm – może realizować przewoźnik kolejowy przemieszczający te pojazdy kolejowe na terytorium Rzeczypospolitej Polskiej, po uzyskaniu od Prezesa UTK certyfikatu, o którym mowa w ust. 8.
 
-13. Certyfikaty wydawane zgodnie z ust. 7 są wydawane na okres nie dłuższy niż 5 lat i przedłużane na okres nieprzekraczający kolejnych 5 lat.
+13. Certyfikaty wydawane zgodnie z ust. 7 są wydawane na okres niedłuższy niż 5 lat i przedłużane na okres nieprzekraczający kolejnych 5 lat.
 
 14. W przypadkach określonych w art. 3 ust. 4 rozporządzenia (UE) nr 2019/779 zgodność z warunkami określonymi w ust. 2–6 może zostać potwierdzona w ramach procedur wydawania, przedłużania lub aktualizacji jednolitych certyfikatów bezpieczeństwa lub autoryzacji bezpieczeństwa.
 
@@ -3001,13 +3002,13 @@ source: pdf
 
 3a. (uchylony) 3b. Dokumenty, o których mowa w ust. 3, sporządza się w jednym z języków urzędowych Unii Europejskiej. Prezes UTK może żądać, aby część lub części dokumentów, o których mowa w ust. 3, zostały przetłumaczone na język polski.
 
-3c. Dokumentację techniczną załączoną do wniosku, o którym mowa w ust. 2, wnioskodawca przekazuje Prezesowi UTK w postaci dokumentu elektronicznego, w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019 i 1158), pozbawionego możliwości jego modyfikacji.
+3c. Dokumentację techniczną załączoną do wniosku, o którym mowa w ust. 2, wnioskodawca przekazuje Prezesowi UTK w postaci dokumentu elektronicznego, w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), pozbawionego możliwości jego modyfikacji.
 
 4. Prezes UTK przed wydaniem zezwolenia na dopuszczenie do eksploatacji podsystemu strukturalnego, o którym mowa w art. 25a ust. 2 pkt 1 lit. a–c, sprawdza dokumentację pod względem jej kompletności, trafności oraz spójności. W przypadku przytorowych urządzeń ERTMS Prezes UTK sprawdza także zgodność z warunkami określonymi w decyzji Agencji o zatwierdzeniu proponowanych rozwiązań technicznych albo z wynikiem procedury, o której mowa w art. 30 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/796 z dnia 11 maja 2016 r. w sprawie Agencji Kolejowej Unii Europejskiej i uchylenia rozporządzenia (WE) nr 881/2004.
 
 4a. Prezes UTK w terminie miesiąca od dnia otrzymania wniosku informuje wnioskodawcę, że dokumentacja jest kompletna, albo wzywa do usunięcia braków.
 
-4b. Prezes UTK wydaje zezwolenie na dopuszczenie do eksploatacji podsystemu strukturalnego, o którym mowa w art. 25a ust. 2 pkt 1 lit. a–c, nie później niż w terminie 4 miesięcy od dnia otrzymania kompletnego wniosku.
+4b. Prezes UTK wydaje zezwolenie na dopuszczenie do eksploatacji podsystemu strukturalnego, o którym mowa w art. 25a ust. 2 pkt 1 lit. a–c, niepóźniej niż w terminie 4 miesięcy od dnia otrzymania kompletnego wniosku.
 
 4c. Wnioskodawca, o którym mowa w ust. 2, może wystąpić do Prezesa UTK z wnioskiem o ponowne rozpatrzenie sprawy w terminie miesiąca od dnia otrzymania decyzji, o której mowa w ust. 2.
 
@@ -3082,11 +3083,11 @@ source: pdf
 6. W przypadkach, o których mowa w ust. 1 pkt 2, 3 i 5, Prezes UTK, w drodze decyzji, może:
 
 - **1)** przyznać odstępstwo od obowiązku stosowania TSI, jeżeli Komisja Europejska:
-    - **a)** podjęła decyzję o pozytywnym zaopiniowaniu wniosku, nie później niż w terminie 4 miesięcy od dnia przekazania jej kompletnej dokumentacji, albo
+    - **a)** podjęła decyzję o pozytywnym zaopiniowaniu wniosku, niepóźniej niż w terminie 4 miesięcy od dnia przekazania jej kompletnej dokumentacji, albo
     - **b)** nie podjęła decyzji w terminie 4 miesięcy od dnia przekazania jej kompletnej dokumentacji, albo
 
 - **2)** odmówić przyznania odstępstwa od obowiązku stosowania TSI:
-    - **a)** po decyzji Komisji Europejskiej o negatywnym zaopiniowaniu wniosku, podjętej nie później niż w terminie 4 miesięcy od dnia przekazania jej kompletnej dokumentacji, albo
+    - **a)** po decyzji Komisji Europejskiej o negatywnym zaopiniowaniu wniosku, podjętej niepóźniej niż w terminie 4 miesięcy od dnia przekazania jej kompletnej dokumentacji, albo
     - **b)** po stwierdzeniu, że nie zachodzą okoliczności wskazane odpowiednio w ust. 1 pkt 2, 3 albo 5.
 
 7. Niezależnie od złożenia wniosku, o którym mowa w ust. 1, Prezes UTK przekazuje Komisji Europejskiej, w terminie roku od dnia wejścia w życie każdej TSI, wykaz projektów prowadzonych na terytorium Rzeczypospolitej Polskiej i będących na zaawansowanym etapie realizacji.
@@ -3206,9 +3207,9 @@ source: pdf
 
 **Art. 25k.**
 
-1. W przypadkach odnowienia lub modernizacji podsystemów strukturalnych, o których mowa w art. 25a ust. 2 pkt 1 lit. a–c, zarządca, przewoźnik kolejowy, użytkownik bocznicy kolejowej, podmiot zamawiający, producent albo jego upoważniony przedstawiciel przekazuje Prezesowi UTK dokumentację opisującą projekt. W terminie miesiąca od dnia wpływu dokumentacji Prezes UTK może zażądać odpowiednich informacji uzupełniających, wyznaczając termin nie dłuższy niż miesiąc do ich przedłożenia. Jeżeli Prezes UTK nie zażądał informacji uzupełniających w terminie miesiąca od wpływu dokumentacji, dokumentację tę uznaje się za kompletną.
+1. W przypadkach odnowienia lub modernizacji podsystemów strukturalnych, o których mowa w art. 25a ust. 2 pkt 1 lit. a–c, zarządca, przewoźnik kolejowy, użytkownik bocznicy kolejowej, podmiot zamawiający, producent albo jego upoważniony przedstawiciel przekazuje Prezesowi UTK dokumentację opisującą projekt. W terminie miesiąca od dnia wpływu dokumentacji Prezes UTK może zażądać odpowiednich informacji uzupełniających, wyznaczając termin niedłuższy niż miesiąc do ich przedłożenia. Jeżeli Prezes UTK nie zażądał informacji uzupełniających w terminie miesiąca od wpływu dokumentacji, dokumentację tę uznaje się za kompletną.
 
-2. Prezes UTK, w terminie nie dłuższym niż 4 miesiące od dnia stwierdzenia kompletności dokumentacji lub od dnia upływu terminu na przedłożenie odpowiednich informacji uzupełniających, zgodnie z ust. 1, może z urzędu nakazać, w drodze decyzji, uzyskanie nowego zezwolenia na dopuszczenie do eksploatacji podsystemu po odnowieniu lub modernizacji, jeżeli:
+2. Prezes UTK, w terminie niedłuższym niż 4 miesiące od dnia stwierdzenia kompletności dokumentacji lub od dnia upływu terminu na przedłożenie odpowiednich informacji uzupełniających, zgodnie z ust. 1, może z urzędu nakazać, w drodze decyzji, uzyskanie nowego zezwolenia na dopuszczenie do eksploatacji podsystemu po odnowieniu lub modernizacji, jeżeli:
 
 - **1)** przewidziane prace mogą negatywnie oddziaływać na ogólny poziom bezpieczeństwa danego podsystemu;
 - **2)** wymagają tego odpowiednie TSI;
@@ -3233,7 +3234,7 @@ source: pdf
 
 **Art. 25m.**
 
-1. W przypadku gdy w wyniku kontroli Prezes UTK stwierdzi, że składnik interoperacyjności lub podsystem nie spełnia zasadniczych wymagań systemu kolei, może, w drodze decyzji, na okres nie dłuższy niż 3 miesiące, zakazać eksploatowania podsystemu lub składnika interoperacyjności.
+1. W przypadku gdy w wyniku kontroli Prezes UTK stwierdzi, że składnik interoperacyjności lub podsystem nie spełnia zasadniczych wymagań systemu kolei, może, w drodze decyzji, na okres niedłuższy niż 3 miesiące, zakazać eksploatowania podsystemu lub składnika interoperacyjności.
 
 2. W przypadku wszczęcia postępowania w sprawie eksploatacji podsystemu lub składnika interoperacyjności niezgodnego z zasadniczymi wymaganiami systemu kolei Prezes UTK może, w drodze decyzji, przedłużyć zakaz, o którym mowa w ust. 1, do czasu zakończenia postępowania.
 
@@ -3320,7 +3321,7 @@ source: pdf
 
 1. Do czasu pracy pracowników kolei wykonujących interoperacyjne usługi transgraniczne, tj. członków obsługi pociągu oddelegowanych do wykonywania interoperacyjnych usług transgranicznych na czas dłuższy niż godzina dziennie, stosuje się przepisy Umowy zbiorowej zawartej między Europejską Federacją Pracowników Transportu (ETF) a Stowarzyszeniem Kolei Europejskich (CER) w sprawie niektórych aspektów warunków pracy pracowników wykonujących pracę w trasie, biorących udział w świadczeniu interoperacyjnych usług transgranicznych, stanowiącej załącznik do dyrektywy Rady 2005/47/WE z dnia 18 lipca 2005 r. w sprawie umowy między Stowarzyszeniem Kolei Europejskich (CER) a Europejską Federacją Pracowników Transportu (ETF) w sprawie niektórych aspektów warunków pracy pracowników wykonujących pracę w trasie, uczestniczących w świadczeniu interoperacyjnych usług transgranicznych w sektorze kolejowym (Dz. Urz. UE L 195 z 27.07.2005, str. 15).
 
-2. Przepisy Umowy zbiorowej, o której mowa w ust. 1, stosuje się również do czasu pracy pracowników kolei wykonujących interoperacyjne usługi transgraniczne w ramach transgranicznych przewozów pasażerskich, transgranicznych przewozów towarowych w odległości nie większej niż 15 kilometrów od granicy oraz przewozów między granicznymi stacjami kolejowymi: Rzepin, Tuplice, Zebrzydowice.
+2. Przepisy Umowy zbiorowej, o której mowa w ust. 1, stosuje się również do czasu pracy pracowników kolei wykonujących interoperacyjne usługi transgraniczne w ramach transgranicznych przewozów pasażerskich, transgranicznych przewozów towarowych w odległości niewiększej niż 15 kilometrów od granicy oraz przewozów między granicznymi stacjami kolejowymi: Rzepin, Tuplice, Zebrzydowice.
 
 3. Przez transgraniczne przewozy pasażerskie, o których mowa w ust. 2, rozumie się wojewódzkie przewozy pasażerskie, o których mowa w przepisach ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym realizowane w strefie transgranicznej.
 
@@ -3367,7 +3368,7 @@ source: pdf
 - **1)** ośrodek szkolenia – w zakresie danych, o których mowa w ust. 2 pkt 1 lit. e i f,
 - **2)** przewoźnik kolejowy lub zarządca – w zakresie danych pochodzących z rejestru świadectw maszynistów oraz danych, o których mowa w ust. 2 pkt 1 lit. d i h–j,
 - **3)** podmiot uprawniony do wydania prawa kierowania pojazdem kolejowym – w zakresie danych, o których mowa w ust. 2 pkt 1 lit. h–j i ust. 2 pkt 3,
-- **4)** podmiot uprawniony do przeprowadzania badań lekarskich kandydatów na maszynistów, maszynistów lub prowadzących pojazdy kolejowe – w zakresie danych, o których mowa w ust. 2 pkt 1 lit. g – za pomocą systemu teleinformatycznego obsługującego rejestr, nie później niż w terminie 3 dni roboczych od dnia zaistnienia zdarzenia powodującego obowiązek wprowadzenia danych.
+- **4)** podmiot uprawniony do przeprowadzania badań lekarskich kandydatów na maszynistów, maszynistów lub prowadzących pojazdy kolejowe – w zakresie danych, o których mowa w ust. 2 pkt 1 lit. g – za pomocą systemu teleinformatycznego obsługującego rejestr, niepóźniej niż w terminie 3 dni roboczych od dnia zaistnienia zdarzenia powodującego obowiązek wprowadzenia danych.
 
 4. Prezes UTK udostępnia usługi sieciowe umożliwiające zintegrowanie systemów teleinformatycznych obsługujących zadania realizowane przez podmioty, o których mowa w ust. 3, z systemem teleinformatycznym obsługującym rejestr, o którym mowa w ust. 1.
 
@@ -3472,7 +3473,7 @@ source: pdf
 
 2. Okres rozliczeniowy czasu pracy członków stałych Komisji nie może przekraczać 4 miesięcy.
 
-3. Rozkład czasu pracy jest ustalany na okres nie krótszy niż 2 tygodnie, a w razie zaistnienia poważnego wypadku, wypadku lub incydentu – na bieżąco.
+3. Rozkład czasu pracy jest ustalany na okres niekrótszy niż 2 tygodnie, a w razie zaistnienia poważnego wypadku, wypadku lub incydentu – na bieżąco.
 
 4. W razie zaistnienia poważnego wypadku, wypadku lub incydentu dobowy wymiar czasu pracy członka Komisji może być wydłużony do 16 godzin.
 
@@ -3490,7 +3491,7 @@ source: pdf
 
 11. Do członków Komisji nie stosuje się przepisu art. 151 § 2 zdanie drugie Kodeksu pracy.
 
-**Art. 28c.** Do członków stałych Komisji stosuje się odpowiednio przepisy art. 21–24, 26, 28 i 42 ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917 oraz z 2025 r. poz. 39, 620 i 820).
+**Art. 28c.** Do członków stałych Komisji stosuje się odpowiednio przepisy art. 21–24, 26, 28 i 42 ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
 
 **Art. 28d.**
 
@@ -3521,7 +3522,7 @@ source: pdf
 - **3)** wpływ wypadku lub incydentu na bezpieczeństwo kolei;
 - **4)** wnioski zarządców, przewoźników kolejowych, użytkowników bocznic kolejowych, ministra właściwego do spraw transportu, ministra właściwego do spraw wewnętrznych, Prezesa UTK lub państw członkowskich Unii Europejskiej.
 
-3a. Decyzję o podjęciu postępowania w sprawie wypadku lub incydentu, o których mowa w ust. 2, przewodniczący Komisji podejmuje nie później niż w ciągu 2 miesięcy od dnia otrzymania zgłoszenia, o którym mowa w art. 28g ust. 1 i 2.
+3a. Decyzję o podjęciu postępowania w sprawie wypadku lub incydentu, o których mowa w ust. 2, przewodniczący Komisji podejmuje niepóźniej niż w ciągu 2 miesięcy od dnia otrzymania zgłoszenia, o którym mowa w art. 28g ust. 1 i 2.
 
 4. W terminie tygodnia od dnia podjęcia decyzji o rozpoczęciu postępowania Komisja informuje o tym Agencję, podając datę, czas i miejsce zdarzenia, jak również jego rodzaj i skutki obejmujące ofiary śmiertelne, osoby ranne i odniesione przez nie rany oraz poniesione straty materialne.
 
@@ -3620,11 +3621,11 @@ source: pdf
 - **1)** Agencji;
 - **2)** podmiotom innym niż Agencja, o których mowa w art. 28k ust. 2, oraz zainteresowanym podmiotom w innych państwach członkowskich Unii Europejskiej – na ich wniosek.
 
-5. Komisja ogłasza raport z postępowania niezwłocznie po jego sporządzeniu, nie później jednak niż 12 miesięcy od dnia zdarzenia.
+5. Komisja ogłasza raport z postępowania niezwłocznie po jego sporządzeniu, niepóźniej jednak niż 12 miesięcy od dnia zdarzenia.
 
 5a. Jeżeli nie jest możliwe ogłoszenie raportu z postępowania w terminie 12 miesięcy od dnia zdarzenia, Komisja ogłasza tymczasowe raporty z postępowania najpóźniej w każdą kolejną rocznicę zaistnienia zdarzenia, aż do dnia ogłoszenia raportu z postępowania.
 
-6. Komisja sporządza roczny raport z prac Komisji w roku poprzednim, zawierający wydane zalecenia w zakresie poprawy bezpieczeństwa i działania podjęte zgodnie z tymi zaleceniami, oraz przesyła go do Agencji. Roczny raport jest ogłaszany i przesyłany do Agencji nie później niż do dnia 30 września.
+6. Komisja sporządza roczny raport z prac Komisji w roku poprzednim, zawierający wydane zalecenia w zakresie poprawy bezpieczeństwa i działania podjęte zgodnie z tymi zaleceniami, oraz przesyła go do Agencji. Roczny raport jest ogłaszany i przesyłany do Agencji niepóźniej niż do dnia 30 września.
 
 7. Komisja ogłasza raporty, o których mowa w ust. 1, 5a i 6, w sposób określony w regulaminie działania Komisji.
 
@@ -3678,7 +3679,7 @@ source: pdf
 
 1. Prezes UTK opiniuje, pod względem zgodności z planem transportowym, projekt umowy o świadczenie usług publicznych w zakresie kolejowych przewozów pasażerskich, w terminie 21 dni od dnia jego doręczenia.
 
-2. Organizator publicznego transportu kolejowego przekazuje do zaopiniowania Prezesowi UTK projekt umowy, o której mowa w ust. 1, na 30 dni przed wszczęciem postępowania o udzielenie zamówienia publicznego w trybie przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320 oraz z 2025 r. poz. 620, 769, 794, 1165 i 1173) lub wszczęciem postępowania o zawarcie umowy koncesji w trybie przepisów ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173) albo przed bezpośrednim zawarciem umowy, o której mowa w art. 22 ust. 1 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym.
+2. Organizator publicznego transportu kolejowego przekazuje do zaopiniowania Prezesowi UTK projekt umowy, o której mowa w ust. 1, na 30 dni przed wszczęciem postępowania o udzielenie zamówienia publicznego w trybie przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) lub wszczęciem postępowania o zawarcie umowy koncesji w trybie przepisów ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688) albo przed bezpośrednim zawarciem umowy, o której mowa w art. 22 ust. 1 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym.
 
 3. Niezajęcie stanowiska w terminie, o którym mowa w ust. 1, uznaje się za pozytywne zaopiniowanie projektu umowy o świadczenie usług publicznych w zakresie kolejowych przewozów pasażerskich.
 
@@ -3727,9 +3728,9 @@ source: pdf
 
 1. Regularny przewóz kolejowy osób niebędący przewozem o charakterze użyteczności publicznej jest wykonywany na podstawie decyzji o przyznaniu otwartego dostępu albo decyzji o przyznaniu ograniczonego dostępu.
 
-2. Aplikant, który zamierza wystąpić o przydzielenie zdolności przepustowej w celu wykonywania przewozu, o którym mowa w ust. 1, na trasie, na której są wykonywane przewozy na podstawie umowy o świadczenie usług w zakresie publicznego transportu zbiorowego, informuje o tym właściwego zarządcę oraz Prezesa UTK za pomocą standardowego formularza powiadomienia, o którym mowa w art. 4 ust. 2 rozporządzenia wykonawczego Komisji (UE) 2018/1795 z dnia 20 listopada 2018 r. ustanawiającego procedurę i kryteria do celów stosowania badania równowagi ekonomicznej zgodnie z art. 11 dyrektywy Parlamentu Europejskiego i Rady 2012/34/UE (Dz. Urz. UE L 294 z 21.11.2018, str. 5), nie później niż w terminie 18 miesięcy przed dniem wejścia w życie rozkładu jazdy pociągów, którego będzie dotyczył wniosek o przydzielenie zdolności przepustowej.
+2. Aplikant, który zamierza wystąpić o przydzielenie zdolności przepustowej w celu wykonywania przewozu, o którym mowa w ust. 1, na trasie, na której są wykonywane przewozy na podstawie umowy o świadczenie usług w zakresie publicznego transportu zbiorowego, informuje o tym właściwego zarządcę oraz Prezesa UTK za pomocą standardowego formularza powiadomienia, o którym mowa w art. 4 ust. 2 rozporządzenia wykonawczego Komisji (UE) 2018/1795 z dnia 20 listopada 2018 r. ustanawiającego procedurę i kryteria do celów stosowania badania równowagi ekonomicznej zgodnie z art. 11 dyrektywy Parlamentu Europejskiego i Rady 2012/34/UE (Dz. Urz. UE L 294 z 21.11.2018, str. 5), niepóźniej niż w terminie 18 miesięcy przed dniem wejścia w życie rozkładu jazdy pociągów, którego będzie dotyczył wniosek o przydzielenie zdolności przepustowej.
 
-3. Prezes UTK, nie później niż przed upływem 10 dni od dnia otrzymania informacji o zamiarze wykonywania regularnego przewozu osób, o której mowa w ust. 2, przekazuje tę informację organizatorowi publicznego transportu kolejowego i przewoźnikowi kolejowemu, którzy zawarli umowę o świadczenie usług w zakresie publicznego transportu zbiorowego na trasie, o której mowa w ust. 2.
+3. Prezes UTK, niepóźniej niż przed upływem 10 dni od dnia otrzymania informacji o zamiarze wykonywania regularnego przewozu osób, o której mowa w ust. 2, przekazuje tę informację organizatorowi publicznego transportu kolejowego i przewoźnikowi kolejowemu, którzy zawarli umowę o świadczenie usług w zakresie publicznego transportu zbiorowego na trasie, o której mowa w ust. 2.
 
 4. W terminie miesiąca od dnia otrzymania informacji o zamiarze wykonywania regularnego przewozu osób, o której mowa w ust. 2, organizator publicznego transportu kolejowego i przewoźnik kolejowy, którzy zawarli umowę o świadczenie usług w zakresie publicznego transportu zbiorowego, oraz zarządca właściwej infrastruktury kolejowej mogą złożyć do Prezesa UTK wniosek o przeprowadzenie badania równowagi ekonomicznej umowy o świadczenie usług w zakresie publicznego transportu zbiorowego w rozumieniu przepisów rozporządzenia wykonawczego Komisji (UE) 2018/1795 z dnia 20 listopada 2018 r. ustanawiającego procedurę i kryteria do celów stosowania badania równowagi ekonomicznej zgodnie z art. 11 dyrektywy Parlamentu Europejskiego i Rady 2012/34/UE.
 
@@ -3843,14 +3844,14 @@ source: pdf
 
 9. Wniosek, o którym mowa w ust. 8, dotyczący pociągu realizującego przewozy kolejowe osób, zwanego dalej „pociągiem pasażerskim”:
 
-- **1)** którego rozkład jazdy ma zostać podany do publicznej wiadomości, aplikant składa w terminie określonym przez zarządcę, nie późniejszym niż 40 dni przed wnioskowanym terminem przejazdu;
+- **1)** którego rozkład jazdy ma zostać podany do publicznej wiadomości, aplikant składa w terminie określonym przez zarządcę, niepóźniejszym niż 40 dni przed wnioskowanym terminem przejazdu;
 - **2)** realizującego przewóz okazjonalny, aplikant składa co najmniej 7 dni przed wnioskowanym terminem przejazdu.
 
 10. W przypadku gdy aplikant złoży wniosek o przydzielenie trasy pociągu w terminie późniejszym niż 5 dni przed planowym uruchomieniem pociągu, zarządca może opracować uproszczony rozkład jazdy pociągu, określający godzinę odjazdu pociągu ze stacji początkowej oraz czas przejazdu pociągu bez uwzględnienia czasu postojów wynikających z ruchu innych pociągów.
 
 11. Zarządca informuje aplikanta o przydzielonej zdolności przepustowej przez określenie rozkładu jazdy pociągu, uproszczonego rozkładu jazdy pociągu lub przedziału czasu, w którym przewoźnik kolejowy wskazany przez aplikanta może korzystać z infrastruktury kolejowej.
 
-12. Zarządca może określić terminy zmiany rozkładu jazdy pociągów. Zmiany rozkładu jazdy pociągów są wprowadzane nie częściej niż co 30 dni.
+12. Zarządca może określić terminy zmiany rozkładu jazdy pociągów. Zmiany rozkładu jazdy pociągów są wprowadzane nieczęściej niż co 30 dni.
 
 13. Zarządca nie ujawnia informacji dostarczanych mu w trakcie procesu przydzielania zdolności przepustowej stanowiących tajemnicę przedsiębiorstwa.
 
@@ -3882,7 +3883,7 @@ source: pdf
 
 4. Zarządca może określić w umowie, o której mowa w ust. 2, wymagania dotyczące gwarancji finansowych na zabezpieczenie płatności. Wymagania te muszą być odpowiednie, przejrzyste i niedyskryminacyjne.
 
-5. Umowa, o której mowa w ust. 2, zawierana jest na okres nie dłuższy niż okres obowiązywania rocznego rozkładu jazdy pociągów.
+5. Umowa, o której mowa w ust. 2, zawierana jest na okres niedłuższy niż okres obowiązywania rocznego rozkładu jazdy pociągów.
 
 6. Rozwiązanie umowy o wykorzystanie zdolności przepustowej wymaga zgody Prezesa UTK, udzielonej w drodze decyzji.
 
@@ -3902,11 +3903,11 @@ source: pdf
 
 **Art. 30e.**
 
-1. Zarządca podaje do publicznej wiadomości rozkład jazdy pociągów pasażerskich w formie ogłoszenia na swojej stronie internetowej nie później niż w terminie 21 dni przed dniem jego wejścia w życie.
+1. Zarządca podaje do publicznej wiadomości rozkład jazdy pociągów pasażerskich w formie ogłoszenia na swojej stronie internetowej niepóźniej niż w terminie 21 dni przed dniem jego wejścia w życie.
 
-2. Zarządca, nie później niż w terminie 21 dni przed dniem wejścia w życie rozkładu jazdy pociągów pasażerskich, przekazuje go w postaci elektronicznej właściwym zarządcom lub operatorom stacji pasażerskich.
+2. Zarządca, niepóźniej niż w terminie 21 dni przed dniem wejścia w życie rozkładu jazdy pociągów pasażerskich, przekazuje go w postaci elektronicznej właściwym zarządcom lub operatorom stacji pasażerskich.
 
-3. Rozkład jazdy pociągów pasażerskich zatrzymujących się na danej stacji pasażerskiej lub peronie obowiązujący do kolejnej planowanej jego zmiany podaje do publicznej wiadomości, w formie ogłoszeń w miejscu powszechnie dostępnym, nie później niż w terminie 10 dni przed dniem jego wejścia w życie:
+3. Rozkład jazdy pociągów pasażerskich zatrzymujących się na danej stacji pasażerskiej lub peronie obowiązujący do kolejnej planowanej jego zmiany podaje do publicznej wiadomości, w formie ogłoszeń w miejscu powszechnie dostępnym, niepóźniej niż w terminie 10 dni przed dniem jego wejścia w życie:
 
 - **1)** w budynku dworca kolejowego lub przy drogach stanowiących infrastrukturę umożliwiającą pasażerom dotarcie do peronów – zarządzający nimi operator stacji pasażerskiej;
 - **2)** na peronie lub przy drodze dojścia do peronu – zarządzający nimi podmiot.
@@ -3939,7 +3940,7 @@ source: pdf
 
 3.
 
-5a. Zarządca przekazuje niezwłocznie przewoźnikom kolejowym kalkulacje płatności należnych w ramach planu wykonania. Kalkulacje te obejmują wszystkie opóźnienia pociągów w okresie nie dłuższym niż miesiąc.
+5a. Zarządca przekazuje niezwłocznie przewoźnikom kolejowym kalkulacje płatności należnych w ramach planu wykonania. Kalkulacje te obejmują wszystkie opóźnienia pociągów w okresie niedłuższym niż miesiąc.
 
 6. Zarządca publikuje raz do roku na swojej stronie internetowej średni roczny poziom wyników osiągnięty przez przewoźników kolejowych w oparciu o główne parametry ustalone w ramach planu wykonania.
 
@@ -3965,7 +3966,7 @@ source: pdf
 
 1. Na uzasadniony wniosek aplikanta zarządca może zawrzeć z aplikantem umowę ramową. Umowa ramowa określa w szczególności przybliżone parametry zdolności przepustowej, w ramach której aplikantowi zostaną przydzielone trasy pociągów, oraz termin składania wniosków o przydzielenie zdolności przepustowej. Umowa ramowa nie określa tras pociągów.
 
-2. Umowa ramowa jest zawierana na okres nie dłuższy niż 5 lat i może być przedłużana na kolejne okresy 5-letnie.
+2. Umowa ramowa jest zawierana na okres niedłuższy niż 5 lat i może być przedłużana na kolejne okresy 5-letnie.
 
 3. Zawarcie umowy ramowej na okres dłuższy niż 5 lat wymaga szczegółowego uzasadnienia przez aplikanta istniejącymi długoterminowymi umowami handlowymi, poniesionymi albo planowanymi inwestycjami lub ryzykiem.
 
@@ -4002,7 +4003,7 @@ source: pdf
 
 2. Zarządca zapewnia, aby charakterystyka infrastruktury kolejowej określona w regulaminie sieci była co najmniej raz do roku aktualizowana zgodnie z danymi ujętymi w krajowym rejestrze infrastruktury.
 
-3. Regulamin sieci jest ogłaszany, w sposób zwyczajowo przyjęty, nie później niż na 4 miesiące przed terminem składania wniosków o przydzielenie zdolności przepustowej.
+3. Regulamin sieci jest ogłaszany, w sposób zwyczajowo przyjęty, niepóźniej niż na 4 miesiące przed terminem składania wniosków o przydzielenie zdolności przepustowej.
 
 4. Regulamin sieci jest ogłaszany co najmniej w dwóch językach urzędowych Unii Europejskiej, w tym w języku polskim.
 
@@ -4028,7 +4029,7 @@ source: pdf
 
 9. Stawki jednostkowe opłaty manewrowej ustalane są przez zarządcę po kosztach bezpośrednich, jakie zarządca ponosi jako rezultat wykonania manewrów.
 
-10. Zarządca określa maksymalny czas postoju pojazdów kolejowych w ramach minimalnego dostępu do infrastruktury kolejowej, nie krótszy niż 2 godziny, w odniesieniu do którego nie pobiera opłat za przydzieloną zdolność przepustową dla potrzeb postoju pojazdów kolejowych.
+10. Zarządca określa maksymalny czas postoju pojazdów kolejowych w ramach minimalnego dostępu do infrastruktury kolejowej, niekrótszy niż 2 godziny, w odniesieniu do którego nie pobiera opłat za przydzieloną zdolność przepustową dla potrzeb postoju pojazdów kolejowych.
 
 11. Zarządca może pobierać od przewoźników kolejowych opłatę rezerwacyjną za niewykorzystanie przydzielonej zdolności przepustowej.
 
@@ -4043,7 +4044,7 @@ source: pdf
 - **5)** sposób ustalania opłat za postój pojazdów kolejowych;
 - **6)** opłaty, o których mowa w ust. 12, albo sposób ich ustalania.
 
-14. Projekt cennika, o którym mowa w ust. 13, zarządca, niezwłocznie po jego opracowaniu, umieszcza w regulaminie sieci oraz, nie później niż w terminie 9 miesięcy przed rozpoczęciem okresu obowiązywania rocznego rozkładu jazdy pociągów, przedkłada do zatwierdzenia Prezesowi UTK w części dotyczącej sposobu ustalania stawki jednostkowej opłaty podstawowej i manewrowej obejmującego kalkulację wysokości zastosowanych stawek cząstkowych i współczynników.
+14. Projekt cennika, o którym mowa w ust. 13, zarządca, niezwłocznie po jego opracowaniu, umieszcza w regulaminie sieci oraz, niepóźniej niż w terminie 9 miesięcy przed rozpoczęciem okresu obowiązywania rocznego rozkładu jazdy pociągów, przedkłada do zatwierdzenia Prezesowi UTK w części dotyczącej sposobu ustalania stawki jednostkowej opłaty podstawowej i manewrowej obejmującego kalkulację wysokości zastosowanych stawek cząstkowych i współczynników.
 
 15. Prezes UTK w terminie 90 dni od dnia otrzymania projektu cennika, o którym mowa w ust. 13, w drodze decyzji, zatwierdza go w części dotyczącej sposobu ustalania stawki jednostkowej opłaty podstawowej i manewrowej albo odmawia jego zatwierdzenia w przypadku stwierdzenia jego niezgodności z obowiązującymi przepisami.
 
@@ -4086,7 +4087,7 @@ source: pdf
     - **a)** części opłaty podstawowej w wysokości odpowiadającej zatwierdzonej podwyżce stawki jednostkowej, o której mowa w art. 33 ust. 6,
     - **b)** opłaty rezerwacyjnej za niewykorzystanie przydzielonej zdolności przepustowej;
 
-- **2)** pobierać opłatę podstawową obniżoną o nie więcej niż 50 % wysokości tej opłaty.
+- **2)** pobierać opłatę podstawową obniżoną o niewięcej niż 50 % wysokości tej opłaty.
 
 2. Zwolnienie z pobierania części opłaty podstawowej, opłaty rezerwacyjnej za niewykorzystanie przydzielonej zdolności przepustowej i obniżenie opłaty podstawowej stanowią pomoc publiczną podlegającą notyfikacji Komisji Europejskiej i mogą być udzielone zgodnie z postanowieniami zawartymi w decyzji Komisji Europejskiej wydanej w wyniku notyfikacji.
 
@@ -4099,7 +4100,7 @@ source: pdf
 - **1)** nie przedłożył planu powiększenia zdolności przepustowej albo
 - **2)** nie realizuje działań określonych w planie powiększenia zdolności przepustowej.
 
-1b. W przypadku, o którym mowa w ust. 1a pkt 2, za zgodą Prezesa UTK, zarządca może kontynuować pobieranie podwyższonych opłat przez okres nie dłuższy niż 3 lata, jeżeli:
+1b. W przypadku, o którym mowa w ust. 1a pkt 2, za zgodą Prezesa UTK, zarządca może kontynuować pobieranie podwyższonych opłat przez okres niedłuższy niż 3 lata, jeżeli:
 
 - **1)** plan powiększenia zdolności przepustowej nie może być zrealizowany z przyczyn od niego niezależnych albo
 - **2)** możliwe warianty powiększenia zdolności przepustowej nie mogą być zrealizowane z przyczyn ekonomicznych lub finansowych.
@@ -4201,7 +4202,7 @@ source: pdf
 
 1. Operator określa sposób wnioskowania o dostęp do obiektu oraz termin składania wniosków.
 
-2. Operator rozpatruje wnioski, o których mowa w ust. 1, w terminie nie dłuższym niż 14 dni od dnia otrzymania wniosku przez operatora. Operator może stosować dłuższy termin rozpatrywania wniosków pod warunkiem uzyskania zgody Prezesa UTK.
+2. Operator rozpatruje wnioski, o których mowa w ust. 1, w terminie niedłuższym niż 14 dni od dnia otrzymania wniosku przez operatora. Operator może stosować dłuższy termin rozpatrywania wniosków pod warunkiem uzyskania zgody Prezesa UTK.
 
 3. Operator podejmuje wszelkie możliwe działania w celu uwzględnienia wszystkich złożonych wniosków, o których mowa w ust. 1, przy czym nie jest on obowiązany do ponoszenia jakichkolwiek nakładów, które są konieczne do realizacji tego celu.
 
@@ -4233,7 +4234,7 @@ source: pdf
 
 1. Operator określa wysokość opłat, które pobiera od przewoźników kolejowych za dostęp do obiektu.
 
-2. Opłaty, o których mowa w ust. 1, nie mogą przekraczać kosztów udostępniania obiektu ponoszonych przez operatora powiększonych o rozsądny zysk, rozumiany jako stopa zwrotu z własnego kapitału uwzględniająca ewentualne ryzyko ponoszone przez operatora, nie większy niż 10 % w skali roku.
+2. Opłaty, o których mowa w ust. 1, nie mogą przekraczać kosztów udostępniania obiektu ponoszonych przez operatora powiększonych o rozsądny zysk, rozumiany jako stopa zwrotu z własnego kapitału uwzględniająca ewentualne ryzyko ponoszone przez operatora, niewiększy niż 10 % w skali roku.
 
 3. (uchylony)
 
@@ -4249,7 +4250,7 @@ source: pdf
 
 2. Regulamin obiektu podlega aktualizacji w razie zmiany informacji w nim zawartych.
 
-3. Operator nie później niż na 2 tygodnie przed dniem publikacji regulaminu sieci, określonym w art. 32 ust. 3:
+3. Operator niepóźniej niż na 2 tygodnie przed dniem publikacji regulaminu sieci, określonym w art. 32 ust. 3:
 
 - **1)** publikuje regulamin obiektu na swojej stronie internetowej;
 - **2)** przekazuje Prezesowi UTK i zarządcy, z którego siecią kolejową jest połączony obiekt, regulamin obiektu albo informuje ich o adresie strony internetowej, na której regulamin obiektu został opublikowany.
@@ -4270,7 +4271,7 @@ source: pdf
 
 2. W przypadku gdy:
 
-- **1)** funkcje operatora wykonuje przedsiębiorca, który jest jednocześnie przewoźnikiem kolejowym mającym pozycję dominującą, w rozumieniu ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794), dla którego wykorzystuje się dany obiekt, albo
+- **1)** funkcje operatora wykonuje przedsiębiorca, który jest jednocześnie przewoźnikiem kolejowym mającym pozycję dominującą, w rozumieniu ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714), dla którego wykorzystuje się dany obiekt, albo
 - **2)** operator jest bezpośrednio lub pośrednio kontrolowany przez przedsiębiorcę, o którym mowa w pkt 1 – operator powinien być niezależny od przewoźnika kolejowego w zakresie organizacyjnym i decyzyjnym.
 
 3. W celu zapewnienia niezależności, o której mowa w ust. 2, operator:
@@ -4460,7 +4461,7 @@ source: pdf
 
 9. Zarządca może zaciągnąć kredyty, pożyczki lub może emitować obligacje w kraju i za granicą, z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych realizowanych w ramach programu wieloletniego, o którym mowa w art. 38c.
 
-10. Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w ust. 1 i 6b, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291), z wyjątkiem art. 2a ust. 2 tej ustawy.
+10. Na zobowiązania PLK S.A. z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji z przeznaczeniem na finansowanie prac przygotowawczych oraz zadań inwestycyjnych, o których mowa w [ust. 1 i 6b] <ust. 1, 6b i 9>, mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 2a ust. 2 tej ustawy.
 
 11. Gwarancje i poręczenia, o których mowa w ust. 10, są zwolnione z opłat prowizyjnych.
 
@@ -4468,9 +4469,9 @@ source: pdf
 
 1. Minister właściwy do spraw transportu może dofinansować z budżetu państwa lub z Funduszu Kolejowego działalność zarządcy, która nie może być sfinansowana z opłat za korzystanie z infrastruktury kolejowej, pod warunkiem realizacji przez zarządcę wynikającego z przepisów rozdziału 6 obowiązku udostępniania infrastruktury kolejowej obejmującej przynajmniej jedną linię kolejową.
 
-2. Działalność, o której mowa w ust. 1, wysokość środków publicznych przeznaczonych na jej dofinansowanie oraz zarządców uprawnionych do otrzymania dofinansowania określa program wieloletni w rozumieniu przepisów ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ).
+2. Działalność, o której mowa w ust. 1, wysokość środków publicznych przeznaczonych na jej dofinansowanie oraz zarządców uprawnionych do otrzymania dofinansowania określa program wieloletni w rozumieniu przepisów ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
-3. Program wieloletni, o którym mowa w ust. 2, ustanawia Rada Ministrów na okres nie krótszy niż 5 lat. Program zawiera, w podziale na poszczególne lata jego obowiązywania:
+3. Program wieloletni, o którym mowa w ust. 2, ustanawia Rada Ministrów na okres niekrótszy niż 5 lat. Program zawiera, w podziale na poszczególne lata jego obowiązywania:
 
 - **1)** oszacowane w oparciu o rejestr, o którym mowa w art. 37a ust. 1, oraz wytyczne dotyczące jednolitych wskaźników makroekonomicznych, o których mowa w art. 50a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych:
     - **a)** prognozę wysokości kosztów działalności związanej z zadaniami zarządcy, o których mowa w art. 5 ust. 1 pkt 1–3,
@@ -4489,7 +4490,7 @@ source: pdf
 
 7. Przed zawarciem umowy, o której mowa w ust. 5, minister właściwy do spraw transportu oraz zarządca zapewniają, aby aplikanci mieli możliwość wyrażenia swoich opinii na temat treści umowy, z wyłączeniem postanowień stanowiących tajemnicę przedsiębiorstwa.
 
-8. Umowa, o której mowa w ust. 5, jest publikowana, z wyłączeniem postanowień stanowiących tajemnicę przedsiębiorstwa, na stronie internetowej zarządcy nie później niż w ciągu miesiąca od dnia jej zawarcia.
+8. Umowa, o której mowa w ust. 5, jest publikowana, z wyłączeniem postanowień stanowiących tajemnicę przedsiębiorstwa, na stronie internetowej zarządcy niepóźniej niż w ciągu miesiąca od dnia jej zawarcia.
 
 9. W terminie do dnia 31 marca każdego roku minister właściwy do spraw transportu składa Radzie Ministrów sprawozdanie z wykonania programu wieloletniego, o którym mowa w ust. 2, za rok poprzedni.
 
@@ -4530,9 +4531,9 @@ source: pdf
 
 1. Inwestycje obejmujące linie kolejowe zarządzane przez PLK S.A. są prowadzone w ramach programu wieloletniego w rozumieniu przepisów ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
-2. Program wieloletni ustanawia się na okres nie krótszy niż 3 lata.
+2. Program wieloletni ustanawia się na okres niekrótszy niż 3 lata.
 
-3. Program wieloletni zawiera elementy, o których mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198), oraz:
+3. Program wieloletni zawiera elementy, o których mowa w ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846), oraz:
 
 - **1)** listę wszystkich inwestycji realizowanych z wykorzystaniem środków finansowych, których dysponentem jest minister właściwy do spraw transportu, wraz z określeniem łącznego kosztu każdej z tych inwestycji i przyporządkowaniem jej do grupy inwestycji finansowanych z określonych źródeł;
 - **2)** zestawienie wszystkich źródeł finansowania w podziale na lata realizacji inwestycji ujętych w programie, z wyszczególnieniem grup inwestycji finansowanych z określonych źródeł.
@@ -4579,7 +4580,7 @@ source: pdf
 - **1)** skonsultowane z zainteresowanymi stronami wytyczne dotyczące przedstawiania opinii, o których mowa w ust. 2a;
 - **2)** zestawienie opinii, o których mowa w ust. 2a, wraz z informacją o działaniach podjętych w związku z przedstawionymi opiniami, oraz przekazuje je do wiadomości Prezesa UTK.
 
-3. Zarządca dostosowuje plan, o którym mowa w ust. 1, do postanowień umowy, o której mowa w art. 38a ust. 5, nie później niż w terminie 3 miesięcy od dnia jej zawarcia.
+3. Zarządca dostosowuje plan, o którym mowa w ust. 1, do postanowień umowy, o której mowa w art. 38a ust. 5, niepóźniej niż w terminie 3 miesięcy od dnia jej zawarcia.
 
 **Art. 38g.** Przewoźnik kolejowy opracowuje plan biznesowy uwzględniający programy inwestycyjne i plan wykorzystania instrumentów finansowych. Plan określa sposób osiągnięcia przez przewoźnika kolejowego równowagi finansowej oraz innych celów technicznych, handlowych i związanych z zarządzaniem finansowym.
 
@@ -4667,7 +4668,7 @@ source: pdf
 
 - **2)** Prezes UTK uzyskuje od właściwych organów informacje o stanie zaległości przedsiębiorcy:
     - **a)** w podatkach,
-    - **b)** w opłacaniu składek na ubezpieczenie społeczne, zdrowotne, Fundusz Pracy i Fundusz Gwarantowanych Świadczeń Pracowniczych w rozumieniu przepisów ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ).
+    - **b)** w opłacaniu składek na ubezpieczenie społeczne, zdrowotne, Fundusz Pracy i Fundusz Gwarantowanych Świadczeń Pracowniczych w rozumieniu przepisów ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 7. Wymagania dotyczące wiarygodności finansowej uznaje się za niespełnione w przypadku przedsiębiorcy, w którego działalności występują znaczne lub powtarzające się zaległości publicznoprawne.
 
@@ -4686,7 +4687,7 @@ source: pdf
 
 **Art. 47.**
 
-1. Decyzję w przedmiocie udzielenia albo odmowy udzielenia licencji Prezes UTK wydaje nie później niż w terminie 3 miesięcy od dnia złożenia przez przedsiębiorcę kompletnego wniosku o udzielenie licencji.
+1. Decyzję w przedmiocie udzielenia albo odmowy udzielenia licencji Prezes UTK wydaje niepóźniej niż w terminie 3 miesięcy od dnia złożenia przez przedsiębiorcę kompletnego wniosku o udzielenie licencji.
 
 2. Licencję wydaje się na czas nieokreślony, z zastrzeżeniem art. 49a ust. 3.
 
@@ -4710,7 +4711,7 @@ source: pdf
 
 **Art. 49.**
 
-1. Prezes UTK dokonuje okresowej kontroli przewoźnika kolejowego w zakresie przestrzegania warunków określonych w licencji oraz wymagań wynikających z ustawy nie rzadziej niż raz na 5 lat.
+1. Prezes UTK dokonuje okresowej kontroli przewoźnika kolejowego w zakresie przestrzegania warunków określonych w licencji oraz wymagań wynikających z ustawy nierzadziej niż raz na 5 lat.
 
 2. Niezależnie od obowiązku, o którym mowa w ust. 1, w razie powzięcia uzasadnionych wątpliwości w zakresie spełniania przez przewoźnika kolejowego warunków określonych w licencji lub wymagań wynikających z ustawy, Prezes UTK może dokonać kontroli przewoźnika kolejowego w tym zakresie.
 
@@ -4722,7 +4723,7 @@ source: pdf
 - **2)** nie wywiązał się ze zobowiązań złożonych w oświadczeniu, o którym mowa w art. 46 ust. 9 pkt 2, w określonych w nim terminach;
 - **3)** wykonujący międzynarodowe przewozy kolejowe nie przestrzega postanowień odpowiednich umów międzynarodowych, których Rzeczpospolita Polska jest stroną.
 
-2. W przypadku zawieszenia licencji z powodu niespełniania wymagań dotyczących wiarygodności finansowej, Prezes UTK może wyznaczyć termin usunięcia nieprawidłowości i udzielić licencji tymczasowej na okres przeprowadzania zmian w przedsiębiorstwie, pod warunkiem że nie będzie to zagrażać bezpieczeństwu prowadzonej działalności. Licencja tymczasowa jest ważna nie dłużej niż przez 6 miesięcy od dnia doręczenia decyzji w przedmiocie jej udzielenia.
+2. W przypadku zawieszenia licencji z powodu niespełniania wymagań dotyczących wiarygodności finansowej, Prezes UTK może wyznaczyć termin usunięcia nieprawidłowości i udzielić licencji tymczasowej na okres przeprowadzania zmian w przedsiębiorstwie, pod warunkiem że nie będzie to zagrażać bezpieczeństwu prowadzonej działalności. Licencja tymczasowa jest ważna niedłużej niż przez 6 miesięcy od dnia doręczenia decyzji w przedmiocie jej udzielenia.
 
 3. Prezes UTK cofa licencję, jeżeli przedsiębiorca:
 
@@ -4738,7 +4739,7 @@ source: pdf
 
 **Art. 50.**
 
-1. Za udzielenie licencji i licencji tymczasowej pobiera się opłatę w wysokości nie wyższej niż równowartość w złotych 2000 euro, ustalonej przy zastosowaniu kursu średniego ogłaszanego przez Narodowy Bank Polski obowiązującego w dniu udzielenia licencji.
+1. Za udzielenie licencji i licencji tymczasowej pobiera się opłatę w wysokości niewyższej niż równowartość w złotych 2000 euro, ustalonej przy zastosowaniu kursu średniego ogłaszanego przez Narodowy Bank Polski obowiązującego w dniu udzielenia licencji.
 
 2. Opłatę uiszcza się jednorazowo lub ratalnie.
 
@@ -4746,7 +4747,7 @@ source: pdf
 
 4. Do opłaty, o której mowa w ust. 1, stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
 
-5. Minister właściwy do spraw transportu, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość i sposób uiszczania opłaty, o której mowa w ust. 1, z uwzględnieniem kosztów nie wyższych niż uzasadnione koszty udzielenia licencji i kontroli jej wykonania.
+5. Minister właściwy do spraw transportu, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość i sposób uiszczania opłaty, o której mowa w ust. 1, z uwzględnieniem kosztów niewyższych niż uzasadnione koszty udzielenia licencji i kontroli jej wykonania.
 
 **Art. 51.**
 
@@ -4764,7 +4765,7 @@ source: pdf
 
 1. Usytuowanie budowli, budynków, drzew i krzewów oraz wykonywanie robót ziemnych w sąsiedztwie linii kolejowych, bocznic kolejowych i przejazdów kolejowych może mieć miejsce w odległości niezakłócającej ich eksploatacji, działania urządzeń związanych z prowadzeniem ruchu kolejowego, a także niepowodującej zagrożenia bezpieczeństwa ruchu kolejowego.
 
-2. Budowle i budynki mogą być usytuowane w odległości nie mniejszej niż 10 m od granicy obszaru kolejowego, z tym że odległość ta od osi skrajnego toru nie może być mniejsza niż 20 m, z zastrzeżeniem ust. 4.
+2. Budowle i budynki mogą być usytuowane w odległości niemniejszej niż 10 m od granicy obszaru kolejowego, z tym że odległość ta od osi skrajnego toru nie może być mniejsza niż 20 m, z zastrzeżeniem ust. 4.
 
 3. Odległości, o których mowa w ust. 2, dla budynków mieszkalnych, szpitali, domów opieki społecznej, obiektów rekreacyjno-sportowych, budynków związanych z wielogodzinnym pobytem dzieci i młodzieży powinny być zwiększone, w zależności od przeznaczenia budynku, w celu zachowania norm dopuszczalnego hałasu w środowisku, określonych w odrębnych przepisach.
 
@@ -4825,7 +4826,7 @@ source: pdf
 
 3. Zarządcy i przewoźnicy kolejowi obowiązani są do zapewnienia ładu i porządku na obszarze kolejowym oraz w pociągach i innych pojazdach kolejowych.
 
-**Art. 58a.** Pracownicy zatrudnieni na stanowiskach, o których mowa w art. 22d ust. 1, a także członkowie obsady pociągu, o której mowa w przepisach wydanych na podstawie art. 17 ust. 7, korzystają z ochrony przewidzianej dla funkcjonariusza publicznego na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383).
+**Art. 58a.** Pracownicy zatrudnieni na stanowiskach, o których mowa w art. 22d ust. 1, a także członkowie obsady pociągu, o której mowa w przepisach wydanych na podstawie art. 17 ust. 7, korzystają z ochrony przewidzianej dla funkcjonariusza publicznego na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
 
 **Art. 59.**
 
@@ -4876,7 +4877,7 @@ source: pdf
 - **5)** przeprowadzania czynności wyjaśniających, występowania do sądu z wnioskiem o ukaranie, oskarżania przed sądem i wnoszenia środków odwoławczych w trybie określonym w Kodeksie postępowania w sprawach o wykroczenia.
 - **6)** (uchylony)
 
-3. W przypadkach, o których mowa w art. 11 pkt 1–6, 8–10 i 12–14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820), funkcjonariusz straży ochrony kolei może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, pkt 2 lit. a, pkt 7, 9, pkt 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
+3. W przypadkach, o których mowa w art. 11 pkt 1–6, 8–10 i 12–14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), funkcjonariusz straży ochrony kolei może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, pkt 2 lit. a, pkt 7, 9, pkt 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
 
 4. W przypadkach, o których mowa w art. 45 pkt 1 lit. a–c i e, pkt 2 i pkt 3 lit. a oraz w art. 47 pkt 3, 5 i 6 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej, funkcjonariusz straży ochrony kolei może użyć broni palnej lub ją wykorzystać.
 
@@ -5002,7 +5003,7 @@ source: pdf
 
 2e. Wartość euro, o której mowa w ust. 2aa i 2d, podlega przeliczeniu na złote według zgodnie z art. 3 ust. 2 pkt 2 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych.
 
-3. Niezależnie od kary pieniężnej określonej w ust. 1 i 2 Prezes UTK może nałożyć karę pieniężną na kierownika zarządcy i przewoźnika kolejowego, z tym że kara ta może być wymierzona w kwocie nie większej niż 300 % jego wynagrodzenia miesięcznego.
+3. Niezależnie od kary pieniężnej określonej w ust. 1 i 2 Prezes UTK może nałożyć karę pieniężną na kierownika zarządcy i przewoźnika kolejowego, z tym że kara ta może być wymierzona w kwocie niewiększej niż 300 % jego wynagrodzenia miesięcznego.
 
 4. Kary pieniężne podlegają ściągnięciu w trybie przepisów o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym i stanowią dochód budżetu państwa.
 
@@ -5054,7 +5055,100 @@ source: pdf
 
 **Art. 77a.** Przepisy rozdziału 2b tracą moc z dniem 31 grudnia 2030 r.
 
-**Art. 78.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
+**Art. 78.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załączniki do ustawy z dnia 28 marca (Dz. U. z 2026 r. poz. 1324) WYKAZ ELEMENTÓW INFRASTRUKTURY KOLEJOWEJ W skład infrastruktury kolejowej wchodzą następujące elementy, pod warunkiem że tworzą kolejowej, bocznicy kolejowej lub innej drogi kolejowej, lub są przeznaczone do zarządzania przewozu osób lub rzeczy, lub ich utrzymania:
 
-## Załączniki do ustawy z dnia 28 r. (Dz. U. z 2025 r. poz. 1234) Załącznik Załącznik Załącznik Załącznik
+- **1)** tory kolejowe, w tym rozjazdy i skrzyżowania torów, wchodzące w ich skład szyny, kierownice, odbojnice, prowadnice, zwrotnice, krzyżownice i inne elementy rozjazdów, kolejowe i przytwierdzenia, drobne elementy nawierzchni kolejowej, podsypka w tym
+- **2)** obrotnice i przesuwnice;
+- **3)** podtorze, w szczególności nasypy i przekopy, systemy kanałów i rowów odwadniających, murowane, ściany osłonowe, roślinność posadzona w celu ochrony skarp;
+- **4)** obiekty inżynieryjne: mosty, wiadukty, przepusty i inne konstrukcje mostowe, tunele, przejścia torami, mury oporowe i umocnienia skarp;
+- **5)** nastawnie, urządzenia sterowania ruchem kolejowym, w tym urządzenia sygnalizacyjne i łącznościowe na szlaku, w stacjach i stacjach rozrządowych, urządzenia wytwarzania, przetwarzania i dystrybucji prądu elektrycznego do celów sygnalizacji i łączności; w których takie urządzenia lub instalacje się znajdują; przytorowe urządzenia kontroli pociągów i wykrywania stanów awaryjnych w przejeżdżającym taborze; hamulce torowe; ogrzewania rozjazdów;
+- **6)** perony wraz z infrastrukturą umożliwiającą dotarcie do nich pasażerom, pieszo lub pojazdem, publicznej lub dworca kolejowego;
+- **7)** rampy towarowe, w tym w terminalach towarowych, wraz z drogami dowozu i odwozu publicznych;
+- **8)** drogi technologiczne i przejścia wzdłuż torów, mury ogradzające, żywopłoty, ogrodzenia, przeciwpożarowe, zasłony odśnieżne;
+- **9)** przejazdy kolejowo-drogowe i przejścia w poziomie szyn, w tym urządzenia i zapewnieniu bezpieczeństwa ruchu drogowego i pieszego;
+- **10)** systemy oświetleniowe do celów ruchu kolejowego i bezpieczeństwa;
+- **11)** urządzenia przetwarzania i rozdziału energii elektrycznej na potrzeby zasilania trakcyjnego: kable zasilające pomiędzy podstacjami i przewodami jezdnymi, sieć trakcyjna wraz wsporczymi, trzecia szyna z konstrukcjami wsporczymi;
+- **12)** grunty, oznaczone jako działki ewidencyjne, na których znajdują się elementy wymienione ELEMENTY SYSTEMU KOLEI UNII
 
+1. Sieć kolejowa obejmuje:
+
+- **1)** nowo wybudowane linie kolejowe dużych prędkości przeznaczone dla prędkości przekraczających 250 km/h;
+- **2)** zmodernizowane linie kolejowe dużych prędkości przeznaczone dla prędkości rzędu 200
+- **3)** zmodernizowane linie kolejowe dużych prędkości posiadające szczególne cechy będące ograniczeń związanych z topografią, rzeźbą terenu i planowaniem urbanistycznym, na których prędkość musi być dostosowywana do powyższych ograniczeń, w tym linie kolejowe dużych prędkości oraz sieci konwencjonalne, linie kolejowe przebiegające przez dworce, terminali, lokomotywowni, z których korzystają pojazdy kolei dużych prędkości z prędkością konwencjonalną;
+- **4)** konwencjonalne linie kolejowe przeznaczone dla ruchu pasażerskiego;
+- **5)** konwencjonalne linie kolejowe przeznaczone dla ruchu mieszanego (pasażerskiego i towarowego);
+- **6)** konwencjonalne linie kolejowe przeznaczone na potrzeby przewozów towarowych;
+- **7)** pasażerskie węzły przesiadkowe;
+- **8)** towarowe centra logistyczne łącznie z terminalami intermodalnymi;
+- **9)** linie kolejowe łączące elementy, o których mowa w pkt 1–8. W celu zagwarantowania bezpiecznego i harmonijnego funkcjonowania sieci kolejowej zarządzania ruchem sieć kolejowa obejmuje również systemy zarządzania ruchem, śledzenia urządzenia techniczne do przetwarzania danych i telekomunikacji przeznaczone dla przewozów pasażerskich i towarowych na sieci.
+
+2. Pojazdy kolejowe Pojazdy kolejowe obejmują wszystkie pojazdy, w tym pojazdy specjalnie zaprojektowane do liniach kolejowych wymienionych w ust. 1 pkt 1–3, co do których jest możliwe, iż będą się całej lub na części sieci kolejowej Unii:
+
+- **1)** pojazdy kolejowe z napędem i wagony pasażerskie, w tym jednostki trakcyjne napędzane i elektryczną, pociągi pasażerskie napędzane energią cieplną i elektryczną oraz wagony
+- **2)** wagony towarowe, w tym niskopodłogowe pojazdy przeznaczone dla całej sieci i pojazdy do przewozu samochodów ciężarowych;
+- **3)** pojazdy specjalne, takie jak maszyny torowe. USŁUGI ŚWIADCZONE NA RZECZ PRZEWOŹNIKÓW KOLEJOWYCH PRZEZ ZARZĄDCÓW INFRASTRUKTURY I OPERATORÓW OBIEKTÓW INFRASTRUKTURY USŁUGOWEJ
+
+1. Usługi świadczone w ramach minimalnego dostępu do infrastruktury kolejowej:
+
+- **1)** obsługa wniosku o przydzielenie zdolności przepustowej;
+- **2)** umożliwienie korzystania z infrastruktury kolejowej, w tym z rozjazdów i węzłów kolejowych przydzielonej zdolności przepustowej;
+- **3)** sterowanie ruchem kolejowym oraz dostarczanie informacji o ruchu pociągów;
+- **4)** udostępnienie informacji wymaganej do wdrożenia lub prowadzenia przewozów, dla przyznana zdolność przepustowa;
+- **5)** udostępnienie urządzeń sieci trakcyjnej, jeżeli są one dostępne.
+
+2. Dostęp do obiektu obejmuje dostęp do torów kolejowych oraz świadczenie usług obiektach infrastruktury usługowej:
+
+- **1)** stacja pasażerska oraz należące do niej budynki i urządzenia, w tym tablice z informacjami i powierzchnia przeznaczona do sprzedaży biletów;
+- **2)** terminal towarowy;
+- **3)** stacja rozrządowa oraz stacja manewrowa wyposażona w urządzenia, inne niż urządzenia ruchem kolejowym, przeznaczone do zestawiania składów pociągów lub wykonywania
+- **4)** tory postojowe;
+- **5)** punkty zaplecza technicznego, z wyjątkiem punktów utrzymania naprawczego przeznaczonych pociągów dużych prędkości lub innego rodzaju taboru kolejowego wymagającego specjalistycznego zaplecza;
+- **6)** stanowiska techniczne, w tym stanowiska do czyszczenia i mycia taboru;
+- **7)** infrastruktura portów morskich i śródlądowych z dostępem do torów kolejowych;
+- **8)** instalacje pomocnicze;
+- **9)** kolejowe stacje paliw i instalacje do tankowania na tych stacjach.
+
+3. Usługi, które mogą być świadczone na rzecz przewoźników kolejowych:
+
+- **1)** usługi dodatkowe:
+    - **a)** energia trakcyjna, za którą opłaty są podawane na fakturach oddzielnie od opłat urządzeń zasilania w energię trakcyjną,
+    - **b)** podgrzewanie składów pociągów pasażerskich,
+    - **c)** dostawa paliwa, prace manewrowe i pozostałe usługi świadczone w celu obsługi urządzeń,
+    - **d)** usługi świadczone na podstawie umów dostosowanych do indywidualnych potrzeb kolejowego dotyczące: – przekazywania informacji i obserwacji pociągu z przesyłką zawierającą towar – opracowania warunków i zarządzania przewozu oraz nadzoru nad przewozem nadzwyczajnych;
+
+- **2)** usługi pomocnicze: ZAKRES PRZEDMIOTOWY ZAGADNIEŃ, KTÓRE REGULUJE UMOWA, O KTÓREJ MOWA W ART. 38A UST. 5 USTAWY W umowie, o której mowa w art. 38a ust. 5, określa się w szczególności:
+    - **a)** dostęp do sieci telekomunikacyjnych,
+    - **b)** dostarczanie informacji uzupełniających,
+    - **c)** rewizja techniczna taboru,
+    - **d)** dostęp do systemu sprzedaży biletów na stacjach pasażerskich,
+    - **e)** utrzymanie naprawcze taboru kolejowego świadczone w punktach zaplecza przeznaczonego dla pociągów dużych prędkości lub innego rodzaju taboru wymagającego specjalistycznego zaplecza.
+
+- **1)** okres obowiązywania umowy zgodny z okresem, na jaki został ustanowiony program, o art. 38a ust. 3, oraz z okresem, na jaki ma zostać przyjęty plan biznesowy zarządcy infrastruktury;
+- **2)** infrastrukturę kolejową oraz obiekty infrastruktury usługowej objęte umową;
+- **3)** zasady zarządzania infrastrukturą, w tym utrzymania i remontów infrastruktury, wraz zaległości w tym zakresie;
+- **4)** cele w zakresie wydajności zorientowane na użytkownika wraz ze wskaźnikami szczególności obejmujące:
+    - **a)** oczekiwaną niezawodność,
+    - **b)** oczekiwaną punktualność,
+    - **c)** oczekiwane efekty w zakresie poprawy poziomu bezpieczeństwa,
+    - **d)** działania ukierunkowane na ochronę środowiska,
+    - **e)** zasady ustalania zakresu oraz wielkości działań dotyczących utrzymania i remontów
+    - **f)** zasady wprowadzania ograniczeń eksploatacyjnych związanych m.in. z realizacją napraw infrastruktury,
+    - **g)** zasady dostosowywania parametrów infrastruktury do występującego popytu,
+    - **h)** zasady zapobiegania wystąpieniu przepełnienia elementów infrastruktury,
+    - **i)** zasady zarządzania aktywami;
+
+- **5)** zasady postępowania w przypadku występowania poważnych zakłóceń w ruchu pociągów nadzwyczajnych, z uwzględnieniem planów postępowania w tych przypadkach i sytuacjach, informowania użytkowników infrastruktury kolejowej;
+- **6)** metodę alokacji kosztów do poszczególnych rodzajów usług oferowanych aplikantom;
+- **7)** zachęty do zmniejszania kosztów udostępniania infrastruktury i poziomu opłat za dostęp, mechanizmy motywujące polegające na uwzględnieniu w kosztach zarządcy infrastruktury dla pracowników za właściwą realizację celów jakościowych wskazanych w umowie optymalizację kosztów udostępniania infrastruktury i poziomu opłat za dostęp;
+- **8)** zasady weryfikacji zasadności utrzymywania niewykorzystywanej infrastruktury;
+- **9)** wielkość dofinansowania, w tym na:
+    - **a)** finansowanie ulg w opłacie podstawowej,
+    - **b)** zmniejszenie opłaty podstawowej w zależności od realizacji przez przewoźnika kolejowego wykonania – o ile zarządca uzgodni z ministrem właściwym do spraw transportu stosowanie zmniejszenia;
+
+- **9a)** strukturę płatności lub środków finansowych alokowanych na usługi wymienione w załączniku ustawy, na utrzymanie i remonty infrastruktury kolejowej oraz na likwidowanie istniejących w zakresie utrzymania i remontów tej infrastruktury;
+- **10)** zasady przekazywania i rozliczenia dofinansowania;
+- **11)** kary, w szczególności za niedotrzymanie wymaganych parametrów jakościowych;
+- **12)** obowiązki zarządcy w zakresie sprawozdawczości oraz publikacji informacji;
+- **13)** działania naprawcze podejmowane w przypadku, gdy jedna ze stron naruszyła swoje umowne, w tym w nadzwyczajnych okolicznościach wpływających na dostępność dofinansowania środków publicznych, obejmujące warunki i procedury renegocjacji umowy;
+- **14)** warunki wcześniejszego rozwiązania umowy;
+- **15)** zasady i tryb kontroli wykonywania umowy.

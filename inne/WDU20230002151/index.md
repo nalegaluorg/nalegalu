@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi
 
+*USTAWA z dnia 26 października 1982 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2023 poz. 2151 |
@@ -22,22 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-09-04 |
 | Data wydania | 2023-10-06 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-07-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002151) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2151/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U.
-z 2023 r. poz. 165), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 1 grudnia 2022 r. o zmianie ustawy – Kodeks pracy oraz niektórych innych ustaw (Dz. U. z 2023 r.
-poz. 240),
-2) ustawą z dnia 26 stycznia 2023 r. o zmianie ustaw w celu likwidowania zbędnych barier administracyjnych i prawnych (Dz. U. poz. 803),
-3) ustawą z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw (Dz. U. poz. 535) oraz zmian wynikających z przepisów ogłoszonych przed dniem 30 sierpnia 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 16 i art. 21 ustawy z dnia 1 grudnia 2022 r. o zmianie ustawy – Kodeks pracy oraz niektórych innych ustaw (Dz. U.
-z 2023 r. poz. 240), które stanowią: „ Art. 16. Do badań krwi w celu ustalenia zawartości alkoholu w organizmie pracownika, których wyniku nie uzyskano przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe.” „Art. 21. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 2, art. 3 pkt 1 i 3, art. 4 pkt 1 i 3, art. 5 pkt 1, art. 6, art. 7, art. 8, art. 9, art. 10 pkt 1, art. 12, art. 13 pkt 1 i 2, art. 15, art. 18 oraz art. 19, które wchodzą w życie po upływie dwóch miesięcy od dnia ogłoszenia.”;
-2) art. 24 ustawy z dnia 26 stycznia 2023 r. o zmianie ustaw w celu likwidowania zbędnych barier administracyjnych i prawnych (Dz. U. poz. 803), który stanowi: „ Art. 24. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 10 i art. 20, które wchodzą w życie po upływie 3 miesięcy od dnia ogłoszenia; 2) art. 5, art. 14 i art. 19, które wchodzą w życie z dniem 1 lipca 2023 r.”;
-3) art. 24 ustawy z dnia 9 marca 2023 r. o zmianie ustawy o przeciwdziałaniu przemocy w rodzinie oraz niektórych innych ustaw (Dz. U. poz. 535), który stanowi: „ Art. 24. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem: 1) art. 12, który wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 1 marca 2023 r.; 2) art. 13, który wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia ustawy zmienianej w art. 13.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 26 października 1982 r.
-o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie obywateli w trzeźwości za niezbędny warunek moralnego i materialnego dobra Narodu, stanowi się, co następuje:
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -69,7 +57,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 1. Użyte w ustawie określenia oznaczają:
 
 - **1)** najbliższa okolica punktu sprzedaży napojów alkoholowych – obszar mierzony od granicy obiektu, zamknięty trwałą przeszkodą o charakterze faktycznym, taką jak krawędź jezdni, zabudowa, która ze względu na swój charakter uniemożliwia dostęp oraz kontakt wzrokowy i głosowy, mur bez przejść oraz ciek wodny bez bliskich przepraw;
-- **2)** promocja napojów alkoholowych – publiczną degustację napojów alkoholowych, rozdawanie rekwizytów związanych z napojami alkoholowymi, organizowanie premiowanej sprzedaży napojów alkoholowych, a także inne formy publicznego zachęcania do nabywania napojów alkoholowych;
+- **2)** promocja napojów alkoholowych – publiczną degustację napojów alkoholowych, rozdawanie rekwizytów związanych z napojami alkoholowymi, organizowanie premiowanej sprzedaży napojów alkoholowych, a także inne formy pub-licznego zachęcania do nabywania napojów alkoholowych;
 - **3)** reklama napojów alkoholowych – publiczne rozpowszechnianie znaków towarowych napojów alkoholowych lub symboli graficznych z nimi związanych, a także nazw i symboli graficznych przedsiębiorców produkujących napoje alkoholowe, nieróżniących się od nazw i symboli graficznych napojów alkoholowych, służące popularyzowaniu znaków towarowych napojów alkoholowych; za reklamę nie uważa się informacji używanych do celów handlowych pomiędzy przedsiębiorcami zajmującymi się produkcją, obrotem hurtowym i handlem napojami alkoholowymi;
 - **4)** sponsorowanie – bezpośrednie lub pośrednie finansowanie lub współfinansowanie działalności osób fizycznych, osób prawnych lub jednostek organizacyjnych nieposiadających osobowości prawnej, dla upowszechniania, utrwalania lub podniesienia renomy nazwy, producenta lub dystrybutora, znaku towarowego lub innego oznaczenia indywidualizującego przedsiębiorcę, jego działalność, towar lub usługę, w zamian za informowanie o sponsorowaniu;
 - **5)** informowanie o sponsorowaniu – prezentowanie informacji zawierającej nazwę sponsora lub jego znak towarowy w związku ze sponsorowaniem;
@@ -132,7 +120,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **3)** prowadzenie profilaktycznej działalności informacyjnej i edukacyjnej oraz działalności szkoleniowej w zakresie rozwiązywania problemów alkoholowych, przeciwdziałania narkomanii oraz uzależnieniom behawioralnym, w szczególności dla dzieci i młodzieży, w tym prowadzenie pozalekcyjnych zajęć sportowych, a także działań na rzecz dożywiania dzieci uczestniczących w pozalekcyjnych programach opiekuńczo-wychowawczych i socjoterapeutycznych;
 - **4)** (uchylony)
 - **5)** wspomaganie działalności instytucji, stowarzyszeń i osób fizycznych, służącej rozwiązywaniu problemów alkoholowych;
-- **6)** podejmowanie interwencji w związku z naruszeniem przepisów określonych w art. 13 i 15 ustawy oraz występowanie przed sądem w charakterze oskarżyciela publicznego;
+- **6)** podejmowanie interwencji w związku z naruszeniem przepisów określonych w art. 13¹ i 15 ustawy oraz występowanie przed sądem w charakterze oskarżyciela publicznego;
 - **7)** wspieranie zatrudnienia socjalnego przez organizowanie i finansowanie centrów integracji społecznej i klubów integracji społecznej.
 
 2. Realizacja zadań, o których mowa w ust. 1, jest prowadzona w postaci uchwalonego przez radę gminy gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, który stanowi część strategii rozwiązywania problemów społecznych i który uwzględnia cele operacyjne dotyczące profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, określone w Narodowym Programie Zdrowia. Elementem gminnego programu mogą być również zadania związane z przeciwdziałaniem uzależnieniom behawioralnym. Gminny program jest realizowany przez ośrodek pomocy społecznej albo centrum usług społecznych, o których mowa w przepisach o pomocy społecznej, lub inną jednostkę wskazaną w tym programie. W celu realizacji gminnego programu wójt (burmistrz, prezydent miasta) może powołać pełnomocnika.
@@ -185,7 +173,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 3c. Minister właściwy do spraw gospodarki lub właściwy marszałek województwa może wydać duplikaty zezwoleń, o których mowa w ust. 1 i 2, w przypadku ich utraty lub zniszczenia.
 
-3d. Do wniosku o wydanie zezwoleń, o których mowa w ust. 1 i 2, należy dołączyć dowód wniesienia opłaty za wydanie zezwolenia, o której mowa w art. 9 ust. 1.
+3d. Do wniosku o wydanie zezwoleń, o których mowa w ust. 1 i 2, należy dołączyć dowód wniesienia opłaty za wydanie zezwolenia, o której mowa w art. 9² ust. 1.
 
 3e. Oświadczenie, o którym mowa w ust. 3b pkt 8, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
@@ -221,7 +209,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **1)** drobny producent wina z upraw własnych w rozumieniu art. 2 pkt 24 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2023 r. poz. 550),
 - **2)** przedsiębiorca określony w art. 9 ust. 1 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich – który zbywa wyprodukowane przez siebie napoje alkoholowe przedsiębiorcom posiadającym zezwolenie, o którym mowa w art. 18 ust. 1.
 
-6a. Do uzyskania zezwolenia na obrót hurtowy napojami alkoholowymi nie jest obowiązany przedsiębiorca, którego zezwolenie na sprzedaż napojów alkoholowych przeznaczonych do spożycia w miejscu lub poza miejscem sprzedaży wygasło z przyczyn wymienionych w art. 18 ust. 12 pkt 1–4 albo w związku z okolicznościami, o których mowa w art. 491, art. 528 § 1 albo art. 551 § 1, 2 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2022 r. poz. 1467, z późn. zm. ), i który posiadając zezwolenie, o którym mowa w art. 18 ust. 1, jednorazowo zbywa zinwentaryzowane zapasy napojów alkoholowych.
+6a. Do uzyskania zezwolenia na obrót hurtowy napojami alkoholowymi nie jest obowiązany przedsiębiorca, którego zezwolenie na sprzedaż napojów alkoholowych przeznaczonych do spożycia w miejscu lub poza miejscem sprzedaży wygasło z przyczyn wymienionych w art. 18 ust. 12 pkt 1–4 albo w związku z okolicznościami, o których mowa w art. 491, art. 528 § 1 albo art. 551 § 1, 2 i 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2022 r. poz. 1467, z późn. zm. ), i który posiadając zezwolenie, o którym mowa w art. 18⁴ ust. 1, jednorazowo zbywa zinwentaryzowane zapasy napojów alkoholowych.
 
 7. Producent oraz przedsiębiorca, o których mowa w ust. 6, jest obowiązany do składania w terminie do dnia 31 stycznia zawiadomienia o ilości zbytych przez siebie napojów alkoholowych przedsiębiorcom posiadającym zezwolenie, o którym mowa w art. 18 ust. 1, w poprzednim roku kalendarzowym.
 
@@ -240,23 +228,23 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 3. Wartość sprzedaży hurtowej napojów alkoholowych należy obliczać oddzielnie dla każdego rodzaju tych napojów.
 
-4. Opłaty za zezwolenia, o których mowa w art. 9 ust. 1 pkt 1 i 2, ustala się w wysokości 4000 zł dla przedsiębiorców występujących o zezwolenie po raz pierwszy oraz dla tych, których wartość sprzedaży w roku poprzedzającym wygaśnięcie zezwolenia nie przekroczyła 1 000 000 zł. Opłaty te są wnoszone na rachunek organu wydającego zezwolenie po złożeniu pisemnego oświadczenia o wartości sprzedaży hurtowej napojów alkoholowych w ostatnim roku kalendarzowym.
+4. Opłaty za zezwolenia, o których mowa w art. 9¹ ust. 1 pkt 1 i 2, ustala się w wysokości 4000 zł dla przedsiębiorców występujących o zezwolenie po raz pierwszy oraz dla tych, których wartość sprzedaży w roku poprzedzającym wygaśnięcie zezwolenia nie przekroczyła 1 000 000 zł. Opłaty te są wnoszone na rachunek organu wydającego zezwolenie po złożeniu pisemnego oświadczenia o wartości sprzedaży hurtowej napojów alkoholowych w ostatnim roku kalendarzowym.
 
-5. W przypadku przedsiębiorców, których wartość sprzedaży hurtowej napojów alkoholowych w roku poprzedzającym wygaśnięcie zezwolenia przekroczyła 1 000 000 zł, opłatę za zezwolenia, o których mowa w art. 9 ust. 1 pkt 1 i 2, ustala się w wysokości równej 0,4% wartości sprzedaży w roku poprzednim, z zaokrągleniem do 100 zł.
+5. W przypadku przedsiębiorców, których wartość sprzedaży hurtowej napojów alkoholowych w roku poprzedzającym wygaśnięcie zezwolenia przekroczyła 1 000 000 zł, opłatę za zezwolenia, o których mowa w art. 9¹ ust. 1 pkt 1 i 2, ustala się w wysokości równej 0,4% wartości sprzedaży w roku poprzednim, z zaokrągleniem do 100 zł.
 
-6. Opłatę za zezwolenie, o którym mowa w art. 9 ust. 1 pkt 3, ustala się w wysokości 22 500 zł za 250 tys. litrów 100% alkoholu, z zastrzeżeniem ust. 7–10.
+6. Opłatę za zezwolenie, o którym mowa w art. 9¹ ust. 1 pkt 3, ustala się w wysokości 22 500 zł za 250 tys. litrów 100% alkoholu, z zastrzeżeniem ust. 7–10.
 
-7. Opłatę za zezwolenie, o którym mowa w art. 9 ust. 1 pkt 3, dla przedsiębiorców prowadzących obrót napojami alkoholowymi o zawartości powyżej 18% alkoholu, polegający wyłącznie na zaopatrywaniu statków, pociągów lub samolotów, ustala się stosownie do deklarowanego obrotu.
+7. Opłatę za zezwolenie, o którym mowa w art. 9¹ ust. 1 pkt 3, dla przedsiębiorców prowadzących obrót napojami alkoholowymi o zawartości powyżej 18% alkoholu, polegający wyłącznie na zaopatrywaniu statków, pociągów lub samolotów, ustala się stosownie do deklarowanego obrotu.
 
-8. Opłatę za zezwolenie, o którym mowa w art. 9 ust. 1 pkt 3, dla przedsiębiorców uprawnionych do wyrobu lub rozlewu napojów spirytusowych w ilości do 10 tys. litrów 100% alkoholu rocznie ustala się stosownie do deklarowanego rocznego obrotu własnymi wyrobami.
+8. Opłatę za zezwolenie, o którym mowa w art. 9¹ ust. 1 pkt 3, dla przedsiębiorców uprawnionych do wyrobu lub rozlewu napojów spirytusowych w ilości do 10 tys. litrów 100% alkoholu rocznie ustala się stosownie do deklarowanego rocznego obrotu własnymi wyrobami.
 
 9. Opłata za zezwolenie na wyprzedaż posiadanych zapasów napojów alkoholowych o zawartości do 18% alkoholu wynosi 1000 zł.
 
 10. Opłata za zezwolenie na wyprzedaż napojów alkoholowych o zawartości powyżej 18% alkoholu jest pobierana w zależności od liczby litrów 100% alkoholu, zgłoszonej we wniosku, proporcjonalnie do wysokości opłaty określonej w ust. 6.
 
-11. Opłata za zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, oraz za zezwolenie na wyprzedaż, o którym mowa w art. 9 ust. 4, dla przedsiębiorcy zaopatrującego przedsiębiorcę posiadającego zezwolenie na sprzedaż detaliczną napojów alkoholowych przeznaczonych do spożycia poza miejscem sprzedaży w napoje alkoholowe w opakowaniach jednostkowych o ilości nominalnej napoju nieprzekraczającej 300 ml wynosi dodatkowo 25 zł za każdy pełny litr 100% alkoholu w tych opakowaniach.
+11. Opłata za zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, oraz za zezwolenie na wyprzedaż, o którym mowa w art. 9⁵ ust. 4, dla przedsiębiorcy zaopatrującego przedsiębiorcę posiadającego zezwolenie na sprzedaż detaliczną napojów alkoholowych przeznaczonych do spożycia poza miejscem sprzedaży w napoje alkoholowe w opakowaniach jednostkowych o ilości nominalnej napoju nieprzekraczającej 300 ml wynosi dodatkowo 25 zł za każdy pełny litr 100% alkoholu w tych opakowaniach.
 
-12. W przypadku gdy przedsiębiorca posiadający zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9 ust. 4, zaopatruje przedsiębiorcę posiadającego jednocześnie zezwolenie na obrót hurtowy i zezwolenie na sprzedaż detaliczną napojów alkoholowych przeznaczonych do spożycia poza miejscem sprzedaży, odprowadza opłatę od wszystkich napojów objętych opłatą, ustaloną na podstawie ust. 11, w które zaopatrzył tego przedsiębiorcę.
+12. W przypadku gdy przedsiębiorca posiadający zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9⁵ ust. 4, zaopatruje przedsiębiorcę posiadającego jednocześnie zezwolenie na obrót hurtowy i zezwolenie na sprzedaż detaliczną napojów alkoholowych przeznaczonych do spożycia poza miejscem sprzedaży, odprowadza opłatę od wszystkich napojów objętych opłatą, ustaloną na podstawie ust. 11, w które zaopatrzył tego przedsiębiorcę.
 
 13. Przedsiębiorca dokonujący zaopatrzenia w napoje alkoholowe, od których zapłacono opłatę, o której mowa w ust. 12, nie jest obowiązany do zapłaty opłaty ustalonej na podstawie ust. 11.
 
@@ -264,9 +252,9 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 15. Obowiązek zapłaty opłaty ustalonej na podstawie ust. 11 powstaje w momencie zaopatrzenia w napoje alkoholowe w opakowaniach jednostkowych o ilości nominalnej napoju nieprzekraczającej 300 ml.
 
-16. Organem właściwym w sprawie opłaty w części, o której mowa w ust. 11, jest naczelnik urzędu skarbowego właściwy ze względu na miejsce zamieszkania albo siedzibę przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9 ust. 4.
+16. Organem właściwym w sprawie opłaty w części, o której mowa w ust. 11, jest naczelnik urzędu skarbowego właściwy ze względu na miejsce zamieszkania albo siedzibę przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9⁵ ust. 4.
 
-17. Przedsiębiorca posiadający zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, lub zezwolenie na wyprzedaż, o którym mowa w art. 9 ust. 4, dokonujący zaopatrzenia w napoje alkoholowe w opakowaniach jednostkowych o ilości nominalnej napoju nieprzekraczającej 300 ml, jest obowiązany, odrębnie w odniesieniu do każdego zezwolenia, do:
+17. Przedsiębiorca posiadający zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, lub zezwolenie na wyprzedaż, o którym mowa w art. 9⁵ ust. 4, dokonujący zaopatrzenia w napoje alkoholowe w opakowaniach jednostkowych o ilości nominalnej napoju nieprzekraczającej 300 ml, jest obowiązany, odrębnie w odniesieniu do każdego zezwolenia, do:
 
 - **1)** złożenia w postaci elektronicznej informacji, opatrzonej podpisem kwalifikowanym, według wzoru, o którym mowa w ust. 30, organowi, o którym mowa w ust. 16, za pośrednictwem systemu informatycznego ministra właściwego do spraw finansów publicznych,
 - **2)** obliczenia i wniesienia na rachunek właściwego urzędu skarbowego opłaty w wysokości, o której mowa w ust. 11 – do końca miesiąca następującego po zakończeniu półrocza.
@@ -280,7 +268,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
     - **a)** złożenie informacji,
     - **b)** korekta informacji;
 
-- **5)** dane przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9 ust. 4:
+- **5)** dane przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 lub 2, albo zezwolenie na wyprzedaż, o którym mowa w art. 9⁵ ust. 4:
     - **a)** nazwę (firmę) albo imię i nazwisko,
     - **b)** NIP,
     - **c)** imię i nazwisko, numer telefonu lub adres poczty elektronicznej osoby wskazanej do kontaktu;
@@ -293,14 +281,14 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **11)** kwotę opłaty do zapłaty;
 - **12)** pouczenie, że informacja stanowi podstawę do wystawienia tytułu wykonawczego na podstawie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm. ).
 
-19. Naczelnik Pierwszego Urzędu Skarbowego w Bydgoszczy do końca miesiąca następującego po terminie, o którym mowa w ust. 17, dokonuje podziału łącznych wpływów z opłaty w części, o której mowa w ust. 11, oraz z dodatkowej opłaty, o której mowa w ust. 21, proporcjonalnie do wpływów uzyskanych przez gminy za I i II kwartał z opłat, o których mowa w art. 11 1 , na podstawie danych publikowanych w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz przekazuje środki na rachunki bankowe Narodowego Funduszu Zdrowia i gmin.
+19. Naczelnik Pierwszego Urzędu Skarbowego w Bydgoszczy do końca miesiąca następującego po terminie, o którym mowa w ust. 17, dokonuje podziału łącznych wpływów z opłaty w części, o której mowa w ust. 11, oraz z dodatkowej opłaty, o której mowa w ust. 21, proporcjonalnie do wpływów uzyskanych przez gminy za I i II kwartał z opłat, o których mowa w art. 11¹, na podstawie danych publikowanych w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz przekazuje środki na rachunki bankowe Narodowego Funduszu Zdrowia i gmin.
 
-20. Naczelnik Pierwszego Urzędu Skarbowego w Bydgoszczy do końca kwietnia następnego roku dokonuje podziału łącznych wpływów z opłaty w części, o której mowa w ust. 11, oraz z dodatkowej opłaty, o której mowa w ust. 21, proporcjonalnie do wpływów uzyskanych przez gminy za III i IV kwartał roku ubiegłego z opłat, o których mowa w art. 11 1 , na podstawie danych publikowanych w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz przekazuje środki na rachunki bankowe Narodowego Funduszu Zdrowia i gmin.
+20. Naczelnik Pierwszego Urzędu Skarbowego w Bydgoszczy do końca kwietnia następnego roku dokonuje podziału łącznych wpływów z opłaty w części, o której mowa w ust. 11, oraz z dodatkowej opłaty, o której mowa w ust. 21, proporcjonalnie do wpływów uzyskanych przez gminy za III i IV kwartał roku ubiegłego z opłat, o których mowa w art. 11¹, na podstawie danych publikowanych w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych oraz przekazuje środki na rachunki bankowe Narodowego Funduszu Zdrowia i gmin.
 
 21. W przypadku niedopełnienia obowiązków, o których mowa w ust. 17 pkt 1 lub 2, organ, o którym mowa w ust. 16, ustala, w drodze decyzji, dodatkową opłatę w wysokości:
 
-- **1)** 2000 zł dla przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 pkt 1 i 2;
-- **2)** 11 250 zł dla przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9 ust. 1 pkt 3.
+- **1)** 2000 zł dla przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9¹ ust. 1 pkt 1 i 2;
+- **2)** 11 250 zł dla przedsiębiorcy posiadającego zezwolenie, o którym mowa w art. 9¹ ust. 1 pkt 3.
 
 22. Dodatkową opłatę wnosi się na rachunek organu, o którym mowa w ust. 16.
 
@@ -313,11 +301,11 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **1)** ostatnie półrocze, jeżeli wniosek został rozpatrzony przed przekazaniem wpływów za to półrocze na rachunki bankowe Narodowego Funduszu Zdrowia i gmin;
 - **2)** kolejne półrocze następujące po złożeniu wniosku, jeżeli wniosek został rozpatrzony po przekazaniu wpływów za poprzednie półrocze na rachunki bankowe Narodowego Funduszu Zdrowia i gmin.
 
-25. Opłata za wydanie decyzji wprowadzającej nowe miejsca prowadzenia działalności gospodarczej, zwiększającej liczbę tych miejsc w stosunku do wymienionych w wydanych zezwoleniach, o których mowa w art. 9 ust. 1, wynosi 50% stawki określonej dla zezwolenia w dniu jego wydania.
+25. Opłata za wydanie decyzji wprowadzającej nowe miejsca prowadzenia działalności gospodarczej, zwiększającej liczbę tych miejsc w stosunku do wymienionych w wydanych zezwoleniach, o których mowa w art. 9¹ ust. 1, wynosi 50% stawki określonej dla zezwolenia w dniu jego wydania.
 
 26. Opłata za wydanie innych decyzji wprowadzających zmiany w zezwoleniach wynosi 200 zł.
 
-27. Opłata za zwiększenie limitu, o którym mowa w art. 9 ust. 3, jest pobierana w zależności od liczby litrów 100% alkoholu, zgłoszonej we wniosku, proporcjonalnie do wysokości opłaty określonej w ust. 6.
+27. Opłata za zwiększenie limitu, o którym mowa w art. 9¹ ust. 3, jest pobierana w zależności od liczby litrów 100% alkoholu, zgłoszonej we wniosku, proporcjonalnie do wysokości opłaty określonej w ust. 6.
 
 28. Opłata za wydanie duplikatu zezwoleń, o których mowa w art. 9 ust. 1 i 2, wynosi 50 zł.
 
@@ -327,14 +315,14 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 **Art. 9³.**
 
-1. Opłaty, o których mowa w art. 9 ust. 1, przeznacza się wyłącznie na finansowanie zadań:
+1. Opłaty, o których mowa w art. 9² ust. 1, przeznacza się wyłącznie na finansowanie zadań:
 
 - **1)** określonych w wojewódzkich programach profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4 ust. 1;
 - **2)** realizowanych przez placówkę wsparcia dziennego, o której mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2023 r. poz. 1426 i 1429), w ramach wojewódzkich programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4 ust. 1.
 
 2. Zarządy województw mogą zlecać, w drodze porozumień, jednostkom samorządu powiatowego zadania z zakresu profilaktyki i rozwiązywania problemów alkoholowych oraz przekazywać środki finansowe na ich realizację.
 
-3. Opłata w części, o której mowa w art. 9 ust. 11, oraz dodatkowa opłata, o której mowa w art. 9 ust. 21, stanowią w wysokości:
+3. Opłata w części, o której mowa w art. 9² ust. 11, oraz dodatkowa opłata, o której mowa w art. 9² ust. 21, stanowią w wysokości:
 
 - **1)** 50% dochód gmin, na terenie których jest prowadzona sprzedaż napojów alkoholowych;
 - **2)** 50% przychód Narodowego Funduszu Zdrowia.
@@ -345,7 +333,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 6. Prezes Narodowego Funduszu Zdrowia nie później niż do dnia 15 kwietnia przedstawia ministrowi właściwemu do spraw zdrowia informację o sposobie wykorzystania środków, o których mowa w ust. 3 pkt 2, w poprzednim roku kalendarzowym.
 
-**Art. 9⁴.** Warunkiem prowadzenia działalności na podstawie zezwoleń, o których mowa w art. 9 ust. 1, jest:
+**Art. 9⁴.** Warunkiem prowadzenia działalności na podstawie zezwoleń, o których mowa w art. 9¹ ust. 1, jest:
 
 - **1)** (uchylony)
 - **2)** sprzedaż napojów alkoholowych, wymienionych w zezwoleniu, wyłącznie przedsiębiorcom posiadającym zezwolenie na obrót hurtowy tymi napojami lub zezwolenie na sprzedaż detaliczną napojów alkoholowych;
@@ -359,21 +347,21 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 **Art. 9⁵.**
 
-1. Zezwolenia, o których mowa w art. 9 ust. 1, minister właściwy do spraw gospodarki lub właściwy marszałek województwa cofa w przypadku:
+1. Zezwolenia, o których mowa w art. 9¹ ust. 1, minister właściwy do spraw gospodarki lub właściwy marszałek województwa cofa w przypadku:
 
-- **1)** nieprzestrzegania warunków określonych w art. 9 pkt 3, 4 i 7;
+- **1)** nieprzestrzegania warunków określonych w art. 9⁴ pkt 3, 4 i 7;
 - **2)** wprowadzenia do obrotu napojów alkoholowych pochodzących z nielegalnych źródeł;
 - **3)** popełnienia przestępstwa, w celu osiągnięcia korzyści majątkowej, przez osobę odpowiedzialną za działalność przedsiębiorcy posiadającego zezwolenie;
-- **4)** przedstawienia fałszywych danych w oświadczeniu, o którym mowa w art. 9 ust. 4;
+- **4)** przedstawienia fałszywych danych w oświadczeniu, o którym mowa w art. 9² ust. 4;
 - **5)** orzeczenia wobec przedsiębiorcy będącego osobą fizyczną albo wobec osoby odpowiedzialnej za działalność przedsiębiorcy posiadającego zezwolenie, zakazu prowadzenia działalności gospodarczej objętej zezwoleniem;
 - **6)** zlecania przez przedsiębiorcę, na podstawie umów, prowadzenia obrotu hurtowego napojami alkoholowymi innym przedsiębiorcom.
 
-2. Zezwolenia, o których mowa w art. 9 ust. 1, minister właściwy do spraw gospodarki lub właściwy marszałek województwa może cofnąć w przypadku:
+2. Zezwolenia, o których mowa w art. 9¹ ust. 1, minister właściwy do spraw gospodarki lub właściwy marszałek województwa może cofnąć w przypadku:
 
-- **1)** nieprzestrzegania warunków określonych w art. 9 pkt 2, 5 i 8;
+- **1)** nieprzestrzegania warunków określonych w art. 9⁴ pkt 2, 5 i 8;
 - **2)** powtarzającego się zakłócania porządku publicznego w miejscu obrotu.
 
-3. Zezwolenia, o których mowa w art. 9 ust. 1, wygasają w przypadku:
+3. Zezwolenia, o których mowa w art. 9¹ ust. 1, wygasają w przypadku:
 
 - **1)** likwidacji przedsiębiorstwa lub zawiadomienia o zaprzestaniu prowadzenia obrotu hurtowego napojami alkoholowymi;
 - **2)** upływu terminu ważności zezwolenia;
@@ -387,7 +375,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 4c. Do postępowania w sprawie wydania zezwolenia, o którym mowa w ust. 4, nie stosuje się przepisów działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
-5. Przedsiębiorca, któremu cofnięto zezwolenie, może wystąpić z wnioskiem o ponowne wydanie zezwoleń, o których mowa w art. 9 ust. 1, nie wcześniej niż po upływie 3 lat od dnia wydania decyzji o jego cofnięciu.
+5. Przedsiębiorca, któremu cofnięto zezwolenie, może wystąpić z wnioskiem o ponowne wydanie zezwoleń, o których mowa w art. 9¹ ust. 1, nie wcześniej niż po upływie 3 lat od dnia wydania decyzji o jego cofnięciu.
 
 **Art. 9⁶.**
 
@@ -407,7 +395,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 **Art. 11¹.**
 
-1. W celu pozyskania dodatkowych środków na finansowanie zadań określonych w art. 4 ust. 1 gminy pobierają opłatę za korzystanie z zezwoleń na sprzedaż napojów alkoholowych, o których mowa w art. 18.
+1. W celu pozyskania dodatkowych środków na finansowanie zadań określonych w art. 4¹ ust. 1 gminy pobierają opłatę za korzystanie z zezwoleń na sprzedaż napojów alkoholowych, o których mowa w art. 18.
 
 2. Opłatę, o której mowa w ust. 1, wnosi się na rachunek gminy, przed wydaniem zezwolenia, w wysokości:
 
@@ -513,7 +501,9 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 1a. Organami właściwymi w sprawie opłaty, o której mowa w ust. 1, są organy podatkowe właściwe w sprawach podatku od towarów i usług w zakresie usługi, o której mowa w ust. 1.
 
-2. Podmioty, o których mowa w ust. 1, sporządzają zbiorczą deklarację miesięczną według wzoru określonego na podstawie ust. 4 i składają ją w terminie do 20. dnia miesiąca następującego bezpośrednio po miesiącu, w którym upłynął termin na wystawienie faktury, zgodnie z przepisami o podatku od towarów i usług, na wynagrodzenie lub jego część.
+2. Podmioty, o których mowa w ust. 1, sporządzają zbiorczą deklarację miesięczną według wzoru określonego na podstawie ust. 4 i składają ją w terminie do
+
+20. dnia miesiąca następującego bezpośrednio po miesiącu, w którym upłynął termin na wystawienie faktury, zgodnie z przepisami o podatku od towarów i usług, na wynagrodzenie lub jego część.
 
 3. Deklaracje, o których mowa w ust. 2, składa się do urzędu skarbowego, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy na podstawie ust. 1a dla podmiotu, o którym mowa w ust. 1.
 
@@ -521,9 +511,9 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 5. Opłatę, o której mowa w ust. 1, wnosi się najpóźniej w ostatnim dniu miesiąca, w którym stosownie do ust. 2 upłynął termin na złożenie zbiorczej deklaracji miesięcznej, na rachunek urzędu skarbowego, przy pomocy którego wykonuje swoje zadania naczelnik urzędu skarbowego właściwy na podstawie ust. 1a dla podmiotu, o którym mowa w ust. 1.
 
-5a. Naczelnik urzędu skarbowego, o którym mowa w ust. 5, przekazuje kwoty wpłaconych opłat, o których mowa w ust. 1, na rachunek Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13 3 , w terminie 14 dni od dnia ich wpłaty.
+5a. Naczelnik urzędu skarbowego, o którym mowa w ust. 5, przekazuje kwoty wpłaconych opłat, o których mowa w ust. 1, na rachunek Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13³, w terminie 14 dni od dnia ich wpłaty.
 
-5b. Zwrot kwoty nadpłat z tytułu opłaty, o której mowa w ust. 1, jest pokrywany ze środków Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13 3 .
+5b. Zwrot kwoty nadpłat z tytułu opłaty, o której mowa w ust. 1, jest pokrywany ze środków Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13³.
 
 5c. Minister właściwy do spraw kultury fizycznej na wniosek naczelnika urzędu skarbowego, o którym mowa w ust. 5, przekazuje w terminie 7 dni od dnia wpływu wniosku, na rachunek urzędu skarbowego, o którym mowa w ust. 5, środki niezbędne do realizacji kwoty nadpłaty, o której mowa w ust. 5b.
 
@@ -543,7 +533,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 2. Fundusz jest państwowym funduszem celowym.
 
-3. Przychodami Funduszu są wpływy z tytułu opłat, o których mowa w art. 13 ust. 1.
+3. Przychodami Funduszu są wpływy z tytułu opłat, o których mowa w art. 13² ust. 1.
 
 4. Środki Funduszu przeznacza się na dofinansowanie zajęć sportowych dla uczniów, prowadzonych przez kluby sportowe działające w formie stowarzyszenia oraz inne organizacje pozarządowe, które w ramach swojej statutowej działalności realizują zadania z zakresu upowszechniania kultury fizycznej wśród dzieci i młodzieży, a także organizowanych przez jednostki samorządu terytorialnego, oraz na zadania określone w przepisach o zdrowiu publicznym w zakresie aktywności fizycznej.
 
@@ -612,9 +602,9 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 **Art. 17.**
 
-- **9)** 1. Przedsiębiorca niebędący pracodawcą organizujący pracę wykonywaną przez osoby fizyczne na innej podstawie niż stosunek pracy albo osoby fizyczne prowadzące na własny rachunek działalność gospodarczą może przeprowadzać kontrolę trzeźwości tych osób oraz kontrolę na obecność w ich organizmach środków działających podobnie do alkoholu.
+1. Przedsiębiorca niebędący pracodawcą organizujący pracę wykonywaną przez osoby fizyczne na innej podstawie niż stosunek pracy albo osoby fizyczne prowadzące na własny rachunek działalność gospodarczą może przeprowadzać kontrolę trzeźwości tych osób oraz kontrolę na obecność w ich organizmach środków działających podobnie do alkoholu.
 
-2. W przypadkach, o których mowa w ust. 1, stosuje się odpowiednio art. 22 1c –22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) oraz przepisy wydane na podstawie art. 22 tej ustawy.
+2. W przypadkach, o których mowa w ust. 1, stosuje się odpowiednio art. 22¹c – 22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) oraz przepisy wydane na podstawie art. 22¹g tej ustawy.
 
 3. W przypadku braku odrębnych przepisów do kontroli trzeźwości oraz kontroli na obecność środków działających podobnie do alkoholu u osób pozostających w stosunku służby przepisy, o których mowa w ust. 2, stosuje się odpowiednio.
 
@@ -632,9 +622,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **2)** powyżej 4,5% do 18% zawartości alkoholu (z wyjątkiem piwa);
 - **3)** powyżej 18% zawartości alkoholu.
 
-3a. Zezwolenia, o których mowa w ust. 3, organ zezwalający wydaje po uzyskaniu pozytywnej opinii gminnej komisji rozwiązywania problemów alkoholowych o zgodności lokalizacji punktu sprzedaży z uchwałami rady gminy, o których mowa w art. 12 ust. 1–3.
-
-3b. W przypadku gdy liczba wniosków o wydanie zezwolenia przewyższa ich maksymalną liczbę, o której mowa w art. 12 ust. 1, zezwolenie w pierwszej kolejności wydaje się uwzględniając kryterium jak największej odległości punktu, w którym ma być prowadzona sprzedaż napojów alkoholowych od najbliższego działającego punktu sprzedaży napojów alkoholowych, liczonej najkrótszą drogą dojścia ciągiem dróg publicznych, a w następnej kolejności – kryterium prowadzenia przez wnioskodawcę jak najmniejszej liczby punktów sprzedaży.
+3a. Zezwolenia, o których mowa w ust. 3, organ zezwalający wydaje po uzyskaniu pozytywnej opinii gminnej komisji rozwiązywania problemów alkoholowych o zgodności lokalizacji punktu sprzedaży z uchwałami rady gminy, o których mowa w art. 12 ust. 1–3. <3aa. Gminna komisja rozwiązywania problemów alkoholowych przedstawia opinię, o której mowa w ust. 3a, w terminie niedłuższym niż 30 dni od dnia otrzymania żądania jej przedstawienia. Nieprzedstawienie opinii w tym terminie uważa się za przedstawienie pozytywnej opinii.> 3b. W przypadku gdy liczba wniosków o wydanie zezwolenia przewyższa ich maksymalną liczbę, o której mowa w art. 12 ust. 1, zezwolenie w pierwszej kolejności wydaje się uwzględniając kryterium jak największej odległości punktu, w którym ma być prowadzona sprzedaż napojów alkoholowych od najbliższego działającego punktu sprzedaży napojów alkoholowych, liczonej najkrótszą drogą dojścia ciągiem dróg publicznych, a w następnej kolejności – kryterium prowadzenia przez wnioskodawcę jak najmniejszej liczby punktów sprzedaży.
 
 4. Sprzedaż i podawanie napojów alkoholowych w miejscach znajdujących się pod zarządem wojskowym lub jednostek organizacyjnych resortu spraw wewnętrznych – położonych poza obiektami wymienionymi w art. 14 ust. 1 pkt 6 – może być prowadzona jedynie za zezwoleniem, o którym mowa w ust. 1, a ponadto za zgodą organów wojskowych określonych przez Ministra Obrony Narodowej lub resortu spraw wewnętrznych określonych przez ministra właściwego do spraw wewnętrznych.
 
@@ -659,12 +647,12 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 7. Warunkiem prowadzenia sprzedaży napojów alkoholowych do spożycia w miejscu lub poza miejscem sprzedaży jest:
 
 - **1)** posiadanie zezwolenia, o którym mowa w ust. 1;
-- **2)** wniesienie opłaty, o której mowa w art. 11 1 ;
+- **2)** wniesienie opłaty, o której mowa w art. 11¹;
 - **3)** zaopatrywanie się w napoje alkoholowe u producentów i przedsiębiorców:
     - **a)** posiadających odpowiednie zezwolenie na sprzedaż hurtową napojów alkoholowych lub
-    - **b)** o których mowa w art. 9 ust. 6;
+    - **b)** o których mowa w art. 9¹ ust. 6;
 
-- **4)** w terminach do dnia 1 lutego, 1 czerwca, 1 października każdego roku kalendarzowego objętego zezwoleniem, okazanie przedsiębiorcy zaopatrującemu dany punkt sprzedaży napojów alkoholowych odpowiedniego dowodu potwierdzającego dokonanie opłaty, o której mowa w art. 11 1 ;
+- **4)** w terminach do dnia 1 lutego, 1 czerwca, 1 października każdego roku kalendarzowego objętego zezwoleniem, okazanie przedsiębiorcy zaopatrującemu dany punkt sprzedaży napojów alkoholowych odpowiedniego dowodu potwierdzającego dokonanie opłaty, o której mowa w art. 11¹;
 - **5)** posiadanie tytułu prawnego do korzystania z lokalu, stanowiącego punkt sprzedaży;
 - **6)** wykonywanie działalności gospodarczej w zakresie objętym zezwoleniem tylko przez przedsiębiorcę w nim oznaczonego i wyłącznie w miejscu wymienionym w zezwoleniu;
 - **7)** zgłaszanie organowi zezwalającemu zmian stanu faktycznego i prawnego, w stosunku do danych zawartych w zezwoleniu, w terminie 14 dni od dnia powstania zmiany;
@@ -686,7 +674,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **2)** nieprzestrzegania określonych w ustawie warunków sprzedaży napojów alkoholowych;
 - **3)** powtarzającego się co najmniej dwukrotnie w okresie 6 miesięcy, w miejscu sprzedaży lub najbliższej okolicy, zakłócania porządku publicznego w związku ze sprzedażą napojów alkoholowych przez dany punkt sprzedaży, gdy prowadzący ten punkt nie powiadamia organów powołanych do ochrony porządku publicznego;
 - **4)** wprowadzenia do sprzedaży napojów alkoholowych pochodzących z nielegalnych źródeł;
-- **5)** przedstawienia fałszywych danych w oświadczeniu, o którym mowa w art. 11 ust. 4;
+- **5)** przedstawienia fałszywych danych w oświadczeniu, o którym mowa w art. 11¹ ust. 4;
 - **6)** popełnienia przestępstwa w celu osiągnięcia korzyści majątkowej przez osobę odpowiedzialną za działalność przedsiębiorcy posiadającego zezwolenie;
 - **7)** orzeczenia, wobec przedsiębiorcy będącego osobą fizyczną albo wobec osoby odpowiedzialnej za działalność przedsiębiorcy posiadającego zezwolenie, zakazu prowadzenia działalności gospodarczej objętej zezwoleniem.
 
@@ -699,12 +687,12 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **3)** zmiany rodzaju działalności punktu sprzedaży;
 - **4)** zmiany składu osobowego wspólników spółki cywilnej;
 - **5)** niedopełnienia w terminach obowiązku:
-    - **a)** złożenia oświadczenia, o którym mowa w art. 11 ust. 4, lub
-    - **b)** dokonania opłaty w wysokości określonej w art. 11 ust. 2 i 5.
+    - **a)** złożenia oświadczenia, o którym mowa w art. 11¹ ust. 4, lub
+    - **b)** dokonania opłaty w wysokości określonej w art. 11¹ ust. 2 i 5.
 
-12a. W przypadku, o którym mowa w ust. 12 pkt 5 lit. a, zezwolenie wygasa z upływem 30 dni od dnia upływu terminu dopełnienia obowiązku złożenia oświadczenia, o którym mowa w art. 11 ust. 4, jeżeli przedsiębiorca w terminie 30 dni od dnia upływu terminu do dokonania czynności określonej w ust. 12 pkt 5 lit. a nie złoży oświadczenia wraz z jednoczesnym dokonaniem opłaty dodatkowej w wysokości 30% opłaty określonej w art. 11 ust. 2.
+12a. W przypadku, o którym mowa w ust. 12 pkt 5 lit. a, zezwolenie wygasa z upływem 30 dni od dnia upływu terminu dopełnienia obowiązku złożenia oświadczenia, o którym mowa w art. 11¹ ust. 4, jeżeli przedsiębiorca w terminie 30 dni od dnia upływu terminu do dokonania czynności określonej w ust. 12 pkt 5 lit. a nie złoży oświadczenia wraz z jednoczesnym dokonaniem opłaty dodatkowej w wysokości 30% opłaty określonej w art. 11¹ ust. 2.
 
-12b. W przypadku, o którym mowa w ust. 12 pkt 5 lit. b, zezwolenie wygasa z upływem 30 dni od dnia upływu terminu dopełnienia obowiązku dokonania opłaty w wysokości określonej w art. 11 ust. 2 i 5, jeżeli przedsiębiorca w terminie 30 dni od dnia upływu terminu do dokonania czynności określonej w ust. 12 pkt 5 lit. b nie wniesie raty opłaty określonej w art. 11 ust. 2 albo 5, powiększonej o 30% tej opłaty.
+12b. W przypadku, o którym mowa w ust. 12 pkt 5 lit. b, zezwolenie wygasa z upływem 30 dni od dnia upływu terminu dopełnienia obowiązku dokonania opłaty w wysokości określonej w art. 11¹ ust. 2 i 5, jeżeli przedsiębiorca w terminie 30 dni od dnia upływu terminu do dokonania czynności określonej w ust. 12 pkt 5 lit. b nie wniesie raty opłaty określonej w art. 11¹ ust. 2 albo 5, powiększonej o 30% tej opłaty.
 
 13. Przedsiębiorca, którego zezwolenie wygasło z przyczyn określonych w ust. 12 pkt 5, może wystąpić z wnioskiem o wydanie nowego zezwolenia nie wcześniej niż po upływie 6 miesięcy od dnia wydania decyzji o wygaśnięciu zezwolenia.
 
@@ -716,22 +704,22 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 2. Zezwolenia, o których mowa w ust. 1, wydawane są na okres do 2 dni.
 
-3. Opłata za jednorazowe zezwolenia, o których mowa w ust. 1, wnoszona jest na rachunek gminy przed wydaniem zezwolenia w wysokości odpowiadającej 1/12 rocznej opłaty za poszczególne rodzaje zezwoleń, o których mowa w art. 11 ust. 2 i art. 18 ust. 3.
+3. Opłata za jednorazowe zezwolenia, o których mowa w ust. 1, wnoszona jest na rachunek gminy przed wydaniem zezwolenia w wysokości odpowiadającej 1/12 rocznej opłaty za poszczególne rodzaje zezwoleń, o których mowa w art. 11¹ ust. 2 i art. 18 ust. 3.
 
 4. Przedsiębiorcom, których działalność polega na dostarczaniu żywności na imprezy zamknięte organizowane w czasie i miejscu wyznaczonym przez klienta, w oparciu o zawartą z nim umowę, zezwolenia na sprzedaż napojów alkoholowych mogą być wydawane na okres do dwóch lat. Do zezwoleń nie stosuje się przepisów art. 18 ust. 3a, ust. 5 pkt 5, ust. 6 pkt 2–4, ust. 7 pkt 4, 5 i 7, ust. 9, ust. 10 pkt 3 oraz ust. 12 pkt 1 i 3.
 
-5. Opłata za zezwolenia, o których mowa w ust. 4, jest wnoszona na rachunek gminy przed wydaniem zezwolenia w wysokości określonej w art. 11 ust. 2 i 5.
+5. Opłata za zezwolenia, o których mowa w ust. 4, jest wnoszona na rachunek gminy przed wydaniem zezwolenia w wysokości określonej w art. 11¹ ust. 2 i 5.
 
 6. Minister właściwy do spraw gospodarki określi wzory wniosków o wydanie zezwoleń, o których mowa w ust. 1 i 4, w formie dokumentów elektronicznych w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
-**Art. 18¹a.** Wydawanie zezwoleń na podstawie art. 18 oraz art. 18 należy do zadań własnych gminy.
+**Art. 18¹a.** Wydawanie zezwoleń na podstawie art. 18 oraz art. 18¹ należy do zadań własnych gminy.
 
-**Art. 18².** Dochody z opłat za zezwolenia wydane na podstawie art. 18 i art. 18 oraz dochody z opłat określonych w art. 11 będą wykorzystywane na realizację:
+**Art. 18².** Dochody z opłat za zezwolenia wydane na podstawie art. 18 i art. 18¹ oraz dochody z opłat określonych w art. 11¹ będą wykorzystywane na realizację:
 
-- **1)** gminnych programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4 ust. 2,
-- **2)** zadań realizowanych przez placówkę wsparcia dziennego, w której mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, w ramach gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o którym mowa w art. 4 ust. 2 – i nie mogą być przeznaczone na inne cele.
+- **1)** gminnych programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4¹ ust. 2,
+- **2)** zadań realizowanych przez placówkę wsparcia dziennego, w której mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, w ramach gminnego programu profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o którym mowa w art. 4¹ ust. 2 – i nie mogą być przeznaczone na inne cele.
 
-**Art. 18³.** Do kontroli działalności gospodarczej przedsiębiorcy, o której mowa w art. 9, art. 18 i art. 18 1 , stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803 i 1414).
+**Art. 18³.** Do kontroli działalności gospodarczej przedsiębiorcy, o której mowa w art. 9, art. 18 i art. 18¹, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803 i 1414).
 
 **Art. 18⁴.**
 
@@ -1032,7 +1020,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **1)** sprawowanie opieki nad osobami w stanie nietrzeźwości;
 - **2)** wykonywanie wobec osób w stanie nietrzeźwości zabiegów higieniczno-sanitarnych;
 - **3)** udzielanie osobom w stanie nietrzeźwości pierwszej pomocy;
-- **4)** prowadzenie detoksykacji, jeżeli izba wytrzeźwień posiada odpowiednie pomieszczenie, urządzenia, wyposażenie i wykwalifikowany personel, określone w przepisach wydanych na podstawie art. 42 ust. 5;
+- **4)** prowadzenie detoksykacji, jeżeli izba wytrzeźwień posiada odpowiednie pomieszczenie, urządzenia, wyposażenie i wykwalifikowany personel, określone w przepisach wydanych na podstawie art. 42³ ust. 5;
 - **5)** informowanie osób przyjętych do izby wytrzeźwień o szkodliwości spożywania alkoholu oraz motywowanie ich do podjęcia leczenia odwykowego;
 - **6)** współpraca z właściwymi gminnymi komisjami rozwiązywania problemów alkoholowych, podmiotami określonymi w art. 21 ust. 1 oraz innymi instytucjami i organizacjami, których działalność ma na celu przeciwdziałanie problemom alkoholowym i ich skutkom.
 
@@ -1078,7 +1066,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **6)** adres zamieszkania lub miejsce pobytu osoby doprowadzonej do izby wytrzeźwień lub placówki albo jednostki Policji;
 - **7)** opis zachowania osoby doprowadzonej do izby wytrzeźwień lub placówki albo jednostki Policji w czasie interwencji i transportu, z uwzględnieniem okoliczności uniemożliwiających doprowadzenie do miejsca zamieszkania lub pobytu;
 - **8)** wykaz przedmiotów posiadanych przez osobę doprowadzoną do izby wytrzeźwień lub placówki albo jednostki Policji;
-- **9)** informacje o okolicznościach określonych w art. 40 1 , będących podstawą przyjęcia do izby wytrzeźwień, placówki albo jednostki Policji;
+- **9)** informacje o okolicznościach określonych w art. 40¹, będących podstawą przyjęcia do izby wytrzeźwień, placówki albo jednostki Policji;
 - **10)** dyspozycję co do dalszego postępowania z osobą doprowadzoną do izby wytrzeźwień lub placówki albo jednostki Policji po wytrzeźwieniu;
 - **11)** miejsce doprowadzenia oraz decyzję dyrektora izby wytrzeźwień, kierownika placówki albo komendanta jednostki Policji o przyjęciu lub odmowie przyjęcia.
 
@@ -1115,7 +1103,7 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 
 2. Osoba doprowadzona do izby wytrzeźwień lub placówki może zostać poddana badaniu, o którym mowa w ust. 1, również w przypadku braku zgody na jego przeprowadzenie, jeżeli jej zachowanie wskazuje na to, że może ona zagrażać swojemu życiu lub zdrowiu albo życiu lub zdrowiu innych osób, lub jeżeli zachodzi uzasadniona potrzeba udzielenia jej niezbędnych świadczeń zdrowotnych. W tym przypadku stosuje się przepisy art. 42.
 
-3. Osobie doprowadzonej do izby wytrzeźwień lub placówki podaje się, jeżeli wymaga tego jej stan zdrowia, produkty lecznicze, których wykaz określają przepisy wydane na podstawie art. 42 ust. 5 pkt 7.
+3. Osobie doprowadzonej do izby wytrzeźwień lub placówki podaje się, jeżeli wymaga tego jej stan zdrowia, produkty lecznicze, których wykaz określają przepisy wydane na podstawie art. 42³ ust. 5 pkt 7.
 
 4. Jeżeli osoba doprowadzona wymaga hospitalizacji, niezwłocznie przewozi się ją do podmiotu leczniczego. Transport, w zależności od stanu zdrowia tej osoby, wykonują jednostki Policji, straż gminna, podmioty wykonujące transport sanitarny lub zespoły ratownictwa medycznego.
 
@@ -1274,11 +1262,11 @@ o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi Uznając życie ob
 - **1)** dostarcza napoje alkoholowe do miejsc sprzedaży lub
 - **2)** nie uwidacznia informacji o szkodliwości spożywania alkoholu, podlega karze grzywny.
 
-**Art. 45¹.** Orzekanie w sprawach o czyny wymienione w art. 43 1 –45 następuje na podstawie przepisów o postępowaniu w sprawach o wykroczenia.
+**Art. 45¹.** Orzekanie w sprawach o czyny wymienione w art. 43¹ –45 następuje na podstawie przepisów o postępowaniu w sprawach o wykroczenia.
 
 **Art. 45².**
 
-1. Kto wbrew postanowieniom zawartym w art. 13 prowadzi reklamę lub promocję napojów alkoholowych lub informuje o sponsorowaniu imprezy masowej, z zastrzeżeniem art. 13 ust. 5 i 6, podlega grzywnie od 10 000 do 500 000 złotych.
+1. Kto wbrew postanowieniom zawartym w art. 13¹ prowadzi reklamę lub promocję napojów alkoholowych lub informuje o sponsorowaniu imprezy masowej, z zastrzeżeniem art. 13¹ ust. 5 i 6, podlega grzywnie od 10 000 do 500 000 złotych.
 
 2. Orzekanie w sprawach o czyn wymieniony w ust. 1 następuje na podstawie przepisów o postępowaniu karnym.
 

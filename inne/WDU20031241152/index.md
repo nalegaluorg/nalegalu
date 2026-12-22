@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-05-22 |
 | Data wydania | 2003-07-16 |
-| Ostatnia zmiana | 2026-06-22 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/1152/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

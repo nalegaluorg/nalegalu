@@ -24,82 +24,85 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-23 |
 | Data wydania | 2026-02-17 |
-| Ostatnia zmiana | 2026-02-20 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000176) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/176/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) wprowadza się następujące zmiany:
 
 - **1)** w art. 130 pkt 5 otrzymuje brzmienie: „5) wysokość kapitału zakładowego, sposób jego zebrania oraz wartość nominalną akcji i ich liczbę;”;
-- **2)** w art. 300 :
-    - **a)** po § 1 dodaje się § 1 1 –1 w brzmieniu:
+- **2)** w art. 300³²:
+    - **a)** po § 1 dodaje się § 1¹ –1 w brzmieniu: „§ 1¹. Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego.
 
-      > „§ 1 . Zarząd zgłasza zawarcie umowy, o której mowa w § 1, do sądu rejestrowego.  
-      > § 1 2 . Zgłoszenie zawiera, w przypadku zawarcia umowy z:  
-      > 1) podmiotem, który na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi jest uprawniony do prowadzenia rachunków papierów wartościowych – jego firmę (nazwę), numer we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP);  
-      > 2) notariuszem prowadzącym kancelarię notarialną na terytorium Rzeczypospolitej Polskiej – imię i nazwisko notariusza oraz siedzibę i adres jego kancelarii, a jeżeli umowę zawarła osoba wyznaczona do zastępstwa notariusza albo upoważniona do dokonywania czynności notarialnych ‒ ponadto imię i nazwisko tej osoby.  
-      > § 1 3 . Do zgłoszenia należy dołączyć oświadczenie zarządu potwierdzające zawarcie takiej umowy.”,  
-    - **b)** dodaje się § 3 w brzmieniu: „§ 3. Podmiot prowadzący rejestr akcjonariuszy zawiadamia sąd rejestrowy za pośrednictwem systemu teleinformatycznego o wygaśnięciu albo rozwiązaniu umowy, o której mowa w § 1, ze wskazaniem daty jej wygaśnięcia albo rozwiązania, w terminie siedmiu dni od tej daty.”;
+§ 1². Zgłoszenie zawiera, w przypadku zawarcia umowy z:
 
-- **3)** w art. 300 :
-    - **a)** w § 1 pkt 5 i 6 otrzymują brzmienie:
+- **1)** podmiotem, który na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi jest uprawniony do prowadzenia rachunków papierów wartościowych – jego firmę (nazwę), numer we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP);
+- **2)** notariuszem prowadzącym kancelarię notarialną na terytorium Rzeczypospolitej Polskiej – imię i nazwisko notariusza oraz siedzibę i adres jego kancelarii, a jeżeli umowę zawarła osoba wyznaczona do zastępstwa notariusza albo upoważniona do dokonywania czynności notarialnych ‒ ponadto imię i nazwisko tej osoby.
 
-      > „5) nazwisko, imię, numer PESEL albo datę urodzenia akcjonariusza, a w przypadku osoby niebędącej osobą fizyczną ‒ firmę (nazwę) oraz numer akcjonariusza we właściwym rejestrze i nazwę tego rejestru, jeżeli akcjonariusz jest wpisany do rejestru – adres jego zamieszkania albo siedziby albo inny adres do doręczeń albo adres do doręczeń elektronicznych, a także adres poczty elektronicznej, jeżeli akcjonariusz wyraził zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy; w przypadku współwłasności akcji także imię, nazwisko albo firmę (nazwę) pozostałych współwłaścicieli, rodzaj współwłasności, a w przypadku współwłasności w częściach ułamkowych ‒ wielkość udziału akcjonariusza;  
-      > 6) na żądanie osoby mającej interes prawny – wpis o przejściu akcji lub praw zastawniczych na inną osobę albo ustanowieniu na akcji ograniczonego prawa rzeczowego wraz z datą wpisu oraz ze wskazaniem następujących danych:  
-      > a) nazwiska, imienia, numeru PESEL albo daty urodzenia nabywcy albo zastawnika lub użytkownika, a w przypadku osoby niebędącej osobą fizyczną ‒ firmy (nazwy), numeru we właściwym rejestrze oraz nazwy tego rejestru w przypadku gdy osoba ta jest wpisana do rejestru, b) adresu zamieszkania albo siedziby albo innych adresów do doręczeń albo adresów do doręczeń elektronicznych nabywcy albo zastawnika lub użytkownika, a także adresu poczty elektronicznej, jeżeli osoba ta wyraziła zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy, c) liczby, rodzaju, serii i numerów nabytych albo obciążonych akcji;”,  
+§ 1³. Do zgłoszenia należy dołączyć oświadczenie zarządu potwierdzające zawarcie takiej umowy.”,
+
+- **b)** dodaje się § 3 w brzmieniu: „§ 3. Podmiot prowadzący rejestr akcjonariuszy zawiadamia sąd rejestrowy za pośrednictwem systemu teleinformatycznego o wygaśnięciu albo rozwiązaniu umowy, o której mowa w § 1, ze wskazaniem daty jej wygaśnięcia albo rozwiązania, w terminie siedmiu dni od tej daty.”;
+- **3)** w art. 300³³:
+    - **a)** w § 1 pkt 5 i 6 otrzymują brzmienie: „5) nazwisko, imię, numer PESEL albo datę urodzenia akcjonariusza, a w przypadku osoby niebędącej osobą fizyczną ‒ firmę (nazwę) oraz numer akcjonariusza we właściwym rejestrze i nazwę tego rejestru, jeżeli akcjonariusz jest wpisany do rejestru – adres jego zamieszkania albo siedziby albo inny adres do doręczeń albo adres do doręczeń elektronicznych, a także adres poczty elektronicznej, jeżeli akcjonariusz wyraził zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy; w przypadku współwłasności akcji także imię, nazwisko albo firmę (nazwę) pozostałych współwłaścicieli, rodzaj współwłasności, a w przypadku współwłasności w częściach ułamkowych ‒ wielkość udziału akcjonariusza;
+
+- **6)** na żądanie osoby mającej interes prawny – wpis o przejściu akcji lub praw zastawniczych na inną osobę albo ustanowieniu na akcji ograniczonego prawa rzeczowego wraz z datą wpisu oraz ze wskazaniem następujących danych:
+    - **a)** nazwiska, imienia, numeru PESEL albo daty urodzenia nabywcy albo zastawnika lub użytkownika, a w przypadku osoby niebędącej osobą fizyczną ‒ firmy (nazwy), numeru we właściwym rejestrze oraz nazwy tego rejestru w przypadku gdy osoba ta jest wpisana do rejestru,
+    - **b)** adresu zamieszkania albo siedziby albo innych adresów do doręczeń albo adresów do doręczeń elektronicznych nabywcy albo zastawnika lub użytkownika, a także adresu poczty elektronicznej, jeżeli osoba ta wyraziła zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy,
+    - **c)** liczby, rodzaju, serii i numerów nabytych albo obciążonych akcji;”,
     - **b)** dodaje się § 3 w brzmieniu: „§ 3. Wszelkie zmiany danych, o których mowa w § 1 pkt 1‒4 oraz 9‒11, zarząd zgłasza podmiotowi prowadzącemu rejestr akcjonariuszy w terminie siedmiu dni od dnia wystąpienia zdarzenia uzasadniającego dokonanie wpisu.”;
 
-- **4)** w art. 300 :
+- **4)** w art. 300³⁴:
     - **a)** użyte w § 1 wyrazy „siedmiu dni” zastępuje się wyrazem „tygodnia”,
     - **b)** w § 3 dodaje się zdanie drugie w brzmieniu: „Zgodę na wpis składa się w formie pisemnej z podpisem notarialnie poświadczonym albo w formie pisemnej w obecności osoby upoważnionej przez podmiot prowadzący rejestr akcjonariuszy, która potwierdza swoją obecność podpisem, albo w postaci elektronicznej opatrzonej kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.”,
     - **c)** dodaje się § 9 w brzmieniu: „§ 9. Powiadomienia, o których mowa w § 3 zdanie pierwsze oraz § 7 zdanie pierwsze, mogą być automatycznie przesyłane na żądanie ich adresata za pośrednictwem systemu teleinformatycznego podmiotu prowadzącego rejestr akcjonariuszy na konto adresata w tym systemie lub wskazany przez niego adres poczty elektronicznej, adres do doręczeń elektronicznych albo inny adres umożliwiający odbiór korespondencji w postaci elektronicznej.”;
 
-- **5)** w art. 300 :
-    - **a)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Informacji o numerze PESEL, dacie urodzenia ani adresie zamieszkania akcjonariusza nie udostępnia się pozostałym akcjonariuszom.”,
+- **5)** w art. 300³⁵:
+    - **a)** po § 1 dodaje się § 1¹ w brzmieniu: „§ 1¹. Informacji o numerze PESEL, dacie urodzenia ani adresie zamieszkania akcjonariusza nie udostępnia się pozostałym akcjonariuszom.”,
     - **b)** dodaje się § 4 w brzmieniu: „§ 4. Przepisy § 1, 2 i 3 stosuje się odpowiednio do sądów, prokuratury, komorników sądowych oraz administracyjnych organów egzekucyjnych w związku z toczącymi się przed nimi postępowaniami.”;
 
-- **6)** w art. 300 § 2 otrzymuje brzmienie: „§ 2. Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300 118 , a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę albo ustanowienia na akcji ograniczonego prawa rzeczowego w wyniku wpisu w rejestrze, o którym mowa w art. 43 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ), albo w rejestrze, o którym mowa w ustawie z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów (Dz. U. z 2018 r. poz. 2017 oraz z 2025 r. poz. 1792). Przepis art. 300 § 1 stosuje się.”;
+- **6)** w art. 300³⁷ § 2 otrzymuje brzmienie: „§ 2. Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 300¹¹⁸, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę albo ustanowienia na akcji ograniczonego prawa rzeczowego w wyniku wpisu w rejestrze, o którym mowa w art. 43 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ), albo w rejestrze, o którym mowa w ustawie z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów (Dz. U. z 2018 r. poz. 2017 oraz z 2025 r. poz. 1792). Przepis art. 300³⁸ § 1 stosuje się.”;
 - **7)** w art. 304 w § 1 pkt 5 otrzymuje brzmienie: „5) wartość nominalną akcji i ich liczbę;”;
-- **8)** w art. 328 :
-    - **a)** po § 1 dodaje się § 1 1 –1 w brzmieniu:
+- **8)** w art. 328²:
+    - **a)** po § 1 dodaje się § 1¹ –1 w brzmieniu: „§ 1¹. Zarząd zgłasza zawarcie umowy o prowadzenie rejestru akcjonariuszy do sądu rejestrowego.
 
-      > „§ 1 . Zarząd zgłasza zawarcie umowy o prowadzenie rejestru akcjonariuszy do sądu rejestrowego.  
-      > § 1 2 . Zgłoszenie zawiera:  
-      > 1) firmę (nazwę) podmiotu, z którym zawarto umowę o prowadzenie rejestru akcjonariuszy;  
-      > 2) numer podmiotu, o którym mowa w pkt 1, we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP) tego podmiotu.  
-      > § 1 3 . Do zgłoszenia należy dołączyć oświadczenie zarządu potwierdzające zawarcie takiej umowy.”,  
-    - **b)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . Podmiot prowadzący rejestr akcjonariuszy zawiadamia sąd rejestrowy za pośrednictwem systemu teleinformatycznego o wygaśnięciu albo rozwiązaniu umowy, o której mowa w § 1, ze wskazaniem daty jej wygaśnięcia albo rozwiązania, w terminie siedmiu dni od tej daty.”;
+§ 1². Zgłoszenie zawiera:
 
-- **9)** w art. 328 :
-    - **a)** w § 1 pkt 5 i 6 otrzymują brzmienie:
+- **1)** firmę (nazwę) podmiotu, z którym zawarto umowę o prowadzenie rejestru akcjonariuszy;
+- **2)** numer podmiotu, o którym mowa w pkt 1, we właściwym rejestrze i nazwę tego rejestru oraz numer identyfikacji podatkowej (NIP) tego podmiotu.
 
-      > „5) nazwisko, imię, numer PESEL albo datę urodzenia akcjonariusza, a w przypadku osoby niebędącej osobą fizyczną ‒ firmę (nazwę) oraz numer akcjonariusza we właściwym rejestrze i nazwę tego rejestru; jeżeli akcjonariusz jest wpisany do rejestru ‒ adres jego zamieszkania albo siedziby albo inny adres do doręczeń albo adres do doręczeń elektronicznych, a także adres poczty elektronicznej, jeżeli akcjonariusz wyraził zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy; w przypadku współwłasności akcji także imię, nazwisko albo firmę (nazwę) pozostałych współwłaścicieli, rodzaj współwłasności, a w przypadku współwłasności w częściach ułamkowych ‒ wielkość udziału akcjonariusza;  
-      > 6) na żądanie osoby mającej interes prawny – wpis o przejściu akcji lub praw zastawniczych na inną osobę albo ustanowieniu na akcji ograniczonego prawa rzeczowego wraz z datą wpisu oraz ze wskazaniem następujących danych:  
-      > a) nazwiska, imienia, numeru PESEL albo daty urodzenia nabywcy albo zastawnika lub użytkownika, a w przypadku osoby niebędącej osobą fizyczną ‒ firmy (nazwy), numeru we właściwym rejestrze oraz nazwy tego rejestru w przypadku gdy osoba ta jest wpisana do rejestru, b) adresu zamieszkania albo siedziby albo innych adresów do doręczeń albo adresów do doręczeń elektronicznych nabywcy albo zastawnika lub użytkownika, a także adresu poczty elektronicznej, jeżeli osoba ta wyraziła zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy, c) liczby, rodzaju, serii i numerów nabytych albo obciążonych akcji;”,  
+§ 1³. Do zgłoszenia należy dołączyć oświadczenie zarządu potwierdzające zawarcie takiej umowy.”,
+
+- **b)** po § 2 dodaje się § 2¹ w brzmieniu: „§ 2¹. Podmiot prowadzący rejestr akcjonariuszy zawiadamia sąd rejestrowy za pośrednictwem systemu teleinformatycznego o wygaśnięciu albo rozwiązaniu umowy, o której mowa w § 1, ze wskazaniem daty jej wygaśnięcia albo rozwiązania, w terminie siedmiu dni od tej daty.”;
+- **9)** w art. 328³:
+    - **a)** w § 1 pkt 5 i 6 otrzymują brzmienie: „5) nazwisko, imię, numer PESEL albo datę urodzenia akcjonariusza, a w przypadku osoby niebędącej osobą fizyczną ‒ firmę (nazwę) oraz numer akcjonariusza we właściwym rejestrze i nazwę tego rejestru; jeżeli akcjonariusz jest wpisany do rejestru ‒ adres jego zamieszkania albo siedziby albo inny adres do doręczeń albo adres do doręczeń elektronicznych, a także adres poczty elektronicznej, jeżeli akcjonariusz wyraził zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy; w przypadku współwłasności akcji także imię, nazwisko albo firmę (nazwę) pozostałych współwłaścicieli, rodzaj współwłasności, a w przypadku współwłasności w częściach ułamkowych ‒ wielkość udziału akcjonariusza;
+
+- **6)** na żądanie osoby mającej interes prawny – wpis o przejściu akcji lub praw zastawniczych na inną osobę albo ustanowieniu na akcji ograniczonego prawa rzeczowego wraz z datą wpisu oraz ze wskazaniem następujących danych:
+    - **a)** nazwiska, imienia, numeru PESEL albo daty urodzenia nabywcy albo zastawnika lub użytkownika, a w przypadku osoby niebędącej osobą fizyczną ‒ firmy (nazwy), numeru we właściwym rejestrze oraz nazwy tego rejestru w przypadku gdy osoba ta jest wpisana do rejestru,
+    - **b)** adresu zamieszkania albo siedziby albo innych adresów do doręczeń albo adresów do doręczeń elektronicznych nabywcy albo zastawnika lub użytkownika, a także adresu poczty elektronicznej, jeżeli osoba ta wyraziła zgodę na komunikację przy wykorzystaniu poczty elektronicznej w stosunkach ze spółką i podmiotem prowadzącym rejestr akcjonariuszy,
+    - **c)** liczby, rodzaju, serii i numerów nabytych albo obciążonych akcji;”,
     - **b)** dodaje się § 4 w brzmieniu: „§ 4. Wszelkie zmiany danych, o których mowa w § 1 pkt 1‒4 oraz 9‒11, zarząd zgłasza podmiotowi prowadzącemu rejestr akcjonariuszy w terminie siedmiu dni od dnia wystąpienia zdarzenia uzasadniającego dokonanie wpisu.”;
 
-- **10)** w art. 328 :
+- **10)** w art. 328⁴:
     - **a)** w § 3 dodaje się zdanie drugie w brzmieniu: „Zgodę na wpis składa się w formie pisemnej z podpisem notarialnie poświadczonym albo w formie pisemnej w obecności osoby upoważnionej przez podmiot prowadzący rejestr akcjonariuszy, która potwierdza swoją obecność podpisem, albo w postaci elektronicznej opatrzonej kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.”,
     - **b)** dodaje się § 8 w brzmieniu: „§ 8. Powiadomienia, o których mowa w § 3 zdanie pierwsze oraz § 7 zdanie pierwsze, mogą być automatycznie przesyłane na żądanie ich adresata za pośrednictwem systemu teleinformatycznego podmiotu prowadzącego rejestr akcjonariuszy na konto adresata w tym systemie lub wskazany przez niego adres poczty elektronicznej, adres do doręczeń elektronicznych lub inny adres umożliwiający odbiór korespondencji w postaci elektronicznej.”;
 
-- **11)** w art. 328 :
-    - **a)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Informacji o numerze PESEL, dacie urodzenia ani adresie zamieszkania akcjonariusza nie udostępnia się pozostałym akcjonariuszom.”,
+- **11)** w art. 328⁵:
+    - **a)** po § 1 dodaje się § 1¹ w brzmieniu: „§ 1¹. Informacji o numerze PESEL, dacie urodzenia ani adresie zamieszkania akcjonariusza nie udostępnia się pozostałym akcjonariuszom.”,
     - **b)** dodaje się § 4 w brzmieniu: „§ 4. Przepisy § 1, 2 i 3 stosuje się odpowiednio do sądów, prokuratury, komorników sądowych oraz administracyjnych organów egzekucyjnych w związku z toczącymi się przed nimi postępowaniami.”;
 
-- **12)** w art. 328 w § 1 po pkt 2 dodaje się pkt 2 w brzmieniu: „2 ) wygaśnięcie zastawu z innej przyczyny niż wskazana w pkt 2 ‒ w przypadku świadectwa rejestrowego dotyczącego tych akcji, wystawionego zastawnikowi;”;
-- **13)** w art. 328 § 2 otrzymuje brzmienie: „§ 2. Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 452 § 1, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę albo ustanowienia na akcji ograniczonego prawa rzeczowego w wyniku wpisu w rejestrze, o którym mowa w art. 43 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, albo w rejestrze, o którym mowa w ustawie z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów. Przepis art. 343 § 1 stosuje się.”;
-- **14)** w art. 328 dodaje się § 3 w brzmieniu: „§ 3. Przepisy art. 328 § 1 1 –1 stosuje się odpowiednio.”;
-- **15)** w art. 328 :
+- **12)** w art. 328⁸ w § 1 po pkt 2 dodaje się pkt 2 w brzmieniu: „2 ) wygaśnięcie zastawu z innej przyczyny niż wskazana w pkt 2 ‒ w przypadku świadectwa rejestrowego dotyczącego tych akcji, wystawionego zastawnikowi;”;
+- **13)** w art. 328⁹ § 2 otrzymuje brzmienie: „§ 2. Przepisu § 1 nie stosuje się w przypadku objęcia akcji, z wyjątkiem art. 452 § 1, a także powołania do spadku, zapisu windykacyjnego, wniesienia akcji jako wkładu niepieniężnego do spółki, połączenia, podziału lub przekształcenia spółki lub zajścia innego zdarzenia prawnego powodującego z mocy prawa przejście akcji lub ustanowionego na niej ograniczonego prawa rzeczowego na inną osobę albo ustanowienia na akcji ograniczonego prawa rzeczowego w wyniku wpisu w rejestrze, o którym mowa w art. 43 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, albo w rejestrze, o którym mowa w ustawie z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów. Przepis art. 343 § 1 stosuje się.”;
+- **14)** w art. 328¹¹ dodaje się § 3 w brzmieniu: „§ 3. Przepisy art. 328² § 1¹ –1 stosuje się odpowiednio.”;
+- **15)** w art. 328¹³: udostępnia spółce niebędącej spółką publiczną lub jej akcjonariuszowi, przy wykorzystaniu środków komunikacji elektronicznej, informacje, o których mowa w § 1, otrzymane od podmiotów prowadzących rachunki papierów wartościowych, a także sporządzone na podstawie zapisów na rachunkach papierów wartościowych oraz rachunkach zbiorczych prowadzonych przez Krajowy Depozyt Papierów Wartościowych S.A.
     - **a)** w § 1 pkt 1 otrzymuje brzmienie: „1) imiona i nazwiska albo firmy (nazwy), miejsca zamieszkania albo siedziby oraz adresy albo adresy do doręczeń akcjonariuszy spółki, przy czym informacji o adresie zamieszkania akcjonariusza nie udostępnia się pozostałym akcjonariuszom;”,
     - **b)** w § 3 dodaje się zdanie drugie w brzmieniu: „W żądaniu określa się dzień, według stanu na który mają zostać sporządzone informacje, o których mowa w § 1, przypadający niewcześniej niż dzień złożenia żądania.”,
-    - **c)** dodaje się § 5 i 6 w brzmieniu:
+    - **c)** dodaje się § 5 i 6 w brzmieniu: „§ 5. W terminie sześciu dni roboczych od dnia złożenia żądania, o którym mowa w § 1, Krajowy Depozyt Papierów Wartościowych S.A.
 
-      > „§ 5. W terminie sześciu dni roboczych od dnia złożenia żądania, o którym mowa w § 1, Krajowy Depozyt Papierów Wartościowych S.A. udostępnia spółce niebędącej spółką publiczną lub jej akcjonariuszowi, przy wykorzystaniu środków komunikacji elektronicznej, informacje, o których mowa w § 1, otrzymane od podmiotów prowadzących rachunki papierów wartościowych, a także sporządzone na podstawie zapisów na rachunkach papierów wartościowych oraz rachunkach zbiorczych prowadzonych przez Krajowy Depozyt Papierów Wartościowych S.A.  
-      > § 6. Przepisy § 1‒5 w zakresie dotyczącym Krajowego Depozytu Papierów Wartościowych S.A. stosuje się odpowiednio do spółki, której Krajowy Depozyt Papierów Wartościowych S.A. przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi.”;  
+§ 6. Przepisy § 1‒5 w zakresie dotyczącym Krajowego Depozytu Papierów Wartościowych S.A. stosuje się odpowiednio do spółki, której Krajowy Depozyt Papierów Wartościowych S.A. przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi.”;
 
 - **16)** uchyla się art. 334;
 - **17)** w art. 337:
     - **a)** § 2 otrzymuje brzmienie: „§ 2. Statut może uzależnić rozporządzenie akcjami od zgody spółki albo w inny sposób ograniczyć możliwość rozporządzenia akcjami. Nie dotyczy to akcji dopuszczonych do obrotu na rynku regulowanym albo wprowadzonych do obrotu w alternatywnym systemie obrotu.”,
-    - **b)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . Akcje, o których mowa w § 2 zdanie pierwsze, oznacza się w statucie przez podanie ich liczby oraz odrębnego oznaczenia, o którym mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, a jeżeli nie zostało im nadane odrębne oznaczenie, oznacza się je przez podanie ich serii i numerów.”,
+    - **b)** po § 2 dodaje się § 2¹ w brzmieniu: „§ 2¹. Akcje, o których mowa w § 2 zdanie pierwsze, oznacza się w statucie przez podanie ich liczby oraz odrębnego oznaczenia, o którym mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, a jeżeli nie zostało im nadane odrębne oznaczenie, oznacza się je przez podanie ich serii i numerów.”,
     - **c)** w § 4 w zdaniu trzecim skreśla się wyraz „imienna”;
 
 - **18)** w art. 351:
@@ -109,29 +112,28 @@ source: pdf
 - **19)** w art. 352 zdanie drugie otrzymuje brzmienie: „W przypadku jej zbycia wbrew zastrzeżonym warunkom uprzywilejowanie to wygasa.”;
 - **20)** w art. 356 § 1 otrzymuje brzmienie: „§ 1. Z akcją może być związany obowiązek powtarzających się świadczeń niepieniężnych. Akcje takie oznacza się w statucie przez podanie ich liczby oraz odrębnego oznaczenia, o którym mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, a jeżeli nie zostało im nadane odrębne oznaczenie, oznacza się je przez podanie ich serii i numerów.”;
 - **21)** w art. 361 w § 1 skreśla się zdanie drugie;
-- **22)** w art. 402 w pkt 3 wyrazy „art. 406 ” zastępuje się wyrazami „art. 406 § 1”;
-- **23)** w art. 406 uchyla się § 2;
+- **22)** w art. 402² w pkt 3 wyrazy „art. 406¹ ” zastępuje się wyrazami „art. 406¹ § 1”;
+- **23)** w art. 406¹ uchyla się § 2;
 - **24)** w art. 432 w § 1 uchyla się pkt 2;
 - **25)** w art. 434 w § 3 zdanie pierwsze otrzymuje brzmienie: „Zarząd spółki niebędącej spółką publiczną może zrezygnować z dokonywania ogłoszeń o prawie poboru.”;
 - **26)** w art. 453 w § 2 skreśla się wyrazy „imienne lub na okaziciela”;
 - **27)** w art. 476:
-    - **a)** po § 1 dodaje się § 1 w brzmieniu:
+    - **a)** po § 1 dodaje się § 1¹ w brzmieniu: „§ 1¹. Do wniosku o wykreślenie spółki z rejestru dołącza się wykaz akcjonariuszy spółki sporządzony na podstawie informacji, o których mowa w:
 
-      > „§ 1 . Do wniosku o wykreślenie spółki z rejestru dołącza się wykaz akcjonariuszy spółki sporządzony na podstawie informacji, o których mowa w:  
-      > 1) art. 91 ust. 15 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych albo 2) art. 328 § 1 według stanu po zatwierdzeniu sprawozdania likwidacyjnego ‒ zawierający informacje o ich imionach i nazwiskach albo firmach (nazwach), miejscach zamieszkania albo siedzibach oraz adresach albo innych adresach do doręczeń albo adresach do doręczeń elektronicznych oraz o liczbie, seriach i numerach albo odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, posiadanych przez nich akcji.”,  
-    - **b)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . W przypadku zgłoszenia wniosku o wykreślenie spółki z rejestru bez zatwierdzenia sprawozdania likwidacyjnego, wykaz akcjonariuszy spółki, o którym mowa w § 1 1 , sporządza się na podstawie informacji, o których mowa w art. 328 § 1, według stanu po dniu, na który walne zgromadzenie w celu zatwierdzenia sprawozdania zostało zwołane.”;
+- **1)** art. 91 ust. 15 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych albo
+- **2)** [art. 328¹³ § 1] <art. 328 § 3> według stanu po zatwierdzeniu sprawozdania likwidacyjnego ‒ zawierający informacje o ich imionach i nazwiskach albo firmach (nazwach), miejscach zamieszkania albo siedzibach oraz adresach albo innych adresach do doręczeń albo adresach do doręczeń elektronicznych oraz o liczbie, seriach i numerach albo odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, posiadanych przez nich akcji.”,
+    - **b)** po § 2 dodaje się § 2¹ w brzmieniu: „§ 2¹. W przypadku zgłoszenia wniosku o wykreślenie spółki z rejestru bez zatwierdzenia sprawozdania likwidacyjnego, wykaz akcjonariuszy spółki, o którym mowa w § 1¹, sporządza się na podstawie informacji, o których mowa w [art. 328¹³ § 1] <art. 328 § 3> , według stanu po dniu, na który walne zgromadzenie w celu zatwierdzenia sprawozdania zostało zwołane.”;
 
 - **28)** w art. 592:
     - **a)** uchyla się § 1,
-    - **b)** § 2 otrzymuje brzmienie:
+    - **b)** § 2 otrzymuje brzmienie: „§ 2. Kto, będąc uprawnionym samodzielnie lub łącznie z innymi osobami na podstawie ustawy lub statutu do prowadzenia spraw i reprezentowania spółki akcyjnej albo spółki komandytowo-akcyjnej, dopuszcza do zarejestrowania akcji w rejestrze akcjonariuszy albo depozycie papierów wartościowych przed zarejestrowaniem:
 
-      > „§ 2. Kto, będąc uprawnionym samodzielnie lub łącznie z innymi osobami na podstawie ustawy lub statutu do prowadzenia spraw i reprezentowania spółki akcyjnej albo spółki komandytowo-akcyjnej, dopuszcza do zarejestrowania akcji w rejestrze akcjonariuszy albo depozycie papierów wartościowych przed zarejestrowaniem:  
-      > 1) spółki, 2) podwyższenia kapitału zakładowego w przypadku jego podwyższenia ‒ podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.”;  
-
+- **1)** spółki,
+- **2)** podwyższenia kapitału zakładowego w przypadku jego podwyższenia ‒ podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.”;
 - **29)** w art. 593 wyrazy „art. 586–592” zastępuje się wyrazami „art. 586–591 i art. 592 § 2 i 3”;
 - **30)** w art. 594 w § 1:
     - **a)** w pkt 2 skreśla się wyrazy „albo nie prowadzi księgi akcyjnej zgodnie z art. 341 § 1,”,
-    - **b)** po pkt 2 dodaje się pkt 2 w brzmieniu: „2 ) nie zgłasza zmian, o których mowa w art. 300 § 3 albo art. 328 § 4,”.
+    - **b)** po pkt 2 dodaje się pkt 2 w brzmieniu: „2 ) nie zgłasza zmian, o których mowa w art. 300³³ § 3 albo art. 328³ § 4,”.
 
 **Art. 2.** W ustawie z dnia 14 lutego 1991 r. ‒ Prawo o notariacie (Dz. U. z 2024 r. poz. 1001, z 2025 r. poz. 479, 1669 i 1793 oraz z 2026 r. poz. 26) w art. 90a w § 1 zdanie pierwsze otrzymuje brzmienie: „Z chwilą zaprzestania prowadzenia działalności kancelarii dokumenty obejmujące dokonanie czynności notarialnych, o których mowa w art. 79 pkt 6a, wraz z rejestrem akcjonariuszy prostej spółki akcyjnej notariusz przekazuje radzie właściwej izby notarialnej, o czym prezes tej rady niezwłocznie zawiadamia spółkę oraz sąd rejestrowy właściwy ze względu na jej siedzibę.”.
 
@@ -141,13 +143,13 @@ source: pdf
 
 **Art. 5.** W ustawie z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792 oraz z 2026 r. poz. 119) wprowadza się następujące zmiany:
 
-- **1)** w art. 10 w ust. 4a w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu: „4) wykazu akcjonariuszy spółki, o którym mowa w art. 25da, oraz wykazu akcjonariuszy spółki, o którym mowa w art. 476 § 1 ustawy z dnia 15 września 2000 r. ‒ Kodeks spółek handlowych.”;
-- **2)** po art. 25d dodaje się art. 25da w brzmieniu:
+- **1)** w art. 10 w ust. 4a w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu: „4) wykazu akcjonariuszy spółki, o którym mowa w art. 25da, oraz wykazu akcjonariuszy spółki, o którym mowa w art. 476 § 1¹ ustawy z dnia 15 września 2000 r. ‒ Kodeks spółek handlowych.”;
+- **2)** po art. 25d dodaje się art. 25da w brzmieniu: „Art. 25da. 1. Po wydaniu postanowienia o rozwiązaniu bez przeprowadzania postępowania likwidacyjnego spółki komandytowo-akcyjnej, prostej spółki akcyjnej, spółki akcyjnej albo spółki europejskiej sąd rejestrowy wzywa podmiot prowadzący rejestr akcjonariuszy rozwiązanej spółki, a jeżeli akcje spółki są zarejestrowane w depozycie papierów wartościowych ‒ podmiot prowadzący rachunek papierów wartościowych za pośrednictwem Krajowego Depozytu Papierów Wartościowych S.A., do przekazania wykazu akcjonariuszy spółki zawierającego informacje o ich imionach i nazwiskach albo firmach (nazwach), miejscach zamieszkania albo siedzibach oraz adresach albo innych adresach do doręczeń albo adresach do doręczeń elektronicznych oraz o liczbie, seriach i numerach albo odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), posiadanych przez nich akcji. Sąd rejestrowy wskazuje dzień, według stanu na który wykaz ten ma zostać sporządzony.
 
-  > „Art. 25da.  
-  > 1. Po wydaniu postanowienia o rozwiązaniu bez przeprowadzania postępowania likwidacyjnego spółki komandytowo-akcyjnej, prostej spółki akcyjnej, spółki akcyjnej albo spółki europejskiej sąd rejestrowy wzywa podmiot prowadzący rejestr akcjonariuszy rozwiązanej spółki, a jeżeli akcje spółki są zarejestrowane w depozycie papierów wartościowych ‒ podmiot prowadzący rachunek papierów wartościowych za pośrednictwem Krajowego Depozytu Papierów Wartościowych S.A., do przekazania wykazu akcjonariuszy spółki zawierającego informacje o ich imionach i nazwiskach albo firmach (nazwach), miejscach zamieszkania albo siedzibach oraz adresach albo innych adresach do doręczeń albo adresach do doręczeń elektronicznych oraz o liczbie, seriach i numerach albo odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), posiadanych przez nich akcji. Sąd rejestrowy wskazuje dzień, według stanu na który wykaz ten ma zostać sporządzony.  
-  > 2. Wezwany podmiot w terminie 14 dni od dnia otrzymania wezwania, o którym mowa w ust. 1, sporządza i przekazuje sądowi rejestrowemu wykaz akcjonariuszy rozwiązanej spółki. Jeżeli akcje, których dotyczy wezwanie, są zapisane na rachunku zbiorczym, a podmiot prowadzący ten rachunek nie posiada informacji, o których mowa w ust. 1, dotyczących osób uprawnionych z tych akcji, w wykazie akcjonariuszy rozwiązanej spółki zamieszcza się informacje o ogólnej liczbie oraz odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, akcji zapisanych na tym rachunku.  
-  > 3. W zakresie, w jakim akcje, których dotyczy wezwanie sądu rejestrowego, są zapisane na rachunku papierów wartościowych lub rachunku zbiorczym prowadzonym przez Krajowy Depozyt Papierów Wartościowych S.A., wykaz akcjonariuszy uprawnionych z tych akcji sporządza i przekazuje sądowi rejestrowemu Krajowy Depozyt Papierów Wartościowych S.A. Przepis ust. 2 zdanie drugie stosuje się.”;  
+2. Wezwany podmiot w terminie 14 dni od dnia otrzymania wezwania, o którym mowa w ust. 1, sporządza i przekazuje sądowi rejestrowemu wykaz akcjonariuszy rozwiązanej spółki. Jeżeli akcje, których dotyczy wezwanie, są zapisane na rachunku zbiorczym, a podmiot prowadzący ten rachunek nie posiada informacji, o których mowa w ust. 1, dotyczących osób uprawnionych z tych akcji, w wykazie akcjonariuszy rozwiązanej spółki zamieszcza się informacje o ogólnej liczbie oraz odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, akcji zapisanych na tym rachunku.
+
+3. W zakresie, w jakim akcje, których dotyczy wezwanie sądu rejestrowego, są zapisane na rachunku papierów wartościowych lub rachunku zbiorczym prowadzonym przez Krajowy Depozyt Papierów Wartościowych S.A., wykaz akcjonariuszy uprawnionych z tych akcji sporządza i przekazuje sądowi rejestrowemu Krajowy Depozyt Papierów Wartościowych S.A. Przepis ust. 2 zdanie drugie stosuje się.”;
+
 - **3)** w art. 38:
     - **a)** w pkt 7 w lit. g średnik zastępuje się przecinkiem i dodaje się lit. h w brzmieniu: „h) dane podmiotu prowadzącego rejestr akcjonariuszy spółki albo depozyt papierów wartościowych, w których są zarejestrowane akcje, ze wskazaniem oznaczenia tego podmiotu;”,
     - **b)** w pkt 8a w lit. i średnik zastępuje się przecinkiem i dodaje się lit. j w brzmieniu: „j) dane podmiotu prowadzącego rejestr akcjonariuszy spółki ze wskazaniem oznaczenia tego podmiotu;”,
@@ -200,11 +202,7 @@ source: pdf
 - **4)** w art. 95 uchyla się ust. 4;
 - **5)** w art. 149 w ust. 1 pkt 3 otrzymuje brzmienie: „3) sądu w związku z toczącym się postępowaniem cywilnym w sprawie, w której stroną jest podmiot będący stroną umowy lub innej czynności objętej tą tajemnicą ‒ w zakresie informacji dotyczących tego podmiotu albo w związku z toczącym się postępowaniem, o którym mowa w art. 25a ust. 1 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792 oraz z 2026 r. poz. 119 i 176) ‒ w zakresie informacji, o których mowa w art. 25da tej ustawy.”.
 
-**Art. 17.** W ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592) w art. 91 ust. 14‒16 otrzymują brzmienie:
-
-> „14. W przypadku wycofania lub wykluczenia akcji z obrotu na rynku regulowanym lub w alternatywnym systemie obrotu albo podjęcia przez walne zgromadzenie spółki niebędącej spółką publiczną uchwały o rejestracji akcji w rejestrze akcjonariuszy, o którym mowa w art. 328 § 1 ustawy z dnia 15 września 2000 r. ‒ Kodeks spółek handlowych, a także po zakończeniu likwidacji spółki, spółka może rozwiązać umowę o rejestrację akcji w depozycie papierów wartościowych zawartą z Krajowym Depozytem lub spółką, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi. Rozwiązanie umowy następuje z upływem 14 dni od dnia złożenia przez spółkę oświadczenia o jej rozwiązaniu. Z dniem rozwiązania umowy następuje wyrejestrowanie akcji z depozytu papierów wartościowych.  
-> 15. W razie rozwiązania umowy o rejestrację akcji w depozycie papierów wartościowych uczestnicy Krajowego Depozytu lub spółki, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi, przekazują spółce, a w przypadku spółki w upadłości ‒ jej syndykowi, w terminie wskazanym przez Krajowy Depozyt lub spółkę, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi, dane osobowe akcjonariuszy, ze wskazaniem liczby akcji posiadanych przez każdego z nich oraz odrębnych oznaczeń tych akcji, o których mowa w art. 55 ustawy o obrocie instrumentami finansowymi, a także obciążeń ustanowionych na tych akcjach oraz danych osobowych osób, na których rzecz obciążenia te ustanowiono. Informacje te są sporządzane według stanu na dzień wyrejestrowania akcji z depozytu papierów wartościowych, na podstawie zapisów dokonanych na prowadzonych przez uczestników rachunkach papierów wartościowych i rachunkach zbiorczych oraz na podstawie wskazań dokonanych przez posiadaczy rachunków zbiorczych zgodnie z art. 8a ust. 4 ustawy o obrocie instrumentami finansowymi.  
-> 16. W zakresie, w jakim akcje są zapisane na rachunku papierów wartościowych lub rachunku zbiorczym prowadzonym przez Krajowy Depozyt, informacje, o których mowa w ust. 15, są przekazywane spółce przez Krajowy Depozyt.”.  
+**Art. 17.** W ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592) w art. 91 ust. 14‒ 16 otrzymują brzmienie: „14. W przypadku wycofania lub wykluczenia akcji z obrotu na rynku regulowanym lub w alternatywnym systemie obrotu albo podjęcia przez walne zgromadzenie spółki niebędącej spółką publiczną uchwały o rejestracji akcji w rejestrze akcjonariuszy, o którym mowa w art. 328¹ § 1 ustawy z dnia 15 września 2000 r. ‒ Kodeks spółek handlowych, a także po zakończeniu likwidacji spółki, spółka może rozwiązać umowę o rejestrację akcji w depozycie papierów wartościowych zawartą z Krajowym Depozytem lub spółką, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi. Rozwiązanie umowy następuje z upływem 14 dni od dnia złożenia przez spółkę oświadczenia o jej rozwiązaniu. Z dniem rozwiązania umowy następuje wyrejestrowanie akcji z depozytu papierów wartościowych. 15. W razie rozwiązania umowy o rejestrację akcji w depozycie papierów wartościowych uczestnicy Krajowego Depozytu lub spółki, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi, przekazują spółce, a w przypadku spółki w upadłości ‒ jej syndykowi, w terminie wskazanym przez Krajowy Depozyt lub spółkę, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1‒6 ustawy o obrocie instrumentami finansowymi, dane osobowe akcjonariuszy, ze wskazaniem liczby akcji posiadanych przez każdego z nich oraz odrębnych oznaczeń tych akcji, o których mowa w art. 55 ustawy o obrocie instrumentami finansowymi, a także obciążeń ustanowionych na tych akcjach oraz danych osobowych osób, na których rzecz obciążenia te ustanowiono. Informacje te są sporządzane według stanu na dzień wyrejestrowania akcji z depozytu papierów wartościowych, na podstawie zapisów dokonanych na prowadzonych przez uczestników rachunkach papierów wartościowych i rachunkach zbiorczych oraz na podstawie wskazań dokonanych przez posiadaczy rachunków zbiorczych zgodnie z art. 8a ust. 4 ustawy o obrocie instrumentami finansowymi. 16. W zakresie, w jakim akcje są zapisane na rachunku papierów wartościowych lub rachunku zbiorczym prowadzonym przez Krajowy Depozyt, informacje, o których mowa w ust. 15, są przekazywane spółce przez Krajowy Depozyt.”.
 
 **Art. 18.** W ustawie z dnia 12 stycznia 2007 r. o drogowych spółkach specjalnego przeznaczenia (Dz. U. z 2021 r. poz. 1469) w art. 3 uchyla się ust. 4.
 
@@ -223,8 +221,9 @@ source: pdf
 
 **Art. 22.** W ustawie z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85) w art. 5 uchyla się ust. 2.
 
-**Art. 23.** W ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2025 r. poz. 870 i 1812 oraz z 2026 r. poz. 174) wprowadza się następujące zmiany:
+**Art. 23.** W ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2025 r. poz. 870 i 1812 oraz z 2026 r. poz.
 
+- **174)** wprowadza się następujące zmiany:
 - **1)** w art. 29 uchyla się ust. 5;
 - **2)** w art. 40g uchyla się ust. 7.
 
@@ -257,7 +256,7 @@ source: pdf
 
 **Art. 31.** Do akcji niezarejestrowanych w dniu wejścia w życie niniejszej ustawy w rejestrze akcjonariuszy albo depozycie papierów wartościowych stosuje się do dnia ich rejestracji dotychczasowe przepisy o akcjach imiennych albo akcjach na okaziciela.
 
-**Art. 32.** W sprawach o wykreślenie spółki z rejestru, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się art. 476 § 1 ustawy zmienianej w art. 1 oraz art. 25da ustawy zmienianej w art. 5, jeżeli nie rozpoczęło się posiedzenie, na które sprawa została skierowana.
+**Art. 32.** W sprawach o wykreślenie spółki z rejestru, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się art. 476 § 1¹ ustawy zmienianej w art. 1 oraz art. 25da ustawy zmienianej w art. 5, jeżeli nie rozpoczęło się posiedzenie, na które sprawa została skierowana.
 
 **Art. 33.**
 

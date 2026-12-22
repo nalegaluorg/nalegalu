@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku od czynności cywilnoprawnych
 
+*USTAWA z dnia 9 września 2000 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 191 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-17 |
 | Data wydania | 2026-02-19 |
-| Ostatnia zmiana | 2026-02-20 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000191) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/191/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych (Dz. U. z 2024 r. poz. 295), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680),
-2) ustawą z dnia 26 września 2025 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (Dz. U. poz. 1556) oraz zmian wynikających z przepisów ogłoszonych przed dniem 16 lutego 2026 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 38 ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680), który stanowi: „ Art. 38. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem art. 1 pkt 6 oraz art. 23, które wchodzą w życie po upływie 21 dni od dnia ogłoszenia.”;
-2) art. 11 ustawy z dnia 26 września 2025 r. o zmianie ustawy o Krajowym Rejestrze Sądowym oraz niektórych innych ustaw (Dz. U. poz. 1556), który stanowi: „ Art. 11. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 3 i 7 oraz art. 10 pkt 2, które wchodzą w życie z dniem 1 kwietnia 2027 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 9 września 2000 r.
-o podatku od czynności cywilnoprawnych
 
 #### Rozdział 1 Przedmiot opodatkowania
 
@@ -297,7 +290,7 @@ o podatku od czynności cywilnoprawnych
     - **b)** w celu uzyskania w zamian spółdzielczego lokatorskiego prawa do lokalu albo budynku mieszkalnego lub jego części, zajmowanego przez nabywcę na podstawie umowy najmu, określonej w przepisach o najmie lokali mieszkalnych i dodatkach mieszkaniowych ;
 
 - **5)** zamianę budynku mieszkalnego lub jego części, lokali mieszkalnych stanowiących odrębną nieruchomość, spółdzielczych własnościowych praw do lokalu mieszkalnego oraz wynikających z przepisów prawa spółdzielczego: praw do domu jednorodzinnego lub praw do lokalu w małym domu mieszkalnym, jeżeli stronami umowy są osoby zaliczone do I grupy podatkowej zgodnie z przepisami o podatku od spadków i darowizn;
-- **6)** sprzedaż rzeczy ruchomych, jeżeli podstawa opodatkowania nie przekracza 1000 zł;
+- **6)** sprzedaż rzeczy ruchomych, jeżeli podstawa opodatkowania nie przekracza 3000 zł;
 - **7)** sprzedaż bonów i obligacji skarbowych;
 - **8)** sprzedaż bonów pieniężnych Narodowego Banku Polskiego;
 - **9)** sprzedaż praw majątkowych, będących instrumentami finansowymi:

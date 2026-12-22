@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-04-10 |
 | Data wydania | 1997-06-04 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970540348) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/348/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -53,7 +53,7 @@ source: pdf
 - **3)** paliwa – paliwa stałe, ciekłe, gazowe i wodór będące nośnikami energii chemicznej;
 - **3a)** paliwa gazowe:
     - **a)** gaz ziemny wysokometanowy lub zaazotowany, w tym skroplony gaz ziemny oraz propan-butan lub inne rodzaje gazu palnego, dostarczane za pomocą sieci gazowej,
-    - **b)** biometan i biogaz rolniczy – niezależnie od ich przeznaczenia, zawierające również domieszkę wodoru;
+    - **b)** biometan, biogaz i biogaz rolniczy – niezależnie od ich przeznaczenia, również gdy zawierają domieszkę wodoru;
 
 - **3b)** paliwa ciekłe – ciekłe nośniki energii, w tym zawierające dodatki: o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901), zwanej dalej „ustawą o biokomponentach i biopaliwach ciekłych”, których szczegółowy wykaz określają przepisy wydane na podstawie art. 32 ust. 6;
     - **a)** półprodukty rafineryjne,
@@ -113,7 +113,7 @@ source: pdf
 - **10h)** stacja paliw ciekłych – zespół urządzeń służących do zaopatrywania w paliwa ciekłe w szczególności pojazdów, w tym ciągników rolniczych, maszyn nieporuszających się po drogach, a także rekreacyjnych jednostek pływających;
 - **10i)** stacja kontenerowa – stację paliw ciekłych o konstrukcji umożliwiającej jej przemieszczanie;
 - **10j)** środek transportu paliw ciekłych – cysternę drogową, cysternę kolejową, cysternę kontenerową lub statek przystosowane do załadunku, transportu i rozładunku paliw ciekłych, wykorzystywane do sprzedaży paliw ciekłych bezpośrednio odbiorcom końcowym na podstawie koncesji, o których mowa w art. 32 ust. 1 pkt 1 i 4, lub do przywozu paliw ciekłych na podstawie wpisu do rejestru, o którym mowa w art. 32a;
-- **10k)** magazyn energii elektrycznej – instalację umożliwiającą magazynowanie energii elektrycznej i wprowadzenie jej do sieci elektroenergetycznej; 10ka) magazyn energii – instalację umożliwiającą magazynowanie energii, w tym magazyn energii elektrycznej;
+- **10k)** magazyn energii elektrycznej – instalację umożliwiającą magazynowanie energii elektrycznej i wprowadzenie jej do sieci elektroenergetycznej; 10ka) magazyn energii – instalację umożliwiającą magazynowanie energii, w tym magazyn energii elektrycznej, magazyn ciepła lub magazyn chłodu; 10kb) magazyn ciepła lub magazyn chłodu – instalację umożliwiającą magazynowanie ciepła lub chłodu w postaci energii cieplnej w celu późniejszego wprowadzenia jej do sieci ciepłowniczej lub chłodniczej;
 - **10l)** stacja gazu ziemnego – stację gazu ziemnego w rozumieniu art. 2 pkt 26 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych;
 - **10m)** ogólnodostępna stacja ładowania – ogólnodostępną stację ładowania w rozumieniu art. 2 pkt 6 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych;
 - **10n)** infrastruktura ładowania drogowego transportu publicznego – infrastrukturę ładowania drogowego transportu publicznego w rozumieniu art. 2 pkt 3 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych;
@@ -334,13 +334,19 @@ source: pdf
 - **93)** osoba zawodowo pośrednicząca w zawieraniu transakcji lub zawodowo realizująca transakcje – osobę zawodowo pośredniczącą w zawieraniu transakcji lub zawodowo realizującą transakcje w rozumieniu art. 2 pkt 8a rozporządzenia 1227/2011;
 - **94)** zarejestrowany mechanizm sprawozdawczy – zarejestrowany mechanizm sprawozdawczy w rozumieniu art. 2 pkt 16 rozporządzenia 1227/2011;
 - **95)** platforma informacji wewnętrznych – platformę informacji wewnętrznych w rozumieniu art. 2 pkt 17 rozporządzenia 1227/2011;
-- **96)** handel algorytmiczny – handel algorytmiczny w rozumieniu art. 2 pkt 18 rozporządzenia 1227/2011.
+- **96)** handel algorytmiczny – handel algorytmiczny w rozumieniu art. 2 pkt 18 rozporządzenia 1227/2011;
+- **97)** dane czasu rzeczywistego – dane o bieżącej pracy modułu wytwarzania energii, magazynu energii elektrycznej oraz innych urządzeń, instalacji i sieci;
+- **98)** dane grafikowe – dane o planowanej dyspozycyjności modułu wytwarzania energii lub magazynu energii elektrycznej, planowanej generacji mocy czynnej netto modułu wytwarzania energii, planowanej wielkości mocy czynnej netto wprowadzanej do sieci przez magazyn energii elektrycznej lub planowanej wielkości mocy czynnej netto pobieranej z sieci przez magazyn energii elektrycznej;
+- **99)** dane strukturalne – dane o budowie modułu wytwarzania energii, magazynu energii elektrycznej oraz innych urządzeń, instalacji i sieci, a także dane topograficzne określające lokalizację modułu wytwarzania energii lub dane o lokalizacji magazynu energii elektrycznej;
+- **100)** moduł wytwarzania energii – moduł wytwarzania energii w rozumieniu art. 2 pkt 5 rozporządzenia Komisji (UE) 2016/631 z dnia 14 kwietnia 2016 r. ustanawiającego kodeks sieci dotyczący wymogów w zakresie przyłączenia jednostek wytwórczych do sieci (Dz. Urz. UE L 112 z 27.04.2016, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2016/631”.
 
 **Art. 3a.**
 
-1. Korespondencja między przedsiębiorstwami energetycznymi, odbiorcami, organami administracji publicznej oraz innymi podmiotami, w tym wnioski, oświadczenia, informacje, powiadomienia, jest wymieniana w postaci papierowej, dokumentowej, elektronicznej lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
+1. Korespondencja między przedsiębiorstwami energetycznymi, odbiorcami, organami administracji publicznej oraz innymi podmiotami, w tym wnioski, oświadczenia, informacje i powiadomienia, jest prowadzona – jeżeli odrębne przepisy nie stanowią inaczej – za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513) lub w przeznaczonym do obsługi odbiorców portalu internetowym, chyba że odbiorca zażąda, aby korespondencja była prowadzona w postaci papierowej.
 
-2. Odbiorca, o którym mowa w ust. 1, może wyrazić zgodę na przekazywanie korespondencji za pomocą środków komunikacji elektronicznej.
+2. Przedsiębiorstwo energetyczne, o którym mowa w ust. 1, w momencie zawierania umowy informuje odbiorcę o możliwości żądania prowadzenia korespondencji w postaci papierowej.
+
+3. Przedsiębiorstwo energetyczne, o którym mowa w ust. 1, umożliwia odbiorcy wystąpienie z żądaniem, o którym mowa w ust. 2, w formie pisemnej, w postaci elektronicznej lub dokumentowej, w szczególności z wykorzystaniem poczty elektronicznej lub innego środka komunikacji elektronicznej wskazanego przez tego przedsiębiorcę.
 
 **Art. 4.**
 
@@ -581,7 +587,9 @@ source: pdf
 
 3a. Odbiorca końcowy może wypowiedzieć umowę zawartą na czas oznaczony, na podstawie której przedsiębiorstwo energetyczne dostarcza temu odbiorcy paliwa gazowe lub energię, bez ponoszenia kosztów i odszkodowań innych niż wynikające z treści umowy, składając do przedsiębiorstwa energetycznego oświadczenie o jej wypowiedzeniu. W przypadku odbiorcy energii elektrycznej lub paliw gazowych w gospodarstwie domowym oraz odbiorcy końcowego energii elektrycznej lub paliw gazowych będących mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu art. 7 ust. 1 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców w zakresie, w jakim zużywają energię elektryczną lub paliwa gazowe na potrzeby podstawowej działalności, wysokość tych kosztów i odszkodowań nie może przekraczać wysokości bezpośrednich strat ekonomicznych, jakie poniosło przedsiębiorstwo energetyczne w wyniku rozwiązania umowy zawartej na czas oznaczony przez odbiorcę.
 
-3b. Sprzedawca energii elektrycznej lub paliw gazowych wskazuje odbiorcy, o którym mowa w ust. 3a, maksymalną wysokość kary umownej, która nie może przekroczyć wartości bezpośrednich strat ekonomicznych poniesionych przez sprzedawcę oraz sposób wyliczenia tych strat.
+3b. Sprzedawca energii elektrycznej lub paliw gazowych wskazuje, w umowie sprzedaży energii elektrycznej lub umowie sprzedaży paliw gazowych lub umowie kompleksowej z odbiorcą w gospodarstwie domowym oraz odbiorcą końcowym będącym mikroprzedsiębiorcą lub małym lub średnim przedsiębiorcą w rozumieniu art. 7 ust. 1 pkt 1–3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, sposób wyliczenia strat ekonomicznych, o których mowa w ust. 3a, poniesionych przez sprzedawcę.
+
+3c. W przypadku umów na czas oznaczony z gwarancją stałej ceny sprzedawca energii elektrycznej wskazuje odbiorcy, o którym mowa w ust. 3b, maksymalną wysokość odszkodowań, o których mowa w ust. 3a zdanie drugie.
 
 4. Umowa, na podstawie której przedsiębiorstwo energetyczne dostarcza paliwa gazowe lub energię elektryczną odbiorcy tych paliw lub energii w gospodarstwie domowym, ulega rozwiązaniu z ostatnim dniem miesiąca następującego po miesiącu, w którym oświadczenie tego odbiorcy dotarło do przedsiębiorstwa energetycznego. Odbiorca ten może wskazać późniejszy termin rozwiązania umowy.
 
@@ -605,7 +613,33 @@ source: pdf
 
 1. Użytkownik systemu elektroenergetycznego, w tym operator systemu dystrybucyjnego, operator systemu przesyłowego lub sprzedawca, prowadzi rozliczenia za energię elektryczną, usługi przesyłania, dystrybucji lub usługi systemowe wyłącznie na podstawie informacji rynku energii zarejestrowanych w centralnym systemie informacji rynku energii.
 
-2. Przepisu ust. 1 nie stosuje się w przypadku awarii centralnego systemu informacji rynku energii uniemożliwiającej dokonywanie rozliczeń za energię elektryczną, usługi przesyłania, dystrybucji lub usługi systemowe.
+2. W przypadku braku możliwości prowadzenia rozliczeń na podstawie informacji rynku energii zarejestrowanych w centralnym systemie informacji rynku energii, spowodowanej niedostępnością:
+
+- **1)** centralnego systemu informacji rynku energii lub
+- **2)** systemu informacyjnego współpracującego z centralnym systemem informacji rynku energii, wykorzystywanego przez podmiot, o którym mowa w art. 11zg ust. 1, lub operatora systemu przesyłowego elektroenergetycznego – dopuszcza się prowadzenie rozliczeń, o których mowa w ust. 1, na podstawie danych pomiarowych oraz innych informacji rynku energii niezarejestrowanych w centralnym systemie informacji rynku energii, w zakresie, w jakim ta niedostępność uniemożliwia zarejestrowanie danych pomiarowych lub innych informacji rynku energii w centralnym systemie informacji rynku energii lub ich pozyskanie z tego systemu.
+
+3. W przypadku odbiorców końcowych korzystających z przedpłatowej formy rozliczeń energii elektrycznej dopuszcza się prowadzenie rozliczeń oraz wystawianie dokumentów rozliczeniowych na podstawie informacji pochodzących z systemów obsługujących rozliczenia przedpłatowe, niezarejestrowanych w centralnym systemie informacji rynku energii.
+
+4. Podmiot, o którym mowa w art. 11zg ust. 1, którego systemy informacyjne współpracują z centralnym systemem informacji rynku energii, oraz operator systemu przesyłowego elektroenergetycznego przekazują do operatora informacji rynku energii informacje o:
+
+- **1)** niedostępności swojego systemu informacyjnego – w terminie niedłuższym niż 1 godzina od stwierdzenia tej niedostępności;
+- **2)** zakresie niedostępności oraz przewidywanym terminie usunięcia niedostępności – w terminie określonym w planie działania, o którym mowa w art. 11zha ust. 1, przy czym termin ten nie może być dłuższy niż 3 godziny od stwierdzenia niedostępności albo stwierdzenia zmiany przewidywanego terminu usunięcia niedostępności;
+- **3)** usunięciu niedostępności – w terminie określonym w planie działania, o którym mowa w art. 11zha ust. 1, przy czym termin ten nie może być dłuższy niż 2 godziny od przywrócenia normalnej pracy swojego systemu informacyjnego.
+
+5. Operator informacji rynku energii przekazuje podmiotom, o których mowa w art. 11zg ust. 1, oraz operatorowi systemu przesyłowego elektroenergetycznego informacje o:
+
+- **1)** niedostępności centralnego systemu informacji rynku energii, jej zakresie oraz przewidywanym terminie jej usunięcia – w terminie określonym w planie działania, o którym mowa w art. 11zha ust. 1, przy czym termin ten nie może być dłuższy niż 2 godziny od stwierdzenia tej niedostępności;
+- **2)** usunięciu niedostępności – w terminie niedłuższym niż 1 godzina od usunięcia tej niedostępności.
+
+6. Podmiot, o którym mowa w art. 11zg ust. 1, operator systemu przesyłowego elektroenergetycznego oraz operator informacji rynku energii przekazują informacje, o których mowa odpowiednio w ust. 4 i 5, w sposób określony w planach działania, o których mowa w art. 11zha ust. 1 i 2.
+
+7. Operator informacji rynku energii, podmiot, o którym mowa w art. 11zg ust. 1, którego systemy informacyjne współpracują z centralnym systemem informacji rynku energii, oraz operator systemu przesyłowego elektroenergetycznego usuwają niedostępności odpowiednio centralnego systemu informacji rynku energii albo systemu informacyjnego współpracującego z tym systemem, w terminach określonych w planach działania, o których mowa odpowiednio w art. 11zha ust. 1 i 2, przy czym terminy te nie mogą być dłuższe niż 24 godziny od stwierdzenia niedostępności danego systemu informacyjnego.
+
+8. Wydłużenie terminów, o których mowa w ust. 7, może nastąpić wyłącznie w przypadku, gdy ich dochowanie nie jest możliwe z przyczyn niezależnych odpowiednio od operatora informacji rynku energii, podmiotu, o którym mowa w art. 11zg ust. 1, którego systemy informacyjne współpracują z centralnym systemem informacji rynku energii, albo operatora systemu przesyłowego elektroenergetycznego.
+
+9. Podmioty, o których mowa w art. 11zg ust. 1, oraz operator systemu przesyłowego elektroenergetycznego uzupełniają lub dokonują korekty danych pomiarowych oraz innych informacji rynku energii w centralnym systemie informacji rynku energii po usunięciu niedostępności danego systemu informacyjnego, o której mowa w ust. 4, lub niedostępności centralnego systemu informacji rynku energii, o której mowa w ust. 5.
+
+10. Użytkownik systemu elektroenergetycznego, w tym operator systemu dystrybucyjnego elektroenergetycznego, operator systemu przesyłowego elektroenergetycznego lub sprzedawca energii elektrycznej, po usunięciu niedostępności centralnego systemu informacji rynku energii lub systemu informacyjnego współpracującego z tym systemem, dokonują korekty rozliczeń przeprowadzonych zgodnie z ust. 2, jeżeli zastosowane do tych rozliczeń dane pomiarowe lub inne informacje rynku energii były niezgodne z danymi pomiarowymi lub innymi informacjami rynku energii zarejestrowanymi w centralnym systemie informacji rynku energii po ich uzupełnieniu lub korekcie zgodnie z ust. 9. Korektę, o której mowa w zdaniu pierwszym, sporządza się zgodnie z art. 22 ust. 2 ustawy z dnia 29 września 1994 r. o rachunkowości oraz art. 106j ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263 i 1270), a także przekazuje się w terminie najbliższego rozliczenia dokonywanego po usunięciu niedostępności wraz z informacją o jej przyczynach.
 
 #### Rozdział 2 Dostarczanie paliw i energii
 
@@ -771,7 +805,7 @@ source: pdf
 
 6g. Prezes Urzędu Regulacji Energetyki aktualizuje zbiór praw konsumenta energii, o którym mowa w ust. 6e, w oparciu o aktualny stan prawny. Przepis ust. 6f stosuje się odpowiednio.
 
-6h. Sprzedawca energii elektrycznej, o którym mowa w ust. 4g, informuje odbiorców końcowych, w sposób przejrzysty i zrozumiały, o kosztach, korzyściach i ryzykach związanych z umową z ceną dynamiczną energii elektrycznej oraz o konieczności zainstalowania licznika zdalnego odczytu w celu skorzystania z możliwości zawarcia takiej umowy.
+6h. Sprzedawca energii elektrycznej, o którym mowa w ust. 4g, informuje odbiorców końcowych, w sposób przejrzysty i zrozumiały, o kosztach, korzyściach i ryzykach związanych z umową z ceną dynamiczną energii elektrycznej oraz o konieczności zainstalowania licznika zdalnego odczytu w celu skorzystania z możliwości zawarcia takiej umowy. <6i. Sprzedawca energii elektrycznej, który wystawia odbiorcy energii elektrycznej w gospodarstwie domowym fakturę w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ), przekazuje wraz z tą fakturą przejrzyste i zrozumiałe podsumowanie informacji w niej zawartych, wyrażone w języku niespecjalistycznym, zawierające łączną kwotę do zapłaty, kwotę do zapłaty za obrót energią elektryczną, kwotę do zapłaty za usługi dystrybucji tej energii oraz okres obowiązywania umowy. Podsumowanie nie stanowi integralnej części faktury ani nie jest załącznikiem do faktury w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług.>
 
 7. Umowy, o których mowa w ust. 1, 3 i 4, powinny zawierać także postanowienia określające sposób postępowania w razie utraty przez odbiorcę możliwości wywiązywania się z obowiązku zapłaty za dostarczone paliwa gazowe lub energię lub usługi związane z ich dostarczaniem.
 
@@ -1359,9 +1393,19 @@ source: pdf
 - **1)** wyraził zgodę na wskazaną mu przez przedsiębiorstwo energetyczne wielkość mocy przyłączeniowej, przedsiębiorstwo to wydaje warunki przyłączenia,
 - **2)** nie wyraził zgody na wskazaną mu przez przedsiębiorstwo energetyczne wielkość mocy przyłączeniowej, przedsiębiorstwo to odmawia wydania warunków przyłączenia – przy czym bieg terminu, o którym mowa w ust. 8g, ulega zawieszeniu do dnia otrzymania zgody od podmiotu ubiegającego się o przyłączenie.
 
-1d. Umowy o przyłączenie do sieci nie zawiera się w przypadku, gdy do sieci przesyłowej gazowej ma być przyłączona inna sieć przesyłowa gazowa, a operatorem systemu dla obu sieci wyznaczono to samo przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych. 1da. Umowy o przyłączenie do sieci nie zawiera się, w przypadku gdy do sieci przesyłowej wodorowej ma być przyłączona inna sieć przesyłowa wodorowa, a operatorem systemu dla obu sieci wyznaczono to samo przedsiębiorstwo energetyczne zajmujące się przesyłaniem wodoru, lub w przypadku gdy do sieci przesyłowej gazowej ma być przyłączona sieć przesyłowa wodorowa, a operatorem systemu dla obu tych sieci wyznaczono to samo przedsiębiorstwo energetyczne.
+1d. Umowy o przyłączenie do sieci nie zawiera się w przypadku, gdy do sieci przesyłowej gazowej ma być przyłączona inna sieć przesyłowa gazowa, a operatorem systemu dla obu sieci wyznaczono to samo przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych.
 
-1e. W przypadku odmowy wydania warunków przyłączenia instalacji odnawialnego źródła energii służącej do wytwarzania biometanu z powodu braku technicznych lub ekonomicznych warunków przyłączenia do sieci i odbioru we wskazanej przez wnioskodawcę lokalizacji, przedsiębiorstwo energetyczne, o którym mowa w ust. 1, wskazuje wnioskodawcy najbliższą lokalizację alternatywną, jeżeli przyłączenie w tej lokalizacji spełnia warunki techniczne i ekonomiczne.
+1d. Umowy o przyłączenie do sieci nie zawiera się w przypadku, gdy do sieci przesyłowej gazowej ma być przyłączona instalacja skroplonego gazu ziemnego, jeżeli operatorem tej instalacji wyznaczono przedsiębiorstwo energetyczne zajmujące się przesyłaniem paliw gazowych. 1da. Umowy o przyłączenie do sieci nie zawiera się, w przypadku gdy do sieci przesyłowej wodorowej ma być przyłączona inna sieć przesyłowa wodorowa, a operatorem systemu dla obu sieci wyznaczono to samo przedsiębiorstwo energetyczne zajmujące się przesyłaniem wodoru, lub w przypadku gdy do sieci przesyłowej gazowej ma być przyłączona sieć przesyłowa wodorowa, a operatorem systemu dla obu tych sieci wyznaczono to samo przedsiębiorstwo energetyczne.
+
+1e. W przypadku braku technicznych lub ekonomicznych warunków przyłączenia do sieci instalacji odnawialnego źródła energii służącej do wytwarzania biometanu w lokalizacji wskazanej przez podmiot ubiegający się o przyłączenie do sieci gazowej, przedsiębiorstwo energetyczne, o którym mowa w ust. 1, powiadamia pisemnie wraz z uzasadnieniem podmiot ubiegający się o przyłączenie o:
+
+- **1)** najbliższej lokalizacji alternatywnej, jeżeli przyłączenie w tej lokalizacji spełnia warunki techniczne i ekonomiczne, lub
+- **2)** maksymalnej dostępnej mocy przyłączeniowej w miejscu przyłączenia wskazanym we wniosku. 1ea. Uzasadnienie, o którym mowa w ust. 1e, zawiera co najmniej:
+- **1)** wskazanie przyczyn zaoferowania maksymalnej dostępnej mocy przyłączeniowej mniejszej niż wskazana we wniosku o określenie warunków przyłączenia, o którym mowa w ust. 3a, lub
+- **2)** wyjaśnienie przyczyn zaoferowania lokalizacji alternatywnej, o której mowa w ust. 1e pkt 1;
+- **3)** wskazanie warunków technicznych, w tym wykaz niezbędnych inwestycji, które należy umieścić w planie, o którym mowa w art. 16 ust. 1, mających na celu przyłączenie instalacji odnawialnego źródła energii służącej do wytwarzania biometanu zgodnie z wnioskiem o określenie warunków przyłączenia, o którym mowa w ust. 3a, wraz z orientacyjnymi terminami ich realizacji. 1eb. Jeżeli podmiot ubiegający się o określenie warunków przyłączenia do sieci gazowej instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w terminie 30 dni od dnia otrzymania powiadomienia, o którym mowa w ust. 1e:
+- **1)** wyraził zgodę na wskazaną mu przez przedsiębiorstwo energetyczne maksymalną dostępną wielkość mocy przyłączeniowej albo alternatywną lokalizację, przedsiębiorstwo to określa warunki przyłączenia;
+- **2)** nie wyraził zgody na wskazaną mu przez przedsiębiorstwo energetyczne maksymalną dostępną wielkość mocy przyłączeniowej lub alternatywną lokalizację, przedsiębiorstwo to odmawia określenia warunków przyłączenia. 1ec. Bieg terminu na określenie warunków przyłączenia do sieci gazowej, określony w ust. 8g , ulega zawieszeniu od dnia, w którym nastąpiło powiadomienie, o którym mowa w ust. 1e, do dnia otrzymania zgody od podmiotu ubiegającego się o przyłączenie do sieci gazowej albo do dnia upływu terminu na jej wyrażenie, zgodnie z ust. 1eb. 1ed. W przypadku odmowy określenia warunków przyłączenia, o której mowa w ust. 1eb pkt 2, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych informuje o tym Prezesa Urzędu Regulacji Energetyki oraz dołącza do tej informacji uzasadnienie, o którym mowa w ust. 1e. 1ee. W przypadku odmowy określenia warunków przyłączenia, podmiot ubiegający się o przyłączenie do sieci gazowej może złożyć pisemną deklarację, że zawrze umowę o przyłączenie do sieci gazowej, jeżeli przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych zrealizuje inwestycje określone w uzasadnieniu, o którym mowa w ust. 1e. 1ef. W przypadku gdy przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych odmówi określenia warunków przyłączenia do sieci instalacji odnawialnego źródła energii służącej do wytwarzania biometanu z powodu braku warunków technicznych lub ekonomicznych, o których mowa w ust. 1e, jest obowiązane do zawarcia umowy o przyłączenie do sieci z podmiotem ubiegającym się o przyłączenie do sieci, który złożył deklarację zawarcia umowy, o której mowa w ust. 1ee, określając termin realizacji tej umowy, po uzgodnieniu planu, o którym mowa w art. 16 ust. 1, uwzględniającego inwestycje określone w art. 16 ust. 7 pkt 13.
 
 1f. Do sieci elektroenergetycznej o napięciu znamionowym wyższym niż 1 kV w jednym miejscu przyłączenia można przyłączyć dwie lub większą liczbę instalacji lub dwa lub większą liczbę magazynów energii elektrycznej należących do jednego lub większej liczby podmiotów. Przepisu nie stosuje się do instalacji lub magazynów energii elektrycznej, dla których miejscem przyłączenia do sieci jest instalacja odbiorcy końcowego.
 
@@ -1449,10 +1493,14 @@ source: pdf
 
 2. Podmioty przyłączone do sieci, zgodnie z ust. 1f, pokrywają koszty energii elektrycznej wynikające z różnicy między sumą odczytów energii na układach pomiarowo-rozliczeniowych każdej instalacji lub każdego magazynu energii elektrycznej oraz odczytem na układzie pomiarowo-rozliczeniowym w punkcie przyłączenia. Sposób podziału kosztów określa porozumienie, o którym mowa w ust. 3de pkt 1.
 
+2. Przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją energii elektrycznej, niezwłocznie po otrzymaniu od przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie obrotu energią elektryczną informacji o zawarciu umowy sprzedaży lub umowy kompleksowej sprzedaży energii elektrycznej, podejmuje kontakt z odbiorcą energii elektrycznej w celu ustalenia daty instalacji u niego układu pomiarowo-rozliczeniowego, która następuje w terminie niedłuższym niż 21 dni od dnia otrzymania informacji.
+
 2a. Umowa o przyłączenie do sieci instalacji odnawialnego źródła energii oprócz postanowień wskazanych w ust. 2, powinna również zawierać postanowienia określające, że:
 
 - **1)** termin dostarczenia po raz pierwszy do sieci energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii wykorzystującej do wytworzenia energii elektrycznej energię wiatru na morzu, przy czym termin ten nie może być dłuższy niż 120 miesięcy od dnia zawarcia tej umowy;
-- **2)** niedostarczenie po raz pierwszy do sieci energii elektrycznej wytworzonej w tej instalacji we wskazanym w umowie o przyłączenie terminie jest podstawą wypowiedzenia umowy o przyłączenie.
+- **2)** niedostarczenie po raz pierwszy do sieci energii elektrycznej wytworzonej w tej instalacji we wskazanym w umowie o przyłączenie terminie jest podstawą wypowiedzenia umowy o przyłączenie;
+- **3)** termin dostarczenia po raz pierwszy do sieci gazowej biometanu wytworzonego w tej instalacji, przy czym termin ten nie może być dłuższy niż 60 miesięcy od dnia zawarcia tej umowy;
+- **4)** niedostarczenie po raz pierwszy do sieci gazowej biometanu wytworzonego w tej instalacji we wskazanym w umowie terminie jest podstawą wypowiedzenia umowy o przyłączenie.
 
 2b. Umowa o przyłączenie do sieci magazynu energii elektrycznej, oprócz postanowień wskazanych w ust. 2, zawiera również postanowienia określające parametry magazynu energii elektrycznej, w szczególności łączną moc zainstalowaną elektryczną magazynu energii elektrycznej wyrażoną w kW, pojemność nominalną wyrażoną w kWh i sprawność magazynu energii elektrycznej.
 
@@ -1519,7 +1567,7 @@ source: pdf
 - **5)** zobowiązanie każdej ze stron porozumienia do przestrzegania instrukcji, o której mowa w art. 9g ust. 4, przepisów wydanych na podstawie art. 9 ust. 3 i 4, aktów prawnych wydanych na podstawie art. 59–61 rozporządzenia 2019/943 oraz metod, warunków, wymogów i zasad dotyczących wymagań technicznych dla jednostek wytwórczych, ustanowionych na podstawie tych aktów prawnych;
 - **6)** oświadczenie każdej ze stron porozumienia o przyjęciu wraz z pozostałymi stronami porozumienia solidarnej odpowiedzialności wobec operatora systemu elektroenergetycznego z tytułu przekroczenia mocy przyłączeniowej, w przypadku o którym mowa w ust. 2 ;
 - **7)** oświadczenie każdej ze stron porozumienia o wyrażeniu zgody na weryfikację przez operatora systemu elektroenergetycznego parametrów technicznych instalacji lub magazynu energii elektrycznej, treści porozumienia w zakresie określonym w pkt 1 lit. a, dokumentów, o których mowa w pkt 2, treści upoważnienia, o którym mowa w pkt 4, i treści zobowiązania, o którym mowa w pkt 5, a w przypadku, o którym mowa w ust. 2 , również treści zobowiązania, o którym mowa w pkt 3, oraz treści oświadczenia, o którym mowa w pkt 6. 3df. W przypadku gdy w miejscu przyłączenia do sieci, w którym:
-- **1)** jest przyłączona jednostka wytwórcza, o której mowa w art. 4 ust. 2 rozporządzenia Komisji (UE) 2016/631 z dnia 14 kwietnia 2016 r. ustanawiającego kodeks sieci dotyczący wymogów w zakresie przyłączenia jednostek wytwórczych do sieci (Dz. Urz. UE L 112 z 27.04.2016, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2016/631”, przyłącza się kolejną jednostkę wytwórczą lub instalację odbiorczą, lub system dystrybucyjny albo
+- **1)** jest przyłączona jednostka wytwórcza, o której mowa w art. 4 ust. 2 rozporządzenia 2016/631, przyłącza się kolejną jednostkę wytwórczą lub instalację odbiorczą, lub system dystrybucyjny albo
 - **2)** jest przyłączona instalacja odbiorcza, o której mowa w art. 4 ust. 2 rozporządzenia Komisji (UE) 2016/1388 z dnia 17 sierpnia 2016 r. ustanawiającego kodeks sieci dotyczący przyłączania odbioru (Dz. Urz. UE L 223 z 18.08.2016, str. 10, z późn. zm. ), zwanego dalej „rozporządzeniem 2016/1388”, przyłącza się kolejną instalację odbiorczą lub jednostkę wytwórczą, lub system dystrybucyjny – wymogi określone w tych rozporządzeniach mają zastosowanie wyłącznie do przyłączanej jednostki wytwórczej, instalacji odbiorczej albo systemu dystrybucyjnego, chyba że jednostka wytwórcza, instalacja odbiorcza albo system dystrybucyjny przyłączone podlegały modernizacji, o której mowa w tych rozporządzeniach. 3dg. W przypadku zmiany strony porozumienia, o którym mowa w ust. 3de pkt 1, wynikające z niego prawa i obowiązki przysługują nabywcy instalacji lub magazynu energii elektrycznej. 3dh. W przypadku, o którym mowa w ust. 1g, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją energii elektrycznej w warunkach przyłączenia określa sposób zabezpieczenia zdolności technicznych do nieprzekraczania mocy przyłączeniowej. 3di. Operator systemu elektroenergetycznego właściwy dla miejsca przyłączenia pobiera opłaty za przekroczenie mocy przyłączeniowej przez wytwórcę, w wysokości odpowiadającej opłacie za nielegalny pobór energii elektrycznej względem nadmiarowej energii elektrycznej, która została przez wytwórcę wprowadzona do sieci w wyniku przekroczenia. 3dj. W przypadku przekroczenia mocy przyłączeniowej przez wytwórcę, operator systemu elektroenergetycznego właściwy dla miejsca przyłączenia, może wprowadzić ograniczenia w dostarczaniu przez tego wytwórcę energii elektrycznej do sieci albo całkowicie wstrzymać dostarczanie energii elektrycznej do sieci, bez wypłaty rekompensat oraz bez ponoszenia odpowiedzialności za skutki tych ograniczeń albo odłączenia. Wznowienie dostarczania energii elektrycznej następuje po wdrożeniu przez wytwórcę wskazanego przez operatora sposobu zabezpieczenia zdolności technicznych do nieprzekraczania mocy przyłączeniowej. 3dk. Przepisy ust. 3db–3dj stosuje się odpowiednio w przypadku:
 - **1)** zwiększenia deklarowanej mocy przyłączeniowej przez podmiot, który zawarł umowę o przyłączenie do sieci, o której mowa w ust. 1g;
 - **2)** zmiany parametrów technicznych instalacji lub magazynów energii elektrycznej, o których mowa w ust. 1f, w tym zwiększenia mocy zainstalowanej elektrycznej.
@@ -1666,7 +1714,7 @@ source: pdf
 
 8d. Zgłoszenie, o którym mowa w ust. 8d , zawiera w szczególności:
 
-- **1)** oznaczenie podmiotu ubiegającego się o przyłączenie mikroinstalacji do sieci dystrybucyjnej oraz określenie rodzaju i mocy zainstalowanej elektrycznej mikroinstalacji;
+- **1)** oznaczenie podmiotu ubiegającego się o przyłączenie mikroinstalacji do sieci dystrybucyjnej oraz określenie rodzaju i mocy zainstalowanej elektrycznej mikroinstalacji, a w przypadku przyłączania wraz z tą mikroinstalacją magazynu energii elektrycznej, również moc zainstalowaną elektryczną tego magazynu;
 - **2)** informacje niezbędne do zapewnienia spełnienia przez mikroinstalację wymagań technicznych i eksploatacyjnych, o których mowa w art. 7a;
 - **3)** dane o lokalizacji mikroinstalacji.
 
@@ -1689,8 +1737,8 @@ source: pdf
 
 8d. W przypadku przyłączenia do sieci dystrybucyjnej mikroinstalacji z magazynem energii elektrycznej, do mocy zainstalowanej mikroinstalacji, o której mowa w ust. 8d , nie wlicza się mocy zainstalowanej magazynu energii elektrycznej, o ile:
 
-- **1)** moc zainstalowana magazynu energii elektrycznej,
-- **2)** łączna moc możliwa do wprowadzenia do sieci dystrybucyjnej przez mikroinstalację z magazynem energii elektrycznej – jest nie większa niż moc zainstalowana elektryczna mikroinstalacji.
+- **1)** moc zainstalowana magazynu energii elektrycznej jest niewiększa niż 2,2-krotność mocy zainstalowanej elektrycznej mikroinstalacji oraz
+- **2)** łączna moc, która może być wprowadzana do sieci dystrybucyjnej przez mikroinstalację z magazynem energii elektrycznej, jest niewiększa niż moc zainstalowana elektryczna mikroinstalacji.
 
 8d. W przypadku gdy odbiorca końcowy przyłączony do sieci przedsiębiorstwa energetycznego na napięciu 110 kV wnioskuje o przyłączenie jednostki wytwórczej o mocy do 10 MW i o napięciu nominalnym poniżej 110 kV, przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją energii elektrycznej rozpatruje wniosek i wydaje warunki przyłączenia z uwzględnieniem zasad określonych w rozporządzeniu 2016/631 dla modułu wytwarzania energii typu B.
 
@@ -1824,6 +1872,13 @@ source: pdf
 
 9d. W przypadku rezygnacji z zawarcia umowy o przyłączenie przez podmiot, który złożył deklarację, o której mowa w art. 16 ust. 8ba pkt 1, lub przekształcenia w okresie do pięciu lat od dnia pierwszego wprowadzenia energii do sieci instalacji przyłączanej w inną instalację odnawialnego źródła energii, lub przyłączenia innej instalacji odnawialnego źródła energii zgodnie z ust. 1f, jest obowiązany zwrócić przedsiębiorstwu energetycznemu zajmującemu się dystrybucją energii elektrycznej nakłady poniesione przez to przedsiębiorstwo w związku z realizacją planu, o którym mowa w art. 16 ust. 1, w części dotyczącej rozwoju sieci na potrzeby przyłączenia instalacji tego podmiotu. W rozliczeniu uwzględnia się wysokość wniesionej zaliczki.
 
+9e. W przypadku rezygnacji z zawarcia umowy o przyłączenie do sieci gazowej przez podmiot, który złożył deklarację zawarcia umowy, o której mowa w ust. 1ee, lub rezygnacji przez ten podmiot z realizacji umowy o przyłączenie do sieci gazowej, podmiot ten jest obowiązany zwrócić przedsiębiorstwu energetycznemu zajmującemu się przesyłaniem lub dystrybucją paliw gazowych nakłady finansowe poniesione przez to przedsiębiorstwo w związku z realizacją planu, o którym mowa w art. 16 ust. 1, w części dotyczącej rozwoju sieci niezbędnej do przyłączenia instalacji tego podmiotu. W rozliczeniu nakładów poniesionych przez przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją paliw gazowych uwzględnia się wysokość wniesionej opłaty za przyłączenie lub innych kwot wniesionych przez podmiot na poczet realizacji przyłączenia.
+
+9f. W przypadku przedsiębiorstwa energetycznego zajmującego się przesyłaniem lub dystrybucją paliw gazowych, umowa o przyłączenie, o której mowa w ust. 9, dotycząca instalacji odnawialnego źródła energii służącej do wytwarzania biometanu w rozumieniu art. 2 pkt 3c ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii zawiera:
+
+- **1)** zastrzeżenie, że wysokość opłaty za przyłączenie zastępuje się opłatą ustaloną zgodnie z ust. 8 pkt 8, po uwzględnieniu wymaganych inwestycji w planie, o którym mowa w art. 16 ust. 1, zgodnie z art. 16 ust. 8bc;
+- **2)** sposób i zasady zwrotu różnicy między uzgodnionymi kosztami realizacji przyłączenia a wymaganą wysokością opłaty za przyłączenie.
+
 10. Koszty wynikające z nakładów na realizację przyłączenia podmiotów ubiegających się o przyłączenie, w zakresie, w jakim zostały pokryte wpływami z opłat za przyłączenie do sieci, o których mowa w ust. 8 i 9, nie stanowią podstawy do ustalania w taryfie stawek opłat za przesyłanie lub dystrybucję paliw gazowych lub energii.
 
 11. W umowie o przyłączenie do sieci ciepłowniczej mogą być ustalone niższe stawki opłat za przyłączenie do sieci niż ustalone na podstawie zasad określonych w ust. 8, a w przypadku o którym mowa w art. 7b ust. 1, nie pobiera się opłaty za przyłączenie do sieci.
@@ -1890,7 +1945,25 @@ source: pdf
 4. Prezes Urzędu Regulacji Energetyki, udzielając zgody, o której mowa w ust. 3, uwzględnia:
 
 - **1)** wykorzystanie zdolności przesyłowych istniejącej sieci gazowej;
-- **2)** odmowę świadczenia usług przesyłania lub dystrybucji paliw gazowych istniejącą siecią gazową podmiotowi występującemu o uzyskanie zgody oraz nieuwzględnienie złożonej przez niego skargi na tę odmowę.
+- **2)** odmowę świadczenia usług przesyłania lub dystrybucji paliw gazowych istniejącą siecią gazową podmiotowi występującemu o uzyskanie zgody oraz nieuwzględnienie złożonej przez niego skargi na tę odmowę. <5. Prezes Urzędu Regulacji Energetyki, przed udzieleniem zgody, o której mowa w ust. 3, na budowę gazociągu bezpośredniego służącego do dostarczania biogazu, biogazu rolniczego lub biometanu, ustala, czy gazociąg ten będzie dostarczał biogaz, biogaz rolniczy lub biometan bezpośrednio do instalacji odbiorcy z pominięciem systemu gazowego.
+
+6. Do udzielania zgody, o której mowa w ust. 3, na budowę gazociągu bezpośredniego służącego do dostarczania biogazu, biogazu rolniczego lub biometanu nie stosuje się przesłanek wymienionych w ust. 4.
+
+7. Podmiot posiadający tytuł prawny do gazociągu bezpośredniego służącego do dostarczania biogazu, biogazu rolniczego lub biometanu informuje Prezesa Urzędu Regulacji Energetyki o:
+
+- **1)** rozpoczęciu dostarczania biogazu, biogazu rolniczego lub biometanu tym gazociągiem – w terminie 30 dni od dnia rozpoczęcia dostarczania; 2) zaprzestaniu eksploatacji lub likwidacji tego gazociągu – w terminie 14 dni od dnia wystąpienia danego zdarzenia.
+- **1)** prawidłową eksploatację tego gazociągu oraz procedury postępowania w sytuacjach awaryjnych uwzględniające odmienne od gazu ziemnego właściwości biogazu, biogazu rolniczego lub biometanu;
+- **2)** dotrzymanie parametrów jakościowych biogazu, biogazu rolniczego lub biometanu dostarczanych tym gazociągiem.
+
+2. Podmiot wprowadzający biogaz, biogaz rolniczy lub biometan do gazociągu bezpośredniego służącego do dostarczania biogazu, biogazu rolniczego lub biometanu zapewnia dotrzymanie parametrów jakościowych biogazu, biogazu rolniczego lub biometanu w miejscu wprowadzenia biogazu, biogazu rolniczego lub biometanu do tego gazociągu.
+
+3. Podmioty, o których mowa w ust. 1 i 2, dokonują pomiarów parametrów jakościowych biogazu, biogazu rolniczego lub biometanu dostarczanych gazociągiem bezpośrednim służącym do dostarczania biogazu, biogazu rolniczego lub biometanu.
+
+4. W przypadku gdy wyniki pomiarów, o których mowa w ust. 3, wykażą niespełnienie któregokolwiek z badanych parametrów jakościowych biogazu, biogazu rolniczego lub biometanu, podmiot posiadający tytuł prawny do gazociągu bezpośredniego służącego do dostarczania biogazu, biogazu rolniczego lub biometanu wstrzymuje, do czasu spełnienia tych parametrów, odbiór biogazu, biogazu rolniczego lub biometanu.
+
+5. Spełnianie parametrów jakościowych biogazu, biogazu rolniczego lub biometanu w przypadku, o którym mowa w ust. 4, potwierdza się wynikiem pomiarów, o których mowa w ust. 3.
+
+6. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, parametry jakościowe biogazu, biogazu rolniczego oraz biometanu dostarczanych gazociągiem bezpośrednim służącym do dostarczania biogazu, biogazu rolniczego lub biometanu oraz sposoby ich pomiarów i rejestracji, biorąc pod uwagę bezpieczeństwo użytkowania oraz wpływ tego gazociągu na środowisko i zdrowie ludzi.
 
 **Art. 7aa.**
 
@@ -2051,9 +2124,11 @@ source: pdf
 - **3)** 75 % ciepło pochodzące z kogeneracji, lub
 - **4)** 50 % połączenie energii i ciepła, o których mowa w pkt 1–3.
 
+4a. Na potrzeby uznania systemu ciepłowniczego lub chłodniczego za efektywny energetycznie system ciepłowniczy lub chłodniczy, w rozumieniu ust. 4 pkt 1, za energię z odnawialnych źródeł energii w przypadku kotłów elektrycznych uznaje się ilość ciepła wytworzonego w kotle elektrycznym z energii elektrycznej ze źródeł odnawialnych, określoną zgodnie z art. 116 ust. 1c ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
+
 5. Przedsiębiorstwo energetyczne posiadające koncesję na przesyłanie lub dystrybucję ciepła w danej sieci ciepłowniczej, w terminie do dnia 31 marca każdego roku:
 
-- **1)** przekazuje Prezesowi URE oraz ministrowi właściwemu do spraw energii sprawozdanie z działań mających na celu osiągnięcie efektywnego energetycznie systemu ciepłowniczego, o którym mowa w ust. 4, za poprzedni rok kalendarzowy, zawierające:
+- **1)** przekazuje Prezesowi URE sprawozdanie z działań mających na celu osiągnięcie efektywnego energetycznie systemu ciepłowniczego, o którym mowa w ust. 4, za poprzedni rok kalendarzowy, zawierające:
     - **a)** procentowe udziały energii z odnawialnych źródeł energii, z podaniem rodzaju odnawialnego źródła energii, ciepła odpadowego i ciepła pochodzącego z kogeneracji, w łącznej ilości ciepła dostarczonego do tego systemu ciepłowniczego w poprzednim roku kalendarzowym,
     - **b)** wartości współczynnika nakładu nieodnawialnej energii pierwotnej obliczonego na podstawie przepisów wydanych na podstawie art. 29 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej,
     - **c)** sumę końcowego zużycia energii cieplnej brutto, o której mowa w art. 2 pkt 16 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, wytworzonej przez wszystkich wytwórców ciepła w danym systemie ciepłowniczym wraz z ilością oraz udziałem ciepła wytworzonego z odnawialnych źródeł energii i ciepła odpadowego,
@@ -2069,6 +2144,8 @@ source: pdf
 7. Przepis ust. 6 stosuje się także do przedsiębiorstwa energetycznego zajmującego się przesyłaniem lub dystrybucją ciepła, którego sieć ciepłownicza jest przyłączona do innej sieci ciepłowniczej, w odniesieniu do ciepła przesyłanego z sieci tego przedsiębiorstwa do innej sieci.
 
 8. Minister właściwy do spraw energii, po zasięgnięciu opinii Prezesa URE, określi, w drodze rozporządzenia, wzór sprawozdania, o którym mowa w ust. 5 pkt 1, kierując się koniecznością ujednolicenia formy i sposobu jego przekazywania.
+
+9. Prezes URE, na wniosek ministra właściwego do spraw energii, przekazuje gromadzone sprawozdania, o których mowa w ust. 5 pkt 1, oraz sporządza i przekazuje zestawienia informacji w nich zawartych.
 
 **Art. 8.**
 
@@ -2737,7 +2814,7 @@ source: pdf
 
 1. Operator systemu przesyłowego, operator systemu przesyłowego wodorowego, operator systemu dystrybucyjnego, operator systemu dystrybucyjnego wodorowego, operator systemu magazynowania, operator systemu magazynowania wodoru lub operator systemu skraplania gazu ziemnego są obowiązani do opracowania odpowiednio instrukcji ruchu i eksploatacji sieci przesyłowej, instrukcji ruchu i eksploatacji sieci przesyłowej wodorowej, instrukcji ruchu i eksploatacji sieci dystrybucyjnej, instrukcji ruchu i eksploatacji sieci dystrybucyjnej wodorowej, instrukcji ruchu i eksploatacji instalacji magazynowej, instrukcji ruchu i eksploatacji instalacji magazynowej wodoru lub instrukcji ruchu i eksploatacji instalacji skroplonego gazu ziemnego, zwanych dalej „instrukcjami”.
 
-2. Operator systemu przesyłowego, operator systemu przesyłowego wodorowego, operator systemu dystrybucyjnego, operator systemu dystrybucyjnego wodorowego, operator systemu magazynowania, operator systemu magazynowania wodoru i operator systemu skraplania gazu ziemnego informują użytkowników systemu lub użytkowników systemu wodorowego, w formie pisemnej lub za pomocą innego środka komunikowania przyjętego przez operatora tego systemu, o publicznym dostępie do projektu instrukcji lub jej zmian oraz o możliwości zgłaszania uwag, określając miejsce i termin ich zgłaszania, nie krótszy niż miesiąc od dnia udostępnienia projektu instrukcji lub jej zmian.
+2. Operator systemu przesyłowego, operator systemu przesyłowego wodorowego, operator systemu dystrybucyjnego, operator systemu dystrybucyjnego wodorowego, operator systemu magazynowania, operator systemu magazynowania wodoru i operator systemu skraplania gazu ziemnego informują użytkowników systemu lub użytkowników systemu wodorowego, w formie pisemnej lub za pomocą innego środka komunikowania przyjętego przez operatora tego systemu, o publicznym dostępie do projektu instrukcji lub jej zmian oraz o możliwości zgłaszania uwag, określając miejsce i termin ich zgłaszania, nie krótszy niż miesiąc od dnia udostępnienia projektu instrukcji lub jej zmian. Operator systemu przesyłowego gazowego i operator systemu dystrybucyjnego gazowego stosują przepis zdania pierwszego również do informowania podmiotów zajmujących się wytwarzaniem paliw gazowych, które złożyły do tych operatorów wniosek o określenie warunków przyłączenia do sieci gazowej.
 
 3. Instrukcje opracowywane dla sieci gazowych określają szczegółowe warunki korzystania z tych sieci przez użytkowników systemu oraz warunki i sposób prowadzenia ruchu, eksploatacji i planowania rozwoju tych sieci, w szczególności dotyczące:
 
@@ -2808,6 +2885,8 @@ source: pdf
 - **4)** współpracy między operatorami systemów elektroenergetycznych, w tym w zakresie koordynowanej sieci 110 kV i niezbędnego układu połączeń sieci oraz zakresu, sposobu i harmonogramu przekazywania informacji;
 - **5)** przekazywania informacji między przedsiębiorstwami energetycznymi a odbiorcami, w tym wydzielonymi odbiorcami;
 - **5a)** procedur, sposobu postępowania i zakresu wymiany informacji niezbędnych w przypadku wprowadzenia ograniczeń, o których mowa w art. 11 ust. 1, i opracowania planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej;
+- **5b)** wymagań w zakresie przekazywania danych strukturalnych, danych grafikowych i danych czasu rzeczywistego oraz wymagań w zakresie realizacji danych grafikowych oraz poleceń operatora systemu elektroenergetycznego dla modułów wytwarzania energii lub magazynów energii elektrycznej;
+- **5c)** kryteriów spełnienia wymagań w zakresie przekazywania oraz realizacji danych grafikowych, spełnienia wymagań w zakresie przekazywania danych czasu rzeczywistego oraz spełnienia wymagań w zakresie realizacji poleceń operatora systemu elektroenergetycznego dla modułów wytwarzania energii lub magazynów energii elektrycznej, których niespełnienie stanowi rażące naruszenie tych wymagań z punktu widzenia bezpieczeństwa pracy sieci elektroenergetycznej lub warunków, jakie muszą zostać spełnione dla jego utrzymania;
 - **6)** parametrów jakościowych energii elektrycznej, standardów jakościowych obsługi użytkowników systemu oraz zasad prowadzenia rozliczeń, w tym ustalania terminów wnoszenia opłat przez użytkowników systemu;
 - **6a)** wydawania oraz wykonywania poleceń, o których mowa w art. 9c ust. 7a lub 7b, oraz obliczania i wypłaty rekompensaty finansowej, o której mowa w art. 13 ust. 7 rozporządzenia 2019/943, z tytułu nierynkowego redysponowania jednostkami wytwórczymi wykorzystującymi energię wiatru lub słońca, lub magazynów energii elektrycznej oraz kryteria i zasady ustalania, który z operatorów systemu elektroenergetycznego jest uznawany za wydającego polecenie i obowiązanego do zapłaty rekompensaty w przypadku poleceń, o których mowa w art. 9c ust. 7a lub 7b, wydanych wytwórcy lub posiadaczowi magazynu energii elektrycznej przyłączonemu do koordynowanej sieci 110 kV, oraz rozliczeń za niewykonanie poleceń, o których mowa w art. 9c ust. 7a lub 7b;
 - **7)** wymagań w zakresie bezpieczeństwa pracy sieci elektroenergetycznej i warunków, jakie muszą zostać spełnione dla jego utrzymania;
@@ -2882,7 +2961,7 @@ source: pdf
 
 6b. Rozliczeń wynikających z niezbilansowania energii elektrycznej pobranej, wprowadzonej lub pobranej i wprowadzonej, w tym będącej przedmiotem partnerskiego handlu energią z odnawialnych źródeł energii, dokonuje jeden podmiot odpowiedzialny za bilansowanie.
 
-7. Operator systemu przesyłowego przedkłada Prezesowi Urzędu Regulacji Energetyki do zatwierdzenia, w drodze decyzji, instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu uwagach oraz sposobie ich uwzględnienia. Operator zamieszcza te dokumenty na swojej stronie internetowej.
+7. Operator systemu przesyłowego przedkłada Prezesowi Urzędu Regulacji Energetyki do zatwierdzenia, w drodze decyzji, instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu i podmioty, o których mowa w ust. 2 w zdaniu drugim, uwagach oraz sposobie ich uwzględnienia. Operator zamieszcza te dokumenty na swojej stronie internetowej.
 
 7a. Prezes Urzędu Regulacji Energetyki może, w decyzji, o której mowa w ust. 7 i 8, zatwierdzić instrukcję, jeżeli nie są spełnione kryteria określone odpowiednio w ust. 4b i 5f w odniesieniu do jednej usługi systemowej niedotyczącej częstotliwości lub usługi elastyczności albo większej liczby usług systemowych niedotyczących częstotliwości lub usług elastyczności, w przypadku gdy świadczenie danej usługi w warunkach rynkowych nie jest efektywne ekonomicznie.
 
@@ -2892,20 +2971,20 @@ source: pdf
 
 7d. Wykorzystywanie w pełni zintegrowanych elementów sieci do zapewnienia bezpieczeństwa pracy sieci przesyłowej lub dystrybucyjnej elektroenergetycznej lub spełnienia parametrów jakościowych energii elektrycznej w tych sieciach nie stanowi świadczenia ani zakupu usług systemowych.
 
-8. Operator systemu dystrybucyjnego, operator systemu magazynowania i operator systemu skraplania gazu ziemnego, w terminie 60 dni od dnia ogłoszenia zatwierdzonej instrukcji, o której mowa w ust. 7, przedkładają Prezesowi Urzędu Regulacji Energetyki do zatwierdzenia, w drodze decyzji, instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu uwagach oraz sposobie ich uwzględnienia. Operatorzy zamieszczają te dokumenty na swoich stronach internetowych.
+8. Operator systemu dystrybucyjnego, operator systemu magazynowania i operator systemu skraplania gazu ziemnego, w terminie 60 dni od dnia ogłoszenia zatwierdzonej instrukcji, o której mowa w ust. 7, przedkładają Prezesowi Urzędu Regulacji Energetyki do zatwierdzenia, w drodze decyzji, instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu i podmioty, o których mowa w ust. 2 w zdaniu drugim, uwagach oraz sposobie ich uwzględnienia. Operatorzy zamieszczają te dokumenty na swoich stronach internetowych.
 
 8a. Przepisów ust. 8, 8c i 8d nie stosuje się do instrukcji opracowanej przez:
 
 - **1)** przedsiębiorstwo, o którym mowa w art. 9d ust. 7;
 - **2)** operatora systemu skraplania gazu ziemnego, który jest operatorem na instalacjach skroplonego gazu ziemnego o łącznej zdolności regazyfikacji lub skraplania nie wyższej niż 150 mln m rocznie, co odpowiada 1 650 GWh rocznie.
 
-8b. Przedsiębiorstwo, o którym mowa w art. 9d ust. 7, lub operator, o którym mowa w ust. 8a, w terminie 90 dni od dnia ogłoszenia zatwierdzonej instrukcji, o której mowa w ust. 7, zamieszcza na swojej stronie internetowej oraz udostępnia w swojej siedzibie do publicznego wglądu opracowaną instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu uwagach oraz sposobie ich uwzględnienia.
+8b. Przedsiębiorstwo, o którym mowa w art. 9d ust. 7, lub operator, o którym mowa w ust. 8a, w terminie 90 dni od dnia ogłoszenia zatwierdzonej instrukcji, o której mowa w ust. 7, zamieszcza na swojej stronie internetowej oraz udostępnia w swojej siedzibie do publicznego wglądu opracowaną instrukcję wraz z informacją o zgłoszonych przez użytkowników systemu i podmioty, o których mowa w ust. 2 w zdaniu drugim, uwagach oraz sposobie ich uwzględnienia.
 
-8c. Prezes Urzędu Regulacji Energetyki, po przeprowadzeniu analizy informacji o zgłoszonych przez użytkowników systemu uwagach oraz sposobie ich uwzględnienia lub w przypadku istotnej zmiany projektu instrukcji lub jej zmian, w uzasadnionym przypadku, może wezwać operatora systemu przesyłowego, operatora systemu dystrybucyjnego, operatora systemu magazynowania lub operatora systemu skraplania gazu ziemnego do powtórzenia możliwości zgłaszania uwag, o której mowa w ust. 2, określając termin udostępnienia projektu instrukcji lub jej zmian.
+8c. Prezes Urzędu Regulacji Energetyki, po przeprowadzeniu analizy informacji o zgłoszonych przez użytkowników systemu i podmioty, o których mowa w ust. 2 w zdaniu drugim, uwagach oraz sposobie ich uwzględnienia lub w przypadku istotnej zmiany projektu instrukcji lub jej zmian, w uzasadnionym przypadku, może wezwać operatora systemu przesyłowego, operatora systemu dystrybucyjnego, operatora systemu magazynowania lub operatora systemu skraplania gazu ziemnego do powtórzenia możliwości zgłaszania uwag, o której mowa w ust. 2, określając termin udostępnienia projektu instrukcji lub jej zmian.
 
 8d. Prezes Urzędu Regulacji Energetyki, w drodze decyzji, zatwierdza instrukcję, jeżeli:
 
-- **1)** spełnia ona wymagania określone w ustawie, jest zgodna z przepisami odrębnymi, równoważy interesy użytkowników systemu oraz nie stanowi zagrożenia dla rozwoju konkurencji na rynku energii elektrycznej lub gazu ziemnego;
+- **1)** spełnia ona wymagania określone w ustawie, jest zgodna z przepisami odrębnymi, równoważy interesy użytkowników systemu i podmiotów, o których mowa w ust. 2 w zdaniu drugim, oraz nie stanowi zagrożenia dla rozwoju konkurencji na rynku energii elektrycznej lub gazu ziemnego;
 - **2)** warunki, na jakich są przyłączane urządzenia wytwórcze i magazyny energii elektrycznej, w zakresie, w jakim przewiduje uprawnienie przedsiębiorstwa energetycznego zajmującego się przesyłaniem lub dystrybucją energii elektrycznej do ograniczania gwarantowanej mocy przyłączeniowej lub przyłączenia z zastrzeżeniem ograniczeń operacyjnych, skutkujących brakiem gwarancji niezawodnych dostaw energii elektrycznej, w celu równoważenia dostaw energii elektrycznej z zapotrzebowaniem na tę energię lub zapewnienia bezpieczeństwa pracy sieci elektroenergetycznej, są wprowadzone na podstawie przejrzystych i niedyskryminacyjnych procedur i nie tworzą nieuzasadnionych przeszkód utrudniających wejście na rynek.
 
 8e. Prezes Urzędu Regulacji Energetyki może wezwać operatora systemu przesyłowego, operatora systemu dystrybucyjnego, operatora systemu magazynowania lub operatora systemu skraplania gazu ziemnego do zmiany stosowanej przez nich instrukcji, jeżeli instrukcja ta nie odpowiada wymaganiom określonym w ust. 8d. W wezwaniu określa się zakres zmian oraz wyznacza się odpowiedni termin na ich wprowadzenie. W przypadku nieprzedłożenia Prezesowi Urzędu Regulacji Energetyki w wyznaczonym terminie zmienionej instrukcji do zatwierdzenia, Prezes Urzędu Regulacji Energetyki może, w drodze decyzji, z urzędu zmienić instrukcję właściwego operatora w określonym w wezwaniu zakresie.
@@ -2990,7 +3069,7 @@ source: pdf
 
 3g. Decyzja, o której mowa w ust. 3e, wiąże z dniem następującym po dniu wygaśnięcia dotychczasowej umowy powierzającej pełnienie obowiązków operatora systemu przesyłowego gazowego, o której mowa w ust. 3b.
 
-3h. Decyzja, o której mowa w ust. 3e, podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ) nie stosuje się.
+3h. Decyzja, o której mowa w ust. 3e, podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479⁵² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ) nie stosuje się.
 
 3i. Decyzja, o której mowa w ust. 3e, zastępuje umowę powierzającą pełnienie obowiązków operatora systemu przesyłowego gazowego w zakresie objętym tą decyzją.
 
@@ -3394,7 +3473,9 @@ source: pdf
 - **1)** wytwarzania energii elektrycznej lub pozostawania w gotowości do jej wytwarzania;
 - **2)** utrzymywania rezerw mocy wytwórczych lub zapewnienia innych usług systemowych, w wysokości i w sposób określony w umowie zawartej z operatorem systemu przesyłowego elektroenergetycznego, a w przypadkach wynikających z art. 9c ust. 3 – z operatorem systemu dystrybucyjnego elektroenergetycznego;
 - **3)** utrzymywania zdolności źródeł do wytwarzania energii elektrycznej w ilości i jakości wynikającej z zawartych umów sprzedaży oraz umów o świadczenie usług przesyłania lub dystrybucji energii elektrycznej;
-- **4)** współpracy z operatorem systemu elektroenergetycznego, do którego sieci źródło jest przyłączone, w szczególności do przekazywania temu operatorowi niezbędnych informacji o stanie urządzeń wytwórczych i wykonywania jego poleceń, na zasadach i warunkach określonych w ustawie, przepisach wydanych na podstawie art. 9 ust. 3, instrukcji, o której mowa w art. 9g ust. 1, i umowie zawartej z operatorem systemu elektroenergetycznego.
+- **4)** (uchylony) 1a. Przedsiębiorstwo energetyczne zajmujące się wytwarzaniem energii elektrycznej w źródłach stanowiących moduł wytwarzania energii typu B, C lub D przyłączonych do sieci elektroenergetycznej jest obowiązane do współpracy z operatorem systemu elektroenergetycznego, do którego sieci elektroenergetycznej dane źródło jest przyłączone, w tym do przekazywania temu operatorowi w odniesieniu do tego źródła danych strukturalnych oraz danych czasu rzeczywistego, a także do przekazywania i realizacji danych grafikowych oraz realizacji poleceń operatorów systemu elektroenergetycznego, w zakresie oraz zgodnie z wymaganiami określonymi w ustawie, przepisach wydanych na podstawie art. 9 ust. 3 i 4, metodzie przyjętej na podstawie art. 40 ust. 5 rozporządzenia Komisji (UE) 2017/1485 z dnia 2 sierpnia 2017 r. ustanawiającego wytyczne dotyczące pracy systemu przesyłowego energii elektrycznej (Dz. Urz. UE L 220 z 25.08.2017, str. 1), instrukcji, o której mowa w art. 9g ust. 1, oraz umowie zawartej z operatorem systemu elektroenergetycznego.
+
+1b. Przedsiębiorstwo energetyczne zajmujące się agregacją lub będące sprzedawcą energii elektrycznej, upoważnione na podstawie art. 4b ust. 12 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, w przypadku gdy zarządza pracą źródeł stanowiących moduły wytwarzania energii typu A, jest obowiązane do przekazywania operatorom systemów elektroenergetycznych, do których sieci elektroenergetycznych źródła są przyłączone, i realizacji danych grafikowych w odniesieniu do tych źródeł, w zakresie oraz zgodnie z wymaganiami określonymi w instrukcji, o której mowa w art. 9g ust. 1.
 
 2. W celu zapewnienia bezpieczeństwa dostaw energii elektrycznej, operator systemu przesyłowego elektroenergetycznego lub systemu połączonego elektroenergetycznego wydaje, stosownie do planów działania, procedur i planów wprowadzania ograniczeń, o których mowa w przepisach wydanych na podstawie art. 9 ust. 3 i art. 11 ust. 6, instrukcji, o której mowa w art. 9g ust. 1, oraz postanowień umów o świadczenie usług przesyłania energii elektrycznej zawartych z użytkownikami systemu, w tym z odbiorcami, polecenia dyspozytorskie wytwórcy, operatorowi systemu dystrybucyjnego elektroenergetycznego oraz odbiorcom.
 
@@ -3412,6 +3493,28 @@ source: pdf
 - **2)** pozostałe obowiązki wynikające z ustawy i przepisów wydanych na podstawie art. 9 ust. 3 i 4 oraz aktów prawnych i dokumentów określonych w art. 9g ust. 12.
 
 8. Obowiązki wynikające z ust. 7 nie naruszają prawa każdej ze stron porozumienia, o którym mowa w art. 7 ust. 3de pkt 1, do zawierania umowy sprzedaży energii elektrycznej, a także zawierania transakcji, o których mowa w art. 50b ust. 1 ustawy z dnia 26 października 2000 r. o giełdach towarowych, w odniesieniu do każdej jednostki wytwórczej lub magazynu energii elektrycznej przyłączonych do sieci zgodnie z art. 7 ust. 1f. Zawarcie umowy o świadczenie usług przesyłania lub dystrybucji, o której mowa w art. 5 ust. 2a , uznaje się, zgodnie z art. 5 ust. 1, za podstawę do dostarczania energii elektrycznej z tych jednostek wytwórczych lub magazynów energii elektrycznej.
+
+**Art. 9ja.**
+
+1. Przedsiębiorstwo energetyczne zajmujące się magazynowaniem energii elektrycznej w magazynie energii elektrycznej o łącznej mocy zainstalowanej elektrycznej większej niż 50 kW przyłączonym do sieci elektroenergetycznej, niebędącym magazynem energii elektrycznej w mikroinstalacji prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, jest obowiązane do współpracy z operatorem systemu elektroenergetycznego, do którego sieci elektroenergetycznej magazyn energii elektrycznej jest przyłączony, w tym do przekazywania temu operatorowi w odniesieniu do tego magazynu energii elektrycznej danych strukturalnych oraz danych czasu rzeczywistego, a także do przekazywania i realizacji danych grafikowych oraz realizacji poleceń operatorów systemu elektroenergetycznego, w zakresie oraz zgodnie z wymaganiami określonymi w ustawie, przepisach wydanych na podstawie art. 9 ust. 3 i 4, instrukcji, o której mowa w art. 9g ust. 1, oraz umowie zawartej z operatorem systemu elektroenergetycznego.
+
+2. Przedsiębiorstwo energetyczne zajmujące się agregacją, w przypadku gdy zarządza pracą magazynów energii elektrycznej o łącznej mocy zainstalowanej elektrycznej niewiększej niż 50 kW, magazynów energii elektrycznej w mikroinstalacjach prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, jest obowiązane do przekazywania operatorom systemów elektroenergetycznych, do których sieci elektroenergetycznych te magazyny energii elektrycznej są przyłączone, i realizacji danych grafikowych w odniesieniu do tych magazynów energii elektrycznej, w zakresie oraz zgodnie z wymaganiami określonymi w instrukcji, o której mowa w art. 9g ust. 1.
+
+**Art. 9jb.** Właściciel źródła stanowiącego moduł wytwarzania energii typu B, C lub D, niebędący przedsiębiorstwem energetycznym zajmującym się wytwarzaniem energii elektrycznej, jest obowiązany do współpracy z operatorem systemu elektroenergetycznego, do którego sieci elektroenergetycznej są przyłączone jego urządzenia, instalacje lub sieć, w tym do przekazywania temu operatorowi w odniesieniu do tego źródła danych strukturalnych oraz danych czasu rzeczywistego, a także do przekazywania i realizacji danych grafikowych oraz realizacji poleceń operatorów systemu elektroenergetycznego, w zakresie oraz zgodnie z wymaganiami określonymi w ustawie, przepisach wydanych na podstawie art. 9 ust. 3 i 4, szczegółowych wymaganiach dotyczących sposobu i zakresu wymiany danych określonych na podstawie art. 40 ust. 5 rozporządzenia Komisji (UE) 2017/1485 z dnia 2 sierpnia 2017 r. ustanawiającego wytyczne dotyczące pracy systemu przesyłowego energii elektrycznej, instrukcji, o której mowa w art. 9g ust. 1, oraz umowie zawartej z operatorem systemu elektroenergetycznego.
+
+**Art. 9jc.** Posiadacz magazynu energii elektrycznej o łącznej mocy zainstalowanej elektrycznej większej niż 50 kW przyłączonego do sieci elektroenergetycznej, niebędącego magazynem energii elektrycznej w mikroinstalacji prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, niebędący przedsiębiorstwem energetycznym zajmującym się magazynowaniem energii elektrycznej, jest obowiązany do współpracy z operatorem systemu elektroenergetycznego, do którego sieci elektroenergetycznej magazyn energii elektrycznej jest przyłączony, w tym do przekazywania temu operatorowi w odniesieniu do tego magazynu energii elektrycznej danych strukturalnych oraz danych czasu rzeczywistego, a także do przekazywania i realizacji danych grafikowych oraz realizacji poleceń operatorów systemu elektroenergetycznego, w zakresie oraz zgodnie z wymaganiami określonymi w ustawie, przepisach wydanych na podstawie art. 9 ust. 3 i 4, instrukcji, o której mowa w art. 9g ust. 1, oraz umowie zawartej z operatorem systemu elektroenergetycznego.
+
+**Art. 9jd.**
+
+1. Przedsiębiorstwa energetyczne, o których mowa w art. 9j ust. 1b i art. 9ja ust. 2, w przypadku gdy pozyskują dane czasu rzeczywistego, wymienione w instrukcji, o której mowa w art. 9g ust. 1, o pracy źródeł, o których mowa w art. 9j ust. 1b, oraz magazynów energii elektrycznej, o których mowa w art. 9ja ust. 2, są obowiązane do przekazywania na bieżąco tych danych do operatora systemu elektroenergetycznego, do którego sieci elektroenergetycznej zasoby te są przyłączone, w zakresie oraz zgodnie z wymaganiami określonymi w instrukcji, o której mowa w art. 9g ust. 1.
+
+2. Przedsiębiorstwa energetyczne, o których mowa w art. 9j ust. 1b i art. 9ja ust. 2, na wniosek operatora systemu elektroenergetycznego, do którego sieci elektroenergetycznej są przyłączone zasoby, o których mowa w tych przepisach, składają, w terminie 21 dni od dnia otrzymania wniosku, do tego operatora pisemne oświadczenie o zakresie i sposobie pozyskiwania danych czasu rzeczywistego o pracy tych zasobów.
+
+**Art. 9je.**
+
+1. W przypadku gdy przedsiębiorstwo energetyczne, o którym mowa w art. 9j ust. 1a i art. 9ja ust. 1, właściciel źródła, o którym mowa w art. 9jb, lub posiadacz magazynu energii elektrycznej, o którym mowa w art. 9jc, rażąco naruszy wymagania w zakresie przekazywania lub realizacji danych grafikowych, wymagania w zakresie przekazywania danych czasu rzeczywistego lub wymagania w zakresie realizacji poleceń operatora systemu elektroenergetycznego w odniesieniu do modułu wytwarzania energii lub magazynu energii elektrycznej, operator systemu elektroenergetycznego może w każdym przypadku tego naruszenia, na zasadach określonych w instrukcji, o której mowa w art. 9g ust. 1, na okres niedłuższy niż 24 godziny, ograniczyć albo wstrzymać świadczenie usług przesyłania albo dystrybucji energii elektrycznej, przez ograniczenie wprowadzania energii elektrycznej do sieci elektroenergetycznej, poboru energii elektrycznej z tej sieci albo odłączenie od sieci elektroenergetycznej tego modułu wytwarzania energii lub magazynu energii elektrycznej.
+
+2. Z tytułu ograniczenia albo wstrzymania świadczenia usług przesyłania albo dystrybucji energii elektrycznej zgodnie z ust. 1, przedsiębiorstwu energetycznemu, właścicielowi źródła oraz posiadaczowi magazynu energii elektrycznej, o których mowa w ust. 1, nie przysługuje odszkodowanie lub rekompensata, a operator systemu elektroenergetycznego nie ponosi odpowiedzialności za skutki ograniczeń albo odłączenia.
 
 **Art. 9k.**
 
@@ -3597,11 +3700,11 @@ source: pdf
 - **1)** bezpieczeństwa energetycznego Rzeczypospolitej Polskiej polegającego na długookresowym braku równowagi na rynku paliwowo energetycznym,
 - **2)** bezpieczeństwa dostaw energii elektrycznej,
 - **3)** bezpieczeństwa osób,
-- **4)** wystąpieniem znacznych strat materialnych – na terytorium Rzeczypospolitej Polskiej lub jego części mogą być wprowadzone na czas oznaczony ograniczenia w sprzedaży paliw stałych oraz w dostarczaniu i poborze energii elektrycznej lub ciepła.
+- **4)** wystąpieniem znacznych strat materialnych – na terytorium Rzeczypospolitej Polskiej lub jego części mogą być wprowadzone na czas oznaczony ograniczenia w dostarczaniu i poborze energii elektrycznej, sprzedaży paliw stałych lub dostarczaniu ciepła.
 
 2. Ograniczenia w sprzedaży paliw stałych polegają na sprzedaży tych paliw na podstawie wydanych odbiorcom upoważnień do zakupu określonej ilości paliw.
 
-3. Ograniczenia w dostarczaniu i poborze energii elektrycznej lub ciepła polegają na:
+3. Ograniczenia w dostarczaniu i poborze energii elektrycznej lub dostarczaniu ciepła polegają na:
 
 - **1)** ograniczeniu maksymalnego poboru mocy elektrycznej oraz dobowego poboru energii elektrycznej;
 - **2)** zmniejszeniu lub przerwaniu dostaw ciepła.
@@ -3630,7 +3733,7 @@ source: pdf
 3b. Wynagrodzenie, o którym mowa w ust. 3a, wypłaca:
 
 - **1)** operator systemu przesyłowego elektroenergetycznego – w przypadku odbiorcy przyłączonego do sieci przesyłowej elektroenergetycznej;
-- **2)** operator systemu dystrybucyjnego elektroenergetycznego, do którego sieci przyłączony jest odbiorca, w imieniu operatora systemu przesyłowego elektroenergetycznego – w przypadku odbiorcy przyłączonego do sieci dystrybucyjnej elektroenergetycznej.
+- **2)** operator systemu dystrybucyjnego elektroenergetycznego, do którego sieci jest przyłączony odbiorca, działając w imieniu własnym, lecz na rzecz operatora systemu przesyłowego elektroenergetycznego – w przypadku odbiorcy przyłączonego do sieci dystrybucyjnej elektroenergetycznej.
 
 4. Ograniczenia wprowadzone na zasadach określonych w ust. 2 i 3 podlegają kontroli w zakresie przestrzegania ich stosowania.
 
@@ -3640,28 +3743,36 @@ source: pdf
 - **2)** wojewodowie – w odniesieniu do paliw stałych oraz ciepła;
 - **3)** organy właściwe w sprawach regulacji gospodarki paliwami i energią, o których mowa w art. 21a – w odniesieniu do jednostek wymienionych w tym przepisie.
 
-6. Rada Ministrów określi, w drodze rozporządzenia, szczegółowe zasady i tryb wprowadzania ograniczeń, o których mowa w ust. 1, oraz wypłaty wynagrodzenia, o którym mowa w ust. 3a, biorąc pod uwagę znaczenie odbiorców dla gospodarki i funkcjonowania państwa, w szczególności zadania wykonywane przez tych odbiorców, oraz mając na względzie pokrycie uzasadnionych kosztów ponoszonych przez odbiorców, którzy dostosowują się do ograniczeń, zachętę dla odbiorców do uczestniczenia w mechanizmach rynkowych oraz średnią cenę sprzedaży energii elektrycznej na rynku konkurencyjnym ogłaszaną na podstawie art. 23 ust. 2 pkt 18 lit. b.
+6. Rada Ministrów określi, w drodze rozporządzenia, szczegółowe wymagania dotyczące wprowadzania na czas oznaczony ograniczeń w dostarczaniu i poborze energii elektrycznej oraz wypłaty wynagrodzenia, o którym mowa w ust. 3a, a także tryb postępowania w tych sprawach, biorąc pod uwagę znaczenie odbiorców dla gospodarki i funkcjonowania państwa, w szczególności zadania wykonywane przez tych odbiorców, oraz mając na względzie pokrycie uzasadnionych kosztów ponoszonych przez odbiorców, którzy dostosowują się do ograniczeń, zachętę dla odbiorców do uczestniczenia w mechanizmach rynkowych oraz średnią cenę sprzedaży energii elektrycznej na rynku konkurencyjnym ogłaszaną na podstawie art. 23 ust. 2 pkt 18 lit. b.
 
 6a. Rozporządzenie, o którym mowa w ust. 6, określa w szczególności:
 
-- **1)** sposób wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła, umożliwiający odbiorcom tej energii i ciepła dostosowanie się do tych ograniczeń w określonym czasie;
-- **2)** rodzaje odbiorców objętych ograniczeniami w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła;
-- **3)** zakres i okres ochrony odbiorców przed wprowadzonymi ograniczeniami w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła;
-- **4)** zakres planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła oraz sposób określania w nich wielkości tych ograniczeń;
-- **4a)** sposób i termin opracowywania planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła;
-- **4b)** termin uzgodnienia planów wprowadzenia ograniczeń w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła zgodnie z ust. 35 oraz okres, na jaki uzgadnia się plany wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej;
-- **4c)** zakres informacji przekazywanych zgodnie z ust. 34 między operatorem systemu elektroenergetycznego a odbiorcami energii elektrycznej oraz przedsiębiorstwami energetycznymi zajmującymi się przesyłaniem i dystrybucją ciepła z odbiorcami ciepła;
-- **5)** sposób podawania do publicznej wiadomości informacji o ograniczeniach w dostarczaniu i poborze energii elektrycznej lub w dostarczaniu ciepła;
-- **6)** przypadki, w których za wprowadzenie ograniczeń w dostarczaniu i poborze energii elektrycznej przysługuje odbiorcy wynagrodzenie, o którym mowa w ust. 3a;
-- **7)** sposób ustalania danych niezbędnych do określenia wielkości dokonanego przez odbiorcę zmniejszenia zużycia ilości energii elektrycznej wynikającego z wprowadzonych ograniczeń w dostarczaniu i poborze energii elektrycznej, za które przysługuje wynagrodzenie;
-- **8)** sposób ustalania wynagrodzenia, o którym mowa w ust. 3a, w przypadkach określonych na podstawie pkt 6;
-- **9)** sposób i tryb dokonywania rozliczeń pomiędzy operatorami systemu elektroenergetycznego oraz tymi operatorami i odbiorcami energii elektrycznej z tytułu wypłaty wynagrodzenia, o którym mowa w ust. 3a;
-- **10)** sposób i tryb wymiany informacji oraz zakres i rodzaj przekazywanych danych pomiędzy operatorami systemu elektroenergetycznego oraz tymi operatorami i odbiorcami energii elektrycznej niezbędnych do wypłaty wynagrodzenia, o którym mowa w ust. 3a;
-- **11)** zakres i rodzaj danych, publikowanych przez operatorów systemów elektroenergetycznych, o odbiorcach energii elektrycznej podlegających ograniczeniom lub uwzględnianych w planach wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej.
+- **1)** sposób wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej umożliwiający odbiorcom dostosowanie się do tych ograniczeń w określonym czasie;
+- **2)** rodzaje odbiorców objętych ograniczeniami w dostarczaniu i poborze energii elektrycznej;
+- **3)** zakres i okres ochrony odbiorców przed wprowadzonymi ograniczeniami w dostarczaniu i poborze energii elektrycznej;
+- **4)** zakres planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej oraz sposób określania w nich wielkości tych ograniczeń;
+- **5)** sposób i termin opracowywania planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej;
+- **6)** termin uzgodnienia planów wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej, zgodnie z ust. 3 pkt 1, oraz okres, na jaki uzgadnia się te plany;
+- **7)** zakres informacji przekazywanych, zgodnie z ust. 3 pkt 1, między operatorem systemu elektroenergetycznego a odbiorcami energii elektrycznej;
+- **8)** sposób podawania do publicznej wiadomości informacji o ograniczeniach w dostarczaniu i poborze energii elektrycznej;
+- **9)** przypadki, w których za wprowadzenie ograniczeń w dostarczaniu i poborze energii elektrycznej przysługuje odbiorcy wynagrodzenie, o którym mowa w ust. 3a;
+- **10)** sposób ustalania danych niezbędnych do określenia wielkości dokonanego przez odbiorcę zmniejszenia zużycia energii elektrycznej wynikającego z wprowadzonych ograniczeń w dostarczaniu i poborze energii elektrycznej;
+- **11)** sposób ustalania wynagrodzenia, o którym mowa w ust. 3a, w przypadkach określonych na podstawie pkt 9;
+- **12)** sposób i tryb dokonywania rozliczeń między operatorami systemów elektroenergetycznych oraz tymi operatorami i odbiorcami energii elektrycznej z tytułu wypłaty wynagrodzenia, o którym mowa w ust. 3a;
+- **13)** sposób i tryb wymiany informacji oraz zakres i rodzaj przekazywanych danych między operatorami systemów elektroenergetycznych oraz tymi operatorami i odbiorcami energii elektrycznej niezbędnych do wypłaty wynagrodzenia, o którym mowa w ust. 3a;
+- **14)** zakres i rodzaj danych publikowanych przez operatorów systemów elektroenergetycznych o odbiorcach energii elektrycznej podlegających ograniczeniom lub uwzględnianych w planach wprowadzania ograniczeń w dostarczaniu i poborze energii elektrycznej. 6aa. Rada Ministrów określi, w drodze rozporządzenia, szczegółowe wymagania dotyczące wprowadzania na czas oznaczony ograniczeń w sprzedaży paliw stałych oraz dostarczaniu ciepła, a także tryb postępowania w tych sprawach, biorąc pod uwagę bezpieczeństwo osób, a także znaczenie odbiorców dla gospodarki i funkcjonowania państwa, w szczególności zadania wykonywane przez tych odbiorców. 6ab. Rozporządzenie, o którym mowa w ust. 6aa, określa w szczególności:
+- **1)** sposób wprowadzania ograniczeń w dostarczaniu ciepła umożliwiający odbiorcom dostosowanie się do tych ograniczeń w określonym czasie;
+- **2)** rodzaje odbiorców objętych ograniczeniami w dostarczaniu ciepła;
+- **3)** zakres i okres ochrony odbiorców przed wprowadzonymi ograniczeniami w dostarczaniu ciepła;
+- **4)** zakres planów wprowadzania ograniczeń w dostarczaniu ciepła oraz sposób określania w nich wielkości tych ograniczeń;
+- **5)** sposób i termin opracowywania planów wprowadzania ograniczeń w dostarczaniu ciepła;
+- **6)** termin uzgodnienia planów wprowadzania ograniczeń w dostarczaniu ciepła, zgodnie z ust. 3 pkt 2, oraz okres, na jaki uzgadnia się te plany;
+- **7)** zakres informacji przekazywanych, zgodnie z ust. 3 pkt 2, między odbiorcami ciepła a przedsiębiorstwami energetycznymi zajmującymi się przesyłaniem i dystrybucją ciepła albo podmiotami prowadzącymi działalność w zakresie zaopatrzenia w ciepło;
+- **8)** sposób podawania do publicznej wiadomości informacji o ograniczeniach w dostarczaniu ciepła.
 
 6b. (uchylony)
 
-7. Rada Ministrów, na wniosek ministra właściwego do spraw energii, w drodze rozporządzenia, może wprowadzić na czas oznaczony, na terytorium Rzeczypospolitej Polskiej lub jego części, ograniczenia w sprzedaży paliw stałych oraz w dostarczaniu i poborze energii elektrycznej i ciepła, w przypadku wystąpienia zagrożeń, o których mowa w ust. 1.
+7. Rada Ministrów, na wniosek ministra właściwego do spraw energii, w drodze rozporządzenia, może wprowadzić na czas oznaczony, na terytorium Rzeczypospolitej Polskiej lub jego części, ograniczenia w dostarczaniu i poborze energii elektrycznej, sprzedaży paliw stałych oraz dostarczaniu ciepła, w przypadku wystąpienia zagrożeń, o których mowa w ust. 1.
 
 8. Przedsiębiorstwa energetyczne nie ponoszą odpowiedzialności za skutki ograniczeń wprowadzonych rozporządzeniem, o którym mowa w ust. 7.
 
@@ -3852,7 +3963,16 @@ source: pdf
 - **2)** 31 grudnia 2025 r. – w punktach poboru energii stanowiących co najmniej 35 %,
 - **3)** 31 grudnia 2027 r. – w punktach poboru energii stanowiących co najmniej 65 % – łącznej liczby punktów poboru energii u odbiorców końcowych, o których mowa w ust. 1.
 
-3. Operator systemu dystrybucyjnego elektroenergetycznego zainstaluje nie później niż do dnia 31 grudnia 2025 r. liczniki zdalnego odczytu na wszystkich stacjach elektroenergetycznych transformujących średnie napięcie na niskie, stanowiących element jego sieci dystrybucyjnej, skomunikowane z systemem zdalnego odczytu.
+2a. Operator systemu dystrybucyjnego elektroenergetycznego instaluje liczniki zdalnego odczytu na wszystkich stacjach elektroenergetycznych transformujących średnie napięcie na niskie, stanowiących element jego sieci dystrybucyjnej, skomunikowane z systemem zdalnego odczytu.
+
+2b. Operator systemu dystrybucyjnego elektroenergetycznego, który odstąpił od realizacji obowiązku, o którym mowa w ust. 2a, w odniesieniu do danej stacji elektroenergetycznej transformującej średnie napięcie na niskie, jeżeli instalacja licznika zdalnego odczytu:
+
+- **1)** okazała się niemożliwa z przyczyn technicznych lub prawnych lub
+- **2)** okazała się nieuzasadniona ekonomicznie – dokumentuje te okoliczności w terminie 3 miesięcy od dnia stwierdzenia przesłanki uzasadniającej odstąpienie od realizacji tego obowiązku.
+
+2c. Operator systemu dystrybucyjnego elektroenergetycznego informuje Prezesa Urzędu Regulacji Energetyki o odstąpieniu od realizacji obowiązku, o którym mowa w ust. 2a, oraz o przyczynach tego odstąpienia w terminie 30 dni od dnia udokumentowania okoliczności, o których mowa w ust. 2b.
+
+3. (uchylony)
 
 4. Operator systemu dystrybucyjnego elektroenergetycznego pokrywa koszty zakupu licznika zdalnego odczytu, jego zainstalowania i uruchomienia, a także koszty niezbędnej infrastruktury technicznej wymaganej do prawidłowego funkcjonowania tego licznika u odbiorcy końcowego przyłączonego do sieci tego operatora o napięciu znamionowym nie wyższym niż 1 kV.
 
@@ -3967,6 +4087,7 @@ source: pdf
 - **3)** przetwarza zgromadzone w centralnym systemie informacji rynku energii informacje rynku energii oraz inne informacje, do których jest uprawniony na potrzeby realizacji procesów rynku energii;
 - **4)** wspiera realizację procesów rynku energii;
 - **5)** opracowuje standardy wymiany informacji centralnego systemu informacji rynku energii;
+- **5a)** opracowuje plan działania, o którym mowa w art. 11zha ust. 1, wprowadza go do stosowania oraz informuje o okresie jego stosowania;
 - **6)** udostępnia uprawnionym użytkownikom systemu informacje rynku energii w zakresie przewidzianym w ustawie i w przepisach wydanych na podstawie art. 11zh i w sposób określony w instrukcji opracowanej na podstawie art. 9g ust. 5c;
 - **7)** oblicza wartość cen energii elektrycznej, o których mowa w art. 4b ust. 4 i 6 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 - **8)** oblicza skorygowaną wartość cen energii elektrycznej, o których mowa w pkt 7, w przypadku zmiany danych wykorzystywanych do ustalenia tych cen wynikającą z korekt przekazywanych przez operatorów systemów dystrybucyjnych elektroenergetycznych lub podmioty, o których mowa w art. 11zb ust. 6, jeżeli skorygowana cena różni się od poprzednio obliczonej o więcej niż 2 %.
@@ -4045,7 +4166,7 @@ source: pdf
 - **5)** Zarządcy Rozliczeń S.A. – w zakresie niezbędnym do realizacji zadań określonych w przepisach prawa,
 - **6)** (uchylony) 6a) podmiotowi odpowiedzialnemu za bilansowanie – w zakresie niezbędnym do dokonywania rozliczeń z wytwórcą energii elektrycznej lub z odbiorcą końcowym przyłączonym do sieci przesyłowej,
 - **7)** Prezesowi Urzędu Regulacji Energetyki – w zakresie niezbędnym do rozstrzygania indywidualnych spraw,
-- **8)** Prezesowi Głównego Urzędu Miar – w zakresie niezbędnym do wykonywania zadań określonych w przepisach prawa,
+- **8)** organom administracji miar w rozumieniu art. 2 ust. 1 pkt 3 ustawy z dnia 11 maja 2001 r. – Prawo o miarach, zwanym dalej „organami administracji miar”, – w zakresie niezbędnym do wykonywania zadań określonych w przepisach prawa,
 - **9)** innym podmiotom uprawnionym na podstawie przepisów odrębnych przyznających im dostęp do informacji rynku energii z tego systemu – bez możliwości dalszego ich udostępniania innym podmiotom przez podmioty wskazane w pkt 2–5 i 6a–9.
 
 2. Podmioty, o których mowa w art. 11zg ust. 1, mogą zlecać przetwarzanie informacji rynku energii w ich imieniu podmiotom trzecim.
@@ -4073,7 +4194,7 @@ source: pdf
 - **3)** operatorowi systemu przesyłowego elektroenergetycznego;
 - **4)** sprzedawcy energii elektrycznej;
 - **5)** Prezesowi Urzędu Regulacji Energetyki;
-- **6)** Prezesowi Głównego Urzędu Miar;
+- **6)** organom administracji miar;
 - **7)** ministrowi właściwemu do spraw energii;
 - **8)** Głównemu Urzędowi Statystycznemu;
 - **9)** innym podmiotom na podstawie odrębnych przepisów lub podmiotom, które wykazały interes prawny.
@@ -4167,6 +4288,31 @@ source: pdf
 - **9)** regulacje wynikające z członkostwa Rzeczypospolitej Polski w Unii Europejskiej, w tym metody, warunki, wymogi i zasady stosowane na wspólnym rynku energii elektrycznej;
 - **10)** zapewnienie wymaganego poziomu poufności danych pomiarowych i innych informacji;
 - **11)** wymagania dotyczące danych osobowych.
+
+**Art. 11zha.**
+
+1. Operator informacji rynku energii jest obowiązany do opracowania, publikowania na swojej stronie internetowej i stosowania planu działania mającego na celu zapewnienie ciągłości realizacji procesów rynku energii, w szczególności na wypadek wystąpienia:
+
+- **1)** zakłóceń pracy lub niedostępności centralnego systemu informacji rynku energii;
+- **2)** zakłóceń pracy lub niedostępności infrastruktury telekomunikacyjnej niezbędnej do wymiany informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii.
+
+2. Operator systemu przesyłowego elektroenergetycznego oraz podmioty, o których mowa w art. 11zg ust. 1, których systemy informacyjne współpracują z centralnym systemem informacji rynku energii, są obowiązani do opracowania i stosowania planów działania mających na celu zapewnienie ciągłości realizacji procesów rynku energii, w szczególności przez ograniczenie skutków zakłóceń oraz zapewnienie możliwie najszybszego przywrócenia prawidłowej realizacji tych procesów, na wypadek wystąpienia:
+
+- **1)** zakłóceń pracy lub niedostępności systemów informacyjnych współpracujących z centralnym systemem informacji rynku energii;
+- **2)** zakłóceń pracy lub niedostępności centralnego systemu informacji rynku energii;
+- **3)** zakłóceń pracy lub niedostępności infrastruktury telekomunikacyjnej niezbędnej do wymiany informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii.
+
+3. Plany działania, o których mowa w ust. 1 i 2, określają w szczególności:
+
+- **1)** podmioty, do których stosuje się dany plan;
+- **2)** procesy rynku energii, które są objęte danym planem;
+- **3)** środki stosowane dla ograniczenia skutków zakłóceń w realizacji procesów rynku energii oraz przywrócenia prawidłowej realizacji tych procesów;
+- **4)** środki stosowane dla przywrócenia ciągłości realizacji procesów rynku energii;
+- **5)** terminy zgłaszania niedostępności systemów informacyjnych, zakresu niedostępności, przewidywanego terminu usunięcia niedostępności, stwierdzenia zmiany przewidywanego terminu usunięcia niedostępności oraz jej usunięcia;
+- **6)** sposób uzupełnienia i korekty danych pomiarowych i innych informacji rynku energii w centralnym systemie informacji rynku energii oraz w systemach informacyjnych współpracujących z tym systemem;
+- **7)** sposób i zakres wymiany informacji rynku energii oraz komunikacji między operatorem informacji rynku energii a użytkownikami systemu elektroenergetycznego oraz między użytkownikami systemu elektroenergetycznego, w przypadku niedostępności centralnego systemu informacji rynku energii oraz systemów informacyjnych współpracujących z centralnym systemem informacji rynku energii, o której mowa w art. 4k ust. 2.
+
+4. Plany działania, o których mowa w ust. 2, uwzględniają postanowienia planu działania, o którym mowa w ust. 1.
 
 #### Rozdział 2e Obywatelskie społeczności energetyczne
 
@@ -4521,7 +4667,8 @@ source: pdf
     - **b)** informacje dotyczące lokalizacji odbiorców końcowych w sektorach, o których mowa w lit. a, w celu wykorzystania wodoru niskoemisyjnego i wodoru odnawialnego w tych sektorach;
 
 - **11)** w przypadku planu sporządzanego przez operatora systemu dystrybucyjnego wodorowego – informacje dotyczące możliwości przekształcenia sieci gazowych w sieci dystrybucyjne wodorowe oraz stopnia, w jakim to przekształcenie jest wymagane do zaspokojenia prognozowanego zapotrzebowania na wodór;
-- **12)** w przypadku planu sporządzanego przez operatora systemu przesyłowego gazowego i operatora systemu przesyłowego wodorowego – ocenę możliwego sposobu zaspokojenia potrzeb występujących w systemie gazowym, systemie elektroenergetycznym i systemie wodorowym lub, w stosownych przypadkach – w systemie ciepłowniczym, z uwzględnieniem informacji dotyczących lokalizacji i wielkości aktywów w zakresie magazynowania energii i przetwarzania energii elektrycznej do postaci paliw gazowych lub wodoru, a także informacji o wspólnej lokalizacji instalacji służącej do wytwarzania wodoru oraz instalacji służącej do wykorzystania wodoru.
+- **12)** w przypadku planu sporządzanego przez operatora systemu przesyłowego gazowego i operatora systemu przesyłowego wodorowego – ocenę możliwego sposobu zaspokojenia potrzeb występujących w systemie gazowym, systemie elektroenergetycznym i systemie wodorowym lub, w stosownych przypadkach – w systemie ciepłowniczym, z uwzględnieniem informacji dotyczących lokalizacji i wielkości aktywów w zakresie magazynowania energii i przetwarzania energii elektrycznej do postaci paliw gazowych lub wodoru, a także informacji o wspólnej lokalizacji instalacji służącej do wytwarzania wodoru oraz instalacji służącej do wykorzystania wodoru;
+- **13)** w przypadku planu sporządzanego przez operatora systemu przesyłowego gazowego lub operatora systemu dystrybucyjnego gazowego – niezbędne inwestycje wskazane w uzasadnieniu, o którym mowa w art. 7 ust. 1e, przekazanym podmiotowi, od którego następnie pozyskano deklarację zawarcia umowy, o której mowa w art. 7 ust. 1ee, w okresie następującym po ostatniej aktualizacji, o której mowa odpowiednio w ust. 2 albo ust. 4 pkt 1.
 
 8. Plan, o którym mowa w ust. 1, w zakresie obecnego i przyszłego zapotrzebowania na energię elektryczną, opracowywany przez przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją energii elektrycznej powinien także określać wielkość zdolności wytwórczych i ich rezerw, preferowane lokalizacje i strukturę nowych źródeł, wielkość zdolności przesyłowych lub dystrybucyjnych w systemie elektroenergetycznym i stopień ich wykorzystania, a także działania i przedsięwzięcia zapewniające bezpieczeństwo dostarczania energii elektrycznej.
 
@@ -4538,9 +4685,12 @@ source: pdf
 - **1)** punktów ładowania pojazdów elektrycznych zlokalizowanych w ogólnodostępnych stacjach ładowania zgodnie z planem, o którym mowa w art. 32 ust. 1 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych, oraz punktów ładowania pojazdów elektrycznych stanowiących element infrastruktury ładowania drogowego transportu publicznego;
 - **2)** instalacji odnawialnego źródła energii służących do wytwarzania energii elektrycznej z biogazu w rozumieniu art. 2 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii albo energii elektrycznej z biogazu rolniczego w rozumieniu art. 2 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, o mocy odpowiadającej złożonym wnioskom o określenie warunków przyłączenia do sieci elektroenergetycznej tych instalacji, które uzyskały odmowę określenia warunków przyłączenia do sieci elektroenergetycznej. 8ba. Operator systemu dystrybucyjnego elektroenergetycznego uwzględnia inwestycje niezbędne do przyłączania instalacji, o których mowa w ust. 8b pkt 2:
 - **1)** po przekazaniu przez podmiot ubiegający się o przyłączenie pisemnej deklaracji zawarcia umowy o przyłączenie do sieci elektroenergetycznej tej instalacji, co do której została wydana odmowa określenia warunków przyłączenia, przy czym wzór deklaracji zawierający pouczenie o skutkach złożenia deklaracji wynikających z art. 7 ust. 9d, opracowuje i zamieszcza na stronie internetowej operator systemu dystrybucyjnego elektroenergetycznego;
-- **2)** jeżeli przyłączenie tej instalacji nie spowoduje przekroczenia maksymalnego zapotrzebowania na moc odbiorców energii elektrycznej: 8bb. Prezes Urzędu Regulacji Energetyki uwzględnia inwestycje, o których mowa w ust. 8b pkt 2.
+- **2)** jeżeli przyłączenie tej instalacji nie spowoduje przekroczenia maksymalnego zapotrzebowania na moc odbiorców energii elektrycznej: 8bb. Prezes Urzędu Regulacji Energetyki uwzględnia inwestycje, o których mowa w ust. 7 pkt 13 oraz ust. 8b pkt 2. 8bc. Operator systemu przesyłowego gazowego lub operator systemu dystrybucyjnego gazowego:
     - **a)** zasilanych z jednej stacji transformatorowej przetwarzającej średnie napięcie na niskie napięcie, do której będzie podłączona ta instalacja, lub
     - **b)** zasilanych z więcej niż jednej stacji transformatorowej przetwarzającej średnie napięcie na niskie napięcie lub zasilanych z sieci średniego napięcia, które są ze sobą bezpośrednio połączone, do której będzie podłączona ta instalacja.
+
+- **1)** uwzględnia w planie rozwoju, o którym mowa w ust. 1, inwestycje, o których mowa w ust. 7 pkt 13, po otrzymaniu od podmiotu ubiegającego się o przyłączenie deklaracji zawarcia umowy, o której mowa w art. 7 ust. 1ee;
+- **2)** opracowuje i zamieszcza na swojej stronie internetowej wzór deklaracji zawarcia umowy, o której mowa w art. 7 ust. 1ee, zawierający pouczenie o skutkach wynikających z art. 7 ust. 9e.
 
 8c. Plan, o którym mowa w ust. 1, opracowywany przez operatora systemu dystrybucyjnego elektroenergetycznego:
 
@@ -4940,7 +5090,7 @@ source: pdf
 - **3a)** opracowywanie i zamieszczanie, nie później niż 9 miesięcy przed terminem określonym w art. 16 ust. 15b, w Biuletynie Urzędu Regulacji Energetyki wytycznych co do kierunku rozwoju sieci i realizacji inwestycji priorytetowych oraz wytycznych i zaleceń zapewniających jednolitą formę planów, o których mowa w art. 16 ust. 1; 3aa) opracowywanie, aktualizowanie i zamieszczanie w Biuletynie Urzędu Regulacji Energetyki wytycznych w zakresie rodzaju i sposobu określenia strategii zabezpieczającej środków, o których mowa w art. 10e ust. 2, zapewniających jednolitą formę strategii zabezpieczających;
 - **3b)** kontrolowanie wykonania realizacji planu w zakresie, o którym mowa w art. 16 ust. 18a –18d;
 - **4)** (uchylony) 4a) kontrolowanie wykonywania obowiązków, o których mowa w art. 49b ust. 1;
-- **5)** uzgadnianie projektów planów, o których mowa w art. 16 i art. 16 1 ;
+- **5)** uzgadnianie projektów planów, o których mowa w art. 16 i art. 16¹;
 - **6)** wyznaczanie operatorów, o których mowa w art. 9h ust. 1, 1c, 9 i 9a, i cofanie wyznaczenia operatorów, o których mowa w art. 9h ust. 8d–8f, oraz publikowanie w Biuletynie Urzędu Regulacji Energetyki i zamieszczanie na swojej stronie internetowej w Biuletynie Informacji Publicznej Urzędu Regulacji Energetyki informacji o danych adresowych, obszarze działania, okresie wyznaczenia tych operatorów, a także o dacie wydania decyzji o cofnięciu wyznaczenia operatorów, o których mowa w art. 9h ust. 8d–8f;
 - **6a)** przyznawanie certyfikatu niezależności;
 - **6b)** kontrolowanie wypełniania przez właściciela sieci przesyłowej oraz operatora systemu przesyłowego gazowego obowiązków określonych w niniejszej ustawie oraz umowie, o której mowa w art. 9h ust. 3 pkt 2, w tym monitorowanie powiązań pomiędzy właścicielem sieci przesyłowej a operatorem systemu przesyłowego gazowego oraz przepływu informacji między nimi;
@@ -4996,7 +5146,7 @@ source: pdf
     - **i)** występowania restrykcyjnych praktyk umownych, w tym klauzul wyłączności, które mogą uniemożliwiać odbiorcom jednoczesne zawieranie umów z więcej niż jednym sprzedawcą lub ograniczać ich wybór w tym zakresie, a w przypadku gdy uzna to za konieczne, powiadamianie o takich praktykach Prezesa Urzędu Ochrony Konkurencji i Konsumentów,
     - **j)** usuwania nieuzasadnionych przeszkód i ograniczeń w rozwijaniu zużycia wytworzonej we własnym zakresie energii elektrycznej i rozwoju obywatelskich społeczności energetycznych,
     - **k)** realizacji projektów, o których mowa w art. 24d ust. 1,
-    - **l)** funkcjonowania partnerskiego handlu energią z odnawialnych źródeł energii, w tym w zakresie prawnych i organizacyjnych barier jego rozwoju;
+    - **l)** funkcjonowania partnerskiego handlu energią z odnawialnych źródeł energii, w tym w zakresie prawnych i organizacyjnych barier jego rozwoju, <m) funkcjonowania gazociągów bezpośrednich służących do dostarczania biogazu, biogazu rolniczego lub biometanu;>
 
 - **19)** (uchylony) 19a) (uchylony) 19b) wykonywanie zadań, obowiązków oraz korzystanie z uprawnień określonych w sposób wiążący dla organu regulacyjnego w rozporządzeniu 1227/2011 oraz współpraca z Agencją, organami regulacyjnymi państw członkowskich Unii Europejskiej lub państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym, organem właściwym w sprawach ochrony konkurencji i konsumentów oraz organem właściwym w sprawach nadzoru nad rynkiem finansowym, w zakresie niezbędnym do wykonywania obowiązków określonych w rozporządzeniu 1227/2011;
 - **19c)** nakładanie środków, o których mowa w art. 56a w przypadku naruszenia rozporządzenia 1227/2011;
@@ -5035,7 +5185,7 @@ source: pdf
 
 - **21d)** podejmowanie działań informacyjnych mających na celu ochronę uzasadnionych interesów odbiorców paliw gazowych, energii elektrycznej lub ciepła w gospodarstwie domowym, w szczególności publikowanie na stronie internetowej URE informacji dotyczących powtarzających się lub istotnych problemów prowadzących do sporów między przedsiębiorstwami energetycznymi a odbiorcami paliw gazowych, energii elektrycznej lub ciepła w gospodarstwie domowym, a także o przedsiębiorstwach energetycznych, na które zostały złożone uzasadnione skargi tych odbiorców dotyczące tych problemów;
 - **21e)** wydawanie decyzji w sprawie uznania systemu dystrybucyjnego za zamknięty oraz kontrolowanie cen i stawek opłat stosowanych w tym systemie;
-- **21f)** przyznawanie certyfikatu, o którym mowa w art. 9h 3 , 21g) wydawanie decyzji, o których mowa w art. 9d ust. 2 i art. 9da ust. 1;
+- **21f)** przyznawanie certyfikatu, o którym mowa w art. 9h , 21g) wydawanie decyzji, o których mowa w art. 9d ust. 2 i art. 9da ust. 1;
 - **22)** wykonywanie innych zadań określonych w ustawie lub ustawach odrębnych.
 
 2a. Prezes URE w zakresie, o którym mowa w ust. 2 pkt 20, w szczególności sporządza raport przedstawiający i oceniający:
@@ -5441,7 +5591,7 @@ source: pdf
 
 **Art. 28.**
 
-1. Prezes URE ma prawo wglądu do ksiąg rachunkowych przedsiębiorstwa energetycznego i podmiotu przywożącego oraz może żądać przedstawienia informacji dotyczących wykonywanej przez to przedsiębiorstwo działalności gospodarczej, w tym informacji o jego projektach inwestycyjnych, z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych.
+1. Prezes URE ma prawo wglądu do ksiąg rachunkowych podmiotów, o których mowa w art. 9jb lub art. 9jc, w zakresie, w jakim są obowiązane do przekazywania danych strukturalnych oraz danych czasu rzeczywistego, a także do przekazywania i realizacji danych grafikowych oraz realizacji poleceń operatorów systemu elektroenergetycznego, przedsiębiorstwa energetycznego i podmiotu przywożącego oraz może żądać przedstawienia informacji dotyczących wykonywanej przez to przedsiębiorstwo działalności gospodarczej, w tym informacji o jego projektach inwestycyjnych, z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych.
 
 1a. Prezes URE ma prawo wglądu do dokumentów oraz żądania przedstawienia dokumentów lub informacji mających znaczenie w postępowaniu w sprawie wydania decyzji, o której mowa w art. 9h ust. 3e, lub dla wykonywania umowy powierzającej pełnienie obowiązków operatora systemu przesyłowego gazowego, z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych.
 
@@ -5452,6 +5602,8 @@ source: pdf
 - **1)** oceny wykonania obowiązków, o których mowa w art. 4, art. 5a, art. 7c, art. 8 ust. 1–1b i 5, art. 9 ust. 1, 4 i 5, art. 13b ust. 3 oraz art. 15 ust. 1–4 rozporządzenia 1227/2011, a także przestrzegania zakazów, o których mowa w art. 3 i art. 5 tego rozporządzenia,
 - **2)** prowadzenia monitorowania działalności handlowej, o której mowa w art. 7 ust. 1 rozporządzenia 1227/2011,
 - **3)** realizacji obowiązków Prezesa URE wynikających z art. 16 ust. 4 lit. a rozporządzenia 1227/2011 – z zachowaniem przepisów o ochronie informacji niejawnych i innych informacji prawnie chronionych.
+
+4. Operator systemu elektroenergetycznego przekazuje Prezesowi URE, w terminie 30 dni od zakończenia kwartału, zbiorczą informację o stwierdzonych naruszeniach obowiązków, o których mowa w art. 9j–9jd, oraz o zastosowaniu środków wskazanych w art. 9je ust. 1.
 
 **Art. 28a.** Organ przeprowadzający kontrolę przedsiębiorstwa energetycznego, informuje Prezesa URE o stwierdzonych naruszeniach prawa, mogących stanowić naruszenia warunków wykonywania działalności określonych w koncesji lub w przepisach regulujących działalność gospodarczą objętą koncesją, z wyłączeniem informacji, do których otrzymania Prezes URE nie jest uprawniony.
 
@@ -5754,6 +5906,10 @@ source: pdf
 
 4. Uzyskania koncesji, o której mowa w ust. 1 pkt 1, nie wymaga wykonywanie działalności gospodarczej w zakresie wytwarzania ciepła uzyskiwanego w przemysłowych procesach technologicznych, a także gdy wielkość mocy zamówionej przez odbiorców nie przekracza 5 MW.
 
+4a. Uzyskania koncesji, o której mowa w ust. 1 pkt 1, nie wymaga wykonywanie działalności gospodarczej w zakresie wytwarzania ciepła w źródle, z którego całość wytworzonego ciepła jest dostarczana do jednego odbiorcy lub grupy odbiorców, na potrzeby przemysłowych procesów technologicznych, z uwzględnieniem zabezpieczenia w ciepło potrzeb niezbędnych, towarzyszących przemysłowym procesom technologicznym.
+
+4b. Uzyskania koncesji, o której mowa w ust. 1 pkt 3, nie wymaga wykonywanie działalności gospodarczej w zakresie przesyłania i dystrybucji ciepła między źródłem a odbiorcami i na potrzeby, o których mowa w ust. 4a, pod warunkiem braku zaopatrzenia w ciepło lokali mieszkalnych.
+
 5. (uchylony)
 
 6. Minister właściwy do spraw gospodarki surowcami energetycznymi określi, w drodze rozporządzenia, szczegółowy wykaz paliw ciekłych, których wytwarzanie, magazynowanie lub przeładunek, przesyłanie lub dystrybucja, obrót, w tym obrót z zagranicą, wymaga koncesji, o których mowa w ust. 1 pkt 1–4, oraz których przywóz wymaga wpisu do rejestru, o którym mowa w art. 32a, stosując obowiązującą klasyfikację Nomenklatury Scalonej (kody CN) według załącznika I do rozporządzenia Rady (EWG) nr 2658/87 z dnia 23 lipca 1987 r. w sprawie nomenklatury taryfowej i statystycznej oraz w sprawie Wspólnej Taryfy Celnej (Dz. Urz. UE L 256 z 07.09.1987, str. 1). W rozporządzeniu można określić przeznaczenie paliwa ciekłego, jeżeli będzie to służyć osiągnięciu celów tego rozporządzenia, o których mowa w ust. 7.
@@ -5819,7 +5975,7 @@ source: pdf
 
 3. Prezes URE, w drodze decyzji, wykreśla z rejestru podmiot przywożący, który w okresie kolejnych 6 miesięcy nie dokonał przywozu paliw ciekłych lub zaistniały okoliczności, o których mowa w art. 32b ust. 1, lub w przypadku naruszenia przez podmiot przywożący obowiązku sprawozdawczego, o którym mowa w art. 43d ust. 1, przez 6 kolejnych następujących po sobie okresów sprawozdawczych.
 
-4. Na podstawie prowadzonego rejestru, o którym mowa w art. 32a ust. 1, Prezes URE udostępnia w formie elektronicznej, co najmniej raz na kwartał, ministrowi właściwemu do spraw finansów publicznych, ministrowi właściwemu do spraw gospodarki surowcami energetycznymi, Komendantowi Głównemu Policji, Prezesowi Rządowej Agencji Rezerw Strategicznych, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Dozoru Technicznego, Dyrektorowi Generalnemu Transportowego Dozoru Technicznego, Prezesowi Głównego Urzędu Miar, Głównemu Inspektorowi Nadzoru Budowlanego, Głównemu Inspektorowi Ochrony Środowiska oraz Głównego Inspektorowi Sanitarnemu, aktualny wykaz podmiotów przywożących zawierający oznaczenie podmiotów przywożących oraz informacje o rodzajach, przeznaczeniu przywożonego paliwa ciekłego, a także rodzaju i lokalizacji infrastruktury paliw ciekłych wykorzystywanej przez ten podmiot.
+4. Na podstawie prowadzonego rejestru, o którym mowa w art. 32a ust. 1, Prezes URE udostępnia w formie elektronicznej, co najmniej raz na kwartał, ministrowi właściwemu do spraw finansów publicznych, ministrowi właściwemu do spraw gospodarki surowcami energetycznymi, Komendantowi Głównemu Policji, Prezesowi Rządowej Agencji Rezerw Strategicznych, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Dozoru Technicznego, Dyrektorowi Generalnemu Transportowego Dozoru Technicznego, organom administracji miar, Głównemu Inspektorowi Nadzoru Budowlanego, Głównemu Inspektorowi Ochrony Środowiska oraz Głównego Inspektorowi Sanitarnemu, aktualny wykaz podmiotów przywożących zawierający oznaczenie podmiotów przywożących oraz informacje o rodzajach, przeznaczeniu przywożonego paliwa ciekłego, a także rodzaju i lokalizacji infrastruktury paliw ciekłych wykorzystywanej przez ten podmiot.
 
 5. Wpis, wykreślenie i zmiana wpisu do rejestru podmiotów przywożących są zwolnione z opłaty skarbowej w rozumieniu ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej (Dz. U. z 2025 r. poz. 1154).
 
@@ -5840,7 +5996,7 @@ source: pdf
 
 - **1)** ma siedzibę lub miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej i nabywa paliwa ciekłe na potrzeby prowadzenia działalności gospodarczej na terytorium Rzeczypospolitej Polskiej albo prowadzi działalność gospodarczą na terytorium Rzeczypospolitej Polskiej w ramach oddziału z siedzibą na terytorium Rzeczypospolitej Polskiej utworzonego na warunkach i zasadach określonych w ustawie z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej i nabywa paliwa ciekłe na potrzeby prowadzenia działalności gospodarczej przez ten oddział;
 - **2)** złożył zabezpieczenie majątkowe, o którym mowa w art. 38a;
-- **3)** jest zarejestrowany jako podatnik podatku od towarów i usług zgodnie z art. 97 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203 i 1541);
+- **3)** jest zarejestrowany jako podatnik podatku od towarów i usług zgodnie z art. 97 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług;
 - **4)** posiada instalacje magazynowania paliw ciekłych lub zawarł umowę przedwstępną wobec umów, o których mowa w art. 10 lub art. 11 ustawy o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym, gwarantujące utrzymywanie zapasów obowiązkowych ropy naftowej lub paliw, zgodnie z zakresem wykonywanej działalności koncesjonowanej.
 
 1c. Przedsiębiorstwo energetyczne ma obowiązek powiadomić Prezesa URE o:
@@ -6318,13 +6474,21 @@ source: pdf
 
 9. Prezes URE, na podstawie opisu techniczno-ekonomicznego projektowanej inwestycji, stwierdza w decyzji o udzieleniu promesy koncesji na prowadzenie działalności w zakresie wytwarzania energii elektrycznej albo promesy zmiany takiej koncesji, czy inwestycja, o której mowa w ust. 7, zostałaby zrealizowana w przypadku gdyby dla energii elektrycznej wytworzonej w tej jednostce nie przysługiwało prawo do wypłaty:
 
-- **1)** premii gwarantowanej – w odniesieniu do nowej małej jednostki kogeneracji i znacznie zmodernizowanej małej jednostki kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 ustawy wymienionej w ust. 7;
-- **2)** premii kogeneracyjnej indywidualnej – w odniesieniu do jednostek, o których mowa w art. 6 ust. 1 pkt 1 ustawy wymienionej w ust. 7.
+- **1)** premii gwarantowanej – w odniesieniu do:
+    - **a)** nowej małej jednostki kogeneracji, zmodernizowanej małej jednostki kogeneracji lub znacznie zmodernizowanej małej jednostki kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 ustawy wymienionej w ust. 7,
+    - **b)** zmodernizowanej jednostki kogeneracji o mocy zainstalowanej elektrycznej niemniejszej niż 1 MW i mniejszej niż 50 MW, o której mowa w art. 5 ust. 1 pkt 1 ustawy wymienionej w ust. 7;
+
+- **2)** premii kogeneracyjnej indywidualnej – w odniesieniu do jednostek, o których mowa w art. 6 ust. 1 pkt 1 ustawy wymienionej w ust. 7;
+- **3)** premii gwarantowanej indywidualnej – w odniesieniu do zmodernizowanej jednostki kogeneracji o mocy zainstalowanej elektrycznej niemniejszej niż 50 MW, o której mowa w art. 6 ust. 1 pkt 2 ustawy wymienionej w ust. 7.
 
 10. Wytwórca energii elektrycznej, który nie uzyska stwierdzenia, o którym mowa w ust. 9, dla inwestycji, o której mowa w ust. 7, nie może złożyć wniosku do Prezesa URE o dopuszczenie do:
 
-- **1)** systemu premii gwarantowanej, o którym mowa w art. 30 ust. 1 ustawy wymienionej w ust. 7 – w przypadku nowej małej jednostki kogeneracji i znacznie zmodernizowanej małej jednostki kogeneracji, o której mowa w art. 5 ust. 1 pkt 3 ustawy wymienionej w ust. 7, dla energii elektrycznej wytworzonej w tej jednostce;
-- **2)** udziału w naborze – w przypadku jednostki, o której mowa w art. 6 ust. 1 pkt 1 ustawy wymienionej w ust. 7, dla energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej z tej jednostki.
+- **1)** systemu premii gwarantowanej, o którym mowa w art. 30 ust. 1 ustawy wymienionej w ust. 7 – w przypadku:
+    - **a)** nowej małej jednostki kogeneracji, zmodernizowanej małej jednostki kogeneracji i znacznie zmodernizowanej małej jednostki kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 ustawy wymienionej w ust. 7, oraz jednostki kogeneracji, o której mowa w art. 5 ust. 7 ustawy wymienionej w ust. 7 – dla energii elektrycznej wytworzonej w tych jednostkach,
+    - **b)** zmodernizowanej jednostki kogeneracji o mocy zainstalowanej elektrycznej niemniejszej niż 1 MW i mniejszej niż 50 MW, o której mowa w art. 5 ust. 1 pkt 1 ustawy wymienionej w ust. 7, dla energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej z tej jednostki;
+
+- **2)** udziału w naborze – w przypadku jednostki, o której mowa w art. 6 ust. 1 pkt 1 ustawy wymienionej w ust. 7, dla energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej z tej jednostki;
+- **3)** systemu premii gwarantowanej indywidualnej – w przypadku jednostki, o której mowa w art. 6 ust. 1 pkt 2 ustawy wymienionej w ust. 7, dla energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej z tej jednostki.
 
 11. Prezes URE publikuje w Biuletynie Informacji Publicznej URE wykaz podmiotów posiadających promesę koncesji, obejmujący:
 
@@ -6372,7 +6536,7 @@ source: pdf
 - **3)** informacje o rodzajach i lokalizacji infrastruktury paliw ciekłych;
 - **4)** numer, za pomocą którego podmiot identyfikowany jest na potrzeby podatku od towarów i usług, o którym mowa w art. 37 ust. 2a.
 
-**Art. 43c.** Prezes URE, co najmniej raz do roku, przekazuje w formie elektronicznej aktualny wykaz przedsiębiorstw energetycznych posiadających koncesje w zakresie, w jakim dotyczą paliw ciekłych: ministrowi właściwemu do spraw finansów publicznych, Prokuratorowi Generalnemu, Szefowi Agencji Bezpieczeństwa Wewnętrznego, Komendantowi Głównemu Policji, Komendantowi Głównemu Państwowej Straży Pożarnej, Prezesowi Rządowej Agencji Rezerw Strategicznych, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Dozoru Technicznego, Dyrektorowi Transportowego Dozoru Technicznego, Prezesowi Głównego Urzędu Miar, Głównemu Inspektorowi Nadzoru Budowlanego, Głównemu Inspektorowi Ochrony Środowiska, Głównemu Inspektorowi Sanitarnemu oraz Głównemu Inspektorowi Pracy.
+**Art. 43c.** Prezes URE, co najmniej raz do roku, przekazuje w formie elektronicznej aktualny wykaz przedsiębiorstw energetycznych posiadających koncesje w zakresie, w jakim dotyczą paliw ciekłych: ministrowi właściwemu do spraw finansów publicznych, Prokuratorowi Generalnemu, Szefowi Agencji Bezpieczeństwa Wewnętrznego, Komendantowi Głównemu Policji, Komendantowi Głównemu Państwowej Straży Pożarnej, Prezesowi Rządowej Agencji Rezerw Strategicznych, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Dozoru Technicznego, Dyrektorowi Transportowego Dozoru Technicznego, organom administracji miar, Głównemu Inspektorowi Nadzoru Budowlanego, Głównemu Inspektorowi Ochrony Środowiska, Głównemu Inspektorowi Sanitarnemu oraz Głównemu Inspektorowi Pracy.
 
 **Art. 43d.**
 
@@ -6574,7 +6738,8 @@ source: pdf
 
 - **1)** pokrycie kosztów uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie wytwarzania, przetwarzania, przesyłania, dystrybucji lub obrotu paliwami gazowymi i energią oraz magazynowania, skraplania lub regazyfikacji paliw gazowych, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w tę działalność;
 - **1a)** pokrycie kosztów uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie magazynowania paliw gazowych, w tym budowy, rozbudowy i modernizacji magazynów paliw gazowych, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w tę działalność w wysokości nie mniejszej niż stopa zwrotu na poziomie 6 %;
-- **1b)** pokrycie kosztów uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie budowy, modernizacji i przyłączania jednostek wytwórczych będących instalacjami odnawialnego źródła energii, w których jest wytwarzane ciepło, oraz instalacji, w których jest zagospodarowywane ciepło odpadowe, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w tę działalność w wysokości nie mniejszej niż stopa zwrotu na poziomie 7 %;
+- **1b)** pokrycie kosztów uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie wytwarzania, przetwarzania, przesyłania, dystrybucji lub obrotu ciepłem, jego magazynowania oraz zagospodarowania ciepła odpadowego, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w tę działalność w odniesieniu do wartości księgowej poszczególnych rzeczowych aktywów trwałych netto, który dla działalności z zakresu budowy, modernizacji i przyłączania jednostek wytwórczych będących instalacjami odnawialnego źródła energii, w których jest wytwarzane ciepło, oraz instalacji, w których jest zagospodarowywane ciepło odpadowe, będzie niemniejszy niż 7 %;
+- **1c)** uwzględnienie w kosztach uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie wytwarzania ciepła wartości 30 % uprawnień do emisji przydzielanych zgodnie z art. 22b ust. 3 rozporządzenia delegowanego Komisji (UE) 2019/331 z dnia 19 grudnia 2018 r. w sprawie ustanowienia przejściowych zasad dotyczących zharmonizowanego przydziału bezpłatnych uprawnień do emisji w całej Unii na podstawie art. 10a dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 59 z 27.02.2019, str. 8, z późn. zm.) na zasadach określonych w przepisach wydanych na podstawie art. 46 ust. 5 i 6;
 - **2)** pokrycie kosztów uzasadnionych ponoszonych przez operatorów systemów przesyłowych i dystrybucyjnych w związku z realizacją ich zadań;
 - **2a)** pokrycie kosztów uzasadnionych działalności gospodarczej przedsiębiorstw energetycznych w zakresie budowy i przyłączania infrastruktury ładowania drogowego transportu publicznego i powiązanych z nią instalacji magazynowania energii lub budowy i przyłączania stacji gazu ziemnego, o których mowa w art. 21 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w tę działalność w wysokości nie mniejszej niż stopa zwrotu na poziomie 6 %;
 - **2b)** pokrycie kosztów uzasadnionych ponoszonych przez operatorów systemów przesyłowych i dystrybucyjnych w związku z realizacją zadań i inwestycji priorytetowych, o których mowa w art. 16 ust. 1a, ustalonych w sposób, o którym mowa w art. 23 ust. 2 pkt 3 lit. g oraz h, wraz z uzasadnionym zwrotem z kapitału zaangażowanego w te zadania;
@@ -6608,9 +6773,13 @@ source: pdf
 - **3)** danin publicznoprawnych związanych bezpośrednio z majątkiem, o którym mowa w pkt 2,
 - **4)** ustanowienia zabezpieczenia, o którym mowa w art. 9h ust. 5e – wraz z przysługującym właścicielowi zwrotem z kapitału zaangażowanego przez niego w majątek, o którym mowa w pkt 2.
 
-1l. W kosztach działalności przedsiębiorstw energetycznych zajmujących się przesyłaniem lub dystrybucją paliw gazowych, o których mowa w ust. 1 pkt 1, uwzględnia się koszty dostosowania lub wymiany sieci, instalacji i urządzeń gazowych do odbioru gazu ziemnego wysokometanowego, w szczególności koszty, o których mowa w art. 16c ust. 3.
+1l. W kosztach działalności przedsiębiorstw energetycznych zajmujących się przesyłaniem lub dystrybucją paliw gazowych, o których mowa w ust. 1 pkt 1, uwzględnia się koszty dostosowania lub wymiany sieci, instalacji i urządzeń gazowych do odbioru gazu ziemnego wysokometanowego, w szczególności koszty, o których mowa w art. 16c ust. 3. <1la. Na uzasadniony zwrot z kapitału, o którym mowa w ust. 1 pkt 1b, składają się:
 
-1m. W kosztach działalności operatorów systemów dystrybucyjnych elektroenergetycznych, o których mowa w ust. 1 pkt 2, uwzględnia się koszty uzasadnione związane z działalnością w organizacji OSD UE, zgodnie z art. 53 ust. 7 rozporządzenia 2019/943.
+- **1)** stopa wolna od ryzyka, odnosząca się do każdego składnika majątku trwałego netto, ustalona na podstawie średniej rentowności obligacji Skarbu Państwa o dziesięcioletnim terminie wykupu, w okresie 36 miesięcy poprzedzających kwartał, w którym wniosek o zatwierdzenie taryfy zostanie przedłożony, której szczegółowy sposób ustalania jest określony w przepisach wydanych na podstawie art. 46 ust. 5 i 6;
+- **2)** premia za ryzyko, odnosząca się do poszczególnych składników majątku trwałego netto, uwzględniająca:
+    - **a)** poziom ryzyka technicznego i ekonomicznego właściwego dla poszczególnych rodzajów infrastruktury, w tym instalacji magazynowania ciepła,
+    - **b)** udział ciepła odpadowego oraz ciepła z odnawialnych źródeł energii w całkowitej ilości ciepła dostarczanego przez sektor ciepłownictwa systemowego,
+    - **c)** wpływ danego składnika majątku na poprawę efektywności energetycznej oraz stopień realizacji celów związanych z transformacją energetyczną – której procentowa wartość jest określona w przepisach wydanych na podstawie art. 46 ust. 5 i 6.
 
 1n. W kosztach działalności operatorów systemów dystrybucyjnych elektroenergetycznych, o których mowa w ust. 1 pkt 2, uwzględnia się koszty wynikające z udzielanych zamówień na usługi elastyczności, w tym koszty technologii informacyjnych i komunikacyjnych, koszty infrastruktury oraz inne koszty uzasadnione związane z udzielaniem zamówień.
 
@@ -6791,20 +6960,22 @@ source: pdf
 - **13)** sposób ustalania opłaty solidarnościowej;
 - **14)** sposób określania wysokości opłaty na pokrycie kosztów utrzymywania systemowych standardów jakości i niezawodności bieżących dostaw energii elektrycznej, o której mowa w art. 7aa ust. 4.
 
-5. Minister właściwy do spraw energii, po zasięgnięciu opinii Prezesa URE, określi, w drodze rozporządzenia, szczegółowe zasady kształtowania i kalkulacji taryf dla ciepła oraz szczegółowe zasady rozliczeń z tytułu zaopatrzenia w ciepło, biorąc pod uwagę: politykę energetyczną państwa, zapewnienie pokrycia uzasadnionych kosztów przedsiębiorstw energetycznych, w tym kosztów ich rozwoju, ochronę interesów odbiorców przed nieuzasadnionym poziomem cen i opłat, poprawę efektywności dostarczania i wykorzystywania ciepła, równoprawne traktowanie odbiorców, eliminowanie subsydiowania skrośnego oraz przejrzystość cen i stawek opłat.
+5. Minister właściwy do spraw energii, po zasięgnięciu opinii Prezesa URE, określi, w drodze rozporządzenia, szczegółowe zasady kształtowania i kalkulacji taryf dla ciepła oraz szczegółowe zasady rozliczeń z tytułu zaopatrzenia w ciepło, biorąc pod uwagę: politykę energetyczną państwa, zapewnienie pokrycia uzasadnionych kosztów przedsiębiorstw energetycznych, w tym kosztów ich rozwoju, ochronę interesów odbiorców przed nieuzasadnionym poziomem cen i opłat, poprawę efektywności dostarczania i wykorzystywania ciepła, równoprawne traktowanie odbiorców, eliminowanie subsydiowania skrośnego [oraz przejrzystość cen i stawek opłat] <, przejrzystość cen i stawek opłat oraz udział ciepła odpadowego i ciepła z odnawialnych źródeł energii w systemach ciepłowniczych, a także uwzględniając dążenie do osiągnięcia neutralności klimatycznej w rozumieniu art. 2 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/1119 z dnia 30 czerwca 2021 r. w sprawie ustanowienia ram na potrzeby osiągnięcia neutralności klimatycznej i zmiany rozporządzeń (WE) nr 401/2009 i (UE) 2018/1999 (Europejskie prawo o klimacie) (Dz. Urz. UE L 243 z 09.07.2021, str. 1, z późn. zm.)>.
 
 6. Rozporządzenie, o którym mowa w ust. 5, powinno określać w szczególności:
 
 - **1)** kryteria podziału odbiorców na grupy taryfowe;
 - **2)** szczegółowe zasady ustalania opłat za przyłączenie do sieci, w tym sposób kalkulowania stawek opłat za przyłączenie;
 - **3)** rodzaje cen i stawek opłat dla każdej koncesjonowanej działalności gospodarczej oraz sposób ich kalkulowania;
+- **3a)** sposób ustalania stopy wolnej od ryzyka oraz rzeczowe aktywa trwałe netto, dla których uwzględnia się premię za ryzyko i procentową wysokość tej premii dla poszczególnych rzeczowych aktywów trwałych netto zaangażowanych w wykonywanie działalności gospodarczej, z uwzględnieniem planowanych w okresie pierwszego roku stosowania taryfy nakładów inwestycyjnych w te aktywa, z których środki trwałe zostaną przekazane w tym okresie do eksploatacji;
 - **4)** uproszczony sposób kalkulacji cen i stawek dla ciepła wytwarzanego w jednostkach kogeneracji z zastosowaniem wskaźnika referencyjnego, o którym mowa w art. 47 ust. 2f;
 - **5)** sposób ustalania wskaźnika referencyjnego, o którym mowa w pkt 4;
 - **6)** (uchylony)
 - **7)** sposób uwzględniania w taryfach poprawy efektywności i zmiany warunków wykonywanej działalności przez przedsiębiorstwa energetyczne;
 - **8)** sposób prowadzenia rozliczeń, z odbiorcami oraz między przedsiębiorstwami energetycznymi;
 - **9)** sposób ustalania bonifikat za niedotrzymanie parametrów jakościowych nośnika ciepła i standardów jakościowych obsługi odbiorców;
-- **10)** sposób ustalania opłat za nielegalny pobór ciepła.
+- **10)** sposób ustalania opłat za nielegalny pobór ciepła;
+- **11)** sposób uwzględniania w taryfach wartości 30 % uprawnień do emisji, o których mowa w art. 45 ust. 1 pkt 1c.
 
 7. Wysokość opłat wynikających z przepisów wydanych na podstawie ust. 4 pkt 13 i 14 nie może przekraczać iloczynu ilości energii elektrycznej dostarczonej za pośrednictwem linii bezpośredniej i odpowiednio:
 
@@ -6820,6 +6991,12 @@ source: pdf
 1b. Przedsiębiorstwo energetyczne niezwłocznie po uzyskaniu koncesji i nie później niż po upływie 30 dni od dnia jej uzyskania występuje do Prezesa URE z wnioskiem o zatwierdzenie taryfy. Przedsiębiorstwo to do czasu zatwierdzenia przez Prezesa URE taryfy i wprowadzenia jej do stosowania w rozliczeniach z odbiorcami może stosować zaliczkowy sposób rozliczeń z odbiorcami, pod warunkiem złożenia wniosku w tym terminie. Przedsiębiorstwo energetyczne jest obowiązane do rozliczenia z odbiorcami nadpłaconych kwot za cały okres stosowania zaliczek, zgodnie z zatwierdzoną taryfą.
 
 1c. Taryfy ustalane przez przedsiębiorstwa energetyczne posiadające koncesję na wytwarzanie ciepła, w części dla każdego ze źródeł ciepła o mocy zainstalowanej cieplnej nieprzekraczającej 5 MW, które spełnia warunki określone w art. 7b ust. 3, nie podlegają zatwierdzeniu przez Prezesa URE.
+
+1d. Zatwierdzeniu przez Prezesa URE nie podlegają również taryfy ustalane przez przedsiębiorstwo energetyczne posiadające koncesję na wytwarzanie ciepła – w części spełniającej łącznie następujące warunki:
+
+- **1)** dostarczanie ciepła przez przedsiębiorstwo energetyczne odbywa się bez pośrednictwa sieci do odbiorcy lub grupy odbiorców, którzy wykonują działalność gospodarczą;
+- **2)** występuje brak uprawnienia lub zobowiązania każdego z odbiorców, o których mowa w pkt 1, do zapewnienia ciepła w lokalach mieszkalnych na potrzeby gospodarstw domowych;
+- **3)** zachodzi zgodna wola stron na sprzedaż i zakup ciepła na podstawie umowy, z pominięciem cen i stawek opłat zawartych w taryfie dla ciepła.
 
 2. Prezes URE zatwierdza taryfę bądź odmawia jej zatwierdzenia w przypadku stwierdzenia niezgodności taryfy z zasadami i przepisami, o których mowa w art. 44–
 
@@ -7015,6 +7192,8 @@ source: pdf
 
 4a. Nie pobiera się opłat za sprawdzenie kwalifikacji, o których mowa w ust. 1, przez komisje kwalifikacyjne powołane przez Ministra Obrony Narodowej, jeżeli następuje ono na wniosek kierownika jednostki organizacyjnej podległej temu ministrowi lub przez niego nadzorowanej.
 
+4b. Nie pobiera się opłat za sprawdzenie kwalifikacji, o których mowa w ust. 1, przez komisje kwalifikacyjne powołane przez Ministra Sprawiedliwości, jeżeli następuje ono na wniosek kierownika jednostki organizacyjnej podległej temu ministrowi lub przez niego nadzorowanej.
+
 5. Opłaty, o których mowa w ust. 4, stanowią przychód jednostek organizacyjnych, przy których powołano komisje kwalifikacyjne.
 
 6. Minister właściwy do spraw energii i minister właściwy do spraw gospodarki surowcami energetycznymi, w porozumieniu z ministrem właściwym do spraw transportu oraz Ministrem Obrony Narodowej, określą, w drodze rozporządzenia, szczegółowe zasady stwierdzania posiadania kwalifikacji przez osoby, o których mowa w ust. 1.
@@ -7031,7 +7210,7 @@ source: pdf
 
 **Art. 55.** (uchylony)
 
-#### Rozdział 6a
+#### Rozdział 6a (uchylony)
 
 #### Rozdział 7 Kary pieniężne
 
@@ -7060,8 +7239,7 @@ source: pdf
 - **5b)** nie publikuje informacji, o których mowa w art. 7b ust. 5 pkt 1 lit. a–c, lub nie przekazuje w określonym terminie sprawozdania, o którym mowa w art. 7b ust. 5 pkt 1;
 - **6)** stosuje ceny lub stawki opłat wyższe od zatwierdzonych lub stosuje taryfę niezgodnie z określonymi w niej warunkami;
 - **6a)** będąc właścicielem lub zarządcą budynku wielolokalowego, o którym mowa w art. 45a ust. 6, narusza obowiązek wyposażenia lokali budynku wielolokalowego w przyrządy pomiarowe lub urządzenia umożliwiające rozliczanie kosztów ciepła według zużycia kosztów ogrzewania oraz zużycia ciepłej wody w takich lokalach budynku wielolokalowego lub nie stosuje rozliczania kosztów według zużycia albo odmawia wypełnienia obowiązków informacyjnych, o których mowa w art. 45a ust. 4a i art. 45c, lub pobiera opłaty za wypełnienie tych obowiązków informacyjnych; 6aa) bez poinformowania Prezesa URE lub odbiorcy końcowego, o którym mowa w art. 4ia ust. 1, zmienia przeznaczenie gazociągu bezpośredniego lub sieci gazociągów kopalnianych na sieć dystrybucyjną gazową;
-- **6b)** bez zgody Prezesa URE, o której mowa w art. 7a ust. 3 pkt 1, wybudował gazociąg bezpośredni lub linię bezpośrednią; 6ba) w przypadku, o którym mowa w art. 7aa ust. 23, nie przekazuje Prezesowi URE informacji, o których mowa w art. 7aa ust. 10 pkt 1, 2 i 4; 6bb) bez uzyskania wpisu do wykazu, o którym mowa w art. 7aa ust. 9, lub wpisu do tego wykazu na podstawie zgłoszenia, o którym mowa w art. 7aa ust. 26, buduje linię bezpośrednią lub korzysta z linii bezpośredniej; 6bc) wprowadza energię elektryczną wytworzoną w wydzielonej jednostce wytwórczej do sieci elektroenergetycznej pomimo braku spełnienia warunków i wymagań technicznych, o których mowa w art. 7aa ust. 3, w tym braku uzgodnienia warunków z właściwym operatorem systemu elektroenergetycznego, o którym mowa w art. 5 ust. 1; 6bd) wprowadzając energię elektryczną dostarczaną linią bezpośrednią przekracza moc umowną określoną w umowie, o której mowa w art. 5 ust. 1; 6be) nie realizuje obowiązków, o których mowa w art. 7aa ust. 1;
-- **6c)** bez zgody Prezesa URE, o której mowa w art. 7a ust. 3 pkt 2, zmienia przeznaczenie sieci gazociągów kopalnianych na gazociąg bezpośredni;
+- **6b)** bez zgody Prezesa URE, o której mowa w art. 7a ust. 3 pkt 1, wybudował gazociąg bezpośredni lub linię bezpośrednią; 6ba) w przypadku, o którym mowa w art. 7aa ust. 23, nie przekazuje Prezesowi URE informacji, o których mowa w art. 7aa ust. 10 pkt 1, 2 i 4; 6bb) bez uzyskania wpisu do wykazu, o którym mowa w art. 7aa ust. 9, lub wpisu do tego wykazu na podstawie zgłoszenia, o którym mowa w art. 7aa ust. 26, buduje linię bezpośrednią lub korzysta z linii bezpośredniej; 6bc) wprowadza energię elektryczną wytworzoną w wydzielonej jednostce wytwórczej do sieci elektroenergetycznej pomimo braku spełnienia warunków i wymagań technicznych, o których mowa w art. 7aa ust. 3, w tym braku uzgodnienia warunków z właściwym operatorem systemu elektroenergetycznego, o którym mowa w art. 5 ust. 1; 6bd) wprowadzając energię elektryczną dostarczaną linią bezpośrednią przekracza moc umowną określoną w umowie, o której mowa w art. 5 ust. 1; 6be) nie realizuje obowiązków, o których mowa w art. 7aa ust. 1; <6bf) nie przekazuje Prezesowi URE informacji, o których mowa w art. 7a ust. 7, w terminach określonych w tym przepisie;> 6c) bez zgody Prezesa URE, o której mowa w art. 7a ust. 3 pkt 2, zmienia przeznaczenie sieci gazociągów kopalnianych na gazociąg bezpośredni;
 - **6d)** nie przekazuje Prezesowi URE w terminie informacji, o których mowa w art. 9db ust. 2;
 - **6e)** stosuje ceny lub stawki, nie przestrzegając warunków lub obowiązków wynikających z art. 9dc ust. 2–4;
 - **7)** odmawia udzielenia informacji, o których mowa w art. 28;
@@ -7098,6 +7276,8 @@ source: pdf
     - **b)** ust. 8l–8p;
 
 - **19)** nie przestrzega warunków i wymagań technicznych korzystania z systemu elektroenergetycznego lub gazowego, procedur postępowania i wymiany informacji, a także nie stosuje się do zasad i obowiązków w zakresie bezpieczeństwa pracy sieci elektroenergetycznej, planów i procedur stosowanych w sytuacji zagrożenia bezpieczeństwa dostaw energii elektrycznej, instrukcji, o której mowa w art. 9g ust. 9, metod, warunków, wymogów lub zasad przyjętych na podstawie rozporządzenia 2019/943 lub aktów prawnych wydanych na podstawie art. 59–61 tego rozporządzenia, metod, warunków, wymogów lub zasad przyjętych na podstawie rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 715/2009 z dnia 13 lipca 2009 r. w sprawie warunków dostępu do sieci przesyłowych gazu ziemnego i uchylającego rozporządzenie (WE) nr 1775/2005 lub rozporządzeń wydanych na podstawie art. 6 lub art. 23 tego rozporządzenia, a także poleceń operatora systemu przesyłowego elektroenergetycznego lub systemu połączonego elektroenergetycznego, o których mowa w art. 11d ust. 1 i 2;
+- **19a)** nie wykonuje obowiązków określonych w art. 9j ust. 1a lub 1b, art. 9ja ust. 1 lub 2, art. 9jb, art. 9jc lub art. 9jd ust. 1;
+- **19b)** nie składa w terminie albo składa nieprawdziwe albo składa świadomie lub w wyniku niedbalstwa wprowadzające w błąd oświadczenie, o którym mowa w art. 9jd ust. 2;
 - **20)** nie przestrzega warunków i kryteriów niezależności operatora systemu, o którym mowa w art. 9d ust. 1–2;
 - **21)** nie zapewnia wyznaczonemu dla swojej sieci operatorowi systemu spełnienia warunków i kryteriów niezależności, o których mowa w art. 9d ust. 1–2;
 - **21a)** nie przedkłada do zatwierdzenia metody, o której mowa w art. 9cb ust. 1, przedkłada metodę niespełniającą wymogów, o których mowa w art. 9cb ust. 2– 5, lub nie publikuje zatwierdzonej metody zgodnie z art. 9cb ust. 6;
@@ -7109,7 +7289,7 @@ source: pdf
 - **25)** z nieuzasadnionych powodów nie występuje do Prezesa URE z wnioskiem, o którym mowa w art. 9h ust. 1 i 6, oraz nie dopełnia warunków określonych w decyzji wydanej na podstawie art. 9h ust. 9;
 - **25a)** z nieuzasadnionych przyczyn nie występuje do Prezesa URE z wnioskiem o przyznanie:
     - **a)** certyfikatu niezależności lub nie dopełnia warunków określonych w decyzji, o której mowa w art. 9h ust. 12,
-    - **b)** certyfikatu, o którym mowa w art. 9h 3 , lub nie dopełnia warunków określonych w decyzji, o której mowa w art. 9h ust. 12;
+    - **b)** certyfikatu, o którym mowa w art. 9h , lub nie dopełnia warunków określonych w decyzji, o której mowa w art. 9h ust. 12;
 
 - **26)** nie przestrzega obowiązków, o których mowa w art. 9h ust. 11 i 12;
 - **26a)** nie wykonuje w terminie obowiązków wynikających z decyzji, o której mowa w art. 9h ust. 14;
@@ -7118,9 +7298,9 @@ source: pdf
 - **28)** (uchylony)
 - **29)** (uchylony)
 - **30)** (uchylony) 30a) utrudnia przeprowadzenie kontroli, o której mowa w art. 11s ust. 1;
-- **30b)** prowadzi rozliczenia za energię elektryczną, usługi przesyłania, dystrybucji lub usługi systemowe niezgodnie z art. 4k;
+- **30b)** prowadzi rozliczenia za energię elektryczną, usługi przesyłania, dystrybucji lub usługi systemowe niezgodnie z art. 4k; 30ba) nie przekazuje informacji, o których mowa w art. 4k ust. 4 lub 5, albo nie przekazuje tych informacji w terminach określonych w art. 4k ust. 4 lub 5; 30bb) nie usuwa z nieuzasadnionych powodów albo nie usuwa w terminie, o którym mowa w art. 4k ust. 7, z wyjątkiem przypadku, o którym mowa w art. 4k ust. 8, niedostępności centralnego systemu informacji rynku energii albo systemu informacyjnego współpracującego z tym systemem, o której mowa w art. 4k ust. 2, wbrew obowiązkowi, o którym mowa w art. 4k ust. 7; 30bc) nie uzupełnia lub nie dokonuje korekty danych pomiarowych oraz innych informacji rynku energii w centralnym systemie informacji rynku energii, wbrew obowiązkowi, o którym mowa w art. 4k ust. 9; 30bd) nie dokonuje korekty rozliczeń, wbrew obowiązkowi, o którym mowa w art. 4k ust. 10; 30be) nie opracowuje, nie publikuje lub nie stosuje planu działania, o którym mowa w art. 11zha ust. 1; 30bf) nie opracowuje lub nie stosuje planu działania, o którym mowa w art. 11zha ust. 2;
 - **30c)** nie instaluje przedpłatowego układu pomiarowo-rozliczeniowego w terminie, o którym mowa w art. 6a ust. 5;
-- **30d)** z nieuzasadnionych powodów nie instaluje liczników zdalnego odczytu zgodnie z harmonogramem określonym w art. 11t ust. 1–3;
+- **30d)** z nieuzasadnionych powodów nie instaluje liczników zdalnego odczytu zgodnie z art. 11t ust. 1–2a;
 - **30e)** nie realizuje wniosku odbiorcy końcowego, o którym mowa w art. 11t ust. 6, w terminie i w sposób określony w art. 11t ust. 7 i 8;
 - **30f)** nie przekazuje informacji, o których mowa w art. 11t ust. 10;
 - **30g)** nie dostosuje użytkowanych przed dniem 4 lipca 2019 r. systemów zdalnego odczytu oraz liczników zdalnego odczytu do wymagań określonych w ustawie oraz w przepisach wydanych na podstawie art. 11x ust. 2, w terminie określonym w art. 11t ust. 14;
@@ -7206,9 +7386,9 @@ source: pdf
 
 2g. Wysokość kary pieniężnej wymierzonej w przypadkach, o których mowa w ust. 1:
 
-- **1)** pkt 6a, 30c, 30e i 30f, wynosi od 1000 zł do 5000 zł;
+- **1)** pkt 6a, <6bf,> 30c, 30e i 30f, wynosi od 1000 zł do 5000 zł;
 - **2)** pkt 6d, 6e, 57 i 58 wynosi od 10 000 zł do 1 000 000 zł;
-- **3)** pkt 30b, 30i–30p, 30u i 59 wynosi od 10 000 zł do 500 000 zł;
+- **3)** pkt 30b–30bf, 30i–30p, 30u i 59 wynosi od 10 000 zł do 500 000 zł;
 - **4)** pkt 42a i 51, wynosi od 100 000 zł do 10 000 000 zł;
 - **5)** pkt 39, 41a i 41b, wynosi:
     - **a)** w przypadku osób fizycznych – od 2500 euro do 1 000 000 euro,
@@ -7244,14 +7424,17 @@ source: pdf
 
 3. Wysokość kary pieniężnej, o której mowa:
 
-- **1)** w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–5a, 6, 6aa, 6b, 6c, 8–11,12d–17, 17b, 17ba, 17d, 18a–20, 21a–27a, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38, nie może być niższa niż 10 000 zł i wyższa niż 15 % przychodu ukaranego przedsiębiorcy, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna związana jest z działalnością prowadzoną na podstawie koncesji, wysokość kary nie może być niższa niż 10 000 zł i nie może być wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym;
-- **2)** w ust. 1 pkt 5b, 7, 7a–7c, 12, 17a, 17c, 17e i 63, nie może być niższa niż 2000 zł i wyższa niż 15 % przychodu ukaranego przedsiębiorcy, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością prowadzoną na podstawie koncesji, wysokość kary nie może być niższa niż 2000 zł i nie może być wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym.
+- **1)** w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–5a, 6, 6aa, 6b, 6c, 8–11,12d–17, 17b, 17ba, 17d, 18a–19, 19b, 20, 21a–27a, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38, nie może być niższa niż 10 000 zł i wyższa niż 15 % przychodu ukaranego przedsiębiorcy, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna związana jest z działalnością prowadzoną na podstawie koncesji, wysokość kary nie może być niższa niż 10 000 zł i nie może być wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym;
+- **2)** w ust. 1 pkt 5b, 7, 7a–7c, 12, 17a, 17c, 17e i 63, nie może być niższa niż 2000 zł i wyższa niż 15 % przychodu ukaranego przedsiębiorcy, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością prowadzoną na podstawie koncesji, wysokość kary nie może być niższa niż 2000 zł i nie może być wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z działalności koncesjonowanej, osiągniętego w poprzednim roku podatkowym;
+- **3)** w ust. 1 pkt 19a nie może być niższa niż 1000 zł i wyższa niż 500 000 zł.
 
 3a. W przypadku gdy ukarany podmiot w roku poprzedzającym rok wymierzenia kary pieniężnej, o której mowa w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–6c, 7–12, 12d–17b, 18a–27, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38, nie osiągnął przychodu, Prezes URE, wymierzając karę pieniężną, uwzględnia ostatni ustalony przychód osiągnięty przez ten podmiot, a jeżeli kara pieniężna jest związana z działalnością prowadzoną na podstawie koncesji – ostatni ustalony przychód z działalności koncesjonowanej.
 
 3b. Kara pieniężna wymierzana w przypadku, o którym mowa w ust. 3a, nie może być niższa niż dolny próg kary określony odpowiednio w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–6c, 7–12, 12d–17b, 18a–27, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38.
 
 3c. W przypadku gdy przed wydaniem decyzji o wymierzeniu kary pieniężnej, o której mowa w ust. 1 pkt 1, 1b–1e, 1g, 1k, 2, 3a–6c, 7–12, 12d–17b, 18a–27, 30a, 30d, 30g, 30h, 30r–30t, 31, 32, 32a, 35–38, ukarany podmiot nie dysponuje danymi finansowymi niezbędnymi do ustalenia przychodu za rok podatkowy poprzedzający rok wymierzenia kary pieniężnej lub danych takich nie przedstawił Prezesowi URE – przepisy ust. 3a i 3b stosuje się.
+
+3d. W przypadkach, o których mowa w ust. 1 pkt 19a, karę pieniężną wymierza się, w granicach określonych w ust. 3 pkt 3, łącznie za wszystkie przypadki niewykonania obowiązków określonych w art. 9j ust. 1a i 1b, art. 9ja ust. 1 i 2, art. 9jb, art. 9jc lub art. 9jd ust. 1, które miały miejsce w okresie danego kwartału kalendarzowego.
 
 4. Kara pieniężna jest płatna na konto Urzędu Regulacji Energetyki.
 
@@ -7280,7 +7463,7 @@ source: pdf
 
 7. Kary pieniężne, o których mowa w ust. 1, podlegają ściągnięciu w trybie przepisów o postępowaniu egzekucyjnym w administracji.
 
-7a. W sprawach dotyczących kar pieniężnych, o których mowa w ust. 1, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z wyłączeniem art. 68 § 1–3.
+7a. W sprawach dotyczących kar pieniężnych, o których mowa w ust. 1, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z wyłączeniem art. 68 § 1–3. 7aa. Użytkownik systemu elektroenergetycznego nie podlega karom pieniężnym, o których mowa w ust. 1 pkt 30b, 30h i 30k–30m, w zakresie, w jakim okoliczności stanowiące podstawę do wymierzenia tych kar pieniężnych wynikają z wystąpienia niedostępności, o której mowa w art. 4k ust. 2, odpowiednio centralnego systemu informacji rynku energii albo systemu informacyjnego współpracującego z tym systemem, wykorzystywanego przez podmiot, o którym mowa w art. 11zg ust. 1, lub operatora systemu przesyłowego elektroenergetycznego. 7ab. Operator informacji rynku energii nie podlega karom pieniężnym, o których mowa w ust. 1 pkt 30j i 30l, w zakresie, w jakim okoliczności stanowiące podstawę do wymierzenia tych kar pieniężnych wynikają z wystąpienia niedostępności, o której mowa w art. 4k ust. 2, odpowiednio centralnego systemu informacji rynku energii albo systemu informacyjnego współpracującego z tym systemem, wykorzystywanego przez podmiot, o którym mowa w art. 11zg ust. 1, lub operatora systemu przesyłowego elektroenergetycznego.
 
 8. Prezes URE niezwłocznie powiadamia Komisję Europejską o zmianach przepisów w zakresie kar pieniężnych i o działaniach podejmowanych w przypadku naruszeń przepisów rozporządzenia 2019/943, a także przepisów rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 715/2009 z dnia 13 lipca 2009 r. w sprawie warunków dostępu do sieci przesyłowych gazu ziemnego i uchylającego rozporządzenie (WE) nr 1775/2005.
 
@@ -7437,18 +7620,18 @@ source: pdf
 
 **Art. 62c.**
 
-1. Przedsiębiorstwo energetyczne zajmujące się obrotem paliwami gazowymi, do którego wniesiono wkład niepieniężny, o którym mowa w art. 5b 1 , wykonuje zadania sprzedawcy z urzędu do czasu wyznaczenia przez Prezesa URE lub wyłonienia w drodze przetargu sprzedawcy z urzędu, na zasadach określonych w art. 9i, dla odbiorców przyłączonych do sieci operatora systemu dystrybucyjnego wyodrębnionego z przedsiębiorstwa zintegrowanego pionowo w celu zapewnienia mu niezależności pod względem formy prawnej w rozumieniu art. 9d ust. 1d i 1e oraz dla odbiorców końcowych, o których mowa w art. 5ab ust. 1, przyłączonych do sieci operatora systemu przesyłowego gazowego.
+1. Przedsiębiorstwo energetyczne zajmujące się obrotem paliwami gazowymi, do którego wniesiono wkład niepieniężny, o którym mowa w art. 5b , wykonuje zadania sprzedawcy z urzędu do czasu wyznaczenia przez Prezesa URE lub wyłonienia w drodze przetargu sprzedawcy z urzędu, na zasadach określonych w art. 9i, dla odbiorców przyłączonych do sieci operatora systemu dystrybucyjnego wyodrębnionego z przedsiębiorstwa zintegrowanego pionowo w celu zapewnienia mu niezależności pod względem formy prawnej w rozumieniu art. 9d ust. 1d i 1e oraz dla odbiorców końcowych, o których mowa w art. 5ab ust. 1, przyłączonych do sieci operatora systemu przesyłowego gazowego.
 
 2. Dla odbiorców przyłączonych do systemu dystrybucyjnego gazowego lub systemu dystrybucyjnego elektroenergetycznego, o którym mowa w art. 9d ust. 7, do czasu wyznaczenia przez Prezesa URE lub wyłonienia w drodze przetargu sprzedawcy z urzędu, na zasadach określonych w art. 9i, zadania sprzedawcy z urzędu wykonuje przedsiębiorstwo zintegrowane pionowo, w skład którego wchodzi ten system dystrybucyjny.
 
-3. W przypadku gdy sprzedawca z urzędu zaprzestał sprzedaży paliw gazowych do odbiorców końcowych przyłączonych do systemu dystrybucyjnego, o którym mowa w art. 9d ust. 7, zadania sprzedawcy z urzędu pełni przedsiębiorstwo energetyczne zajmujące się obrotem paliwami gazowymi, do którego wniesiono wkład niepieniężny, o którym mowa w art. 5b 1 .
+3. W przypadku gdy sprzedawca z urzędu zaprzestał sprzedaży paliw gazowych do odbiorców końcowych przyłączonych do systemu dystrybucyjnego, o którym mowa w art. 9d ust. 7, zadania sprzedawcy z urzędu pełni przedsiębiorstwo energetyczne zajmujące się obrotem paliwami gazowymi, do którego wniesiono wkład niepieniężny, o którym mowa w art. 5b .
 
-4. W przypadku gdy sprzedawca z urzędu zaprzestał sprzedaży energii elektrycznej do odbiorców końcowych przyłączonych do systemu dystrybucyjnego, o którym mowa w art. 9d ust. 7, zadania sprzedawcy z urzędu dla tych odbiorców pełni przedsiębiorstwo energetyczne będące sprzedawcą energii elektrycznej, o którym mowa w art. 40 ust. 3 pkt 2 ustawy z dnia 20 lutego 2020 r. o odnawialnych źródłach energii.
+4. W przypadku gdy sprzedawca z urzędu zaprzestał sprzedaży energii elektrycznej do odbiorców końcowych przyłączonych do systemu dystrybucyjnego, o którym mowa w art. 9d ust. 7, zadania sprzedawcy z urzędu dla tych odbiorców pełni przedsiębiorstwo energetyczne będące sprzedawcą energii elektrycznej, o którym mowa w art. 40 ust. 3 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
 
 5. Dla odbiorców końcowych, do których nie znajdują zastosowania rozwiązania zawarte w ust. 1–4, zadania sprzedawcy z urzędu wykonuje:
 
 - **1)** w zakresie sprzedaży paliw gazowych – przedsiębiorstwo energetyczne zajmujące się obrotem paliwami gazowymi, do którego wniesiono wkład niepieniężny, o którym mowa w art. 5b ust. 1;
-- **2)** w zakresie sprzedaży energii elektrycznej – przedsiębiorstwo energetyczne będące sprzedawcą energii elektrycznej, o którym mowa w art. 40 ust. 3 pkt 2 ustawy z dnia 20 lutego 2020 r. o odnawialnych źródłach energii.
+- **2)** w zakresie sprzedaży energii elektrycznej – przedsiębiorstwo energetyczne będące sprzedawcą energii elektrycznej, o którym mowa w art. 40 ust. 3 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
 
 **Art. 62d.** Od dnia 1 stycznia 2020 r. do dnia 30 czerwca 2021 r.:
 

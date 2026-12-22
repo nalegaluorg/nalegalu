@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-12-06 |
 | Data wydania | 2006-12-11 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20062271658) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1658/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -33,16 +33,14 @@ source: pdf
 
 1. Ustawa określa zasady prowadzenia polityki rozwoju, podmioty prowadzące tę politykę oraz tryb współpracy między nimi.
 
-2. Ustawy nie stosuje się do programu rozwoju obszarów wiejskich, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylającym rozporządzenie Rady (WE) nr 1698/2005 (Dz. Urz. UE L 347 z
-
-20. 12.2013, str. 487, z późn. zm. ), zwanego dalej „programem rozwoju obszarów wiejskich”, planu strategicznego dla wspólnej polityki rolnej, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/2115 z dnia 2 grudnia 2021 r. ustanawiającego przepisy dotyczące wsparcia planów strategicznych sporządzanych przez państwa członkowskie w ramach wspólnej polityki rolnej (planów strategicznych WPR) i finansowanych z Europejskiego Funduszu Rolniczego Gwarancji (EFRG) i z Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (EFRROW) oraz uchylającego rozporządzenia (UE) nr 1305/2013 i (UE) nr 1307/2013 (Dz. Urz. UE L 435 z 06.12.2021, str. 1, z późn. zm. ), zwanego dalej „planem strategicznym dla wspólnej polityki rolnej”, programów realizowanych z wykorzystaniem środków Europejskiego Funduszu Morskiego i Rybackiego, Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury oraz środków Europejskiego Funduszu Społecznego Plus przeznaczonych na zwalczanie deprywacji materialnej, z wyłączeniem przepisów rozdziałów 1, 2, 2b i 7 oraz przepisów art. 14e, art. 14f, art. 14g ust. 1 i 2, art. 14h, art. 14j i art. 14l, a w przypadku:
+2. Ustawy nie stosuje się do programu rozwoju obszarów wiejskich, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1305/2013 z dnia 17 grudnia 2013 r. w sprawie wsparcia rozwoju obszarów wiejskich przez Europejski Fundusz Rolny na rzecz Rozwoju Obszarów Wiejskich (EFRROW) i uchylającym rozporządzenie Rady (WE) nr 1698/2005 (Dz. Urz. UE L 347 z 20.12.2013, str. 487, z późn. zm. ), zwanego dalej „programem rozwoju obszarów wiejskich”, planu strategicznego dla wspólnej polityki rolnej, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/2115 z dnia 2 grudnia 2021 r. ustanawiającego przepisy dotyczące wsparcia planów strategicznych sporządzanych przez państwa członkowskie w ramach wspólnej polityki rolnej (planów strategicznych WPR) i finansowanych z Europejskiego Funduszu Rolniczego Gwarancji (EFRG) i z Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich (EFRROW) oraz uchylającego rozporządzenia (UE) nr 1305/2013 i (UE) nr 1307/2013 (Dz. Urz. UE L 435 z 06.12.2021, str. 1, z późn. zm. ), zwanego dalej „planem strategicznym dla wspólnej polityki rolnej”, programów realizowanych z wykorzystaniem środków Europejskiego Funduszu Morskiego i Rybackiego, Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury oraz środków Europejskiego Funduszu Społecznego Plus przeznaczonych na zwalczanie deprywacji materialnej, z wyłączeniem przepisów rozdziałów 1, 2, 2b i 7 oraz przepisów art. 14e, art. 14f, art. 14g ust. 1 i 2, art. 14h, art. 14j i art. 14l, a w przypadku:
 
 - **1)** programu rozwoju obszarów wiejskich – także z wyłączeniem art. 14g ust. 4a, art. 14kc i art. 14kd;
 - **2)** programu realizowanego z wykorzystaniem środków Europejskiego Funduszu Morskiego i Rybackiego oraz Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury – także z wyłączeniem art. 14g ust. 4, art. 14ke i art. 14kf;
 - **3)** programu realizowanego z wykorzystaniem środków Europejskiego Funduszu Społecznego Plus przeznaczonych na zwalczanie deprywacji materialnej – także z wyłączeniem art. 14g ust. 4b, art. 14kh i art. 14ki;
 - **4)** planu strategicznego dla wspólnej polityki rolnej – także z wyłączeniem art. 14g ust. 4a, art. 14kca i art. 14kd.
 
-3. Szczególne zasady prowadzenia polityki rozwoju wobec obszaru otoczenia Centralnego Portu Komunikacyjnego określa ustawa z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747).
+3. Szczególne zasady prowadzenia polityki rozwoju wobec obszaru otoczenia Centralnego Portu Komunikacyjnego określa ustawa z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531).
 
 **Art. 2.** Przez politykę rozwoju rozumie się zespół wzajemnie powiązanych działań podejmowanych i realizowanych w celu zapewnienia trwałego i zrównoważonego rozwoju kraju, spójności społeczno-gospodarczej, regionalnej i przestrzennej, podnoszenia konkurencyjności gospodarki oraz tworzenia nowych miejsc pracy w skali krajowej, regionalnej lub lokalnej.
 
@@ -73,7 +71,7 @@ source: pdf
 
 **Art. 3ab.**
 
-1. Minister właściwy do spraw rozwoju regionalnego może udzielać pomocy publicznej lub pomocy de minimis w ramach działań finansowanych z udziałem środków, o których mowa w art. 3a pkt 1b, jako podmiot udzielający pomocy publicznej w rozumieniu art. 2 pkt 12 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635), w związku z realizacją umowy zawartej między Unią Europejską a państwem lub państwami członkowskimi Europejskiego Porozumienia o Wolnym Handlu (EFTA).
+1. Minister właściwy do spraw rozwoju regionalnego może udzielać pomocy publicznej lub pomocy de minimis w ramach działań finansowanych z udziałem środków, o których mowa w art. 3a pkt 1b, jako podmiot udzielający pomocy publicznej w rozumieniu art. 2 pkt 12 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), w związku z realizacją umowy zawartej między Unią Europejską a państwem lub państwami członkowskimi Europejskiego Porozumienia o Wolnym Handlu (EFTA).
 
 2. Minister właściwy do spraw rozwoju regionalnego, udzielając pomocy publicznej, o której mowa w ust. 1, może określić, w drodze rozporządzenia:
 
@@ -84,7 +82,7 @@ source: pdf
 
 - **1)** instrumentów inżynierii finansowej, o których mowa w rozporządzeniu Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającym rozporządzenie (WE) nr 1260/1999 (Dz. Urz. UE L 210 z 31.07.2006, str. 25, z późn. zm. ), podlegających ponownemu wykorzystaniu,
 - **2)** instrumentów finansowych oraz środków pomocy zwrotnej, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającym wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającym przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającym rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320, z późn. zm. ), podlegających ponownemu wykorzystaniu,
-- **3)** instrumentów finansowych oraz wsparcia warunkowego, o których mowa w ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021– 2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717), podlegających ponownemu wykorzystaniu – w szczególności przez podejmowanie inicjatyw w zakresie efektywnego gospodarowania tymi środkami, monitorowanie ich wykorzystania oraz ocenę stopnia ich wykorzystania w skali kraju.
+- **3)** instrumentów finansowych oraz wsparcia warunkowego, o których mowa w ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912), podlegających ponownemu wykorzystaniu – w szczególności przez podejmowanie inicjatyw w zakresie efektywnego gospodarowania tymi środkami, monitorowanie ich wykorzystania oraz ocenę stopnia ich wykorzystania w skali kraju.
 
 **Art. 3c.**
 
@@ -124,7 +122,7 @@ source: pdf
 - **6a)** obszar funkcjonalny – obszar, na którym występuje względnie wyodrębniający się, intensywny i otwarty system powiązań społecznych, gospodarczych lub przyrodniczych, uwarunkowanych cechami środowiska geograficznego (przyrodniczego i antropogenicznego); szczególnym typem obszaru funkcjonalnego jest miejski obszar funkcjonalny;
 - **6b)** obszar strategicznej interwencji – określony w strategii rozwoju obszar o zidentyfikowanych lub potencjalnych powiązaniach funkcjonalnych lub o szczególnych warunkach społecznych, gospodarczych lub przestrzennych, decydujących o występowaniu barier rozwoju lub trwałych, możliwych do aktywowania, potencjałów rozwojowych, do którego jest kierowana interwencja publiczna łącząca inwestycje, w szczególności gospodarcze, infrastrukturalne lub w zasoby ludzkie, finansowane z różnych źródeł, lub rozwiązania regulacyjne;
 - **6c)** (uchylony)
-- **7)** partnerzy społeczni i gospodarczy – organizacje pracodawców i organizacje związkowe, reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2018 r. poz. 2232, z późn. zm. ), samorządy zawodowe, izby gospodarcze, organizacje pozarządowe oraz podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897), a także Rada Działalności Pożytku Publicznego;
+- **7)** partnerzy społeczni i gospodarczy – organizacje pracodawców i organizacje związkowe, reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2026 r. poz. 836), samorządy zawodowe, izby gospodarcze, organizacje pozarządowe oraz podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), a także Rada Działalności Pożytku Publicznego;
 - **7a)** programy służące realizacji umowy partnerstwa – programy: 7aa) plan rozwojowy – dokument, o którym mowa w art. 17 ust. 1 rozporządzenia 2021/241, stanowiący podstawę realizacji reform i inwestycji objętych wsparciem ze środków Instrumentu na rzecz Odbudowy i Zwiększania Odporności; 7ab) plan społeczno-klimatyczny – dokument, o którym mowa w art. 4 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/955 z dnia 10 maja 2023 r. w sprawie ustanowienia Społecznego Funduszu Klimatycznego i zmieniającego rozporządzenie (UE) 2021/1060 (Dz. Urz. UE L 130 z 16.05.2023, str. 1), stanowiący podstawę realizacji środków i inwestycji objętych wsparciem ze środków Społecznego Funduszu Klimatycznego, o którym mowa w art. 1 tego rozporządzenia; 7ac) plan partnerstwa krajowego i regionalnego – plan określający uwarunkowania, cele i kierunki wykorzystania środków pochodzących z budżetu Unii Europejskiej w perspektywie finansowej 2028–2034;
     - **a)** w zakresie polityki spójności – programy realizowane z wykorzystaniem środków Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Europejskiego Funduszu Społecznego Plus oraz Funduszu Spójności i Funduszu na rzecz Sprawiedliwej Transformacji, z wyłączeniem programów Europejskiej Współpracy Terytorialnej,
     - **b)** realizowane z wykorzystaniem funduszy wspierających sektory morski lub rybacki oraz funduszy wspierających sprawy wewnętrzne oraz program rozwoju obszarów wiejskich;
@@ -148,13 +146,13 @@ source: pdf
 
 4. Podmiot opracowujący projekt koncepcji rozwoju kraju, projekt strategii rozwoju oraz projekt polityki publicznej ogłasza na swojej stronie internetowej oraz może ogłaszać w prasie odpowiednio o zasięgu krajowym, regionalnym lub lokalnym, informację o konsultacjach, terminie i sposobie przekazywania uwag do projektu oraz terminie i miejscu spotkań konsultacyjnych. Ogłoszenie w prasie zawiera dodatkowo informację o adresie strony internetowej, na której zamieszczono projekt.
 
-5. Opinię o projekcie przekazuje się podmiotowi opracowującemu projekt w sposób określony w ogłoszeniu, w terminie określonym przez ten podmiot, nie krótszym niż 35 dni od dnia ogłoszenia na stronie internetowej informacji, o której mowa w ust. 4. Nieprzekazanie opinii w terminie oznacza rezygnację z jej przedstawienia.
+5. Opinię o projekcie przekazuje się podmiotowi opracowującemu projekt w sposób określony w ogłoszeniu, w terminie określonym przez ten podmiot, niekrótszym niż 35 dni od dnia ogłoszenia na stronie internetowej informacji, o której mowa w ust. 4. Nieprzekazanie opinii w terminie oznacza rezygnację z jej przedstawienia.
 
 6. W terminie 30 dni od upływu terminu, o którym mowa w ust. 5, podmiot opracowujący projekt przygotowuje sprawozdanie z przebiegu i wyników konsultacji, zawierające w szczególności ustosunkowanie się do zgłoszonych uwag wraz z uzasadnieniem, i zamieszcza je na swojej stronie internetowej.
 
 7. Do aktualizacji koncepcji rozwoju kraju, strategii rozwoju oraz polityk publicznych stosuje się ust. 1–6.
 
-**Art. 6a.** Przy opracowywaniu projektu koncepcji rozwoju kraju oraz projektów strategii rozwoju, programów, polityk publicznych i dokumentów programowych stosuje się przepisy ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940).
+**Art. 6a.** Przy opracowywaniu projektu koncepcji rozwoju kraju oraz projektów strategii rozwoju, programów, polityk publicznych i dokumentów programowych stosuje się przepisy ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157).
 
 **Art. 6b.**
 
@@ -200,10 +198,9 @@ source: pdf
 - **1)** (uchylony)
 - **2)** średniookresowa strategia rozwoju kraju – dokument określający podstawowe uwarunkowania, cele i kierunki rozwoju kraju w wymiarze społecznym, gospodarczym i przestrzennym, na okres 10–15 lat, oraz szczegółowe działania na okres 4 lat, realizowany przez strategie rozwoju, o których mowa w pkt 3 i 4, oraz za pomocą programów, z uwzględnieniem okresu programowania Unii Europejskiej;
 - **3)** inne strategie rozwoju – dokumenty określające podstawowe uwarunkowania, cele i kierunki rozwoju, odnoszące się do sektorów, dziedzin, regionów lub rozwoju przestrzennego;
-- **4)** strategia rozwoju województwa – dokument, o którym mowa w art. 11 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2024 r. poz. 566, 1907 i 1940);
-- **5)** strategia rozwoju gminy – dokument, o którym mowa w art. 10e ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2024 r. poz. 1465, 1572, 1907 i 1940);
-- **6)** strategia rozwoju ponadlokalnego – dokument, o którym mowa w art. 10g ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym i w art. 12a ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2022 r. poz. 2578 oraz z 2024 r. poz. 1572 i
-- **1940)** .
+- **4)** strategia rozwoju województwa – dokument, o którym mowa w art. 11 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720);
+- **5)** strategia rozwoju gminy – dokument, o którym mowa w art. 10e ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912);
+- **6)** strategia rozwoju ponadlokalnego – dokument, o którym mowa w art. 10g ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym i w art. 12a ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912).
 
 **Art. 10.** (uchylony)
 
@@ -299,7 +296,9 @@ source: pdf
 
 8. Rada Ministrów przyjmuje strategię ponadregionalną, o której mowa w ust. 7, w drodze uchwały.
 
-9. Strategia ponadregionalna przyjęta przez Radę Ministrów podlega aktualizacji, jeżeli jest to konieczne dla zachowania jej spójności ze średniookresową strategią rozwoju kraju. Do aktualizacji tej strategii stosuje się odpowiednio ust. 4 i 6–8.
+9. Strategia ponadregionalna przyjęta przez Radę Ministrów podlega aktualizacji, jeżeli jest to konieczne dla zachowania jej spójności ze średniookresową strategią rozwoju kraju. Do aktualizacji tej strategii stosuje się odpowiednio ust. 4 i 6–
+
+8.
 
 **Art. 14b.** (uchylony)
 
@@ -685,7 +684,7 @@ source: pdf
 
 **Art. 14lja.**
 
-1. Podmioty realizujące zadania związane z realizacją inwestycji, o których mowa w art. 14ll ust. 2 pkt 1, mogą zaciągać zobowiązania w danym roku, zgodnie z umowami o objęcie przedsięwzięcia wsparciem zwrotnym zawartymi z ostatecznymi odbiorcami wsparcia, do wysokości środków przeznaczonych na realizację inwestycji określonej w porozumieniach, o których mowa w art. 14le ust. 2 pkt 2, jednak nie wyższej niż kwota, do której mogą być udzielane pożyczki w danym roku, określonej w ustawie budżetowej na ten rok, z uwzględnieniem art. 14ll ust. 7.
+1. Podmioty realizujące zadania związane z realizacją inwestycji, o których mowa w art. 14ll ust. 2 pkt 1, mogą zaciągać zobowiązania w danym roku, zgodnie z umowami o objęcie przedsięwzięcia wsparciem zwrotnym zawartymi z ostatecznymi odbiorcami wsparcia, do wysokości środków przeznaczonych na realizację inwestycji określonej w porozumieniach, o których mowa w art. 14le ust. 2 pkt 2, jednak niewyższej niż kwota, do której mogą być udzielane pożyczki w danym roku, określonej w ustawie budżetowej na ten rok, z uwzględnieniem art. 14ll ust. 7.
 
 2. Minister właściwy do spraw rozwoju regionalnego dokonuje podziału kwoty, do której mogą być udzielane pożyczki w danym roku, określonej w ustawie budżetowej na ten rok, na poszczególne inwestycje, o których mowa w art. 14ll ust. 2 pkt 1, informując o tym instytucje odpowiedzialne za realizację tych inwestycji oraz ministra właściwego do spraw finansów publicznych.
 
@@ -706,11 +705,11 @@ source: pdf
 - **5)** instytucji odpowiedzialnych za realizację inwestycji;
 - **6)** ogólnopolskich organizacji jednostek samorządu terytorialnego tworzących stronę samorządową Komisji Wspólnej Rządu i Samorządu Terytorialnego;
 - **7)** organizacji związkowych i organizacji pracodawców, reprezentatywnych w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego;
-- **8)** organizacji pozarządowych, w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940), wskazani przez Radę Działalności Pożytku Publicznego oraz wskazani przez Radę Dialogu z Młodym Pokoleniem;
+- **8)** organizacji pozarządowych, w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040), wskazani przez Radę Działalności Pożytku Publicznego oraz wskazani przez Radę Dialogu z Młodym Pokoleniem;
 - **9)** organizacji promujących prawa podstawowe oraz niedyskryminację;
 - **10)** środowiska naukowego, rekomendowani przez Radę Główną Nauki i Szkolnictwa Wyższego.
 
-4. Komitet składa się z nie więcej niż 70 przedstawicieli podmiotów, o których mowa w ust. 3.
+4. Komitet składa się z niewięcej niż 70 przedstawicieli podmiotów, o których mowa w ust. 3.
 
 5. Przedstawiciele podmiotów, o których mowa w ust. 3 pkt 6–10, stanowią co najmniej połowę składu Komitetu.
 
@@ -755,7 +754,7 @@ source: pdf
 
 **Art. 14ll.**
 
-1. Inwestycje w ramach planu rozwojowego, których realizacja jest finansowana ze środków wsparcia bezzwrotnego, o którym mowa w art. 6 ust. 1 lit. a rozporządzenia 2021/241, w zakresie objętym finansowaniem z tego wsparcia, są finansowane ze środków pochodzących z budżetu środków europejskich lub ze środków PFR, o których mowa w art. 16a ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2024 r. poz. 923).
+1. Inwestycje w ramach planu rozwojowego, których realizacja jest finansowana ze środków wsparcia bezzwrotnego, o którym mowa w art. 6 ust. 1 lit. a rozporządzenia 2021/241, w zakresie objętym finansowaniem z tego wsparcia, są finansowane ze środków pochodzących z budżetu środków europejskich lub ze środków PFR, o których mowa w art. 16a ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2026 r. poz. 9 i 633).
 
 1a. Inwestycje związane z wniesieniem wkładu państwa członkowskiego do programów zarządzanych centralnie przez Komisję Europejską są finansowane bezpośrednio ze środków wsparcia bezzwrotnego, o którym mowa w art. 6 ust. 1 lit. a rozporządzenia 2021/241, otrzymanych i przekazywanych w euro.
 
@@ -766,7 +765,7 @@ source: pdf
 2. Inwestycje w ramach planu rozwojowego, których realizacja jest finansowana z wykorzystaniem środków pożyczki, o której mowa w art. 6 ust. 1 lit. b rozporządzenia 2021/241, w zakresie objętym finansowaniem z tej pożyczki, mogą być finansowane z budżetu państwa w formie:
 
 - **1)** wsparcia zwrotnego przyznawanego w formie pożyczki, na zasadach określonych w niniejszej ustawie;
-- **2)** wsparcia o charakterze bezzwrotnym, na zasadach określonych w ustawie z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39), do wysokości określonej w ustawie budżetowej na dany rok;
+- **2)** wsparcia o charakterze bezzwrotnym, na zasadach określonych w ustawie z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), do wysokości określonej w ustawie budżetowej na dany rok;
 - **3)** wsparcia zwrotnego przez powierzenie Bankowi Gospodarstwa Krajowego środków na realizację inwestycji A2.7.1, o której mowa w załączniku do decyzji wykonawczej Rady nr 9590/25 z dnia 17 czerwca 2025 r. zmieniającej decyzję wykonawczą z dnia 17 czerwca 2022 r. w sprawie zatwierdzenia oceny planu odbudowy i zwiększania odporności Polski, wydanej na podstawie art. 20 ust. 1 rozporządzenia 2021/241, w celu ich wniesienia do Funduszu Bezpieczeństwa i Obronności na zasadach określonych w ustawie z dnia 4 grudnia 2025 r. o szczególnych zasadach realizacji zadań związanych z inwestycją w zakresie bezpieczeństwa i obronności realizowaną w ramach Krajowego Planu Odbudowy i Zwiększania Odporności (Dz. U. poz. 1846).
 
 3. Wsparcie zwrotne przyznawane w formie pożyczki, o którym mowa w ust. 2 pkt 1, może podlegać umorzeniu.
@@ -779,7 +778,7 @@ source: pdf
 
 6. Wsparcie o charakterze bezzwrotnym, o którym mowa w ust. 2 pkt 2, oraz wartość umorzonych pożyczek, o których mowa w ust. 2 pkt 1, i umorzonych pożyczek w ramach wsparcia zwrotnego, o którym mowa w ust. 2 pkt 3, nie mogą przekroczyć równowartości w złotych kwoty 2,067 mld euro.
 
-6a. Minister właściwy do spraw finansów publicznych może udzielić zapewnienia finansowania z rezerwy celowej, o której mowa w ust. 4, zgodnie z art. 153 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, do kwoty wskazanej w ust. 6, jednak nie wyższej niż limit ustalony dla tych inwestycji, zgodnie z ust. 7a pkt 2.
+6a. Minister właściwy do spraw finansów publicznych może udzielić zapewnienia finansowania z rezerwy celowej, o której mowa w ust. 4, zgodnie z art. 153 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, do kwoty wskazanej w ust. 6, jednak niewyższej niż limit ustalony dla tych inwestycji, zgodnie z ust. 7a pkt 2.
 
 7. Inwestycje, o których mowa w ust. 2 pkt 1, mogą być finansowane:
 
@@ -890,8 +889,8 @@ source: pdf
 
 6. Do spraw dotyczących należności z tytułu zwrotu środków przeznaczonych na realizację inwestycji i przedsięwzięć oraz innych należności związanych z realizacją inwestycji i przedsięwzięć, a także odsetek od tych środków i od tych należności, w zakresie nieuregulowanym w niniejszej ustawie, stosuje się:
 
-- **1)** przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572);
-- **2)** odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, a w sprawach nieuregulowanych w tej ustawie przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760 oraz z 2024 r. poz. 879, 1685 i 1831).
+- **1)** przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691);
+- **2)** odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, a w sprawach nieuregulowanych w tej ustawie przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098 i 1154).
 
 7. Wypłaty, o których mowa w ust. 1, mogą być dokonywane również na rachunek podmiotu upoważnionego przez podmiot, o którym mowa odpowiednio w ust. 1 pkt 1–3, lub wykonawcy.
 
@@ -899,7 +898,7 @@ source: pdf
 
 9. Plan finansowy, o którym mowa w ust. 8, jest przygotowywany z uwzględnieniem terminów osiągania wskaźników określonych w planie rozwojowym.
 
-10. Plan finansowy, o którym mowa w ust. 8, obejmuje okres roku kalendarzowego i jest zatwierdzany przez kierownika jednostki w terminie do dnia 15 grudnia roku poprzedzającego rok kalendarzowy, którego plan ma dotyczyć. W przypadku państwowej jednostki budżetowej przystępującej do realizacji planu rozwojowego w trakcie roku pierwszy plan finansowy obejmujący okres do końca danego roku kalendarzowego kierownik tej jednostki zatwierdza w ciągu 14 dni od dnia podjęcia decyzji, o której mowa w art. 14le ust. 5, podpisania porozumienia, o którym mowa w art. 14le ust. 2 pkt 2, lub porozumienia, o którym mowa w art. 14lzh ust. 5. Plan przygotowywany jest w szczegółowości nie mniejszej niż określona dla sprawozdań z jego wykonania, o których mowa w ust. 11. Kierownik jednostki może dokonywać w ciągu roku zmian w planie finansowym. Plan finansowy i jego aktualizacje kierownik jednostki przekazuje niezwłocznie dysponentowi części budżetowej właściwej dla finansowania danej jednostki.
+10. Plan finansowy, o którym mowa w ust. 8, obejmuje okres roku kalendarzowego i jest zatwierdzany przez kierownika jednostki w terminie do dnia 15 grudnia roku poprzedzającego rok kalendarzowy, którego plan ma dotyczyć. W przypadku państwowej jednostki budżetowej przystępującej do realizacji planu rozwojowego w trakcie roku pierwszy plan finansowy obejmujący okres do końca danego roku kalendarzowego kierownik tej jednostki zatwierdza w ciągu 14 dni od dnia podjęcia decyzji, o której mowa w art. 14le ust. 5, podpisania porozumienia, o którym mowa w art. 14le ust. 2 pkt 2, lub porozumienia, o którym mowa w art. 14lzh ust. 5. Plan przygotowywany jest w szczegółowości niemniejszej niż określona dla sprawozdań z jego wykonania, o których mowa w ust. 11. Kierownik jednostki może dokonywać w ciągu roku zmian w planie finansowym. Plan finansowy i jego aktualizacje kierownik jednostki przekazuje niezwłocznie dysponentowi części budżetowej właściwej dla finansowania danej jednostki.
 
 11. Z wykonania planu finansowego, o którym mowa w ust. 8, w danym roku budżetowym państwowa jednostka budżetowa sporządza sprawozdanie kwartalne za okresy trzech pierwszych kwartałów danego roku, które przekazuje w terminie do 10 dnia miesiąca następującego po upływie kwartału, oraz sprawozdanie roczne, które przekazuje w terminie do dnia 31 stycznia następnego roku, do dysponenta części budżetowej właściwego do jej finansowania. Dysponent części budżetowej sporządza zbiorcze sprawozdania z wykonania planów finansowych państwowych jednostek budżetowych finansowanych w danej części budżetowej, które przekazuje odpowiednio do dnia 20 miesiąca następującego po upływie kwartału oraz w terminie do dnia 15 lutego następnego roku do ministra właściwego do spraw finansów publicznych oraz ministra właściwego do spraw rozwoju regionalnego.
 
@@ -984,7 +983,7 @@ source: pdf
 
 3. Kontrola realizacji reformy jest dokonywana na podstawie przepisów właściwych dla realizowanej reformy lub dla instytucji odpowiedzialnej za realizację reformy.
 
-4. W przypadku braku przepisów właściwych, o których mowa w ust. 3, do kontroli realizacji reformy stosuje się odpowiednio przepisy ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224).
+4. W przypadku braku przepisów właściwych, o których mowa w ust. 3, do kontroli realizacji reformy stosuje się odpowiednio przepisy ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2026 r. poz. 158).
 
 **Art. 14lu.**
 
@@ -1002,7 +1001,7 @@ source: pdf
 
 **Art. 14lv.**
 
-1. Szef Krajowej Administracji Skarbowej prowadzi audyt planu rozwojowego na podstawie przepisów ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, z późn. zm. ).
+1. Szef Krajowej Administracji Skarbowej prowadzi audyt planu rozwojowego na podstawie przepisów ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ).
 
 2. Celem audytu jest w szczególności potwierdzenie:
 
@@ -1107,7 +1106,7 @@ source: pdf
 
 5. Instytucja, o której mowa w ust. 2, dokonuje ponownej oceny przedsięwzięcia w terminie 14 dni od otrzymania wniosku, o którym mowa w ust. 1.
 
-6. Regulamin wyboru przedsięwzięć do objęcia wsparciem z planu rozwojowego może określać inny termin na dokonanie ponownej oceny przedsięwzięcia, nie krótszy niż 7 dni i nie dłuższy niż 90 dni od otrzymania wniosku, o którym mowa w ust. 1.
+6. Regulamin wyboru przedsięwzięć do objęcia wsparciem z planu rozwojowego może określać inny termin na dokonanie ponownej oceny przedsięwzięcia, niekrótszy niż 7 dni i niedłuższy niż 90 dni od otrzymania wniosku, o którym mowa w ust. 1.
 
 7. Instytucja, o której mowa w ust. 2, niezwłocznie po dokonaniu ponownej oceny przedsięwzięcia informuje podmiot wnioskujący o objęcie wsparciem o wyniku ponownej oceny, pouczając o prawie złożenia skargi, o której mowa w art. 14lzf ust. 2.
 
@@ -1117,7 +1116,7 @@ source: pdf
 
 1. Do postępowania w zakresie wyboru przedsięwzięcia do objęcia wsparciem oraz ponownej oceny przedsięwzięcia nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, z wyjątkiem art. 24 oraz przepisów dotyczących doręczeń i sposobu obliczania terminów, które stosuje się odpowiednio.
 
-2. W przypadku ponownej negatywnej oceny przedsięwzięcia lub pozostawienia wniosku o ponowną ocenę przedsięwzięcia bez rozpatrzenia podmiot wnioskujący o objęcie przedsięwzięcia wsparciem może w tym zakresie wnieść skargę do sądu administracyjnego, zgodnie z art. 3 § 3 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685).
+2. W przypadku ponownej negatywnej oceny przedsięwzięcia lub pozostawienia wniosku o ponowną ocenę przedsięwzięcia bez rozpatrzenia podmiot wnioskujący o objęcie przedsięwzięcia wsparciem może w tym zakresie wnieść skargę do sądu administracyjnego, zgodnie z art. 3 § 3 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 3. Skarga, o której mowa w ust. 2, jest wnoszona przez podmiot wnioskujący o objęcie wsparciem w terminie 14 dni od dnia otrzymania informacji, o której mowa w art. 14lze ust. 4 lub 7, bezpośrednio do wojewódzkiego sądu administracyjnego wraz z kompletną dokumentacją w sprawie. Skarga podlega wpisowi stałemu. Przepisy art. 30c ust. 2a–6 oraz art. 30d–30i stosuje się odpowiednio.
 
@@ -1171,7 +1170,7 @@ source: pdf
 - **9)** wysokość wynagrodzenia za zarządzanie środkami;
 - **10)** inne postanowienia umożliwiające monitorowanie i sprawozdawanie z osiągania wartości docelowych oraz wskaźników inwestycji, w ramach której jest realizowane przedsięwzięcie.
 
-4d. W przypadkach, o których mowa w ust. 4a, nie stosuje się przepisów art. 411 ust. 6a i art. 411a ust. 3 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2024 r. poz. 54, z późn. zm. ) w zakresie wymogu uzyskania zgody ministra właściwego do spraw klimatu i ministra właściwego do spraw finansów publicznych.
+4d. W przypadkach, o których mowa w ust. 4a, nie stosuje się przepisów art. 411 ust. 6a i art. 411a ust. 3 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ) w zakresie wymogu uzyskania zgody ministra właściwego do spraw klimatu i ministra właściwego do spraw finansów publicznych.
 
 5. W przypadku gdy ostatecznym odbiorcą wsparcia jest państwowa jednostka budżetowa, zasady realizacji przedsięwzięcia określa się w porozumieniu. Przepisy ust. 2 stosuje się odpowiednio, z wyjątkiem ust. 2 pkt 6.
 
@@ -1191,9 +1190,7 @@ source: pdf
 
 2b. W przypadku, o którym mowa w art. 14lzh ust. 4a, środki, o których mowa w ust. 1, podlegają zwrotowi po pomniejszeniu o wynagrodzenie za zarządzanie środkami, o którym mowa w art. 14lzh ust. 4a.
 
-2c. W przypadku gdy kwota uzyskana ze zbycia lub umorzenia akcji lub udziałów w spółkach lub pozyskana w wyniku innych zdarzeń przez podmiot, o którym mowa w art. 14lzh ust. 4a, jest niższa niż kwota udzielonej pożyczki, o której mowa w art. 14lzh ust. 4a, pomniejszona o wynagrodzenie za zarządzanie środkami, różnica jest pokrywana ze środków Funduszu Inwestycji Kapitałowych, o którym mowa w art. 33a ust. 1 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i
-
-- **1940)** .
+2c. W przypadku gdy kwota uzyskana ze zbycia lub umorzenia akcji lub udziałów w spółkach lub pozyskana w wyniku innych zdarzeń przez podmiot, o którym mowa w art. 14lzh ust. 4a, jest niższa niż kwota udzielonej pożyczki, o której mowa w art. 14lzh ust. 4a, pomniejszona o wynagrodzenie za zarządzanie środkami, różnica jest pokrywana ze środków Funduszu Inwestycji Kapitałowych, o którym mowa w art. 33a ust. 1 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
 2d. Różnica, o której mowa w ust. 2c, jest finansowana na wniosek instytucji odpowiedzialnej za realizację inwestycji przez dysponenta Funduszu Inwestycji Kapitałowych.
 
@@ -1409,7 +1406,7 @@ source: pdf
 - **1)** udostępnia na stronie internetowej oraz portalu internetowym dostarczającym informacje na temat wszystkich programów służących realizacji umowy partnerstwa w zakresie polityki spójności, w celu wyrażenia opinii o projekcie programu przez partnerów społecznych i gospodarczych, których zakresu działania dotyczy ten projekt;
 - **2)** przekazuje do zaopiniowania Komisji Wspólnej Rządu i Samorządu Terytorialnego.
 
-2. Podmioty, o których mowa w ust. 1, wyrażają opinię w terminie wyznaczonym przez ministra właściwego do spraw rozwoju regionalnego, nie krótszym niż 14 dni od dnia odpowiednio udostępnienia albo przekazania projektu programu EWT do zaopiniowania. Niewyrażenie opinii w terminie oznacza rezygnację z prawa jej wyrażenia.
+2. Podmioty, o których mowa w ust. 1, wyrażają opinię w terminie wyznaczonym przez ministra właściwego do spraw rozwoju regionalnego, niekrótszym niż 14 dni od dnia odpowiednio udostępnienia albo przekazania projektu programu EWT do zaopiniowania. Niewyrażenie opinii w terminie oznacza rezygnację z prawa jej wyrażenia.
 
 3. Rada Ministrów wyraża zgodę na przystąpienie do programu EWT, w drodze uchwały, przed skierowaniem go do przyjęcia przez Komisję Europejską.
 
@@ -1607,9 +1604,7 @@ source: pdf
 
 3. Właściwy minister albo minister właściwy do spraw rozwoju regionalnego – w zakresie programów operacyjnych, w ramach których zarząd województwa pełni funkcję instytucji zarządzającej lub instytucji pośredniczącej, określi, w drodze rozporządzenia, szczegółowe przeznaczenie, warunki i tryb udzielania pomocy, o której mowa w ust. 1, mając w szczególności na uwadze konieczność zapewnienia zgodności udzielanej pomocy z warunkami jej dopuszczalności, w przypadku gdy odrębne przepisy nie określają szczegółowych warunków i trybu udzielania tej pomocy.
 
-4. Pomoc, o której mowa w ust. 1, nieobjęta przepisami, o których mowa w ust. 3, lub innymi przepisami wydanymi na podstawie odrębnych ustaw, stanowi pomoc indywidualną, a jej przeznaczenie i szczegółowe warunki udzielania określa decyzja, umowa o dofinansowanie projektu, umowa o udzielenie dotacji celowej albo akt będący podstawą jej udzielenia.
-
-#### Rozdział 3a Polityka miejska
+4. Pomoc, o której mowa w ust. 1, nieobjęta przepisami, o których mowa w ust. 3, lub innymi przepisami wydanymi na podstawie odrębnych ustaw, stanowi pomoc indywidualną, a jej przeznaczenie i szczegółowe warunki udzielania określa decyzja, umowa o dofinansowanie projektu, umowa o udzielenie dotacji celowej albo akt będący podstawą jej udzielenia. [Rozdział 3a Polityka miejska
 
 **Art. 21a.** Polityka miejska stanowi zespół działań prawnych, finansowych i planistycznych na rzecz zrównoważonego rozwoju miast i ich obszarów funkcjonalnych, mających na celu wykorzystanie potencjału miast i ich obszarów funkcjonalnych w procesach rozwoju kraju, wzmocnienie zdolności miast i ich obszarów funkcjonalnych do pobudzania wzrostu gospodarczego i tworzenia trwałych miejsc pracy oraz poprawy jakości życia mieszkańców.
 
@@ -1636,9 +1631,7 @@ source: pdf
 
 3. Krajowa polityka miejska jest przyjmowana przez Radę Ministrów w drodze uchwały.
 
-4. Krajowa polityka miejska podlega aktualizacji nie rzadziej niż raz na 7 lat, z uwzględnieniem okresu programowania Unii Europejskiej oraz strategii rozwoju Unii Europejskiej, a także może podlegać aktualizacji w każdym czasie, jeżeli tego wymaga sytuacja społeczno-gospodarcza kraju.
-
-#### Rozdział 3a (uchylony)
+4. Krajowa polityka miejska podlega aktualizacji nierzadziej niż raz na 7 lat, z uwzględnieniem okresu programowania Unii Europejskiej oraz strategii rozwoju Unii Europejskiej, a także może podlegać aktualizacji w każdym czasie, jeżeli tego wymaga sytuacja społeczno-gospodarcza kraju.]
 
 #### Rozdział 3b Polityka publiczna
 
@@ -1675,9 +1668,7 @@ source: pdf
 
 **Art. 24a.**
 
-1. Minister właściwy do spraw rozwoju regionalnego wykonuje zadania państwa członkowskiego określone w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/1755 z dnia 6 października 2021 r. ustanawiającym pobrexitową rezerwę dostosowawczą (Dz. Urz. UE L 357 z 08.10.2021, str. 1), zwanym dalej „rozporządzeniem BAR”.
-
-2. Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej podmiotowi zarządzającemu Łódzką Specjalną Strefą Ekonomiczną, utworzoną na podstawie przepisów wykonawczych wydanych na podstawie art. 4 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604), albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem zarządzającym”.
+1. Minister właściwy do spraw rozwoju regionalnego wykonuje zadania państwa członkowskiego określone w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/1755 z dnia 6 października 2021 r. ustanawiającym pobrexitową rezerwę dostosowawczą (Dz. Urz. UE L 357 z 08.10.2021, str. 1), zwanym dalej „rozporządzeniem BAR”. [2. Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej podmiotowi zarządzającemu Łódzką Specjalną Strefą Ekonomiczną, utworzoną na podstawie przepisów wykonawczych wydanych na podstawie art. 4 ust. 1 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604 oraz z 2025 r. poz. 1173), albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem zarządzającym”.] <2. Minister właściwy do spraw rozwoju regionalnego może powierzyć, na podstawie umowy, zadania związane z zarządzaniem wkładem finansowym lub jego częścią z pobrexitowej rezerwy dostosowawczej Łódzkiej Specjalnej Strefie Ekonomicznej S.A. z siedzibą w Łodzi albo innemu podmiotowi, będącemu jednostką sektora finansów publicznych, zwanemu dalej „podmiotem zarządzającym”.>
 
 3. Umowa, o której mowa w ust. 2, określa w szczególności:
 
@@ -1868,7 +1859,7 @@ source: pdf
 
 4. Instytucja zarządzająca lub, za jej zgodą instytucja pośrednicząca lub instytucja wdrażająca może powierzyć realizację czynności technicznych związanych z obsługą swoich zadań innym podmiotom na podstawie odpowiednio porozumienia lub umowy.
 
-5. Do realizacji czynności technicznych, o których mowa w ust. 4, powierzanych jednostce sektora finansów publicznych lub fundacjom, których jedynym fundatorem jest Skarb Państwa, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320). W takim przypadku instytucja zarządzająca lub instytucja pośrednicząca pokrywa poniesione przez te jednostki lub fundacje niezbędne koszty wykonania tych czynności.
+5. Do realizacji czynności technicznych, o których mowa w ust. 4, powierzanych jednostce sektora finansów publicznych lub fundacjom, których jedynym fundatorem jest Skarb Państwa, nie stosuje się przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793). W takim przypadku instytucja zarządzająca lub instytucja pośrednicząca pokrywa poniesione przez te jednostki lub fundacje niezbędne koszty wykonania tych czynności.
 
 **Art. 28.**
 
@@ -1900,9 +1891,9 @@ source: pdf
 
 7. Przepis ust. 6 nie ma zastosowania do przypadków, gdy konieczność dokonania zmiany wynika ze zobowiązań międzynarodowych lub przepisów odrębnych ustaw. W takim przypadku, dokonując zmiany w systemie realizacji, właściwa instytucja zarządzająca wraz z publikacją tych zmian podaje informację zawierającą ich uzasadnienie oraz termin, od którego zmiany te będą stosowane.
 
-8. Wszelkie dokumenty i informacje przedstawiane przez wnioskodawców, oceniane w trakcie trwania konkursu lub danej tury konkursu w przypadku konkursu otwartego, a także wszelkie dokumenty wytworzone lub przygotowane w związku z oceną dokumentów i informacji przedstawianych przez wnioskodawców, do czasu zawarcia wszystkich umów o dofinansowanie w ramach konkursu nie stanowią informacji publicznej w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+8. Wszelkie dokumenty i informacje przedstawiane przez wnioskodawców, oceniane w trakcie trwania konkursu lub danej tury konkursu w przypadku konkursu otwartego, a także wszelkie dokumenty wytworzone lub przygotowane w związku z oceną dokumentów i informacji przedstawianych przez wnioskodawców, do czasu zawarcia wszystkich umów o dofinansowanie w ramach konkursu nie stanowią informacji publicznej w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
-9. W ramach programu operacyjnego dofinansowane mogą być także projekty, o których mowa w ust. 1, realizowane w formie partnerstwa publiczno-prywatnego, na podstawie ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637).
+9. W ramach programu operacyjnego dofinansowane mogą być także projekty, o których mowa w ust. 1, realizowane w formie partnerstwa publiczno-prywatnego, na podstawie ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426).
 
 **Art. 28a.**
 
@@ -1990,7 +1981,7 @@ source: pdf
 - **5)** wskazanie wszystkich zarzutów o charakterze proceduralnym w zakresie przeprowadzonej oceny wraz z uzasadnieniem;
 - **6)** podpis wnioskodawcy lub osoby upoważnionej do jego reprezentowania, z załączeniem oryginału lub uwierzytelnionej kopii dokumentu poświadczającego umocowanie takiej osoby do działania w imieniu wnioskodawcy.
 
-7. Z zastrzeżeniem art. 30i pkt 1, właściwa instytucja zarządzająca rozpatruje protest w terminie nie dłuższym niż 70 dni od dnia jego otrzymania. W uzasadnionych przypadkach, w szczególności gdy w trakcie rozpatrywania protestu konieczne jest skorzystanie z pomocy ekspertów, termin rozpatrzenia protestu może być przedłużony, o czym właściwa instytucja zarządzająca informuje na piśmie wnioskodawcę. Termin rozpatrzenia protestu nie może przekroczyć łącznie 90 dni.
+7. Z zastrzeżeniem art. 30i pkt 1, właściwa instytucja zarządzająca rozpatruje protest w terminie niedłuższym niż 70 dni od dnia jego otrzymania. W uzasadnionych przypadkach, w szczególności gdy w trakcie rozpatrywania protestu konieczne jest skorzystanie z pomocy ekspertów, termin rozpatrzenia protestu może być przedłużony, o czym właściwa instytucja zarządzająca informuje na piśmie wnioskodawcę. Termin rozpatrzenia protestu nie może przekroczyć łącznie 90 dni.
 
 8. Właściwa instytucja zarządzająca rozpatruje protest z uwzględnieniem art. 60 lit. a rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999.
 

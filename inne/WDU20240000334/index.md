@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-02-09 |
 | Data wydania | 2024-03-08 |
-| Ostatnia zmiana | 2026-04-21 |
+| Ostatnia zmiana | 2026-12-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000334) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/334/text.pdf) |
 
 ### DZIAŁ I Sądy powszechne
@@ -79,7 +79,9 @@ source: pdf
 
 § 2. Osoba niewładająca w wystarczającym stopniu językiem polskim ma prawo do występowania przed sądem w znanym przez nią języku i bezpłatnego korzystania z pomocy tłumacza.
 
-§ 3. O przyznaniu tłumacza osobie, o której mowa w § 2, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.
+§ 2a. Osoba doświadczająca trwale lub okresowo trudności w komunikowaniu się ma prawo do występowania przed sądem przy użyciu wybranej przez siebie formy komunikowania się, o której mowa w art. 3 pkt 2–4 ustawy z dnia 19 sierpnia 2011 r. o języku migowym i innych środkach komunikowania się (Dz. U. z 2023 r. poz. 20), i bezpłatnego korzystania z pomocy tłumacza.
+
+§ 3. O przyznaniu tłumacza osobie, o której mowa w § 2 lub 2a, orzeka sąd właściwy do rozpoznania sprawy w pierwszej instancji. Wniosek o przyznanie tłumacza zgłoszony w toku sprawy rozpoznaje sąd tej instancji, w której sprawa się toczy.
 
 **Art. 6.** Osoby pozostające ze sobą w stosunku pokrewieństwa w linii prostej lub powinowactwa w linii prostej albo w stosunku przysposobienia, małżonkowie oraz rodzeństwo nie mogą być sędziami, asesorami sądowymi albo referendarzami sądowymi w tym samym wydziale sądu.
 
@@ -155,15 +157,15 @@ source: pdf
 - **5)** gospodarczy – do spraw gospodarczych oraz innych spraw z zakresu prawa gospodarczego i cywilnego należących do sądu gospodarczego na podstawie odrębnych ustaw;
 - **6)** ksiąg wieczystych – do prowadzenia ksiąg wieczystych;
 - **7)** egzekucyjny – do rozpoznawania spraw:
-    - **a)** o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 3–6 oraz art. 781 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ), w tym również w przypadkach, o których mowa w art. 778 1 , art. 787, art. 787 1 , art. 788 i art. 789 tej ustawy, o ile nadanie klauzuli wykonalności nie należy do właściwości sądów gospodarczych,
+    - **a)** o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 3–6 oraz art. 781 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ), w tym również w przypadkach, o których mowa w art. 778¹, art. 787, art. 787¹, art. 788 i art. 789 tej ustawy, o ile nadanie klauzuli wykonalności nie należy do właściwości sądów gospodarczych,
     - **b)** o nadanie klauzuli wykonalności tytułowi egzekucyjnemu, którym jest wydane w wydziale egzekucyjnym orzeczenie sądu albo referendarza sądowego prawomocne lub podlegające natychmiastowemu wykonaniu,
     - **c)** ze skarg na czynności komornika sądowego wnoszonych na podstawie przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego oraz spraw, w których przepisy te stosuje się odpowiednio,
     - **d)** w trybie art. 759 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
     - **e)** o wyłączenie komornika sądowego,
     - **f)** o ustanowienie kuratora w postępowaniu egzekucyjnym,
-    - **g)** o wydanie zaświadczenia dla tytułów egzekucyjnych, o których mowa w art. 795 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
-    - **h)** w trybie art. 801 § 2, art. 807 § 1, art. 813, art. 820 i art. 821 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
-    - **i)** w trybie art. 1153 i art. 1153 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **g)** o wydanie zaświadczenia dla tytułów egzekucyjnych, o których mowa w art. 795¹ § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **h)** w trybie art. 801¹ § 2, art. 807 § 1, art. 813, art. 820² i art. 821¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **i)** w trybie art. 1153¹⁶ i art. 1153¹⁸ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
     - **j)** o których mowa w tytułach II i III części trzeciej ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w zakresie zastrzeżonym dla kompetencji sądu, z wyłączeniem spraw z zakresu prawa rodzinnego i opiekuńczego oraz spraw o wyjawienie majątku,
     - **k)** o zwolnienie od kosztów sądowych przed wszczęciem postępowania w sprawach, o których mowa w przepisach poprzedzających, oraz zwolnienie od kosztów komorniczych.
 
@@ -1404,7 +1406,7 @@ source: pdf
 
 § 6. Do oceny kwalifikacji kandydata zajmującego stanowisko radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej dołącza się protokoły okresowych ocen kwalifikacyjnych oraz odpisy prawomocnych orzeczeń o ukaraniu karą dyscyplinarną, chyba że kara została uznana za niebyłą.
 
-§ 7. Do oceny kwalifikacji kandydata wykonującego zawód adwokata, radcy prawnego albo notariusza dołącza się protokoły wizytacji, kontroli lub ocen przeprowadzonych w trybie art. 36 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, art. 22 ustawy z dnia 6 lipca 1982 r. o radcach prawnych albo art. 44 § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2022 r. poz. 1799 oraz z 2023 r. poz. 1394 i 1615).
+§ 7. Do oceny kwalifikacji kandydata wykonującego zawód adwokata, radcy prawnego albo notariusza dołącza się protokoły wizytacji, kontroli lub ocen przeprowadzonych w trybie art. 36 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, art. 22¹ ustawy z dnia 6 lipca 1982 r. o radcach prawnych albo art. 44 § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2022 r. poz. 1799 oraz z 2023 r. poz. 1394 i 1615).
 
 **Art. 57g.**
 
@@ -1678,7 +1680,7 @@ source: pdf
     - **a)** zwrotu kosztów faktycznie poniesionych – w wysokości określonej w fakturze,
     - **b)** miesięcznego ryczałtu – w kwocie nie wyższej niż 78 % podstawy ustalenia wynagrodzenia zasadniczego sędziego, o której mowa w art. 91 § 1c;
 
-- **2)** zwrot kosztów pierwszego przejazdu z miejsca stałego zamieszkania do miejsca delegowania, zwrot kosztów ostatniego przejazdu z miejsca delegowania do miejsca stałego zamieszkania oraz zwrot kosztów przejazdów odbywanych nie częściej niż raz w tygodniu do miejsca stałego zamieszkania i z powrotem na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) według zasad obowiązujących przy podróżach służbowych na obszarze kraju;
+- **2)** zwrot kosztów pierwszego przejazdu z miejsca stałego zamieszkania do miejsca delegowania, zwrot kosztów ostatniego przejazdu z miejsca delegowania do miejsca stałego zamieszkania oraz zwrot kosztów przejazdów odbywanych nie częściej niż raz w tygodniu do miejsca stałego zamieszkania i z powrotem na warunkach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) według zasad obowiązujących przy podróżach służbowych na obszarze kraju;
 - **3)** ryczałt na pokrycie kosztów dojazdów środkami komunikacji miejscowej, o którym mowa w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju;
 - **4)** diety, o których mowa w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju;
 - **5)** zwrot kosztów poniesionych z tytułu używania pojazdów, stanowiących własność pracownika, do celów służbowych, o którym mowa w przepisach w sprawie warunków ustalania oraz sposobu dokonywania zwrotu kosztów używania do celów służbowych samochodów osobowych, motocykli i motorowerów niebędących własnością pracodawcy;
@@ -2059,8 +2061,7 @@ source: pdf
 - **1)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz niezdolności do pracy wskutek poddania się zabiegowi pobrania komórek, tkanek i narządów – zaświadczenie wystawione przez lekarza na zwykłym druku, zgodnie z art. 53 ust. 3 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** o którym mowa w art. 6 ust. 2 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa – decyzja wydana przez właściwy organ albo uprawniony podmiot na podstawie przepisów o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi;
 - **3)** urlopu macierzyńskiego – zaświadczenie lekarskie wystawione na zwykłym druku, określające przewidywaną datę porodu – za okres przed porodem, odpis skrócony aktu urodzenia dziecka lub jego kopia – za okres po porodzie;
-- **4)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka sędziego, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: § 2aa. Doręczenie zaświadczenia lekarskiego odbywa się przy wykorzystaniu profilu informacyjnego, o którym mowa w art. 58 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, na zasadach określonych w tej ustawie. Prezesi sądów wykorzystują lub tworzą profil informacyjny płatnika składek, o którym mowa w art. 58 ust. 1 tej ustawy.
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2023 r. poz. 204 i 1429), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **4)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka sędziego, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2023 r. poz. 204 i 1429), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,> § 2aa. Doręczenie zaświadczenia lekarskiego odbywa się przy wykorzystaniu profilu informacyjnego, o którym mowa w art. 58 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, na zasadach określonych w tej ustawie. Prezesi sądów wykorzystują lub tworzą profil informacyjny płatnika składek, o którym mowa w art. 58 ust. 1 tej ustawy.
     - **b)** porodu lub choroby małżonka sędziego lub rodzica dziecka sędziego, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka sędziego lub rodzica dziecka sędziego, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne – oświadczenie sędziego.
 
@@ -2881,7 +2882,7 @@ source: pdf
 
 § 1. Okres zawieszenia w czynnościach służbowych stanowi okres zatrudnienia, od którego zależą uprawnienia pracownicze.
 
-§ 2. W okresie zawieszenia w czynnościach służbowych sędzia nie nabywa prawa do urlopu wypoczynkowego. Przepisy art. 155 § 1 pkt 2 i art. 155 § 2 Kodeksu pracy stosuje się odpowiednio.
+§ 2. W okresie zawieszenia w czynnościach służbowych sędzia nie nabywa prawa do urlopu wypoczynkowego. Przepisy art. 155¹ § 1 pkt 2 i art. 155² § 2 Kodeksu pracy stosuje się odpowiednio.
 
 **Art. 133.** Koszty postępowania dyscyplinarnego ponosi Skarb Państwa.
 
@@ -3055,7 +3056,7 @@ source: pdf
 
 § 2k. Jeżeli wymagają tego szczególne potrzeby sądu, prezes sądu lub przewodniczący wydziału może polecić referendarzowi wykonywanie pracy poza obowiązującym go czasem pracy, a w wyjątkowych wypadkach także w niedzielę i święta.
 
-§ 2l. Referendarzowi sądowemu za pracę wykonywaną poza obowiązującym go czasem pracy przysługuje według jego wyboru czas wolny w tym samym wymiarze albo wynagrodzenie, bez dodatków, o których mowa w art. 151 § 1 Kodeksu pracy. Za pracę wykonaną ponad obowiązujący referendarza sądowego czas pracy w niedzielę lub święto przysługuje inny dzień wolny. Przepis art. 151 Kodeksu pracy stosuje się odpowiednio.
+§ 2l. Referendarzowi sądowemu za pracę wykonywaną poza obowiązującym go czasem pracy przysługuje według jego wyboru czas wolny w tym samym wymiarze albo wynagrodzenie, bez dodatków, o których mowa w art. 151¹ § 1 Kodeksu pracy. Za pracę wykonaną ponad obowiązujący referendarza sądowego czas pracy w niedzielę lub święto przysługuje inny dzień wolny. Przepis art. 151¹¹ Kodeksu pracy stosuje się odpowiednio.
 
 § 3. Przepisy art. 45 § 1, art. 82a § 1 i 3, art. 83a, art. 87–89, art. 92 § 1 i 2, art. 93 oraz art. 97 § 1 i 2 stosuje się odpowiednio do referendarzy, z tym że urlopu, o którym mowa w art. 93, udziela prezes właściwego sądu apelacyjnego.
 
@@ -3229,9 +3230,25 @@ source: pdf
 
 **Art. 157.**
 
-§ 1. Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę.
+§ 1. Prezes sądu okręgowego ustanawia biegłych sądowych i prowadzi ich listę w sądowym systemie teleinformatycznym.
 
-§ 1a. Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym. W przypadku skreślenia biegłego z listy biegłych sądowych prezes właściwego sądu okręgowego występuje do Ministra Sprawiedliwości o usunięcie konta w portalu informacyjnym.
+§ 1a. Biegły wpisany na listę biegłych sądowych ma obowiązek posiadania konta w portalu informacyjnym.
+
+§ 1b. Na liście biegłych sądowych zamieszcza się następujące dane dotyczące biegłego sądowego:
+
+- **1)** imię i nazwisko;
+- **2)** numer PESEL, a w przypadku nieposiadania numeru PESEL – rodzaj, serię i numer dokumentu potwierdzającego tożsamość;
+- **3)** adres do korespondencji;
+- **4)** adres poczty elektronicznej;
+- **5)** numer telefonu, o ile taki numer posiada;
+- **6)** termin, do którego biegły sądowy został ustanowiony;
+- **7)** informacje dotyczące specjalizacji.
+
+§ 1c. Prezes sądu okręgowego zapewnia sądom powszechnym, sądom wojskowym, Prokuratorowi Generalnemu, prokuratorom powszechnych jednostek organizacyjnych prokuratury oraz prokuratorom Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu i Ministrowi Sprawiedliwości dostęp do listy biegłych sądowych za pośrednictwem sądowego systemu teleinformatycznego.
+
+§ 1d. Lista biegłych sądowych zawierająca wyłącznie dane, o których mowa w § 1b pkt 1, 6 i 7, jest dostępna w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych. Biegły sądowy może wyrazić zgodę na ujawnienie na liście biegłych sądowych dostępnej w siedzibie sądu okręgowego prowadzącego listę oraz za pośrednictwem wyszukiwarki biegłych sądowych dostępnej w ogólnodostępnych sieciach teleinformatycznych także danych, o których mowa w § 1b pkt 3–5. Prezes sądu okręgowego zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej sądu informację o adresie, pod którym w ogólnodostępnych sieciach teleinformatycznych jest dostępna wyszukiwarka biegłych sądowych.
+
+§ 1e. Dane, o których mowa w § 1b, prezes sądu okręgowego przechowuje przez okres 10 lat, liczony od początku roku kalendarzowego następującego po roku, w którym biegły sądowy został skreślony z listy biegłych sądowych.
 
 § 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, tryb ustanawiania biegłych sądowych, pełnienia przez nich czynności oraz zwalniania ich z funkcji. W tym samym trybie Minister Sprawiedliwości może również określić szczegółowe zasady powoływania i działania zespołów biegłych sądowych.
 
@@ -3241,7 +3258,7 @@ source: pdf
 
 **Art. 157a.** Stałym mediatorem może być osoba fizyczna, która:
 
-- **1)** spełnia warunki określone w art. 183 § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
+- **1)** spełnia warunki określone w art. 183² § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **2)** ma wiedzę i umiejętności w zakresie prowadzenia mediacji;
 - **3)** ukończyła 26 lat;
 - **4)** zna język polski;
@@ -3268,7 +3285,7 @@ source: pdf
 
 - **1)** śmierci stałego mediatora;
 - **2)** złożenia przez stałego mediatora wniosku o skreślenie z listy;
-- **3)** zaprzestania przez stałego mediatora spełniania któregokolwiek z warunków określonych w art. 183 § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
+- **3)** zaprzestania przez stałego mediatora spełniania któregokolwiek z warunków określonych w art. 183² § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **4)** prawomocnego skazania stałego mediatora za umyślne przestępstwo lub umyślne przestępstwo skarbowe;
 - **5)** stwierdzenia nienależytego wykonywania obowiązków przez stałego mediatora.
 
@@ -3291,7 +3308,7 @@ source: pdf
 
 - **1)** numer telefonu stałego mediatora;
 - **2)** adres poczty elektronicznej stałego mediatora;
-- **3)** informację o wpisie na listę mediatorów, o której mowa w art. 183 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
+- **3)** informację o wpisie na listę mediatorów, o której mowa w art. 183² § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
 
 § 4. Prawomocna decyzja o wpisie na listę stałych mediatorów stanowi podstawę do wpisania mediatora na listę stałych mediatorów prowadzoną w innym sądzie okręgowym, na wniosek mediatora złożony do prezesa tego sądu.
 
@@ -3537,11 +3554,11 @@ source: pdf
 
 § 8. Minister Sprawiedliwości może powierzyć, w drodze porozumienia, innym niż dyrektorzy sądów apelacyjnych podmiotom realizującym zadania publiczne, o których mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57, 1123, 1234 i 1703), wykonywanie niektórych zadań związanych z informatyzacją sądownictwa.
 
-§ 9. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia:
+§ 9. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji może określić, w drodze rozporządzenia, dla jednego lub kilku sądowych systemów teleinformatycznych:
 
-- **1)** opis sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, zawierający strukturę systemu, wymaganą minimalną funkcjonalność systemu oraz zakres komunikacji między elementami struktury systemu,
-- **2)** wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju systemu,
-- **3)** sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem systemu – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych stosowanych w sądach powszechnych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymogami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
+- **1)** opis danego systemu zawierający jego strukturę, wymaganą minimalną funkcjonalność oraz zakres komunikacji między elementami jego struktury,
+- **2)** wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju danego systemu,
+- **3)** sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem danego systemu – mając na uwadze zapewnienie spójności sądowych systemów teleinformatycznych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, a także zachowanie zgodności z minimalnymi wymaganiami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
 **Art. 175db.** Administratorami danych osobowych przetwarzanych w postępowaniach sądowych w ramach sprawowania wymiaru sprawiedliwości albo realizacji zadań z zakresu ochrony prawnej są sądy.
 

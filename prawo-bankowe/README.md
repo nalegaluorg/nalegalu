@@ -2,10 +2,12 @@
 
 Akty prawne z dziedziny: **Prawo bankowe**.
 
-Łącznie: **28** aktów
+Łącznie: **30** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001669](WDU20260001669/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o Krajowej Administracj | Ustawa | obowiązujący |  |
+| [WDU20260001206](WDU20260001206/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy - Prawo bankowe oraz niektó | Ustawa | obowiązujący |  |
 | [WDU20260000038](WDU20260000038/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 grudnia 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20250001191](WDU20250001191/index.md) | Ustawa z dnia 25 lipca 2025 r. o zmianie ustawy - Prawo bankowe oraz niektó | Ustawa | obowiązujący |  |
 | [WDU20250001170](WDU20250001170/index.md) | Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy - Prawo bankowe oraz niek | Ustawa | obowiązujący |  |
@@ -35,4 +37,4 @@ Akty prawne z dziedziny: **Prawo bankowe**.
 | [WDU19930060029](WDU19930060029/index.md) | Ustawa z dnia 19 grudnia 1992 r. o zmianie ustawy - Prawo bankowe i niektór | Ustawa | obowiązujący |  |
 | [WDU19920200078](WDU19920200078/index.md) | Ustawa z dnia 14 lutego 1992 r. o zmianie ustawy - Prawo bankowe i niektóry | Ustawa | obowiązujący |  |
 
-*28 aktów • [← Powrót do spisu głównego](../README.md)*
+*30 aktów • [← Powrót do spisu głównego](../README.md)*

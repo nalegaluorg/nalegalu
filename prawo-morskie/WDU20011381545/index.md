@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-09-18 |
 | Data wydania | 2001-12-04 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011381545) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/1545/text.pdf) |
 
 ## TYTUŁ I Przepisy ogólne
@@ -324,6 +324,8 @@ source: pdf
 § 2. W razie zawieszenia przez izbę morską polskiej przynależności statku stanowiącego polską własność lub uważanego za stanowiący polską własność właściciel statku obowiązany jest zwrócić izbie morskiej certyfikat okrętowy w terminie 30 dni, licząc od dnia wydania statkowi odpowiedniego dokumentu przez zagraniczny organ rejestrowy. W razie niezwrócenia certyfikatu okrętowego stosuje się art. 33 § 2 i § 2a.
 
 § 3. Izba morska zawiadamia właściwe władze państwa rejestru stałego o ustaniu czasowej polskiej przynależności statku.
+
+**Art. 37a.** Izba morska właściwa dla portu macierzystego statku na wniosek Komendanta Centralnego Biura Śledczego Policji lub osoby przez niego upoważnionej złożony w związku z wykonywaniem zadań, o których mowa w art. 17 ust. 7 Konwencji Narodów Zjednoczonych o zwalczaniu nielegalnego obrotu środkami odurzającymi i substancjami psychotropowymi, sporządzonej w Wiedniu dnia 20 grudnia 1988 r. (Dz. U. z 1995 r. poz. 69), niezwłocznie informuje Komendanta Centralnego Biura Śledczego Policji o polskiej przynależności statku, którego dotyczy wniosek, lub o jej braku.
 
 **Art. 38.** Minister właściwy do spraw gospodarki morskiej określi, w drodze rozporządzenia, sposób prowadzenia rejestru okrętowego i tryb postępowania rejestrowego, wzory ksiąg rejestrowych, wzór certyfikatu okrętowego, certyfikatu statku w budowie i świadectwa o banderze, tryb ich wydawania oraz wysokość opłat rejestrowych, mając na uwadze przeznaczenie rejestru okrętowego.
 

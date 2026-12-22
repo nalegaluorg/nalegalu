@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2012-08-31 |
 | Data wydania | 2012-09-26 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20120001068) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2012/1068/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -224,6 +224,8 @@ source: pdf
 
 2. Badanie obejmuje zbieranie i analizowanie dowodów oraz określenie czynników, które miały wpływ na zaistnienie wypadku lub incydentu morskiego, a także gdy jest to wskazane, przygotowanie zaleceń dotyczących bezpieczeństwa, o których mowa w art. 43 ust. 1.
 
+2a. W ramach wykonywania zadań, o których mowa w ust. 2, Komisja bada przyczyny i rejestruje informacje o zgonach marynarzy, którzy ponieśli śmierć na statkach, o których mowa w art. 15 ust. 1 pkt 1 lit. a.
+
 3. Czynności badawcze, w ramach badania, prowadzi zespół wyznaczony przez przewodniczącego Komisji, składający się z członków Komisji oraz, w razie potrzeby, z ekspertów biorących udział w pracach Komisji.
 
 4. Zespół prowadzący czynności badawcze składa się co najmniej z dwóch osób, w tym co najmniej jednego członka Komisji.
@@ -410,7 +412,11 @@ source: pdf
 
 #### Rozdział 4 Raporty i zalecenia
 
-**Art. 35.** Komisja sporządza i ogłasza raporty: końcowy lub tymczasowy, albo uproszczony.
+**Art. 35.**
+
+1. Komisja sporządza i ogłasza raporty: końcowy lub tymczasowy, albo uproszczony.
+
+2. Komisja sporządza i przekazuje do dnia 31 marca raport na temat liczby i przyczyn zgonów marynarzy na statkach o polskiej przynależności w poprzednim roku kalendarzowym i przekazuje go Dyrektorowi Generalnemu Międzynarodowego Biura Pracy.
 
 **Art. 36.**
 
@@ -470,6 +476,18 @@ source: pdf
 - **2)** wypadku morskiego innego niż określony w pkt 1, lub incydentu morskiego, w którym zawarte są informacje mogące zapobiec lub zmniejszyć skutki wypadków lub incydentów morskich w przyszłości – za pośrednictwem Światowego Zintegrowanego Systemu Informacji Żeglugowej (GISIS), stanowiącego bazę informacji w zakresie bezpieczeństwa, ochrony żeglugi i środowiska morskiego, prowadzoną przez Międzynarodową Organizację Morską (IMO).
 
 4. Przewodniczący Komisji niezwłocznie przekazuje Prezesowi Wyższego Urzędu Górniczego kopię raportu, o którym mowa w ust. 1, jeżeli dotyczy on zdarzenia związanego z działalnością polegającą na poszukiwaniu, rozpoznawaniu lub wydobywaniu węglowodorów ze złóż w granicach obszarów morskich Rzeczypospolitej Polskiej.
+
+**Art. 41a.** Informacje w raporcie, o którym mowa w art. 35 ust. 2:
+
+- **1)** są przedstawione w formacie określonym przez Międzynarodowe Biuro Pracy i z wykorzystaniem klasyfikacji przez nie określonych;
+- **2)** zawierają:
+    - **a)** informację o rodzaju (klasyfikacji) zgonu,
+    - **b)** typie statku i tonażu brutto,
+    - **c)** miejscu zgonu (na morzu, w porcie, na kotwicowisku),
+    - **d)** płci marynarza,
+    - **e)** wieku marynarza,
+    - **f)** stanowisku, na którym był zatrudniony marynarz,
+    - **g)** dziale, w którym był zatrudniony marynarz.
 
 **Art. 42.**
 

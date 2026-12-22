@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-02-26 |
 | Data wydania | 2024-02-29 |
-| Ostatnia zmiana | 2026-01-30 |
+| Ostatnia zmiana | 2026-09-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000288) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/288/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -40,9 +40,9 @@ source: pdf
 
 3. Minister Obrony Narodowej w porozumieniu z Ministrami Pracy i Polityki Socjalnej oraz Finansów może określić, w drodze rozporządzenia, sposób tworzenia i gromadzenia środków Funduszu oraz wysokość odpisu na Fundusz – jednak nie wyższą od określonej w ustawie – w stosunku do pracowników cywilnych wojska.
 
-**Art. 2.** Użyte w ustawie określenia oznaczają:
+**Art. 2.** Użyte w ustawie określenia oznaczają: [1) działalność socjalna – usługi świadczone przez pracodawców na rzecz różnych form wypoczynku, działalności kulturalno-oświatowej, sportowo-rekreacyjnej, opieki nad dziećmi w żłobkach, klubach dziecięcych, sprawowanej przez dziennego opiekuna lub nianię, w przedszkolach oraz innych formach wychowania przedszkolnego, udzielanie pomocy materialnej – rzeczowej lub finansowej, a także zwrotnej lub bezzwrotnej pomocy na cele mieszkaniowe na warunkach określonych umową;]
 
-- **1)** działalność socjalna – usługi świadczone przez pracodawców na rzecz różnych form wypoczynku, działalności kulturalno-oświatowej, sportowo-rekreacyjnej, opieki nad dziećmi w żłobkach, klubach dziecięcych, sprawowanej przez dziennego opiekuna lub nianię, w przedszkolach oraz innych formach wychowania przedszkolnego, udzielanie pomocy materialnej – rzeczowej lub finansowej, a także zwrotnej lub bezzwrotnej pomocy na cele mieszkaniowe na warunkach określonych umową;
+- **1)** działalność socjalna – usługi świadczone przez pracodawców na rzecz różnych form wypoczynku, działalności kulturalno-oświatowej, sportowo-rekreacyjnej, opieki nad dziećmi w żłobkach, klubach dziecięcych, punktach opieki dziennej, sprawowanej przez nianię, w przedszkolach, oddziałach przedszkolnych w szkołach podstawowych oraz innych formach wychowania przedszkolnego, udzielanie pomocy materialnej – rzeczowej lub finansowej, a także zwrotnej lub bezzwrotnej pomocy na cele mieszkaniowe na warunkach określonych umową;
 - **2)** coroczny odpis podstawowy – równowartość dokonanych odpisów na rachunek bankowy Funduszu w wysokości określonej w art. 5, na zasadach określonych w art. 6 ust. 2;
 - **3)** (uchylony)
 - **4)** zakładowe obiekty socjalne – ośrodki wczasowe i kolonijne, domy wypoczynkowe, sanatoria, ogrody działkowe, obiekty sportowo-rekreacyjne, żłobki, kluby dziecięce i przedszkola oraz obiekty służące działalności kulturalnej;

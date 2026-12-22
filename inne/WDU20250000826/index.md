@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-06-13 |
 | Data wydania | 2025-06-25 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000826) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/826/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -458,10 +458,9 @@ source: pdf
 - **8)** zobowiązanie beneficjenta do umieszczenia informacji o uzyskaniu pomocy finansowej z Krajowego Ośrodka;
 - **9)** zobowiązanie do przechowywania dokumentacji przez okres co najmniej 5 lat, licząc od daty wykorzystania pomocy finansowej.
 
-13. Wsparcie, o którym mowa w ust. 10, udzielane podmiotom prowadzącym działalność gospodarczą lub podmiotom prowadzącym działalność wytwórczą w rolnictwie, ma charakter pomocy de minimis i jest udzielane zgodnie z przepisami rozporządzenia Komisji (UE) 2023/2831 z dnia 13 grudnia 2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis (Dz. Urz. UE L 2023/2831 z 15.12.2023) lub rozporządzenia Komisji (UE) nr 1408/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis w sektorze rolnym (Dz. Urz. UE L 352 z 24.12.2013, str. 9, z późn. zm. ), jeżeli podmiot ubiegający się o to wsparcie, wraz z wnioskiem o jego udzielenie, przedstawi:
+13. Wsparcie, o którym mowa w ust. 10, udzielane podmiotom prowadzącym działalność gospodarczą lub podmiotom prowadzącym działalność wytwórczą w rolnictwie, ma charakter pomocy de minimis i jest udzielane zgodnie z przepisami rozporządzenia Komisji (UE) 2023/2831 z dnia 13 grudnia 2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis (Dz. Urz. UE L 2023/2831 z 15.12.2023) lub rozporządzenia Komisji (UE) nr 1408/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis w sektorze rolnym (Dz. Urz. UE L 352 z 24.12.2013, str. 9, z późn. zm. ), jeżeli podmiot ubiegający się o to wsparcie, wraz z wnioskiem o jego udzielenie, przedstawi: [1) oświadczenia albo zaświadczenia dotyczące pomocy de minimis lub pomocy de minimis w rolnictwie lub rybołówstwie, o których mowa w art. 37 ust. 1 pkt 1 oraz ust. 2 pkt 1 i 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), oraz]
 
-- **1)** oświadczenia albo zaświadczenia dotyczące pomocy de minimis lub pomocy de minimis w rolnictwie lub rybołówstwie, o których mowa w art. 37 ust. 1 pkt 1 oraz ust. 2 pkt 1 i 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), oraz
-- **2)** informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a ustawy wymienionej w pkt 1.
+- **2)** informacje określone w przepisach wydanych na podstawie art. 37 ust. 2a [ustawy wymienionej w pkt 1] <ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605)
 
 14. Przy przeznaczaniu nieruchomości wchodzących w skład Zasobu na cele związane z realizacją inwestycji, w szczególności w zakresie budownictwa mieszkaniowego, Krajowy Ośrodek może prowadzić działania podnoszące walory gospodarcze tych nieruchomości, w tym działania, których wynikiem będzie przygotowanie nieruchomości do realizacji tych inwestycji, w szczególności przez scalenie, wymianę lub podział nieruchomości.
 
@@ -565,8 +564,8 @@ source: pdf
 
 1a. Przepisów ust. 1 nie stosuje się do:
 
-- **1)** nabywców nieruchomości, w których grunty oznaczone w ewidencji gruntów i budynków jako grunty pod stawami stanowią co najmniej 70 % powierzchni nieruchomości;
-- **2)** zarządzających specjalną strefą ekonomiczną w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604), zwaną dalej „specjalną strefą ekonomiczną”.
+- **1)** nabywców nieruchomości, w których grunty oznaczone w ewidencji gruntów i budynków jako grunty pod stawami stanowią co najmniej 70 % powierzchni nieruchomości; [2) zarządzających specjalną strefą ekonomiczną w rozumieniu art. 2 ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604), zwaną dalej „specjalną strefą ekonomiczną”.]
+- **2)** zarządzających obszarami w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542), zwanych dalej „zarządzającymi obszarami”.
 
 2. Przy ustalaniu powierzchni użytków rolnych, o których mowa w ust. 1:
 
@@ -583,10 +582,10 @@ source: pdf
 
 - **1)** (uchylony)
 - **2)** spółdzielni produkcji rolnej władającej faktycznie zbywaną nieruchomością, której użytkowanie ustanowione na rzecz tej spółdzielni wygasło na podstawie art. 16 ust. 2 z dniem 31 grudnia 1993 r.;
-- **3)** dzierżawcy zbywanej nieruchomości, jeżeli dzierżawa trwała faktycznie przez okres co najmniej trzech lat;
-- **4)** zarządzającemu specjalną strefą ekonomiczną w odniesieniu do nieruchomości:
+- **3)** dzierżawcy zbywanej nieruchomości, jeżeli dzierżawa trwała faktycznie przez okres co najmniej trzech lat; [4) zarządzającemu specjalną strefą ekonomiczną w odniesieniu do nieruchomości: b) przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469), wykonuje on zadania określone w tej ustawie, z wyłączeniem nieruchomości, o których mowa w lit. a, położonych w granicach niezarządzanej przez niego specjalnej strefy ekonomicznej.]
     - **a)** położonych w granicach zarządzanej przez niego specjalnej strefy ekonomicznej lub
-    - **b)** przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469), wykonuje on zadania określone w tej ustawie, z wyłączeniem nieruchomości, o których mowa w lit. a, położonych w granicach niezarządzanej przez niego specjalnej strefy ekonomicznej.
+
+- **4)** zarządzającemu obszarem w odniesieniu do nieruchomości przeznaczonych w miejscowym planie zagospodarowania przestrzennego na cele przemysłowe, usługowe lub przemysłowo-usługowe i położonych na obszarach, na których, zgodnie z przepisami wydanymi na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji, wykonuje on zadania określone w tej ustawie.
 
 1a. (uchylony) 1aa. Do okresu, o którym mowa w ust. 1 pkt 3, dolicza się:
 
@@ -741,13 +740,13 @@ source: pdf
 
 **Art. 29d.**
 
-1. Za zgodą ministra właściwego do spraw rozwoju wsi nieruchomości wchodzące w skład Zasobu, przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele przemysłowo-usługowe, Krajowy Ośrodek może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną na cele związane ze wspieraniem rozwoju nowych inwestycji. Koszty związane z przygotowaniem nieruchomości do przekazania ponosi zarządzający specjalną strefą ekonomiczną.
+1. Za zgodą ministra właściwego do spraw rozwoju wsi nieruchomości wchodzące w skład Zasobu, przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele przemysłowo-usługowe, Krajowy Ośrodek może nieodpłatnie, w drodze umowy, przekazać na własność [zarządzającemu specjalną strefą ekonomiczną] <zarządzającemu obszarem> na cele związane ze wspieraniem rozwoju nowych inwestycji. Koszty związane z przygotowaniem nieruchomości do przekazania ponosi zarządzający specjalną strefą ekonomiczną.
 
-2. Wyrażenie zgody, o której mowa w ust. 1, następuje na wniosek zarządzającego specjalną strefą ekonomiczną złożony do ministra właściwego do spraw rozwoju wsi za pośrednictwem Dyrektora Generalnego Krajowego Ośrodka.
+2. Wyrażenie zgody, o której mowa w ust. 1, następuje na wniosek [zarządzającego specjalną strefą ekonomiczną] <zarządzającego obszarem> złożony do ministra właściwego do spraw rozwoju wsi za pośrednictwem Dyrektora Generalnego Krajowego Ośrodka.
 
 3. Wniosek, o którym mowa w ust. 2, składa się po uzyskaniu zgody ministra właściwego do spraw gospodarki na jego złożenie.
 
-4. Dyrektor Generalny Krajowego Ośrodka wydaje opinię w sprawie możliwości przekazania nieruchomości wchodzących w skład Zasobu na własność zarządzającemu specjalną strefą ekonomiczną oraz przekazuje ją wraz z wnioskiem, o którym mowa w ust. 2, oraz zgodą ministra właściwego do spraw gospodarki, o której mowa w ust. 3, ministrowi właściwemu do spraw rozwoju wsi.
+4. Dyrektor Generalny Krajowego Ośrodka wydaje opinię w sprawie możliwości przekazania nieruchomości wchodzących w skład Zasobu na własność [zarządzającemu specjalną strefą ekonomiczną] <zarządzającemu obszarem> oraz przekazuje ją wraz z wnioskiem, o którym mowa w ust. 2, oraz zgodą ministra właściwego do spraw gospodarki, o której mowa w ust. 3, ministrowi właściwemu do spraw rozwoju wsi.
 
 **Art. 30.**
 

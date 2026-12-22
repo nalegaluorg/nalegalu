@@ -6,7 +6,7 @@ publisher: DU
 year: 2010
 pos: 835
 act_type: Ustawa
-status: obowiązujący
+status: akt posiada tekst jednolity
 domain: null
 source: pdf
 ---
@@ -20,11 +20,11 @@ source: pdf
 | Adres publikacyjny | Dz.U. 2010 nr 123 poz. 835 |
 | ISAP | WDU20101230835 |
 | Typ aktu | Ustawa |
-| Status | obowiązujący |
+| Status | akt posiada tekst jednolity |
 | W mocy | tak |
 | Data ogłoszenia | 2010-06-24 |
 | Data wydania | 2010-07-09 |
-| Ostatnia zmiana | 2025-06-13 |
+| Ostatnia zmiana | 2026-10-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20101230835) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/835/text.pdf) |
 
 **Art. 1.**

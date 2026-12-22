@@ -6,11 +6,11 @@ Akty prawne z dziedziny: **Prawo pracy**.
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001340](WDU20260001340/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o związkach zawodowych or | Ustawa | obowiązujący |  |
 | [WDU20260000549](WDU20260000549/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000025](WDU20260000025/index.md) | Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Kodeks pracy oraz ustawy | Ustawa | obowiązujący |  |
 | [WDU20250001423](WDU20250001423/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy - Kodeks pracy oraz niek | Ustawa | obowiązujący |  |
-| [WDU20250000807](WDU20250000807/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy - Kodeks pracy | Ustawa | obowiązujący |  |
-| [WDU20250000277](WDU20250000277/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 lutego 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20250000807](WDU20250000807/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy - Kodeks pracy | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20240001871](WDU20240001871/index.md) | Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy - Kodeks pracy oraz niektó | Ustawa | obowiązujący |  |
 | [WDU20240000908](WDU20240000908/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000878](WDU20240000878/index.md) | Ustawa z dnia 23 maja 2024 r. o zmianie ustawy - Kodeks pracy | Ustawa | akt objęty tekstem jednolitym |  |

@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o odwróconym kredycie hipotecznym
 
+*USTAWA z dnia 23 października 2014 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 573 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-23 |
 | Data wydania | 2025-04-30 |
-| Ostatnia zmiana | 2025-05-05 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000573) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/573/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 23 października 2014 r. o odwróconym kredycie hipotecznym (Dz. U. z 2023 r. poz. 152), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U. z 2025 r. poz. 146) oraz zmian wynikających z przepisów ogłoszonych przed dniem 16 kwietnia 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 76 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U. z 2025 r. poz. 146), który stanowi: „ Art. 76. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 65, art. 67 i art. 75, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 61 pkt 2 i art. 68, które wchodzą w życie po upływie 2 miesięcy od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 23 października 2014 r.
-o odwróconym kredycie hipotecznym
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -39,9 +36,7 @@ o odwróconym kredycie hipotecznym
 1. Użyte w ustawie określenia oznaczają:
 
 - **1)** całkowita kwota do zapłaty – sumę wypłaconej kwoty odwróconego kredytu hipotecznego, odsetek oraz innych kosztów niezapłaconych przez kredytobiorcę przed spłatą kredytu, należnych do dnia spłaty;
-- **2)** inne koszty – koszty, inne niż odsetki, które kredytobiorca jest zobowiązany ponieść w związku z umową odwróconego kredytu hipotecznego, w szczególności prowizje i inne opłaty.
-
-2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział banku zagranicznego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).
+- **2)** inne koszty – koszty, inne niż odsetki, które kredytobiorca jest zobowiązany ponieść w związku z umową odwróconego kredytu hipotecznego, w szczególności prowizje i inne opłaty. [2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział banku zagranicznego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).] <2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział z państwa trzeciego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ).>
 
 **Art. 3.** W sprawach związanych z umową odwróconego kredytu hipotecznego nie stosuje się art. 69 ust. 1 i 2, art. 70, art. 74–75a, art. 76a, art. 77, art. 78 i art. 78a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe oraz art. 387 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237).
 
@@ -73,7 +68,7 @@ o odwróconym kredycie hipotecznym
 
 **Art. 7.**
 
-1. Wypłata kwoty odwróconego kredytu hipotecznego następuje jednorazowo albo w ratach, przez okres i w wysokości określonych w umowie odwróconego kredytu hipotecznego, nie dłużej jednak niż do dnia śmierci kredytobiorcy.
+1. Wypłata kwoty odwróconego kredytu hipotecznego następuje jednorazowo albo w ratach, przez okres i w wyso-kości określonych w umowie odwróconego kredytu hipotecznego, nie dłużej jednak niż do dnia śmierci kredytobiorcy.
 
 2. Jeżeli umowa odwróconego kredytu hipotecznego została zawarta z więcej niż jednym kredytobiorcą, w przypadku śmierci jednego z kredytobiorców prawo do wypłaty rat odwróconego kredytu hipotecznego przysługujących zmarłemu kredytobiorcy przysługuje tym z żyjących kredytobiorców, którzy nabyli po zmarłym udział we własności nieruchomości lub w prawie, o którym mowa w art. 4 ust. 2, stanowiących zabezpieczenie odwróconego kredytu hipotecznego, proporcjonalnie do wysokości nabytego przez nich udziału.
 

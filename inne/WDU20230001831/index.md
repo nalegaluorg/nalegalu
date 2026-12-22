@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-08-17 |
 | Data wydania | 2023-09-08 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001831) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1831/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,7 +39,9 @@ source: pdf
 
 **Art. 3.**
 
-1. Do korzystania ze szczególnej opieki geriatrycznej mają prawo osoby uprawnione do korzystania ze świadczeń opieki zdrowotnej finansowanych ze środków publicznych na zasadach określonych w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, 858 i 1222), które ukończyły 75. rok życia, zwane dalej „osobami uprawnionymi”.
+1. Do korzystania ze szczególnej opieki geriatrycznej mają prawo osoby uprawnione do korzystania ze świadczeń opieki zdrowotnej finansowanych ze środków publicznych na zasadach określonych w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26, 203 i 791), które ukończyły
+
+75. rok życia, zwane dalej „osobami uprawnionymi”.
 
 2. Szczególna opieka geriatryczna ma na celu:
 
@@ -54,11 +56,11 @@ source: pdf
 **Art. 4.** Użyte w ustawie określenia oznaczają:
 
 - **1)** całościowa ocena geriatryczna – wielowymiarowy, interdyscyplinarny proces diagnostyczny prowadzony w celu identyfikacji problemów zdrowotnych i opiekuńczych, optymalizacji leczenia, planowania opieki zdrowotnej oraz poprawy sprawności funkcjonalnej i jakości życia;
-- **2)** lekarz podstawowej opieki zdrowotnej – lekarza, o którym mowa w art. 6 ust. 1 i 2 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2022 r. poz. 2527);
+- **2)** lekarz podstawowej opieki zdrowotnej – lekarza, o którym mowa w art. 6 ust. 1 i 2 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r. poz. 515 oraz z 2026 r. poz. 791);
 - **3)** obszar działania centrum – obszar działania centrum określony w wojewódzkim planie;
-- **4)** opiekun – osobę bliską lub opiekuna faktycznego w rozumieniu ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581);
+- **4)** opiekun – osobę bliską lub opiekuna faktycznego w rozumieniu ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i 791);
 - **5)** pielęgniarka podstawowej opieki zdrowotnej – pielęgniarkę, o której mowa w art. 7 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej;
-- **6)** podmiot leczniczy – podmiot, o którym mowa w art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799);
+- **6)** podmiot leczniczy – podmiot, o którym mowa w art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156);
 - **7)** podmiot wykonujący działalność leczniczą – podmiot, o którym mowa w art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
 - **8)** skala VES-13 (Vulnerable Elders Survey 13) – badanie kwestionariuszowe, obejmujące samoocenę stanu zdrowia i wykonywania codziennych czynności, pomagające zidentyfikować osoby o zwiększonym ryzyku znacznego pogorszenia stanu zdrowia i sprawności funkcjonalnej;
 - **9)** świadczenie opieki zdrowotnej – świadczenie opieki zdrowotnej, o którym mowa w art. 5 pkt 34 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
@@ -110,7 +112,7 @@ source: pdf
 - **1)** lokalizację szpitalnych oddziałów geriatrycznych sprawujących szczególną opiekę geriatryczną, zwanych dalej „oddziałami geriatrycznymi”, na terenie województwa, ze wskazaniem podmiotu leczniczego prowadzącego szpital, w którym zlokalizowany jest oddział geriatryczny lub w którym będzie utworzony oddział geriatryczny;
 - **2)** obszary działania wraz z lokalizacją poszczególnych centrów;
 - **3)** minimalną liczbę łóżek w poszczególnych oddziałach geriatrycznych;
-- **4)** nie więcej niż 3 centra współpracujące z danym oddziałem geriatrycznym.
+- **4)** niewięcej niż 3 centra współpracujące z danym oddziałem geriatrycznym.
 
 **Art. 10.**
 
@@ -127,7 +129,7 @@ source: pdf
 
 **Art. 11.**
 
-1. Obszar działania centrum obejmuje teren powiatu, jego części, kilku powiatów albo ich części, zamieszkały łącznie przez nie mniej niż 6 tys. i nie więcej niż 12 tys. osób, które ukończyły 75. rok życia, według stanu na dzień 31 grudnia roku poprzedniego.
+1. Obszar działania centrum obejmuje teren powiatu, jego części, kilku powiatów albo ich części, zamieszkały łącznie przez niemniej niż 6 tys. i niewięcej niż 12 tys. osób, które ukończyły 75. rok życia, według stanu na dzień 31 grudnia roku poprzedniego.
 
 2. Przy sporządzaniu wojewódzkiego planu wojewoda uwzględnia zgłoszenia, o których mowa w art. 13 ust. 2, chyba że ich uwzględnienie nie jest możliwe ze względu na konieczność zapewnienia równomiernego rozmieszczenia centrów na terenie województwa lub dostępności świadczeń opieki zdrowotnej udzielanych w centrach.
 
@@ -313,7 +315,7 @@ source: pdf
 
 1. Centrum w ramach współpracy z podmiotami wykonującymi działalność leczniczą może pozyskiwać od tych podmiotów informacje o stanie zdrowia oraz leczeniu pacjenta centrum.
 
-2. W przypadku, o którym mowa w ust. 1, podmioty wykonujące działalność leczniczą są obowiązane niezwłocznie, nie później jednak niż w terminie 7 dni od dnia otrzymania wniosku kierownika centrum, udostępnić informacje, o których mowa w ust. 1.
+2. W przypadku, o którym mowa w ust. 1, podmioty wykonujące działalność leczniczą są obowiązane niezwłocznie, niepóźniej jednak niż w terminie 7 dni od dnia otrzymania wniosku kierownika centrum, udostępnić informacje, o których mowa w ust. 1.
 
 3. Informacje, o których mowa w ust. 1, obejmują również dokumentację medyczną, jeżeli dokumentacja ta jest niezbędna do zapewnienia ciągłości udzielania świadczeń zdrowotnych.
 
@@ -321,7 +323,7 @@ source: pdf
 
 1. Centrum w ramach współpracy z ośrodkiem pomocy społecznej, powiatowym centrum pomocy rodzinie lub centrum usług społecznych może, po uzyskaniu pisemnej zgody pacjenta, pozyskiwać od ośrodka pomocy społecznej, powiatowego centrum pomocy rodzinie lub centrum usług społecznych informacje mające znaczenie dla udzielanych pacjentowi w centrum świadczeń opieki zdrowotnej.
 
-2. W przypadku, o którym mowa w ust. 1, ośrodek pomocy społecznej, powiatowe centrum pomocy rodzinie lub centrum usług społecznych są obowiązane niezwłocznie, nie później jednak niż w terminie 7 dni od dnia otrzymania wniosku kierownika centrum, udostępnić informacje, o których mowa w ust. 1.
+2. W przypadku, o którym mowa w ust. 1, ośrodek pomocy społecznej, powiatowe centrum pomocy rodzinie lub centrum usług społecznych są obowiązane niezwłocznie, niepóźniej jednak niż w terminie 7 dni od dnia otrzymania wniosku kierownika centrum, udostępnić informacje, o których mowa w ust. 1.
 
 **Art. 33.** Osoby zatrudnione w podmiotach leczniczych, jednostkach pomocy społecznej oraz centrach usług społecznych informują osoby uprawnione o możliwości korzystania ze świadczeń opieki zdrowotnej udzielanych w centrum.
 
@@ -347,7 +349,7 @@ source: pdf
 
 2. Skierowanie osoby uprawionej do centrum przez lekarza podstawowej opieki zdrowotnej następuje po przeprowadzeniu wstępnej oceny geriatrycznej tej osoby, jeżeli wynik wstępnej oceny geriatrycznej wynosi co najmniej 6 punktów w skali VES-13.
 
-3. Wstępną ocenę geriatryczną poprzedzającą skierowanie osoby uprawnionej do centrum przeprowadza lekarz podstawowej opieki zdrowotnej lub pielęgniarka podstawowej opieki zdrowotnej, po uzyskaniu zgody osoby uprawnionej, w terminie 6 miesięcy od dnia ukończenia przez tę osobę 75. roku życia, a następnie w zależności od stanu jej zdrowia, nie rzadziej jednak niż raz na rok.
+3. Wstępną ocenę geriatryczną poprzedzającą skierowanie osoby uprawnionej do centrum przeprowadza lekarz podstawowej opieki zdrowotnej lub pielęgniarka podstawowej opieki zdrowotnej, po uzyskaniu zgody osoby uprawnionej, w terminie 6 miesięcy od dnia ukończenia przez tę osobę 75. roku życia, a następnie w zależności od stanu jej zdrowia, nierzadziej jednak niż raz na rok.
 
 4. Wyniki wstępnej oceny geriatrycznej dołącza się do skierowania do centrum.
 
@@ -373,7 +375,7 @@ source: pdf
 
 3. Indywidualny plan jest opracowywany przez zespół geriatryczny, w którego skład wchodzą: lekarz, pielęgniarka, fizjoterapeuta, psycholog i koordynator opieki geriatrycznej.
 
-4. Indywidualny plan podlega okresowej ewaluacji przez zespół, o którym mowa w ust. 3, nie rzadziej jednak niż raz na 3 miesiące.
+4. Indywidualny plan podlega okresowej ewaluacji przez zespół, o którym mowa w ust. 3, nierzadziej jednak niż raz na 3 miesiące.
 
 **Art. 39.**
 
@@ -486,7 +488,7 @@ source: pdf
 
 **Art. 54.** W okresie 3 lat od dnia wejścia w życie ustawy edukatorem zdrowotnym może być osoba, która nie spełnia wymogu ukończenia szkolenia, o którym mowa w art. 28 ust. 1.
 
-**Art. 55.** Powiat jest obowiązany do utworzenia centrum, w przypadku gdy wynika to z wojewódzkiego planu, albo do zawarcia porozumienia, o którym mowa w art. 19 ust. 1, nie później niż w terminie 5 lat od dnia wejścia w życie ustawy.
+**Art. 55.** Powiat jest obowiązany do utworzenia centrum, w przypadku gdy wynika to z wojewódzkiego planu, albo do zawarcia porozumienia, o którym mowa w art. 19 ust. 1, niepóźniej niż w terminie 5 lat od dnia wejścia w życie ustawy.
 
 **Art. 56.** Ustawa wchodzi w życie z dniem 1 stycznia 2024 r., z wyjątkiem art. 47, art. 49 pkt 1 lit. a, pkt 2 i 3 lit. a, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia .
 

@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ekonomii społecznej
 
+*USTAWA z dnia 5 sierpnia 2022 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 806 |
@@ -22,18 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-06-13 |
 | Data wydania | 2025-06-23 |
-| Ostatnia zmiana | 2025-06-24 |
+| Ostatnia zmiana | 2026-07-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000806) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/806/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2024 r. poz. 113), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 18 października 2024 r. o zmianie niektórych ustaw związanych z udzielaniem pomocy de minimis (Dz. U.
-poz. 1635),
-2) ustawą z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620) oraz zmian wynikających z przepisów ogłoszonych przed dniem 10 czerwca 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 25 i art. 27 ustawy z dnia 18 października 2024 r. o zmianie niektórych ustaw związanych z udzielaniem pomocy de minimis (Dz. U. poz. 1635), które stanowią: „ Art. 25. Do spraw dotyczących udzielania pomocy de minimis wszczętych i niezakończonych przed dniem 1 lipca 2024 r. stosuje się przepisy ustaw zmienianych w art. 1–24 w brzmieniu nadanym niniejszą ustawą.” „Art. 27. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
-2) art. 461 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620), który stanowi: „ Art. 461. Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 392 pkt 2 lit. b oraz art. 458, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 106, art. 128 ust. 2, art. 203 oraz art. 300 ust. 3 pkt 11, które wchodzą w życie z dniem 1 stycznia 2026 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 5 sierpnia 2022 r.
-o ekonomii społecznej
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -48,7 +40,8 @@ o ekonomii społecznej
 **Art. 2.** Ilekroć w niniejszej ustawie jest mowa o:
 
 - **1)** ekonomii społecznej – należy przez to rozumieć działalność podmiotów ekonomii społecznej na rzecz społeczności lokalnej w zakresie reintegracji społecznej i zawodowej, tworzenia miejsc pracy dla osób zagrożonych wykluczeniem społecznym oraz świadczenia usług społecznych, realizowaną w formie działalności gospodarczej, działalności pożytku publicznego i innej działalności o charakterze odpłatnym;
-- **2)** innej działalności o charakterze odpłatnym – należy przez to rozumieć działalność, o której mowa w art. 170 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn. zm. ), działalność kulturalną w rozumieniu art. 1 ust. 1 ustawy z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2024 r. poz. 87) oraz działalność zarobkową kół gospodyń wiejskich, o której mowa w art. 22 ustawy z dnia 9 listopada 2018 r. o kołach gospodyń wiejskich (Dz. U. z 2025 r. poz. 310), jeżeli nie jest działalnością gospodarczą;
+- **2)** innej działalności o charakterze odpłatnym – należy przez to rozumieć działalność, o której mowa w art. 170 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn. zm. ), działalność kulturalną w rozumieniu art. 1 ust. 1 ustawy z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej (Dz. U. z 2024 r. poz.
+- **87)** oraz działalność zarobkową kół gospodyń wiejskich, o której mowa w art. 22 ustawy z dnia 9 listopada 2018 r. o kołach gospodyń wiejskich (Dz. U. z 2025 r. poz. 310), jeżeli nie jest działalnością gospodarczą;
 - **3)** jednostce tworzącej podmiot ekonomii społecznej – należy przez to rozumieć podmiot, o którym mowa w art. 10b ust. 1 i art. 29 ust. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, z późn. zm. ) lub art. 3 ust. 2 i art. 18 ust. 1 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2025 r. poz. 83 i 620), który odpowiednio zorganizował warsztat terapii zajęciowej, utworzył zakład aktywności zawodowej lub centrum integracji społecznej lub prowadzi klub integracji społecznej;
 - **4)** osobach prawnych organizacyjnie powiązanych – należy przez to rozumieć co najmniej dwie osoby prawne, z których jedna posiada kontrolę w rozumieniu art. 4 pkt 4 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616) nad pozostałą osobą prawną lub pozostałymi osobami prawnymi;
 - **5)** podmiocie ekonomii społecznej – należy przez to rozumieć:
@@ -59,18 +52,18 @@ o ekonomii społecznej
     - **e)** organizację pozarządową, o której mowa w art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940), z wyjątkiem partii politycznych, europejskich partii politycznych, związków zawodowych i organizacji pracodawców, samorządów zawodowych, fundacji utworzonych przez partie polityczne i europejskich fundacji politycznych,
     - **f)** podmiot, o którym mowa w art. 3 ust. 3 pkt 1, 2 lub 4 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie;
 
-- **6)** osobie zagrożonej wykluczeniem społecznym – należy przez to rozumieć:
+- **6)** osobie zagrożonej wykluczeniem społecznym – należy przez to rozumieć: poz. 1283 i 1572 oraz z 2025 r. poz. 620 i 718), poz. 619 i 620),
     - **a)** bezrobotnego, o którym mowa w art. 2 pkt 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620),
     - **b)** długotrwale bezrobotnego, o którym mowa w art. 2 pkt 4 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia,
     - **c)** poszukującego pracy, o którym mowa w art. 2 pkt 24 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, bez zatrudnienia: – w wieku do 30. roku życia oraz po ukończeniu 50. roku życia lub – niewykonującego innej pracy zarobkowej, o której mowa w art. 2 pkt 9 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia,
     - **d)** osobę niepełnosprawną w rozumieniu art. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych,
     - **e)** absolwenta centrum integracji społecznej oraz absolwenta klubu integracji społecznej, o których mowa w art. 2 pkt 1a i 1b ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym,
-    - **f)** osobę spełniającą kryteria, o których mowa w art. 8 ust. 1 pkt 1 i 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283 i 1572 oraz z 2025 r. poz. 620 i 718),
-    - **g)** osobę uprawnioną do specjalnego zasiłku opiekuńczego, o której mowa w art. 16a ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871 oraz z 2025 r. poz. 619 i 620),
+    - **f)** osobę spełniającą kryteria, o których mowa w art. 8 ust. 1 pkt 1 i 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r.
+    - **g)** osobę uprawnioną do specjalnego zasiłku opiekuńczego, o której mowa w art. 16a ust. 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871 oraz z 2025 r.
     - **h)** osobę usamodzielnianą, o której mowa w art. 140 ust. 1 i 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49) oraz art. 88 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej,
     - **i)** osobę z zaburzeniami psychicznymi, o której mowa w art. 3 pkt 1 ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917),
     - **j)** osobę pozbawioną wolności, osobę opuszczającą zakład karny oraz pełnoletnią osobę opuszczającą zakład poprawczy,
-    - **k)** osobę starszą, o której mowa w art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705 oraz z 2024 r. poz. 834),
+    - **k)** osobę starszą, o której mowa w art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986),
     - **l)** osobę, która uzyskała w Rzeczypospolitej Polskiej status uchodźcy lub ochronę uzupełniającą;
 
 - **7)** reintegracji społecznej – należy przez to rozumieć działania służące odbudowaniu lub nabyciu i podtrzymaniu umiejętności uczestniczenia w życiu społeczności lokalnej i pełnienia ról społecznych w miejscu pracy, zamieszkania lub pobytu, w tym rehabilitację społeczną osób niepełnosprawnych;
@@ -193,7 +186,7 @@ o ekonomii społecznej
 
 **Art. 12.**
 
-1. Uzyskanie statusu przedsiębiorstwa społecznego następuje na wniosek podmiotu ekonomii społecznej, o którym mowa w art. 2 pkt 5 lit. a lub d–f, albo jednostki tworzącej podmiot ekonomii społecznej, w drodze decyzji wojewody właściwego ze względu na siedzibę tego podmiotu albo tej jednostki.
+1. Uzyskanie statusu przedsiębiorstwa społecznego następuje na wniosek podmiotu ekonomii społecznej, o którym mowa w art. 2 pkt 5 lit. a lub d– f, albo jednostki tworzącej podmiot ekonomii społecznej, w drodze decyzji wojewody właściwego ze względu na siedzibę tego podmiotu albo tej jednostki.
 
 2. Wniosek o uzyskanie statusu przedsiębiorstwa społecznego zawiera:
 
@@ -221,7 +214,9 @@ o ekonomii społecznej
 
 **Art. 16.**
 
-1. Wojewoda może zarządzić w przedsiębiorstwie społecznym kontrolę z urzędu lub na wniosek innego organu administracji publicznej w zakresie spełniania warunków, o których mowa w art. 3, art. 4 ust. 1 oraz art. 5–10.
+1. Wojewoda może zarządzić w przedsiębiorstwie społecznym kontrolę z urzędu lub na wniosek innego organu administracji publicznej w zakresie spełniania warunków, o których mowa w art. 3, art. 4 ust. 1 oraz art. 5–
+
+10.
 
 2. Do kontroli, o której mowa w ust. 1, przepisy rozdziałów 2–5 ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224) stosuje się odpowiednio.
 
@@ -547,7 +542,7 @@ o ekonomii społecznej
 
 **Art. 45.** Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, szczegółowy tryb oceny, o której mowa w art. 38 ust. 1, oraz wzór wniosku o przyznanie akredytacji i statusu ośrodka wsparcia ekonomii społecznej, mając na względzie konieczność oceny doświadczenia wnioskodawcy w realizacji usług wsparcia podmiotów ekonomii społecznej i możliwości prawidłowej realizacji tych usług przez wnioskodawcę, a także konieczność zapewnienia przejrzystości danych zamieszczanych we wniosku.
 
-**Art. 46.** Koszty związane z działaniami ministra właściwego do spraw zabezpieczenia społecznego, o których mowa w art. 36–38 oraz art. 40–43, są pokrywane z części budżetu państwa, której dysponentem jest ten minister, oraz mogą być finansowane z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2–3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+**Art. 46.** Koszty związane z działaniami ministra właściwego do spraw zabezpieczenia społecznego, o których mowa w art. 36–38 oraz art. 40–43, są pokrywane z części budżetu państwa, której dysponentem jest ten minister, oraz mogą być finansowane z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2– 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
 **Art. 47.**
 
@@ -672,7 +667,7 @@ o ekonomii społecznej
 
 1. Samorząd województwa zapewnia realizację usług, o których mowa w art. 29.
 
-2. Samorząd województwa samodzielnie realizuje usługi, o których mowa w art. 29, lub zleca ich realizację akredytowanemu ośrodkowi wsparcia ekonomii społecznej w trybie otwartego konkursu ofert, o którym mowa w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, lub stosując przepisy ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) lub ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717).
+2. Samorząd województwa samodzielnie realizuje usługi, o których mowa w art. 29, lub zleca ich realizację akredytowanemu ośrodkowi wsparcia ekonomii społecznej w trybie otwartego konkursu ofert, o którym mowa w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, lub stosując przepisy ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014– 2020 (Dz. U. z 2020 r. poz. 818) lub ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717).
 
 3. Zadanie, o którym mowa w ust. 1, jest finansowane ze środków budżetu samorządu województwa oraz może być finansowane z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2–3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 

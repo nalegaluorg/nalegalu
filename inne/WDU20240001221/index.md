@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-07-12 |
 | Data wydania | 2024-08-09 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001221) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1221/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -5905,7 +5905,8 @@ source: pdf
 - **20)** przeprowadzanie konsultacji środowiskowych w sprawach związanych z zasięgiem, dostępnością oraz jakością usług komunikacji elektronicznej, z zainteresowanymi podmiotami i ich związkami, w szczególności z przedsiębiorcami komunikacji elektronicznej, użytkownikami, konsumentami, w tym użytkownikami końcowymi z niepełnosprawnościami, oraz producentami;
 - **21)** kontrola obowiązku wyposażenia pojazdów kategorii M w samochodowe odbiorniki radiofoniczne zdolne do odbioru cyfrowych transmisji;
 - **22)** kontrola obowiązku sprzedaży odbiorników sygnału telewizyjnego spełniających wymagania wynikające z przepisów wydanych na podstawie art. 406 ust. 6;
-- **23)** kontrola obowiązku sprzedaży odbiorników radiofonii cyfrowej spełniających wymagania wynikające z przepisów wydanych na podstawie art. 406 ust. 7.
+- **23)** kontrola obowiązku sprzedaży odbiorników radiofonii cyfrowej spełniających wymagania wynikające z przepisów wydanych na podstawie art. 406 ust. 7;
+- **24)** wykonywanie zadań koordynatora do spraw usług cyfrowych, o którym mowa w art. 49 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych).
 
 2. Prezes UKE na podstawie informacji uzyskanych od przedsiębiorców komunikacji elektronicznej oraz innych podmiotów dysponujących infrastrukturą telekomunikacyjną lub realizujących inwestycje w tym zakresie, w terminie do dnia 30 czerwca, sporządza i udostępnia raport o stanie rynku komunikacji elektronicznej za rok ubiegły, uwzględniający pokrycie terytorium Rzeczypospolitej Polskiej zasięgiem stacjonarnych i ruchomych publicznych sieci telekomunikacyjnych oraz przedstawia prognozy inwestycyjne dotyczące rozwoju tych sieci. Prezes UKE udostępnia raport na stronie podmiotowej BIP UKE.
 

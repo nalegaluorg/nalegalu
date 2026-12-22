@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-26 |
 | Data wydania | 2023-06-16 |
-| Ostatnia zmiana | 2024-08-13 |
+| Ostatnia zmiana | 2026-08-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001123) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1123/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2023 r. poz. 1047, 919, 1053 i 1088) wprowadza się następujące zmiany:
@@ -41,8 +41,8 @@ source: pdf
     - **a)** w zdaniu pierwszym skreśla się wyrazy „oraz po uiszczeniu opłaty ewidencyjnej”,
     - **b)** w zdaniu drugim skreśla się wyrazy „oraz opłatę ewidencyjną”;
 
-- **4)** w art. 80d:
-    - **a)** ust. 3a i 3aa otrzymują brzmienie: „3a. Zakład ubezpieczeń obowiązany do uiszczenia opłaty ewidencyjnej, o której mowa w art. 30 ust. 1 ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych:
+- **4)** w art. 80d: o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych:
+    - **a)** ust. 3a i 3aa otrzymują brzmienie: „3a. Zakład ubezpieczeń obowiązany do uiszczenia opłaty ewidencyjnej, o której mowa w art. 30 ust. 1 ustawy z dnia 22 maja 2003 r.
 
 - **1)** uiszcza opłatę ewidencyjną na rachunek bankowy Funduszu nie rzadziej niż raz na kwartał;
 - **2)** sporządza sprawozdanie z uiszczonych opłat ewidencyjnych zawierające informację o liczbie zawartych przez zakład ubezpieczeń umów ubezpieczenia odpowiedzialności cywilnej posiadaczy pojazdów mechanicznych za szkody powstałe w związku z ruchem tych pojazdów, wysokość jednostkowej opłaty ewidencyjnej, informację o wartości uiszczonych opłat ewidencyjnych, informację dotyczącą uiszczonych odsetek za zwłokę od tych opłat, informacje dotyczące zapłaty należności, dane indentyfikacyjne zakładu ubezpieczeń składającego sprawozdanie oraz w przypadku nadpłaty lub niedopłaty informację o korekcie sprawozdania;
@@ -188,7 +188,7 @@ source: pdf
 - **5)** wskazanie miejsca prowadzenia ośrodka szkolenia;
 - **6)** numer ewidencyjny;
 - **7)** o wpisach i skreśleniach.”,
-    - **f)** w ust. 8 wyrazy „o których mowa w ust. 4 pkt 7‒12 i 14‒26, ust. 5 pkt 13, 14, 16, 16a i 18‒24, ust. 6 pkt 5, ust. 7 pkt 4 i 5, ust. 7a pkt 5 oraz ust. 7b pkt 4 i 5” zastępuje się wyrazami „o których mowa w ust. 4 pkt 7‒12 i 14‒26, ust. 5 pkt 13, 14, 16, 16a i 18‒24, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7a pkt 5 oraz ust. 7b pkt 7”;
+    - **f)** w ust. 8 wyrazy „o których mowa w ust. 4 pkt 7‒12 i 14‒26, ust. 5 pkt 13, 14, 16, 16a i 18‒24, ust. 6 pkt 5, ust. 7 pkt 4 i 5, ust. 7a pkt 5 oraz ust. 7b pkt 4 i 5” zastępuje się wyrazami „o których mowa w ust. 4 pkt 7‒12 i 14‒ 26, ust. 5 pkt 13, 14, 16, 16a i 18‒24, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7a pkt 5 oraz ust. 7b pkt 7”;
 
 - **10)** w art. 100ac:
     - **a)** w ust. 1 pkt 8‒10 otrzymują brzmienie: „8) starosta – w zakresie danych, o których mowa w:
@@ -197,13 +197,14 @@ source: pdf
 
 - **9)** wojewoda – w zakresie danych, o których mowa w:
     - **a)** art. 100aa ust. 4 pkt 17 w zakresie danych o instruktorze techniki jazdy i ośrodku doskonalenia techniki jazdy oraz w ust. 6d,
-    - **b)** art. 100aa ust. 7 i ust. 7b;
+    - **b)** art. 100aa ust. 7 i ust. 7b,
+    - **c)** art. 100aa ust. 7c w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 16;
 
-- **10)** marszałek województwa – w zakresie danych, o których mowa w: z 2022 r. poz. 1555, 2280 i 2705 oraz z 2023 r. poz. 650).”;
+- **10)** marszałek województwa – w zakresie danych, o których mowa w: o systemie informacji w ochronie zdrowia (Dz. U. z 2022 r. poz. 1555, 2280 i 2705 oraz z 2023 r. poz. 650).”;
     - **a)** art. 100aa ust. 6a‒6c,
     - **b)** art. 100aa ust. 7 i ust. 7a;”,
     - **b)** ust. 2a otrzymuje brzmienie: „2a. Dane, o których mowa w art. 100aa ust. 4 pkt 7–12a i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 9, ust. 6a pkt 6 i 8, ust. 6b pkt 9 i 10, ust. 6c pkt 8 i 9, ust. 6d pkt 7 i 10, ust. 6e pkt 6 i 8, ust. 7 pkt 8, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7a pkt 5 oraz ust. 7b pkt 7, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.”,
-    - **c)** po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Podmioty, o których mowa w ust. 1 pkt 14 i 15, wprowadzają dane do ewidencji za pośrednictwem Elektronicznej Platformy Gromadzenia, Analizy i Udostępnienia Zasobów Cyfrowych o Zdarzeniach Medycznych, o której mowa w art. 7 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U.
+    - **c)** po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Podmioty, o których mowa w ust. 1 pkt 14 i 15, wprowadzają dane do ewidencji za pośrednictwem Elektronicznej Platformy Gromadzenia, Analizy i Udostępnienia Zasobów Cyfrowych o Zdarzeniach Medycznych, o której mowa w art. 7 ustawy z dnia 28 kwietnia 2011 r.
 
 - **11)** w art. 150 w ust. 1 skreśla się zdanie drugie.
 
@@ -296,37 +297,10 @@ source: pdf
 3. Kary pieniężne, o których mowa w ust. 1 i 2, nakłada w drodze decyzji administracyjnej Główny Inspektor Transportu Drogowego.”;
 
 - **12)** w załączniku nr 1 w lp. 8 po pkt 8.6. dodaje się pkt 8.7. w brzmieniu:
-
-8. 7. Nieokazanie i nieudostępnienie do kontroli urządzenia, na którym 2000 zainstalowana jest aplikacja mobilna, o której mowa w art. 13b ust. 1 ustawy o transporcie drogowym
-
 - **13)** w załączniku nr 3 w lp. 2:
     - **a)** pkt 2.17.‒2.21. otrzymują brzmienie:
-
-2. 17. Prowadzenie pośrednictwa przy przewozie osób z naruszeniem 100 000 art. 27b ust. 1 pkt 1 ustawy o transporcie drogowym
-
-2. 18. Prowadzenie pośrednictwa przy przewozie osób z naruszeniem 500 000 art. 27b ust. 1 pkt 2 lub 3 ustawy o transporcie drogowym
-
-2. 19. Nieprzekazanie w wymaganym terminie uprawnionym organom 200 000 co najmniej jednej z informacji, o których mowa w art. 27b ust. 1 pkt 4 ustawy o transporcie drogowym , lub wyniku weryfikacji, o której mowa w tym przepisie
-
-2. 20. Przekazywanie zleceń przez przedsiębiorcę prowadzącego po- 500 000 średnictwo przy przewozie osób przewozu osób podmiotowi, który nie posiada odpowiedniej licencji, o której mowa w art. 5b ust. 1 ustawy o transporcie drogowym , lub z naruszeniem art. 5e tej ustawy
-
-2. 21. Prowadzenie pośrednictwa przy przewozie osób bez wymaganej 500 000 licencji, o której mowa w art. 5b ust. 2 pkt 2 ustawy o transporcie drogowym
-
-- **b)** pkt 2.23. otrzymuje brzmienie:
-
-2. 23. Rozliczanie opłaty za przewóz osób na podstawie aplikacji mobil- 12 000 nej, o której mowa w art. 13b ust. 1 ustawy o transporcie drogowym , niespełniającej wymagań określonych w przepisach wydanych na podstawie art. 13b ust. 4 oraz wymagań dla kas rejestrujących mających postać oprogramowania
-
-- **c)** po pkt 2.23. dodaje się pkt 2.24.‒2.28. w brzmieniu:
-
-2. 24. Ponowne stwierdzenie prowadzenia pośrednictwa przy przewozie 1 000 000 osób bez wymaganej licencji, o której mowa w art. 5b ust. 2 pkt 2 ustawy o transporcie drogowym
-
-2. 25. Ponowne stwierdzenie wykonywania transportu drogowego bez 120 000 wymaganej licencji, o której mowa w art. 5b ust. 1 ustawy o transporcie drogowym
-
-2. 26. Przekazywanie zleceń przez przedsiębiorcę prowadzącego pośred- 100 000 nictwo przy przewozie osób podmiotowi, który wykonuje przewóz pojazdem bez wypisu z licencji, o której mowa w art. 5b ust. 1 ustawy o transporcie drogowym
-
-2. 27. Ponowne przekazywanie zleceń przez przedsiębiorcę prowadzą- 1 000 000 cego pośrednictwo przy przewozie osób podmiotowi, który wykonuje przewóz pojazdem bez wypisu z licencji, o której mowa w art. 5b ust. 1 ustawy o transporcie drogowym
-
-2. 28. Nieokazanie i nieudostępnienie do kontroli urządzenia, na którym 12 000 zainstalowana jest aplikacja mobilna, o której mowa w art. 13b ust. 1 ustawy o transporcie drogowym
+    - **b)** pkt 2.23. otrzymuje brzmienie:
+    - **c)** po pkt 2.23. dodaje się pkt 2.24.‒2.28. w brzmieniu:
 
 **Art. 3.** W ustawie z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2022 r. poz. 2277 i 2640) w art. 30 ust. 1 otrzymuje brzmienie: „1. Z tytułu zawartej umowy ubezpieczenia OC posiadaczy pojazdów mechanicznych zakład ubezpieczeń uiszcza opłatę ewidencyjną w wysokości określonej w przepisach o ruchu drogowym.”.
 
@@ -375,7 +349,7 @@ source: pdf
 - **11)** w art. 58 po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Ewidencja egzaminatorów jest prowadzona w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.”;
 - **12)** w art. 77:
     - **a)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Ewidencja uprawnionych lekarzy jest prowadzona w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.”,
-    - **b)** po ust. 3a dodaje się ust. 3b w brzmieniu: „3b. Uprawniony lekarz ma obowiązek przekazania marszałkowi województwa informacji o zmianie danych, o których mowa w ust. 3 pkt 2–7, w terminie 14 dni od dnia ich zmiany.”;
+    - **b)** po ust. 3a dodaje się ust. 3b w brzmieniu: „3b. Uprawniony lekarz ma obowiązek przekazania marszałkowi województwa informacji o zmianie danych, o których mowa w ust. 3 pkt 2– 7, w terminie 14 dni od dnia ich zmiany.”;
 
 - **13)** w art. 85 po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Rejestr przedsiębiorców prowadzących pracownię psychologiczną jest prowadzony w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.”;
 - **14)** w art. 86 po ust. 4 dodaje się ust. 4a w brzmieniu: „4a. Ewidencja, o której mowa w ust. 4, jest prowadzona w systemie teleinformatycznym obsługującym centralną ewidencję kierowców.”;

@@ -24,14 +24,14 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2020-04-16 |
 | Data wydania | 2020-04-17 |
-| Ostatnia zmiana | 2025-04-23 |
+| Ostatnia zmiana | 2026-07-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200000695) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/695/text.pdf) |
 
 **Art. 1.** Ustawa w art. 2–12 określa zasady, warunki oraz tryb oferowania przedsiębiorcom, na zasadach rynkowych, wsparcia niezbędnego dla utrzymania i kontynuacji prowadzonej działalności gospodarczej, zagrożonej na skutek ekonomicznych następstw dla przedsiębiorcy, wynikających z wprowadzonych na podstawie odrębnych przepisów zakazów oraz ograniczeń w celu zapobiegania, przeciwdziałania i zwalczania zakażenia wirusem SARS-CoV-2 oraz rozprzestrzeniania się choroby wywołanej tym wirusem (COVID-19).
 
 **Art. 2.**
 
-1. Ustawę stosuje się do przedsiębiorców, w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236), prowadzących działalność gospodarczą na terytorium Rzeczypospolitej Polskiej.
+1. Ustawę stosuje się do przedsiębiorców, w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222), prowadzących działalność gospodarczą na terytorium Rzeczypospolitej Polskiej.
 
 2. Ustawy nie stosuje się do przedsiębiorców, których trudna sytuacja finansowa nie jest następstwem okoliczności, o których mowa w art. 1.
 
@@ -41,10 +41,10 @@ source: pdf
 
 - **1)** wsparciu – należy przez to rozumieć wszelkie formy oferowania przedsiębiorcom na warunkach rynkowych instrumentów finansowego wsparcia zwrotnego udzielanego przez Instytucję na rzecz przedsiębiorców, w tym w szczególności pożyczki, gwarancje, poręczenia oraz inne instrumenty, których przedmiotem jest finansowanie działalności gospodarczej, z wyłączeniem instrumentów zastrzeżonych dla podmiotów wykonujących działalność bankową oraz ubezpieczeniową; szczegółowy wykaz instrumentów finansowych oferowanych przez Instytucję jest publikowany na stronie internetowej Agencji Rozwoju Przemysłu S.A.;
 - **2)** trudnej sytuacji finansowej – należy przez to rozumieć sytuację, w której nastąpił spadek obrotów gospodarczych przedsiębiorcy w następstwie COVID-19;
-- **3)** spadku obrotów gospodarczych – należy przez to rozumieć spadek sprzedaży towarów lub usług w rozumieniu art. 15g ust. 9 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2024 r. poz. 340);
+- **3)** spadku obrotów gospodarczych – należy przez to rozumieć spadek sprzedaży towarów lub usług w rozumieniu art. 15g ust. 9 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2024 r. poz. 340, 1089, 1222, 1473 i 1717 oraz z 2025 r. poz. 179);
 - **4)** Instytucji – należy przez to rozumieć Agencję Rozwoju Przemysłu Spółkę Akcyjną (ARP S.A.) oraz spółkę zależną ARP S.A., w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), której ARP S.A. powierzyła wykonywanie zadań, o których mowa w niniejszej ustawie; w takim przypadku przepisy dotyczące wykonywania tych zadań przez Instytucję stosuje się odpowiednio do tej spółki zależnej;
 - **5)** beneficjencie – należy przez to rozumieć przedsiębiorcę, który otrzymał wsparcie na podstawie ustawy;
-- **6)** stanie zagrożenia epidemicznego albo stanie epidemii – należy przez to rozumieć stan zagrożenia epidemicznego oraz stan epidemii, w rozumieniu ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2023 r. poz. 1284, 909 i 1938) oraz inne stany nadzwyczajne, o ile konieczność ich wprowadzenia związana będzie z zapobieganiem oraz zwalczaniem zakażenia wirusem SARS-CoV-2 i rozprzestrzenianiem się choroby zakaźnej u ludzi, wywołanej tym wirusem.
+- **6)** stanie zagrożenia epidemicznego albo stanie epidemii – należy przez to rozumieć stan zagrożenia epidemicznego oraz stan epidemii, w rozumieniu ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897) oraz inne stany nadzwyczajne, o ile konieczność ich wprowadzenia związana będzie z zapobieganiem oraz zwalczaniem zakażenia wirusem SARS-CoV-2 i rozprzestrzenianiem się choroby zakaźnej u ludzi, wywołanej tym wirusem.
 
 **Art. 4.** Celem oferowanego przez Instytucję wsparcia jest przeciwdziałanie skutkom gospodarczym COVID-19 poprzez zapewnienie beneficjentowi płynności finansowej przez okres trwania stanu zagrożenia epidemicznego albo stanu epidemii oraz przez okres 12 miesięcy następujący po odwołaniu tego stanu, do czasu ustania negatywnych skutków ekonomicznych dla przedsiębiorców.
 
@@ -72,7 +72,7 @@ source: pdf
 
 **Art. 8.**
 
-1. Postępowanie związane z udzieleniem wsparcia, w tym w szczególności złożenie wniosku, wezwanie do uzupełnienia braków formalnych wniosku, uzupełnienie braków formalnych wniosku, odrzucenie wniosku oraz inne czynności w toku postępowania związanego z udzieleniem wsparcia, z wyjątkiem zawarcia umowy wsparcia, może być prowadzone za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344) lub za pomocą innych środków łączności, mając na względzie interes strony oraz konieczność sprawnego prowadzenia postępowania.
+1. Postępowanie związane z udzieleniem wsparcia, w tym w szczególności złożenie wniosku, wezwanie do uzupełnienia braków formalnych wniosku, uzupełnienie braków formalnych wniosku, odrzucenie wniosku oraz inne czynności w toku postępowania związanego z udzieleniem wsparcia, z wyjątkiem zawarcia umowy wsparcia, może być prowadzone za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513) lub za pomocą innych środków łączności, mając na względzie interes strony oraz konieczność sprawnego prowadzenia postępowania.
 
 2. Określone w art. 11 terminy rozpatrzenia przez Instytucję wniosku o udzielenie wsparcia oraz zawarcia umowy wsparcia mają charakter instrukcyjny. Terminy te mogą być przedłużone przez Instytucję w przypadku, gdy liczba składanych wniosków oraz rozpatrywanych spraw to uzasadnia.
 
@@ -98,7 +98,7 @@ source: pdf
 
 1. W celu udzielania wsparcia Instytucja może uzyskiwać nieodpłatnie dane dotyczące sytuacji finansowej przedsiębiorcy ubiegającego się o wsparcie:
 
-- **1)** z systemów teleinformatycznych ministra właściwego do spraw finansów publicznych oraz organów Krajowej Administracji Skarbowej, z wyjątkiem danych, informacji i dokumentów, o których mowa w dziale IIIB ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760);
+- **1)** z systemów teleinformatycznych ministra właściwego do spraw finansów publicznych oraz organów Krajowej Administracji Skarbowej, z wyjątkiem danych, informacji i dokumentów, o których mowa w dziale IIIB ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111);
 - **2)** ze zbiorów danych, w tym zbiorów danych osobowych, prowadzonych przez organy władzy publicznej oraz państwowe jednostki organizacyjne uprawnione do przetwarzania danych dotyczących przedsiębiorców.
 
 2. Instytucja może zawierać z ministrem właściwym do spraw finansów publicznych oraz organami Krajowej Administracji Skarbowej na piśmie, umowy o udostępnianiu danych, o których mowa w ust. 1 pkt 1, zgromadzonych w zbiorach w drodze teletransmisji bez konieczności składania każdorazowo pisemnych wniosków o ich udostępnienie.
@@ -145,7 +145,7 @@ source: pdf
 
 2. Instytucja prowadzi wyodrębnioną ewidencję dla zadań finansowanych ze środków publicznych oraz dla zadań realizowanych w ramach wykonywanej, pozostałej działalności gospodarczej, w tym jest obowiązana do prawidłowego przypisywania przychodów i kosztów na podstawie metod mających obiektywne uzasadnienie.
 
-3. Zasady prowadzenia wyodrębnionej ewidencji oraz metody przypisywania przychodów i kosztów zgodnie z podziałem środków, o którym mowa w ust. 2, Instytucja określa w dokumentacji, o której mowa w art. 10 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598).
+3. Zasady prowadzenia wyodrębnionej ewidencji oraz metody przypisywania przychodów i kosztów zgodnie z podziałem środków, o którym mowa w ust. 2, Instytucja określa w dokumentacji, o której mowa w art. 10 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863).
 
 4. W przypadku, gdy Instytucja wykonuje zadania, o których mowa w ustawie, poprzez swoją spółkę zależną, wówczas środki na udzielanie wsparcia przekazywane są tej spółce poprzez podwyższenie jej kapitału zakładowego, w zamian za obejmowane przez ARP S.A. udziały lub akcje.
 
@@ -163,7 +163,7 @@ source: pdf
 
 **Art. 76.**
 
-1. Nie popełnia przestępstwa określonego w art. 231 lub art. 296 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17), deliktu, deliktu dyscyplinarnego ani czynu, o którym mowa w art. 4 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2024 r. poz. 104), kto realizuje w interesie publicznym obowiązki i zadania związane ze zwalczaniem skutków COVID-19, w tym społeczno-gospodarczych, nałożone imiennie na reprezentowany przez niego podmiot w drodze ustawy lub na gruncie postanowień umowy, o której mowa w art. 21a ust. 5 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2023 r. poz. 1103 i 1941), jeżeli kieruje się zwalczaniem tych skutków.
+1. Nie popełnia przestępstwa określonego w art. 231 lub art. 296 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17, 1228, 1907 i 1965), deliktu, deliktu dyscyplinarnego ani czynu, o którym mowa w art. 4 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2024 r. poz. 104), kto realizuje w interesie publicznym obowiązki i zadania związane ze zwalczaniem skutków COVID-19, w tym społeczno-gospodarczych, nałożone imiennie na reprezentowany przez niego podmiot w drodze ustawy lub na gruncie postanowień umowy, o której mowa w art. 21a ust. 5 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju (Dz. U. z 2024 r. poz. 923), jeżeli kieruje się zwalczaniem tych skutków.
 
 2. Do osób realizujących obowiązki i zadania, o których mowa w ust. 1, przepisu art. 483 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych nie stosuje się w zakresie realizacji tych obowiązków i zadań.
 
@@ -171,7 +171,7 @@ source: pdf
 
 **Art. 78.**
 
-1. Przepisów art. 17 oraz art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125) nie stosuje się do działalności:
+1. Przepisów art. 17 oraz art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940) nie stosuje się do działalności:
 
 - **1)** Polskiego Funduszu Rozwoju S.A.,
 - **2)** spółek zależnych Polskiego Funduszu Rozwoju S.A. w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych oraz innych instytucji rozwoju, którym Polski Fundusz Rozwoju S.A. powierzył wykonywanie zadań, o których mowa w art. 11 ust. 2 pkt 1, 4 i 6 ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju – w każdym przypadku w związku z realizacją przez te podmioty zadań określonych w art. 21a ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju, a także do działalności podmiotów, w których podmioty wskazane w pkt 1 i 2 posiadają, bezpośrednio lub pośrednio, udział kapitałowy, a zaangażowanie to wynika z realizacji zadań określonych w art. 21a ustawy z dnia 4 lipca 2019 r. o systemie instytucji rozwoju.
@@ -240,7 +240,9 @@ source: pdf
 
 **Art. 81.**
 
-1. Prezes Urzędu Komunikacji Elektronicznej nie wszczyna postępowania w sprawie wydania decyzji o nałożeniu kary pieniężnej, jeżeli podmiot zobowiązany do wykonania obowiązku, o którym mowa w art. 29 ust. 2 i art. 29c ust. 1 ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2019 r. poz. 2410 oraz z 2020 r. poz. 471, 875 i 1378) oraz w art. 7 ustawy zmienianej w art. 35 , wykona ten obowiązek za rok 2019 po dniu 31 marca 2020 r., jednak nie później niż do dnia 30 kwietnia 2020 r.
+1. Prezes Urzędu Komunikacji Elektronicznej nie wszczyna postępowania w sprawie wydania decyzji o nałożeniu kary pieniężnej, jeżeli podmiot zobowiązany do wykonania obowiązku, o którym mowa w art. 29 ust. 2 i art. 29c ust. 1 ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2019 r. poz. 2410 oraz z 2020 r. poz. 471, 875 i
+
+- **1378)** oraz w art. 7 ustawy zmienianej w art. 35 , wykona ten obowiązek za rok 2019 po dniu 31 marca 2020 r., jednak nie później niż do dnia 30 kwietnia 2020 r.
 
 2. Prezes Urzędu Komunikacji Elektronicznej może w stanie zagrożenia epidemicznego albo w stanie epidemii odstąpić od wymierzenia kary przedsiębiorcy komunikacji elektronicznej w przypadku, gdy do naruszenia przepisów ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221) doszło bezpośrednio w związku z ograniczeniami wprowadzonymi w celu zapobiegania, przeciwdziałania i zwalczania zakażenia wirusem SARS-CoV-2 oraz rozprzestrzeniania się choroby wywołanej tym wirusem (COVID-19).
 
@@ -252,7 +254,7 @@ source: pdf
 
 **Art. 85.**
 
-1. Czasowa rejestracja pojazdu dokonana na podstawie art. 74 ust. 2 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2022 r. poz. 988, z późn. zm. ), oraz wydane podczas tej rejestracji pozwolenie czasowe i zalegalizowane tablice rejestracyjne, zachowują ważność na terytorium Rzeczypospolitej Polskiej w okresie do 14 dni od dnia odwołania stanu zagrożenia epidemicznego lub stanu epidemii, jeżeli termin ważności czasowej rejestracji upłynął w okresie obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii.
+1. Czasowa rejestracja pojazdu dokonana na podstawie art. 74 ust. 2 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251), oraz wydane podczas tej rejestracji pozwolenie czasowe i zalegalizowane tablice rejestracyjne, zachowują ważność na terytorium Rzeczypospolitej Polskiej w okresie do 14 dni od dnia odwołania stanu zagrożenia epidemicznego lub stanu epidemii, jeżeli termin ważności czasowej rejestracji upłynął w okresie obowiązywania stanu zagrożenia epidemicznego lub stanu epidemii.
 
 2. Czasowa rejestracja pojazdu, o której mowa w ust. 1, zachowuje ważność w okresie do 14 dni od dnia odwołania stanu zagrożenia epidemicznego lub stanu epidemii, jeżeli pojazd odpowiada warunkom określonym w art. 66 ustawy, o której mowa w ust. 1.
 
@@ -297,7 +299,7 @@ source: pdf
 
 **Art. 89.**
 
-1. W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii oraz w terminie 6 miesięcy po ogłoszeniu jego odwołania minister właściwy do spraw kultury fizycznej może przeznaczać środki budżetu państwa z części, której jest dysponentem, środki Funduszu Rozwoju Kultury Fizycznej, o którym mowa w art. 86 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2022 r. poz. 888, 1301 i 1751) oraz środki Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2021 r. poz. 1119 i 2469 oraz z 2022 r. poz. 24, 218, 1700 i 2185) również na wsparcie finansowe polskich związków sportowych, Polskiego Komitetu Olimpijskiego, Polskiego Komitetu Paralimpijskiego, Polskiej Agencji Antydopingowej, Centralnego Ośrodka Sportu, Instytutu Sportu – Państwowego Instytutu Badawczego oraz Polskiego Laboratorium Antydopingowego.
+1. W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii oraz w terminie 6 miesięcy po ogłoszeniu jego odwołania minister właściwy do spraw kultury fizycznej może przeznaczać środki budżetu państwa z części, której jest dysponentem, środki Funduszu Rozwoju Kultury Fizycznej, o którym mowa w art. 86 ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2023 r. poz. 227 oraz z 2024 r. poz. 1473) oraz środki Funduszu Zajęć Sportowych dla Uczniów, o którym mowa w art. 13 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151) również na wsparcie finansowe polskich związków sportowych, Polskiego Komitetu Olimpijskiego, Polskiego Komitetu Paralimpijskiego, Polskiej Agencji Antydopingowej, Centralnego Ośrodka Sportu, Instytutu Sportu – Państwowego Instytutu Badawczego oraz Polskiego Laboratorium Antydopingowego.
 
 2. W przypadku udzielenia wsparcia finansowego, o którym mowa w ust. 1, dla Instytutu Sportu – Państwowego Instytutu Badawczego nie stosuje się art. 21 ust. 6 zdanie drugie ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych.
 
@@ -313,7 +315,7 @@ source: pdf
 
 **Art. 91.** W okresie stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego z powodu COVID-19 usprawiedliwienie niestawiennictwa przed sądem z powodu choroby nie wymaga przedstawienia zaświadczenia lekarza sądowego, o którym mowa w art. 2 ust. 2 ustawy z dnia 15 czerwca 2007 r. o lekarzu sądowym (Dz. U. poz. 849, z 2008 r. poz. 293 oraz z 2011 r. poz. 622).
 
-**Art. 92.** W okresie stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego z powodu COVID-19 wniosek o udzielenie lub zmianę zabezpieczenia w sprawach rozpoznawanych według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2021 r. poz. 1805, z późn. zm. ), sąd rozpoznaje w składzie jednego sędziego. Wniosek podlega rozpoznaniu na posiedzeniu niejawnym, o ile na podstawie całokształtu okoliczności sprawy sąd nie uzna za konieczne rozpoznania wniosku na rozprawie. Nie wyłącza to wydania postanowienia przez referendarza sądowego w sprawach, w których ustawa to dopuszcza.
+**Art. 92.** W okresie stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego z powodu COVID-19 wniosek o udzielenie lub zmianę zabezpieczenia w sprawach rozpoznawanych według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841), sąd rozpoznaje w składzie jednego sędziego. Wniosek podlega rozpoznaniu na posiedzeniu niejawnym, o ile na podstawie całokształtu okoliczności sprawy sąd nie uzna za konieczne rozpoznania wniosku na rozprawie. Nie wyłącza to wydania postanowienia przez referendarza sądowego w sprawach, w których ustawa to dopuszcza.
 
 **Art. 93.**
 
@@ -323,13 +325,13 @@ source: pdf
 
 **Art. 94.**
 
-1. Jeżeli ostatni dzień ważności Karty Polaka, o której mowa w art. 17 ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2019 r. poz. 1598 oraz z 2022 r. poz. 91), przypada w okresie stanu zagrożenia epidemicznego lub stanu epidemii, ogłoszonego w związku z zakażeniami wirusem SARS-CoV-2, okres ważności Karty Polaka ulega przedłużeniu do upływu 3 miesięcy po dniu odwołania tego ze stanów, który obowiązywał jako ostatni.
+1. Jeżeli ostatni dzień ważności Karty Polaka, o której mowa w art. 17 ustawy z dnia 7 września 2007 r. o Karcie Polaka (Dz. U. z 2023 r. poz. 192), przypada w okresie stanu zagrożenia epidemicznego lub stanu epidemii, ogłoszonego w związku z zakażeniami wirusem SARS-CoV-2, okres ważności Karty Polaka ulega przedłużeniu do upływu 3 miesięcy po dniu odwołania tego ze stanów, który obowiązywał jako ostatni.
 
 2. Jeżeli termin na złożenie wniosku o przedłużenie Karty Polaka, o którym mowa w art. 17 ustawy z dnia 7 września 2007 r. o Karcie Polaka, upływa w okresie stanu zagrożenia epidemicznego lub stanu epidemii ogłoszonego w związku z zakażeniami wirusem SARS-CoV-2, termin ten ulega przedłużeniu do upływu 3 miesięcy po dniu odwołania tego ze stanów, który obowiązywał jako ostatni.
 
 **Art. 95.**
 
-1. W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, od dnia ogłoszenia danego stanu, obowiązki wynikające z art. 38 oraz z art. 81 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2020 r. poz. 265, 285 i 464), mogą zostać zawieszone do czasu ustania przeszkód uniemożliwiających ich wykonanie.
+1. W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, od dnia ogłoszenia danego stanu, obowiązki wynikające z art. 38 oraz z art. 81 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2024 r. poz. 409), mogą zostać zawieszone do czasu ustania przeszkód uniemożliwiających ich wykonanie.
 
 2. Po odwołaniu stanu zagrożenia epidemicznego, w przypadku gdy nie zostanie ogłoszony stan epidemii albo po odwołaniu stanu epidemii, pracodawca jest obowiązany niezwłocznie podjąć wykonywanie zawieszonych obowiązków, o których mowa w ust. 1, i wykonać je w okresie nie dłuższym niż 30 dni od dnia odwołania danego stanu.
 
@@ -337,13 +339,13 @@ source: pdf
 
 4. W przypadku braku możliwości sporządzenia pierwszej oceny w służbie cywilnej, umowy o pracę osób podejmujących po raz pierwszy pracę w służbie cywilnej ulegają przedłużeniu do czasu ustania przeszkód uniemożliwiających dokonanie pierwszej oceny w służbie cywilnej, nie później niż do 90 dni od dnia, o którym mowa w ust. 2.
 
-**Art. 96.** W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii ogłoszonego z powodu COVID-19 bieg terminów, o których mowa w art. 85o ust. 1 i 4 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2021 r. poz. 1762 oraz z 2022 r. poz. 935, 1116, 1700 i 1730) nie rozpoczyna się, a rozpoczęty ulega zawieszeniu na ten okres.
+**Art. 96.** W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii ogłoszonego z powodu COVID-19 bieg terminów, o których mowa w art. 85o ust. 1 i 4 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2024 r. poz. 986 i 1871) nie rozpoczyna się, a rozpoczęty ulega zawieszeniu na ten okres.
 
 **Art. 96a.** W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii, rozmowa lub egzamin, o których mowa w art. 9b ust. 1 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, mogą być przeprowadzone w formie wideokonferencji przy wykorzystaniu narzędzi teleinformatycznych umożliwiających przesyłanie dźwięku i obrazu w czasie rzeczywistym.
 
 **Art. 97.**
 
-1. Operator pocztowy w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2022 r. poz. 896, 1933 i 2042) nie podejmuje próby doręczenia i nie zwraca nadawcy przesyłki pocztowej, której nie mógł doręczyć adresatowi poddanemu z powodu COVID-19 obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi. Nie dotyczy to przesyłki niedoręczalnej w rozumieniu art. 33 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
+1. Operator pocztowy w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2023 r. poz. 1640 oraz z 2024 r. poz. 467, 1222 i 1717) nie podejmuje próby doręczenia i nie zwraca nadawcy przesyłki pocztowej, której nie mógł doręczyć adresatowi poddanemu z powodu COVID-19 obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w przepisach o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi. Nie dotyczy to przesyłki niedoręczalnej w rozumieniu art. 33 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
 
 2. Po upływie okresu obowiązkowej kwarantanny, izolacji lub izolacji w warunkach domowych, operator pocztowy doręcza adresatowi, o którym mowa w ust. 1, przesyłki pocztowe na zasadach określonych w odrębnych przepisach.
 
@@ -471,6 +473,6 @@ source: pdf
 - **4)** art. 73 pkt 45, który wchodzi w życie z mocą od dnia 13 kwietnia 2020 r.;
 - **5)** art. 73 pkt 57 w zakresie dodawanego art. 15zzzzm – który wchodzi w życie z mocą od dnia 12 marca 2020 r.;
 - **6)** art. 73 pkt 20, 38, 39 i 41, które wchodzą w życie z mocą od dnia 1 kwietnia 2020 r.;
-- **7)** art. 73 pkt 68 w zakresie dodawanego art. 31zy 6 – który wchodzi w życie z mocą od dnia 14 marca 2020 r.
+- **7)** art. 73 pkt 68 w zakresie dodawanego art. 31zy – który wchodzi w życie z mocą od dnia 14 marca 2020 r.
 
 

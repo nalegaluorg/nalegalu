@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych
 
+*USTAWA z dnia 18 marca 2011 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2023 poz. 1223 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-25 |
 | Data wydania | 2023-06-28 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-11-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001223) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1223/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 18 marca 2011 r. o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych (Dz. U. z 2022 r. poz. 2258), z uwzględnieniem zmian wprowadzonych ustawą z dnia 9 marca 2023 r. o badaniach klinicznych produktów leczniczych stosowanych u ludzi (Dz. U. poz. 605) oraz zmian wynikających z przepisów ogłoszonych przed dniem 25 maja 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 93 ustawy z dnia 9 marca 2023 r. o badaniach klinicznych produktów leczniczych stosowanych u ludzi (Dz. U. poz. 605), który stanowi: „ Art. 93. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 15, art. 81 pkt 1 i 3, art. 88 pkt 1 w zakresie art. 2 pkt 5, pkt 2 w zakresie art. 15 ust. 1 pkt 7, pkt 4 lit. b oraz art. 91, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 87 pkt 2, który wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 18 marca 2011 r.
-o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych
 
 **Art. 1.** Ustawa określa zadania i zasady działania Prezesa Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych oraz Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych.
 
@@ -43,7 +40,9 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
 - **4)** badaniami klinicznymi, w tym badaniami klinicznymi weterynaryjnymi – w zakresie określonym ustawą z dnia 6 września 2001 r. – Prawo farmaceutyczne, przepisami o wyrobach medycznych oraz rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi oraz uchylenia dyrektywy 2001/20/WE (Dz. Urz. UE L 158 z 27.05.2014, str. 1, z późn. zm. );
 - **5)** wyrobami medycznymi, wyposażeniem wyrobów medycznych, systemami i zestawami zabiegowymi, produktami niemającymi przewidzianego zastosowania medycznego, w tym ich badaniami klinicznymi, bezpieczeństwem i wprowadzaniem do obrotu i do używania oraz nadzorem nad nimi w zakresie rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/745”;
 - **6)** wyrobami medycznymi do diagnostyki in vitro i wyposażeniem wyrobów medycznych do diagnostyki in vitro, w tym ich badaniami działania, bezpieczeństwem i wprowadzaniem do obrotu i do używania oraz nadzorem nad nimi, w zakresie rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/746”;
-- **7)** notyfikacją, zgodnie z art. 42 ust. 2, 5 i 8 rozporządzenia 2017/745 oraz zgodnie z art. 38 ust. 2, 5 i 8 rozporządzenia 2017/746.
+- **7)** notyfikacją, zgodnie z:
+    - **a)** art. 42 ust. 2, 5 i 8 rozporządzenia 2017/745, art. 38 ust. 2, 5 i 8 rozporządzenia 2017/746,
+    - **b)** przepisami rozdziału III sekcji 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2024/1689 z dnia 13 czerwca 2024 r. w sprawie ustanowienia zharmonizowanych przepisów dotyczących sztucznej inteligencji oraz zmiany rozporządzeń (WE) nr 300/2008, (UE) nr 167/2013, (UE) nr 168/2013, (UE) 2018/858, (UE) 2018/1139 i (UE) 2019/2144 oraz dyrektyw 2014/90/UE, (UE) 2016/797 i (UE) 2020/1828 (akt w sprawie sztucznej inteligencji) (Dz. Urz. UE L 2024/1689 z 12.07.2024) w zakresie wyrobów, o których mowa w art. 1 ust. 4 rozporządzenia 2017/745, oraz wyrobów, o których mowa w art. 1 ust. 2 rozporządzenia 2017/746, których elementem związanym z bezpieczeństwem jest system sztucznej inteligencji lub które same są takim systemem.
 
 1a. Prezes Urzędu jest centralnym organem administracji rządowej, który jest wyznaczony jako:
 
@@ -122,7 +121,7 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
 
 1. Do zadań Prezesa Urzędu należy:
 
-- **1)** prowadzenie postępowań i wykonywanie czynności w zakresie produktów leczniczych, w szczególności:
+- **1)** prowadzenie postępowań i wykonywanie czynności w zakresie produktów leczniczych, w szczególności: wykaz zawiera nazwę produktu leczniczego, jego postać, niezbędne informacje o składzie jakościowym, kategorię dostępności, wielkość opakowania, numer pozwolenia, numer GTIN zgodny z systemem GS1, nazwę podmiotu odpowiedzialnego za wprowadzenie produktu leczniczego do obrotu oraz nazwę i kraj wytwórcy, a w przypadku produktu leczniczego weterynaryjnego – także gatunki zwierząt, dla których jest przeznaczony,
     - **a)** wydawanie, w drodze decyzji, pozwoleń na dopuszczenie do obrotu produktu leczniczego,
     - **b)** udzielanie informacji dotyczących wymaganej dokumentacji i czynności w procesie dopuszczania do obrotu produktów leczniczych,
     - **c)** prowadzenie Rejestru Produktów Leczniczych Dopuszczonych do Obrotu na terytorium Rzeczypospolitej Polskiej oraz wydawanie decyzji o odmowie udostępnienia tego rejestru,
@@ -132,15 +131,15 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
     - **g)** zbieranie i ocena raportów okresowych o bezpieczeństwie stosowania produktów leczniczych oraz zbieranie informacji o działaniach niepożądanych produktu leczniczego, badanego produktu leczniczego, produktu leczniczego weterynaryjnego i badanego produktu leczniczego weterynaryjnego,
     - **h)** nadzór nad bezpieczeństwem stosowania produktów leczniczych i produktów leczniczych weterynaryjnych oraz monitorowanie bezpieczeństwa ich stosowania,
     - **i)** prowadzenie kontroli systemu monitorowania bezpieczeństwa stosowania produktów leczniczych,
-    - **j)** ogłaszanie w Dzienniku Urzędowym ministra właściwego do spraw zdrowia, co najmniej raz w roku, Urzędowego Wykazu Produktów Leczniczych Dopuszczonych do Obrotu na terytorium Rzeczypospolitej Polskiej z oddzielnym wykazem produktów leczniczych weterynaryjnych; wykaz zawiera nazwę produktu leczniczego, jego postać, niezbędne informacje o składzie jakościowym, kategorię dostępności, wielkość opakowania, numer pozwolenia, numer GTIN zgodny z systemem GS1, nazwę podmiotu odpowiedzialnego za wprowadzenie produktu leczniczego do obrotu oraz nazwę i kraj wytwórcy, a w przypadku produktu leczniczego weterynaryjnego – także gatunki zwierząt, dla których jest przeznaczony,
+    - **j)** ogłaszanie w Dzienniku Urzędowym ministra właściwego do spraw zdrowia, co najmniej raz w roku, Urzędowego Wykazu Produktów Leczniczych Dopuszczonych do Obrotu na terytorium Rzeczypospolitej Polskiej z oddzielnym wykazem produktów leczniczych weterynaryjnych;
     - **k)** zamieszczanie raz w miesiącu w Biuletynie Informacji Publicznej wykazu produktów leczniczych, które uzyskały pozwolenie na dopuszczenie do obrotu wydane przez Prezesa Urzędu; wykaz zawiera dane, o których mowa w lit. j,
     - **l)** prowadzenie rejestru wytwórców substancji czynnych, które mają zastosowanie przy wytwarzaniu produktów leczniczych weterynaryjnych mających właściwości anaboliczne, przeciwzakaźne, przeciwpasożytnicze, przeciwzapalne, hormonalne lub psychotropowe,
     - **m)** umożliwianie zgłaszania informacji o działaniach niepożądanych produktów leczniczych oraz gromadzenie i przetwarzanie tych spośród powziętych w ten sposób informacji, które przy zachowaniu należytej staranności można uznać za wiarygodne pod względem medycznym,
     - **n)** wdrożenie i prowadzenie dedykowanej strony internetowej, informującej o aspektach związanych z bezpieczeństwem stosowania produktów leczniczych w odniesieniu do produktów leczniczych, z wyłączeniem produktów leczniczych weterynaryjnych;
 
-- **2)** prowadzenie postępowań i wykonywanie czynności w zakresie produktów biobójczych, w szczególności: w sprawie udostępniania na rynku i stosowania produktów biobójczych (Dz. Urz. UE L 167 z 27.06.2012, str. 1), zwanego dalej „rozporządzeniem 528/2012”,
+- **2)** prowadzenie postępowań i wykonywanie czynności w zakresie produktów biobójczych, w szczególności: UE L 167 z 27.06.2012, str. 1), zwanego dalej „rozporządzeniem 528/2012”,
     - **a)** wydawanie, w drodze decyzji, pozwoleń krajowych,
-    - **b)** wydawanie, w drodze decyzji, pozwoleń na podstawie art. 26 rozporządzenia 528/2012 z dnia 22 maja 2012 r.
+    - **b)** wydawanie, w drodze decyzji, pozwoleń na podstawie art. 26 rozporządzenia 528/2012 z dnia 22 maja 2012 r. w sprawie udostępniania na rynku i stosowania produktów biobójczych (Dz. Urz.
     - **c)** wydawanie, w drodze decyzji, zezwoleń na handel równoległy,
     - **d)** wydawanie, w drodze decyzji, pozwoleń na obrót produktami biobójczymi,
     - **e)** prowadzenie Wykazu Produktów Biobójczych,
@@ -152,11 +151,11 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
     - **k)** udzielanie informacji dotyczących wymaganej dokumentacji i czynności w procesie dopuszczania do obrotu produktów biobójczych,
     - **l)** przekazywanie sprawozdania, o którym mowa w art. 65 ust. 3 rozporządzenia 528/2012;
 
-- **3)** prowadzenie postępowań i wykonywanie czynności w zakresie nadzoru nad wyrobami, bezpieczeństwa wyrobów oraz wprowadzania do obrotu i używania wyrobów, w szczególności:
+- **3)** prowadzenie postępowań i wykonywanie czynności w zakresie nadzoru nad wyrobami, bezpieczeństwa wyrobów oraz wprowadzania do obrotu i używania wyrobów, w szczególności: poz. 974), gromadzenie informacji o wyrobach, systemach i zestawach zabiegowych, o których mowa w art. 22 ust. 1 tej ustawy, oraz rejestracja producentów wyrobów na zamówienie, ich upoważnionych przedstawicieli oraz importerów, o których mowa w art. 23 ust. 1 tej ustawy, poz. 1003), w tym przekazywanie informacji o notyfikacji, o której mowa w art. 2 ust. 1 pkt 7 lit. b;
     - **a)** wydawanie decyzji w zakresie wyrobów,
     - **b)** gromadzenie danych pochodzących ze zgłoszeń i powiadomień dotyczących wyrobów,
     - **c)** weryfikacja wniosków zgodnie z art. 31 ust. 2 rozporządzenia 2017/745 oraz art. 28 ust. 2 rozporządzenia 2017/746 oraz wydawanie niepowtarzalnych numerów rejestracyjnych,
-    - **d)** prowadzenie wykazu dystrybutorów, o którym mowa w art. 21 ust. 1 ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U. poz. 974), gromadzenie informacji o wyrobach, systemach i zestawach zabiegowych, o których mowa w art. 22 ust. 1 tej ustawy, oraz rejestracja producentów wyrobów na zamówienie, ich upoważnionych przedstawicieli oraz importerów, o których mowa w art. 23 ust. 1 tej ustawy,
+    - **d)** prowadzenie wykazu dystrybutorów, o którym mowa w art. 21 ust. 1 ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U.
     - **e)** sprawowanie nadzoru nad wyrobami wytwarzanymi, wprowadzanymi i wprowadzonymi do obrotu, wprowadzonymi do używania lub przekazanymi do oceny działania na terytorium Rzeczypospolitej Polskiej,
     - **f)** wydawanie, w drodze decyzji, pozwolenia na wprowadzenie do obrotu lub do używania na terytorium Rzeczypospolitej Polskiej pojedynczych wyrobów, które są niezbędne do osiągnięcia koniecznych celów profilaktycznych, diagnostycznych lub terapeutycznych, a dla których nie zostały wykonane procedury oceny zgodności potwierdzające, że te wyroby spełniają odnoszące się do nich wymagania,
     - **g)** sprawowanie nadzoru nad poważnymi incydentami, w rozumieniu rozporządzenia 2017/745 albo rozporządzenia 2017/746, oraz działaniami z zakresu bezpieczeństwa wyrobów,
@@ -170,7 +169,8 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
     - **o)** wydawanie na wniosek jednostek notyfikowanych opinii na temat jakości i bezpieczeństwa substancji stanowiącej integralną część wyrobu, która stosowana oddzielnie byłaby produktem leczniczym,
     - **p)** wydawanie na wniosek jednostek notyfikowanych opinii, o których mowa w sekcji 5.4 załącznika IX do rozporządzenia 2017/745,
     - **q)** wydawanie na wniosek jednostek notyfikowanych opinii w sprawie odpowiedniości wyrobu do diagnostyki w terapii celowanej w odniesieniu do danego produktu leczniczego,
-    - **r)** wykonywanie czynności z zakresu nadzoru, wyznaczenia, notyfikacji oraz kontroli jednostek notyfikowanych;
+    - **r)** wykonywanie czynności z zakresu nadzoru, wyznaczenia, notyfikacji oraz kontroli jednostek notyfikowanych,
+    - **s)** współpraca z organem notyfikującym, o którym mowa w rozdziale 6 ustawy z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Dz. U.
 
 - **3a)** powoływanie ekspertów, o których mowa w art. 40 rozporządzenia 2017/745 i w art. 36 rozporządzenia 2017/746;
 - **4)** wydawanie opinii w przedmiocie niespełniania przez środek spożywczy wymagań produktu leczniczego, o której mowa w art. 31 ust. 2 ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2022 r. poz. 2132 oraz z 2023 r. poz. 588);
@@ -184,7 +184,7 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
 
 **Art. 4a.**
 
-- **8)** 1. Do zadań Prezesa Urzędu należy również udzielanie porady naukowej w zakresie prowadzenia testów i badań niezbędnych do wykazania jakości, bezpieczeństwa lub skuteczności produktów leczniczych stosowanych u ludzi dotyczącej aspektów jakościowych, klinicznych, nieklinicznych, nadzoru nad bezpieczeństwem stosowania produktu leczniczego lub zagadnień metodologicznych w zakresie prowadzonych lub planowanych badań, zwanej dalej „poradą naukową”.
+1. Do zadań Prezesa Urzędu należy również udzielanie porady naukowej w zakresie prowadzenia testów i badań niezbędnych do wykazania jakości, bezpieczeństwa lub skuteczności produktów leczniczych stosowanych u ludzi dotyczącej aspektów jakościowych, klinicznych, nieklinicznych, nadzoru nad bezpieczeństwem stosowania produktu leczniczego lub zagadnień metodologicznych w zakresie prowadzonych lub planowanych badań, zwanej dalej „poradą naukową”.
 
 2. Prezes Urzędu odmawia udzielenia porady naukowej, jeżeli:
 
@@ -407,7 +407,8 @@ o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów
 
 **Art. 9b.**
 
-- **11)** 1. Osoby, o których mowa w art. 9 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi oraz uchylenia dyrektywy 2001/20/WE, składają oświadczenie zawierające informację o niepodleganiu niepożądanym wpływom oraz niezależności od sponsora i od badaczy biorących udział w badaniu oraz od osób fizycznych lub prawnych finansujących dane badanie kliniczne produktu leczniczego. Osoby, o których mowa w zdaniu pierwszym, nie mogą:
+1. Osoby, o których mowa w art. 9 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi oraz uchylenia dyrektywy 2001/20/WE, składają oświadczenie zawierające informację o niepodleganiu niepożądanym wpływom oraz niezależności od sponsora i od badaczy biorących udział w badaniu oraz od osób fizycznych lub prawnych finansujących dane badanie kliniczne produktu leczniczego. Osoby, o których mowa w zdaniu pierwszym, nie mogą:
+
 - **1)** wykonywać działalności gospodarczej lub być członkami organów spółek handlowych lub przedstawicielami przedsiębiorców wykonujących działalność gospodarczą, w zakresie prowadzenia badań klinicznych, z wyłączeniem pełnienia roli badacza oraz roli badacza będącego sponsorem badania niekomercyjnego;
 - **2)** być członkami organów spółdzielni, stowarzyszeń lub fundacji wykonujących działalność, o której mowa w pkt 1;
 - **3)** posiadać akcji lub udziałów w spółkach handlowych wykonujących działalność, o której mowa w pkt 1, oraz udziałów w spółdzielniach wykonujących działalność, o której mowa w pkt 1;

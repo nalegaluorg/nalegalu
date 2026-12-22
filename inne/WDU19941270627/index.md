@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
-| Data ogłoszenia | 1994-10-26 |
+| Data ogłoszenia | 1994-10-27 |
 | Data wydania | 1994-12-02 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941270627) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1994/627/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -519,11 +519,7 @@ source: pdf
 - **1846)** oraz inwestycji realizowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2 i 3 tej ustawy, a także zadań wynikających z planu finansowego Funduszu;
 - **2)** spłatę zobowiązań z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji.
 
-2. Za zobowiązania Banku Gospodarstwa Krajowego, o których mowa w ust. 1, z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z tym że wymogu, o którym mowa w art. 7 ust. 2 pkt 2 tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, nie stosuje się.
-
-3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.
-
-4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach określonych przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy.
+2. Za zobowiązania Banku Gospodarstwa Krajowego, o których mowa w ust. 1, z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z tym że wymogu, o którym mowa w [art. 7 ust. 2 pkt 2] <art. 7 ust. 2 pkt 1> tej ustawy, w zakresie, w jakim wymaga się, aby środki przeznaczone na spłatę kredytu pochodziły ze źródeł innych niż budżet państwa, nie stosuje się. [3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.] <3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych oraz obowiązku ustanawiania zabezpieczeń.> [4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji na zasadach określonych przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy.]
 
 5. Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może umorzyć wierzytelność w całości lub części.
 
@@ -591,11 +587,9 @@ source: pdf
 
 1. Wypłaty ze środków Funduszu wynikające z umowy o budowę i eksploatację albo wyłącznie eksploatację autostrady mogą być gwarantowane i poręczane przez Skarb Państwa.
 
-2. Do gwarancji i poręczeń, o których mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem art. 2a ust. 1, art. 2b, art. 31, art. 44, art. 44a, art. 44b, art. 46 i art. 47.
+2. Do gwarancji i poręczeń, o których mowa w ust. 1, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyjątkiem [art. 2a ust. 1, art. 2b, art. 31, art. 44, art. 44a, art. 44b, art. 46 i art. 47] <art. 2a ust. 1, art. 2b, art. 31, art. 43 ust. 1, 6 i 7, art. 43b, art. 44–44b, art. 46 i art. 47>.
 
-3. Gwarancje i poręczenia, o których mowa w ust. 1, są udzielane przez Radę Ministrów na wniosek ministra właściwego do spraw finansów publicznych uzgodniony z ministrem właściwym do spraw transportu.
-
-4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umów poręczenia lub gwarancji, o których mowa w ust. 1, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.
+3. Gwarancje i poręczenia, o których mowa w ust. 1, są udzielane przez Radę Ministrów na wniosek ministra właściwego do spraw finansów publicznych uzgodniony z ministrem właściwym do spraw transportu. [4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umów poręczenia lub gwarancji, o których mowa w ust. 1, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.]
 
 5. Jeżeli odzyskanie wierzytelności Skarbu Państwa, powstałych z tytułu udzielonego poręczenia lub gwarancji, nie jest możliwe, Rada Ministrów, na wniosek ministra właściwego do spraw finansów publicznych, może umorzyć wierzytelność w całości lub części.
 

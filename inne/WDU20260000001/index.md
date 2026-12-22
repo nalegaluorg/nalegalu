@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo atomowe
+# Prawo atomowe
+
+*USTAWA z dnia 29 listopada 2000 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-07 |
 | Data wydania | 2026-01-02 |
-| Ostatnia zmiana | 2026-01-05 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000001) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/1/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2024 r. poz. 1277), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 27 listopada 2024 r. o zmianie ustawy o Centrum Medycznym Kształcenia Podyplomowego oraz niektórych innych ustaw (Dz. U. poz. 1897),
-2) ustawą z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907) oraz zmian wynikających z przepisów ogłoszonych przed dniem 3 listopada 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 41 ustawy z dnia 27 listopada 2024 r. o zmianie ustawy o Centrum Medycznym Kształcenia Podyplomowego oraz niektórych innych ustaw (Dz. U. poz. 1897), który stanowi: „ Art. 41. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r., z wyjątkiem: 1) art. 12, art. 15, art. 19 i art. 40, które wchodzą w życie z dniem 30 grudnia 2024 r.; 2) art. 9 pkt 14 i 15 oraz art. 28 ust. 5 i 6, które wchodzą w życie z dniem 16 stycznia 2025 r.; 3) art. 2 pkt 3 i 4 oraz art. 35, które wchodzą w życie z dniem 1 września 2025 r.; 4) art. 9 pkt 7 lit. b–e i pkt 9, które wchodzą w życie z dniem 1 stycznia 2027 r.”;
-2) art. 212 ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907), który stanowi: „ Art. 212. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r., z wyjątkiem: 1) art. 16, art. 156, art. 198 i art. 199, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 76 ust. 5 i art. 78 ust. 2, które wchodzą w życie po upływie roku od dnia ogłoszenia; 3) art. 11 ust. 3 pkt 3, art. 45–48, art. 189 oraz art. 211, które wchodzą w życie z dniem 1 stycznia 2026 r.; 4) art. 187, który wchodzi w życie z dniem 1 stycznia 2027 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 29 listopada 2000 r.
-Prawo atomowe
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -165,6 +158,7 @@ Prawo atomowe
 - **50)** urządzenia radiologiczne – źródła promieniowania jonizującego lub urządzenia służące do detekcji promieniowania jonizującego, wykorzystywane do celów leczniczych lub diagnostycznych; 50 ) uszczerbek na zdrowiu – możliwe do klinicznego zaobserwowania u osób lub ich potomstwa szkodliwe skutki, które pojawiają się natychmiast albo z opóźnieniem; w przypadku skutków pojawiających się z opóźnieniem zakłada się prawdopodobieństwo, a nie pewność ich wystąpienia;
 - **50a)** warunki awaryjne – odchylenia od normalnej eksploatacji obiektu jądrowego poważniejsze niż przewidywane zdarzenia eksploatacyjne;
 - **50b)** warunki projektowe – warunki występujące przy normalnej eksploatacji obiektu jądrowego, przewidywanych zdarzeniach eksploatacyjnych i podczas awarii projektowych, uwzględnione w projekcie obiektu jądrowego, zgodnie z ustalonymi kryteriami projektowania i przy zachowawczym podejściu;
+- **50c)** wstępne roboty budowlane przy obiekcie energetyki jądrowej – wstępne roboty budowlane przy obiekcie energetyki jądrowej, o których mowa w art. 17a ust. 1 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156 oraz z 2026 r. poz. 1097);
 - **51)** wypalone paliwo jądrowe – paliwo jądrowe, które zostało napromieniowane w rdzeniu reaktora oraz na stałe usunięte z rdzenia;
 - **51a)** wyprzedzające działania interwencyjne – działania interwencyjne podejmowane przed uwolnieniem substancji promieniotwórczej lub krótko po tym uwolnieniu, lub przed wystąpieniem narażenia, w celu uniknięcia lub ograniczenia wystąpienia poważnych skutków deterministycznych zdarzenia radiacyjnego, na podstawie oceny aktualnego stanu i prognozy rozwoju sytuacji awaryjnej;
 - **51b)** wyrób powszechnego użytku – przyrząd lub przedmiot:
@@ -201,9 +195,9 @@ Prawo atomowe
 - **9)** produkowaniu, instalowaniu, stosowaniu lub obsłudze urządzeń zawierających źródła promieniotwórcze lub obrocie tymi urządzeniami,
 - **10)** uruchamianiu lub stosowaniu urządzeń wytwarzających promieniowanie jonizujące,
 - **11)** uruchamianiu pracowni, w których mają być stosowane źródła promieniowania jonizującego, w szczególności pracowni rentgenowskich lub medycznych pracowni rentgenowskich,
-- **12)** zamierzonym dodawaniu substancji promieniotwórczych w procesie produkcyjnym:
+- **12)** zamierzonym dodawaniu substancji promieniotwórczych w procesie produkcyjnym: zm. ), a także produktów wymienionych w załączniku XVI do tego rozporządzenia, oraz wyrobów medycznych do diagnostyki in vitro i wyposażenia wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. ),
     - **a)** wyrobów powszechnego użytku,
-    - **b)** wyrobów medycznych i wyposażenia wyrobów medycznych, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm. ), a także produktów wymienionych w załączniku XVI do tego rozporządzenia, oraz wyrobów medycznych do diagnostyki in vitro i wyposażenia wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. ),
+    - **b)** wyrobów medycznych i wyposażenia wyrobów medycznych, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn.
 
 - **13)** obrocie wyrobami lub wyposażeniem, o których mowa w pkt 12,
 - **14)** przywozie na terytorium Rzeczypospolitej Polskiej lub wywozie z tego terytorium wyrobów lub wyposażenia, o których mowa w pkt 12,
@@ -395,8 +389,8 @@ Prawo atomowe
 
 **Art. 6.** Rada Ministrów określi, w drodze rozporządzenia:
 
-- **1)** przypadki, w których:
-    - **a)** wykonywanie działalności związanej z narażeniem, o której mowa w art. 4 ust. 1, nie wymaga uzyskania zezwolenia, dokonania zgłoszenia albo dokonania powiadomienia,
+- **1)** przypadki, w których: 4 ust. 1, nie wymaga uzyskania zezwolenia, dokonania zgłoszenia albo dokonania powiadomienia,
+    - **a)** wykonywanie działalności związanej z narażeniem, o której mowa w art.
     - **b)** działalność związana z narażeniem, o której mowa w art. 4 ust. 1, może być wykonywana na podstawie zgłoszenia,
     - **c)** działalność związana z narażeniem, o której mowa w art. 4 ust. 1, może być wykonywana na podstawie powiadomienia – ustalając graniczne wartości aktywności całkowitej lub stężenia promieniotwórczego izotopów promieniotwórczych jako kryteria zwolnienia z obowiązku uzyskania zezwolenia, dokonania zgłoszenia albo dokonania powiadomienia, kierując się koniecznością zapewnienia odpowiedniej ochrony radiologicznej pracownikom i osobom z ogółu ludności, a także mając na względzie zagrożenie, jakie potencjalnie może wiązać się z wykonywaniem danej działalności;
 
@@ -1477,9 +1471,9 @@ Prawo atomowe
 
 - **1)** posiada tytuł zawodowy magistra lub równorzędny uzyskany po ukończeniu studiów na kierunku fizyki, biofizyki, fizyki medycznej, fizyki technicznej lub inżynierii biomedycznej oraz
 - **2)** wykonywał nie krócej niż 2 lata w okresie ostatnich 3 lat czynności zawodowe w dziedzinie medycyny nuklearnej, oraz
-- **3)** ukończył:
+- **3)** ukończył: o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia.
     - **a)** kurs fizyka medycznego w zakresie medycyny nuklearnej, zgodny z programem opracowanym przez Centrum Medycznego Kształcenia Podyplomowego w porozumieniu z konsultantem krajowym w dziedzinie fizyki medycznej oraz konsultantem krajowym w dziedzinie medycyny nuklearnej, lub
-    - **b)** moduł ogólny i moduł z medycyny nuklearnej, zgodne z programem szkolenia specjalizacyjnego prowadzonego przez jednostkę posiadającą akredytację do prowadzenia szkolenia specjalizacyjnego w dziedzinie fizyki medycznej w rozumieniu przepisów ustawy z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia.
+    - **b)** moduł ogólny i moduł z medycyny nuklearnej, zgodne z programem szkolenia specjalizacyjnego prowadzonego przez jednostkę posiadającą akredytację do prowadzenia szkolenia specjalizacyjnego w dziedzinie fizyki medycznej w rozumieniu przepisów ustawy z dnia 24 lutego 2017 r.
 
 9. Zadania określone w ust. 3 w zakresie rentgenodiagnostyki lub radiologii zabiegowej wykonuje w jednostce ochrony zdrowia specjalista w dziedzinie fizyki medycznej lub osoba dopuszczona przez kierownika jednostki ochrony zdrowia do wykonywania tych zadań, zwana dalej „fizykiem medycznym w zakresie rentgenodiagnostyki i radiologii zabiegowej”.
 
@@ -1487,9 +1481,9 @@ Prawo atomowe
 
 - **1)** posiada tytuł zawodowy magistra lub równorzędny uzyskany po ukończeniu studiów na kierunku fizyki, biofizyki, fizyki medycznej, fizyki technicznej lub inżynierii biomedycznej oraz
 - **2)** wykonywał nie krócej niż 2 lata w okresie ostatnich 3 lat czynności zawodowe w dziedzinie rentgenodiagnostyki lub radiologii zabiegowej, oraz
-- **3)** ukończył:
+- **3)** ukończył: o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia.
     - **a)** kurs fizyka medycznego w zakresie rentgenodiagnostyki i radiologii zabiegowej, zgodny z programem opracowanym przez Centrum Medycznego Kształcenia Podyplomowego w porozumieniu z konsultantem krajowym w dziedzinie fizyki medycznej oraz konsultantem krajowym w dziedzinie radiologii i diagnostyki obrazowej, lub
-    - **b)** moduł ogólny i moduł z diagnostyki obrazowej, zgodne z programem szkolenia specjalizacyjnego prowadzonego przez jednostkę posiadającą akredytację do prowadzenia szkolenia specjalizacyjnego w dziedzinie fizyki medycznej w rozumieniu przepisów ustawy z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia.
+    - **b)** moduł ogólny i moduł z diagnostyki obrazowej, zgodne z programem szkolenia specjalizacyjnego prowadzonego przez jednostkę posiadającą akredytację do prowadzenia szkolenia specjalizacyjnego w dziedzinie fizyki medycznej w rozumieniu przepisów ustawy z dnia 24 lutego 2017 r.
 
 11. Przepisu ust. 9 nie stosuje się do jednostki ochrony zdrowia, jeżeli z dokumentacji żadnej procedury szczegółowej, na podstawie której w jednostce ochrony zdrowia są wykonywane badania diagnostyczne lub zabiegi, nie wynika, że badanie diagnostyczne lub zabieg wiąże się albo może się wiązać z istotnym z punktu widzenia ochrony radiologicznej narażeniem pacjenta.
 
@@ -1959,7 +1953,9 @@ Prawo atomowe
     - **e)** od 3 do 5 osób spośród kandydatów wskazanych przez samorząd zawodowy lekarzy i lekarzy dentystów,
     - **f)** od 2 do 10 osób spośród kandydatów wskazanych przez towarzystwo naukowe, którego statutowa działalność wiąże się ze stosowaniem promieniowania jonizującego w celach medycznych, odpowiednio do zakresu, o którym mowa w ust. 1.
 
-4. Minister właściwy do spraw zdrowia powołuje członków komisji procedur i audytów, o których mowa w ust. 3 pkt 2, mając na względzie sprawność prac komisji oraz konieczność zapewnienia udziału w składach poszczególnych komisji wyłącznie osób posiadających wiedzę lub doświadczenie w zakresie stosowania promieniowania jonizującego w celach medycznych, odpowiednio do zakresu, o którym mowa w ust. 1.
+4. Minister właściwy do spraw zdrowia powołuje członków komisji procedur i audytów, o których mowa w ust. 3 pkt 2, mając na względzie sprawność prac komisji oraz konieczność zapewnienia udziału w składach poszczególnych komisji wyłącznie osób posiadających wiedzę lub doświadczenie w zakresie stosowania promieniowania jonizującego w celach medycznych, odpowiednio do zakresu, o którym mowa w ust.
+
+1.
 
 5. Minister właściwy do spraw zdrowia odwołuje członków komisji procedur i audytów. W przypadku przedstawicieli ministra właściwego do spraw wewnętrznych i Ministra Obrony Narodowej odwołanie następuje po uzyskaniu pozytywnej opinii właściwego ministra.
 
@@ -2134,8 +2130,9 @@ Prawo atomowe
 
 **Art. 33z.**
 
-1. Eksperyment medyczny, badanie kliniczne produktu leczniczego i badanie kliniczne lub badanie działania wyrobu, o którym mowa w art. 4 ust. 1 pkt 12 lit. b, związane z ekspozycją medyczną, poza wymaganiami określonymi w przepisach ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i 1897 oraz z 2025 r. poz. 619, 769 i 1301) lub ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne albo ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U. z 2024 r. poz. 1620), mogą być przeprowadzone, jeżeli:
+1. Eksperyment medyczny, badanie kliniczne produktu leczniczego i badanie kliniczne lub badanie działania wyrobu, o którym mowa w art. 4 ust. 1 pkt 12 lit. b, związane z ekspozycją medyczną, poza wymaganiami określonymi w przepisach ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i 1897 oraz z 2025 r. poz. 619, 769 i
 
+- **1301)** lub ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne albo ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U. z 2024 r. poz. 1620), mogą być przeprowadzone, jeżeli:
 - **1)** oczekiwane potencjalne korzyści przewyższają niepożądane skutki napromienienia dla osób poddawanych ekspozycji medycznej;
 - **2)** ustalono ograniczniki dawek (limity użytkowe dawek) dla osób, w odniesieniu do których nie oczekuje się bezpośredniej korzyści medycznej wynikającej z ekspozycji medycznej;
 - **3)** weźmie w nich udział jak najmniejsza liczba osób, przy możliwie małych dawkach promieniowania jonizującego lub małych aktywnościach produktów radiofarmaceutycznych, zapewniających uzyskanie oczekiwanej informacji klinicznej lub oczekiwanego efektu terapeutycznego na założonym poziomie prawdopodobieństwa znamienności statystycznej;
@@ -2582,6 +2579,64 @@ Prawo atomowe
 
 4. Wykonawcy oraz dostawcy systemów oraz elementów konstrukcji i wyposażenia obiektu jądrowego, a także wykonawcy prac wykonywanych przy budowie i wyposażeniu obiektu jądrowego, posiadają wdrożone odpowiednie systemy jakości prowadzonych prac.
 
+**Art. 36l.**
+
+1. Przed złożeniem wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących inwestor może zwrócić się do Prezesa Agencji z wnioskiem o wydanie zezwolenia w zakresie bezpieczeństwa jądrowego i ochrony radiologicznej na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, zwanego dalej „zezwoleniem na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej”.
+
+2. Wniosek o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, zawiera:
+
+- **1)** oznaczenie jednostki organizacyjnej ubiegającej się o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, jej siedzibę i adres;
+- **2)** w przypadku przedsiębiorców – numer identyfikacji podatkowej (NIP), o ile taki numer posiada;
+- **3)** opis zakresu i miejsca wykonywania wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+3. Do wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, dołącza się dokumenty określone w załączniku nr 7 do ustawy.
+
+4. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej wydaje się po stwierdzeniu, że:
+
+- **1)** występująca o nie jednostka organizacyjna zapewni bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną oraz zabezpieczenia materiałów jądrowych;
+- **2)** występująca o nie jednostka organizacyjna posiada środki finansowe niezbędne do przeprowadzenia wstępnych robót budowlanych przy obiekcie energetyki jądrowej w sposób zapewniający bezpieczeństwo jądrowe, ochronę radiologiczną oraz ochronę fizyczną lub posiada możliwość pozyskania tych środków;
+- **3)** czynności związane z realizacją wstępnych robót budowlanych przy obiekcie energetyki jądrowej będą wykonywane przez osoby posiadające niezbędne kwalifikacje, umiejętności i doświadczenie;
+- **4)** lokalizacja obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących umożliwi zapewnienie bezpieczeństwa jądrowego, ochrony radiologicznej i ochrony fizycznej podczas budowy, rozruchu, eksploatacji i likwidacji tego obiektu, a także przeprowadzenie sprawnego postępowania awaryjnego w przypadku wystąpienia zdarzenia radiacyjnego;
+- **5)** zakres wstępnych robót budowlanych przy obiekcie energetyki jądrowej określony we wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej jest zgodny z art. 17a ust. 1 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
+- **6)** wstępne roboty budowlane przy obiekcie energetyki jądrowej będą prowadzone w sposób zapewniający bezpieczeństwo jądrowe i ochronę radiologiczną.
+
+5. Prezes Agencji rozpatruje wniosek o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, po uiszczeniu przez wnioskodawcę opłaty w wysokości 1 500 000 zł.
+
+6. Opłata, o której mowa w ust. 5, stanowi dochód budżetu państwa i jest wnoszona na rachunek Państwowej Agencji Atomistyki.
+
+7. Do zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy art. 5 ust. 1b–2, 7, 7a, 7c, 9, 11–13 i 15, art. 36d ust. 2a, art. 39e ust. 1–2e, art. 39i ust. 1 oraz art. 39ia stosuje się odpowiednio.
+
+8. Prezes Agencji przed wydaniem decyzji w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej zasięga opinii Szefa Agencji Bezpieczeństwa Wewnętrznego w zakresie projektu systemu ochrony fizycznej, o którym mowa w załączniku nr 7 do ustawy.
+
+9. Szef Agencji Bezpieczeństwa Wewnętrznego wydaje opinię, o której mowa w ust. 8, w terminie 30 dni od dnia otrzymania wystąpienia o jej wydanie. Opinia nie wymaga formy postanowienia i nie podlega zaskarżeniu. Szef Agencji Bezpieczeństwa Wewnętrznego może odstąpić od uzasadnienia opinii ze względu na interes bezpieczeństwa państwa lub porządek publiczny. Szef Agencji Bezpieczeństwa Wewnętrznego wydaje pozytywną opinię, jeżeli projektowany system ochrony fizycznej zapewni odpowiedni poziom zabezpieczenia z uwagi na bezpieczeństwo państwa.
+
+10. Prezes Agencji po przeprowadzonej ocenie dokumentacji dołączonej do wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, oraz po uzyskaniu pozytywnej opinii, o której mowa w ust. 8, wydaje decyzję w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej w terminie 9 miesięcy od dnia złożenia wniosku wraz z wymaganymi dokumentami.
+
+11. Do zmiany decyzji w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy ust. 9 i art. 5 ust. 1b–2, 7, 7a, 7c, 9, 11–13 i 15 oraz art. 39e ust. 1–2e stosuje się odpowiednio.
+
+12. Stroną postępowania w sprawie wydania zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej lub jego zmiany jest wyłącznie inwestor.
+
+13. W postępowaniu w sprawie wydania zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy art. 39d stosuje się odpowiednio, przy czym ogłoszeniu podlega skrócony raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której dotyczy wniosek o wydanie zezwolenia. Termin składania uwag, o którym mowa w art. 39d ust. 1 pkt 3, wynosi 14 dni.
+
+14. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej zawiera, jeżeli jest to niezbędne, określenie warunków wykonywania działalności objętej tym zezwoleniem.
+
+15. Jeżeli w toku wykonywania wstępnych robót budowlanych przy obiekcie energetyki jądrowej powstanie konieczność dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, odstępstwo takie wymaga:
+
+- **1)** uzyskania zgody Prezesa Agencji – w przypadku gdy odstępstwo jest istotne, to znaczy ma wpływ na bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną lub zabezpieczenia materiałów jądrowych;
+- **2)** uprzedniego poinformowania Prezesa Agencji – w przypadku gdy odstępstwo nie ma wpływu na bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną lub zabezpieczenia materiałów jądrowych.
+
+16. Prezes Agencji może określić w zgodzie, o której mowa w ust. 15 pkt 1, warunki, na jakich można dokonać odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+17. W przypadku niewystąpienia o zgodę, o której mowa w ust. 15 pkt 1, Prezes Agencji, kierując się względami bezpieczeństwa jądrowego, ochrony radiologicznej, ochrony fizycznej lub zabezpieczenia materiałów jądrowych, może w drodze decyzji administracyjnej zakazać dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+18. W przypadku niepoinformowania Prezesa Agencji o odstępstwie, o którym mowa w ust. 15 pkt 2, Prezes Agencji, kierując się względami bezpieczeństwa jądrowego, ochrony radiologicznej, ochrony fizycznej lub zabezpieczenia materiałów jądrowych, może w drodze decyzji administracyjnej zakazać dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej albo nakazać przywrócenie stanu wstępnych robót budowlanych przy obiekcie energetyki jądrowej do stanu sprzed dokonania odstępstwa.
+
+19. Prezes Agencji sprawuje nadzór i kontrolę w zakresie bezpieczeństwa jądrowego i ochrony radiologicznej nad wykonywaniem wstępnych robót budowlanych przy obiekcie energetyki jądrowej na zasadach określonych w rozdziale 9, dotyczących nadzoru i kontroli nad obiektami jądrowymi.
+
+20. Kontrola wykonawców prac prowadzonych w ramach wstępnych robót budowlanych przy obiekcie energetyki jądrowej odbywa się na zasadach określonych w art. 37.
+
+21. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz zgoda, o której mowa w ust. 15 pkt 1, podlegają natychmiastowemu wykonaniu.
+
 **Art. 37.**
 
 1. Organy dozoru jądrowego oraz w zakresie swoich kompetencji inne organy, o których mowa w art. 66 ust. 3, mogą kontrolować wykonawców i dostawców systemów oraz elementów konstrukcji i wyposażenia obiektu jądrowego, a także wykonawców prac prowadzonych przy budowie, wyposażeniu, rozruchu, eksploatacji i likwidacji obiektu jądrowego w zakresie systemów, elementów i prac istotnych ze względu na bezpieczeństwo jądrowe i ochronę radiologiczną oraz bezpieczne funkcjonowanie urządzeń, o których mowa w przepisach wykonawczych wydanych na podstawie art. 5 ust. 4 ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym.
@@ -2721,9 +2776,7 @@ Prawo atomowe
 
 5. Kierownik jednostki organizacyjnej, która otrzymała zezwolenie na eksploatację lub likwidację elektrowni jądrowej, dokonuje wypłaty środków z funduszu likwidacyjnego po uzyskaniu pozytywnej opinii ministra właściwego do spraw gospodarki surowcami energetycznymi.
 
-6. Kierownik jednostki, która otrzymała zezwolenie na eksploatację lub likwidację elektrowni jądrowej, w terminie do
-
-20. dnia miesiąca następującego po kwartale, którego dotyczy opłata, przedstawia ministrowi właściwemu do spraw gospodarki surowcami energetycznymi kwartalne sprawozdanie o wysokości wpłat dokonanych na fundusz likwidacyjny oraz o ilości wyprodukowanych w tym kwartale megawatogodzin energii elektrycznej.
+6. Kierownik jednostki, która otrzymała zezwolenie na eksploatację lub likwidację elektrowni jądrowej, w terminie do 20. dnia miesiąca następującego po kwartale, którego dotyczy opłata, przedstawia ministrowi właściwemu do spraw gospodarki surowcami energetycznymi kwartalne sprawozdanie o wysokości wpłat dokonanych na fundusz likwidacyjny oraz o ilości wyprodukowanych w tym kwartale megawatogodzin energii elektrycznej.
 
 7. Jeżeli opóźnienie w dokonaniu wpłaty, o której mowa w ust. 1, wynosi co najmniej 12 miesięcy, minister właściwy do spraw gospodarki surowcami energetycznymi składa do Prezesa Agencji wniosek o wydanie nakazu zawieszenia eksploatacji elektrowni jądrowej.
 
@@ -2733,7 +2786,7 @@ Prawo atomowe
 
 9. Rada Ministrów określi, w drodze rozporządzenia, wzór kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny, kierując się koniecznością zapewnienia rzetelnej informacji o wysokości należnej i dokonanej wpłaty na fundusz likwidacyjny.
 
-**Art. 38e.** W postępowaniach, o których mowa w art. 37 ust. 5 i 6, art. 37b, art. 37c ust. 3 i 4, art. 37d, art. 37e ust. 8, art. 38b ust. 2, art. 38c ust. 1 i art. 38d ust. 7, przepisu art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769) nie stosuje się.
+**Art. 38e.** W postępowaniach, o których mowa w art. 36l, art. 37 ust. 5 i 6, art. 37b, art. 37c ust. 3 i 4, art. 37d, art. 37e ust. 8, art. 38b ust. 2, art. 38c ust. 1 i art. 38d ust. 7, przepisu art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) nie stosuje się.
 
 **Art. 38f.** Do wydawania zezwoleń na wykonywanie działalności, o której mowa w art. 4 ust. 1 pkt 2, stosuje się przepisy niniejszego rozdziału i rozdziału 2, z wyjątkiem art. 5 ust. 5a–5d.
 
@@ -2879,7 +2932,8 @@ Prawo atomowe
 
 1. Przed wystąpieniem z wnioskiem o wydanie zezwolenia na budowę obiektu jądrowego wnioskodawca jest obowiązany uzyskać:
 
-- **1)** decyzję o środowiskowych uwarunkowaniach inwestycji, na zasadach określonych w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940).
+- **1)** decyzję o środowiskowych uwarunkowaniach inwestycji, na zasadach określonych w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i
+- **1940)** .
 - **2)** (uchylony)
 
 2. (uchylony)
@@ -2900,9 +2954,9 @@ Prawo atomowe
 
 2. Zezwolenie na budowę obiektu jądrowego może być przedłożone przez inwestora w trakcie trwania postępowania o wydanie pozwolenia na budowę.
 
-3. Do postępowania o wydanie pozwolenia na budowę, o którym mowa w ust. 1, przepisu art. 32 ust. 1 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane nie stosuje się.
+3. (uchylony)
 
-**Art. 39ka.** Prezes Agencji, wszczynając postępowanie o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156), niezwłocznie zawiadamia o tym organ wydający pozwolenie na budowę, dołączając do zawiadomienia kopię wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej stanowiącego podstawę wszczęcia postępowania, wraz z kopią dokumentów dołączonych do tego wniosku. Przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
+**Art. 39ka.** Prezes Agencji, wszczynając postępowanie o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących, niezwłocznie zawiadamia o tym organ wydający pozwolenie na budowę, dołączając do zawiadomienia kopię wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej stanowiącego podstawę wszczęcia postępowania, wraz z kopią dokumentów dołączonych do tego wniosku. Przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
 #### Rozdział 4a Informacja społeczna w zakresie obiektów energetyki jądrowej
 
@@ -3243,7 +3297,9 @@ Prawo atomowe
 
 3. Szef Agencji Bezpieczeństwa Wewnętrznego, w celu wydania opinii, o której mowa w ust. 1, może zażądać od wnioskodawcy przekazania dodatkowych wyjaśnień lub dokumentów dla wyjaśnienia okoliczności związanych z przedmiotem wniosku.
 
-4. Organy administracji rządowej, organy państwowe, organy jednostek samorządu terytorialnego oraz przedsiębiorcy prowadzący działalność w zakresie użyteczności publicznej, na żądanie Szefa Agencji Bezpieczeństwa Wewnętrznego, udzielają informacji w zakresie niezbędnym do wydania opinii, o której mowa w ust. 1.
+4. Organy administracji rządowej, organy państwowe, organy jednostek samorządu terytorialnego oraz przedsiębiorcy prowadzący działalność w zakresie użyteczności publicznej, na żądanie Szefa Agencji Bezpieczeństwa Wewnętrznego, udzielają informacji w zakresie niezbędnym do wydania opinii, o której mowa w ust.
+
+1.
 
 5. Opinię, o której mowa w ust. 1, Szef Agencji Bezpieczeństwa Wewnętrznego przekazuje w terminie 30 dni od dnia doręczenia wniosku o opinię.
 
@@ -3320,7 +3376,7 @@ Prawo atomowe
 - **4)** dołączyć do źródła dokument zawierający numer identyfikacyjny źródła, wskazujący, że zostało ono oznaczone w sposób określony w pkt 1–3, oraz potwierdzający czytelność tego oznaczenia;
 - **5)** wraz ze źródłem dostarczyć jednostce organizacyjnej będącej odbiorcą źródła fotografie źródła i pojemnika źródła tych samych typów.
 
-2. Kierownik jednostki organizacyjnej, która dostarcza lub udostępnia innej jednostce organizacyjnej źródło wysokoaktywne przywożone spoza terytorium Unii Europejskiej, ma obowiązek zapewnić, że dostarczone źródło posiada nadany przez wytwórcę niepowtarzalny numer identyfikacyjny oraz że pojemnik ze źródłem i źródło są oznaczone w sposób określony w ust. 1 pkt 1–3, a do źródła jest dołączony dokument, o którym mowa w ust. 1 pkt 4.
+2. Kierownik jednostki organizacyjnej, która dostarcza lub udostępnia innej jednostce organizacyjnej źródło wysoko-aktywne przywożone spoza terytorium Unii Europejskiej, ma obowiązek zapewnić, że dostarczone źródło posiada nadany przez wytwórcę niepowtarzalny numer identyfikacyjny oraz że pojemnik ze źródłem i źródło są oznaczone w sposób określony w ust. 1 pkt 1–3, a do źródła jest dołączony dokument, o którym mowa w ust. 1 pkt 4.
 
 **Art. 43b.**
 
@@ -4701,7 +4757,9 @@ Prawo atomowe
 
 **Art. 82a.**
 
-1. W przypadku zdarzenia radiacyjnego pracownik jednostki organizacyjnej stwierdzający wystąpienie zdarzenia radiacyjnego niezwłocznie powiadamia o tym zdarzeniu kierownika jednostki organizacyjnej oraz odpowiedniego inspektora ochrony radiologicznej, o którym mowa w art. 7 ust. 3 albo 5.
+1. W przypadku zdarzenia radiacyjnego pracownik jednostki organizacyjnej stwierdzający wystąpienie zdarzenia radiacyjnego niezwłocznie powiadamia o tym zdarzeniu kierownika jednostki organizacyjnej oraz odpowiedniego inspektora ochrony radiologicznej, o którym mowa w art. 7 ust. 3 albo
+
+5.
 
 2. Jeżeli zdarzenie radiacyjne wystąpiło w trakcie prac wykonywanych przez pracowników jednostki organizacyjnej na terenie innej jednostki, powiadomienie, o którym mowa w ust. 1, jest niezwłocznie przekazywane także kierownikowi tej jednostki.
 
@@ -5228,7 +5286,9 @@ Prawo atomowe
 
 3. Minimalne wymagania dla środków, o których mowa w ust. 2 pkt 2, obejmują nadawanie sygnału dźwiękowego docierającego do całej ludności w strefie, o której mowa w art. 86l, oraz przekazywanie informacji za pośrednictwem audycji radiowych i telewizyjnych z wykorzystaniem wcześniej przygotowanych nagrań dźwiękowych i wizualnych.
 
-4. W przypadku gdy w strefie, o której mowa w art. 86l, działa więcej niż jedna jednostka organizacyjna wykonująca działalność zakwalifikowaną do I lub II kategorii zagrożeń, zgodnie z załącznikiem nr 5 do ustawy, obowiązek, o którym mowa w ust. 2 pkt 2, może być wspólnie wykonywany przez kierowników tych jednostek organizacyjnych, na zasadach określonych w zawartej między nimi umowie, chyba że Prezes Agencji, ze względu na konieczność zapewnienia bezpieczeństwa jądrowego i ochrony radiologicznej, określi inaczej w zezwoleniu, o którym mowa w art. 4 ust. 1.
+4. W przypadku gdy w strefie, o której mowa w art. 86l, działa więcej niż jedna jednostka organizacyjna wykonująca działalność zakwalifikowaną do I lub II kategorii zagrożeń, zgodnie z załącznikiem nr 5 do ustawy, obowiązek, o którym mowa w ust. 2 pkt 2, może być wspólnie wykonywany przez kierowników tych jednostek organizacyjnych, na zasadach określonych w zawartej między nimi umowie, chyba że Prezes Agencji, ze względu na konieczność zapewnienia bezpieczeństwa jądrowego i ochrony radiologicznej, określi inaczej w zezwoleniu, o którym mowa w art. 4 ust.
+
+1.
 
 **Art. 86u.**
 
@@ -6105,86 +6165,41 @@ Prawo atomowe
 **Art. 139.** Ustawa wchodzi w życie z dniem 1 stycznia 2002 r., z wyjątkiem:
 
 - **1)** rozdziału 13 i art. 136, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia ;
-- **2)** art. 21 ust. 2 i art. 27 ust. 2, które wchodzą w życie po upływie 24 miesięcy od dnia ogłoszenia. OKREŚLENIA: DAWKI POCHŁONIĘTEJ, DAWKI RÓWNOWAŻNEJ, DAWKI SKUTECZNEJ (EFEKTYWNEJ), OBCIĄŻAJĄCEJ DAWKI RÓWNOWAŻNEJ ORAZ OBCIĄŻAJĄCEJ DAWKI SKUTECZNEJ (EFEKTYWNEJ)
+- **2)** art. 21 ust. 2 i art. 27 ust. 2, które wchodzą w życie po upływie 24 miesięcy od dnia ogłoszenia. Załączniki do ustawy z dnia 29 2000 r. (Dz. U. z 2026 r. poz. Załącznik
+- **1)** decyzja zasadnicza, o której mowa w art. 3a ust. 1 ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących;
+- **2)** decyzja o środowiskowych uwarunkowaniach realizacji inwestycji w zakresie budowy energetyki jądrowej, o której mowa w art. 20 ust. 1 ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących;
+- **3)** decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej, mowa w art. 7 ust. 1 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
+- **4)** składające się z części opisowej i rysunkowej opracowanie projektowe dotyczące zamierzenia budowlanego objętego wnioskiem, zawierające w zależności od zakresu
+    - **a)** w części opisowej: – rodzaj i kategorię obiektu budowlanego, – zamierzony sposób użytkowania obiektu budowlanego, – charakterystykę parametrów zamierzenia budowlanego: – – kubaturę, wysokość, długość, szerokość, średnicę, – – szacowaną powierzchnię zabudowy, – – liczbę kondygnacji oraz zakładany poziom posadowienia, – – inne dane niż wskazane w podwójnym tiret pierwszym–trzecim stwierdzenia zgodności usytuowania obiektu budowlanego z wymaganiami przeciwpożarowej, – opis wpływu, jaki będzie wywierać na środowisko zamierzenie budowlane wnioskiem, – informacje o zasadniczych elementach wyposażenia budowlano-instalacyjnego zapewniających użytkowanie obiektu budowlanego zgodnie z przeznaczeniem, – dane dotyczące warunków ochrony przeciwpożarowej, stosownie do zakresu
+    - **b)** w części rysunkowej – z nawiązaniem do poziomu terenu, z uwzględnieniem wymiarów, w tym zewnętrznych w rzucie pionowym i poziomym: – w przypadku zamierzenia budowlanego obejmującego budynki: – – rzuty wszystkich charakterystycznych poziomów w zakresie niezbędnym przedstawienia układu funkcjonalno-przestrzennego i rozwiązań architektonicznobudowlanych, – – charakterystyczne przekroje w zakresie niezbędnym do przedstawienia funkcjonalno-przestrzennego, z nawiązaniem do poziomu terenu, powiązanie z podłożem oraz przyległymi obiektami, – w przypadku zamierzenia budowlanego obejmującego obiekty budowlane budynki: – – rzuty wszystkich charakterystycznych poziomów, – – charakterystyczne przekroje, – – widoki;
 
-1. Dawka pochłonięta D: energia pochłonięta w jednostce masy, wyrażona wzorem: dε̅ D = dm gdzie: – dε ̅ oznacza średnią energię przekazaną przez promieniowanie jonizujące materii w elemencie objętości, – dm oznacza masę materii w elemencie objętości. Dawka pochłonięta oznacza dawkę uśrednioną w tkance lub narządzie. Jednostką dawki pochłoniętej jest grej (Gy). Jeden grej równa się jednemu dżulowi na kilogram: 1 Gy = 1 J kg
+- **5)** opinia Prezesa Agencji, o której mowa w art. 5b ust. 3a ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących, lub wyprzedzająca opinia Prezesa Agencji, o której mowa w art. dotycząca spełnienia wymagań, o których mowa w art. 36l ust. 4 pkt 4, a w przypadku nie wskazują na spełnienie tych wymagań – także uzupełniony wstępny raport lokalizacyjny raport lokalizacyjny wykazujące spełnienie wymagań, o których mowa w art. 36l ust.
+- **6)** plan sytuacyjny lokalizacji wstępnych robót budowlanych przy obiekcie energetyki sporządzony na kopii aktualnej mapy zasadniczej lub mapy jednostkowej przyjętej do zasobu geodezyjnego i kartograficznego;
+- **7)** model osiadania obiektu, którego dotyczą wstępne roboty budowlane przy obiekcie jądrowej objęte wnioskiem, ze wskazaniem danych wykorzystanych do jego sporządzenia metody jego weryfikacji, zawierający:
+    - **a)** określenie obliczeniowych parametrów geotechnicznych,
+    - **b)** określenie oddziaływań od gruntu,
+    - **c)** przyjęcie modelu obliczeniowego podłoża gruntowego,
+    - **d)** obliczenie nośności i osiadania podłoża gruntowego oraz ogólnej stateczności,
+    - **e)** prognozę zmian właściwości podłoża gruntowego w czasie,
+    - **f)** określenie wpływu wód gruntowych na obiekt budowlany i niezbędnych przeciwdziałania negatywnym oddziaływaniom,
+    - **g)** ustalenie danych niezbędnych do zaprojektowania fundamentów;
 
-2. Dawka równoważna H : dawka pochłonięta w tkance lub w narządzie T, ważona dla rodzaju i energii promieniowania R, wyrażona wzorem: HT = wRDT,R gdzie: – D oznacza dawkę pochłoniętą promieniowania R, uśrednioną w tkance lub narządzie T, – w oznacza czynnik wagowy promieniowania R. Jeżeli pole promieniowania składa się z różnych rodzajów promieniowania R o różnych energiach charakteryzujących się różnymi wartościami w , całkowitą dawkę równoważną H oblicza się zgodnie ze wzorem: HT =∑wRDT,R Jednostką dawki równoważnej jest siwert (Sv). Jeden siwert równa się jednemu dżulowi na kilogram: 1 Sv = 1 J kg .
+- **8)** informacja o przedmiocie i zakresie niezbędnych do uzyskania zgód wodnoprawnych wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej;
+- **9)** raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której dotyczy zawierający co najmniej:
+    - **a)** informacje na temat ogólnych aspektów projektowych dotyczących wstępnych budowlanych przy obiekcie energetyki jądrowej mających istotne znaczenie dla bezpieczeństwa jądrowego i ochrony radiologicznej,
+    - **b)** opis technologii, surowców i materiałów mających wpływ na bezpieczeństwo ochronę radiologiczną, które będą zastosowane w trakcie prowadzonych wstępnych budowlanych przy obiekcie energetyki jądrowej, w szczególności specyfikacje wykaz wymaganych certyfikatów oraz atestów, a także metodykę produkcji tych ich transportu, przechowywania oraz montażu, w tym na terenie prowadzenia robót budowlanych przy obiekcie energetyki jądrowej,
+    - **c)** informacje wraz z wynikami ocen bezpieczeństwa dotyczące wpływu wstępnych budowlanych przy obiekcie energetyki jądrowej na bezpieczeństwo jądrowe radiologiczną,
+    - **d)** podsumowanie przeprowadzonych ocen bezpieczeństwa dotyczących wpływu robót budowlanych przy obiekcie energetyki jądrowej na bezpieczeństwo jądrowe radiologiczną oraz wnioski z nich wynikające;
 
-3. Dawka skuteczna (efektywna) E: suma ważonych dawek równoważnych od zewnętrznego i wewnętrznego napromienienia tkanek i narządów, wyrażona wzorem: E =∑wTHT =∑wT∑wRDT,R gdzie: – D oznacza dawkę pochłoniętą promieniowania R, uśrednioną w tkance lub narządzie T, – w oznacza czynnik wagowy promieniowania R, – w oznacza czynnik wagowy tkanki lub narządu T. Jednostką dawki skutecznej (efektywnej) jest siwert (Sv).
+- **10)** dokumentacja opisująca zintegrowany system zarządzania, o której mowa w art. 36k 7 oraz 10, uzupełniona o dokumentację systemu jakości prowadzonych prac dla zamierzenia budowlanego, której dotyczy wniosek;
+- **11)** projekt systemu ochrony fizycznej obiektu jądrowego będącego równocześnie energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących odnoszący się do obiektu w fazie wstępnych robót budowlanych przy obiekcie jądrowej;
+- **12)** dowód uiszczenia opłaty za rozpatrzenie wniosku, o której mowa w art. 36l ust. 5;
+- **13)** skrócony raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której wniosek o wydanie zezwolenia, obejmujący co najmniej:
+    - **a)** informacje na temat ogólnych aspektów projektowych dotyczących wstępnych budowlanych przy obiekcie energetyki jądrowej,
+    - **b)** podsumowanie wyników ocen bezpieczeństwa dotyczących wstępnych robót przy obiekcie energetyki jądrowej w zakresie wpływu tych robót na bezpieczeństwo i ochronę radiologiczną;
 
-4. Obciążająca dawka równoważna H (): dawka obliczona jako całka po czasie () z mocy dawki równoważnej w tkance lub narządzie T, będąca wynikiem wniknięcia substancji promieniotwórczej do organizmu, wyrażona wzorem: HT (  ) = ∫ H ̇ T ( t ) dt dla wniknięcia w czasie t , gdzie: – H ̇ T(t) oznacza moc dawki równoważnej w tkance lub narządzie T w czasie t, –  oznacza okres objęty całkowaniem w latach. Dla zapewnienia zgodności z dawkami granicznymi przyjmuje się, że  jest okresem wynoszącym 50 lat dla dorosłych, a w przypadku niemowląt i dzieci – okresem do wieku 70 lat. Jednostką obciążającej dawki równoważnej jest siwert (Sv).
-
-5. Obciążająca dawka skuteczna (efektywna) E(): suma obciążających dawek równoważnych będących wynikiem wniknięcia substancji promieniotwórczej do organizmu, pomnożonych przez odpowiednie czynniki wagowe tkanek lub narządów, wyrażona wzorem: E(  ) =∑wTHT(  ) gdzie: – H () oznacza obciążającą dawkę równoważną w tkance lub narządzie T, – w oznacza czynnik wagowy tkanki lub narządu T. Jednostką obciążającej dawki skutecznej (efektywnej) jest siwert (Sv). POZIOMY PROGOWE AKTYWNOŚCI ORAZ STĘŻENIA PROMIENIOTWÓRCZEGO IZOTOPÓW PROMIENIOTWÓRCZYCH Izotop promieniotwórczy Aktywność (Bq) Aktywność (Bq) Stężenie promieniotwórcze P P (kBq/kg) 1 2 3 4 H-3 1,00E+09 2,00E+15 1,00E+06 Be-7 1,00E+07 1,00E+12 1,00E+03 Be-10 3,00E+13 C-11 6,00E+10 C-14 1,00E+07 5,00E+13 1,00E+04 O-15 1,00E+09 1,00E+02 N-13 6,00E+10 F-18 1,00E+06 6,00E+10 1,00E+01 Na-22 1,00E+06 3,00E+10 1,00E+01 Na-24 1,00E+05 2,00E+10 1,00E+01 Mg-28 2,00E+10 Np.-26 3,00E+10 Si-31 1,00E+06 1,00E+13 1,00E+03 Si-32 7,00E+12 P-32 1,00E+05 1,00E+13 1,00E+03 P-33 1,00E+08 2,00E+14 1,00E+05 S-35 1,00E+08 6,00E+13 1,00E+05 Cl-36 1,00E+06 2,00E+13 1,00E+04 Cl-38 1,00E+05 5,00E+10 1,00E+01 Ar-37 1,00E+08 1,00E+06 Ar-39 3,00E+14 Ar-41 1,00E+09 5,00E+10 1,00E+02 K-40 1,00E+06 1,00E+02 K-42 1,00E+06 2,00E+11 1,00E+02 K-43 1,00E+06 7,00E+10 1,00E+01 Ca-45 1,00E+07 1,00E+14 1,00E+04 Ca-47 1,00E+06 6,00E+10 1,00E+01 Sc-44 3,00E+10 Sc-46 1,00E+06 3,00E+10 1,00E+01 Sc-47 1,00E+06 7,00E+11 1,00E+02 Sc-48 1,00E+05 2,00E+10 1,00E+01 Ti-44 3,00E+10 V-48 1,00E+05 2,00E+10 1,00E+01 V-49 2,00E+15 Cr-51 1,00E+07 2,00E+12 1,00E+03 Mn-51 1,00E+05 1,00E+01 Mn-52 1,00E+05 2,00E+10 1,00E+01 Mn-52m 1,00E+05 1,00E+01 Mn-53 1,00E+09 1,00E+04 Mn-54 1,00E+06 8,00E+10 1,00E+01 Mn-56 1,00E+05 4,00E+10 1,00E+01 Fe-52 1,00E+06 2,00E+10 1,00E+01 Fe-55 1,00E+06 8,00E+14 1,00E+04 Fe-59 1,00E+06 6,00E+10 1,00E+01 Fe-60 6,00E+10 Co-55 1,00E+06 3,00E+10 1,00E+01 Co-56 1,00E+05 2,00E+10 1,00E+01 Co-57 1,00E+06 7,00E+11 1,00E+02 Co-58 1,00E+06 7,00E+10 1,00E+01 Co-58m 1,00E+07 7,00E+10 1,00E+04 Co-60 1,00E+05 3,00E+10 1,00E+01 Co-60m 1,00E+06 1,00E+03 Co-61 1,00E+06 1,00E+02 Co-62m 1,00E+05 1,00E+01 Ni-59 1,00E+08 1,00E+15 1,00E+04 Ni-63 1,00E+08 6,00E+13 1,00E+05 Ni-65 1,00E+06 1,00E+11 1,00E+01 Cu-64 1,00E+06 3,00E+11 1,00E+02 Cu-67 7,00E+11 Zn-65 1,00E+06 1,00E+11 1,00E+01 Zn-69 1,00E+06 3,00E+13 1,00E+04 Zn-69m 1,00E+06 2,00E+11 1,00E+02 Ga-67 5,00E+11 Ga-68 7,00E+10 Ga-72 1,00E+05 3,00E+10 1,00E+01 Ge-68 7,00E+10 Ge-71 1,00E+08 1,00E+15 1,00E+04 Ge-77 6,00E+10 As-72 4,00E+10 As-73 1,00E+07 4,00E+13 1,00E+03 As-74 1,00E+06 9,00E+10 1,00E+01 As-76 1,00E+05 2,00E+11 1,00E+02 As-77 1,00E+06 8,00E+12 1,00E+03 Se-75 1,00E+06 2,00E+11 1,00E+02 Se-79 2,00E+14 Br-76 3,00E+10 Br-77 2,00E+11 Br-82 1,00E+06 3,00E+10 1,00E+01 Kr-74 1,00E+09 1,00E+02 Kr-76 1,00E+09 1,00E+02 Kr-77 1,00E+09 1,00E+02 Kr-79 1,00E+05 1,00E+03 Kr-81 1,00E+07 3,00E+13 1,00E+04 Kr-83m 1,00E+12 1,00E+05 Kr-85 1,00E+04 3,00E+13 1,00E+05 Kr-85m 1,00E+10 5,00E+11 1,00E+03 Kr-87 1,00E+09 9,00E+10 1,00E+02 Kr-88 1,00E+09 1,00E+02 Rb-81 1,00E+11 Rb-83 1,00E+11 Rb-84 7,00E+10 Rb-86 1,00E+05 7,00E+11 1,00E+02 Sr-82 6,00E+10 Sr-85 1,00E+06 1,00E+11 1,00E+02 Sr-85m 1,00E+07 1,00E+11 1,00E+02 Sr-87m 1,00E+06 2,00E+11 1,00E+02 Sr-89 1,00E+06 2,00E+13 1,00E+03 Sr-90+ 1,00E+04 1,00E+12 1,00E+02 Sr-91 1,00E+05 6,00E+10 1,00E+01 Sr-92 1,00E+06 4,00E+10 1,00E+01 Y-87 9,00E+10 Y-88 3,00E+10 Y-90 1,00E+05 5,00E+12 1,00E+03 Y-91 1,00E+06 8,00E+12 1,00E+03 Y-91m 1,00E+06 1,00E+11 1,00E+02 Y-92 1,00E+05 2,00E+11 1,00E+02 Y-93 1,00E+05 6,00E+11 1,00E+02 Zr-88 2,00E+10 Zr-93+ 1,00E+07 1,00E+03 Zr-95 1,00E+06 4,00E+10 1,00E+01 Zr-97+ 1,00E+05 4,00E+10 1,00E+01 Nb-93m 1,00E+07 3,00E+14 1,00E+04 Nb-94 1,00E+06 4,00E+10 1,00E+01 Nb-95 1,00E+06 9,00E+10 1,00E+01 Nb-97 1,00E+06 1,00E+11 1,00E+01 Nb-98 1,00E+05 1,00E+01 Mo-90 1,00E+06 1,00E+01 Mo-93 1,00E+08 3,00E+14 1,00E+03 Mo-99 1,00E+06 3,00E+11 1,00E+02 Mo-101 1,00E+06 1,00E+01 Tc-95m 1,00E+11 Tc-96 1,00E+06 3,00E+10 1,00E+01 Tc-96m 1,00E+07 3,00E+10 1,00E+03 Tc-97 1,00E+08 1,00E+03 Tc-97m 1,00E+07 4,00E+13 1,00E+03 Tc-98 5,00E+10 Tc-99 1,00E+07 3,00E+13 1,00E+04 Tc-99m 1,00E+07 7,00E+11 1,00E+02 Ru-97 1,00E+07 3,00E+11 1,00E+02 Ru-103 1,00E+06 1,00E+11 1,00E+02 Ru-105 1,00E+06 8,00E+10 1,00E+01 Ru-106+ 1,00E+05 3,00E+11 1,00E+02 Rh-99 1,00E+11 Rh-101 3,00E+11 Rh-102 3,00E+10 Rh-102m 1,00E+11 Rh-103m 1,00E+08 9,00E+14 1,00E+04 Rh-105 1,00E+07 9,00E+11 1,00E+02 Pd-103 1,00E+08 9,00E+13 1,00E+03 Pd-109 1,00E+06 2,00E+13 1,00E+03 Ag-105 1,00E+06 1,00E+11 1,00E+02 Ag-108m+ 1,00E+06 4,00E+10 1,00E+01 Ag-110m 1,00E+06 2,00E+10 1,00E+01 Ag-111 1,00E+06 2,00E+12 1,00E+03 Cd-109 1,00E+06 2,00E+13 1,00E+04 Cd-113m 4,00E+13 Cd-115 1,00E+06 2,00E+11 1,00E+02 Cd-115m 1,00E+06 3,00E+12 1,00E+03 In-111 1,00E+06 2,00E+11 1,00E+02 In-113m 1,00E+06 3,00E+11 1,00E+02 In-114m 1,00E+06 8,00E+11 1,00E+02 In-115m 1,00E+06 4,00E+11 1,00E+02 Sn-113 1,00E+07 3,00E+11 1,00E+03 Sn-117m 5,00E+11 Sn-119m 7,00E+13 Sn-121m 7,00E+13 Sn-123 7,00E+12 Sn-125 1,00E+05 1,00E+11 1,00E+02 Sn-126 3,00E+10 Sb-122 1,00E+04 1,00E+11 1,00E+02 Sb-124 1,00E+06 4,00E+10 1,00E+01 Sb-125 1,00E+06 2,00E+11 1,00E+02 Sb-126 2,00E+10 Te-121 1,00E+11 Te-121m 1,00E+11 Te-123m 1,00E+07 6,00E+11 1,00E+02 Te-125m 1,00E+07 1,00E+13 1,00E+03 Te-127 1,00E+06 1,00E+13 1,00E+03 Te-127m 1,00E+07 3,00E+12 1,00E+03 Te-129 1,00E+06 1,00E+12 1,00E+02 Te-129m 1,00E+06 1,00E+12 1,00E+03 Te-131 1,00E+05 1,00E+02 Te-131m 1,00E+06 4,00E+10 1,00E+01 Te-132 1,00E+07 3,00E+10 1,00E+02 Te-133 1,00E+05 1,00E+01 Te-133m 1,00E+05 1,00E+01 Te-134 1,00E+06 1,00E+01 I-123 1,00E+07 5,00E+11 1,00E+02 I-124 6,00E+10 I-125 1,00E+06 2,00E+11 1,00E+03 I-126 1,00E+06 1,00E+11 1,00E+02 I-129 1,00E+05 1,00E+02 I-130 1,00E+06 1,00E+01 I-131 1,00E+06 2,00E+11 1,00E+02 I-132 1,00E+05 3,00E+10 1,00E+01 I-133 1,00E+06 1,00E+11 1,00E+01 I-134 1,00E+05 3,00E+10 1,00E+01 I-135 1,00E+06 4,00E+10 1,00E+01 Xe-122 6,00E+10 Xe-123 9,00E+10 Xe-127 3,00E+11 Xe-131m 1,00E+04 1,00E+13 1,00E+04 Xe-133 1,00E+04 3,00E+12 1,00E+03 Xe-135 1,00E+10 3,00E+11 1,00E+03 Cs-129 1,00E+05 3,00E+11 1,00E+02 Cs-131 1,00E+06 2,00E+13 1,00E+03 Cs-132 1,00E+05 1,00E+11 1,00E+01 Cs-134 1,00E+04 4,00E+10 1,00E+01 Cs-134m 1,00E+05 4,00E+10 1,00E+03 Cs-135 1,00E+07 1,00E+04 Cs-136 1,00E+05 3,00E+10 1,00E+01 Cs-137+ 1,00E+04 1,00E+11 1,00E+01 Cs-138 1,00E+04 1,00E+01 Ba-131 1,00E+06 2,00E+11 1,00E+02 Ba-133 2,00E+11 Ba-133m 3,00E+11 Ba-140+ 1,00E+05 3,00E+10 1,00E+01 La-137 2,00E+13 La-140 1,00E+05 3,00E+10 1,00E+01 Ce-139 1,00E+06 6,00E+11 1,00E+02 Ce-141 1,00E+07 1,00E+12 1,00E+02 Ce-143 1,00E+06 3,00E+11 1,00E+02 Ce-144+ 1,00E+05 9,00E+11 1,00E+02 Pr-142 1,00E+05 1,00E+12 1,00E+02 Pr-143 1,00E+06 3,00E+13 1,00E+04 Nd-147 1,00E+06 6,00E+11 1,00E+02 Nd-149 1,00E+06 2,00E+11 1,00E+02 Pm-143 2,00E+11 Pm-144 4,00E+10 Pm-145 1,00E+13 Pm-147 1,00E+07 4,00E+13 1,00E+04 Pm-148m 3,00E+10 Pm-149 1,00E+06 6,00E+12 1,00E+03 Pm-151 2,00E+11 Sm-145 4,00E+12 Sm-151 1,00E+08 5,00E+14 1,00E+04 Sm-153 1,00E+06 2,00E+12 1,00E+02 Eu-147 2,00E+11 Eu-148 3,00E+10 Eu-149 2,00E+12 Eu-150b 2,00E+12 Eu-150a 5,00E+10 Eu-152 1,00E+06 6,00E+10 1,00E+01 Eu-152m 1,00E+06 2,00E+11 1,00E+02 Eu-154 1,00E+06 6,00E+10 1,00E+01 Eu-155 1,00E+07 2,00E+12 1,00E+02 Eu-156 5,00E+10 Gd-146 3,00E+10 Gd-148 4,00E+11 Gd-153 1,00E+07 1,00E+12 1,00E+02 Gd-159 1,00E+06 2,00E+12 1,00E+03 Tb-157 1,00E+14 Tb-158 9,00E+10 Tb-160 1,00E+06 6,00E+10 1,00E+01 Dy-159 6,00E+12 Dy-165 1,00E+06 3,00E+12 1,00E+03 Dy-166 1,00E+06 1,00E+12 1,00E+03 Ho-166 1,00E+05 2,00E+12 1,00E+03 Ho-166m 4,00E+10 Er-169 2,00E+14 Er-171 1,00E+06 2,00E+11 1,00E+02 Tm-167 6,00E+11 Tm-170 1,00E+06 2,00E+13 1,00E+03 Tm-171 1,00E+08 3,00E+14 1,00E+04 Yb-169 3,00E+11 Yb-175 1,00E+07 2,00E+12 1,00E+03 Lu-172 4,00E+10 Lu-173 9,00E+11 Lu-174 8,00E+11 Lu-174m 6,00E+11 Lu-177 1,00E+07 2,00E+12 1,00E+03 Hf-172 4,00E+10 Hf-175 2,00E+11 Hf-181 1,00E+06 1,00E+11 1,00E+01 Hf-182 5,00E+10 Ta-178 7,00E+10 Ta-179 6,00E+12 Ta-182 1,00E+04 6,00E+10 1,00E+01 W-178 9,00E+11 W-181 1,00E+07 5,00E+12 1,00E+03 W-185 1,00E+07 1,00E+14 1,00E+04 W-187 1,00E+06 1,00E+11 1,00E+02 W-188 1,00E+12 Re-184 8,00E+10 Re-184m 7,00E+10 Re-186 1,00E+06 4,00E+12 1,00E+03 Re-188 1,00E+05 1,00E+12 1,00E+02 Re-189 1,00E+12 Os-185 1,00E+06 1,00E+11 1,00E+01 Os-191 1,00E+07 2,00E+12 1,00E+02 Os-191m 1,00E+07 1,00E+12 1,00E+03 Os-193 1,00E+06 1,00E+12 1,00E+02 Os-194 7,00E+11 Ir-189 1,00E+12 Ir-190 1,00E+06 5,00E+10 1,00E+01 Ir-192 1,00E+04 8,00E+10 1,00E+01 Ir-194 1,00E+05 7,00E+11 1,00E+02 Pt-188 4,00E+10 Pt-191 1,00E+06 3,00E+11 1,00E+02 Pt-193 3,00E+15 Pt-193m 1,00E+07 1,00E+13 1,00E+03 Pt-195m 2,00E+12 Pt-197 1,00E+06 4,00E+12 1,00E+03 Pt-197m 1,00E+06 9,00E+11 1,00E+02 Au-193 6,00E+11 Au-194 7,00E+10 Au-195 2,00E+12 Au-198 1,00E+06 2,00E+11 1,00E+02 Au-199 1,00E+06 9,00E+11 1,00E+02 Hg-194 7,00E+10 Hg-195m 2,00E+11 Hg-197 1,00E+07 2,00E+12 1,00E+02 Hg-197m 1,00E+06 7,00E+11 1,00E+02 Hg-203 1,00E+05 3,00E+11 1,00E+02 Tl-200 1,00E+06 5,00E+10 1,00E+01 Tl-201 1,00E+06 1,00E+12 1,00E+02 Tl-202 1,00E+06 2,00E+11 1,00E+02 Tl-204 1,00E+04 2,00E+13 1,00E+04 Pb-201 9,00E+10 Pb-202 2,00E+11 Pb-203 1,00E+06 2,00E+11 1,00E+02 Pb-210+ 1,00E+04 3,00E+11 1,00E+01 Pb-212+ 1,00E+05 5,00E+10 1,00E+01 Bi-205 4,00E+10 Bi-206 1,00E+05 2,00E+10 1,00E+01 Bi-207 1,00E+06 5,00E+10 1,00E+01 Bi-210 1,00E+06 8,00E+12 1,00E+03 Bi-210m 3,00E+11 Bi-212+ 1,00E+05 5,00E+10 1,00E+01 Po-203 1,00E+06 1,00E+01 Po-205 1,00E+06 1,00E+01 Po-207 1,00E+06 1,00E+01 Po-210 1,00E+04 6,00E+10 1,00E+01 At-211 1,00E+07 5,00E+11 1,00E+03 Rn-220+ 1,00E+07 1,00E+04 Rn-222+ 1,00E+08 4,00E+10 1,00E+01 Ra-223+ 1,00E+05 1,00E+11 1,00E+02 Ra-224+ 1,00E+05 5,00E+10 1,00E+01 Ra-225 1,00E+05 1,00E+11 1,00E+02 Ra-226+ 1,00E+04 4,00E+10 1,00E+01 Ra-227 1,00E+06 1,00E+02 Ra-228+ 1,00E+05 3,00E+10 1,00E+01 Ac-225 9,00E+10 Ac-227 4,00E+10 Ac-228 1,00E+06 3,00E+10 1,00E+01 Th-226+ 1,00E+07 1,00E+03 Th-227 1,00E+04 8,00E+10 1,00E+01 Th-228+ 1,00E+04 4,00E+10 1,00E+00 Th-229+ 1,00E+03 1,00E+10 1,00E+00 Th-230 1,00E+04 7,00E+10 1,00E+00 Th-231 1,00E+07 1,00E+13 1,00E+03 Th-nat 1,00E+03 1,00E+00 Th-234+ 1,00E+05 2,00E+12 1,00E+03 Pa-230 1,00E+06 1,00E+11 1,00E+01 Pa-231 1,00E+03 6,00E+10 1,00E+00 Pa-233 1,00E+07 4,00E+11 1,00E+02 U-230+ 1,00E+05 4,00E+10 1,00E+01 U-231 1,00E+07 1,00E+02 U-232+ 1,00E+03 6,00E+10 1,00E+00 U-233 1,00E+04 7,00E+10 1,00E+01 U-234 1,00E+04 1,00E+11 1,00E+01 U-235+ 1,00E+04 8,00E+07 1,00E+01 U-236 1,00E+04 2,00E+11 1,00E+01 U-237 1,00E+06 1,00E+02 U-238+ 1,00E+04 1,00E+01 U-nat 1,00E+03 1,00E+00 U-239 1,00E+06 1,00E+02 U-240 1,00E+07 1,00E+03 U-240+ 1,00E+06 1,00E+01 U wzb. 10–20 % 8,00E+08 U wzb. Uwaga: Izotopy opatrzone wskaźnikiem „+” lub „nat” (naturalny) oznaczają izotopy macierzyste znajdujące się w stanie równowagi wiekowej ze swymi pochodnymi, podanymi poniżej. W takich przypadkach wartości poziomu progowego aktywności źródła niekontrolowanego podane w tabeli odnoszą się tylko do izotopów macierzystych, gdyż uwzględniają one również udział izotopów pochodnych. Izotopy macierzyste Izotopy pochodne 1 2 Sr-90+ Y-90 Zr-93+ Nb-93m Zr-97+ Nb-97 Ru-106+ Rh-106 Ag-108m+ Ag-108 Cs-137+ Ba-137m Ba-140+ La-140 Ce-144+ Pr-144 Pb-210+ Bi-210, Po-210 Pb-212+ Bi-212, Tl-208, Po-212 Bi-212+ TI-208, Po-212 Rn-220+ Po-216 Rn-222+ Po-218, Pb-214, Bi-214, Po-214 Ra-223+ Rn-219, Po-215, Pb-211, Bi-211, Tl-207 Ra-224+ Rn-220, Po-216, Pb-212, Bi-212, Tl-208, Po-212 Ra-226+ Rn-222, Po-218, Pb-214, Bi-214, Po-214, Pb-210, Bi-210, Po-210 Ra-228+ Ac-228 Th-226+ Ra-222, Rn-218, Po-214 Th-228+ Ra-224, Rn-220, Po-216, Pb-212, Bi-212, Tl-208, Po-212 Th-229+ Ra-225, Ac-225, Fr-221, Ar-217, Bi-213, Po-213, Pb-209 Th-nat Ra-228, Ac-228, Th-228, Ra-224, Rn-220, Po-216, Pb-212, Bi-212, Tl-208, Po-212 Th-234+ Pa-234m U-230+ Th-226, Ra-222, Rn-218, Po-214 U-232+ Th-228, Ra-224, Rn-220, Po-216, Pb-212, Bi-212, Tl-208, Po-212 U-235+ Th-231 U-238+ Th-234, Pa-234m U-nat Th-234, Pa-234m, U-234, Th-230, Ra-226, Rn-222, Po-218, Pb-214, Bi-214, Pb-210, Bi-210, Po-210, Po-214 U-240+ Np.-240m Np.-237+ Pa-233 Am-242m+ Am-242 Am-243+ Np.-239 SYMBOL PROMIENIOWANIA JONIZUJĄCEGO DAWKI GRANICZNE PROMIENIOWANIA JONIZUJĄCEGO I. Dla pracowników
-
-1. Dla pracowników dawka graniczna, wyrażona jako dawka skuteczna (efektywna), wynosi 20 mSv w ciągu roku kalendarzowego.
-
-2. W przypadku wyrażenia zgody, o której mowa w art. 14 ust. 1a ustawy, dawka, o której mowa w pkt 1, może być w danym roku kalendarzowym przekroczona do wartości 50 mSv, o ile zgodę na takie przekroczenie wyda, ze względu na szczególne warunki lub okoliczności wykonywania działalności związanej z narażeniem, organ właściwy do wydania zezwolenia, przyjęcia zgłoszenia albo przyjęcia powiadomienia, o których mowa w art. 4 ust. 1 lub 1a ustawy.
-
-3. W przypadku, o którym mowa w pkt 2, średnia roczna dawka skuteczna (efektywna) w każdym okresie pięciu kolejnych lat kalendarzowych, w tym lat, w których dawka graniczna została przekroczona, nie może przekroczyć 20 mSv.
-
-4. Dawka graniczna, wyrażona jako dawka równoważna, wynosi w ciągu roku kalendarzowego:
-
-- **1)** 20 mSv – dla soczewki oka;
-- **2)** 500 mSv – dla skóry, jako wartość średnia dla każdego obszaru 1 cm napromienionej części skóry, niezależnie od napromienionej powierzchni;
-- **3)** 500 mSv – dla kończyn zdefiniowanych jako dłonie, przedramiona, stopy i kostki.
-
-5. Wartość, o której mowa w pkt 4 ppkt 1, może być w pojedynczym roku kalendarzowym przekroczona do 50 mSv, jednakże w każdym okresie pięciu kolejnych lat kalendarzowych, w tym lat, w których dawka graniczna została przekroczona, nie może przekroczyć 100 mSv. II. Dla uczniów, studentów i praktykantów
-
-1. Dla uczniów, studentów i praktykantów, w wieku 18 lat i powyżej, mają zastosowanie dawki graniczne ustalone w poz. I.
-
-2. Dla uczniów, studentów i praktykantów, w wieku od 16 lat do 18 lat, dawka graniczna, wyrażona jako dawka skuteczna (efektywna), z zastrzeżeniem art. 14 ust. 1b i 1c ustawy, wynosi 6 mSv w ciągu roku kalendarzowego, przy czym dawka graniczna, wyrażona jako dawka równoważna, wynosi w ciągu roku kalendarzowego:
-
-- **1)** 15 mSv – dla soczewki oka;
-- **2)** 150 mSv – dla skóry, jako wartość średnia dla każdego obszaru 1 cm napromienionej części skóry, niezależnie od napromienionej powierzchni;
-- **3)** 150 mSv – dla kończyn zdefiniowanych jako dłonie, przedramiona, stopy i kostki.
-
-3. Dla uczniów, studentów i praktykantów, w wieku poniżej 16 lat, mają zastosowanie dawki graniczne ustalone w poz. III. III. Dla osób z ogółu ludności Dla osób z ogółu ludności dawka graniczna, wyrażona jako dawka skuteczna (efektywna), wynosi 1 mSv w ciągu roku kalendarzowego, przy czym dawka graniczna, wyrażona jako dawka równoważna, wynosi w ciągu roku kalendarzowego:
-
-- **1)** 15 mSv – dla soczewki oka;
-- **2)** 50 mSv – dla skóry, jako wartość średnia dla każdego obszaru 1 cm napromienionej części skóry, niezależnie od napromienionej powierzchni. KWALIFIKACJA DZIAŁALNOŚCI ZWIĄZANEJ Z NARAŻENIEM DO KATEGORII ZAGROŻEŃ
-
-1. Kategoria I – działalności związane z narażeniem mogące prowadzić do wystąpienia na terenie jednostki organizacyjnej zdarzenia radiacyjnego skutkującego lub mogącego skutkować poważnymi efektami deterministycznymi poza terenem tej jednostki, uzasadniającymi uruchomienie wyprzedzających działań interwencyjnych, w tym ewakuacji, nakazu pozostania w pomieszczeniach zamkniętych, podania preparatów ze stabilnym jodem oraz innych pilnych działań interwencyjnych. Kategoria I obejmuje rozruch, eksploatację i likwidację obiektu jądrowego, takiego jak reaktor o mocy cieplnej powyżej 100 MW (megawatów) lub przechowalnik zawierający wypalone paliwo jądrowe w ilości równoważnej rdzeniowi reaktora o mocy cieplnej 3000 MW.
-
-2. Kategoria II – działalności związane z narażeniem mogące prowadzić do wystąpienia na terenie jednostki organizacyjnej zdarzenia radiacyjnego skutkującego lub mogącego skutkować efektami stochastycznymi narażenia osób z ogółu ludności poza terenem tej jednostki uzasadniającymi uruchomienie pilnych działań interwencyjnych. Kategoria II obejmuje:
-
-- **1)** rozruch, eksploatację i likwidację obiektu jądrowego, takiego jak reaktor o mocy cieplnej powyżej 2 MW do 100 MW, przechowalnik zawierający wypalone paliwo jądrowe wymagające aktywnego chłodzenia, zakład wzbogacania izotopowego, zakład wytwarzania paliwa jądrowego lub zakład przerobu wypalonego paliwa jądrowego;
-- **2)** eksploatację lub zamknięcie składowiska odpadów promieniotwórczych.
-
-3. Kategoria III – działalności związane z narażeniem mogące prowadzić wyłącznie do wystąpienia zdarzenia radiacyjnego powodującego zagrożenie jednostki organizacyjnej, uzasadniającego uruchomienie pilnych działań interwencyjnych na terenie jednostki organizacyjnej. Kategoria III obejmuje:
-
-- **1)** rozruch, eksploatację i likwidację obiektu jądrowego, takiego jak reaktor o mocy cieplnej nieprzekraczającej 2 MW;
-- **2)** eksploatację i zamknięcie kopalni rudy uranu;
-- **3)** wytwarzanie i przetwarzanie materiałów jądrowych, materiałów promieniotwórczych, substancji promieniotwórczych lub źródeł promieniotwórczych oraz przetwarzanie odpadów promieniotwórczych, w pracowni izotopowej niebędącej obiektem jądrowym;
-- **4)** produkowanie urządzeń zawierających źródła promieniotwórcze;
-- **5)** zamierzone podawanie substancji promieniotwórczych ludziom i zwierzętom w celu medycznej lub weterynaryjnej diagnostyki, leczenia lub badań naukowych oraz zamierzone dodawanie substancji promieniotwórczych w procesie produkcyjnym wyrobów powszechnego użytku, wyrobów medycznych i wyposażenia wyrobów medycznych, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG, a także produktów wymienionych w załączniku XVI do tego rozporządzenia, oraz wyrobów medycznych do diagnostyki in vitro i wyposażenia wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE;
-- **6)** stosowanie materiałów jądrowych, materiałów promieniotwórczych, substancji promieniotwórczych, źródeł promieniotwórczych lub urządzeń zawierających źródła promieniotwórcze na terenie jednostki organizacyjnej w pracowni izotopowej i poza tą pracownią oraz przechowywanie materiałów jądrowych, materiałów promieniotwórczych, źródeł promieniotwórczych oraz odpadów promieniotwórczych na terenie jednostki organizacyjnej;
-- **7)** stosowanie urządzeń wytwarzających promieniowanie jonizujące na terenie jednostki organizacyjnej w pracowni rentgenowskiej lub pracowni akceleratorowej oraz poza pracownią;
-- **8)** uruchamianie pracowni, w których stosowane są źródła promieniowania jonizującego.
-
-4. Kategoria IV – działalności związane z narażeniem mogące prowadzić do wystąpienia zdarzenia radiacyjnego uzasadniającego uruchomienie pilnych działań interwencyjnych w miejscu jego wystąpienia. Kategoria IV obejmuje:
-
-- **1)** stosowanie i przechowywanie materiałów jądrowych, materiałów promieniotwórczych lub źródeł promieniotwórczych w terenie;
-- **2)** transport materiałów jądrowych, materiałów promieniotwórczych, źródeł promieniotwórczych, odpadów promieniotwórczych lub wypalonego paliwa jądrowego;
-- **3)** instalowanie i obsługę urządzeń zawierających źródła promieniotwórcze oraz obrót tymi urządzeniami;
-- **4)** uruchamianie urządzeń wytwarzających promieniowanie jonizujące;
-- **5)** obrót materiałami jądrowymi, materiałami promieniotwórczymi, źródłami promieniotwórczymi lub wypalonym paliwem jądrowym oraz obrót wyrobami powszechnego użytku, wyrobami medycznymi i wyposażeniem wyrobów medycznych, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG, a także produktami wymienionymi w załączniku XVI do tego rozporządzenia, oraz wyrobami medycznymi do diagnostyki in vitro i wyposażeniem wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE, do których w procesie produkcyjnym dodano substancje promieniotwórcze, oraz przywóz na terytorium Rzeczypospolitej Polskiej i wywóz z tego terytorium tych wyrobów;
-- **6)** znalezienie porzuconej substancji promieniotwórczej, w tym źródła niekontrolowanego w miejscu publicznym, w szczególności takim jak jednostka zajmująca się magazynowaniem, sprzedażą lub przetwórstwem złomu metali.
-
-5. Kategoria V – działalności związane z narażeniem zlokalizowane poza granicami Rzeczypospolitej Polskiej, mogące prowadzić do wystąpienia zdarzenia radiacyjnego wskutek uwolnienia substancji promieniotwórczych w ilości powodującej konieczność uruchomienia pilnych działań interwencyjnych na terytorium Rzeczypospolitej Polskiej. Kategoria V obejmuje reaktory jądrowe o mocy cieplnej powyżej 100 MW, zlokalizowane w odległości do 300 km od granicy Rzeczypospolitej Polskiej. WZÓR DEKLARACJA PRZEWOZU ZAMKNIĘTEGO ŹRÓDŁA PROMIENIOTWÓRCZEGO DECLARATION OF SHIPMENT OF THE SEALED RADIOACTIVE SOURCE Odbiorca zamkniętych źródeł promieniotwórczych wypełnia punkty od 1 do 5 i przekazuje niniejszą deklarację do właściwej władzy w swoim kraju. The consignee of sealed radioactive sources must complete sections 1 to 5 and send this declaration to the competent authority in his country. Właściwa władza w kraju odbiorcy wypełnia punkt 6 i zwraca niniejszą deklarację odbiorcy. The competent authority of the consignee country must fill in section 6 and return this declaration to the consignee. Następnie, przed wysyłką zamkniętych źródeł promieniotwórczych, odbiorca przesyła niniejszą deklarację do dostawcy tych źródeł w kraju dostawcy. Then, the consignee must send this declaration to the holder in the forwarding country prior to the shipment of the sealed sources. Wszystkie punkty niniejszej deklaracji muszą zostać wypełnione, a odpowiednie kratki zakreślone. All sections of this declaration must be completed and boxes ticked where appropriate.
-
-1. NINIEJSZA DEKLARACJA DOTYCZY: Niniejsza deklaracja jest ważna do chwili realizacji przeTHIS DECLARATION CONCERNS: wozu, o ile punkt 6 nie stanowi inaczej /This declaration is valid until the shipment is completed JEDNEGO PRZEWOZU unless otherwise stated in section 6 SINGLE SHIPMENT oczekiwana data przewozu (jeżeli jest znana): expected date of shipment (if available): WIELOKROTNYCH PRZEWOZÓW Niniejsza deklaracja jest ważna przez trzy lata, o ile SEVERAL SHIPMENTS punkt 6 nie stanowi inaczej /This declaration is valid for three years unless otherwise stated in section 6
-
-2. ADRES DOCELOWY ŹRÓDŁA (ŹRÓDEŁ) DESTINATION OF THE SOURCE(S) Nazwa odbiorcy/Name of consignee: Osoba upoważniona do kontaktów Pan/Pani/Contact person Mr./Ms: Adres/Address: Tel./Tel.: Faks/Fax: Poczta elektroniczna/e-mail:
-
-3. DOSTAWCA ŹRÓDŁA (ŹRÓDEŁ) W KRAJU WYSYŁAJĄCYM HOLDER OF THE SOURCE(S) IN THE FORWARDING COUNTRY Nazwa dostawcy/Name of holder: Osoba upoważniona do kontaktów Pan/Pani/Contact person Mr./Ms: Adres/Address: Tel./Tel.: Faks/Fax: Poczta elektroniczna/e-mail:
-
-4. OPIS PRZEWOŻONEGO ŹRÓDŁA (PRZEWOŻONYCH ŹRÓDEŁ) DESCRIPTION OF THE SOURCE(S) INVOLVED IN THE SHIPMENT Izotop promieniotwórczy (izotopy promieniotwórcze) /Radionuclide(s) Maksymalna aktywność pojedynczego źródła (MBq) /Maximum activity of individual source (MBq) Liczba źródeł /Number of sources Jeżeli zamknięte źródło (źródła) jest (są) zainstalowane w urządzeniu/przyrządzie/sprzęcie, to należy podać krótki opis tego urządzenia/przyrządu/sprzętu*: If sealed source(s) is (are) mounted in a machinery/device/equipment, short description of the machinery/ device/equipment should be given*: Podać (jeżeli to możliwe i wymagane przez właściwą władzę): Indicate (if available and requested by the competent authority): krajową lub międzynarodową normę techniczną, której wymagania spełnia (spełniają) zamknięte źródło (źródła) oraz numer świadectwa*: national or international technical standard with which the sealed source(s) complies(y) and certificate number*: datę wygaśnięcia ważności świadectwa: date of expiry of certificate: nazwę producenta i pozycję katalogową: name of the manufacturer and catalogue reference:
-
-5. DEKLARACJA OSOBY UPOWAŻNIONEJ LUB ODPOWIEDZIALNEJ DECLARATION OF AUTHORIZED OR RESPONSIBLE PERSON Ja, odbiorca, niniejszym oświadczam, że informacja podana w niniejszej deklaracji jest prawdziwa. I, the consignee, hereby certify that the information provided in this declaration is correct. Ja, odbiorca, niniejszym oświadczam, że uzyskałem zezwolenie na wykonywanie działalności ze źródłem (źródłami), zgłosiłem tą działalność lub powiadomiłem o jej wykonywaniu, co upoważnia mnie do otrzymania źródła (źródeł) opisanego (opisanych) w niniejszej deklaracji. I, the consignee, hereby certify that I got permission to carry out activities with a source (s), I reported this activity or notified its performance, which entitles me to receive the source (s) described in this declaration. Numer zezwolenia lub decyzji o przyjęciu zgłoszenia, lub data powiadomienia: The number of the permit or decision on acceptance of the application, or the date of the notification: Ja, odbiorca, niniejszym oświadczam, że spełniam wszystkie stosowne wymagania krajowe, odnoszące się do bezpiecznego przechowywania, wykorzystywania i przekazania jako odpad źródła (źródeł) opisanego (opisanych) w niniejszej deklaracji. I, the consignee, hereby certify that I comply with all the relevant national requirements, such as those relating to the safe storage, use or disposal of source(s) described in this declaration. Nazwisko/Name: Podpis/Signature: Data/Date:
-
-6. POTWIERDZENIE PRZEZ WŁAŚCIWĄ WŁADZĘ KRAJU ODBIORCY, ŻE ZAPOZNAŁA SIĘ Z NINIEJSZĄ DEKLARACJĄ CONFIRMATION BY THE COMPETENT AUTHORITY OF THE CONSIGNEE COUNTRY THAT IT HAS TAKEN NOTE OF THIS DECLARATION Pieczęć/Stamp: Nazwa właściwej władzy/Name of the competent authority: Adres/Address: Tel./Tel.: Faks/Fax: Poczta elektroniczna/e-mail: Data/Date: ...................................... Niniejsza deklaracja jest ważna do**/This declaration is valid until**: ............................................................
-
-7. POTWIERDZENIE PRZEZ SŁUŻBĘ CELNO-SKARBOWĄ PRZYWOZU/WYWOZU CUSTOMS SERVICE OF POLAND CONFIRMATION OF IMPORT/EXPORT Liczba źródeł/Number of Sources Data/Date Pieczęć/Stamp
+- **14)** informacje lub dokumenty wykazujące, że wnioskodawca posiada środki finansowe przeprowadzenia wstępnych robót budowlanych przy obiekcie energetyki jądrowej zapewniający bezpieczeństwo jądrowe, ochronę radiologiczną oraz ochronę fizyczną możliwość pozyskania tych środków;
+- **15)** opis planowanego sposobu finansowania realizacji wstępnych robót budowlanych energetyki jądrowej;
+- **16)** raport zawierający symulację niezbędnych potrzeb finansowych na etapie wstępnych budowlanych przy obiekcie energetyki jądrowej.
 
 

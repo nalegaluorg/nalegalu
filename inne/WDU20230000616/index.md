@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 lutego 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o bezpieczeństwie imprez masowych
 
+*USTAWA z dnia 20 marca 2009 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2023 poz. 616 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-02-09 |
 | Data wydania | 2023-03-31 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-07-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000616) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/616/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2022 r. poz. 1466), z uwzględnieniem zmian wprowadzonych ustawą z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. poz. 1700) oraz zmian wynikających z przepisów ogłoszonych przed dniem 8 lutego 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 409 i art. 417 ustawy z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. poz. 1700), które stanowią: „ Art. 409. Do orzeczeń zobowiązujących do powstrzymania się od przebywania w miejscach przeprowadzania imprez masowych wydanych przed dniem wejścia w życie niniejszej ustawy wobec nieletniego na podstawie art. 6 pkt 2 ustawy uchylanej w art. 416 stosuje się przepisy ustawy zmienianej w art. 384 w brzmieniu dotychczasowym.” „Art. 417. Ustawa wchodzi w życie z dniem 1 września 2022 r., z wyjątkiem art. 135 ust. 1 i 2, art. 186 ust. 1 i 2, art. 243 ust. 1, art. 321, art. 324–338 w zakresie okręgowych ośrodków wychowawczych, art. 340 w zakresie okręgowych ośrodków wychowawczych, art. 341 w zakresie okręgowych ośrodków wychowawczych, art. 343, art. 348 w zakresie okręgowych ośrodków wychowawczych, art. 361, art. 363, art. 385 pkt 1 i 2, art. 389 pkt 1 i 3–7, art. 393, art. 400, art. 401 ust. 2 i art. 415 pkt 4, które wchodzą w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 20 marca 2009 r.
-o bezpieczeństwie imprez masowych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -44,14 +41,14 @@ o bezpieczeństwie imprez masowych
 
 **Art. 3.** Ilekroć w ustawie jest mowa o:
 
-- **1)** imprezie masowej – należy przez to rozumieć imprezę masową artystyczno-rozrywkową, masową imprezę sportową, w tym mecz piłki nożnej, o których mowa w pkt 2–4, z wyjątkiem imprez: z 2023 r. poz. 194) – jeżeli rodzaj imprezy odpowiada przeznaczeniu obiektu lub terenu, gdzie ma się ona odbyć;
+- **1)** imprezie masowej – należy przez to rozumieć imprezę masową artystyczno-rozrywkową, masową imprezę sportową, w tym mecz piłki nożnej, o których mowa w pkt 2–4, z wyjątkiem imprez: o ochotniczych strażach pożarnych (Dz. U. z 2023 r. poz. 194) – jeżeli rodzaj imprezy odpowiada przeznaczeniu obiektu lub terenu, gdzie ma się ona odbyć;
     - **a)** organizowanych w teatrach, operach, operetkach, filharmoniach, kinach, muzeach, bibliotekach, domach kultury i galeriach sztuki lub w innych podobnych obiektach,
     - **b)** organizowanych w szkołach i placówkach oświatowych przez zarządzających tymi szkołami i placówkami,
     - **c)** organizowanych w ramach współzawodnictwa sportowego dzieci i młodzieży,
     - **d)** sportowych organizowanych dla sportowców niepełnosprawnych,
     - **e)** sportu powszechnego o charakterze rekreacji ruchowej, ogólnodostępnym i nieodpłatnym, organizowanych na terenie otwartym,
     - **f)** zamkniętych organizowanych przez pracodawców dla ich pracowników,
-    - **g)** o których mowa w art. 34 ust. 2 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U.
+    - **g)** o których mowa w art. 34 ust. 2 ustawy z dnia 17 grudnia 2021 r.
 
 - **2)** imprezie masowej artystyczno-rozrywkowej – należy przez to rozumieć imprezę o charakterze artystycznym, rozrywkowym lub zorganizowane publiczne oglądanie przekazu telewizyjnego na ekranach lub urządzeniach umożliwiających uzyskanie obrazu o przekątnej przekraczającej 3 m, która ma się odbyć:
     - **a)** na stadionie, w innym obiekcie niebędącym budynkiem lub na terenie umożliwiającym przeprowadzenie imprezy masowej, na których liczba udostępnionych przez organizatora miejsc dla osób, ustalona zgodnie z przepisami prawa budowlanego oraz przepisami dotyczącymi ochrony przeciwpożarowej, wynosi nie mniej niż 1000,
@@ -485,6 +482,18 @@ o bezpieczeństwie imprez masowych
 
 4. Opinie, o których mowa w ust. 1 pkt 2, zachowują ważność przez 6 miesięcy od dnia ich wydania.
 
+**Art. 25a.** W przypadku imprezy masowej artystyczno-rozrywkowej wniosek, o którym mowa w art. 25 ust. 1 pkt 1, zawiera:
+
+- **1)** nazwę organizatora;
+- **2)** określenie rodzaju imprezy masowej;
+- **3)** nazwę imprezy masowej;
+- **4)** warunki przeprowadzenia imprezy masowej, w tym:
+    - **a)** miejsce jej przeprowadzenia,
+    - **b)** czas jej rozpoczęcia i zakończenia,
+    - **c)** maksymalną liczbę osób, które mogą w niej uczestniczyć,
+    - **d)** liczbę członków służby porządkowej oraz służby informacyjnej, ustaloną zgodnie z art. 6 ust. 2,
+    - **e)** informację o zainstalowaniu urządzeń rejestrujących obraz i dźwięk, o których mowa w art. 11.
+
 **Art. 26.**
 
 1. Organizator do wniosku, o którym mowa w art. 25 ust. 1 pkt 1, dołącza:
@@ -505,7 +514,7 @@ o bezpieczeństwie imprez masowych
 
 - **5)** informację o osobie wyznaczonej na kierownika do spraw bezpieczeństwa, w tym jej dane obejmujące: imię, nazwisko, numer PESEL – o ile został nadany, numer i datę wydania zaświadczenia o ukończeniu szkolenia dla kierowników do spraw bezpieczeństwa imprez masowych, a w przypadku imprezy masowej podwyższonego ryzyka dodatkowo numer wpisu na listę kwalifikowanych pracowników ochrony fizycznej;
 - **6)** informację o sposobie zapewnienia identyfikacji osób biorących udział w imprezie masowej – w przypadku meczu piłki nożnej lub imprezy masowej podwyższonego ryzyka;
-- **7)** informację o zainstalowanych urządzeniach rejestrujących obraz i dźwięk, o których mowa w art. 11;
+- **7)** informację o zainstalowanych urządzeniach rejestrujących obraz i dźwięk, o których mowa w art. 11<, z wyjątkiem wniosku, o którym mowa w art. 25 ust. 1 pkt 1, w przypadku imprezy masowej artystyczno-rozrywkowej>;
 - **8)** informację o powiadomieniu podmiotów, o których mowa w art. 25 ust. 1 pkt 3 – w przypadku przeprowadzania imprezy masowej w strefie nadgranicznej lub na terenach będących w zarządzie jednostek organizacyjnych podległych, podporządkowanych lub nadzorowanych przez Ministra Obrony Narodowej;
 - **9)** harmonogram udostępnienia obiektu lub terenu uczestnikom imprezy masowej oraz harmonogram opuszczenia przez nich tego obiektu lub terenu, jeżeli regulamin imprezy masowej przewiduje zmienną liczbę osób w czasie jej trwania.
 
@@ -562,6 +571,8 @@ o bezpieczeństwie imprez masowych
 
 6. Odwołanie organizatora od decyzji, o której mowa w ust. 5, nie wstrzymuje jej wykonania.
 
+**Art. 29a.** Jeżeli w przypadku imprezy masowej artystyczno-rozrywkowej organ nie wyda decyzji lub postanowienia kończącego postępowanie w sprawie w terminie, o którym mowa w art. 29 ust. 1, uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania zezwolenia na przeprowadzenie imprezy masowej albo odmowy jego wydania, zostało wydane zezwolenie na przeprowadzenie imprezy masowej na warunkach określonych we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach. Przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego stosuje się, z tym że organ niezwłocznie wydaje z urzędu zaświadczenie o milczącym załatwieniu sprawy.
+
 **Art. 30.**
 
 1. Jeżeli imprezy masowe są przeprowadzane przez tego samego organizatora w tych samych obiektach (terenach) umożliwiających przeprowadzenie imprezy masowej, co najmniej 2 razy w roku lub są to imprezy masowe, dla których opracowano terminarz imprez masowych organizowanych cyklicznie, organ wydaje zezwolenie na przeprowadzenie wskazanej przez organizatora liczby imprez masowych lub ich przeprowadzenie w okresie jednego roku.
@@ -576,26 +587,26 @@ o bezpieczeństwie imprez masowych
 
 **Art. 31.**
 
-1. Organ kontroluje zgodność przebiegu imprezy masowej podwyższonego ryzyka z warunkami określonymi w zezwoleniu.
+1. Organ kontroluje zgodność przebiegu imprezy masowej podwyższonego ryzyka z warunkami określonymi w zezwoleniu. <1a. W przypadku gdy impreza masowa artystyczno-rozrywkowa jest przeprowadzana na podstawie art. 29a, zgodność przebiegu tej imprezy kontroluje się z warunkami określonymi we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach.>
 
 2. Organ może kontrolować zgodność przebiegu imprezy masowej niebędącej imprezą masową podwyższonego ryzyka z warunkami określonymi w zezwoleniu.
 
-2a. Wykonując czynności, o których mowa w ust. 1 i 2, organ może korzystać z sił i środków właściwego miejscowo: komendanta powiatowego (rejonowego, miejskiego) Policji, komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, dysponenta zespołów ratownictwa medycznego i państwowego inspektora sanitarnego.
+2a. Wykonując czynności, o których mowa w [ust. 1 i 2]<ust. 1–2>, organ może korzystać z sił i środków właściwego miejscowo: komendanta powiatowego (rejonowego, miejskiego) Policji, komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, dysponenta zespołów ratownictwa medycznego i państwowego inspektora sanitarnego.
 
-3. Organ w związku z przeprowadzaną kontrolą, o której mowa w ust. 1 i 2, ma prawo do:
+3. Organ w związku z przeprowadzaną kontrolą, o której mowa w [ust. 1 i 2] <ust. 1–2>, ma prawo do:
 
 - **1)** żądania od organizatora informacji, dokumentów i danych, niezbędnych do sprawowania kontroli;
 - **2)** swobodnego wstępu do miejsca przeprowadzania imprezy masowej i innych pomieszczeń związanych bezpośrednio z przeprowadzaniem imprezy masowej;
 - **3)** przeprowadzania lustracji miejsc, o których mowa w pkt 2;
 - **4)** żądania od osób działających w imieniu i na rzecz organizatora udzielenia informacji w formie ustnej i pisemnej w zakresie przeprowadzanej kontroli.
 
-4. W przypadku stwierdzenia niespełnienia przez organizatora warunków określonych w zezwoleniu organ może wydać decyzję o przerwaniu imprezy masowej, nadając jej rygor natychmiastowej wykonalności, o czym niezwłocznie powiadamia właściwego wojewodę. Decyzję doręcza się organizatorowi w terminie 7 dni od dnia przerwania imprezy.
+4. W przypadku stwierdzenia niespełnienia przez organizatora warunków określonych w zezwoleniu <albo w przypadku określonym w art. 29a we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach> organ może wydać decyzję o przerwaniu imprezy masowej, nadając jej rygor natychmiastowej wykonalności, o czym niezwłocznie powiadamia właściwego wojewodę. Decyzję doręcza się organizatorowi w terminie 7 dni od dnia przerwania imprezy.
 
 4a. Wydając decyzję, o której mowa w ust. 4, organ bierze również pod uwagę zagrożenie bezpieczeństwa, które może spowodować przerwanie imprezy masowej.
 
 5. W przypadku stwierdzenia naruszenia warunków bezpieczeństwa imprezy masowej przez jej organizatora, podmioty, o których mowa w art. 25 ust. 1 pkt 2, mogą wnioskować do organu o jej przerwanie.
 
-**Art. 32.** Organ wydaje decyzję o zakazie przeprowadzenia imprezy masowej, jeżeli po wydaniu zezwolenia stwierdzi, że zostały naruszone warunki bezpieczeństwa dające podstawę do jego wydania.
+**Art. 32.** Organ wydaje decyzję o zakazie przeprowadzenia imprezy masowej, jeżeli po wydaniu zezwolenia <albo w przypadku określonym w art. 29a po upływie terminu do wydania zezwolenia albo odmowy jego wydania,> stwierdzi, że zostały naruszone warunki bezpieczeństwa dające podstawę do jego wydania.
 
 **Art. 33.**
 
@@ -864,13 +875,7 @@ o bezpieczeństwie imprez masowych
 
 **Art. 57a.** Kto w miejscu i w czasie trwania masowej imprezy sportowej używa elementu odzieży lub przedmiotu w celu uniemożliwienia lub istotnego utrudnienia rozpoznania osoby, podlega karze ograniczenia wolności albo grzywny nie niższej niż 2000 zł.
 
-**Art. 58.**
-
-1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie nie mniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.
-
-2. Kto, organizując imprezę masową, nie zachowuje wymogów i warunków bezpieczeństwa określonych w art. 5 ust. 2 lub w art. 6 ust. 1, podlega grzywnie nie mniejszej niż 180 stawek dziennych.
-
-3. Tej samej karze podlega, kto będąc członkiem służby porządkowej lub służby informacyjnej, przekraczając swoje uprawnienia lub niedopełniając obowiązków powoduje zagrożenie bezpieczeństwa imprezy masowej.
+**Art. 58.** [1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie nie mniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.] <1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo – w przypadku określonym w art. 29a – we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie niemniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.> 2. Kto, organizując imprezę masową, nie zachowuje wymogów i warunków bezpieczeństwa określonych w art. 5 ust. 2 lub w art. 6 ust. 1, podlega grzywnie nie mniejszej niż 180 stawek dziennych. 3. Tej samej karze podlega, kto będąc członkiem służby porządkowej lub służby informacyjnej, przekraczając swoje uprawnienia lub niedopełniając obowiązków powoduje zagrożenie bezpieczeństwa imprezy masowej.
 
 **Art. 59.**
 
@@ -898,7 +903,7 @@ o bezpieczeństwie imprez masowych
 
 **Art. 63.** Postępowanie w sprawach o wykroczenia określone w art. 54–57a prowadzi się na podstawie przepisów o postępowaniu przyspieszonym, o którym mowa w rozdziale 15 ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2022 r. poz. 1124).
 
-**Art. 64.** Postępowanie w sprawach o przestępstwa określone w art. 59–61 prowadzi się na podstawie przepisów o postępowaniu przyspieszonym, o którym mowa w rozdziale 54a ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2022 r. poz. 1375, 1855, 2582 i 2600), o ile zachodzą przesłanki do rozpoznania sprawy w tym postępowaniu.
+**Art. 64.** Postępowanie w sprawach o przestępstwa określone w art. 59– 61 prowadzi się na podstawie przepisów o postępowaniu przyspieszonym, o którym mowa w rozdziale 54a ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2022 r. poz. 1375, 1855, 2582 i 2600), o ile zachodzą przesłanki do rozpoznania sprawy w tym postępowaniu.
 
 **Art. 65.**
 
@@ -916,13 +921,13 @@ o bezpieczeństwie imprez masowych
 
 **Art. 65a.** Sąd może po upływie połowy okresu, na który orzeczono środek karny określony w art. 65 ust. 1 i 2, uznać go za wykonany, jeżeli ukarany przestrzegał porządku prawnego, a środek karny był w stosunku do niego wykonywany przynajmniej przez rok.
 
-**Art. 66.** Wobec sprawców przestępstw przeciwko życiu i zdrowiu, przeciwko bezpieczeństwu powszechnemu oraz przestępstw, o których mowa w art. 222–224 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, 1726, 1855, 2339 i 2600), popełnionych w związku z masową imprezą sportową, w tym meczem piłki nożnej, lub o których mowa w art. 59–61 niniejszej ustawy, sąd orzeka zakaz wstępu na imprezę masową.
+**Art. 66.** Wobec sprawców przestępstw przeciwko życiu i zdrowiu, przeciwko bezpieczeństwu powszechnemu oraz przestępstw, o których mowa w art. 222– 224 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, 1726, 1855, 2339 i 2600), popełnionych w związku z masową imprezą sportową, w tym meczem piłki nożnej, lub o których mowa w art. 59–61 niniejszej ustawy, sąd orzeka zakaz wstępu na imprezę masową.
 
 **Art. 67.** Zakaz wstępu na imprezę masową, o którym mowa w art. 65, dotyczy również meczu piłki nożnej rozgrywanego przez polską kadrę narodową i polski klub sportowy poza terytorium Rzeczypospolitej Polskiej.
 
 **Art. 68.** Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, określi, w drodze rozporządzenia, sposób wykonywania orzeczonego za wykroczenie albo przestępstwo obowiązku osobistego stawiennictwa w jednostce organizacyjnej Policji lub w miejscu określonym przez właściwego, ze względu na miejsce zamieszkania osoby ukaranej albo skazanej, komendanta powiatowego (rejonowego, miejskiego) Policji, w czasie trwania imprezy masowej, uwzględniając sposób dokumentowania wykonania tego obowiązku.
 
-#### Rozdział 9a (utracił moc)
+#### Rozdział 9a
 
 #### Rozdział 10 Zmiany w przepisach, przepisy epizodyczne, przejściowe i końcowe
 

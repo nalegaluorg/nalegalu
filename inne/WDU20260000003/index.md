@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-29 |
 | Data wydania | 2026-01-05 |
-| Ostatnia zmiana | 2026-05-06 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000003) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/3/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -955,12 +955,12 @@ source: pdf
 
 **Art. 152.**
 
-1. Podmioty niepubliczne składające wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej <z informacją o podjęciu działalności gospodarczej> od dnia 1 stycznia 2025 r. są obowiązane do przekazania:
+1. Podmioty niepubliczne składające wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej od dnia 1 stycznia 2025 r. są obowiązane do przekazania:
 
 - **1)** danych niezbędnych do utworzenia adresu do doręczeń w ramach publicznej usługi rejestrowanego doręczenia elektronicznego albo
 - **2)** adresu do doręczeń elektronicznych powiązanego z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego oraz danych niezbędnych w celu wpisania tego adresu do bazy adresów elektronicznych.
 
-2. Podmioty niepubliczne nieposiadające adresu do doręczeń elektronicznych wpisanego do bazy adresów elektronicznych, wpisane do Centralnej Ewidencji i Informacji o Działalności Gospodarczej do dnia 31 grudnia 2024 r., składające w okresie od dnia 1 lipca 2025 r. do dnia 30 września 2026 r. [wniosek o zmianę wpisu] <wniosek o zmianę wpisu w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej lub wniosek o wpis informacji o wznowieniu wykonywania działalności gospodarczej>, są obowiązane do:
+2. Podmioty niepubliczne nieposiadające adresu do doręczeń elektronicznych wpisanego do bazy adresów elektronicznych, wpisane do Centralnej Ewidencji i Informacji o Działalności Gospodarczej do dnia 31 grudnia 2024 r., składające w okresie od dnia 1 lipca 2025 r. do dnia 30 września 2026 r. wniosek o zmianę wpisu w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej lub wniosek o wpis informacji o wznowieniu wykonywania działalności gospodarczej, są obowiązane do:
 
 - **1)** przekazania danych niezbędnych do utworzenia adresu do doręczeń elektronicznych powiązanego z publiczną usługą rejestrowanego doręczenia elektronicznego albo
 - **2)** przekazania adresu do doręczeń elektronicznych powiązanego z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego świadczoną przez kwalifikowanego dostawcę oraz danych niezbędnych w celu wpisania tego adresu do bazy adresów elektronicznych, albo
@@ -1031,7 +1031,7 @@ source: pdf
 
 **Art. 158.**
 
-1. W okresie od dnia wejścia w życie niniejszej ustawy do dnia poprzedzającego dzień zaistnienia obowiązku jej stosowania, o którym mowa w art. 155, do doręczania przez podmioty publiczne w rozumieniu ustawy zmienianej w art. 105 do podmiotów niebędących podmiotami publicznymi w rozumieniu tej ustawy, dokonywanego w systemie teleinformatycznym organu administracji publicznej, stosuje się art. 39, art. 39 1 , art. 40 § 4 oraz art. 46 § 4–9 ustawy zmienianej w art. 61 w brzmieniu dotychczasowym oraz art. 144a i art. 152a ustawy zmienianej w art. 84 w brzmieniu dotychczasowym.
+1. W okresie od dnia wejścia w życie niniejszej ustawy do dnia poprzedzającego dzień zaistnienia obowiązku jej stosowania, o którym mowa w art. 155, do doręczania przez podmioty publiczne w rozumieniu ustawy zmienianej w art. 105 do podmiotów niebędących podmiotami publicznymi w rozumieniu tej ustawy, dokonywanego w systemie teleinformatycznym organu administracji publicznej, stosuje się art. 39, art. 39¹, art. 40 § 4 oraz art. 46 § 4–9 ustawy zmienianej w art. 61 w brzmieniu dotychczasowym oraz art. 144a i art. 152a ustawy zmienianej w art. 84 w brzmieniu dotychczasowym.
 
 2. (uchylony)
 

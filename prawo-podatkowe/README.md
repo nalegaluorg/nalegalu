@@ -2,10 +2,24 @@
 
 Akty prawne z dziedziny: **Prawo podatkowe**.
 
-Łącznie: **195** aktów
+Łącznie: **208** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001695](WDU20260001695/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001636](WDU20260001636/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001586](WDU20260001586/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
+| [WDU20260001585](WDU20260001585/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
+| [WDU20260001541](WDU20260001541/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku dochodowym | Ustawa | obowiązujący |  |
+| [WDU20260001509](WDU20260001509/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów | Ustawa | obowiązujący |  |
+| [WDU20260001494](WDU20260001494/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 9 listopada 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001452](WDU20260001452/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 listopada 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001446](WDU20260001446/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy o podatku od towarów  | Ustawa | obowiązujący |  |
+| [WDU20260001444](WDU20260001444/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001371](WDU20260001371/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
+| [WDU20260001354](WDU20260001354/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatkach i opłatach l | Ustawa | obowiązujący |  |
+| [WDU20260001270](WDU20260001270/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o podatku od towarów i us | Ustawa | obowiązujący |  |
+| [WDU20260001263](WDU20260001263/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000846](WDU20260000846/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Ordynacja podatkowa oraz n | Ustawa | obowiązujący |  |
 | [WDU20260000825](WDU20260000825/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Ordynacja podatkowa | Ustawa | obowiązujący |  |
 | [WDU20260000779](WDU20260000779/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o podatku dochodowym od osób | Ustawa | obowiązujący |  |
@@ -31,7 +45,6 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU20250001022](WDU20250001022/index.md) | Ustawa z dnia 25 czerwca 2025 r. o zmianie ustawy o podatku dochodowym od o | Ustawa | obowiązujący |  |
 | [WDU20250000896](WDU20250000896/index.md) | Ustawa z dnia 24 czerwca 2025 r. o zmianie ustawy o podatku od towarów i us | Ustawa | obowiązujący |  |
 | [WDU20250000894](WDU20250000894/index.md) | Ustawa z dnia 24 czerwca 2025 r. o zmianie ustawy o Krajowej Administracji  | Ustawa | obowiązujący |  |
-| [WDU20250000775](WDU20250000775/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 maja 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000497](WDU20250000497/index.md) | Ustawa z dnia 4 kwietnia 2025 r. o zmianie ustawy - Ordynacja podatkowa ora | Ustawa | obowiązujący |  |
 | [WDU20250000231](WDU20250000231/index.md) | Rozporządzenie Ministra Finansów z dnia 21 lutego 2025 r. w sprawie wzorów  | Rozporządzenie | obowiązujący |  |
 | [WDU20250000222](WDU20250000222/index.md) | Ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy o podatku od towarów i u | Ustawa | obowiązujący |  |
@@ -68,7 +81,6 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU20200001188](WDU20200001188/index.md) | Rozporządzenie Ministra Finansów z dnia 1 lipca 2020 r. w sprawie wzoru zaw | Rozporządzenie | obowiązujący |  |
 | [WDU20200001106](WDU20200001106/index.md) | Ustawa z dnia 28 maja 2020 r. o zmianie ustawy o podatku dochodowym od osób | Ustawa | obowiązujący |  |
 | [WDU20200001065](WDU20200001065/index.md) | Ustawa z dnia 5 czerwca 2020 r. o zmianie ustawy o podatku dochodowym od os | Ustawa | obowiązujący |  |
-| [WDU20200000907](WDU20200000907/index.md) | Rozporządzenie Ministra Finansów z dnia 19 maja 2020 r. w sprawie deklaracj | Rozporządzenie | obowiązujący |  |
 | [WDU20200000183](WDU20200000183/index.md) | Ustawa z dnia 20 grudnia 2019 r. o zmianie ustawy o podatku dochodowym od o | Ustawa | obowiązujący |  |
 | [WDU20200000179](WDU20200000179/index.md) | Ustawa z dnia 9 stycznia 2020 r. o zmianie ustawy o podatku dochodowym od o | Ustawa | obowiązujący |  |
 | [WDU20190001835](WDU20190001835/index.md) | Ustawa z dnia 30 sierpnia 2019 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
@@ -123,7 +135,7 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU20130001387](WDU20130001387/index.md) | Ustawa z dnia 8 listopada 2013 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
 | [WDU20130001145](WDU20130001145/index.md) | Ustawa z dnia 30 sierpnia 2013 r. o zmianie ustawy - Ordynacja podatkowa or | Ustawa | obowiązujący |  |
 | [WDU20130001027](WDU20130001027/index.md) | Ustawa z dnia 26 lipca 2013 r. o zmianie ustawy o podatku od towarów i usłu | Ustawa | obowiązujący |  |
-| [WDU20130000035](WDU20130000035/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o podatku od towarów i usł | Ustawa | obowiązujący |  |
+| [WDU20130000035](WDU20130000035/index.md) | Ustawa z dnia 7 grudnia 2012 r. o zmianie ustawy o podatku od towarów i usł | Ustawa | obowiązujący | [tak](WDU20130000035/orzecznictwo.md) |
 | [WDU20120001530](WDU20120001530/index.md) | Ustawa z dnia 12 grudnia 2012 r. o zmianie ustawy o finansach publicznych o | Ustawa | obowiązujący |  |
 | [WDU20120001278](WDU20120001278/index.md) | Ustawa z dnia 24 października 2012 r. o zmianie ustawy o podatku dochodowym | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20112341389](WDU20112341389/index.md) | Ustawa z dnia 16 września 2011 r. o zmianie ustawy o funduszach inwestycyjn | Ustawa | obowiązujący |  |
@@ -131,6 +143,7 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU20110640332](WDU20110640332/index.md) | Ustawa z dnia 18 marca 2011 r. o zmianie ustawy o podatku od towarów i usłu | Ustawa | obowiązujący | [tak](WDU20110640332/orzecznictwo.md) |
 | [WDU20102471652](WDU20102471652/index.md) | Ustawa z dnia 16 grudnia 2010 r. o zmianie ustawy o podatku od towarów i us | Ustawa | obowiązujący | [tak](WDU20102471652/orzecznictwo.md) |
 | [WDU20102261476](WDU20102261476/index.md) | Ustawa z dnia 29 października 2010 r. o zmianie ustawy o podatku od towarów | Ustawa | obowiązujący | [tak](WDU20102261476/orzecznictwo.md) |
+| [WDU20102191442](WDU20102191442/index.md) | Ustawa z dnia 24 września 24 września 2010 r. o zmianie ustawy o podatku do | Ustawa | obowiązujący |  |
 | [WDU20101971306](WDU20101971306/index.md) | Ustawa z dnia 24 września 2010 r. o zmianie ustawy - Ordynacja podatkowa or | Ustawa | obowiązujący |  |
 | [WDU20100750473](WDU20100750473/index.md) | Ustawa z dnia 18 marca 2010 r. o zmianie ustawy o podatku dochodowym od osó | Ustawa | obowiązujący |  |
 | [WDU20100570357](WDU20100570357/index.md) | Ustawa z dnia 19 lutego 2010 r. o zmianie ustawy o podatku od towarów i usł | Ustawa | obowiązujący |  |
@@ -202,4 +215,4 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU19920210086](WDU19920210086/index.md) | Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych | Ustawa | akt posiada tekst jednolity | [tak](WDU19920210086/orzecznictwo.md) |
 | [WDU19910800350](WDU19910800350/index.md) | Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych. | Ustawa | akt posiada tekst jednolity | [tak](WDU19910800350/orzecznictwo.md) |
 
-*195 aktów • [← Powrót do spisu głównego](../README.md)*
+*208 aktów • [← Powrót do spisu głównego](../README.md)*

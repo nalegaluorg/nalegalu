@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-02-24 |
 | Data wydania | 2022-04-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-07-31 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220000857) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/857/text.pdf) |
 
 **Art. 1.** Ustawa określa zasady:
@@ -35,9 +35,9 @@ source: pdf
 **Art. 2.** Ilekroć w ustawie jest mowa o:
 
 - **1)** obiekcie przestrzeni publicznej – oznacza to gminną lub powiatową jednostkę organizacyjną, wojewódzką samorządową jednostkę organizacyjną, jednostkę pomocniczą gminy, budowlę, obiekt, urządzenie użyteczności publicznej, w tym drogę, ulicę, most i plac;
-- **2)** patronie – oznacza to nazwę obiektu przestrzeni publicznej odwołującą się do imienia, nazwiska, przydomku lub pseudonimu:
+- **2)** patronie – oznacza to nazwę obiektu przestrzeni publicznej odwołującą się do imienia, nazwiska, przydomku lub pseudonimu: o Narodowych Obchodach Setnej Rocznicy Odzyskania Niepodległości Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 866),
     - **a)** historycznego władcy Państwa Polskiego lub księcia polskiego okresu rozbicia dzielnicowego,
-    - **b)** Ojca Niepodległości w rozumieniu ustawy z dnia 7 kwietnia 2017 r. o Narodowych Obchodach Setnej Rocznicy Odzyskania Niepodległości Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 866),
+    - **b)** Ojca Niepodległości w rozumieniu ustawy z dnia 7 kwietnia 2017 r.
     - **c)** innej osoby zasłużonej dla budowania i umacniania Państwa Polskiego, tożsamości Narodu Polskiego lub dla rozwoju społeczeństwa poprzez: – udział w walce o niepodległość lub ochronę granic Państwa Polskiego, – zaangażowanie w rozwój gospodarczy Państwa Polskiego lub – dorobek artystyczny, naukowy lub działalność społeczną,
     - **d)** osoby ogłoszonej świętą lub błogosławioną przez Kościół Katolicki lub inny kościół chrześcijański;
 
@@ -63,7 +63,9 @@ source: pdf
 
 1. Uchwały dotyczące zmiany patrona lub patronatu podjęte przez organ jednostki samorządu terytorialnego, związku jednostek samorządu terytorialnego albo związku metropolitalnego, które są niezgodne z przepisem art. 4, są nieważne.
 
-2. Przepisy art. 91 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2022 r. poz. 559 i 583), art. 79 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2022 r. poz. 528 i 583), art. 82 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2022 r. poz. 547 i 583) oraz art. 16 ustawy z dnia 9 października 2015 r. o związkach metropolitalnych (Dz. U. poz. 1890 oraz z 2016 r. poz. 2260) stosuje się odpowiednio.
+2. Przepisy art. 91 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 79 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i
+
+- **912)** oraz art. 82 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720) stosuje się odpowiednio.
 
 3. Stwierdzenie przez organ nadzoru nieważności uchwały dotyczącej zmiany patrona lub patronatu wstrzymuje jej wykonanie z mocy prawa z dniem doręczenia rozstrzygnięcia nadzorczego.
 

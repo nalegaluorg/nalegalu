@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 grudnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom
 
+*USTAWA z dnia 7 lipca 2022 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1900 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-19 |
 | Data wydania | 2025-12-31 |
-| Ostatnia zmiana | 2026-01-02 |
+| Ostatnia zmiana | 2026-08-21 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001900) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1900/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (Dz. U. z 2024 r. poz. 984), z uwzględnieniem zmian wprowadzonych ustawą z dnia 6 grudnia 2024 r. o zmianie ustawy o rachunkowości, ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym oraz niektórych innych ustaw (Dz. U. poz. 1863) oraz zmian wynikających z przepisów ogłoszonych przed dniem 11 grudnia 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 35 ustawy z dnia 6 grudnia 2024 r. o zmianie ustawy o rachunkowości, ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym oraz niektórych innych ustaw (Dz. U. poz. 1863), który stanowi: „ Art. 35. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 12, który wchodzi w życie z dniem 1 stycznia 2025 r.; 2) art. 3, który wchodzi w życie z dniem 1 kwietnia 2025 r.; 3) art. 13, który wchodzi w życie z dniem 22 czerwca 2025 r.; 4) art. 10, który wchodzi w życie z dniem 1 lipca 2025 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 7 lipca 2022 r.
-o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -306,7 +303,7 @@ o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kr
 
 6. W przypadku niewydania przez Komisję decyzji, o której mowa w ust. 4, lub gdy nie doszło do przeniesienia praw i obowiązków zgodnie z ust. 4, dotychczasowy dostawca usług finansowania społecznościowego niezwłocznie zawiadamia Komisję o wyznaczeniu podmiotu przechowującego dokumenty dotyczące umów zawartych przez tego dostawcę z inwestorami i właścicielami projektów. W przypadku wyznaczenia przechowawcy przez sąd rejestrowy na podstawie art. 476 § 3 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych zawiadomienia dokonuje ten sąd.
 
-**Art. 23.** W przypadku naruszenia lub uzasadnionego podejrzenia naruszenia przepisów art. 16 ust. 1 lub 2 lub art. 18 ust. 1 lub przepisów art. 23 ust. 2–4, 8 lub 11–13 lub art. 24 ust. 1–3, 6 lub 7 rozporządzenia 2020/1503 lub przepisów aktów delegowanych wydanych na podstawie art. 23 ust. 16 tego rozporządzenia Komisja może, w drodze decyzji:
+**Art. 23.** W przypadku naruszenia lub uzasadnionego podejrzenia naruszenia przepisów art. 16 ust. 1 lub 2 lub art. 18 ust. 1 lub przepisów art. 23 ust. 2–4, 8 lub 11– 13 lub art. 24 ust. 1–3, 6 lub 7 rozporządzenia 2020/1503 lub przepisów aktów delegowanych wydanych na podstawie art. 23 ust. 16 tego rozporządzenia Komisja może, w drodze decyzji:
 
 - **1)** nakazać dostawcy usług finansowania społecznościowego wstrzymanie rozpoczęcia oferty finansowania społecznościowego albo przerwanie jej przebiegu – na okres nie dłuższy niż 10 kolejnych dni roboczych;
 - **2)** zakazać dostawcy usług finansowania społecznościowego rozpoczęcia oferty finansowania społecznościowego.
@@ -352,7 +349,7 @@ o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kr
 
 #### Rozdział 5 Opłaty na pokrycie kosztów nadzoru
 
-**Art. 31.** Udzielenie zezwolenia, o którym mowa w art. 12 ust. 1 rozporządzenia 2020/1503, oraz rozszerzenie zakresu tego zezwolenia podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
+**Art. 31.** Wniosek o udzielenie zezwolenia, o którym mowa w art. 12 ust. 1 rozporządzenia 2020/1503, oraz wniosek o rozszerzenie zakresu tego zezwolenia podlegają opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. Do wniosków dołącza się dokument potwierdzający wniesienie opłaty.
 
 **Art. 32.**
 
@@ -650,8 +647,8 @@ o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kr
 **Art. 90.** W okresie od dnia wejścia w życie ustawy do dnia 31 grudnia 2022 r. z obowiązku wpłaty, o której mowa w art. 16a ust. 1 ustawy zmienianej w art. 66 , są zwolnieni kredytodawcy będący bankami, którzy nie spełniają:
 
 - **1)** wymogów w zakresie funduszy własnych na poziomie określonym w art. 92 ust. 1 lit. a–c rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniającego rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem nr 575/2013”, z uwzględnieniem dodatkowego wymogu w zakresie funduszy własnych ponad wartość wynikającą z wymogów obliczonych zgodnie ze szczegółowymi zasadami określonymi w przepisach rozporządzenia nr 575/2013, o którym mowa w art. 138 ust. 2 pkt 2 ustawy zmienianej w art. 47 , uwzględniającego inne rodzaje ryzyka niż ryzyko nadmiernej dźwigni, o którym mowa w art. 92 ust. 1 lit. d rozporządzenia nr 575/2013, powiększonego o 1,5 punktu procentowego zgodnie z art. 142 ust. 4 ustawy zmienianej w art. 47 , na zasadzie indywidualnej, o której mowa w art. 6–10 rozporządzenia nr 575/2013, zasadzie subskonsolidowanej, o której mowa w art. 4 ust. 1 pkt 49 rozporządzenia nr 575/2013, lub zasadzie skonsolidowanej, o której mowa w art. 4 ust. 1 pkt 48 rozporządzenia nr 575/2013, lub
-- **2)** wymogów w zakresie funduszy własnych na poziomie określonym w art. 92 ust. 1 lit. d rozporządzenia nr 575/2013 z uwzględnieniem dodatkowego wymogu w zakresie funduszy własnych, o którym mowa w art. 138 ust. 2 pkt 2 ustawy zmienianej w art. 47 , uwzględniającego ryzyko nadmiernej dźwigni w niewystarczającym stopniu pokryte wymogiem określonym w art. 92 ust. 1 lit. d rozporządzenia nr 575/2013, ponad wartość wynikającą z wymogów obliczonych zgodnie z art. 92 ust. 1 lit. d rozporządzenia nr 575/2013, na zasadzie indywidualnej, o której mowa w art. 6–10 rozporządzenia nr 575/2013, zasadzie subskonsolidowanej, o której mowa w art. 4 ust. 1 pkt 49 rozporządzenia nr 575/2013, lub zasadzie skonsolidowanej, o której mowa w art. 4 ust. 1 pkt 48 rozporządzenia nr 575/2013, lub
-- **3)** wymogów dotyczących płynności określonych w art. 412 i art. 413 rozporządzenia nr 575/2013 z uwzględnieniem dodatkowego wymogu w zakresie płynności ponad wartość wynikającą z wymogów obliczonych zgodnie ze szczegółowymi zasadami określonymi w przepisach rozporządzenia nr 575/2013, o którym mowa w art. 138 ust. 2 pkt 1 ustawy zmienianej w art. 47 , na zasadzie indywidualnej, o której mowa w art. 6–10 rozporządzenia nr 575/2013, lub zasadzie skonsolidowanej, o której mowa w art. 4 ust. 1 pkt 48 rozporządzenia nr 575/2013, a w przypadku stosowania odstępstwa od stosowania wymogów dotyczących płynności na zasadzie indywidualnej zgodnie z art. 8 rozporządzenia nr 575/2013 – na poziomie podgrupy płynnościowej w rozumieniu rozporządzenia nr 575/2013, lub
+- **2)** wymogów w zakresie funduszy własnych na poziomie określonym w art. 92 ust. 1 lit. d rozporządzenia nr 575/2013 z uwzględnieniem dodatkowego wymogu w zakresie funduszy własnych, o którym mowa w art. 138 ust. 2 pkt 2 ustawy zmienianej w art. 47 , uwzględniającego ryzyko nadmiernej dźwigni w niewystarczającym stopniu pokryte wymogiem określonym w art. 92 ust. 1 lit. d rozporządzenia nr 575/2013, ponad wartość wynikającą z wymogów obliczonych zgodnie z art. 92 ust. 1 lit. d rozporządzenia nr 575/2013, na zasadzie indywidualnej, o której mowa w art. 6– 10 rozporządzenia nr 575/2013, zasadzie subskonsolidowanej, o której mowa w art. 4 ust. 1 pkt 49 rozporządzenia nr 575/2013, lub zasadzie skonsolidowanej, o której mowa w art. 4 ust. 1 pkt 48 rozporządzenia nr 575/2013, lub
+- **3)** wymogów dotyczących płynności określonych w art. 412 i art. 413 rozporządzenia nr 575/2013 z uwzględnieniem dodatkowego wymogu w zakresie płynności ponad wartość wynikającą z wymogów obliczonych zgodnie ze szczegółowymi zasadami określonymi w przepisach rozporządzenia nr 575/2013, o którym mowa w art. 138 ust. 2 pkt 1 ustawy zmienianej w art. 47 , na zasadzie indywidualnej, o której mowa w art. 6– 10 rozporządzenia nr 575/2013, lub zasadzie skonsolidowanej, o której mowa w art. 4 ust. 1 pkt 48 rozporządzenia nr 575/2013, a w przypadku stosowania odstępstwa od stosowania wymogów dotyczących płynności na zasadzie indywidualnej zgodnie z art. 8 rozporządzenia nr 575/2013 – na poziomie podgrupy płynnościowej w rozumieniu rozporządzenia nr 575/2013, lub
 - **4)** wymogu w zakresie minimalnego poziomu funduszy własnych i zobowiązań kwalifikowalnych, o którym mowa w art. 97 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2022 r. poz. 2253).
 
 **Art. 91.** W przypadku zawieszenia wykonania umowy o kredyt hipoteczny na podstawie art. 31fa ust. 1 pkt 2 ustawy zmienianej w art. 71 z dniem wejścia w życie ustawy kończy się okres tego zawieszenia.
