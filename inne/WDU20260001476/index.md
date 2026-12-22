@@ -104,7 +104,7 @@ source: pdf
 
 **Art. 7.** Umorzenie należności z tytułu składek na ubezpieczenie społeczne nie ma wpływu na prawo do świadczeń z ubezpieczeń społecznych dla ubezpieczonych innych niż wymienieni w art. 6 i na wysokość tych świadczeń.
 
-**Art. 8.** W przypadku umorzenia należności z tytułu składek na ubezpieczenie społeczne za osobę prowadzącą działalność gospodarczą oraz osobę z nią współpracującą lub za inną osobę opłacającą składki za siebie okresy podlegania ubezpieczeniu społecznemu objęte umorzeniem wlicza się do okresu zatrudnienia, o którym mowa w art. 302 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
+**Art. 8.** W przypadku umorzenia należności z tytułu składek na ubezpieczenie społeczne za osobę prowadzącą działalność gospodarczą oraz osobę z nią współpracującą lub za inną osobę opłacającą składki za siebie okresy podlegania ubezpieczeniu społecznemu objęte umorzeniem wlicza się do okresu zatrudnienia, o którym mowa w art. 302¹ § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 **Art. 9.** W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 1474).
 

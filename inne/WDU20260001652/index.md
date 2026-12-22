@@ -26,7 +26,7 @@ source: pdf
 | Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001652) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/1652/text.pdf) |
 
-w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych Na podstawie art. 22 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370, 731 i 846) zarządza się, co następuje:
+w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych Na podstawie art. 22⁸ ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370, 731 i 846) zarządza się, co następuje:
 § 1. Rozporządzenie określa szczegółowy zakres obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych, zwanych dalej „ubezpieczonymi”, za szkody wyrządzone przy wykonywaniu czynności, o których mowa w art. 4 i art. 6 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, zwanego dalej „ubezpieczeniem OC”, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną tego ubezpieczenia.
 § 2. 1. Ubezpieczeniem OC jest objęta odpowiedzialność cywilna ubezpieczonego za szkody wyrządzone w następstwie działania lub zaniechania tego ubezpieczonego, w okresie trwania ochrony ubezpieczeniowej, przy wykonywaniu czynności, o których mowa w art. 4 i art. 6 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, zwanej dalej „ustawą”.
 2. Ubezpieczenie OC nie obejmuje szkód:

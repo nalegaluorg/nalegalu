@@ -513,15 +513,15 @@ source: pdf
 
 1. Strona rządowa, w terminie do dnia 30 kwietnia 2025 r., przedstawi do opinii Rady Dialogu Społecznego wieloletnie założenia makroekonomiczne wykorzystywane na potrzeby opracowania projektu ustawy budżetowej na rok 2026, o których mowa w art. 138 ust. 1a ustawy zmienianej w art. 35, w brzmieniu nadanym niniejszą ustawą.
 
-2. Strony Rady Dialogu Społecznego reprezentujące osoby wykonujące pracę zarobkową, o których mowa w art. 1 pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, oraz pracodawców, o których mowa w art. 1 pkt 2 tej ustawy, w terminie 14 dni od dnia otrzymania założeń, o których mowa w ust. 1, przedstawią o nich wspólną opinię oraz wspólną propozycję w sprawie wzrostu w następnym roku:
+2. Strony Rady Dialogu Społecznego reprezentujące osoby wykonujące pracę zarobkową, o których mowa w art. 1¹ pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, oraz pracodawców, o których mowa w art. 1¹ pkt 2 tej ustawy, w terminie 14 dni od dnia otrzymania założeń, o których mowa w ust. 1, przedstawią o nich wspólną opinię oraz wspólną propozycję w sprawie wzrostu w następnym roku:
 
 - **1)** wynagrodzeń w gospodarce narodowej, w tym w państwowej sferze budżetowej;
 - **2)** minimalnego wynagrodzenia za pracę;
 - **3)** emerytur i rent z Funduszu Ubezpieczeń Społecznych.
 
-3. W przypadku gdy w terminie, o którym mowa w ust. 2, strony Rady Dialogu Społecznego reprezentujące osoby wykonujące pracę zarobkową, o których mowa w art. 1 pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, oraz pracodawców, o których mowa w art. 1 pkt 2 tej ustawy, nie przedstawią wspólnej opinii lub propozycji, o których mowa w ust. 2, każda z tych stron może, w terminie 5 dni roboczych, przedstawić swoją opinię lub propozycję w każdej ze spraw, o których mowa w ust. 2.
+3. W przypadku gdy w terminie, o którym mowa w ust. 2, strony Rady Dialogu Społecznego reprezentujące osoby wykonujące pracę zarobkową, o których mowa w art. 1¹ pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, oraz pracodawców, o których mowa w art. 1¹ pkt 2 tej ustawy, nie przedstawią wspólnej opinii lub propozycji, o których mowa w ust. 2, każda z tych stron może, w terminie 5 dni roboczych, przedstawić swoją opinię lub propozycję w każdej ze spraw, o których mowa w ust. 2.
 
-4. W przypadku gdy w terminie, o którym mowa w ust. 3, strona Rady Dialogu Społecznego reprezentująca osoby wykonujące pracę zarobkową, o których mowa w art. 1 pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, lub pracodawców, o których mowa w art. 1 pkt 2 tej ustawy, nie przedstawi opinii lub propozycji, o których mowa w ust. 2, opinię lub propozycję w każdej ze spraw, o których mowa w ust. 2, może przedstawić, w terminie 5 dni roboczych, każda z organizacji, której przedstawiciele reprezentują daną stronę w Radzie Dialogu Społecznego.
+4. W przypadku gdy w terminie, o którym mowa w ust. 3, strona Rady Dialogu Społecznego reprezentująca osoby wykonujące pracę zarobkową, o których mowa w art. 1¹ pkt 1 ustawy z dnia 23 maja 1991 r. o związkach zawodowych, lub pracodawców, o których mowa w art. 1¹ pkt 2 tej ustawy, nie przedstawi opinii lub propozycji, o których mowa w ust. 2, opinię lub propozycję w każdej ze spraw, o których mowa w ust. 2, może przedstawić, w terminie 5 dni roboczych, każda z organizacji, której przedstawiciele reprezentują daną stronę w Radzie Dialogu Społecznego.
 
 **Art. 50.** Przepis art. 112aa ustawy zmienianej w art. 35, w brzmieniu nadanym niniejszą ustawą, stosuje się po raz pierwszy do projektu ustawy budżetowej na rok 2027.
 

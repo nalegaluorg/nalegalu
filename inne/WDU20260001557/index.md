@@ -1125,7 +1125,7 @@ source: pdf
 
 8. Prezes URE ustala treść umowy w drodze decyzji. Stronami postępowania w sprawie wydania tej decyzji są wyłącznie właściciel zespołu urządzeń oraz operator systemu przesyłowego.
 
-9. Decyzja wiąże strony z dniem jej wydania i podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046 i 1296) nie stosuje się.
+9. Decyzja wiąże strony z dniem jej wydania i podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479⁵² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003, 1046 i 1296) nie stosuje się.
 
 10. Prezes URE, ustalając treść umowy, może uznać za uzgodnione postanowienia projektu tej umowy wskazane we wniosku przez wnioskodawcę oraz potwierdzone przez drugą stronę negocjacji w terminie 14 dni od dnia otrzymania przez nią postanowień projektu umowy, informacji i dokumentów, o których mowa w ust. 5.
 

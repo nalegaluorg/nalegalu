@@ -2449,7 +2449,7 @@ poz. 426);
 
 10. Nałożenie obowiązku, o którym mowa w ust. 9, przerywa bieg terminu, o którym mowa w ust. 6.
 
-11. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji administracyjnej w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, dzień wprowadzenia do systemu teleinformatycznego.
+11. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji administracyjnej w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) albo w przypadku, o którym mowa w art. 39¹ ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, dzień wprowadzenia do systemu teleinformatycznego.
 
 12. Organ, o którym mowa w art. 83a ust. 1, może przed upływem terminu, o którym mowa w ust. 8, wydać zaświadczenie o braku podstaw do wniesienia sprzeciwu. Wydanie zaświadczenia wyłącza możliwość wniesienia sprzeciwu, o którym mowa w ust. 8, oraz uprawnia do usunięcia drzewa.
 
@@ -2735,7 +2735,7 @@ poz. 426);
 
 14. Wynagrodzenie, o którym mowa w ust. 10, 11 albo 12, jest wypłacane w terminie 30 dni od dnia otrzymania przez ministra właściwego do spraw środowiska raportu, o którym mowa w ust. 13.
 
-15. Członkom Komisji do spraw CITES, którzy zamieszkują poza miejscowością, w której odbywa się posiedzenie Komisji do spraw CITES, lub członkom, którzy muszą odbyć podróż związaną z wykonywaniem zadań Komisji do spraw CITES, przysługują diety oraz zwrot kosztów podróży i noclegów na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju oraz poza granicami kraju, wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+15. Członkom Komisji do spraw CITES, którzy zamieszkują poza miejscowością, w której odbywa się posiedzenie Komisji do spraw CITES, lub członkom, którzy muszą odbyć podróż związaną z wykonywaniem zadań Komisji do spraw CITES, przysługują diety oraz zwrot kosztów podróży i noclegów na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju oraz poza granicami kraju, wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 16. Wydatki związane z działalnością Komisji do spraw CITES są pokrywane z budżetu państwa z części, której dysponentem jest minister właściwy do spraw środowiska.
 
@@ -2827,7 +2827,7 @@ poz. 426);
 
 5. Wydatki związane z działalnością rady parku krajobrazowego lub rady zespołu parków krajobrazowych są pokrywane z budżetu właściwego województwa.
 
-**Art. 100.** Członkom organów opiniodawczo-doradczych, o których mowa w art. 95, zamieszkałym poza miejscowością, w której odbywa się posiedzenie, przysługują diety oraz zwrot kosztów podróży i noclegów na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej, z tytułu podróży służbowej na obszarze kraju, wydanych na podstawie art. 77 § 2 Kodeksu pracy.
+**Art. 100.** Członkom organów opiniodawczo-doradczych, o których mowa w art. 95, zamieszkałym poza miejscowością, w której odbywa się posiedzenie, przysługują diety oraz zwrot kosztów podróży i noclegów na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej, z tytułu podróży służbowej na obszarze kraju, wydanych na podstawie art. 77⁵ § 2 Kodeksu pracy.
 
 #### Rozdział 6 Służby ochrony przyrody
 

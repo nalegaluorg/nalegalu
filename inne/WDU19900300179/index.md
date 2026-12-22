@@ -798,7 +798,7 @@ source: pdf
 
 **Art. 15aj.**
 
-1. Osobie, wobec której wydano nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, oraz prokuratorowi przysługuje zażalenie do sądu rejonowego, do którego należy rozpoznawanie spraw z zakresu przeciwdziałania przemocy domowej. Zażalenie wnosi się w terminie 3 dni od dnia doręczenia nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu, o czym należy osobę stosującą przemoc domową pouczyć przy doręczeniu. W zażaleniu można domagać się zbadania prawidłowości prowadzenia czynności, zasadności oraz legalności wydanego nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu. W zakresie nieuregulowanym do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania cywilnego o postępowaniu nieprocesowym, z tym że nie stosuje się przepisu art. 373 tego Kodeksu.
+1. Osobie, wobec której wydano nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, oraz prokuratorowi przysługuje zażalenie do sądu rejonowego, do którego należy rozpoznawanie spraw z zakresu przeciwdziałania przemocy domowej. Zażalenie wnosi się w terminie 3 dni od dnia doręczenia nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu, o czym należy osobę stosującą przemoc domową pouczyć przy doręczeniu. W zażaleniu można domagać się zbadania prawidłowości prowadzenia czynności, zasadności oraz legalności wydanego nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu. W zakresie nieuregulowanym do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania cywilnego o postępowaniu nieprocesowym, z tym że nie stosuje się przepisu art. 373¹ tego Kodeksu.
 
 1a. Zażalenie wnosi się do sądu rejonowego właściwego ze względu na miejsce położenia wspólnie zajmowanego mieszkania. W przypadku gdy osoba stosująca przemoc domową, wobec której wydano zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu, nie mieszka wspólnie z osobą doznającą tej przemocy, zażalenie wnosi się do sądu rejonowego właściwego ze względu na miejsce zamieszkania osoby doznającej przemocy domowej.
 
@@ -806,7 +806,7 @@ source: pdf
 
 3. Sąd uchyla zaskarżony nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu w przypadku stwierdzenia jego bezzasadności lub nielegalności, o czym niezwłocznie zawiadamia osobę, wobec której zostały one wydane, osobę doznającą przemocy domowej, prokuratora, właściwą jednostkę organizacyjną Policji oraz zespół interdyscyplinarny, o którym mowa w ustawie o przeciwdziałaniu przemocy domowej, a gdy czynności podejmował sąd opiekuńczy – także ten sąd.
 
-3a. Jeżeli jest to niezbędne dla zapewnienia szybkości postępowania, sąd może dokonywać doręczeń przez Policję. Do doręczeń stosuje się odpowiednio przepis art. 560 Kodeksu postępowania cywilnego.
+3a. Jeżeli jest to niezbędne dla zapewnienia szybkości postępowania, sąd może dokonywać doręczeń przez Policję. Do doręczeń stosuje się odpowiednio przepis art. 560⁶ Kodeksu postępowania cywilnego.
 
 4. W przypadku stwierdzenia bezzasadności, nielegalności lub nieprawidłowości nakazu i zakazu, zakazu zbliżania, zakazu kontaktowania lub zakazu wstępu sąd zawiadamia o tym przełożonego policjanta, który wydał nakaz i zakaz, zakaz zbliżania, zakaz kontaktowania lub zakaz wstępu.
 
@@ -2309,7 +2309,7 @@ source: pdf
 
 **Art. 33b.**
 
-1. Przełożony, o którym mowa w art. 32 ust. 1, realizuje w stosunku do policjanta pełniącego służbę w formie zdalnej obowiązki określone w art. 71a–71d w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Przełożony, o którym mowa w art. 32 ust. 1, realizuje w stosunku do policjanta pełniącego służbę w formie zdalnej obowiązki określone w art. 71a–71d w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Przełożony, o którym mowa w art. 32 ust. 1, lub osoba przez niego upoważniona przed rozpoczęciem przez policjanta służby pełnionej w formie zdalnej przekazują policjantowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -3420,7 +3420,7 @@ source: pdf
 
 1. Za stan bezpieczeństwa i higieny służby w stosunku do podległych policjantów odpowiadają Komendant Główny Policji, Komendant CBŚP, Komendant BSWP, Komendant CBZC, Dyrektor CLKP, komendanci wojewódzcy Policji, Komendant Stołeczny Policji, komendanci powiatowi (miejscy) Policji, komendanci rejonowi Policji, Komendant-Rektor Akademii Policji w Szczytnie i komendanci szkół policyjnych.
 
-2. W przypadku policjantów odbywających szkolenia zawodowe lub doskonalenie zawodowe centralne w Policji za stan bezpieczeństwa i higieny służby odpowiadają Komendant-Rektor Akademii Policji w Szczytnie, komendanci szkół policyjnych i kierownik ośrodka szkolenia, realizując obowiązki, o których mowa w art. 207 § 2 pkt 1–6, art. 207 , art. 209 § 1–3, art. 209 , art. 214, art. 215, art. 237 i art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanej dalej „Kodeksem pracy”.
+2. W przypadku policjantów odbywających szkolenia zawodowe lub doskonalenie zawodowe centralne w Policji za stan bezpieczeństwa i higieny służby odpowiadają Komendant-Rektor Akademii Policji w Szczytnie, komendanci szkół policyjnych i kierownik ośrodka szkolenia, realizując obowiązki, o których mowa w art. 207 § 2 pkt 1–6, art. 207¹, art. 209¹ § 1–3, art. 209², art. 214, art. 215, art. 237⁴ i art. 237⁶ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanej dalej „Kodeksem pracy”.
 
 3. Za pracodawcę, w rozumieniu przepisów działu dziesiątego Kodeksu pracy, a także przepisów wykonawczych wydanych na jego podstawie, w stosunku do podległych policjantów uważa się przełożonych wymienionych w ust. 1.
 
@@ -3428,9 +3428,9 @@ source: pdf
 
 5. Policjant jest obowiązany do przestrzegania przepisów i zasad bezpieczeństwa i higieny służby.
 
-6. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228 § 1 i 2, art. 229 § 1–1 , 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230 § 2, art. 232, art. 234 § 1–3 , art. 235–235 , art. 237–237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 3, art. 237 § 4 oraz art. 237 § 4.
+6. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228 § 1 i 2, art. 229 § 1–1², 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230 § 2, art. 232, art. 234 § 1–3¹, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237⁹ § 3, art. 237¹¹ § 4 oraz art. 237¹¹a § 4.
 
-7. Przepisów art. 209 , art. 209 , art. 210 § 1–5 i art. 226 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez policjanta zadań określonych w:
+7. Przepisów art. 209², art. 209³, art. 210 § 1–5 i art. 226 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez policjanta zadań określonych w:
 
 - **1)** art. 1 ust. 2 pkt 1–4 oraz 6;
 - **2)** art. 1 ust. 2 pkt 7 i ust. 3, jeżeli charakter tych działań ma związek z zadaniami określonymi w pkt 1.
@@ -3609,7 +3609,7 @@ source: pdf
 
 **Art. 79.**
 
-1. Policjantowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Policjantowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Jeżeli oboje rodzice lub opiekunowie są policjantami albo jedno z nich jest policjantem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -4151,7 +4151,7 @@ source: pdf
 
 - **1)** korzystał z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego;
 - **1a)** korzystał ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 Kodeksu pracy;
-- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka policjanta, zgodnie z przepisami wydanymi na podstawie art. 298 Kodeksu pracy;
+- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka policjanta, zgodnie z przepisami wydanymi na podstawie art. 298² Kodeksu pracy;
 - **1c)** korzystał ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2023 r. poz. 2780 oraz z 2024 r. poz. 1871);
 - **2)** został delegowany lub odwołany z delegowania bez prawa do uposażenia w przypadkach, o których mowa w art. 36 ust. 4 i art. 122a;
 - **3)** został zwolniony ze służby w związku z nabyciem uprawnień do emerytury lub renty bądź na podstawie art. 41 ust. 2 pkt 6 i 7;
@@ -4413,13 +4413,13 @@ source: pdf
 
 2. Miesięczne uposażenie policjanta za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 121 ust. 1.
 
-3. Policjant – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
+3. Policjant – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
 
-4. Policjant, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
+4. Policjant, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 121 ust. 1.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, policjant – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, policjant – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej policjantowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 121 ust. 1.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej policjantowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 121 ust. 1.
 
 7. W przypadku niewykorzystania przez policjanta ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 121 ust. 1.
 

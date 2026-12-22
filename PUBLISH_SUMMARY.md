@@ -1,29 +1,29 @@
 # Publish Summary
 
-Generated: 2026-12-21 23:51 UTC
+Generated: 2026-12-22 08:52 UTC
 
 ## Stats
 
 | Metric | Value |
 |--------|-------|
-| Published public acts | 20712 |
-| Added | 497 |
-| Updated | 0 |
-| Unchanged | 20215 |
+| Published public acts | 20734 |
+| Added | 783 |
+| Updated | 436 |
+| Unchanged | 19508 |
 | Skipped incomplete orzeczenia | 0 |
 | Skipped regressions | 0 |
-| Blocked by quality gate | 5782 |
-| Rejected (total incl. errors) | 5943 |
+| Blocked by quality gate | 5797 |
+| Rejected (total incl. errors) | 5951 |
 | Total in DB | 32827 |
 
 ## Changes vs previous publish
 
 | Metric | Previous | Current | Delta |
 |--------|----------|---------|-------|
-| Published | 20278 | 20712 | +434 |
-| Rejected | 6118 | 5943 | -175 |
-| Articles | 201529 | 203307 | +1778 |
-| Body chars | 596,913,885 | 609,652,787 | +12738902 |
+| Published | 20278 | 20734 | +456 |
+| Rejected | 6118 | 5951 | -167 |
+| Articles | 201529 | 202526 | +997 |
+| Body chars | 596,913,885 | 608,265,492 | +11351607 |
 
 ## Quality gate breakdown
 
@@ -31,7 +31,7 @@ Generated: 2026-12-21 23:51 UTC
 |------------|-------|
 | original/scan only | 5395 |
 | character-spaced | 147 |
-| pipeline error | 92 |
+| pipeline error | 107 |
 | CID font | 87 |
 | repetition | 71 |
 | missing diacritics | 32 |
@@ -45,9 +45,9 @@ Diagnostic for long in-force `U`/`T` PDF candidates. Missing numeric article fam
 
 | Metric | Count |
 |--------|------:|
-| Checked candidates | 697 |
-| Candidates with unexplained gaps | 490 |
-| Unexplained numeric article gaps | 18383 |
+| Checked candidates | 691 |
+| Candidates with unexplained gaps | 486 |
+| Unexplained numeric article gaps | 18267 |
 
 | Address | Highest Art. | Gap count | Sample gaps | Title |
 |---------|-------------:|----------:|-------------|-------|
@@ -76,9 +76,9 @@ Diagnostic for long in-force `U`/`T` PDF candidates. Missing numeric article fam
 
 | Value | Count |
 |-------|------:|
-| Rozporządzenie | 11447 |
+| Rozporządzenie | 11470 |
 | Ustawa | 4818 |
-| Obwieszczenie | 2681 |
+| Obwieszczenie | 2676 |
 | Orzeczenie | 1338 |
 | Umowa międzynarodowa | 369 |
 | Protokół | 18 |
@@ -87,6 +87,7 @@ Diagnostic for long in-force `U`/`T` PDF candidates. Missing numeric article fam
 | Porozumienie | 8 |
 | Postanowienie | 6 |
 | Uchwała | 5 |
+| Oświadczenie rządowe | 4 |
 | Traktat | 2 |
 | Decyzja | 1 |
 | Oświadczenie | 1 |
@@ -95,15 +96,15 @@ Diagnostic for long in-force `U`/`T` PDF candidates. Missing numeric article fam
 
 | Value | Count |
 |-------|------:|
-| obowiązujący | 13544 |
-| akt objęty tekstem jednolitym | 5287 |
+| obowiązujący | 13568 |
+| akt objęty tekstem jednolitym | 5285 |
 | akt posiada tekst jednolity | 1881 |
 
 ## Public domain breakdown
 
 | Value | Count |
 |-------|------:|
-| inne | 19813 |
+| inne | 19835 |
 | prawo-podatkowe | 208 |
 | prawo-karne | 163 |
 | prawo-cywilne | 140 |
@@ -127,523 +128,287 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 
 | Value | Count |
 |-------|------:|
-| O | 6181 |
-| T | 80 |
+| O | 6265 |
+| U | 452 |
+| T | 289 |
 | unknown | 10 |
-| U | 8 |
 
 ## Unified text candidate PDF type breakdown
 
 | Value | Count |
 |-------|------:|
-| O | 1365 |
-| T | 20 |
+| O | 1375 |
+| U | 250 |
+| T | 50 |
 | unknown | 3 |
-| U | 1 |
 
-## Fixed — no longer rejected (497)
+## Newly rejected (45)
+
+| Address | Reason |
+|---------|--------|
+| WDU20110640342 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260000918 | character-spaced text — 2 line(s) with >30% single-letter wo |
+| WDU20260000941 | rendered round-trip failed: AST=37 rendered=37 dup_rendered= |
+| WDU20260000981 | rendered round-trip failed: AST=59 rendered=59 dup_rendered= |
+| WDU20260000987 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001007 | rendered round-trip failed: AST=14 rendered=14 dup_rendered= |
+| WDU20260001035 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001043 | character-spaced text — 2 line(s) with >30% single-letter wo |
+| WDU20260001107 | excessive repetition — '4 Obowiązek \| Warunek Obligatoryjny. |
+| WDU20260001158 | Reference audit: Counter({('art.', '300', '³¹'): 6, ('art.', |
+| WDU20260001178 | excessive repetition — '.................................... |
+| WDU20260001197 | excessive repetition — '.................................... |
+| WDU20260001200 | Reference audit: Counter({('art.', '36', '¹'): 1}) |
+| WDU20260001212 | Reference audit: Counter({('art.', '77', '³'): 1}) |
+| WDU20260001214 | rendered round-trip failed: AST=65 rendered=65 dup_rendered= |
+| WDU20260001224 | character-spaced text — 7 line(s) with >30% single-letter wo |
+| WDU20260001232 | rendered round-trip failed: AST=52 rendered=52 dup_rendered= |
+| WDU20260001241 | rendered round-trip failed: AST=133 rendered=133 dup_rendere |
+| WDU20260001245 | rendered round-trip failed: AST=492 rendered=492 empty_artic |
+| WDU20260001261 | rendered round-trip failed: AST=599 rendered=599 dup_rendere |
+| WDU20260001320 | excessive repetition — '.................................... |
+| WDU20260001350 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001362 | rendered round-trip failed: AST=517 rendered=517 dup_rendere |
+| WDU20260001374 | rendered round-trip failed: AST=47 rendered=47 dup_rendered= |
+| WDU20260001383 | character-spaced text — 8 line(s) with >30% single-letter wo |
+| WDU20260001391 | excessive repetition — '………………………………………………………………………………………….. |
+| WDU20260001393 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001407 | rendered round-trip failed: AST=512 rendered=512 dup_rendere |
+| WDU20260001419 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001447 | rendered round-trip failed: AST=412 rendered=412 dup_rendere |
+| WDU20260001462 | rendered round-trip failed: AST=154 rendered=154 dup_rendere |
+| WDU20260001489 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001502 | rendered round-trip failed: AST=64 rendered=64 dup_rendered= |
+| WDU20260001594 | excessive repetition — '3) obiekty i strefy chronione ustano |
+| WDU20260001596 | excessive repetition — '6. FUNKCJE DOPUSZCZALNE' appears 62  |
+| WDU20260001599 | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' a |
+| WDU20260001601 | excessive repetition — 'Treści nauczania Kryteria weryfikacj |
+| WDU20260001604 | rendered round-trip failed: AST=24 rendered=24 dup_rendered= |
+| WDU20260001628 | rendered round-trip failed: AST=125 rendered=125 dup_rendere |
+| WDU20260001651 | excessive repetition — 'b) zwiększenia (z tytułu) ...' appea |
+| WDU20260001664 | excessive repetition — 'e) ciecze hydrauliczne,' appears 30  |
+| WDU20260001665 | rendered round-trip failed: AST=644 rendered=644 dup_rendere |
+| WDU20260001679 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001684 | character-spaced text — 1 line(s) with >30% single-letter wo |
+| WDU20260001705 | rendered round-trip failed: AST=23 rendered=23 dup_rendered= |
+
+## Fixed — no longer rejected (211)
 
 | Address |
 |---------|
-| WDU20260000915 |
-| WDU20260000916 |
-| WDU20260000917 |
-| WDU20260000922 |
-| WDU20260000923 |
-| WDU20260000924 |
-| WDU20260000926 |
-| WDU20260000927 |
-| WDU20260000928 |
-| WDU20260000929 |
-| WDU20260000930 |
-| WDU20260000931 |
-| WDU20260000932 |
-| WDU20260000933 |
-| WDU20260000934 |
-| WDU20260000938 |
-| WDU20260000939 |
-| WDU20260000940 |
-| WDU20260000943 |
-| WDU20260000944 |
-| WDU20260000946 |
-| WDU20260000947 |
-| WDU20260000948 |
-| WDU20260000949 |
-| WDU20260000950 |
-| WDU20260000951 |
-| WDU20260000953 |
-| WDU20260000954 |
-| WDU20260000955 |
-| WDU20260000956 |
-| WDU20260000957 |
-| WDU20260000958 |
-| WDU20260000959 |
-| WDU20260000960 |
-| WDU20260000961 |
-| WDU20260000962 |
-| WDU20260000963 |
-| WDU20260000964 |
-| WDU20260000966 |
-| WDU20260000968 |
-| WDU20260000976 |
-| WDU20260000977 |
-| WDU20260000978 |
-| WDU20260000979 |
-| WDU20260000983 |
-| WDU20260000990 |
-| WDU20260000991 |
-| WDU20260000992 |
-| WDU20260000994 |
-| WDU20260000995 |
-| WDU20260000997 |
-| WDU20260000998 |
-| WDU20260000999 |
-| WDU20260001000 |
-| WDU20260001001 |
-| WDU20260001002 |
-| WDU20260001008 |
-| WDU20260001009 |
-| WDU20260001010 |
-| WDU20260001011 |
-| WDU20260001012 |
-| WDU20260001014 |
-| WDU20260001015 |
-| WDU20260001017 |
-| WDU20260001019 |
-| WDU20260001021 |
-| WDU20260001022 |
-| WDU20260001025 |
-| WDU20260001026 |
-| WDU20260001027 |
-| WDU20260001028 |
-| WDU20260001029 |
-| WDU20260001030 |
-| WDU20260001031 |
-| WDU20260001032 |
-| WDU20260001037 |
-| WDU20260001038 |
-| WDU20260001039 |
-| WDU20260001041 |
-| WDU20260001042 |
-| WDU20260001044 |
-| WDU20260001045 |
-| WDU20260001047 |
-| WDU20260001048 |
-| WDU20260001050 |
-| WDU20260001051 |
-| WDU20260001054 |
-| WDU20260001055 |
-| WDU20260001057 |
-| WDU20260001058 |
-| WDU20260001059 |
-| WDU20260001060 |
-| WDU20260001062 |
-| WDU20260001064 |
-| WDU20260001067 |
-| WDU20260001068 |
-| WDU20260001069 |
-| WDU20260001071 |
-| WDU20260001072 |
-| WDU20260001075 |
-| WDU20260001076 |
-| WDU20260001078 |
-| WDU20260001080 |
-| WDU20260001081 |
-| WDU20260001082 |
-| WDU20260001083 |
-| WDU20260001084 |
-| WDU20260001085 |
-| WDU20260001086 |
-| WDU20260001087 |
-| WDU20260001088 |
-| WDU20260001089 |
-| WDU20260001090 |
-| WDU20260001091 |
-| WDU20260001093 |
-| WDU20260001094 |
-| WDU20260001095 |
-| WDU20260001096 |
-| WDU20260001101 |
-| WDU20260001103 |
-| WDU20260001104 |
-| WDU20260001105 |
-| WDU20260001108 |
-| WDU20260001109 |
-| WDU20260001110 |
-| WDU20260001111 |
-| WDU20260001112 |
-| WDU20260001113 |
-| WDU20260001114 |
-| WDU20260001115 |
-| WDU20260001116 |
-| WDU20260001117 |
-| WDU20260001118 |
-| WDU20260001120 |
-| WDU20260001121 |
-| WDU20260001122 |
-| WDU20260001124 |
-| WDU20260001125 |
-| WDU20260001126 |
-| WDU20260001127 |
-| WDU20260001128 |
-| WDU20260001130 |
-| WDU20260001131 |
-| WDU20260001132 |
-| WDU20260001133 |
-| WDU20260001134 |
-| WDU20260001135 |
-| WDU20260001137 |
-| WDU20260001138 |
-| WDU20260001139 |
-| WDU20260001140 |
-| WDU20260001141 |
-| WDU20260001142 |
-| WDU20260001143 |
-| WDU20260001144 |
-| WDU20260001145 |
-| WDU20260001146 |
-| WDU20260001148 |
-| WDU20260001149 |
-| WDU20260001150 |
-| WDU20260001151 |
-| WDU20260001152 |
-| WDU20260001153 |
-| WDU20260001158 |
-| WDU20260001160 |
-| WDU20260001162 |
-| WDU20260001164 |
-| WDU20260001165 |
-| WDU20260001168 |
-| WDU20260001169 |
-| WDU20260001170 |
-| WDU20260001171 |
-| WDU20260001172 |
-| WDU20260001173 |
-| WDU20260001174 |
-| WDU20260001175 |
-| WDU20260001176 |
-| WDU20260001179 |
-| WDU20260001180 |
-| WDU20260001181 |
-| WDU20260001182 |
-| WDU20260001183 |
-| WDU20260001184 |
-| WDU20260001185 |
-| WDU20260001186 |
-| WDU20260001187 |
-| WDU20260001188 |
-| WDU20260001189 |
-| WDU20260001191 |
-| WDU20260001192 |
-| WDU20260001193 |
-| WDU20260001198 |
-| WDU20260001200 |
-| WDU20260001201 |
-| WDU20260001202 |
-| WDU20260001203 |
-| WDU20260001204 |
-| WDU20260001205 |
-| WDU20260001207 |
-| WDU20260001209 |
-| WDU20260001211 |
-| WDU20260001212 |
-| WDU20260001216 |
-| WDU20260001218 |
-| WDU20260001219 |
-| WDU20260001220 |
-| WDU20260001221 |
-| WDU20260001222 |
-| WDU20260001223 |
-| WDU20260001225 |
-| WDU20260001227 |
-| WDU20260001228 |
-| WDU20260001229 |
-| WDU20260001230 |
-| WDU20260001233 |
-| WDU20260001235 |
-| WDU20260001236 |
-| WDU20260001237 |
-| WDU20260001238 |
-| WDU20260001239 |
-| WDU20260001246 |
-| WDU20260001247 |
-| WDU20260001248 |
-| WDU20260001249 |
-| WDU20260001250 |
-| WDU20260001251 |
-| WDU20260001254 |
-| WDU20260001256 |
-| WDU20260001257 |
-| WDU20260001259 |
-| WDU20260001262 |
-| WDU20260001264 |
-| WDU20260001265 |
-| WDU20260001266 |
-| WDU20260001267 |
-| WDU20260001268 |
-| WDU20260001269 |
-| WDU20260001271 |
-| WDU20260001272 |
-| WDU20260001275 |
-| WDU20260001276 |
-| WDU20260001278 |
-| WDU20260001280 |
-| WDU20260001283 |
-| WDU20260001284 |
-| WDU20260001285 |
-| WDU20260001286 |
-| WDU20260001288 |
-| WDU20260001289 |
-| WDU20260001291 |
-| WDU20260001292 |
-| WDU20260001294 |
-| WDU20260001295 |
-| WDU20260001297 |
-| WDU20260001298 |
-| WDU20260001300 |
-| WDU20260001301 |
-| WDU20260001309 |
-| WDU20260001310 |
-| WDU20260001312 |
-| WDU20260001314 |
-| WDU20260001316 |
-| WDU20260001317 |
-| WDU20260001318 |
-| WDU20260001321 |
-| WDU20260001322 |
-| WDU20260001323 |
-| WDU20260001325 |
-| WDU20260001327 |
-| WDU20260001329 |
-| WDU20260001330 |
-| WDU20260001331 |
-| WDU20260001332 |
-| WDU20260001333 |
-| WDU20260001339 |
-| WDU20260001340 |
-| WDU20260001341 |
-| WDU20260001344 |
-| WDU20260001346 |
-| WDU20260001351 |
-| WDU20260001352 |
-| WDU20260001355 |
-| WDU20260001356 |
-| WDU20260001357 |
-| WDU20260001361 |
-| WDU20260001364 |
-| WDU20260001365 |
-| WDU20260001367 |
-| WDU20260001368 |
-| WDU20260001370 |
-| WDU20260001373 |
-| WDU20260001375 |
-| WDU20260001376 |
-| WDU20260001381 |
-| WDU20260001384 |
-| WDU20260001387 |
-| WDU20260001388 |
-| WDU20260001390 |
-| WDU20260001392 |
-| WDU20260001394 |
-| WDU20260001397 |
-| WDU20260001402 |
-| WDU20260001403 |
-| WDU20260001405 |
-| WDU20260001406 |
-| WDU20260001408 |
-| WDU20260001409 |
-| WDU20260001410 |
-| WDU20260001411 |
-| WDU20260001412 |
-| WDU20260001413 |
-| WDU20260001414 |
-| WDU20260001416 |
-| WDU20260001417 |
-| WDU20260001418 |
-| WDU20260001420 |
-| WDU20260001424 |
-| WDU20260001425 |
-| WDU20260001427 |
-| WDU20260001428 |
-| WDU20260001430 |
-| WDU20260001431 |
-| WDU20260001434 |
-| WDU20260001437 |
-| WDU20260001438 |
-| WDU20260001443 |
-| WDU20260001444 |
-| WDU20260001445 |
-| WDU20260001448 |
-| WDU20260001449 |
-| WDU20260001450 |
-| WDU20260001451 |
-| WDU20260001452 |
-| WDU20260001454 |
-| WDU20260001455 |
-| WDU20260001456 |
-| WDU20260001457 |
-| WDU20260001459 |
-| WDU20260001461 |
-| WDU20260001463 |
-| WDU20260001464 |
-| WDU20260001465 |
-| WDU20260001468 |
-| WDU20260001470 |
-| WDU20260001472 |
-| WDU20260001475 |
-| WDU20260001480 |
-| WDU20260001481 |
-| WDU20260001482 |
-| WDU20260001483 |
-| WDU20260001486 |
-| WDU20260001490 |
-| WDU20260001491 |
-| WDU20260001493 |
-| WDU20260001494 |
-| WDU20260001495 |
-| WDU20260001496 |
-| WDU20260001497 |
-| WDU20260001498 |
-| WDU20260001499 |
-| WDU20260001500 |
-| WDU20260001506 |
-| WDU20260001507 |
-| WDU20260001508 |
-| WDU20260001510 |
-| WDU20260001512 |
-| WDU20260001513 |
-| WDU20260001515 |
-| WDU20260001516 |
-| WDU20260001520 |
-| WDU20260001521 |
-| WDU20260001523 |
-| WDU20260001526 |
-| WDU20260001528 |
-| WDU20260001529 |
-| WDU20260001530 |
-| WDU20260001531 |
-| WDU20260001532 |
-| WDU20260001534 |
-| WDU20260001535 |
-| WDU20260001536 |
-| WDU20260001538 |
-| WDU20260001544 |
-| WDU20260001546 |
-| WDU20260001547 |
-| WDU20260001549 |
-| WDU20260001551 |
-| WDU20260001553 |
-| WDU20260001554 |
-| WDU20260001555 |
-| WDU20260001558 |
-| WDU20260001559 |
-| WDU20260001567 |
-| WDU20260001568 |
-| WDU20260001569 |
-| WDU20260001570 |
-| WDU20260001571 |
-| WDU20260001572 |
-| WDU20260001573 |
-| WDU20260001576 |
-| WDU20260001578 |
-| WDU20260001579 |
-| WDU20260001580 |
-| WDU20260001582 |
-| WDU20260001583 |
-| WDU20260001587 |
-| WDU20260001588 |
-| WDU20260001589 |
-| WDU20260001593 |
-| WDU20260001595 |
-| WDU20260001597 |
-| WDU20260001598 |
-| WDU20260001602 |
-| WDU20260001606 |
-| WDU20260001612 |
-| WDU20260001613 |
-| WDU20260001614 |
-| WDU20260001615 |
-| WDU20260001616 |
-| WDU20260001619 |
-| WDU20260001620 |
-| WDU20260001622 |
-| WDU20260001623 |
-| WDU20260001624 |
-| WDU20260001625 |
-| WDU20260001626 |
-| WDU20260001627 |
-| WDU20260001629 |
-| WDU20260001630 |
-| WDU20260001631 |
-| WDU20260001633 |
-| WDU20260001634 |
-| WDU20260001636 |
-| WDU20260001637 |
-| WDU20260001638 |
-| WDU20260001639 |
-| WDU20260001640 |
-| WDU20260001641 |
-| WDU20260001642 |
-| WDU20260001643 |
-| WDU20260001644 |
-| WDU20260001645 |
-| WDU20260001647 |
-| WDU20260001648 |
-| WDU20260001649 |
-| WDU20260001652 |
-| WDU20260001653 |
-| WDU20260001654 |
-| WDU20260001655 |
-| WDU20260001658 |
-| WDU20260001659 |
-| WDU20260001660 |
-| WDU20260001661 |
-| WDU20260001662 |
-| WDU20260001663 |
-| WDU20260001666 |
-| WDU20260001667 |
-| WDU20260001670 |
-| WDU20260001671 |
-| WDU20260001672 |
-| WDU20260001673 |
-| WDU20260001674 |
-| WDU20260001675 |
-| WDU20260001676 |
-| WDU20260001677 |
-| WDU20260001678 |
-| WDU20260001681 |
-| WDU20260001682 |
-| WDU20260001683 |
-| WDU20260001685 |
-| WDU20260001687 |
-| WDU20260001689 |
-| WDU20260001690 |
-| WDU20260001691 |
-| WDU20260001692 |
-| WDU20260001693 |
-| WDU20260001694 |
-| WDU20260001695 |
-| WDU20260001697 |
-| WDU20260001699 |
-| WDU20260001700 |
-| WDU20260001701 |
-| WDU20260001702 |
-| WDU20260001704 |
-| WDU20260001706 |
-| WDU20260001707 |
-| WDU20260001708 |
-| WDU20260001710 |
-| WDU20260001714 |
-| WDU20260001716 |
-| WDU20260001717 |
-| WDU20260001719 |
-| WDU20260001721 |
-| WDU20260001722 |
-| WDU20260001723 |
-| WDU20260001725 |
-| WDU20260001726 |
+| WDU19480270183 |
+| WDU19490410294 |
+| WDU19900640373 |
+| WDU19940710311 |
+| WDU19940860396 |
+| WDU19950500271 |
+| WDU19961520726 |
+| WDU19981510987 |
+| WDU19990600640 |
+| WDU19990921057 |
+| WDU20000120140 |
+| WDU20000380425 |
+| WDU20000480553 |
+| WDU20000490570 |
+| WDU20000650762 |
+| WDU20000650763 |
+| WDU20010130113 |
+| WDU20010140126 |
+| WDU20010260283 |
+| WDU20010430478 |
+| WDU20010430479 |
+| WDU20010560584 |
+| WDU20010670687 |
+| WDU20010670688 |
+| WDU20011181260 |
+| WDU20011431598 |
+| WDU20020670614 |
+| WDU20020750690 |
+| WDU20022031713 |
+| WDU20030330270 |
+| WDU20030670624 |
+| WDU20031291179 |
+| WDU20031641589 |
+| WDU20040380343 |
+| WDU20040960959 |
+| WDU20041091156 |
+| WDU20041211265 |
+| WDU20041221289 |
+| WDU20041281336 |
+| WDU20042112145 |
+| WDU20042142180 |
+| WDU20050230189 |
+| WDU20050330291 |
+| WDU20050800696 |
+| WDU20050850726 |
+| WDU20051751458 |
+| WDU20051751461 |
+| WDU20051871568 |
+| WDU20052552140 |
+| WDU20070990661 |
+| WDU20071871330 |
+| WDU20082011238 |
+| WDU20082281514 |
+| WDU20082361636 |
+| WDU20090130070 |
+| WDU20090560461 |
+| WDU20090580480 |
+| WDU20090630520 |
+| WDU20090680581 |
+| WDU20092051584 |
+| WDU20092211745 |
+| WDU20092261828 |
+| WDU20100210105 |
+| WDU20100480281 |
+| WDU20101961302 |
+| WDU20102191442 |
+| WDU20102391592 |
+| WDU20102391597 |
+| WDU20110530277 |
+| WDU20110540285 |
+| WDU20110610315 |
+| WDU20110720388 |
+| WDU20110720389 |
+| WDU20110810449 |
+| WDU20110810450 |
+| WDU20110860480 |
+| WDU20110870492 |
+| WDU20110870493 |
+| WDU20110870494 |
+| WDU20110890506 |
+| WDU20110890514 |
+| WDU20110890515 |
+| WDU20110990581 |
+| WDU20111050621 |
+| WDU20111090640 |
+| WDU20111150673 |
+| WDU20111150674 |
+| WDU20111681002 |
+| WDU20111811080 |
+| WDU20112481479 |
+| WDU20112921724 |
+| WDU20112981771 |
+| WDU20120000200 |
+| WDU20130001441 |
+| WDU20130001466 |
+| WDU20140000221 |
+| WDU20140001124 |
+| WDU20140001961 |
+| WDU20150000175 |
+| WDU20150000357 |
+| WDU20150000857 |
+| WDU20150001505 |
+| WDU20170000963 |
+| WDU20180000221 |
+| WDU20180000268 |
+| WDU20180000640 |
+| WDU20180001199 |
+| WDU20180001203 |
+| WDU20180001204 |
+| WDU20180001544 |
+| WDU20180001679 |
+| WDU20180002152 |
+| WDU20180002217 |
+| WDU20190000552 |
+| WDU20190000693 |
+| WDU20190000735 |
+| WDU20190001371 |
+| WDU20200000349 |
+| WDU20200000560 |
+| WDU20200000772 |
+| WDU20200001020 |
+| WDU20200001053 |
+| WDU20200001322 |
+| WDU20200001543 |
+| WDU20200001973 |
+| WDU20210000817 |
+| WDU20210000857 |
+| WDU20210001282 |
+| WDU20210001901 |
+| WDU20210002027 |
+| WDU20210002191 |
+| WDU20210002471 |
+| WDU20220000284 |
+| WDU20220000361 |
+| WDU20220001119 |
+| WDU20220001120 |
+| WDU20220001238 |
+| WDU20220002372 |
+| WDU20230000666 |
+| WDU20230001220 |
+| WDU20230001397 |
+| WDU20230001765 |
+| WDU20230001897 |
+| WDU20230002007 |
+| WDU20230002174 |
+| WDU20230002315 |
+| WDU20230002387 |
+| WDU20230002409 |
+| WDU20230002467 |
+| WDU20230002533 |
+| WDU20230002737 |
+| WDU20240000014 |
+| WDU20240000118 |
+| WDU20240000153 |
+| WDU20240000158 |
+| WDU20240000194 |
+| WDU20240000219 |
+| WDU20240000314 |
+| WDU20240000335 |
+| WDU20240000380 |
+| WDU20240000414 |
+| WDU20240000443 |
+| WDU20240000452 |
+| WDU20240000495 |
+| WDU20240000601 |
+| WDU20240000634 |
+| WDU20240000656 |
+| WDU20240000798 |
+| WDU20240000845 |
+| WDU20240000996 |
+| WDU20240001057 |
+| WDU20240001073 |
+| WDU20240001139 |
+| WDU20240001513 |
+| WDU20240001736 |
+| WDU20240001749 |
+| WDU20240001751 |
+| WDU20250000026 |
+| WDU20250000108 |
+| WDU20250000109 |
+| WDU20250000161 |
+| WDU20250000233 |
+| WDU20250000291 |
+| WDU20250000317 |
+| WDU20250000336 |
+| WDU20250000454 |
+| WDU20250000459 |
+| WDU20250000581 |
+| WDU20250000750 |
+| WDU20250000940 |
+| WDU20250000947 |
+| WDU20250001276 |
+| WDU20250001477 |
+| WDU20250001753 |
+| WDU20260000114 |
+| WDU20260000143 |
+| WDU20260000156 |
+| WDU20260000289 |
+| WDU20260000381 |
+| WDU20260000449 |
+| WDU20260000515 |
+| WDU20260000532 |
+| WDU20260000538 |
+| WDU20260000614 |
+| WDU20260000673 |
+| WDU20260000675 |
+| WDU20260000712 |
+| WDU20260000793 |
+| WDU20260000854 |
+| WDU20260000880 |
+| WDU20260000898 |
 
-## Blocked acts (5782)
+## Blocked acts (5797)
 
 | Address | Issues |
 |---------|--------|
@@ -1380,6 +1145,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU19890240129 | scanned or original only, no verified digital PDF |
 | WDU19890280150 | scanned or original only, no verified digital PDF |
 | WDU19890300162 | source article inventory failed: eli-html=0 AST=24 dup_ast=3 FAIL; duplicate in AST: 1, 3, 5 |
+| WDU19890300163 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU19890340180 | CID font encoding failure — unreadable glyphs (5275 occurrence(s)); missing Polish diacritics — only 10 in 16619 letters (0.06%) — likely ASCII-only extraction or wrong encoding |
 | WDU19890340182 | CID font encoding failure — unreadable glyphs (543 occurrence(s)); missing Polish diacritics — only 8 in 2033 letters (0.39%) — likely ASCII-only extraction or wrong encoding |
 | WDU19890350190 | scanned or original only, no verified digital PDF |
@@ -1495,6 +1261,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU19920160060 | scanned or original only, no verified digital PDF |
 | WDU19920170069 | scanned or original only, no verified digital PDF |
 | WDU19920210084 | scanned or original only, no verified digital PDF |
+| WDU19920210086 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU19920230097 | scanned or original only, no verified digital PDF |
 | WDU19920230099 | scanned or original only, no verified digital PDF |
 | WDU19920280124 | scanned or original only, no verified digital PDF |
@@ -1937,6 +1704,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU19971310874 | scanned or original only, no verified digital PDF |
 | WDU19971340892 | scanned or original only, no verified digital PDF |
 | WDU19971340893 | scanned or original only, no verified digital PDF |
+| WDU19971370926 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU19971410947 | scanned or original only, no verified digital PDF |
 | WDU19971440968 | scanned or original only, no verified digital PDF |
 | WDU19971450980 | scanned or original only, no verified digital PDF |
@@ -2183,6 +1951,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20010010005 | scanned or original only, no verified digital PDF |
 | WDU20010040029 | scanned or original only, no verified digital PDF |
 | WDU20010040032 | scanned or original only, no verified digital PDF |
+| WDU20010050042 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU20010050046 | scanned or original only, no verified digital PDF |
 | WDU20010060052 | scanned or original only, no verified digital PDF |
 | WDU20010080069 | scanned or original only, no verified digital PDF |
@@ -6253,6 +6022,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20200000233 | character-spaced text — 10 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20200000288 | rendered round-trip failed: AST=66 rendered=66 dup_rendered=1 low_sim=1 word_loss=1 FAIL; word loss: 5 @ Rozdział 5 Powództwa szczególne; low similarity: 5 @ Rozdział 5 Powództwa szczególne |
 | WDU20200000348 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
+| WDU20200000502 | Reference audit: character-spaced text |
 | WDU20200000666 | excessive repetition — '…………………………………………………………………………………………..' appears 35 times (likely PDF header/footer) |
 | WDU20200000931 | character-spaced text — 35 line(s) with >30% single-letter words — likely OCR with broken word boundaries; excessive repetition — 'ODCZYNNIKI Wszystkie odczynniki powinny być czyste…' appears 26 times (likely PDF header/footer) |
 | WDU20200001010 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
@@ -6342,6 +6112,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20240000453 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240000458 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR with broken word boundaries; excessive repetition — '..................................................…' appears 30 times (likely PDF header/footer) |
 | WDU20240000515 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
+| WDU20240000569 | Reference audit: Counter({('art.', '77', '³'): 1}); character-spaced text |
 | WDU20240000674 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240000823 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20240000871 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
@@ -6350,10 +6121,12 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20240000992 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20240000997 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20240001014 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' appears 25 times (likely PDF header/footer) |
+| WDU20240001016 | Reference audit: Counter({('art.', '36', '¹'): 2, ('art.', '148', '¹'): 2, ('art.', '186', '⁸'): 2, ('§', '1', '¹'): 2, ('art.', '167', '²'): 2, ('art.', '23', '¹'): 2; shrank 26008->19180 |
 | WDU20240001019 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240001082 | CID font encoding failure — unreadable glyphs (4 occurrence(s)); character-spaced text — 8 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20240001184 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20240001249 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20240001256 | Reference audit: Counter({('art.', '759', '²'): 1}); shrank 75790->60348 |
 | WDU20240001337 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' appears 23 times (likely PDF header/footer) |
 | WDU20240001367 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
 | WDU20240001404 | excessive repetition — '..................................................…' appears 151 times (likely PDF header/footer) |
@@ -6376,6 +6149,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20250000156 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20250000201 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20250000217 | excessive repetition — '1) nieznajomy, znajomy;' appears 40 times (likely PDF header/footer) |
+| WDU20250000227 | Reference audit: Counter({('art.', '298', '²'): 1, ('art.', '77', '⁵'): 1}); shrank 33499->28763 |
 | WDU20250000306 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
 | WDU20250000328 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR with broken word boundaries; excessive repetition — 'Kryterium Kategoria Oceniany warunek Liczba punktó…' appears 336 times (likely PDF header/footer) |
 | WDU20250000391 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
@@ -6395,6 +6169,7 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20250001221 | excessive repetition — '..................................................…' appears 28 times (likely PDF header/footer) |
 | WDU20250001633 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20250001757 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
+| WDU20250001783 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU20260000062 | rendered round-trip failed: AST=39 rendered=39 low_sim=1 FAIL; low similarity: 39 |
 | WDU20260000142 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20260000221 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries; rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing rendered articles: 1, 2, 3, 4, 5, 6, 7, 8 |
@@ -6404,6 +6179,8 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20260000378 | excessive repetition — 'Wymagania do wyboru. Uczeń:' appears 47 times (likely PDF header/footer) |
 | WDU20260000428 | excessive repetition — '.……………………………………………………..' appears 30 times (likely PDF header/footer) |
 | WDU20260000489 | excessive repetition — '..................................................…' appears 55 times (likely PDF header/footer) |
+| WDU20260000554 | Reference audit: changed reference number in otherwise identical paragraph |
+| WDU20260000622 | Reference audit: changed reference number in otherwise identical paragraph |
 | WDU20260000815 | excessive repetition — '3. W przypadku przekroczenia lub zagrożenia przekr…' appears 26 times (likely PDF header/footer) |
 | WDU20260000872 | excessive repetition — '..................................................…' appears 29 times (likely PDF header/footer) |
 | WDU20260000918 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
@@ -6411,8 +6188,11 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20260001035 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20260001043 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20260001107 | excessive repetition — '4 Obowiązek \| Warunek Obligatoryjny.' appears 24 times (likely PDF header/footer) |
+| WDU20260001158 | Reference audit: Counter({('art.', '300', '³¹'): 6, ('art.', '328', '¹'): 6}) |
 | WDU20260001178 | excessive repetition — '..................................................…' appears 21 times (likely PDF header/footer) |
 | WDU20260001197 | excessive repetition — '..................................................…' appears 21 times (likely PDF header/footer) |
+| WDU20260001200 | Reference audit: Counter({('art.', '36', '¹'): 1}) |
+| WDU20260001212 | Reference audit: Counter({('art.', '77', '³'): 1}) |
 | WDU20260001224 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20260001320 | excessive repetition — '..................................................…' appears 26 times (likely PDF header/footer) |
 | WDU20260001350 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
@@ -6429,3 +6209,335 @@ Candidate diagnostics below come from local rendered files and DB metadata. They
 | WDU20260001664 | excessive repetition — 'e) ciecze hydrauliczne,' appears 30 times (likely PDF header/footer) |
 | WDU20260001679 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
 | WDU20260001684 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR with broken word boundaries |
+
+## Removed — no longer in force (327)
+
+| Address | Title | Status |
+|---------|-------|--------|
+| WDU19990740836 | Rozporządzenie Ministra Spraw Wewnętrznych i Administra… | uznany za uchylony |
+| WDU20031491450 | Ustawa z dnia 23 lipca 2003 r. o przejęciu przez Skarb … | wygaśnięcie aktu |
+| WDU20120000123 | Ustawa z dnia 13 stycznia 2012 r. o składkach na ubezpi… | wygaśnięcie aktu |
+| WDU20120000604 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z d… | uchylony |
+| WDU20120000923 | Rozporządzenie Ministra Gospodarki z dnia 30 lipca 2012… | uznany za uchylony |
+| WDU20120000924 | Rozporządzenie Ministra Gospodarki z dnia 30 lipca 2012… | uznany za uchylony |
+| WDU20120001289 | Rozporządzenie Ministra Transportu, Budownictwa i Gospo… | uznany za uchylony |
+| WDU20120001527 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20130000074 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uznany za uchylony |
+| WDU20130000149 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uznany za uchylony |
+| WDU20130000368 | Rozporządzenie Ministra Zdrowia z dnia 1 marca 2013 r. … | uznany za uchylony |
+| WDU20130000536 | Rozporządzenie Ministra Finansów z dnia 30 kwietnia 201… | uznany za uchylony |
+| WDU20130000537 | Rozporządzenie Ministra Finansów z dnia 30 kwietnia 201… | uchylony |
+| WDU20130000640 | Rozporządzenie Ministra Gospodarki z dnia 26 kwietnia 2… | uznany za uchylony |
+| WDU20130000926 | Rozporządzenie Ministra Transportu, Budownictwa i Gospo… | uznany za uchylony |
+| WDU20130001576 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 2 gr… | uznany za uchylony |
+| WDU20140000161 | Rozporządzenie Rady Ministrów z dnia 27 grudnia 2013 r.… | uznany za uchylony |
+| WDU20140000283 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii… | wygaśnięcie aktu |
+| WDU20140000464 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20140000471 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20140000867 | Rozporządzenie Ministra Infrastruktury i Rozwoju z dnia… | uznany za uchylony |
+| WDU20140001496 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20140001653 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | wygaśnięcie aktu |
+| WDU20140001821 | Rozporządzenie Prezesa Rady Ministrów z dnia 9 grudnia … | uznany za uchylony |
+| WDU20150000012 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20150000099 | Rozporządzenie Ministra Administracji i Cyfryzacji z dn… | uznany za uchylony |
+| WDU20150000587 | Rozporządzenie Prezesa Rady Ministrów z dnia 28 kwietni… | uznany za uchylony |
+| WDU20150000903 | Rozporządzenie Ministra Środowiska z dnia 9 czerwca 201… | uznany za uchylony |
+| WDU20150000968 | Rozporządzenie Ministra Środowiska z dnia 1 lipca 2015 … | uznany za uchylony |
+| WDU20150001315 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | wygaśnięcie aktu |
+| WDU20150001705 | Ustawa z dnia 11 września 2015 r. o osobach starszych | uchylony |
+| WDU20150002009 | Rozporządzenie Rady Ministrów z dnia 30 listopada 2015 … | uznany za uchylony |
+| WDU20150002132 | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudni… | uznany za uchylony |
+| WDU20150002205 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społe… | uchylony |
+| WDU20150002253 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społe… | uchylony |
+| WDU20150002333 | Rozporządzenie Rady Ministrów z dnia 28 grudnia 2015 r.… | uznany za uchylony |
+| WDU20150002356 | Rozporządzenie Ministra Spraw Wewnętrznych i Administra… | uznany za uchylony |
+| WDU20160000409 | Rozporządzenie Ministra Sprawiedliwości z dnia 25 marca… | uznany za uchylony |
+| WDU20160000660 | Rozporządzenie Prezesa Rady Ministrów z dnia 12 maja 20… | uznany za uchylony |
+| WDU20160000873 | Rozporządzenie Ministra Finansów z dnia 15 czerwca 2016… | uznany za uchylony |
+| WDU20160001154 | Rozporządzenie Ministra Zdrowia z dnia 26 lipca 2016 r.… | uchylony |
+| WDU20160001430 | Rozporządzenie Ministra Sprawiedliwości z dnia 8 wrześn… | uznany za uchylony |
+| WDU20160001530 | Rozporządzenie Prezesa Rady Ministrów z dnia 21 wrześni… | nieobowiązujący - uchylona podstawa prawna |
+| WDU20160001821 | Rozporządzenie Rady Ministrów z dnia 28 października 20… | uznany za uchylony |
+| WDU20160001874 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20170000094 | Rozporządzenie Prezesa Rady Ministrów z dnia 13 styczni… | uchylony |
+| WDU20170000356 | Rozporządzenie Ministra Edukacji Narodowej z dnia 14 lu… | uchylony |
+| WDU20170000686 | Rozporządzenie Ministra Zdrowia z dnia 16 marca 2017 r.… | uchylony |
+| WDU20170000717 | Obwieszczenie Ministra Obrony Narodowej z dnia 14 marca… | wygaśnięcie aktu |
+| WDU20170000733 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 marca … | uznany za uchylony |
+| WDU20170000920 | Rozporządzenie Rady Ministrów z dnia 24 kwietnia 2017 r… | uznany za uchylony |
+| WDU20170001081 | Rozporządzenie Prezesa Rady Ministrów z dnia 31 maja 20… | uznany za uchylony |
+| WDU20170001100 | Rozporządzenie Rady Ministrów z dnia 23 maja 2017 r. zm… | uznany za uchylony |
+| WDU20170001445 | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 li… | uznany za uchylony |
+| WDU20170001446 | Rozporządzenie Ministra Rozwoju i Finansów z dnia 20 li… | uznany za uchylony |
+| WDU20170001552 | Rozporządzenie Ministra Rozwoju i Finansów z dnia 9 sie… | uchylony |
+| WDU20170001852 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uchylony |
+| WDU20170002221 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | wygaśnięcie aktu |
+| WDU20170002285 | Rozporządzenie Ministra Infrastruktury i Budownictwa z … | uznany za uchylony |
+| WDU20180000718 | Rozporządzenie Rady Ministrów z dnia 29 marca 2018 r. w… | uchylony |
+| WDU20180000747 | Rozporządzenie Ministra Przedsiębiorczości i Technologi… | uznany za uchylony |
+| WDU20180000833 | Rozporządzenie Ministra Sprawiedliwości z dnia 25 kwiet… | uchylony |
+| WDU20180001175 | Rozporządzenie Ministra Infrastruktury z dnia 6 czerwca… | uznany za uchylony |
+| WDU20180001327 | Rozporządzenie Ministra Cyfryzacji z dnia 29 czerwca 20… | uznany za uchylony |
+| WDU20180001496 | Ustawa z dnia 5 lipca 2018 r. o ułatwieniach w przygoto… | wygaśnięcie aktu |
+| WDU20180001830 | Rozporządzenie Ministra Cyfryzacji z dnia 20 września 2… | uznany za uchylony |
+| WDU20180001831 | Rozporządzenie Ministra Cyfryzacji z dnia 20 września 2… | uznany za uchylony |
+| WDU20180001879 | Obwieszczenie Ministra Finansów z dnia 10 września 2018… | uchylony |
+| WDU20180002315 | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 201… | uznany za uchylony |
+| WDU20180002324 | Rozporządzenie Ministra Cyfryzacji z dnia 11 grudnia 20… | uznany za uchylony |
+| WDU20180002534 | Rozporządzenie Ministra Finansów z dnia 28 grudnia 2018… | uznany za uchylony |
+| WDU20190000024 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20190000480 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii… | wygaśnięcie aktu |
+| WDU20190001110 | Rozporządzenie Rady Ministrów z dnia 7 maja 2019 r. zmi… | uznany za uchylony |
+| WDU20190001467 | Rozporządzenie Ministra Cyfryzacji z dnia 11 lipca 2019… | uznany za uchylony |
+| WDU20190001748 | Rozporządzenie Ministra Przedsiębiorczości i Technologi… | uznany za uchylony |
+| WDU20190001777 | Rozporządzenie Rady Ministrów z dnia 23 sierpnia 2019 r… | uznany za uchylony |
+| WDU20190001904 | Rozporządzenie Ministra Energii z dnia 22 września 2019… | uznany za uchylony |
+| WDU20190001983 | Rozporządzenie Ministra Zdrowia z dnia 11 października … | uchylony |
+| WDU20190001986 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uchylony |
+| WDU20190002055 | Obwieszczenie Ministra Finansów, Inwestycji i Rozwoju z… | wygaśnięcie aktu |
+| WDU20190002135 | Rozporządzenie Rady Ministrów z dnia 7 października 201… | uznany za uchylony |
+| WDU20200000164 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20200000416 | Obwieszczenie Prezesa Rady Ministrów z dnia 27 lutego 2… | wygaśnięcie aktu |
+| WDU20200000893 | Obwieszczenie Ministra Spraw Wewnętrznych i Administrac… | wygaśnięcie aktu |
+| WDU20200000907 | Rozporządzenie Ministra Finansów z dnia 19 maja 2020 r.… | uchylony |
+| WDU20200000983 | Obwieszczenie Ministra Edukacji Narodowej z dnia 28 maj… | wygaśnięcie aktu |
+| WDU20200000996 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 czerwca … | uznany za uchylony |
+| WDU20200001130 | Rozporządzenie Ministra Cyfryzacji z dnia 22 czerwca 20… | uznany za uchylony |
+| WDU20200001464 | Rozporządzenie Rady Ministrów z dnia 19 sierpnia 2020 r… | uznany za uchylony |
+| WDU20200001608 | Rozporządzenie Ministra Rozwoju z dnia 16 września 2020… | uznany za uchylony |
+| WDU20200001743 | Rozporządzenie Ministra Rozwoju z dnia 1 października 2… | uznany za uchylony |
+| WDU20200001808 | Rozporządzenie Ministra Cyfryzacji z dnia 2 październik… | uznany za uchylony |
+| WDU20200001916 | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z … | uznany za uchylony |
+| WDU20200002138 | Obwieszczenie Ministra Edukacji i Nauki z dnia 17 listo… | wygaśnięcie aktu |
+| WDU20200002225 | Rozporządzenie Ministra Finansów, Funduszy i Polityki R… | uznany za uchylony |
+| WDU20200002244 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1… | wygaśnięcie aktu |
+| WDU20200002351 | Rozporządzenie Ministra Rozwoju, Pracy i Technologii z … | uznany za uchylony |
+| WDU20200002449 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 … | uznany za uchylony |
+| WDU20210000024 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20210000280 | Obwieszczenie Ministra Klimatu i Środowiska z dnia 13 s… | uznany za uchylony |
+| WDU20210000399 | Obwieszczenie Ministra Zdrowia z dnia 19 lutego 2021 r.… | uchylony |
+| WDU20210000604 | Obwieszczenie Ministra Rozwoju, Pracy i Technologii z d… | uznany za uchylony |
+| WDU20210000973 | Rozporządzenie Prezesa Rady Ministrów z dnia 28 maja 20… | uznany za uchylony |
+| WDU20210000978 | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 m… | uchylony |
+| WDU20210001533 | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 sier… | uchylony |
+| WDU20210001884 | Rozporządzenie Rady Ministrów z dnia 30 września 2021 r… | uznany za uchylony |
+| WDU20210002117 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20210002334 | Rozporządzenie Ministra Infrastruktury z dnia 24 listop… | uchylony |
+| WDU20210002404 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 17… | uznany za uchylony |
+| WDU20220000248 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 31… | uznany za uchylony |
+| WDU20220000533 | Obwieszczenie Ministra Cyfryzacji z dnia 4 lutego 2022 … | uznany za uchylony |
+| WDU20220000567 | Rozporządzenie Ministra Cyfryzacji z dnia 9 lutego 2022… | uznany za uchylony |
+| WDU20220000609 | Rozporządzenie Ministra Edukacji i Nauki z dnia 8 marca… | uchylony |
+| WDU20220000645 | Rozporządzenie Ministra Edukacji i Nauki z dnia 21 marc… | uznany za uchylony |
+| WDU20220000661 | Obwieszczenie Ministra Edukacji i Nauki z dnia 23 luteg… | wygaśnięcie aktu |
+| WDU20220000739 | Rozporządzenie Ministra Infrastruktury z dnia 25 marca … | uznany za uchylony |
+| WDU20220000795 | Rozporządzenie Ministra Edukacji i Nauki z dnia 8 kwiet… | uznany za uchylony |
+| WDU20220001047 | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 maja… | uznany za uchylony |
+| WDU20220001208 | Obwieszczenie Ministra Sprawiedliwości z dnia 16 maja 2… | wygaśnięcie aktu |
+| WDU20220001225 | Obwieszczenie Ministra Rozwoju i Technologii z dnia 15 … | uznany za uchylony |
+| WDU20220001226 | Obwieszczenie Ministra Finansów z dnia 16 maja 2022 r. … | wygaśnięcie aktu |
+| WDU20220001241 | Obwieszczenie Ministra Finansów z dnia 25 maja 2022 r. … | wygaśnięcie aktu |
+| WDU20220001271 | Obwieszczenie Ministra Zdrowia z dnia 30 maja 2022 r. w… | wygaśnięcie aktu |
+| WDU20220001272 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z d… | uchylony |
+| WDU20220001273 | Obwieszczenie Ministra Zdrowia z dnia 28 kwietnia 2022 … | wygaśnięcie aktu |
+| WDU20220001493 | Rozporządzenie Ministra Cyfryzacji z dnia 14 lipca 2022… | uznany za uchylony |
+| WDU20220001556 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2… | wygaśnięcie aktu |
+| WDU20220001633 | Rozporządzenie Ministra Finansów z dnia 28 lipca 2022 r… | uznany za uchylony |
+| WDU20220001673 | Rozporządzenie Ministra Finansów z dnia 28 lipca 2022 r… | uznany za uchylony |
+| WDU20220001711 | Rozporządzenie Ministra Edukacji i Nauki z dnia 11 sier… | uznany za uchylony |
+| WDU20220001717 | Rozporządzenie Ministra Edukacji i Nauki z dnia 1 sierp… | uchylony |
+| WDU20220001763 | Obwieszczenie Ministra Spraw Wewnętrznych i Administrac… | wygaśnięcie aktu |
+| WDU20220001836 | Obwieszczenie Prezesa Rady Ministrów z dnia 9 sierpnia … | wygaśnięcie aktu |
+| WDU20220002160 | Obwieszczenie Ministra Spraw Wewnętrznych i Administrac… | wygaśnięcie aktu |
+| WDU20220002255 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20220002260 | Obwieszczenie Ministra Zdrowia z dnia 11 października 2… | wygaśnięcie aktu |
+| WDU20220002354 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uchylony |
+| WDU20220002413 | Rozporządzenie Ministra Funduszy i Polityki Regionalnej… | uznany za uchylony |
+| WDU20220002502 | Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 … | uchylony |
+| WDU20220002505 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 29 … | uznany za uchylony |
+| WDU20220002796 | Rozporządzenie Ministra Cyfryzacji z dnia 19 grudnia 20… | uznany za uchylony |
+| WDU20230000055 | Obwieszczenie Ministra Finansów z dnia 24 listopada 202… | wygaśnięcie aktu |
+| WDU20230000079 | Obwieszczenie Ministra Zdrowia z dnia 23 grudnia 2022 r… | wygaśnięcie aktu |
+| WDU20230000226 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 30 … | uznany za uchylony |
+| WDU20230000312 | Rozporządzenie Ministra Edukacji i Nauki z dnia 6 luteg… | uchylony |
+| WDU20230000407 | Rozporządzenie Ministra Cyfryzacji z dnia 1 marca 2023 … | uznany za uchylony |
+| WDU20230000452 | Obwieszczenie Ministra Sprawiedliwości z dnia 20 lutego… | wygaśnięcie aktu |
+| WDU20230000540 | Obwieszczenie Ministra Sprawiedliwości z dnia 20 lutego… | wygaśnięcie aktu |
+| WDU20230000545 | Obwieszczenie Ministra Zdrowia z dnia 1 marca 2023 r. w… | wygaśnięcie aktu |
+| WDU20230000580 | Rozporządzenie Rady Ministrów z dnia 13 marca 2023 r. z… | uznany za uchylony |
+| WDU20230000632 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 30 … | uznany za uchylony |
+| WDU20230000673 | Rozporządzenie Ministra Infrastruktury z dnia 17 marca … | uznany za uchylony |
+| WDU20230000872 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230000916 | Obwieszczenie Ministra Zdrowia z dnia 11 kwietnia 2023 … | wygaśnięcie aktu |
+| WDU20230000964 | Rozporządzenie Rady Ministrów z dnia 17 maja 2023 r. zm… | uznany za uchylony |
+| WDU20230001074 | Obwieszczenie Ministra Zdrowia z dnia 8 maja 2023 r. w … | wygaśnięcie aktu |
+| WDU20230001135 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27… | uznany za uchylony |
+| WDU20230001324 | Obwieszczenie Ministra Zdrowia z dnia 9 czerwca 2023 r.… | wygaśnięcie aktu |
+| WDU20230001355 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230001367 | Rozporządzenie Ministra Edukacji i Nauki z dnia 13 lipc… | uznany za uchylony |
+| WDU20230001448 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230001580 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230001587 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230001621 | Rozporządzenie Rady Ministrów z dnia 7 sierpnia 2023 r.… | uznany za uchylony |
+| WDU20230001759 | Rozporządzenie Ministra Edukacji i Nauki z dnia 28 sier… | uchylony |
+| WDU20230001771 | Obwieszczenie Ministra Zdrowia z dnia 17 lipca 2023 r. … | wygaśnięcie aktu |
+| WDU20230001847 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 9 w… | uznany za uchylony |
+| WDU20230001851 | Obwieszczenie Ministra Zdrowia z dnia 29 sierpnia 2023 … | wygaśnięcie aktu |
+| WDU20230001886 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego… | wygaśnięcie aktu |
+| WDU20230002004 | Obwieszczenie Ministra Klimatu i Środowiska z dnia 4 wr… | wygaśnięcie aktu |
+| WDU20230002094 | Obwieszczenie Ministra Edukacji i Nauki z dnia 21 sierp… | uznany za uchylony |
+| WDU20230002156 | Rozporządzenie Rady Ministrów z dnia 5 października 202… | uznany za uchylony |
+| WDU20230002184 | Obwieszczenie Ministra Finansów z dnia 20 września 2023… | uznany za uchylony |
+| WDU20230002211 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20230002238 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego… | wygaśnięcie aktu |
+| WDU20230002442 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27… | uznany za uchylony |
+| WDU20230002444 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego… | wygaśnięcie aktu |
+| WDU20230002468 | Obwieszczenie Ministra Edukacji i Nauki z dnia 27 paźdz… | wygaśnięcie aktu |
+| WDU20230002518 | Obwieszczenie Prezesa Rady Ministrów z dnia 16 listopad… | uznany za uchylony |
+| WDU20230002575 | Rozporządzenie Ministra Rodziny i Polityki Społecznej z… | uchylony |
+| WDU20230002582 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 23 … | uznany za uchylony |
+| WDU20230002657 | Obwieszczenie Ministra Finansów z dnia 15 listopada 202… | uznany za uchylony |
+| WDU20230002743 | Obwieszczenie Ministra Funduszy i Polityki Regionalnej … | wygaśnięcie aktu |
+| WDU20230002787 | Obwieszczenie Ministra Edukacji i Nauki z dnia 23 listo… | wygaśnięcie aktu |
+| WDU20240000045 | Obwieszczenie Ministra Cyfryzacji z dnia 23 listopada 2… | uznany za uchylony |
+| WDU20240000154 | Obwieszczenie Ministra Zdrowia z dnia 1 lutego 2024 r. … | wygaśnięcie aktu |
+| WDU20240000157 | Obwieszczenie Ministra Infrastruktury z dnia 2 lutego 2… | wygaśnięcie aktu |
+| WDU20240000268 | Obwieszczenie Ministra Zdrowia z dnia 20 lutego 2024 r.… | wygaśnięcie aktu |
+| WDU20240000455 | Obwieszczenie Prezesa Rady Ministrów z dnia 22 marca 20… | wygaśnięcie aktu |
+| WDU20240000474 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 27… | uznany za uchylony |
+| WDU20240000561 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240000621 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 1… | wygaśnięcie aktu |
+| WDU20240000640 | Rozporządzenie Ministra Infrastruktury z dnia 16 kwietn… | uznany za uchylony |
+| WDU20240000726 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 9 … | uznany za uchylony |
+| WDU20240000755 | Obwieszczenie Ministra Edukacji z dnia 8 maja 2024 r. w… | wygaśnięcie aktu |
+| WDU20240000781 | Rozporządzenie Ministra Edukacji z dnia 20 maja 2024 r.… | uchylony |
+| WDU20240000788 | Obwieszczenie Prezydenta Rzeczypospolitej Polskiej z dn… | uchylony |
+| WDU20240000796 | Rozporządzenie Prezesa Rady Ministrów z dnia 27 maja 20… | uznany za uchylony |
+| WDU20240000857 | Rozporządzenie Ministra Infrastruktury z dnia 4 czerwca… | uznany za uchylony |
+| WDU20240000904 | Obwieszczenie Ministra Klimatu i Środowiska z dnia 24 k… | uznany za uchylony |
+| WDU20240000906 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240000907 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240000921 | Obwieszczenie Prezesa Rady Ministrów z dnia 17 czerwca … | uznany za uchylony |
+| WDU20240000981 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2… | wygaśnięcie aktu |
+| WDU20240001042 | Rozporządzenie Ministra Rozwoju i Technologii z dnia 8 … | wygaśnięcie aktu |
+| WDU20240001113 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001117 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego… | wygaśnięcie aktu |
+| WDU20240001125 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001141 | Rozporządzenie Rady Ministrów z dnia 15 lipca 2024 r. z… | uznany za uchylony |
+| WDU20240001151 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001162 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001193 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego… | wygaśnięcie aktu |
+| WDU20240001197 | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r… | uznany za uchylony |
+| WDU20240001200 | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r… | uchylony |
+| WDU20240001211 | Rozporządzenie Ministra Finansów z dnia 31 lipca 2024 r… | uznany za uchylony |
+| WDU20240001275 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001289 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001302 | Rozporządzenie Ministra Edukacji z dnia 26 sierpnia 202… | uznany za uchylony |
+| WDU20240001343 | Obwieszczenie Prezesa Rady Ministrów z dnia 6 września … | uznany za uchylony |
+| WDU20240001400 | Rozporządzenie Ministra Finansów z dnia 18 września 202… | uchylony |
+| WDU20240001509 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001549 | Rozporządzenie Ministra Finansów z dnia 9 października … | uchylony |
+| WDU20240001571 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001583 | Obwieszczenie Ministra Sprawiedliwości z dnia 25 wrześn… | wygaśnięcie aktu |
+| WDU20240001587 | Obwieszczenie Ministra Funduszy i Polityki Regionalnej … | wygaśnięcie aktu |
+| WDU20240001661 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001662 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001669 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001704 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001724 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001741 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001747 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001796 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001797 | Rozporządzenie Ministra Infrastruktury z dnia 3 grudnia… | uznany za uchylony |
+| WDU20240001814 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 6 g… | uznany za uchylony |
+| WDU20240001852 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20240001859 | Obwieszczenie Prezesa Rady Ministrów z dnia 16 grudnia … | wygaśnięcie aktu |
+| WDU20240001864 | Rozporządzenie Ministra Funduszy i Polityki Regionalnej… | uznany za uchylony |
+| WDU20240001941 | Rozporządzenie Rady Ministrów z dnia 18 grudnia 2024 r.… | uznany za uchylony |
+| WDU20250000049 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000076 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 sty… | wygaśnięcie aktu |
+| WDU20250000089 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000134 | Rozporządzenie Rady Ministrów z dnia 17 stycznia 2025 r… | uchylony |
+| WDU20250000136 | Rozporządzenie Rady Ministrów z dnia 23 stycznia 2025 r… | uznany za uchylony |
+| WDU20250000184 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000198 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000277 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000285 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000337 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000339 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000341 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000343 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społe… | uchylony |
+| WDU20250000363 | Rozporządzenie Ministra Edukacji z dnia 12 marca 2025 r… | uchylony |
+| WDU20250000365 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000378 | Rozporządzenie Ministra Edukacji z dnia 6 marca 2025 r.… | uchylony |
+| WDU20250000383 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000447 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000467 | Rozporządzenie Ministra Edukacji z dnia 7 kwietnia 2025… | uchylony |
+| WDU20250000490 | Rozporządzenie Ministra Zdrowia z dnia 9 kwietnia 2025 … | uznany za uchylony |
+| WDU20250000498 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000499 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000504 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000518 | Obwieszczenie Ministra Zdrowia z dnia 8 kwietnia 2025 r… | wygaśnięcie aktu |
+| WDU20250000558 | Obwieszczenie Ministra Obrony Narodowej z dnia 9 kwietn… | wygaśnięcie aktu |
+| WDU20250000570 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000610 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000640 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000647 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000677 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000734 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000775 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000815 | Obwieszczenie Ministra Obrony Narodowej z dnia 13 czerw… | wygaśnięcie aktu |
+| WDU20250000818 | Obwieszczenie Ministra Obrony Narodowej z dnia 16 czerw… | wygaśnięcie aktu |
+| WDU20250000825 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000834 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000860 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000869 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000902 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000911 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000960 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250000969 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społe… | uchylony |
+| WDU20250000984 | Rozporządzenie Ministra Finansów z dnia 13 lipca 2025 r… | uchylony |
+| WDU20250001052 | Rozporządzenie Ministra Edukacji z dnia 21 lipca 2025 r… | uchylony |
+| WDU20250001070 | Rozporządzenie Rady Ministrów z dnia 31 lipca 2025 r. w… | uznany za uchylony |
+| WDU20250001119 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001131 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001154 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001164 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001195 | Rozporządzenie Ministra Edukacji z dnia 28 sierpnia 202… | uznany za uchylony |
+| WDU20250001208 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001234 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001273 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001275 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001312 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001324 | Rozporządzenie Ministra Edukacji z dnia 29 września 202… | uznany za uchylony |
+| WDU20250001363 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001402 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001419 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001431 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001452 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001480 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001483 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001554 | Rozporządzenie Rady Ministrów z dnia 7 listopada 2025 r… | uchylony |
+| WDU20250001569 | Obwieszczenie Ministra Sprawiedliwości z dnia 6 listopa… | wygaśnięcie aktu |
+| WDU20250001573 | Obwieszczenie Ministra Sprawiedliwości z dnia 2 listopa… | wygaśnięcie aktu |
+| WDU20250001653 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001685 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001703 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001749 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001750 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001754 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20250001772 | Rozporządzenie Ministra Energii z dnia 12 grudnia 2025 … | uznany za uchylony |
+| WDU20250001857 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22… | uchylony |
+| WDU20260000013 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000015 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000060 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000154 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia … | uznany za uchylony |
+| WDU20260000199 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000208 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000245 | Rozporządzenie Ministra Edukacji z dnia 26 lutego 2026 … | uznany za uchylony |
+| WDU20260000268 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej… | wygaśnięcie aktu |
+| WDU20260000380 | Rozporządzenie Ministra Edukacji z dnia 12 marca 2026 r… | uchylony |
+| WDU20260000470 | Rozporządzenie Rady Ministrów z dnia 31 marca 2026 r. z… | uchylony |
+| WDU20260000495 | Rozporządzenie Ministra Funduszy i Polityki Regionalnej… | uznany za uchylony |
+| WDU20260000509 | Rozporządzenie Prezesa Rady Ministrów z dnia 10 kwietni… | nieobowiązujący - uchylona podstawa prawna |
+| WDU20260000890 | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społec… | uchylony |

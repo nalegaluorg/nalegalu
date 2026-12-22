@@ -242,7 +242,7 @@ source: pdf
 
 5. Za udział w pracach Komisji osobom, o których mowa w ust. 1 pkt 3 oraz ust. 2 i 3, nie przysługuje wynagrodzenie.
 
-6. Za udział w pracach Komisji przysługuje zwrot kosztów podróży i noclegów na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
+6. Za udział w pracach Komisji przysługuje zwrot kosztów podróży i noclegów na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
 
 **Art. 20.**
 
@@ -612,7 +612,7 @@ source: pdf
 
 8. Za udział w pracach Rady jej członkom i osobom zaproszonym do udziału w posiedzeniu Rady nie przysługuje wynagrodzenie.
 
-9. Za udział w pracach Rady jej członkom i osobom zaproszonym do udziału w posiedzeniu Rady przysługuje zwrot kosztów podróży i noclegów na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+9. Za udział w pracach Rady jej członkom i osobom zaproszonym do udziału w posiedzeniu Rady przysługuje zwrot kosztów podróży i noclegów na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 10. Tryb działania Rady określa regulamin, uchwalany przez Komisję na wniosek Rady.
 
@@ -1414,7 +1414,7 @@ source: pdf
 
 § 1. Zażalenie na postanowienie Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji wnosi się do sądu ochrony konkurencji i konsumentów w terminie tygodnia od dnia doręczenia tego postanowienia.
 
-§ 2. Przepisy art. 479 , art. 479 , art. 479 , art. 479 i art. 479 stosuje się odpowiednio do zażaleń na postanowienia Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
+§ 2. Przepisy art. 479⁸⁸c, art. 479⁸⁸d, art. 479⁸⁸e, art. 479⁸⁸g i art. 479⁸⁸h stosuje się odpowiednio do zażaleń na postanowienia Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
 
 **Art. 479⁸⁸j.** Skarga kasacyjna od orzeczenia sądu drugiej instancji przysługuje niezależnie od wartości przedmiotu zaskarżenia.”.
 

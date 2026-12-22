@@ -407,7 +407,7 @@ poz. 473);
 
 6a. Osoby, o których mowa w art. 6 ust. 1 pkt 9, 9a, 9c, 11 i 12, obowiązkowo podlegają ubezpieczeniom emerytalnemu i rentowym, jeżeli nie mają innych tytułów rodzących obowiązek ubezpieczeń społecznych.
 
-6b. Pracownik, który łączy urlop rodzicielski z wykonywaniem pracy u pracodawcy udzielającego tego urlopu na zasadach określonych w art. 182 Kodeksu pracy, podlega obowiązkowo ubezpieczeniom emerytalnemu i rentowym, z obu tytułów.
+6b. Pracownik, który łączy urlop rodzicielski z wykonywaniem pracy u pracodawcy udzielającego tego urlopu na zasadach określonych w art. 182¹e Kodeksu pracy, podlega obowiązkowo ubezpieczeniom emerytalnemu i rentowym, z obu tytułów.
 
 7. Duchowni spełniający warunki do objęcia obowiązkowo ubezpieczeniami emerytalnym i rentowymi z tytułu prowadzenia pozarolniczej działalności gospodarczej podlegają ubezpieczeniom z tytułu tej działalności.
 
@@ -3241,7 +3241,7 @@ poz. 473);
 
 **Art. 83g.**
 
-1. Zaświadczenia, decyzje oraz inne pisma w sprawie wydania zaświadczeń, o których mowa w art. 302 § 11–13 Kodeksu pracy, Zakład sporządza i doręcza wnioskodawcy w postaci elektronicznej na profilu informacyjnym udostępnionym przez Zakład.
+1. Zaświadczenia, decyzje oraz inne pisma w sprawie wydania zaświadczeń, o których mowa w art. 302¹ § 11–13 Kodeksu pracy, Zakład sporządza i doręcza wnioskodawcy w postaci elektronicznej na profilu informacyjnym udostępnionym przez Zakład.
 
 2. Do zaświadczeń, decyzji oraz innych pism, o których mowa w ust. 1, stosuje się odpowiednio art. 83f ust. 1.
 
@@ -3447,7 +3447,7 @@ poz. 473);
 
 2. Sprzeciw, o którym mowa w ust. 1, wnosi się do Zakładu.
 
-3. Zakład nie rozpatruje sprzeciwu wniesionego po terminie, o którym mowa w ust. 1. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na złożenie sprzeciwu, w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
+3. Zakład nie rozpatruje sprzeciwu wniesionego po terminie, o którym mowa w ust. 1. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na złożenie sprzeciwu, w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477⁹ § 3¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
 
 4. Główny lekarz orzecznik albo zastępca głównego lekarza orzecznika, w terminie 14 dni od dnia wydania orzeczenia, może zgłosić zarzut wadliwości orzeczenia i przekazać sprawę do ponownego rozpatrzenia, z wyłączeniem orzeczeń wydawanych w postępowaniach, o których mowa w art. 59 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. O zgłoszeniu zarzutu wadliwości orzeczenia Zakład niezwłocznie zawiadamia osobę zainteresowaną lub podmiot uprawniony do otrzymania orzeczenia w przypadkach przewidzianych przepisami innych ustaw.
 

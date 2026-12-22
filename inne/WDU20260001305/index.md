@@ -477,7 +477,7 @@ poz. 182, 1828 i 1847), od dnia 1 stycznia 2026 r.
 - **1)** tytułu IV ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644), w przypadku łączenia się, podziału lub przekształcenia spółek prawa handlowego;
 - **2)** ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2026 r. poz. 533);
 - **3)** ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913);
-- **4)** ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), w przypadku czynności prawnej mającej za przedmiot przedsiębiorstwo w rozumieniu art. 55 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
+- **4)** ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), w przypadku czynności prawnej mającej za przedmiot przedsiębiorstwo w rozumieniu art. 55² ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
 
 **Art. 27c.**
 

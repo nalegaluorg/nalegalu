@@ -215,7 +215,7 @@ source: pdf
 
 - **1)** Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem UOKiK”, w zakresie:
     - **a)** naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065,
-    - **b)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);
+    - **b)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);
 
 - **2)** Przewodniczący Krajowej Rady Radiofonii i Telewizji, zwany dalej „Przewodniczącym KRRiT”, w zakresie spraw dotyczących platform udostępniania wideo, o których mowa w art. 4 pkt 22a ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
 - **3)** Prezes Urzędu Komunikacji Elektronicznej, zwany dalej „Prezesem UKE”, w zakresie spraw innych niż wskazane w pkt 1 i 2.

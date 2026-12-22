@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-21T23:51:07Z",
+  "generated_at": "2026-12-22T08:52:13Z",
   "acts": {
-    "published": 20712,
-    "rejected": 5943,
+    "published": 20734,
+    "rejected": 5951,
     "total_in_db": 32827
   },
   "content": {
-    "total_body_chars": 609652787,
-    "total_articles": 203307,
-    "avg_body_chars": 29434,
+    "total_body_chars": 608265492,
+    "total_articles": 202526,
+    "avg_body_chars": 29336,
     "avg_articles": 9.8
   },
   "sources": {
-    "pdf": 20527,
+    "pdf": 20549,
     "eli-html": 185
   },
   "act_types": {
-    "Rozporządzenie": 11447,
+    "Rozporządzenie": 11470,
     "Ustawa": 4818,
-    "Obwieszczenie": 2681,
+    "Obwieszczenie": 2676,
     "Orzeczenie": 1338,
     "Umowa międzynarodowa": 369,
     "Protokół": 18,
@@ -27,17 +27,18 @@
     "Porozumienie": 8,
     "Postanowienie": 6,
     "Uchwała": 5,
+    "Oświadczenie rządowe": 4,
     "Traktat": 2,
     "Decyzja": 1,
     "Oświadczenie": 1
   },
   "statuses": {
-    "obowiązujący": 13544,
-    "akt objęty tekstem jednolitym": 5287,
+    "obowiązujący": 13568,
+    "akt objęty tekstem jednolitym": 5285,
     "akt posiada tekst jednolity": 1881
   },
   "domains": {
-    "inne": 19813,
+    "inne": 19835,
     "prawo-podatkowe": 208,
     "prawo-karne": 163,
     "prawo-cywilne": 140,
@@ -56,12 +57,12 @@
     "prawo-konstytucyjne": 2
   },
   "quality": {
-    "quality_gate_blocked": 5782,
+    "quality_gate_blocked": 5797,
     "original_pdf_for_unified_skipped": 0,
-    "consolidated_article_coverage_checked": 697,
-    "consolidated_article_coverage_with_gaps": 490,
-    "consolidated_article_coverage_unexplained_gaps": 18383,
+    "consolidated_article_coverage_checked": 691,
+    "consolidated_article_coverage_with_gaps": 486,
+    "consolidated_article_coverage_unexplained_gaps": 18267,
     "rejected_scans": 5446,
-    "rejected_other": 497
+    "rejected_other": 505
   }
 }

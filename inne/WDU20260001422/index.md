@@ -365,7 +365,7 @@ o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych
 - **11)** w ramach zadań Straży Granicznej, o których mowa w art. 1 ust. 2 pkt 1–2a, 4–5b, 5d, 10, 12–14 i ust. 2a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, z późn. zm. );
 - **12)** na lotniskach w związku z wymaganiami, o których mowa w przepisach wydanych na podstawie art. 85 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607, 864 i 1157);
 - **13)** w ramach wykonywania transportu sanitarnego i transportu medycznego, o których mowa w przepisach wydanych na podstawie art. 31d ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. );
-- **14)** w izbach wytrzeźwień, wchodząc w skład zmiany, o której mowa w przepisach wydanych na podstawie art. 42 ust. 5 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875);
+- **14)** w izbach wytrzeźwień, wchodząc w skład zmiany, o której mowa w przepisach wydanych na podstawie art. 42³ ust. 5 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875);
 - **15)** w ramach służby poszukiwania i ratownictwa lotniczego, o której mowa w art. 140a ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
 - **16)** w wyodrębnionych oddziałach prewencji, o których mowa w art. 4 ust. 3 pkt 2 ustawy z dnia 6 kwietnia 1990 r. o Policji, w Centralnym Pododdziale Kontrterrorystycznym Policji „BOA” oraz w samodzielnych pododdziałach kontrterrorystycznych Policji, o których mowa w art. 5c ust. 1 tej ustawy;
 - **17)** na stanowisku dyspozytora medycznego;
@@ -1190,7 +1190,7 @@ o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych
 
 1. Pracodawca bez zgody Krajowej Rady nie może wypowiedzieć ani rozwiązać umowy o pracę ani wypowiedzieć warunków pracy i płacy ratownikowi medycznemu pełniącemu funkcję z wyboru w organach samorządu, o których mowa w art. 119 ust. 1 pkt 2–6, w czasie jej pełnienia oraz w okresie 1 roku po ustaniu kadencji.
 
-2. Przepisu ust. 1 nie stosuje się w przypadkach określonych w art. 40, art. 41 i art. 43 pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
+2. Przepisu ust. 1 nie stosuje się w przypadkach określonych w art. 40, art. 41¹ i art. 43 pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 **Art. 134a.**
 

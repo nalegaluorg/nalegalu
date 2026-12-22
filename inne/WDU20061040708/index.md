@@ -1058,7 +1058,7 @@ source: pdf
 
 **Art. 55b.**
 
-1. Przełożony, o którym mowa w art. 55a ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 56a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 ust. 1 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Przełożony, o którym mowa w art. 55a ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 56a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 ust. 1 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Przełożony, o którym mowa w art. 55a ust. 1, przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje mu informacje dotyczące:
 
@@ -1091,7 +1091,7 @@ source: pdf
 
 **Art. 56a.**
 
-1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 , art. 230 § 2, art. 231, art. 234 § 1–3 , art. 235– 235 , art. 237–237 , art. 237 , art. 237 i art. 237 § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237 § 3, art. 237 § 4, art. 237 § 1 i 3–6 oraz art. 237 –237 .
+1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228, art. 229 § 1–1², art. 230 § 2, art. 231, art. 234 § 1–3¹, art. 235– 235 , art. 237–237², art. 237⁷, art. 237⁸ i art. 237⁹ § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237⁹ § 3, art. 237¹¹ § 4, art. 237¹¹a § 1 i 3–6 oraz art. 237¹² –237 .
 
 2. W zakresie określonym w ust. 1:
 
@@ -1099,7 +1099,7 @@ source: pdf
 - **2)** przełożony wykonuje obowiązki osoby kierującej pracownikami;
 - **3)** funkcjonariusz realizuje obowiązki i uprawnienia pracownika, uwzględniając zalecenia wydawane przez służbę bezpieczeństwa i higieny służby.
 
-3. Przepisy art. 209 , art. 209 , art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowej realizacji czynności podejmowanych w celu realizacji zadań, o których mowa w art. 2 ust. 1 lub art. 30.
+3. Przepisy art. 209², art. 209³, art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowej realizacji czynności podejmowanych w celu realizacji zadań, o których mowa w art. 2 ust. 1 lub art. 30.
 
 4. Na pierwsze badanie okresowe funkcjonariusz jest kierowany w terminie 3 lat od dnia przyjęcia do służby.
 
@@ -1343,7 +1343,7 @@ source: pdf
 
 2. Funkcjonariuszowi, który po zwolnieniu ze służby w CBA podjął pracę, okres tej służby wlicza się do okresu zatrudnienia w zakresie wszelkich uprawnień wynikających z prawa pracy.
 
-**Art. 82.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
+**Art. 82.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷, jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189¹ stosuje się odpowiednio.
 
 **Art. 83.** Prezes Rady Ministrów określi, w drodze rozporządzenia, przebieg służby funkcjonariuszy. Rozporządzenie powinno określać:
 
@@ -1780,19 +1780,19 @@ source: pdf
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi:
 
 - **1)** 100 % miesięcznego uposażenia, o którym mowa w art. 102, za okres do:
-    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4 pkt 1, § 4 pkt 1 i § 4 pkt 1 Kodeksu pracy,
-    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4 pkt 2, § 4 pkt 2 i § 4 pkt 2 Kodeksu pracy,
-    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4 i § 4 pkt 3 Kodeksu pracy;
+    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4¹ pkt 1, § 4³ pkt 1 i § 4⁴ pkt 1 Kodeksu pracy,
+    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4¹ pkt 2, § 4³ pkt 2 i § 4⁴ pkt 2 Kodeksu pracy,
+    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4² i § 4³ pkt 3 Kodeksu pracy;
 
 - **2)** 70 % miesięcznego uposażenia, o którym mowa w art. 102, za okres urlopu rodzicielskiego przypadający po okresach, o których mowa w pkt 1.
 
-3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym nie później niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym nie później niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 102, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
 5. W przypadku gdy wysokość uposażenia funkcjonariusza pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych, obliczonego zgodnie z ust. 1– 4, jest niższa niż kwota świadczenia rodzicielskiego określonego w ustawie z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858, 1615 i 1871), kwotę uposażenia funkcjonariusza pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych podwyższa się do wysokości świadczenia rodzicielskiego.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem CBA, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 102.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem CBA, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 102.
 
 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 102.
 

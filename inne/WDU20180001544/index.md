@@ -418,7 +418,7 @@ source: pdf
 
 **Art. 2.** W ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2017 r. poz. 1257 oraz z 2018 r. poz. 149 i 650) w art. 33 w § 2a i w § 3a w zdaniu pierwszym, w art. 63 w § 3a w pkt 1, w art. 76a w § 2a w zdaniu pierwszym oraz w art. 220 w § 3 użyte w różnym przypadku wyrazy „podpisem potwierdzonym profilem zaufanym ePUAP” zastępuje się użytymi w odpowiednim przypadku wyrazami „podpisem zaufanym”.
 
-**Art. 3.** W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2018 r. poz. 1360, 1467 i 1499) w art. 126 w § 5 oraz w art. 694 w § 2 wyrazy „podpisem potwierdzonym profilem zaufanym ePUAP” zastępuje się wyrazami „podpisem zaufanym”.
+**Art. 3.** W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2018 r. poz. 1360, 1467 i 1499) w art. 126 w § 5 oraz w art. 694⁴ w § 2 wyrazy „podpisem potwierdzonym profilem zaufanym ePUAP” zastępuje się wyrazami „podpisem zaufanym”.
 
 **Art. 4.** W ustawie z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2017 r. poz. 2067, z późn. zm. ) w art. 20a:
 
@@ -484,7 +484,7 @@ source: pdf
 **Art. 15.** W ustawie z dnia 15 września 2000 r. − Kodeks spółek handlowych (Dz. U. z 2017 r. poz. 1577 oraz z 2018 r. poz. 398 i 650) wprowadza się następujące zmiany:
 
 - **1)** w art. 4 w § 1 uchyla się pkt 13;
-- **2)** w art. 10 w § 4 w zdaniu drugim, w art. 23 w § 2, w art. 40 w § 2 w zdaniu pierwszym, w art. 41 w § 4 w zdaniu pierwszym, w art. 58 w § 2 w zdaniu drugim, w art. 106 w § 2, w art. 157 w § 2, w art. 167 w § 4 w pkt 1–3, w art. 180 w § 2 w zdaniu drugim, w art. 188 w § 4, w art. 208 w § 10 w zdaniu pierwszym, w art. 240 w § 2 w zdaniu drugim, w art. 259 w zdaniu drugim oraz w art. 270 w pkt 2 użyte w różnej liczbie wyrazy „podpisem potwierdzonym profilem zaufanym ePUAP” zastępuje się wyrazami „podpisem zaufanym”.
+- **2)** w art. 10 w § 4 w zdaniu drugim, w art. 23¹ w § 2, w art. 40¹ w § 2 w zdaniu pierwszym, w art. 41 w § 4 w zdaniu pierwszym, w art. 58 w § 2 w zdaniu drugim, w art. 106¹ w § 2, w art. 157¹ w § 2, w art. 167 w § 4 w pkt 1–3, w art. 180 w § 2 w zdaniu drugim, w art. 188 w § 4, w art. 208 w § 10 w zdaniu pierwszym, w art. 240¹ w § 2 w zdaniu drugim, w art. 259¹ w zdaniu drugim oraz w art. 270 w pkt 2 użyte w różnej liczbie wyrazy „podpisem potwierdzonym profilem zaufanym ePUAP” zastępuje się wyrazami „podpisem zaufanym”.
 
 **Art. 16.** W ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2018 r. poz. 23, z późn. zm. ) wprowadza się następujące zmiany: [1) w art. 57 § 5 otrzymuje brzmienie: „§ 5. Uwierzytelnienie w systemie teleinformatycznym wymaga użycia profilu zaufanego, innego środka identyfikacji elektronicznej, wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. poz. 1579 oraz z 2018 r. poz. 650 i 1544), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo otrzymanego w sądzie identyfikatora wskazującego na tożsamość kandydata.”;]
 

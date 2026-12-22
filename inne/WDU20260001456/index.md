@@ -29,7 +29,7 @@ w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwoś
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461 oraz z 2026 r. poz. 912) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Sprawiedliwości z dnia 20 października 2015 r. w sprawie trybu i sposobu dokonywania doręczeń elektronicznych (Dz. U. z 2023 r. poz. 452), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Sprawiedliwości z dnia 7 sierpnia 2025 r. zmieniającym rozporządzenie w sprawie trybu i sposobu dokonywania doręczeń elektronicznych (Dz. U. poz. 1091).
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Sprawiedliwości z dnia 7 sierpnia 2025 r. zmieniającego rozporządzenie w sprawie trybu i sposobu dokonywania doręczeń elektronicznych (Dz. U. poz. 1091), który stanowi: „§ 2. Rozporządzenie wchodzi w życie z dniem 11 sierpnia 2025 r.”.
 Minister Sprawiedliwości: W. Żurek ROZPORZĄDZENIE MINISTRA SPRAWIEDLIWOŚCI z dnia 20 października 2015 r.
-w sprawie trybu i sposobu dokonywania doręczeń elektronicznych Na podstawie art. 131 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r.
+w sprawie trybu i sposobu dokonywania doręczeń elektronicznych Na podstawie art. 131¹ § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r.
 poz. 468, 473, 830, 1003, 1046 i 1296) zarządza się, co następuje:
 § 1. Rozporządzenie określa tryb i sposób dokonywania doręczeń elektronicznych.
 § 2. Ilekroć w rozporządzeniu jest mowa o:
@@ -40,7 +40,7 @@ poz. 468, 473, 830, 1003, 1046 i 1296) zarządza się, co następuje:
 5) piśmie – rozumie się przez to dane z systemu teleinformatycznego obsługującego postępowanie sądowe obejmujące treść pisma procesowego lub sądowego oraz orzeczenia;
 6) uprawnionym użytkowniku – rozumie się przez to uprawnionego użytkownika, o którym mowa w § 2 ust. 1 pkt 7 rozporządzenia w sprawie konta.
 § 3. Pismo doręcza się za pośrednictwem systemu teleinformatycznego, który obsługuje postępowanie sądowe, zwanego dalej „systemem teleinformatycznym”, w taki sposób, że umieszcza się je na koncie, z którego adresat wniósł pierwsze pismo w sprawie, chyba że przepis szczególny stanowi inaczej.
-§ 4. 1. Po odbiorze pisma, na koncie, na którym umieszczono pismo, jest prezentowana data odbioru, a w przypadku nieodebrania pisma w terminie 14 dni od daty umieszczenia pisma na koncie – data, w której upłynął 14-dniowy termin, o którym mowa w art. 131 § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
+§ 4. 1. Po odbiorze pisma, na koncie, na którym umieszczono pismo, jest prezentowana data odbioru, a w przypadku nieodebrania pisma w terminie 14 dni od daty umieszczenia pisma na koncie – data, w której upłynął 14-dniowy termin, o którym mowa w art. 131¹ § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
 1a. Elektroniczne potwierdzenie odbioru korespondencji jest przekazywane do sądu automatycznie, za pośrednictwem systemu teleinformatycznego.
 2. Elektroniczne potwierdzenie odbioru korespondencji, w przypadku dokonania odbioru pisma, zawiera:
 1) oznaczenie doręczonego pisma;
@@ -49,7 +49,7 @@ poz. 468, 473, 830, 1003, 1046 i 1296) zarządza się, co następuje:
 a) w przypadku konta osoby fizycznej – imię i nazwisko adresata,
 b) w przypadku konta podmiotu – nazwę lub firmę adresata oraz imię i nazwisko uprawnionego użytkownika, który dokonał odbioru pisma;
 4) informację o czasie umieszczenia pisma w systemie teleinformatycznym wraz z oznaczeniem doręczonego pisma.
-3. W przypadku uznania pisma za doręczone w trybie art. 131 § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego elektroniczne potwierdzenie odbioru korespondencji zawiera informacje, o których mowa w ust. 2 pkt 1, 3 i 4.
+3. W przypadku uznania pisma za doręczone w trybie art. 131¹ § 2 zdanie trzecie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego elektroniczne potwierdzenie odbioru korespondencji zawiera informacje, o których mowa w ust. 2 pkt 1, 3 i 4.
 § 5. Przed uwierzytelnieniem użytkownika konta informuje się o sposobie i skutkach dokonywania doręczeń elektronicznych.
 § 6. W elektronicznym postępowaniu upominawczym pismo przeznaczone dla użytkownika konta może być doręczone użytkownikowi uprawnionemu do odbioru pism, który został wskazany przez użytkownika konta za pośrednictwem systemu teleinformatycznego.
 § 6a. W postępowaniu rejestrowym pismo adresowane do podmiotu, dla którego założono konto, umieszcza się na tym koncie, chyba że przepis szczególny stanowi inaczej.

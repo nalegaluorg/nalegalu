@@ -804,7 +804,7 @@ source: pdf
 
 **Art. 35b.**
 
-1. Przełożony, o którym mowa w art. 35a ust. 1, realizuje w stosunku do strażaka pełniącego służbę w formie zdalnej obowiązki określone w art. 29a i art. 42 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+1. Przełożony, o którym mowa w art. 35a ust. 1, realizuje w stosunku do strażaka pełniącego służbę w formie zdalnej obowiązki określone w art. 29a i art. 42 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 2. Przełożony, o którym mowa w art. 35a ust. 1, lub osoba przez niego upoważniona przed rozpoczęciem przez strażaka służby pełnionej w formie zdalnej przekazują strażakowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -1798,7 +1798,7 @@ source: pdf
 
 **Art. 69.**
 
-1. Strażakowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Strażakowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w ustawie z dnia 26 czerwca 1974 r. – Kodeks pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 1a. Jeżeli oboje rodzice lub opiekunowie są strażakami albo jedno z nich jest strażakiem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -1968,7 +1968,7 @@ source: pdf
 
 **Art. 72a.**
 
-1. W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą, z zastrzeżeniem ust. 3, stosuje się odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123).
+1. W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą, z zastrzeżeniem ust. 3, stosuje się odpowiednio przepisy wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123).
 
 2. (uchylony)
 
@@ -2491,7 +2491,7 @@ source: pdf
 
 - **1)** korzystał z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego;
 - **1a)** korzystał ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
-- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka strażaka, zgodnie z przepisami wydanymi na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1b)** korzystał ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka strażaka, zgodnie z przepisami wydanymi na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **1c)** korzystał ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** został zwolniony ze służby w związku z nabyciem uprawnień do emerytury lub renty albo na podstawie art. 43 ust. 3 pkt 4 i 6;
 - **3)** zmarł albo został uznany za zaginionego.
@@ -2731,13 +2731,13 @@ source: pdf
 
 2. Miesięczne uposażenie strażaka za okres ustalony przepisami ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 105 ust. 1.
 
-3. Strażak – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
+3. Strażak – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
 
-4. Strażak, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
+4. Strażak, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 105 ust. 1.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, strażak – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, strażak – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej strażakowi – ojcu dziecka, o której mowa w art. 182 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wynosi 70 % uposażenia, o którym mowa w art. 105 ust. 1.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej strażakowi – ojcu dziecka, o której mowa w art. 182¹a § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, wynosi 70 % uposażenia, o którym mowa w art. 105 ust. 1.
 
 7. W przypadku niewykorzystania przez strażaka ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 105 ust. 1.
 

@@ -29,7 +29,7 @@ w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwoś
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2016 r. poz. 296 i 1579) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Sprawiedliwości z dnia 14 stycznia 2015 r. w sprawie określenia wzorców dotyczących spółki jawnej udostępnionych w systemie teleinformatycznym (Dz. U. poz. 68), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Sprawiedliwości z dnia 8 stycznia 2016 r. zmieniającym rozporządzenie w sprawie określenia wzorców dotyczących spółki jawnej udostępnionych w systemie teleinformatycznym (Dz. U. poz. 111).
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Sprawiedliwości z dnia 8 stycznia 2016 r. zmieniającego rozporządzenie w sprawie określenia wzorców dotyczących spółki jawnej udostępnionych w systemie teleinformatycznym (Dz. U. poz. 111), który stanowi: „§ 2. Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2016 r.”.
 Minister Sprawiedliwości: Z. Ziobro ROZPORZĄDZENIE MINISTRA SPRAWIEDLIWOŚCI z dnia 14 stycznia 2015 r.
-w sprawie określenia wzorców dotyczących spółki jawnej udostępnionych w systemie teleinformatycznym Na podstawie art. 23 § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2016 r. poz. 1578, 1579, 2255 i 2260 oraz z 2017 r. poz. 791) zarządza się, co następuje:
+w sprawie określenia wzorców dotyczących spółki jawnej udostępnionych w systemie teleinformatycznym Na podstawie art. 23¹ § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2016 r. poz. 1578, 1579, 2255 i 2260 oraz z 2017 r. poz. 791) zarządza się, co następuje:
 § 1. 1. Ustala się następujące wzorce dotyczące spółki jawnej udostępnione w systemie teleinformatycznym:
 1) wzorzec umowy spółki jawnej, zwany dalej „wzorcem umowy”, stanowiący załącznik nr 1 do rozporządzenia;
 2) wzorzec uchwały zmieniającej umowę spółki jawnej, stanowiący załącznik nr 2 do rozporządzenia;
@@ -155,7 +155,7 @@ Podpisy wspólników:
 2) …………………..
 3) …………………..
 
-## Załącznik nr 3 — WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ DO ZAWARCIA Z CZŁONKIEM ZARZĄDU UMOWY SPÓŁKI JAWNEJ PRZY WYKORZYSTANIU WZORCA WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ DO ZAWARCIA Z CZŁONKIEM ZARZĄDU UMOWY UMOWY SPÓŁKI JAWNEJ PRZY WYKORZYSTANIU WZORCA UMOWY Uchwała nr ………. z dnia ……… § 1 Zgromadzenie wspólników spółki ………………………………………………………, zwanej dalej „Spółką”, działając na podstawie art. 210 § 1 Kodeksu spółek handlowych, postanawia ustanowić
+## Załącznik nr 3 — WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ DO ZAWARCIA Z CZŁONKIEM ZARZĄDU UMOWY SPÓŁKI JAWNEJ PRZY WYKORZYSTANIU WZORCA WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ DO ZAWARCIA Z CZŁONKIEM ZARZĄDU UMOWY UMOWY SPÓŁKI JAWNEJ PRZY WYKORZYSTANIU WZORCA UMOWY Uchwała nr ………. z dnia ……… § 1 Zgromadzenie wspólników spółki ………………………………………………………, zwanej dalej „Spółką”, działając na podstawie art. 210 § 1¹ Kodeksu spółek handlowych, postanawia ustanowić
 
 1) ………………………………………………………………………………………………..
 2) ………………………………………………………………………………………………..
@@ -167,7 +167,7 @@ z członkiem / członkami zarządu Spółki
 § 3 Uchwała wchodzi w życie z dniem podjęcia.
 Uchwała została podjęta jednogłośnie / za uchwałą oddano …. głosów za, …. głosów przeciw.
 Podpis Przewodniczącego Zgromadzenia wspólników: Załącznik nr 4 WZORZEC UCHWAŁY O POWOŁANIU PEŁNOMOCNIKA SPÓŁKI AKCYJNEJ DO ZAWARCIA WZORZEC Z CZŁONKIEM UCHWAŁY O ZARZĄDU POWOŁANIU UMOWY PEŁNOMOCNIKA SPÓŁKI SPÓŁKI JAWNEJ PRZY AKCYJNEJ DO WYKORZYSTANIU ZAWARCIA Z CZŁONKIEM WZORCA ZARZĄDU UMOWY UMOWY SPÓŁKI JAWNEJ PRZY WYKORZYSTANIU WZORCA UMOWY Uchwała nr ………. z dnia ……….
-§ 1 Walne Zgromadzenie spółki ……………………………………………………………, zwanej dalej „Spółką”, działając na podstawie art. 379 § 1 Kodeksu spółek handlowych, postanawia ustanowić
+§ 1 Walne Zgromadzenie spółki ……………………………………………………………, zwanej dalej „Spółką”, działając na podstawie art. 379 § 1¹ Kodeksu spółek handlowych, postanawia ustanowić
 1) ……………………………………………………………………………………………....
 2) ……………………………………………………………………………………………....
 pełnomocnikiem / pełnomocnikami Spółki do zawarcia umowy spółki …………………………………………………………………………………………………...

@@ -1031,7 +1031,7 @@ source: pdf
 
 **Art. 158.**
 
-1. W okresie od dnia wejścia w życie niniejszej ustawy do dnia poprzedzającego dzień zaistnienia obowiązku jej stosowania, o którym mowa w art. 155, do doręczania przez podmioty publiczne w rozumieniu ustawy zmienianej w art. 105 do podmiotów niebędących podmiotami publicznymi w rozumieniu tej ustawy, dokonywanego w systemie teleinformatycznym organu administracji publicznej, stosuje się art. 39, art. 39 , art. 40 § 4 oraz art. 46 § 4–9 ustawy zmienianej w art. 61 w brzmieniu dotychczasowym oraz art. 144a i art. 152a ustawy zmienianej w art. 84 w brzmieniu dotychczasowym.
+1. W okresie od dnia wejścia w życie niniejszej ustawy do dnia poprzedzającego dzień zaistnienia obowiązku jej stosowania, o którym mowa w art. 155, do doręczania przez podmioty publiczne w rozumieniu ustawy zmienianej w art. 105 do podmiotów niebędących podmiotami publicznymi w rozumieniu tej ustawy, dokonywanego w systemie teleinformatycznym organu administracji publicznej, stosuje się art. 39, art. 39¹, art. 40 § 4 oraz art. 46 § 4–9 ustawy zmienianej w art. 61 w brzmieniu dotychczasowym oraz art. 144a i art. 152a ustawy zmienianej w art. 84 w brzmieniu dotychczasowym.
 
 2. (uchylony)
 

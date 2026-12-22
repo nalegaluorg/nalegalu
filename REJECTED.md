@@ -1,6 +1,6 @@
 # Rejected Acts
 
-Acts excluded from publication due to quality issues. Total: 5943
+Acts excluded from publication due to quality issues. Total: 5951
 
 | Address | Reason |
 |---------|--------|
@@ -5744,6 +5744,7 @@ Acts excluded from publication due to quality issues. Total: 5943
 | WDU20200000233 | character-spaced text — 10 line(s) with >30% single-letter words — likely OCR wi |
 | WDU20200000288 | rendered round-trip failed: AST=66 rendered=66 dup_rendered=1 low_sim=1 word_los |
 | WDU20200000348 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200000502 | Reference audit: character-spaced text |
 | WDU20200000666 | excessive repetition — '…………………………………………………………………………………………..' appears 35 times ( |
 | WDU20200000931 | character-spaced text — 35 line(s) with >30% single-letter words — likely OCR wi |
 | WDU20200001010 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
@@ -5833,6 +5834,7 @@ Acts excluded from publication due to quality issues. Total: 5943
 | WDU20240000453 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240000458 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20240000515 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000569 | Reference audit: Counter({('art.', '77', '³'): 1}); character-spaced text |
 | WDU20240000674 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240000823 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20240000871 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
@@ -5841,10 +5843,12 @@ Acts excluded from publication due to quality issues. Total: 5943
 | WDU20240000992 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); character-space |
 | WDU20240000997 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20240001014 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' app |
+| WDU20240001016 | Reference audit: Counter({('art.', '36', '¹'): 2, ('art.', '148', '¹'): 2, ('art |
 | WDU20240001019 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240001082 | CID font encoding failure — unreadable glyphs (4 occurrence(s)); character-space |
 | WDU20240001184 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20240001249 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20240001256 | Reference audit: Counter({('art.', '759', '²'): 1}); shrank 75790->60348 |
 | WDU20240001337 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' app |
 | WDU20240001367 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
 | WDU20240001404 | excessive repetition — '..................................................…' app |
@@ -5868,6 +5872,7 @@ Acts excluded from publication due to quality issues. Total: 5943
 | WDU20250000156 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20250000201 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000217 | excessive repetition — '1) nieznajomy, znajomy;' appears 40 times (likely PDF he |
+| WDU20250000227 | Reference audit: Counter({('art.', '298', '²'): 1, ('art.', '77', '⁵'): 1}); shr |
 | WDU20250000306 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
 | WDU20250000328 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000391 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
@@ -5914,8 +5919,11 @@ Acts excluded from publication due to quality issues. Total: 5943
 | WDU20260001035 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260001043 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260001107 | excessive repetition — '4 Obowiązek | Warunek Obligatoryjny.' appears 24 times ( |
+| WDU20260001158 | Reference audit: Counter({('art.', '300', '³¹'): 6, ('art.', '328', '¹'): 6}) |
 | WDU20260001178 | excessive repetition — '..................................................…' app |
 | WDU20260001197 | excessive repetition — '..................................................…' app |
+| WDU20260001200 | Reference audit: Counter({('art.', '36', '¹'): 1}) |
+| WDU20260001212 | Reference audit: Counter({('art.', '77', '³'): 1}) |
 | WDU20260001214 | rendered round-trip failed: AST=65 rendered=65 dup_rendered=6 low_sim=7 word_los |
 | WDU20260001224 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260001232 | rendered round-trip failed: AST=52 rendered=52 dup_rendered=1 low_sim=1 word_los |

@@ -257,7 +257,7 @@ source: pdf
 
 2. Objęcie przez Skarb Państwa akcji w celach określonych w ust. 1 pkt 1 i 2 może nastąpić, jeżeli jest dokonywane na warunkach akceptowalnych dla inwestora prywatnego, chyba że jest ono dokonywane w ramach udzielania dozwolonej pomocy publicznej.
 
-**Art. 10.** Do akcji należących do Skarbu Państwa nie stosuje się przepisów art. 21 , art. 199, art. 300 , art. 300 i art. 359, w zakresie dotyczącym umorzenia przymusowego oraz art. 418 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych.
+**Art. 10.** Do akcji należących do Skarbu Państwa nie stosuje się przepisów art. 21¹¹, art. 199, art. 300⁴⁴, art. 300⁴⁵ i art. 359, w zakresie dotyczącym umorzenia przymusowego oraz art. 418 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych.
 
 **Art. 11.**
 
@@ -850,7 +850,7 @@ source: pdf
 
 1. Jeżeli z przepisów odrębnych nie wynika, której państwowej osobie prawnej przysługują prawa majątkowe do składnika mienia państwowego, prawa te przysługują Skarbowi Państwa.
 
-2. Prezes Rady Ministrów wykonuje w imieniu Skarbu Państwa uprawnienia określone w przepisach odrębnych oraz uprawnienia przysługujące Skarbowi Państwa względem państwowych osób prawnych, o których mowa w art. 44 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, chyba że z przepisów odrębnych wynika właściwość innego organu jednostki organizacyjnej Skarbu Państwa lub państwowej osoby prawnej.
+2. Prezes Rady Ministrów wykonuje w imieniu Skarbu Państwa uprawnienia określone w przepisach odrębnych oraz uprawnienia przysługujące Skarbowi Państwa względem państwowych osób prawnych, o których mowa w art. 44¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, chyba że z przepisów odrębnych wynika właściwość innego organu jednostki organizacyjnej Skarbu Państwa lub państwowej osoby prawnej.
 
 3. Minister właściwy do spraw finansów publicznych wykonuje w imieniu Skarbu Państwa uprawnienia przysługujące Skarbowi Państwa do składnika mienia państwowego, chyba że z przepisów odrębnych lub czynności prawnej wynika właściwość innego organu lub jednostki organizacyjnej Skarbu Państwa.
 

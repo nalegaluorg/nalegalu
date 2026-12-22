@@ -65,12 +65,12 @@ source: pdf
 
 4. Komornik, poza zadaniami określonymi w ust. 3, wykonuje następujące czynności:
 
-- **1)** na zlecenie sądu albo wniosek powoda zobowiązanego przez sąd na podstawie art. 139 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego – osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i oznaczeniem daty, albo stwierdza, że adresat pod podanym adresem nie zamieszkuje;
+- **1)** na zlecenie sądu albo wniosek powoda zobowiązanego przez sąd na podstawie art. 139¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego – osobiście doręcza bezpośrednio adresatowi zawiadomienia sądowe, pisma procesowe oraz inne dokumenty sądowe za potwierdzeniem odbioru i oznaczeniem daty, albo stwierdza, że adresat pod podanym adresem nie zamieszkuje;
 - **1a)** na zlecenie podmiotu, o którym mowa w pkt 1, podejmuje czynności zmierzające do ustalenia aktualnego adresu zamieszkania adresata;
 - **2)** sporządza protokół stanu faktycznego;
 - **3)** na wniosek organizatora licytacji – sprawuje urzędowy nadzór nad dobrowolnymi publicznymi licytacjami, z przybiciem najniższej lub najwyższej oferty.
 
-5. Na czynności komornika, o których mowa w ust. 4 pkt 1–2, przysługuje skarga do sądu rejonowego. Przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w szczególności art. 759 § 2 i art. 767–767 , stosuje się odpowiednio. Zażalenie na postanowienie sądu nie przysługuje, z wyjątkiem postanowień w przedmiocie kosztów komorniczych.
+5. Na czynności komornika, o których mowa w ust. 4 pkt 1–2, przysługuje skarga do sądu rejonowego. Przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w szczególności art. 759 § 2 i art. 767–767⁴, stosuje się odpowiednio. Zażalenie na postanowienie sądu nie przysługuje, z wyjątkiem postanowień w przedmiocie kosztów komorniczych.
 
 6. Czynności sądu, o których mowa w ust. 5, może wykonywać także referendarz sądowy.
 
@@ -78,11 +78,11 @@ source: pdf
 
 1. Doręczenia, o którym mowa w art. 3 ust. 4 pkt 1, komornik dokonuje w terminie 14 dni od dnia otrzymania zlecenia.
 
-1a. Wraz z wnioskiem, o którym mowa w art. 3 ust. 4 pkt 1, przedkłada się komornikowi zobowiązanie do dokonania doręczenia, o którym mowa w art. 139 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Przedłożenie zobowiązania adresowanego do pełnomocnika procesowego jest równoznaczne z wykazaniem przez pełnomocnika procesowego umocowania do wystąpienia z wnioskiem o dokonanie doręczenia.
+1a. Wraz z wnioskiem, o którym mowa w art. 3 ust. 4 pkt 1, przedkłada się komornikowi zobowiązanie do dokonania doręczenia, o którym mowa w art. 139¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Przedłożenie zobowiązania adresowanego do pełnomocnika procesowego jest równoznaczne z wykazaniem przez pełnomocnika procesowego umocowania do wystąpienia z wnioskiem o dokonanie doręczenia.
 
 1b. Jeżeli z informacji posiadanych przez komornika przed próbą doręczenia wynika, że podany adres jest nieaktualny, komornik doręcza pismo adresatowi pod znanym mu adresem, o ile komornik ten jest właściwy do dokonania doręczenia, albo zwraca pismo podmiotowi zlecającemu doręczenie, informując o dokonanych ustaleniach.
 
-2. Jeżeli adresata nie zastano przy próbie doręczenia, komornik ustala, czy adresat zamieszkuje pod wskazanym adresem. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1 pkt 13 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego pod rygorem przewidzianym w art. 762 tej ustawy. Treść dokonanych ustaleń komornik wciąga do protokołu, do którego przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
+2. Jeżeli adresata nie zastano przy próbie doręczenia, komornik ustala, czy adresat zamieszkuje pod wskazanym adresem. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1¹ pkt 13 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego pod rygorem przewidzianym w art. 762 tej ustawy. Treść dokonanych ustaleń komornik wciąga do protokołu, do którego przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
 
 3. Jeżeli próba doręczenia okaże się bezskuteczna, a zgodnie z ustaleniami komornika adresat zamieszkuje pod podanym adresem, w oddawczej skrzynce pocztowej adresata, w drzwiach lub w innym odpowiednim miejscu umieszcza się zawiadomienie o podjętej próbie doręczenia wraz z informacją o możliwości odbioru pisma w kancelarii komornika oraz pouczeniem, że należy je odebrać w terminie 14 dni od dnia umieszczenia zawiadomienia. Jeżeli pod podanym adresem zastano dorosłego domownika adresata, komornik może doręczyć pismo temu domownikowi, chyba że z posiadanych informacji wynika, że pismo powinno zostać doręczone do rąk własnych adresata. W przypadku bezskutecznego upływu terminu do odbioru pisma, pismo uważa się za doręczone w ostatnim dniu tego terminu, a komornik zwraca pismo podmiotowi zlecającemu doręczenie, informując go o dokonanych ustaleniach oraz o dacie doręczenia.
 
@@ -90,7 +90,7 @@ source: pdf
 
 5. W przypadkach, o których mowa w ust. 1b, 3 i 4, komornik udziela podmiotowi zlecającemu informacji o dokonanych ustaleniach przez nadesłanie kopii protokołu.
 
-**Art. 3b.** W przypadku zwrotu przez komornika pisma, o którym mowa w art. 3a ust. 4, podmiot zlecający może wystąpić do tego komornika z wnioskiem o podjęcie czynności zmierzających do ustalenia aktualnego adresu zamieszkania adresata. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1 pkt 3–6 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Komornik może także korzystać z informacji posiadanych z urzędu, jeżeli aktualny adres zamieszkania adresata jest mu znany.
+**Art. 3b.** W przypadku zwrotu przez komornika pisma, o którym mowa w art. 3a ust. 4, podmiot zlecający może wystąpić do tego komornika z wnioskiem o podjęcie czynności zmierzających do ustalenia aktualnego adresu zamieszkania adresata. W tym celu komornik może żądać niezbędnych informacji od podmiotów wymienionych w art. 761 § 1¹ pkt 3–6 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Komornik może także korzystać z informacji posiadanych z urzędu, jeżeli aktualny adres zamieszkania adresata jest mu znany.
 
 **Art. 4.** Protokół stanu faktycznego, o którym mowa w art. 3 ust. 4 pkt 2, jest zapisem naocznych spostrzeżeń komornika poczynionych w toku osobistych oględzin. Przedmiotem protokołu nie mogą być spostrzeżenia poczynione na podstawie dostępnych komornikowi rejestrów i innych publicznych źródeł informacji, jak też hipotezy dotyczące określonych zjawisk, relacji oraz związków przyczynowo-skutkowych. W toku osobistych oględzin komornikowi nie wolno stosować środków przymusu ani przełamywać oporu osób uczestniczących w czynnościach. Przepis art. 809 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego stosuje się odpowiednio.
 
@@ -185,7 +185,7 @@ source: pdf
 
 10. Jeżeli po wszczęciu postępowania komornik stwierdzi, że w momencie złożenia wniosku przez wierzyciela dłużnik zamieszkiwał poza jego rewirem, a zachodziły przesłanki do odmowy wszczęcia postępowania, o których mowa w ust. 4, komornik wyda postanowienie o przekazaniu sprawy komornikowi właściwości ogólnej dłużnika. W przypadku gdy w rewirze właściwości ogólnej dłużnika działa kilku komorników, przed wydaniem postanowienia komornik wezwie wierzyciela do wskazania w terminie 7 dni komornika właściwego, któremu sprawa ma zostać przekazana. Jeżeli wierzyciel w zakreślonym terminie nie wskaże komornika właściwego, komornik przekaże sprawę komornikowi właściwemu wybranemu według własnego uznania.
 
-11. Przepisu art. 775 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się.
+11. Przepisu art. 775¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego nie stosuje się.
 
 12. W przypadku odmowy wszczęcia egzekucji, wykonania postanowienia o udzieleniu zabezpieczenia albo wykonania europejskiego nakazu zabezpieczenia na rachunku bankowym, komornik wydaje postanowienie. Postanowienie to doręcza się tylko wierzycielowi wraz z tytułem wykonawczym i wnioskiem egzekucyjnym. W przypadkach, o których mowa w ust. 4 i 8, skarga na postanowienie nie przysługuje.
 
@@ -542,7 +542,7 @@ source: pdf
 
 **Art. 39.**
 
-1. Komornikowi przysługuje uprawnienie do wypoczynku w wymiarze 26 dni w roku. Przepisy art. 152, art. 154 , art. 155 –155 , art. 158, art. 161, art. 162 i art. 164–167 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473) stosuje się odpowiednio, o ile nie są one sprzeczne z przepisami regulującymi pełnienie służby przez komornika.
+1. Komornikowi przysługuje uprawnienie do wypoczynku w wymiarze 26 dni w roku. Przepisy art. 152, art. 154², art. 155¹ –155 , art. 158, art. 161, art. 162 i art. 164–167³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473) stosuje się odpowiednio, o ile nie są one sprzeczne z przepisami regulującymi pełnienie służby przez komornika.
 
 2. Po dziesięciu latach pełnienia służby komornikowi przysługuje corocznie dodatkowe uprawnienie do wypoczynku w wymiarze 6 dni.
 
@@ -560,7 +560,7 @@ source: pdf
 
 2. Komornikowi przysługuje uprawnienie do nieobecności na analogicznych zasadach i w wymiarze jak przysługujące pracownikowi w związku z usprawiedliwioną nieobecnością w pracy.
 
-3. W zakresie sposobu i przyczyn usprawiedliwiania nieobecności komornika przepisy wykonawcze wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+3. W zakresie sposobu i przyczyn usprawiedliwiania nieobecności komornika przepisy wykonawcze wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 #### Rozdział 4 Zastępstwo komornika
 
@@ -1821,7 +1821,7 @@ source: pdf
 
 4. Sąd, rozpoznając sprawę w ramach nadzoru judykacyjnego, w przypadku stwierdzenia rażącej obrazy przepisów, niezależnie od innych uprawnień, wytyka uchybienie komornikowi. Przed wytknięciem uchybienia sąd poucza komornika o możliwości złożenia na piśmie wyjaśnień w terminie 7 dni. Wytknięcie uchybienia wymaga uzasadnienia, a odpis postanowienia, w którym je zawarto, doręcza się komornikowi. W przypadku gdy uchybienie wytknął sąd pierwszej instancji, a sprawa, w której wytknięto uchybienie, jest przedmiotem postępowania odwoławczego, sąd drugiej instancji może z urzędu zmienić treść wytknięcia lub je uchylić.
 
-5. Uprawnienie, o którym mowa w ust. 4, nie przysługuje referendarzowi sądowemu orzekającemu na podstawie art. 759 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Dostrzegając potrzebę wytknięcia uchybienia komornikowi, referendarz sądowy przekazuje sprawę sądowi.
+5. Uprawnienie, o którym mowa w ust. 4, nie przysługuje referendarzowi sądowemu orzekającemu na podstawie art. 759 § 1¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Dostrzegając potrzebę wytknięcia uchybienia komornikowi, referendarz sądowy przekazuje sprawę sądowi.
 
 6. Odpis postanowienia, zawierającego wytknięcie uchybienia, przesyła się prezesowi właściwego sądu rejonowego, radzie właściwej izby komorniczej, Krajowej Radzie Komorniczej oraz Ministrowi Sprawiedliwości. Do odpisu postanowienia dołącza się także złożone przez komornika wyjaśnienia. Odpis postanowienia wraz z wyjaśnieniami Minister Sprawiedliwości dołącza do akt osobowych komornika.
 
@@ -2873,7 +2873,7 @@ source: pdf
 
 4. Do skarg na czynności komornika składanych po dniu wejścia w życie niniejszej ustawy stosuje się przepis art. 767 § 5 ustawy zmienianej w art. 261 , z tym że skargi na czynność komornika dotyczące postępowań egzekucyjnych wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy komornik, w przypadku braku podstaw do ich uwzględnienia, przekazuje sądowi właściwemu zgodnie z przepisami dotychczasowymi.
 
-5. Postanowienia o zastosowaniu aresztu wydane przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 801 § 2 ustawy zmienianej w art. 261 w brzmieniu dotychczasowym, nie podlegają wykonaniu.
+5. Postanowienia o zastosowaniu aresztu wydane przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 801¹ § 2 ustawy zmienianej w art. 261 w brzmieniu dotychczasowym, nie podlegają wykonaniu.
 
 6. Przepis art. 1003 § 2 ustawy zmienianej w art. 261 , w brzmieniu nadanym niniejszą ustawą, stosuje się do postanowień o przysądzeniu własności wydanych po dniu wejścia w życie niniejszej ustawy.
 
@@ -2893,7 +2893,7 @@ source: pdf
 
 3. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują się do zakazów, o których mowa w art. 33 ust. 2 i 4 oraz art. 34 ust. 1 i 2. Przepis stosuje się odpowiednio do asesorów.
 
-4. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują urządzenia informatyczne kancelarii w celu umożliwienia należytego wywiązywania się z obowiązku, o którym mowa w art. 761 § 2 ustawy zmienianej w art. 261 .
+4. W terminie roku od dnia wejścia w życie niniejszej ustawy komornicy dostosują urządzenia informatyczne kancelarii w celu umożliwienia należytego wywiązywania się z obowiązku, o którym mowa w art. 761 § 2² ustawy zmienianej w art. 261 .
 
 **Art. 302.**
 

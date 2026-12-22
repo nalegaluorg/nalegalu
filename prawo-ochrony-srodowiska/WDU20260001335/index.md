@@ -7776,7 +7776,7 @@ source: pdf
 
 3. Uchwały organów spółki wodnej sprzeczne z prawem lub statutem są nieważne.
 
-4. O nieważności uchwały organów spółki wodnej, podjętej w zakresie działalności, o której mowa w art. 441 ust. 1 i 3, w całości lub w części orzeka, w drodze decyzji, starosta, który w terminie niedłuższym niż 30 dni od dnia doręczenia uchwały nadaje decyzję w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, wprowadza decyzję do systemu teleinformatycznego.
+4. O nieważności uchwały organów spółki wodnej, podjętej w zakresie działalności, o której mowa w art. 441 ust. 1 i 3, w całości lub w części orzeka, w drodze decyzji, starosta, który w terminie niedłuższym niż 30 dni od dnia doręczenia uchwały nadaje decyzję w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo w przypadku, o którym mowa w art. 39¹ ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, wprowadza decyzję do systemu teleinformatycznego.
 
 5. Starosta, wszczynając postępowanie w sprawie stwierdzenia nieważności uchwały organu spółki wodnej, może wstrzymać jej wykonanie.
 
@@ -8244,7 +8244,7 @@ source: pdf
 
 **Art. 539.**
 
-1. Z dniem wejścia w życie ustawy pracownicy regionalnych zarządów gospodarki wodnej stają się z mocy prawa pracownikami Wód Polskich na zasadach określonych w art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2016 r. poz. 1666, 2138 i 2255 oraz z 2017 r. poz. 60 i 962).
+1. Z dniem wejścia w życie ustawy pracownicy regionalnych zarządów gospodarki wodnej stają się z mocy prawa pracownikami Wód Polskich na zasadach określonych w art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2016 r. poz. 1666, 2138 i 2255 oraz z 2017 r. poz. 60 i 962).
 
 2. Przepisu ust. 1 nie stosuje się do urzędników służby cywilnej, do których stosuje się przepisy rozdziału 5 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2016 r. poz. 1345, 1605, 1807, 1948 i 2260 oraz z 2017 r. poz. 379).
 
@@ -8254,7 +8254,7 @@ source: pdf
 
 5. W terminie 14 dni od dnia uzgodnienia wykazu, o którym mowa w ust. 4, Prezes Krajowego Zarządu Gospodarki Wodnej zawiadamia pracowników regionalnych zarządów gospodarki wodnej objętych tym wykazem oraz dyrektorów regionalnych zarządów gospodarki wodnej o treści opracowanego i uzgodnionego wykazu, o którym mowa w ust. 4, w formie pisemnej.
 
-6. Z dniem wejścia w życie ustawy pracownicy regionalnych zarządów gospodarki wodnej objęci opracowanym i uzgodnionym wykazem, o którym mowa w ust. 4, stają się z mocy prawa pracownikami właściwych urzędów żeglugi śródlądowej, na zasadach określonych w art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+6. Z dniem wejścia w życie ustawy pracownicy regionalnych zarządów gospodarki wodnej objęci opracowanym i uzgodnionym wykazem, o którym mowa w ust. 4, stają się z mocy prawa pracownikami właściwych urzędów żeglugi śródlądowej, na zasadach określonych w art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 7. Przepisów ust. 3–6 nie stosuje się do urzędników służby cywilnej, do których stosuje się przepisy rozdziału 5 ustawy, o której mowa w ust. 2.
 
@@ -8272,7 +8272,7 @@ source: pdf
 
 6. Przepisów ust. 1–5 nie stosuje się do urzędników służby cywilnej, do których stosuje się przepisy rozdziału 5 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej.
 
-7. Przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+7. Przepisy art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 **Art. 541.**
 
@@ -8284,7 +8284,7 @@ source: pdf
 
 4. Przepisów ust. 1–3 nie stosuje się do urzędników służby cywilnej, do których stosuje się przepisy rozdziału 5 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej.
 
-5. Przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+5. Przepisy art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 **Art. 542.**
 
@@ -8299,7 +8299,7 @@ source: pdf
 - **1)** Wód Polskich albo
 - **2)** właściwych urzędów wojewódzkich, jeżeli wykonują zadania związane z utrzymywaniem wojewódzkich magazynów przeciwpowodziowych.
 
-5. Przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+5. Przepisy art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 6. Do dnia wejścia w życie niniejszej ustawy starostowie opracują i przekażą ministrowi właściwemu do spraw gospodarki wodnej wykazy pracowników starostw powiatowych realizujących zadania starostów określone w przepisach ustawy uchylanej w art. 573, uwzględniając dotychczasowe przygotowanie zawodowe tych pracowników oraz zakres wykonywanych dotychczas czynności.
 
@@ -8307,13 +8307,13 @@ source: pdf
 
 8. Do dnia wejścia w życie ustawy starostowie zawiadamiają pracowników starostw powiatowych o treści wykazów, o których mowa w ust. 6, w formie pisemnej.
 
-9. Z upływem miesiąca od dnia zawiadomienia pracowników starostw powiatowych, o których mowa w ust. 6, o treści wykazów, o których mowa w ust. 6, pracownicy starostw powiatowych wymienieni w tych wykazach stają się z mocy prawa pracownikami Wód Polskich. Przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+9. Z upływem miesiąca od dnia zawiadomienia pracowników starostw powiatowych, o których mowa w ust. 6, o treści wykazów, o których mowa w ust. 6, pracownicy starostw powiatowych wymienieni w tych wykazach stają się z mocy prawa pracownikami Wód Polskich. Przepisy art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 10. Niepóźniej niż z upływem miesiąca od dnia, o którym mowa w ust. 4 i 9, pracownikom, o których mowa w ust. 4 i 9, mogą zostać zaproponowane nowe warunki pracy lub płacy przez Prezesa Wód Polskich albo pełnomocnika, o którym mowa w art. 525 ust. 3, albo wojewodę, z uwzględnieniem zakresu dotychczasowych obowiązków tych pracowników oraz zakresu obowiązków, które będą realizowane na nowych stanowiskach pracy.
 
 11. Propozycja nowych warunków pracy lub płacy może obejmować nawiązanie stosunku pracy na stanowisku pracy w Wodach Polskich albo na stanowisku pracy w urzędzie wojewódzkim.
 
-12. Pracodawca jest obowiązany zawiadomić na piśmie pracowników o zmianach, jakie mają nastąpić w zakresie ich stosunków pracy, w tym o skutkach nieprzyjęcia nowych warunków pracy lub płacy. Przepisy art. 23 § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+12. Pracodawca jest obowiązany zawiadomić na piśmie pracowników o zmianach, jakie mają nastąpić w zakresie ich stosunków pracy, w tym o skutkach nieprzyjęcia nowych warunków pracy lub płacy. Przepisy art. 23¹ § 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 13. Pracodawca w okresie miesiąca od dnia, o którym mowa w ust. 4 i 9, może wypowiedzieć z zachowaniem miesięcznego okresu wypowiedzenia stosunek pracy pracownika, o którym mowa w ust. 4 i 9, jeżeli nie jest możliwe powierzenie pracownikowi pracy odpowiadającej kwalifikacjom pracownika.
 

@@ -1074,7 +1074,7 @@ source: pdf
 
 **Art. 81b.**
 
-1. Komendant SOP realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 134–136 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Komendant SOP realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 134–136 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Komendant SOP lub osoba przez niego upoważniona przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje funkcjonariuszowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -1158,7 +1158,7 @@ source: pdf
 
 **Art. 87.**
 
-1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Jeżeli oboje rodzice lub opiekunowie są funkcjonariuszami albo jedno z nich jest funkcjonariuszem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -1747,7 +1747,7 @@ source: pdf
 
 5. Funkcjonariusz jest obowiązany do przestrzegania przepisów i zasad bezpieczeństwa i higieny służby.
 
-6. W zakresie określonym w ust. 1–4 stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, z wyłączeniem przepisów art. 209 § 2, art. 210, art. 229 § 1–7, art. 230–232, art. 234 § 2–3 , art. 235–235 , art. 237, art. 237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 3 oraz art. 237 § 1 pkt 2.
+6. W zakresie określonym w ust. 1–4 stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, z wyłączeniem przepisów art. 209² § 2, art. 210, art. 229 § 1–7, art. 230–232, art. 234 § 2–3¹, art. 235–235², art. 237, art. 237¹, art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸ § 1, art. 237⁹ § 3 oraz art. 237¹¹a § 1 pkt 2.
 
 7. W przypadku gdy warunki pełnienia służby nie odpowiadają przepisom bezpieczeństwa i higieny służby oraz stwarzają bezpośrednie zagrożenie dla zdrowia lub życia funkcjonariusza albo gdy wykonywane przez niego obowiązki grożą takim niebezpieczeństwem innym osobom, funkcjonariusz ma prawo powstrzymać się od wykonywania czynności służbowych, o czym niezwłocznie zawiadamia bezpośredniego przełożonego.
 
@@ -2066,7 +2066,7 @@ source: pdf
 - **1)** urlopu bezpłatnego,
 - **2)** urlopu wychowawczego,
 - **3)** tymczasowego aresztowania,
-- **4)** nieusprawiedliwionej nieobecności w służbie – stosuje się odpowiednio przepis art. 155 Kodeksu pracy.
+- **4)** nieusprawiedliwionej nieobecności w służbie – stosuje się odpowiednio przepis art. 155² Kodeksu pracy.
 
 **Art. 152.**
 
@@ -2528,7 +2528,7 @@ source: pdf
 
 - **1)** z urlopu wychowawczego, urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego, urlopu na warunkach urlopu macierzyńskiego;
 - **2)** ze zwolnienia od wykonywania zajęć służbowych z przyczyn, o których mowa w art. 186 § 2 lub art. 188 Kodeksu pracy;
-- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wykonawczymi wydanymi na podstawie art. 298 Kodeksu pracy;
+- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wykonawczymi wydanymi na podstawie art. 298² Kodeksu pracy;
 - **4)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2023 r. poz. 2780).
 
 5. Nagrody rocznej nie przyznaje się funkcjonariuszowi, który:
@@ -2936,13 +2936,13 @@ source: pdf
 
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 192.
 
-3. Funkcjonariusz – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 192.
+3. Funkcjonariusz – kobieta, nie później niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 192.
 
-4. Funkcjonariusz, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 192.
+4. Funkcjonariusz, nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 192.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 192.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 192.
 
 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 192.
 

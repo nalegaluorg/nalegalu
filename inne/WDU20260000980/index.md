@@ -183,7 +183,7 @@ o wspieraniu rodziny i systemie pieczy zastępczej Dla dobra dzieci, które potr
 - **2)** placówek wsparcia dziennego;
 - **3)** rodzin wspierających.
 
-**Art. 9a.** Jeżeli obowiązujące przepisy uzależniają prawo do świadczeń i dodatków od dochodu dziecka, do dochodu dziecka nie wlicza się renty, o której mowa w art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), oraz miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).
+**Art. 9a.** Jeżeli obowiązujące przepisy uzależniają prawo do świadczeń i dodatków od dochodu dziecka, do dochodu dziecka nie wlicza się renty, o której mowa w art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), oraz miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753³ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).
 
 #### Rozdział 2 Praca z rodziną
 
@@ -2843,7 +2843,7 @@ o wspieraniu rodziny i systemie pieczy zastępczej Dla dobra dzieci, które potr
 
 **Art. 169.**
 
-1. Po ukończeniu szkolenia, o którym mowa w art. 172 ust. 1, i otrzymaniu pozytywnej opinii kwalifikacyjnej o kandydatach do przysposobienia oraz zakwalifikowaniu dziecka do przysposobienia, ośrodek adopcyjny udostępnia informacje o dziecku tym kandydatom oraz umożliwia im kontakt z dzieckiem. Nie dotyczy to osoby przysposabiającego, o której mowa w art. 119 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
+1. Po ukończeniu szkolenia, o którym mowa w art. 172 ust. 1, i otrzymaniu pozytywnej opinii kwalifikacyjnej o kandydatach do przysposobienia oraz zakwalifikowaniu dziecka do przysposobienia, ośrodek adopcyjny udostępnia informacje o dziecku tym kandydatom oraz umożliwia im kontakt z dzieckiem. Nie dotyczy to osoby przysposabiającego, o której mowa w art. 119¹a ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
 
 2. W przypadku gdy kandydat do przysposobienia dziecka zamieszkuje poza granicami Rzeczypospolitej Polskiej, podmioty, o których mowa w art. 168 ust. 2:
 
@@ -2884,7 +2884,7 @@ o wspieraniu rodziny i systemie pieczy zastępczej Dla dobra dzieci, które potr
 
 5. Przed skierowaniem kandydata do przysposobienia dziecka na szkolenie ośrodek adopcyjny dokonuje jego wstępnej oceny, z uwzględnieniem:
 
-- **1)** kwalifikacji osobistych, o których mowa w art. 114 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy;
+- **1)** kwalifikacji osobistych, o których mowa w art. 114¹ ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy;
 - **2)** motywacji do podjęcia się wychowywania dziecka;
 - **3)** wywiadu adopcyjnego.
 

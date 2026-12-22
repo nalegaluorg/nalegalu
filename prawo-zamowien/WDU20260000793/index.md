@@ -4978,7 +4978,7 @@ source: pdf
 
 4. Z przyczyn, o których mowa w ust. 1 oraz art. 458, nie można żądać stwierdzenia nieważności umowy na podstawie art. 189 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468 i 473).
 
-5. Przepis ust. 1 nie wyłącza możliwości żądania unieważnienia umowy na podstawie art. 70 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
+5. Przepis ust. 1 nie wyłącza możliwości żądania unieważnienia umowy na podstawie art. 70⁵ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
 
 **Art. 458.** Zmiana umowy podlega unieważnieniu, jeżeli została dokonana z naruszeniem art. 454 i art. 455. W takim przypadku stosuje się postanowienie umowne w brzmieniu obowiązującym przed tą zmianą.
 
@@ -5657,7 +5657,7 @@ source: pdf
 
 2. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, wysokość wynagrodzenia przewodniczącego, wiceprzewodniczącego i pozostałych członków Rady, przysługującego za jedno posiedzenie, mając na względzie zakres obowiązków związanych z pełnioną przez nich funkcją oraz to, że wynagrodzenie nie może być mniejsze niż 5 % przeciętnego wynagrodzenia w gospodarce narodowej w roku kalendarzowym poprzedzającym rok powołania Rady, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), i nie może przekroczyć 25 % tego wynagrodzenia.
 
-3. Członkom Rady mającym miejsce zamieszkania w innej miejscowości niż siedziba Urzędu przysługują diety oraz zwrot kosztów podróży i zakwaterowania na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+3. Członkom Rady mającym miejsce zamieszkania w innej miejscowości niż siedziba Urzędu przysługują diety oraz zwrot kosztów podróży i zakwaterowania na warunkach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 ### DZIAŁ IX Środki ochrony prawnej
 
@@ -6337,7 +6337,7 @@ source: pdf
 
 - **1)** do mediatora albo do osoby prowadzącej inne polubowne rozwiązanie sporu, zgodnie z wyborem stron albo
 - **2)** jeżeli strony nie dokonały wyboru mediatora albo osoby prowadzącej inne polubowne rozwiązanie sporu, odpowiednio sąd wyznacza:
-    - **a)** mediatora zgodnie z art. 183 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego albo
+    - **a)** mediatora zgodnie z art. 183⁹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego albo
     - **b)** postanowieniem, osobę mającą odpowiednią wiedzę i umiejętności w zakresie prowadzenia innego polubownego rozwiązania sporu w sprawach cywilnych i zamówień.
 
 **Art. 594.**

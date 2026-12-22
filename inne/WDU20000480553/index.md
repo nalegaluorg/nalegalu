@@ -41,7 +41,7 @@ source: pdf
 - **10)** w art. 56 w ust. 2 dodaje się zdanie drugie w brzmieniu: „Zwrot kosztów nie przysługuje prokuratorowi, którego zatrudnienie w innej prokuraturze jest następstwem kary dyscyplinarnej określonej w art. 67 ust. 1 pkt 4, do czasu jej zatarcia.”;
 - **11)** skreśla się art. 61;
 - **12)** w art. 62 w ust. 1 dodaje się zdanie drugie w brzmieniu: „Wynagrodzenie zasadnicze prokuratorów jest równe wynagrodzeniu sędziów w takich samych jednostkach organizacyjnych sądów.”;
-- **13)** w art. 62a wyrazy „przepisy art. 59 § 2-5 i § 7, art. 71 § 2-6” zastępuje się wyrazami „przepisy art. 59 § 3-7, art. 71 ”;
+- **13)** w art. 62a wyrazy „przepisy art. 59 § 2-5 i § 7, art. 71¹ § 2-6” zastępuje się wyrazami „przepisy art. 59 § 3-7, art. 71¹ ”;
 - **14)** w art. 64 wyrazy „ ,59 i 61” zastępuje się wyrazami „i 59”;
 - **15)** w art. 67 w ust. 2 po wyrazach „prokuratury apelacyjnej” dodaje się wyrazy „i w zgromadzeniu prokuratorów”;
 - **16)** w art. 69 dodaje się zdanie drugie w brzmieniu: „W stosunku do prokuratorów wojskowych jednostek organizacyjnych prokuratury przełożonym dyscyplinarnym jest Naczelny Prokurator Wojskowy.”;

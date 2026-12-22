@@ -65,7 +65,7 @@ o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przycz
 
 2. W porozumieniu, o którym mowa w ust. 1, określa się zasady postępowania w sprawach dotyczących pracowników objętych zamiarem grupowego zwolnienia, a także obowiązki pracodawcy w zakresie niezbędnym do rozstrzygnięcia innych spraw pracowniczych związanych z zamierzonym grupowym zwolnieniem.
 
-3. Jeżeli nie jest możliwe uzgodnienie treści porozumienia ze wszystkimi zakładowymi organizacjami związkowymi, pracodawca uzgadnia treść porozumienia z organizacjami związkowymi reprezentatywnymi w rozumieniu art. 25 ust. 1 lub 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549), z których każda zrzesza co najmniej 5 % pracowników zatrudnionych u pracodawcy.
+3. Jeżeli nie jest możliwe uzgodnienie treści porozumienia ze wszystkimi zakładowymi organizacjami związkowymi, pracodawca uzgadnia treść porozumienia z organizacjami związkowymi reprezentatywnymi w rozumieniu art. 25³ ust. 1 lub 2 ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549), z których każda zrzesza co najmniej 5 % pracowników zatrudnionych u pracodawcy.
 
 4. Jeżeli nie jest możliwe zawarcie porozumienia zgodnie z ust. 1 i 3, zasady postępowania w sprawach dotyczących pracowników objętych zamiarem grupowego zwolnienia ustala pracodawca w regulaminie, uwzględniając, w miarę możliwości, propozycje przedstawione w ramach konsultacji przez zakładowe organizacje związkowe.
 
@@ -121,7 +121,7 @@ o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przycz
 
 2. Rozwiązanie z pracownikiem stosunku pracy w ramach grupowego zwolnienia może nastąpić niewcześniej niż po upływie 30 dni od dnia zawiadomienia, o którym mowa w art. 4 ust. 1, a w przypadku gdy nie jest ono wymagane – niewcześniej niż po upływie 30 dni od dnia zawarcia porozumienia lub spełnienia obowiązku, o którym mowa w art. 3 ust. 4 lub 5. Nie dotyczy to przypadków rozwiązania z pracownikami stosunków pracy w razie zakończenia działalności pracodawcy wskutek prawomocnego orzeczenia sądowego.
 
-**Art. 7.** Przy rozwiązywaniu z pracownikami stosunków pracy w ramach grupowego zwolnienia z powodu ogłoszenia upadłości lub likwidacji pracodawcy stosuje się przepisy art. 41 § 1, art. 177 § 4, art. 186 i art. 196 pkt 2 Kodeksu pracy, a także odrębne przepisy regulujące rozwiązywanie z pracownikami stosunków pracy z takiego powodu.
+**Art. 7.** Przy rozwiązywaniu z pracownikami stosunków pracy w ramach grupowego zwolnienia z powodu ogłoszenia upadłości lub likwidacji pracodawcy stosuje się przepisy art. 41¹ § 1, art. 177 § 4, art. 186⁸ i art. 196 pkt 2 Kodeksu pracy, a także odrębne przepisy regulujące rozwiązywanie z pracownikami stosunków pracy z takiego powodu.
 
 **Art. 8.**
 
@@ -131,7 +131,7 @@ o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przycz
 - **2)** dwumiesięcznego wynagrodzenia, jeżeli pracownik był zatrudniony u danego pracodawcy od 2 do 8 lat;
 - **3)** trzymiesięcznego wynagrodzenia, jeżeli pracownik był zatrudniony u danego pracodawcy ponad 8 lat.
 
-2. Przy ustalaniu okresu zatrudnienia, o którym mowa w ust. 1, przepis art. 36 § 1 Kodeksu pracy stosuje się odpowiednio.
+2. Przy ustalaniu okresu zatrudnienia, o którym mowa w ust. 1, przepis art. 36 § 1¹ Kodeksu pracy stosuje się odpowiednio.
 
 3. Odprawę pieniężną ustala się według zasad obowiązujących przy obliczaniu ekwiwalentu pieniężnego za urlop wypoczynkowy.
 

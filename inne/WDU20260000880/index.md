@@ -72,7 +72,7 @@ source: pdf
 
 **Art. 5.** Użyte w ustawie określenia oznaczają:
 
-- **1)** deweloper – przedsiębiorcę w rozumieniu art. 43 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184 i 507), który w ramach prowadzonej działalności gospodarczej realizuje przedsięwzięcie deweloperskie;
+- **1)** deweloper – przedsiębiorcę w rozumieniu art. 43¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184 i 507), który w ramach prowadzonej działalności gospodarczej realizuje przedsięwzięcie deweloperskie;
 - **2)** lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), z wyłączeniem lokali o przeznaczeniu na cele inne niż mieszkalne;
 - **3)** budynek – budynek w rozumieniu art. 3 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646);
 - **4)** dom jednorodzinny – budynek mieszkalny jednorodzinny w rozumieniu art. 3 pkt 2a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane;
@@ -838,7 +838,7 @@ source: pdf
 4. W celu realizacji zadań określonych w niniejszym rozdziale Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do:
 
 - **1)** otrzymywania danych z rejestru PESEL na zasadach określonych w art. 46 ust. 1 pkt 5 i w art. 48 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384);
-- **2)** wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
+- **2)** wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
 
 5. Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym zgodnie z ust. 1 pkt 1 udzielono informacji objętych tajemnicą bankową lub tajemnicą zawodową lub je ujawniono, mogą wykorzystać te informacje wyłącznie w celu realizacji zadań określonych w ustawie.
 
@@ -977,7 +977,7 @@ source: pdf
 - **3)** zapewnienia poprawności informacji statystycznych przeznaczonych do upublicznienia lub udostępnienia;
 - **4)** opracowywania na ich podstawie analiz statystycznych oraz upubliczniania tych analiz.
 
-2. W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
+2. W celu ustalenia numeru działki i identyfikatora działki na potrzeby upubliczniania informacji statystycznych dotyczących cen transakcyjnych odnoszących się do lokali mieszkalnych i domów jednorodzinnych Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36⁴ ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
 
 3. Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym w związku z prowadzeniem Portalu DOM udzielono danych i informacji objętych ochroną danych osobowych lub tajemnicą skarbową lub je ujawniono, mogą wykorzystać te dane i informacje wyłącznie w celu realizacji zadań określonych w niniejszym rozdziale.
 

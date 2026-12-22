@@ -41,8 +41,8 @@ source: pdf
 
 4. Przepisów prawa lotniczego nie stosuje się do lotnictwa państwowego, z wyjątkiem przepisów:
 
-- **1)** art. 1 ust. 6, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 43, art. 59a ust. 6, art. 60, art. 66 ust. 1a–1d i 3, art. 66a, art. 66b, art. 68 ust. 2, 2e i 2f, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 , art. 87 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1–4, art. 87 –87a, art. 89, art. 92, art. 93a ust. 1 pkt 5 i 7, art. 104 ust. 4–9, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3 pkt 3, art. 135a ust. 2 pkt 8, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 149a, art. 150, art. 156a, art. 156b ust. 2, art. 156h–156k, art. 156zd, art. 156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do wojskowych statków powietrznych, załóg tych statków oraz lotnisk i lądowisk wojskowych;
-- **2)** art. 1 ust. 6–6e, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 44, art. 59a ust. 6, art. 60 ust. 1a i 2a–4, art. 66 ust. 3, art. 68 ust. 2, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1– 4, art. 87 –87a, art. 92, art. 93a ust. 1 pkt 7, art. 94 ust. 2 pkt 2, art. 104 ust. 4– 9, art. 112 ust. 1, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a–156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do statków powietrznych lotnictwa służb porządku publicznego, załóg tych statków oraz lotnisk i lądowisk lotnictwa służb porządku publicznego;
+- **1)** art. 1 ust. 6, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 43, art. 59a ust. 6, art. 60, art. 66 ust. 1a–1d i 3, art. 66a, art. 66b, art. 68 ust. 2, 2e i 2f, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87¹ ust. 1–8 i 10, art. 87¹a, art. 87², art. 87⁴ ust. 1, 2, 4 i 5, art. 87⁵ ust. 1–4, art. 87⁶ –87a, art. 89, art. 92, art. 93a ust. 1 pkt 5 i 7, art. 104 ust. 4–9, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3 pkt 3, art. 135a ust. 2 pkt 8, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 149a, art. 150, art. 156a, art. 156b ust. 2, art. 156h–156k, art. 156zd, art. 156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do wojskowych statków powietrznych, załóg tych statków oraz lotnisk i lądowisk wojskowych;
+- **2)** art. 1 ust. 6–6e, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 44, art. 59a ust. 6, art. 60 ust. 1a i 2a–4, art. 66 ust. 3, art. 68 ust. 2, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87¹ ust. 1–8 i 10, art. 87², art. 87⁴ ust. 1, 2, 4 i 5, art. 87⁵ ust. 1– 4, art. 87⁶ –87a, art. 92, art. 93a ust. 1 pkt 7, art. 94 ust. 2 pkt 2, art. 104 ust. 4– 9, art. 112 ust. 1, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a–156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do statków powietrznych lotnictwa służb porządku publicznego, załóg tych statków oraz lotnisk i lądowisk lotnictwa służb porządku publicznego;
 - **3)** art. 1 ust. 6, art. 2–9, art. 14, art. 35 ust. 2, art. 74–76, art. 87a, art. 93a ust. 1 pkt 7, art. 94 ust. 1 i ust. 2 pkt 2, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a– 156ze oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do bezzałogowych statków powietrznych służb specjalnych, operatorów systemów bezzałogowych statków powietrznych oraz pilotów bezzałogowych statków powietrznych.
 
 5. W przypadku wykorzystywania:
@@ -1420,7 +1420,7 @@ source: pdf
 12. Prezes Urzędu uwzględnia zapisy zatwierdzonego planu generalnego w szczególności przy:
 
 - **1)** wydawaniu zezwoleń, o których mowa w art. 61 ust. 1;
-- **2)** uzgadnianiu projektów planów, projektów decyzji oraz wydawaniu opinii, o których mowa w art. 86 ust. 7 i 11 oraz art. 87 .
+- **2)** uzgadnianiu projektów planów, projektów decyzji oraz wydawaniu opinii, o których mowa w art. 86 ust. 7 i 11 oraz art. 87⁷.
 
 **Art. 55a.**
 
@@ -2495,7 +2495,7 @@ source: pdf
 
 **Art. 87.**
 
-1. Obiekty naturalne i sztuczne, w tym obiekty budowlane, położone w granicach powierzchni ograniczających przeszkody wskazanych w decyzjach, o których mowa w art. 87 ust. 1, w zatwierdzonym planie generalnym, promesie zezwolenia na założenie lotniska dla inwestycji, o której mowa w ustawie z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego, nie mogą być wyższe niż wysokości określone przez te powierzchnie, wyznaczone zgodnie z przepisami wydanymi na podstawie art. 92 ust. 2, z wyjątkiem przypadku, o którym mowa w ust. 3 i 4. Powierzchnie ograniczające przeszkody wyznaczają granice, w ramach których obiekty mogą wystawać w przestrzeni powietrznej.
+1. Obiekty naturalne i sztuczne, w tym obiekty budowlane, położone w granicach powierzchni ograniczających przeszkody wskazanych w decyzjach, o których mowa w art. 87⁸ ust. 1, w zatwierdzonym planie generalnym, promesie zezwolenia na założenie lotniska dla inwestycji, o której mowa w ustawie z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego, nie mogą być wyższe niż wysokości określone przez te powierzchnie, wyznaczone zgodnie z przepisami wydanymi na podstawie art. 92 ust. 2, z wyjątkiem przypadku, o którym mowa w ust. 3 i 4. Powierzchnie ograniczające przeszkody wyznaczają granice, w ramach których obiekty mogą wystawać w przestrzeni powietrznej.
 
 2. Przy obliczaniu wysokości obiektu, o którym mowa w ust. 1, uwzględnia się także umieszczone na nim kominy, reklamy, anteny oraz inne urządzenia, a w przypadku dróg lub linii kolejowych również ich skrajnie.
 
@@ -2586,26 +2586,26 @@ source: pdf
 1. Przeszkody lotnicze oznakowuje się, z uwzględnieniem przepisów wydanych na podstawie art. 92 ust. 2, chyba że nie podlegają oznakowaniu na podstawie tych przepisów albo zostały zwolnione z obowiązku oznakowania przez:
 
 - **1)** Ministra Obrony Narodowej – w przypadku:
-    - **a)** przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk wojskowych,
-    - **b)** obiektów uznanych za przeszkody lotnicze przez Ministra Obrony Narodowej zgodnie z art. 87 ust. 1 pkt 4;
+    - **a)** przeszkód lotniczych, o których mowa w art. 87¹ ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk wojskowych,
+    - **b)** obiektów uznanych za przeszkody lotnicze przez Ministra Obrony Narodowej zgodnie z art. 87¹ ust. 1 pkt 4;
 
 - **2)** Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej, w zakresie ich właściwości – w przypadku:
-    - **a)** przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego,
-    - **b)** obiektów uznanych za przeszkody lotnicze przez Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej zgodnie z art. 87 ust. 1 pkt 4;
+    - **a)** przeszkód lotniczych, o których mowa w art. 87¹ ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego,
+    - **b)** obiektów uznanych za przeszkody lotnicze przez Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej zgodnie z art. 87¹ ust. 1 pkt 4;
 
-- **3)** Prezesa Urzędu – w przypadkach innych niż określone w pkt 1 i 2, z tym że zwolnienie z obowiązku oznakowania przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 2, następuje po uzgodnieniu z Ministrem Obrony Narodowej, Komendantem Głównym Policji oraz Komendantem Głównym Straży Granicznej.
+- **3)** Prezesa Urzędu – w przypadkach innych niż określone w pkt 1 i 2, z tym że zwolnienie z obowiązku oznakowania przeszkód lotniczych, o których mowa w art. 87¹ ust. 1 pkt 2, następuje po uzgodnieniu z Ministrem Obrony Narodowej, Komendantem Głównym Policji oraz Komendantem Głównym Straży Granicznej.
 
 2. Do oznakowania przeszkody lotniczej jest obowiązany:
 
 - **1)** właściciel nieruchomości, użytkownik wieczysty albo osoba, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością, na której znajduje się przeszkoda lotnicza;
 - **2)** zarządzający lotniskiem albo jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego, w którego granicach powierzchni ograniczających przeszkody znajduje się przeszkoda lotnicza – w przypadku braku osoby, o której mowa w pkt 1, albo gdy miejsce pobytu tej osoby nie jest znane i nie jest możliwe do ustalenia na podstawie katastru nieruchomości w rozumieniu art. 2 pkt 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;
 - **3)** zarządzający lotniskiem albo jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego, w którego granicach powierzchni ograniczających przeszkody znajduje się przeszkoda lotnicza, jeżeli obiekt wcześniej niebędący przeszkodą lotniczą stał się nią w wyniku budowy, rozbudowy lub zmiany cech lotniska;
-- **4)** wnioskodawca w sprawach, o których mowa w art. 87 ust. 1 pkt 4, a w przypadku gdy postępowanie zostało wszczęte z urzędu – posiadacz nieruchomości, na której znajduje się przeszkoda lotnicza;
+- **4)** wnioskodawca w sprawach, o których mowa w art. 87¹ ust. 1 pkt 4, a w przypadku gdy postępowanie zostało wszczęte z urzędu – posiadacz nieruchomości, na której znajduje się przeszkoda lotnicza;
 - **5)** podmiot, który uzyskał pozwolenie na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, wydane na podstawie ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – w przypadku przedsięwzięć zlokalizowanych na obszarach morskich Rzeczypospolitej Polskiej.
 
 3. Prezes Urzędu, Minister Obrony Narodowej, Komendant Główny Policji oraz Komendant Główny Straży Granicznej, w drodze decyzji administracyjnej, zwalnia z obowiązku oznakowania przeszkody lotniczej albo zezwala na zmianę sposobu lub rodzaju jej oznakowania, w przypadkach określonych w przepisach wydanych na podstawie art. 92 ust. 2, jeżeli nie spowoduje to obniżenia bezpieczeństwa żeglugi powietrznej lub wynika to ze względów technicznych przeszkody lotniczej.
 
-4. Zarządzającemu lotniskiem, jednostce organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego oraz instytucji zapewniającej służby ruchu lotniczego, w przypadku gdy jest ona wnioskodawcą w sprawach, o których mowa w art. 87 ust. 1 pkt 4, przysługuje prawo dostępu do nieruchomości, na której znajduje się przeszkoda lotnicza, w celu jej oznakowania, po poinformowaniu o tym fakcie, z wyjątkiem przypadku, o którym mowa w ust. 2 pkt 2, właściciela nieruchomości, użytkownika wieczystego albo osoby, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością.
+4. Zarządzającemu lotniskiem, jednostce organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego oraz instytucji zapewniającej służby ruchu lotniczego, w przypadku gdy jest ona wnioskodawcą w sprawach, o których mowa w art. 87¹ ust. 1 pkt 4, przysługuje prawo dostępu do nieruchomości, na której znajduje się przeszkoda lotnicza, w celu jej oznakowania, po poinformowaniu o tym fakcie, z wyjątkiem przypadku, o którym mowa w ust. 2 pkt 2, właściciela nieruchomości, użytkownika wieczystego albo osoby, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością.
 
 5. W przypadku nieudostępnienia nieruchomości Prezes Urzędu, Minister Obrony Narodowej, Komendant Główny Policji albo Komendant Główny Straży Granicznej, w drodze decyzji administracyjnej, zobowiązuje właściciela nieruchomości, użytkownika wieczystego albo osobę, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością, do udostępnienia nieruchomości w celu oznakowania przeszkody lotniczej. Przepisy art. 124b ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
 
@@ -2613,7 +2613,7 @@ source: pdf
 
 1. Prezes Urzędu sprawuje nadzór nad zgłaszaniem i oznakowaniem przeszkód lotniczych, w tym prowadzi kontrole, o których mowa w dziale II rozdziale 3, którym podlegają także podmioty obowiązane do zgłaszania i oznakowania przeszkód lotniczych oraz zgłaszania urządzeń o charakterze niebezpiecznym.
 
-2. Jeżeli w ramach nadzoru Prezes Urzędu ustali, że informacje podane w zgłoszeniu, o którym mowa w art. 87 ust. 5, nie odpowiadają stanowi faktycznemu, w szczególności w zakresie położenia, wysokości lub oznakowania przeszkody lotniczej, przekazuje do publikacji w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3, zastrzeżenie o przeszkodzie lotniczej uwzględniające wynik ustaleń.
+2. Jeżeli w ramach nadzoru Prezes Urzędu ustali, że informacje podane w zgłoszeniu, o którym mowa w art. 87¹ ust. 5, nie odpowiadają stanowi faktycznemu, w szczególności w zakresie położenia, wysokości lub oznakowania przeszkody lotniczej, przekazuje do publikacji w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3, zastrzeżenie o przeszkodzie lotniczej uwzględniające wynik ustaleń.
 
 **Art. 87⁴.**
 
@@ -2782,13 +2782,13 @@ source: pdf
 - **2)** sposób i rodzaj oznakowania przeszkód lotniczych;
 - **3)** sposób i warunki udzielania zwolnień z obowiązku oznakowania przeszkód lotniczych i zezwoleń na zmianę sposobu lub rodzaju ich oznakowania;
 - **4)** rodzaje przeszkód lotniczych niepodlegających zgłoszeniu lub oznakowaniu;
-- **5)** sposób i warunki uznawania za przeszkody lotnicze obiektów, o których mowa w art. 87 ust. 1 pkt 4, oraz zakres informacji i dokumentów dołączanych do wniosku, o którym mowa w art. 87 ust. 2;
+- **5)** sposób i warunki uznawania za przeszkody lotnicze obiektów, o których mowa w art. 87¹ ust. 1 pkt 4, oraz zakres informacji i dokumentów dołączanych do wniosku, o którym mowa w art. 87¹ ust. 2;
 - **6)** sposób i warunki udzielania zgody, o której mowa w art. 87 ust. 3, oraz dokumenty dołączane do wniosku o udzielenie takiej zgody;
 - **7)** warunki powstawania obiektów, o których mowa w art. 87 ust. 4;
 - **8)** sposób i terminy zgłaszania przeszkód lotniczych oraz urządzeń o charakterze niebezpiecznym, zakres informacji podlegających zgłoszeniu oraz sposób przekazywania informacji do publikacji w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3;
 - **9)** sposób prowadzenia ewidencji przeszkód lotniczych;
 - **10)** informacje ujęte w ewidencji przeszkód lotniczych podlegające udostępnieniu;
-- **11)** urządzenia o charakterze niebezpiecznym, o których mowa w art. 87 ust. 10.
+- **11)** urządzenia o charakterze niebezpiecznym, o których mowa w art. 87¹ ust. 10.
 
 #### Rozdział 5 Lądowiska i inne miejsca startów i lądowań
 
@@ -3211,7 +3211,7 @@ source: pdf
 - **1)** co najmniej 7 dni wolnych od pracy w każdym miesiącu kalendarzowym;
 - **2)** co najmniej 104 dni wolnych od pracy w każdym roku kalendarzowym.
 
-2. Do okresów, o których mowa w ust. 1, wlicza się dni ustawowo wolne od pracy albo, w przypadku określonym w art. 151 Kodeksu pracy, inne dni wolne od pracy zapewnione przez pracodawcę oraz okresy wypoczynku określone w przepisach wydanych na podstawie art. 103c liczone w wymiarze godzinowym.
+2. Do okresów, o których mowa w ust. 1, wlicza się dni ustawowo wolne od pracy albo, w przypadku określonym w art. 151¹¹ Kodeksu pracy, inne dni wolne od pracy zapewnione przez pracodawcę oraz okresy wypoczynku określone w przepisach wydanych na podstawie art. 103c liczone w wymiarze godzinowym.
 
 3. Pracodawca ustala rozkład czasu pracy członków załóg statków powietrznych. Rozkład czasu pracy uwzględniający okresy wypoczynku, o których mowa w ust. 1, jest przygotowywany na okres miesiąca kalendarzowego oraz ogłaszany w sposób przyjęty u danego pracodawcy najpóźniej do 25. dnia miesiąca poprzedniego.
 
@@ -5774,7 +5774,7 @@ source: pdf
 
 - **1)** przelotu i przewozu bagażu;
 - **2)** posiłku na pokładzie statku powietrznego;
-- **3)** noclegu, o ile jest niezbędny, w wysokości ustalonej zgodnie z przepisami w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydanymi na podstawie art. 77 § 2 Kodeksu pracy.
+- **3)** noclegu, o ile jest niezbędny, w wysokości ustalonej zgodnie z przepisami w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydanymi na podstawie art. 77⁵ § 2 Kodeksu pracy.
 
 3. Należności, o których mowa w ust. 2 pkt 1 i 2, funkcjonariusze Straży Granicznej otrzymują od przewoźnika lotniczego w naturze na warunkach przewidzianych dla pasażerów danego lotu, a w przypadku lotów bez pasażerów – na warunkach przewidzianych dla załogi statku powietrznego.
 
@@ -7403,7 +7403,7 @@ source: pdf
 - **1)** wykonuje lot przy użyciu statku powietrznego nieposiadającego wymaganej zdatności do lotów lub niezgodnie z ograniczeniami określonymi w świadectwie zdatności do lotów,
 - **2)** wbrew obowiązkom określonym w art. 45 wykonuje lot statkiem powietrznym, 2a) wbrew art. 53 wykonuje lot z naruszeniem wymagań dotyczących ochrony środowiska przed nadmiernym hałasem statków powietrznych i zanieczyszczeniami ziemi, wody i powietrza,
 - **3)** wbrew art. 84 lub wymaganiom zawartym w rozporządzeniu wydanym na podstawie art. 85 ustawy, nie dopełniając ciążącego na nim obowiązku, narusza przepisy o ratownictwie na lotniskach i ochronie przeciwpożarowej lotnisk,
-- **4)** wbrew art. 87 ust. 1, art. 87 ust. 6, 7 i 10 i art. 87 ust. 1 ustawy wznosi przeszkody lotnicze, dopuszcza do ich powstania lub ich nie usuwa lub przeszkód takich nie zgłasza lub nie oznakowuje, 4a) wbrew art. 87 ust. 1 i art. 87 sadzi, uprawia, lub dopuszcza do wzrostu drzewa lub krzewu stanowiącego przeszkodę lotniczą lub zasłaniającego świetlne systemy podejścia, dokonuje budowy lub rozbudowy obiektu budowlanego, sprzyjającego występowaniu zwierząt stwarzających zagrożenie dla ruchu lotniczego statków powietrznych, a także hoduje lub wypuszcza ptaki stwarzające zagrożenie dla ruchu statków powietrznych, 4b) wbrew art. 87 ust. 1 nie zgłasza do Ministra Obrony Narodowej obiektu budowlanego, o którym mowa w tym przepisie, 4c) wbrew art. 87 ust. 6 pkt 2 i 3 nie zawiadamia Ministra Obrony Narodowej o zmianie wysokości obiektu budowlanego, o którym mowa w art. 87 ust. 1, skutkującej wygaśnięciem obowiązku jego zgłoszenia albo o likwidacji tego obiektu budowlanego,
+- **4)** wbrew art. 87 ust. 1, art. 87¹ ust. 6, 7 i 10 i art. 87² ust. 1 ustawy wznosi przeszkody lotnicze, dopuszcza do ich powstania lub ich nie usuwa lub przeszkód takich nie zgłasza lub nie oznakowuje, 4a) wbrew art. 87⁴ ust. 1 i art. 87⁶ sadzi, uprawia, lub dopuszcza do wzrostu drzewa lub krzewu stanowiącego przeszkodę lotniczą lub zasłaniającego świetlne systemy podejścia, dokonuje budowy lub rozbudowy obiektu budowlanego, sprzyjającego występowaniu zwierząt stwarzających zagrożenie dla ruchu lotniczego statków powietrznych, a także hoduje lub wypuszcza ptaki stwarzające zagrożenie dla ruchu statków powietrznych, 4b) wbrew art. 87¹a ust. 1 nie zgłasza do Ministra Obrony Narodowej obiektu budowlanego, o którym mowa w tym przepisie, 4c) wbrew art. 87¹a ust. 6 pkt 2 i 3 nie zawiadamia Ministra Obrony Narodowej o zmianie wysokości obiektu budowlanego, o którym mowa w art. 87¹a ust. 1, skutkującej wygaśnięciem obowiązku jego zgłoszenia albo o likwidacji tego obiektu budowlanego,
 - **5)** wbrew art. 97 ustawy wykonuje lot lub inne czynności lotnicze, nie mając ważnej licencji lub świadectwa kwalifikacji lub niezgodnie z ich treścią i warunkami,
 - **6)** wbrew art. 105 ust. 2 ustawy wykonuje loty lub inne czynności lotnicze mimo utraty wymaganej sprawności psychicznej i fizycznej,
 - **7)** wbrew art. 115 ust. 1 ustawy nie wykonuje poleceń dowódcy statku powietrznego związanych z bezpieczeństwem lotu,
@@ -7487,7 +7487,7 @@ source: pdf
 
 2. Z dniem wejścia w życie ustawy pracownicy Ministerstwa Infrastruktury realizujący zadania, które przechodzą do zakresu działania Prezesa Urzędu, stają się pracownikami Urzędu.
 
-3. Z dniem ogłoszenia ustawy dyrektor generalny Ministerstwa Infrastruktury jest obowiązany powiadomić pracowników o skutkach prawnych w zakresie ich stosunku pracy. Przepisy art. 23 § 4 i 5 Kodeksu pracy stosuje się odpowiednio.
+3. Z dniem ogłoszenia ustawy dyrektor generalny Ministerstwa Infrastruktury jest obowiązany powiadomić pracowników o skutkach prawnych w zakresie ich stosunku pracy. Przepisy art. 23¹ § 4 i 5 Kodeksu pracy stosuje się odpowiednio.
 
 **Art. 227.**
 
@@ -7495,7 +7495,7 @@ source: pdf
 
 2. Inspektorat, o którym mowa w ust. 1, przekazuje Urzędowi prowadzenie spraw z zakresu jego działania, wraz z aktami, niezakończonych do dnia zniesienia Inspektoratu.
 
-3. Z dniem wejścia w życie ustawy pracownicy Inspektoratu, o którym mowa w ust. 1, stają się pracownikami Urzędu. Przepis art. 23 § 4 i 5 Kodeksu pracy stosuje się odpowiednio.
+3. Z dniem wejścia w życie ustawy pracownicy Inspektoratu, o którym mowa w ust. 1, stają się pracownikami Urzędu. Przepis art. 23¹ § 4 i 5 Kodeksu pracy stosuje się odpowiednio.
 
 4. Minister właściwy do spraw transportu przekazuje Urzędowi składniki mienia Inspektoratu, o którym mowa w ust. 1, do dnia jego zniesienia w trybie określonym w art. 228.
 

@@ -70,7 +70,7 @@ source: pdf
 
 - **1)** Prezes Urzędu Ochrony Konkurencji i Konsumentów, zwany dalej „Prezesem UOKiK”, w zakresie:
     - **a)** naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065,
-    - **b)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);
+    - **b)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów w rozumieniu art. 22¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795);
 
 - **2)** Przewodniczący Krajowej Rady Radiofonii i Telewizji, zwany dalej „Przewodniczącym KRRiT”, w zakresie spraw dotyczących platform udostępniania wideo, o których mowa w art. 4 pkt 22a ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
 - **3)** Prezes Urzędu Komunikacji Elektronicznej, zwany dalej „Prezesem UKE”, w zakresie spraw innych niż wskazane w pkt 1 i 2.
@@ -855,7 +855,7 @@ source: pdf
     - **a)** po ust. 7 dodaje się ust. 7a w brzmieniu: „7a. Decyzję, o której mowa w ust. 6, Przewodniczący Krajowej Rady przekazuje do wiadomości koordynatorowi do spraw usług cyfrowych, o którym mowa w art. 15b ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, wraz z informacją o sposobie jej wykonania przez dostawcę platformy udostępniania wideo.”,
     - **b)** ust. 8 otrzymuje brzmienie: „8. W zakresie uregulowanym w niniejszym rozdziale przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) nie stosuje się.”.
 
-**Art. 4.** W ustawie z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24) w art. 22 ust. 3 otrzymuje brzmienie: „3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).”.
+**Art. 4.** W ustawie z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24) w art. 22¹ ust. 3 otrzymuje brzmienie: „3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).”.
 
 **Art. 5.** W ustawie z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170) w art. 296 w ust. 3 zdanie drugie otrzymuje brzmienie: „Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 4–6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).”.
 

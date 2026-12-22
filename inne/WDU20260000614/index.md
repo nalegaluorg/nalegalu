@@ -85,7 +85,7 @@ source: pdf
 
 § 2. Jeżeli wniosek o wpis w księdze wieczystej, o którym mowa w art. 92 § 4 lub art. 95j § 2, podlega opłacie sądowej, notariusz pobiera od wnioskodawcy tę opłatę oraz wskazuje we wniosku o wpis w księdze wieczystej wysokość pobranej opłaty sądowej. Notariusz uzależnia sporządzenie aktu notarialnego oraz objęcie wnioskiem o wpis w księdze wieczystej żądania dokonania w księdze wieczystej także innego wpisu związanego z czynnością notarialną, od uprzedniego uiszczenia przez wnioskodawcę należnej opłaty sądowej. Pobraną opłatę sądową notariusz przekazuje właściwemu sądowi rejonowemu.
 
-§ 2. Jeżeli wnioskodawca został zwolniony od kosztów sądowych od wniosku o wpis w księdze wieczystej, notariusz wskazuje we wniosku o wpis w księdze wieczystej, że opłata sądowa nie została pobrana i załącza prawomocne postanowienie sądu w przedmiocie zwolnienia od kosztów sądowych do dokumentów stanowiących podstawę wpisu w księdze wieczystej, które przesyła do sądu prowadzącego księgę wieczystą.
+§ 2¹. Jeżeli wnioskodawca został zwolniony od kosztów sądowych od wniosku o wpis w księdze wieczystej, notariusz wskazuje we wniosku o wpis w księdze wieczystej, że opłata sądowa nie została pobrana i załącza prawomocne postanowienie sądu w przedmiocie zwolnienia od kosztów sądowych do dokumentów stanowiących podstawę wpisu w księdze wieczystej, które przesyła do sądu prowadzącego księgę wieczystą.
 
 § 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób pobierania i uiszczania oraz sposób i termin przekazywania sądom należności, o których mowa w § 2, a także ich zwrotu oraz sposób prowadzenia ich ewidencji przez notariusza i czas jej przechowywania, uwzględniając łatwość uiszczania opłat i przekazywania ich sądom, szczegółowość ewidencji oraz konieczność zapewnienia jej trwałości.
 
@@ -211,7 +211,7 @@ source: pdf
 
 - **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
 - **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ),
-- **3)** udostępnianych na podstawie art. 300 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176 i 187) – w zakresie określonym tymi przepisami.
+- **3)** udostępnianych na podstawie art. 300³⁵ ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176 i 187) – w zakresie określonym tymi przepisami.
 
 **Art. 19.**
 
@@ -1331,7 +1331,7 @@ source: pdf
 
 § 4. Jeżeli akt notarialny zawiera przeniesienie, zmianę lub zrzeczenie się prawa ujawnionego w księdze wieczystej albo ustanowienie prawa, które może być ujawnione w księdze wieczystej bądź obejmuje czynność przenoszącą własność nieruchomości, chociażby dla tej nieruchomości nie była prowadzona księga wieczysta, notariusz sporządzający akt notarialny, niepóźniej niż w dniu jego sporządzenia, składa wniosek o wpis w księdze wieczystej za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe. Na żądanie strony czynności notarialnej, wniosek zawiera żądanie dokonania w księdze wieczystej także innego wpisu związanego z czynnością notarialną.
 
-§ 4. Złożenie wniosku o wpis w księdze wieczystej przez notariusza za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe uważa się za złożenie wniosku przez stronę czynności notarialnej.
+§ 4¹. Złożenie wniosku o wpis w księdze wieczystej przez notariusza za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe uważa się za złożenie wniosku przez stronę czynności notarialnej.
 
 § 5. (uchylony)
 
@@ -1514,7 +1514,7 @@ source: pdf
 
 § 1. Zarejestrowany akt poświadczenia dziedziczenia ma skutki prawomocnego postanowienia o stwierdzeniu nabycia spadku.
 
-§ 2. Niepóźniej niż w dniu sporządzenia protokołu, o którym mowa w art. 95ga, notariusz składa za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe wniosek o wpis w księdze wieczystej, o ile następstwo prawne po osobie wpisanej jako osoba uprawniona z tytułu spółdzielczego własnościowego prawa do lokalu, właściciel lub użytkownik wieczysty nieruchomości zostało wykazane odpowiednimi dokumentami. Notariusz poucza spadkobiercę lub zapisobiercę windykacyjnego o możliwości złożenia żądania, o którym mowa w art. 95ga, a także treści art. 626 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego oraz obowiązku wynikającym z art. 35 ust. 1 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119), o czym wzmiankę umieszcza w akcie poświadczenia dziedziczenia.
+§ 2. Niepóźniej niż w dniu sporządzenia protokołu, o którym mowa w art. 95ga, notariusz składa za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe wniosek o wpis w księdze wieczystej, o ile następstwo prawne po osobie wpisanej jako osoba uprawniona z tytułu spółdzielczego własnościowego prawa do lokalu, właściciel lub użytkownik wieczysty nieruchomości zostało wykazane odpowiednimi dokumentami. Notariusz poucza spadkobiercę lub zapisobiercę windykacyjnego o możliwości złożenia żądania, o którym mowa w art. 95ga, a także treści art. 626¹⁰ § 1² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego oraz obowiązku wynikającym z art. 35 ust. 1 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119), o czym wzmiankę umieszcza w akcie poświadczenia dziedziczenia.
 
 § 3. Złożenie przez notariusza wniosku, o którym mowa w § 2, uważa się za złożenie wniosku przez spadkobiercę lub zapisobiercę windykacyjnego.
 
@@ -1778,7 +1778,7 @@ source: pdf
 
 #### Rozdział 8a Rejestr akcjonariuszy prostej spółki akcyjnej
 
-**Art. 108a.** Notariusz może zawrzeć z prostą spółką akcyjną umowę o prowadzenie rejestru akcjonariuszy tej spółki, na zasadach określonych w art. 300 –300 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych. Notariusz jest obowiązany do pisemnego poinformowania spółki o odmowie zawarcia umowy, jeżeli spółka zwróciła się do notariusza w formie dokumentowej lub pisemnej o prowadzenie rejestru akcjonariuszy.
+**Art. 108a.** Notariusz może zawrzeć z prostą spółką akcyjną umowę o prowadzenie rejestru akcjonariuszy tej spółki, na zasadach określonych w art. 300³¹ –300 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych. Notariusz jest obowiązany do pisemnego poinformowania spółki o odmowie zawarcia umowy, jeżeli spółka zwróciła się do notariusza w formie dokumentowej lub pisemnej o prowadzenie rejestru akcjonariuszy.
 
 **Art. 108b.** Do czynności związanych z prowadzeniem rejestru akcjonariuszy prostej spółki akcyjnej przepisów art. 81–83 i art. 85 nie stosuje się.
 

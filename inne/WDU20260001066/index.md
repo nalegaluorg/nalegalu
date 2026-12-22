@@ -43,7 +43,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 2) art. 1 pkt 11 lit. d tiret drugie w zakresie ust. 3a pkt 2, pkt 13 w zakresie art. 42a ust. 2 pkt 1, pkt 19 lit. c tiret drugie i trzecie i lit. d, pkt 20, pkt 21 lit. b i c oraz pkt 22, art. 3–5, art. 6 pkt 2 w zakresie art. 20f oraz art. 10, które wchodzą w życie po upływie 18 miesięcy od dnia ogłoszenia;
 3) art. 6 pkt 2 w zakresie art. 20e ust. 1 i 2 oraz pkt 3 i art. 12, które wchodzą w życie z dniem 31 grudnia 2025 r.”;
 3) art. 3 ustawy z dnia 21 listopada 2025 r. o zmianie ustawy – Prawo o notariacie oraz ustawy o księgach wieczystych i hipotece (Dz. U. poz. 1793), który stanowi: „Art. 3. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.”;
-4) art. 3 i art. 4 ustawy z dnia 9 stycznia 2026 r. o zmianie ustawy o księgach wieczystych i hipotece oraz ustawy o Krajowym Rejestrze Sądowym (Dz. U. poz. 119), które stanowią: „Art. 3. Odpisy ksiąg wieczystych, wyciągi z ksiąg wieczystych oraz zaświadczenia o zamknięciu ksiąg wieczystych, których samodzielne wydrukowanie Centralna Informacja Ksiąg Wieczystych umożliwiła za pośrednictwem systemu teleinformatycznego przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 36 ust. 4 ustawy zmienianej w art. 1, zachowują moc dokumentów wydawanych przez sąd, jeżeli posiadają cechy umożliwiające ich weryfikację z danymi zawartymi w centralnej bazie danych ksiąg wieczystych.
+4) art. 3 i art. 4 ustawy z dnia 9 stycznia 2026 r. o zmianie ustawy o księgach wieczystych i hipotece oraz ustawy o Krajowym Rejestrze Sądowym (Dz. U. poz. 119), które stanowią: „Art. 3. Odpisy ksiąg wieczystych, wyciągi z ksiąg wieczystych oraz zaświadczenia o zamknięciu ksiąg wieczystych, których samodzielne wydrukowanie Centralna Informacja Ksiąg Wieczystych umożliwiła za pośrednictwem systemu teleinformatycznego przed dniem wejścia w życie niniejszej ustawy, na podstawie art. 36⁴ ust. 4 ustawy zmienianej w art. 1, zachowują moc dokumentów wydawanych przez sąd, jeżeli posiadają cechy umożliwiające ich weryfikację z danymi zawartymi w centralnej bazie danych ksiąg wieczystych.
 
 **Art. 4.** Ustawa wchodzi w życie z dniem 31 marca 2026 r., z wyjątkiem art. 2, który wchodzi w życie z dniem 31 maja 2026 r.”. Marszałek Sejmu: W. Czarzasty USTAWA z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece
 
@@ -224,7 +224,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 
 2. Podstawą oznaczenia lokalu w księdze wieczystej jest zaświadczenie o położeniu i powierzchni lokalu, wydane przez spółdzielnię mieszkaniową, a domu jednorodzinnego – zaświadczenie wydane przez spółdzielnię oraz dane katastru nieruchomości .
 
-3. O założeniu księgi wieczystej, o której mowa w art. 24 , oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię.
+3. O założeniu księgi wieczystej, o której mowa w art. 24¹, oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię.
 
 4. Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
@@ -403,7 +403,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 
 2. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość opłat, o których mowa w ust. 1, uwzględniając potrzebę pokrycia kosztów administracyjnych oraz zróżnicowania opłat od wniosków o uzyskanie poszczególnych dokumentów w zależności od sposobu złożenia wniosku, sposobu doręczenia dokumentów oraz postaci wydawanego dokumentu, a także konieczność realizacji ustawowych zadań przez podmiot wnioskujący o wyszukanie ksiąg wieczystych.
 
-3. Nie pobiera się opłat od wniosków o wydanie odpisu księgi wieczystej, wyciągu z księgi wieczystej, zaświadczenia o zamknięciu księgi wieczystej oraz wniosku o wyszukanie ksiąg wieczystych złożonego przez podmioty, o których mowa w art. 36 ust. 8 pkt 1–6, 7a, 8–17, 19, 22, 24 i 28, lub organ administracji rządowej.
+3. Nie pobiera się opłat od wniosków o wydanie odpisu księgi wieczystej, wyciągu z księgi wieczystej, zaświadczenia o zamknięciu księgi wieczystej oraz wniosku o wyszukanie ksiąg wieczystych złożonego przez podmioty, o których mowa w art. 36⁴ ust. 8 pkt 1–6, 7a, 8–17, 19, 22, 24 i 28, lub organ administracji rządowej.
 
 **Art. 37–57.** (uchylone)
 
@@ -554,7 +554,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 
 **Art. 83.** Przepisów oddziału niniejszego nie stosuje się do przelewu roszczeń o świadczenia uboczne.
 
-**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79 .
+**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79¹.
 
 ##### Oddział 3 Zakres obciążenia hipoteką i ochrona hipoteki
 
@@ -592,7 +592,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 
 ##### Oddział 4 Wygaśnięcie hipoteki
 
-**Art. 94.** Wygaśnięcie wierzytelności zabezpieczonej hipoteką pociąga za sobą wygaśnięcie hipoteki, chyba że z danego stosunku prawnego mogą powstać w przyszłości kolejne wierzytelności podlegające zabezpieczeniu. Przepis art. 99 ust. 1 stosuje się odpowiednio.
+**Art. 94.** Wygaśnięcie wierzytelności zabezpieczonej hipoteką pociąga za sobą wygaśnięcie hipoteki, chyba że z danego stosunku prawnego mogą powstać w przyszłości kolejne wierzytelności podlegające zabezpieczeniu. Przepis art. 99¹ ust. 1 stosuje się odpowiednio.
 
 **Art. 94¹.** Hipoteka zabezpieczająca kilka wierzytelności wygasa z chwilą wygaśnięcia ostatniej wierzytelności, jeżeli nie może już powstać żadna wierzytelność ze stosunków prawnych stanowiących źródło pierwotnie zabezpieczonych wierzytelności.
 
@@ -632,7 +632,7 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 
 2. Jeżeli hipoteka wygasła tylko częściowo, właściciel może rozporządzać opróżnionym miejscem hipotecznym w tej części.
 
-**Art. 101².** Przepisy art. 101 stosuje się również, gdy opróżniło się miejsce wskutek przeniesienia jednej z hipotek na miejsce opróżnione przez inną hipotekę.
+**Art. 101².** Przepisy art. 101¹ stosuje się również, gdy opróżniło się miejsce wskutek przeniesienia jednej z hipotek na miejsce opróżnione przez inną hipotekę.
 
 **Art. 101³.**
 

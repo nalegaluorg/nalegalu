@@ -67,3 +67,4 @@ STATUT REGIONALNEJ DYREKCJI OCHRONY ŚRODOWISKA W WARSZAWIE
 § 6. Regionalny Dyrektor może powoływać zespoły opiniodawczo-doradcze o charakterze stałym lub doraźnym, określając cel ich powołania, nazwę, skład osobowy, zakres zadań, tryb działania oraz zasady ich obsługi.
 § 7. Organizację wewnętrzną i szczegółowy zakres zadań komórek organizacyjnych, o których mowa w § 4 ust. 1 pkt 1–11, oraz stanowisk, o których mowa w § 4 ust. 1 pkt 12 i 13, określa regulamin organizacyjny nadany przez Regionalnego Dyrektora, po zatwierdzeniu przez Generalnego Dyrektora Ochrony Środowiska.
 § 8. (uchylony).
+

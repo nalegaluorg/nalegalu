@@ -154,9 +154,9 @@ Z realizacji tego zadania patron przedstawia kierownikowi aplikacji pisemną inf
 a) o których mowa w § 5 ust. 3,
 b) z osobami prowadzącymi wykłady lub ćwiczenia, patronami, członkami komisji kwalifikacyjnej i członkami komisji egzaminacyjnej oraz kierownikiem aplikacji,
 c) dotyczące obsługi organizacyjnej aplikacji, w tym zajęć wyjazdowych;
-2) akceptuje koszty przejazdu lub noclegu osób prowadzących wykłady lub ćwiczenia na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473);
+2) akceptuje koszty przejazdu lub noclegu osób prowadzących wykłady lub ćwiczenia na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473);
 3) ponosi koszty związane z obsługą organizacyjną i techniczną aplikacji, w tym dokonuje zakupów środków technicznych i pomocy naukowych niezbędnych do prowadzenia aplikacji, na zasadach określonych w przepisach o zamówieniach publicznych.
-3. Kierownikowi aplikacji i osobom prowadzącym wykłady lub ćwiczenia przysługuje zwrot kosztów przejazdu lub noclegu na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+3. Kierownikowi aplikacji i osobom prowadzącym wykłady lub ćwiczenia przysługuje zwrot kosztów przejazdu lub noclegu na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 4. Środek transportu właściwy do odbycia przejazdu, o którym mowa w ust. 2 pkt 2, a także jego rodzaj i klasę określa Prezes RCL.
 § 22. 1. Opłata za udział w aplikacji wynosi czterokrotność przeciętnego wynagrodzenia w gospodarce narodowej ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r.
 o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), za rok poprzedzający rozpoczęcie aplikacji.

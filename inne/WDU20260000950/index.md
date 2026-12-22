@@ -116,7 +116,7 @@ b) za niepełną, ale rozpoczętą dobę przysługuje stawka diety w wysokości,
 2) obiad stanowi 30 % stawki diety;
 3) kolacja stanowi 30 % stawki diety.
 4. W przypadku korzystania przez żołnierza z usługi hotelarskiej, w ramach której zapewniono wyżywienie, przepis ust. 3 stosuje się odpowiednio.
-§ 19. 1. Żołnierzowi przysługuje zwrot poniesionych kosztów noclegu poza granicami państwa, przy obliczaniu którego uwzględnia się kwotę potwierdzoną rachunkiem, w granicach ustalonego na ten cel limitu, określonego w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
+§ 19. 1. Żołnierzowi przysługuje zwrot poniesionych kosztów noclegu poza granicami państwa, przy obliczaniu którego uwzględnia się kwotę potwierdzoną rachunkiem, w granicach ustalonego na ten cel limitu, określonego w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
 2. W uzasadnionych przypadkach zarządzający podróż służbową, który wydał polecenie odbycia zagranicznej podróży służbowej, może wyrazić zgodę na zwrot potwierdzonych rachunkiem kosztów noclegu przekraczających limit.
 3. Żołnierzowi, który nie korzystał poza granicami państwa z noclegu, przysługuje ryczałt za każdy nocleg, przy obliczaniu którego uwzględnia się 25 % limitu.
 § 20. Do zagranicznej podróży służbowej stosuje się odpowiednio przepisy § 9, § 11, § 12 oraz § 15.

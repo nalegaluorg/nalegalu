@@ -79,7 +79,7 @@ source: pdf
     - **h)** nie jest członkiem zarządu, prokurentem, członkiem rady nadzorczej lub likwidatorem spółki kapitałowej w rozumieniu ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187, 644 i 1440),
     - **i)** nie jest prokurentem lub pełnomocnikiem przedsiębiorcy będącego osobą fizyczną, prowadzącego działalność gospodarczą rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507),
     - **j)** nie jest wspólnikiem spółki jawnej, partnerem lub członkiem zarządu w spółce partnerskiej, komplementariuszem w spółce komandytowej, komplementariuszem lub członkiem rady nadzorczej w spółce komandytowo-akcyjnej, prokurentem lub likwidatorem spółki osobowej w rozumieniu ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych,
-    - **k)** nie jest dyrektorem w radzie dyrektorów, o której mowa w art. 300 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych,
+    - **k)** nie jest dyrektorem w radzie dyrektorów, o której mowa w art. 300⁷³ ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych,
     - **l)** nie podlega, na podstawie odrębnych przepisów, obowiązkowi ubezpieczeń społecznych, z wyjątkiem ubezpieczenia społecznego rolników,
     - **m)** nie podlega obowiązkowemu ubezpieczeniu na wypadek bezrobocia lub obowiązkowym ubezpieczeniom społecznym w państwach wymienionych w art. 1 ust. 3 pkt 2 lit. a–d,
     - **n)** nie prowadzi działalności gospodarczej w innym niż Rzeczpospolita Polska państwie na podstawie zgłoszenia do rejestru lub bez takiego zgłoszenia, jeżeli prawo danego państwa takiego zgłoszenia nie wymaga;
@@ -1953,7 +1953,7 @@ source: pdf
 
 3. Staż może trwać od 3 do 6 miesięcy, a w przypadkach określonych w art. 119 ust. 1 – od 3 do 12 miesięcy.
 
-4. Staż może być realizowany w formie zdalnej. Przepisy art. 67 , art. 67 § 3–5, art. 67 § 1 pkt 1, 2 i 4, § 2–5, art. 67 , art. 67 , art. 67 § 4, 7– 9 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio. Wymiar stażu w formie zdalnej oraz szczegółowe zasady odbywania stażu w formie zdalnej określa się w umowie o organizację stażu, o której mowa w ust. 5.
+4. Staż może być realizowany w formie zdalnej. Przepisy art. 67¹⁸, art. 67¹⁹ § 3–5, art. 67²⁴ § 1 pkt 1, 2 i 4, § 2–5, art. 67²⁵, art. 67²⁷, art. 67³¹ § 4, 7– 9 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio. Wymiar stażu w formie zdalnej oraz szczegółowe zasady odbywania stażu w formie zdalnej określa się w umowie o organizację stażu, o której mowa w ust. 5.
 
 5. Staż odbywa się na podstawie umowy zawartej przez starostę z organizatorem stażu i bezrobotnym, według przygotowanego przez organizatora stażu programu określonego w umowie. Przy ustalaniu programu stażu powinny być uwzględnione predyspozycje psychofizyczne i zdrowotne, wykształcenie oraz dotychczasowa wiedza i umiejętności bezrobotnego.
 
@@ -2498,7 +2498,7 @@ source: pdf
 
 **Art. 144.**
 
-1. Starosta może, na podstawie zawartej umowy, przyznać pracodawcy lub przedsiębiorcy środki Funduszu Pracy na utworzenie stanowiska pracy zdalnej w rozumieniu art. 67 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, dla skierowanego bezrobotnego, zwane dalej „grantem”.
+1. Starosta może, na podstawie zawartej umowy, przyznać pracodawcy lub przedsiębiorcy środki Funduszu Pracy na utworzenie stanowiska pracy zdalnej w rozumieniu art. 67¹⁸ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, dla skierowanego bezrobotnego, zwane dalej „grantem”.
 
 2. Grant przysługuje w kwocie określonej w umowie zawartej ze starostą, niewyższej jednak niż 3-krotność minimalnego wynagrodzenia za pracę obowiązującego w dniu zawarcia umowy, za każdego skierowanego bezrobotnego.
 
@@ -2888,7 +2888,7 @@ source: pdf
 
 5. Z Funduszu Pracy lub ze środków pochodzących z budżetu Unii Europejskiej mogą być finansowane pożyczki na utworzenie stanowiska pracy dziennego opiekuna sprawującego opiekę nad co najmniej jednym dzieckiem niepełnosprawnym dla bezrobotnego lub poszukującego pracy, o którym mowa w art. 147 ust. 1 pkt 3, udzielane przedsiębiorcom.
 
-6. Z Funduszu Pracy mogą być finansowane pożyczki na dostosowanie stanowiska pracy do pracy zdalnej w rozumieniu art. 67 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dla pracowników, o których mowa w art. 67 § 6 i 7 tej ustawy, udzielane przedsiębiorcom.
+6. Z Funduszu Pracy mogą być finansowane pożyczki na dostosowanie stanowiska pracy do pracy zdalnej w rozumieniu art. 67¹⁸ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dla pracowników, o których mowa w art. 67¹⁹ § 6 i 7 tej ustawy, udzielane przedsiębiorcom.
 
 **Art. 173.**
 
@@ -3938,7 +3938,7 @@ source: pdf
 
 4. Stypendium za okres szkolenia nie przysługuje za dni nieobecności na szkoleniu.
 
-5. Do bezrobotnych odbywających szkolenie stosuje się przepisy o usprawiedliwianiu nieobecności pracowników wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a prawo do stypendium za okres usprawiedliwionej nieobecności bezrobotny zachowuje za okresy zwolnienia, za które pracownicy, zgodnie z tymi przepisami, zachowują prawo do wynagrodzenia.
+5. Do bezrobotnych odbywających szkolenie stosuje się przepisy o usprawiedliwianiu nieobecności pracowników wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a prawo do stypendium za okres usprawiedliwionej nieobecności bezrobotny zachowuje za okresy zwolnienia, za które pracownicy, zgodnie z tymi przepisami, zachowują prawo do wynagrodzenia.
 
 6. Stypendium przysługuje za dni nieobecności na szkoleniu w przypadku usprawiedliwienia tej nieobecności obowiązkiem stawiennictwa przed sądem lub organem administracji publicznej.
 
@@ -6020,7 +6020,7 @@ source: pdf
 
 **Art. 447.** Do świadczeń przyznanych na podstawie ustawy uchylanej w art. 460 mają zastosowanie przepisy ustaw zmienianych w art. 374 i art. 381 w brzmieniu dotychczasowym.
 
-**Art. 448.** Przepis art. 9 § 1 ustawy zmienianej w art. 370, w brzmieniu nadanym niniejszą ustawą, stosuje się również do egzekucji wszczętych po wejściu w życie niniejszej ustawy w postępowaniach egzekucyjnych wszczętych przed dniem wejścia w życie niniejszej ustawy i niezakończonych przed tym dniem.
+**Art. 448.** Przepis art. 9 § 1¹ ustawy zmienianej w art. 370, w brzmieniu nadanym niniejszą ustawą, stosuje się również do egzekucji wszczętych po wejściu w życie niniejszej ustawy w postępowaniach egzekucyjnych wszczętych przed dniem wejścia w życie niniejszej ustawy i niezakończonych przed tym dniem.
 
 **Art. 449.** Nienależnie pobrane świadczenia przyznane na podstawie ustawy uchylanej w art. 460, po dniu wejścia w życie niniejszej ustawy podlegają egzekucji i zabezpieczeniu w trybie przepisów ustawy zmienianej w art. 370, w brzmieniu nadanym niniejszą ustawą.
 

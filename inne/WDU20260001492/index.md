@@ -3402,7 +3402,7 @@ source: pdf
 
 3. Przetwarzanie danych osobowych, o których mowa w ust. 1, może być dokonywane na podstawie pisemnego upoważnienia do przetwarzania takich danych wydanego przez administratora. Osoby upoważnione do przetwarzania takich danych są obowiązane do zachowania ich w tajemnicy.
 
-4. W zakresie nieuregulowanym ustawą do spraw związanych z przetwarzaniem danych osobowych przepisy art. 22 i art. 22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245), zwanej dalej „Kodeksem pracy”, stosuje się odpowiednio.
+4. W zakresie nieuregulowanym ustawą do spraw związanych z przetwarzaniem danych osobowych przepisy art. 22² i art. 22³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245), zwanej dalej „Kodeksem pracy”, stosuje się odpowiednio.
 
 **Art. 146.**
 
@@ -4091,7 +4091,7 @@ source: pdf
 
 **Art. 189b.**
 
-1. Kierownik jednostki organizacyjnej realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 221 ust. 1 i 3 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 207 , art. 208 § 1, art. 209 , art. 209 , art. 210 § 1– 5, art. 213, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222 § 1 i 2, art. 223–225, art. 237 –237 , art. 237 § 1–4 i art. 237 –237 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222 § 3, art. 228 § 3, art. 237 § 5 i art. 237 Kodeksu pracy.
+1. Kierownik jednostki organizacyjnej realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 221 ust. 1 i 3 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 207¹, art. 208 § 1, art. 209¹, art. 209², art. 210 § 1– 5, art. 213, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222¹ § 1 i 2, art. 223–225, art. 237⁷ –237 , art. 237¹¹ § 1–4 i art. 237¹¹a –237 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222¹ § 3, art. 228 § 3, art. 237¹¹ § 5 i art. 237¹⁵ Kodeksu pracy.
 
 2. Kierownik jednostki organizacyjnej przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje funkcjonariuszowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -4499,7 +4499,7 @@ source: pdf
 
 **Art. 216.**
 
-1. Funkcjonariuszowi przysługuje prawo do corocznego płatnego urlopu wypoczynkowego na zasadach określonych w Kodeksie pracy, z wyłączeniem art. 167 Kodeksu pracy.
+1. Funkcjonariuszowi przysługuje prawo do corocznego płatnego urlopu wypoczynkowego na zasadach określonych w Kodeksie pracy, z wyłączeniem art. 167² Kodeksu pracy.
 
 2. Kierownik jednostki organizacyjnej jest obowiązany udzielić na żądanie funkcjonariusza i w terminie przez niego wskazanym niewięcej niż 4 dni urlopu w każdym roku kalendarzowym. Funkcjonariusz zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu.
 
@@ -4538,7 +4538,7 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje zwolnienie od pełnienia służby z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem, jeżeli jest niezbędna natychmiastowa obecność tego funkcjonariusza, w wymiarze 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do połowy uposażenia, o którym mowa w art. 230 ust. 1.
 
-2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, art. 148 § 2– 6 Kodeksu pracy stosuje się odpowiednio.
+2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, art. 148¹ § 2– 6 Kodeksu pracy stosuje się odpowiednio.
 
 **Art. 219.**
 
@@ -4567,8 +4567,8 @@ source: pdf
 
 3. W sprawach związanych z bezpieczeństwem i higieną służby, w zakresie nieuregulowanym ustawą, stosuje się odpowiednio:
 
-- **1)** przepisy art. 207 , art. 208, art. 209 , art. 209 , art. 210 § 1–5, art. 213, art. 215–219, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222 § 1 i 2, art. 223– 225, art. 227 § 1, art. 229 § 1–7, art. 234 § 3 i 4, art. 236, art. 237 –237 , art. 237 § 1–4 i art. 237 –237 Kodeksu pracy,
-- **2)** przepisy wydane na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222 § 3, art. 227 § 2, art. 228 § 3, art. 229 § 8, art. 237 § 5 i art. 237 Kodeksu pracy – jeżeli funkcjonariusz w czasie wykonywania zadań służbowych wykonuje prace, których te przepisy dotyczą.
+- **1)** przepisy art. 207¹, art. 208, art. 209¹, art. 209², art. 210 § 1–5, art. 213, art. 215–219, art. 220 § 1, art. 221, art. 222 § 1 i 2, art. 222¹ § 1 i 2, art. 223– 225, art. 227 § 1, art. 229 § 1–7, art. 234 § 3 i 4, art. 236, art. 237⁷ –237 , art. 237¹¹ § 1–4 i art. 237¹¹a –237 Kodeksu pracy,
+- **2)** przepisy wydane na podstawie art. 210 § 6, art. 220 § 2 i 3, art. 222 § 3, art. 222¹ § 3, art. 227 § 2, art. 228 § 3, art. 229 § 8, art. 237¹¹ § 5 i art. 237¹⁵ Kodeksu pracy – jeżeli funkcjonariusz w czasie wykonywania zadań służbowych wykonuje prace, których te przepisy dotyczą.
 
 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki bezpieczeństwa i higieny służby, mając na uwadze zadania wykonywane przez funkcjonariuszy oraz warunki i miejsce pełnienia służby.
 
@@ -4693,15 +4693,15 @@ source: pdf
 
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
-3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
+3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
-4. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z funkcjonariuszem – ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z funkcjonariuszem – ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-5. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1. Przepis ust. 4 stosuje się odpowiednio.
+5. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1. Przepis ust. 4 stosuje się odpowiednio.
 
 6. Przepis ust. 5 stosuje się odpowiednio, w przypadku gdy drugi z rodziców dziecka korzysta z prawa do zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu rodzicielskiego na podstawie odrębnych przepisów.
 
-7. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
+7. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
 8. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 230 ust. 1.
 
@@ -4881,7 +4881,7 @@ source: pdf
 - **1)** korzystania przez funkcjonariusza:
     - **a)** z urlopu wychowawczego, urlopu macierzyńskiego, urlopu ojcowskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, dodatkowego urlopu na warunkach urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu opiekuńczego,
     - **b)** ze zwolnienia od wykonywania zajęć służbowych z przyczyn, o których mowa w art. 185 § 2 lub art. 188 Kodeksu pracy,
-    - **c)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka, zgodnie z przepisami wydanymi na podstawie art. 298 Kodeksu pracy,
+    - **c)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka, zgodnie z przepisami wydanymi na podstawie art. 298² Kodeksu pracy,
     - **d)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa,
     - **e)** ze zwolnienia od pełnienia służby, o którym mowa w art. 218b ust. 1;
 
@@ -4953,7 +4953,7 @@ source: pdf
 
 **Art. 246.**
 
-1. W zakresie odbywania przez funkcjonariusza zagranicznych podróży służbowych stosuje się odpowiednio przepisy w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydane na podstawie art. 77 § 2 Kodeksu pracy.
+1. W zakresie odbywania przez funkcjonariusza zagranicznych podróży służbowych stosuje się odpowiednio przepisy w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce budżetowej z tytułu podróży służbowej poza granicami kraju wydane na podstawie art. 77⁵ § 2 Kodeksu pracy.
 
 2. (uchylony)
 

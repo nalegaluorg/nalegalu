@@ -59,7 +59,7 @@ source: pdf
 
 § 3. Wydając zaświadczenie kierownik urzędu stanu cywilnego informuje strony o dalszych czynnościach koniecznych do zawarcia małżeństwa.
 
-**Art. 5.** Kierownik urzędu stanu cywilnego, który dowiedział się o istnieniu okoliczności wyłączającej zawarcie zamierzonego małżeństwa, odmówi przyjęcia oświadczeń o wstąpieniu w związek małżeński lub wydania zaświadczenia, o którym mowa w art. 4 , a w razie wątpliwości zwróci się do sądu o rozstrzygnięcie, czy małżeństwo może być zawarte.
+**Art. 5.** Kierownik urzędu stanu cywilnego, który dowiedział się o istnieniu okoliczności wyłączającej zawarcie zamierzonego małżeństwa, odmówi przyjęcia oświadczeń o wstąpieniu w związek małżeński lub wydania zaświadczenia, o którym mowa w art. 4¹, a w razie wątpliwości zwróci się do sądu o rozstrzygnięcie, czy małżeństwo może być zawarte.
 
 **Art. 6.**
 
@@ -83,7 +83,7 @@ source: pdf
 
 § 2. Niezwłocznie po złożeniu oświadczeń, o których mowa w § 1, duchowny sporządza zaświadczenie stwierdzające, że oświadczenia zostały złożone w jego obecności przy zawarciu związku małżeńskiego podlegającego prawu wewnętrznemu kościoła albo innego związku wyznaniowego. Zaświadczenie to podpisują duchowny, małżonkowie i dwaj pełnoletni świadkowie obecni przy złożeniu tych oświadczeń.
 
-§ 3. Zaświadczenie, o którym mowa w § 2, wraz z zaświadczeniem sporządzonym przez kierownika urzędu stanu cywilnego na podstawie art. 4 § 1, duchowny przekazuje do urzędu stanu cywilnego przed upływem pięciu dni od dnia zawarcia małżeństwa; nadanie jako przesyłki poleconej w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) jest równoznaczne z przekazaniem do urzędu stanu cywilnego. Jeżeli zachowanie tego terminu nie jest możliwe z powodu siły wyższej, bieg terminu ulega zawieszeniu przez czas trwania przeszkody. Przy obliczaniu biegu terminu nie uwzględnia się dni uznanych ustawowo za wolne od pracy.
+§ 3. Zaświadczenie, o którym mowa w § 2, wraz z zaświadczeniem sporządzonym przez kierownika urzędu stanu cywilnego na podstawie art. 4¹ § 1, duchowny przekazuje do urzędu stanu cywilnego przed upływem pięciu dni od dnia zawarcia małżeństwa; nadanie jako przesyłki poleconej w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) jest równoznaczne z przekazaniem do urzędu stanu cywilnego. Jeżeli zachowanie tego terminu nie jest możliwe z powodu siły wyższej, bieg terminu ulega zawieszeniu przez czas trwania przeszkody. Przy obliczaniu biegu terminu nie uwzględnia się dni uznanych ustawowo za wolne od pracy.
 
 **Art. 9.**
 
@@ -689,7 +689,7 @@ source: pdf
 
 § 3. Przepisy art. 64 i 65 stosuje się odpowiednio.
 
-**Art. 81¹.** W przypadku gdy uznanie ojcostwa nastąpiło na podstawie art. 75 , ustalenie bezskuteczności uznania ojcostwa jest dopuszczalne jedynie wówczas, gdy dziecko nie urodziło się w następstwie procedury medycznie wspomaganej prokreacji, o której mowa w art. 75 § 1.
+**Art. 81¹.** W przypadku gdy uznanie ojcostwa nastąpiło na podstawie art. 75¹, ustalenie bezskuteczności uznania ojcostwa jest dopuszczalne jedynie wówczas, gdy dziecko nie urodziło się w następstwie procedury medycznie wspomaganej prokreacji, o której mowa w art. 75¹ § 1.
 
 **Art. 82.**
 
@@ -850,13 +850,13 @@ source: pdf
 
 § 4. Reprezentant dziecka jest obowiązany zachować w tajemnicy okoliczności sprawy, o których powziął wiadomość ze względu na wykonywane czynności, z wyjątkiem wiarygodnych informacji o przestępstwach popełnionych na szkodę dziecka oraz zagrożeniu dobra dziecka. W przypadku gdy reprezentantem dziecka został ustanowiony adwokat lub radca prawny, tajemnica ta stanowi tajemnicę zawodową w rozumieniu ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564 oraz z 2025 r. poz. 1172) lub ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499 oraz z 2025 r. poz. 1172).
 
-§ 5. Przepisy § 1 stosuje się odpowiednio do podmiotów, o których mowa w art. 112 .
+§ 5. Przepisy § 1 stosuje się odpowiednio do podmiotów, o których mowa w art. 112¹.
 
 **Art. 99²a.**
 
 § 1. Nad działalnością reprezentanta dziecka czuwa sąd opiekuńczy, zaznajamiając się na bieżąco z jego działalnością.
 
-§ 2. Reprezentant dziecka składa sądowi opiekuńczemu w wyznaczonych terminach, nierzadziej niż co cztery miesiące, informacje dotyczące jego działalności, w szczególności o dokonywanych wszelkich czynnościach łączących się ze sprawą oraz obowiązkach określonych w art. 99 .
+§ 2. Reprezentant dziecka składa sądowi opiekuńczemu w wyznaczonych terminach, nierzadziej niż co cztery miesiące, informacje dotyczące jego działalności, w szczególności o dokonywanych wszelkich czynnościach łączących się ze sprawą oraz obowiązkach określonych w art. 99².
 
 **Art. 99³.**
 
@@ -864,7 +864,7 @@ source: pdf
 
 § 2. Wysokość wynagrodzenia reprezentanta dziecka niebędącego adwokatem lub radcą prawnym i zwrot poniesionych przez niego wydatków w postępowaniu innym niż cywilne ustala się na podstawie przepisów określających wysokość wynagrodzenia i zwrot wydatków kuratora ustanowionego dla strony w sprawie cywilnej.
 
-§ 3. Do ustalenia wysokości wynagrodzenia i zwrotu wydatków reprezentanta dziecka będącego adwokatem lub radcą prawnym stosuje się odpowiednio przepisy wykonawcze wydane na podstawie art. 29 ust. 2 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze lub art. 22 ust. 2 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
+§ 3. Do ustalenia wysokości wynagrodzenia i zwrotu wydatków reprezentanta dziecka będącego adwokatem lub radcą prawnym stosuje się odpowiednio przepisy wykonawcze wydane na podstawie art. 29 ust. 2 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze lub art. 22³ ust. 2 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
 
 **Art. 100.**
 
@@ -878,9 +878,9 @@ source: pdf
 
 § 2. Zarząd sprawowany przez rodziców nie obejmuje zarobku dziecka ani przedmiotów oddanych mu do swobodnego użytku.
 
-§ 3. Rodzice nie mogą bez zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ), sądu spadku dokonywać czynności przekraczających zakres zwykłego zarządu ani wyrażać zgody na dokonywanie takich czynności przez dziecko.
+§ 3. Rodzice nie mogą bez zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ), sądu spadku dokonywać czynności przekraczających zakres zwykłego zarządu ani wyrażać zgody na dokonywanie takich czynności przez dziecko.
 
-§ 4. Jeżeli dziecko jest powołane do dziedziczenia wskutek uprzedniego odrzucenia spadku przez rodzica, to czynność polegająca na odrzuceniu spadku w imieniu dziecka przez rodzica, któremu w tym zakresie przysługuje władza rodzicielska, gdy jest dokonywana za zgodą drugiego z rodziców, któremu również w tym zakresie przysługuje władza rodzicielska, albo gdy jest dokonywana wspólnie, nie wymaga zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku – jeżeli spadek odrzucają inni zstępni rodziców tego dziecka. W braku porozumienia rodziców stosuje się przepis § 3.
+§ 4. Jeżeli dziecko jest powołane do dziedziczenia wskutek uprzedniego odrzucenia spadku przez rodzica, to czynność polegająca na odrzuceniu spadku w imieniu dziecka przez rodzica, któremu w tym zakresie przysługuje władza rodzicielska, gdy jest dokonywana za zgodą drugiego z rodziców, któremu również w tym zakresie przysługuje władza rodzicielska, albo gdy jest dokonywana wspólnie, nie wymaga zezwolenia sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku – jeżeli spadek odrzucają inni zstępni rodziców tego dziecka. W braku porozumienia rodziców stosuje się przepis § 3.
 
 **Art. 102.** W umowie darowizny albo w testamencie można zastrzec, że przedmioty przypadające dziecku z tytułu darowizny lub testamentu nie będą objęte zarządem sprawowanym przez rodziców. W wypadku takim, gdy darczyńca lub spadkodawca nie wyznaczył zarządcy, sprawuje zarząd kurator ustanowiony przez sąd opiekuńczy.
 
@@ -1278,7 +1278,7 @@ source: pdf
 - **3)** w przypadku umieszczenia dziecka w placówce opiekuńczo-wychowawczej typu rodzinnego – osobom prowadzącym tę placówkę,
 - **4)** w przypadku umieszczenia dziecka w placówce opiekuńczo-wychowawczej: socjalizacyjnej, specjalistyczno-terapeutycznej, interwencyjnej lub regionalnej placówce opiekuńczo-terapeutycznej – osobom bliskim dziecka – w terminie 7 dni od uprawomocnienia się postanowienia o pozbawieniu władzy rodzicielskiej.
 
-§ 5. W wypadku, o którym mowa w art. 119 § 1, nie stosuje się przepisów § 1, 2 i 4 pkt 4.
+§ 5. W wypadku, o którym mowa w art. 119¹ § 1, nie stosuje się przepisów § 1, 2 i 4 pkt 4.
 
 **Art. 150.** (uchylony)
 
@@ -1298,7 +1298,7 @@ source: pdf
 
 § 2. Do sprawowania opieki stosuje się odpowiednio przepisy o władzy rodzicielskiej z zachowaniem przepisów poniższych.
 
-**Art. 156.** Opiekun powinien uzyskać zezwolenie sądu opiekuńczego albo, w przypadkach wskazanych w art. 640 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku we wszelkich ważniejszych sprawach, które dotyczą osoby lub majątku małoletniego.
+**Art. 156.** Opiekun powinien uzyskać zezwolenie sądu opiekuńczego albo, w przypadkach wskazanych w art. 640¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, sądu spadku we wszelkich ważniejszych sprawach, które dotyczą osoby lub majątku małoletniego.
 
 **Art. 157.** Jeżeli opiekun doznaje przemijającej przeszkody w sprawowaniu opieki, sąd opiekuńczy może ustanowić kuratora.
 
@@ -1429,13 +1429,13 @@ source: pdf
 
 § 1. Jeżeli pełnoletnia osoba niepełnosprawna potrzebuje wsparcia w prowadzeniu wszelkich spraw, spraw określonego rodzaju albo załatwieniu określonej sprawy, ustanawia się dla niej kuratora. Zakres obowiązków i uprawnień kuratora określa sąd opiekuńczy.
 
-§ 1. Kurator dla osoby niepełnosprawnej jest powołany do jej reprezentowania tylko wtedy, gdy sąd tak postanowi. Sąd opiekuńczy może określić sprawę lub zakres spraw wskazanych w postanowieniu o ustanowieniu kuratora, w których jest on uprawniony do reprezentowania osoby niepełnosprawnej.
+§ 1¹. Kurator dla osoby niepełnosprawnej jest powołany do jej reprezentowania tylko wtedy, gdy sąd tak postanowi. Sąd opiekuńczy może określić sprawę lub zakres spraw wskazanych w postanowieniu o ustanowieniu kuratora, w których jest on uprawniony do reprezentowania osoby niepełnosprawnej.
 
-§ 1. Kuratorem może zostać ustanowiona osoba pełnoletnia, która wyraziła na to zgodę i której kwalifikacje osobiste uzasadniają przekonanie, że będzie należycie wywiązywała się z powierzonych jej obowiązków kuratora osoby niepełnosprawnej. Osoba niepełnosprawna może wskazać kandydata na kuratora.
+§ 1². Kuratorem może zostać ustanowiona osoba pełnoletnia, która wyraziła na to zgodę i której kwalifikacje osobiste uzasadniają przekonanie, że będzie należycie wywiązywała się z powierzonych jej obowiązków kuratora osoby niepełnosprawnej. Osoba niepełnosprawna może wskazać kandydata na kuratora.
 
-§ 1. Przy wyborze kuratora i określeniu zakresu jego obowiązków oraz uprawnień sąd opiekuńczy uwzględnia w szczególności sposób funkcjonowania osoby niepełnosprawnej, w tym w zakresie jej funkcji intelektualnych oraz sposobu porozumiewania się z otoczeniem.
+§ 1³. Przy wyborze kuratora i określeniu zakresu jego obowiązków oraz uprawnień sąd opiekuńczy uwzględnia w szczególności sposób funkcjonowania osoby niepełnosprawnej, w tym w zakresie jej funkcji intelektualnych oraz sposobu porozumiewania się z otoczeniem.
 
-§ 1. Kurator uzgadnia z osobą niepełnosprawną sposób prowadzenia lub załatwienia spraw, o których mowa w § 1, i informuje osobę niepełnosprawną o podjętych działaniach oraz ich wynikach, tak aby mogła podejmować decyzje i działania odpowiednie do aktualnego stanu sprawy.
+§ 1⁴. Kurator uzgadnia z osobą niepełnosprawną sposób prowadzenia lub załatwienia spraw, o których mowa w § 1, i informuje osobę niepełnosprawną o podjętych działaniach oraz ich wynikach, tak aby mogła podejmować decyzje i działania odpowiednie do aktualnego stanu sprawy.
 
 § 2. Kuratelę uchyla się na żądanie osoby niepełnosprawnej, dla której była ustanowiona.
 

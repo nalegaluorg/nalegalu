@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-22 |
 | Data wydania | 2026-05-11 |
-| Ostatnia zmiana | 2026-12-15 |
+| Ostatnia zmiana | 2026-06-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000622) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/622/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -105,16 +105,18 @@ source: pdf
 § 1. Deklaracja składana za pomocą środków komunikacji elektronicznej powinna zawierać:
 
 - **1)** dane w ustalonym formacie elektronicznym, zawarte we wzorze deklaracji określonym w odrębnych przepisach;
-- **2)** jeden podpis elektroniczny. [§ 2. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia:
+- **2)** jeden podpis elektroniczny.
+
+§ 2. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia:
+
 - **1)** (uchylony)
 - **2)** sposób przesyłania deklaracji i podań za pomocą środków komunikacji elektronicznej;
-- **3)** rodzaje podpisu elektronicznego, którymi powinny być opatrzone poszczególne typy deklaracji lub podań.] <§ 2. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia:
-- **1)** sposób przesyłania deklaracji, informacji podatkowych i podań za pomocą środków komunikacji elektronicznej;
-- **2)** rodzaje podpisu elektronicznego, którym powinny być opatrzone poszczególne rodzaje deklaracji, informacji podatkowych lub podań.
+- **3)** rodzaje podpisu elektronicznego, którymi powinny być opatrzone poszczególne typy deklaracji lub podań.
+
+§ 3. Wydając rozporządzenie, o którym mowa w § 2, minister właściwy do spraw finansów publicznych powinien uwzględnić:
+
 - **1)** potrzebę zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności danych zawartych w deklaracjach i podaniach oraz potrzebę ich ochrony przed nieuprawnionym dostępem;
-- **2)** limity wysokości zobowiązania podatkowego, kwoty nadpłaty lub zwrotu podatku wynikających z deklaracji i rodzaj podatku, którego dotyczy deklaracja, a także wymagania dla poszczególnych rodzajów podpisu elektronicznego, w szczególności dotyczące weryfikacji podpisu i kwalifikowanych elektronicznych znaczników czasu.] <§ 3. Wydając rozporządzenie, o którym mowa w § 2, minister właściwy do spraw finansów publicznych uwzględnia:
-- **1)** potrzebę zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności danych zawartych w deklaracjach, informacjach podatkowych i podaniach oraz potrzebę ich ochrony przed nieuprawnionym dostępem;
-- **2)** wymagania dla poszczególnych rodzajów podpisu elektronicznego, w szczególności dotyczące weryfikacji podpisu i kwalifikowanych elektronicznych znaczników czasu.
+- **2)** limity wysokości zobowiązania podatkowego, kwoty nadpłaty lub zwrotu podatku wynikających z deklaracji i rodzaj podatku, którego dotyczy deklaracja, a także wymagania dla poszczególnych rodzajów podpisu elektronicznego, w szczególności dotyczące weryfikacji podpisu i kwalifikowanych elektronicznych znaczników czasu.
 
 **Art. 3c.** (uchylony)
 
@@ -164,7 +166,7 @@ source: pdf
 
 § 4. Terminy określone w latach kończą się z upływem tego dnia w ostatnim roku, który odpowiada początkowemu dniowi terminu, a gdyby takiego dnia w ostatnim roku nie było – w dniu, który poprzedzałby bezpośrednio ten dzień.
 
-§ 5. Jeżeli ostatni dzień terminu do wykonania czynności przypada na sobotę lub dzień ustawowo wolny od pracy, za ostatni dzień terminu uważa się następny dzień po dniu lub dniach wolnych od pracy, chyba że ustawy podatkowe stanowią inaczej.
+§ 5. Jeżeli ostatni dzień terminu przypada na sobotę lub dzień ustawowo wolny od pracy, za ostatni dzień terminu uważa się następny dzień po dniu lub dniach wolnych od pracy, chyba że ustawy podatkowe stanowią inaczej.
 
 § 6. Termin uważa się za zachowany, jeżeli przed jego upływem pismo zostało:
 
@@ -307,8 +309,7 @@ source: pdf
     - **c)** dotyczące przychodów zagranicznej jednostki kontrolowanej pochodzących z transakcji z podmiotami powiązanymi, w przypadku gdy jednostka nie wytwarza w związku z tymi transakcjami wartości dodanej pod względem ekonomicznym lub wartość ta jest znikoma, zawarte odpowiednio w art. 30f ust. 3 pkt 3 lit. b ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych i art. 24a ust. 3 pkt 3 lit. b ustawy z dnia 15 lutego 1992 r.
     - **d)** środki ograniczające umowne korzyści;
 
-- **3)** dotyczące globalnego podatku wyrównawczego, krajowego podatku wyrównawczego oraz podatku wyrównawczego od niedostatecznie opodatkowanych zysków, o których mowa w ustawie o opodatkowaniu wyrównawczym;
-- **4)** zawarte w dziale III w rozdziale 11a.
+- **3)** dotyczące globalnego podatku wyrównawczego, krajowego podatku wyrównawczego oraz podatku wyrównawczego od niedostatecznie opodatkowanych zysków, o których mowa w ustawie o opodatkowaniu wyrównawczym.
 
 § 3. Składający wniosek o wydanie interpretacji indywidualnej obowiązany jest do wyczerpującego przedstawienia zaistniałego stanu faktycznego albo zdarzenia przyszłego oraz do przedstawienia własnego stanowiska w sprawie oceny prawnej tego stanu faktycznego albo zdarzenia przyszłego.
 
@@ -441,9 +442,7 @@ source: pdf
 
 § 4. W Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych zamieszcza się informację o zmianie, uchyleniu oraz stwierdzeniu wygaśnięcia interpretacji indywidualnej.
 
-§ 5. W Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych zamieszcza się informacje o nieprawidłowych interpretacjach indywidualnych, które z powodu śmierci, likwidacji lub rozwiązania wnioskodawcy, dla którego interpretacja indywidualna została wydana, nie mogą zostać zmienione, uchylone lub nie można stwierdzić ich wygaśnięcia.
-
-§ 6. Wójt, burmistrz (prezydent miasta), starosta i marszałek województwa niezwłocznie przekazują na adres do doręczeń elektronicznych Dyrektora Krajowej Informacji Skarbowej, zgodnie z warunkami technicznymi i według wzoru formularza, o których mowa w § 7:
+§ 5. W Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych zamieszcza się informacje o nieprawidłowych interpretacjach indywidualnych, które z powodu śmierci, likwidacji lub rozwiązania wnioskodawcy, dla którego interpretacja indywidualna została wydana, nie mogą zostać zmienione, uchylone lub nie można stwierdzić ich wygaśnięcia. <§ 6. Wójt, burmistrz (prezydent miasta), starosta i marszałek województwa niezwłocznie przekazują na adres do doręczeń elektronicznych Dyrektora Krajowej Informacji Skarbowej, zgodnie z warunkami technicznymi i według wzoru formularza, o których mowa w § 7:
 
 - **1)** interpretacje indywidualne wydane przez te organy oraz informacje, o których mowa w § 4 i 5, dotyczące tych interpretacji indywidualnych – w celu ich zamieszczenia w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych;
 - **2)** informacje dodatkowe o interpretacjach indywidualnych, o których mowa w pkt 1, opisujące te interpretacje indywidualne przez wskazanie tytułu interpretacji indywidualnej, zagadnienia nią objętego, słów kluczowych w niej użytych i przywołanych w niej przepisów prawa – w celu umożliwienia wyszukania tych interpretacji indywidualnych w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych;
@@ -460,9 +459,7 @@ source: pdf
 
 § 2. W zakresie, o którym mowa w § 1, opłata za wniosek o wydanie interpretacji indywidualnej stanowi dochód budżetu jednostki samorządu terytorialnego.
 
-§ 2a. Wójt, burmistrz (prezydent miasta), starosta lub marszałek województwa zmienia wydaną przez ten organ interpretację indywidualną, uchyla ją i stwierdza jej wygaśnięcie oraz zmienia lub uchyla postanowienie, o którym mowa w art. 14b § 5a.
-
-§ 3. W zakresie nieuregulowanym w § 1–2a i art. 14i § 3–7 do spraw dotyczących interpretacji indywidualnych, o których mowa w § 1, przepisy niniejszego rozdziału stosuje się odpowiednio.
+§ 2a. Wójt, burmistrz (prezydent miasta), starosta lub marszałek województwa zmienia wydaną przez ten organ interpretację indywidualną, uchyla ją i stwierdza jej wygaśnięcie oraz zmienia lub uchyla postanowienie, o którym mowa w art. 14b § 5a. [§ 3. W zakresie nieuregulowanym w § 1–2a stosuje się odpowiednio przepisy niniejszego rozdziału.] <§ 3. W zakresie nieuregulowanym w § 1–2a i art. 14i § 3–7 do spraw dotyczących interpretacji indywidualnych, o których mowa w § 1, przepisy niniejszego rozdziału stosuje się odpowiednio.>
 
 **Art. 14k.**
 
@@ -890,11 +887,11 @@ source: pdf
 
 **Art. 17.**
 
-§ 1. Jeżeli przepisy prawa podatkowego nie stanowią inaczej, właściwość miejscową organów podatkowych ustala się według miejsca zamieszkania albo adresu siedziby podatnika, płatnika, inkasenta lub podmiotu wymienionego w art. 133 § 2.
+§ 1. Jeżeli ustawy podatkowe nie stanowią inaczej, właściwość miejscową organów podatkowych ustala się według miejsca zamieszkania albo adresu siedziby podatnika, płatnika, inkasenta lub podmiotu wymienionego w art. 133 § 2.
 
 § 2. Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia, właściwość miejscową organów podatkowych w sprawach niektórych zobowiązań podatkowych lub poszczególnych kategorii podatników, płatników lub inkasentów w sposób odmienny niż określony w § 1, uwzględniając w szczególności posiadanie miejsca zamieszkania lub siedziby za granicą, miejsce uzyskiwania dochodów oraz miejsce położenia przedmiotu opodatkowania.
 
-**Art. 17a.** Organem podatkowym właściwym miejscowo w sprawie orzeczenia o odpowiedzialności podatkowej osoby trzeciej jest organ podatkowy właściwy dla podatnika, płatnika lub inkasenta, jeżeli przepisy prawa podatkowego nie stanowią inaczej.
+**Art. 17a.** Organem podatkowym właściwym miejscowo w sprawie orzeczenia o odpowiedzialności podatkowej osoby trzeciej jest organ podatkowy właściwy dla podatnika, płatnika lub inkasenta, jeżeli ustawy podatkowe nie stanowią inaczej.
 
 **Art. 17b.**
 
@@ -928,17 +925,17 @@ source: pdf
 
 **Art. 18c.**
 
-§ 1. Szef Krajowej Administracji Skarbowej może, w celu usprawnienia lub przyspieszenia kontroli podatkowej lub postępowania podatkowego w pierwszej instancji, wyznaczyć, w drodze postanowienia, odpowiednio naczelnika urzędu skarbowego albo dyrektora izby administracji skarbowej jako właściwego do przeprowadzenia tych kontroli lub postępowań w sprawach dotyczących podatników lub płatników pozostających w zakresie właściwości miejscowej różnych organów, jeżeli kontrole albo postępowania, które są prowadzone lub które mają być wszczęte, są ze sobą powiązane, w szczególności ze względu na wspólne elementy stanu faktycznego lub materiału dowodowego kontroli albo postępowania lub ze względu na wpływ rozstrzygnięcia w jednym postępowaniu na inne postępowanie.
+§ 1. Szef Krajowej Administracji Skarbowej może, w celu usprawnienia i przyspieszenia kontroli podatkowej lub postępowania podatkowego w pierwszej instancji, wyznaczyć, w drodze postanowienia, odpowiednio naczelnika urzędu skarbowego albo dyrektora izby administracji skarbowej jako właściwego do przeprowadzenia tych kontroli lub postępowań w sprawach dotyczących podatników pozostających w zakresie właściwości miejscowej różnych organów, jeżeli zachodzi uzasadnione podejrzenie popełnienia przestępstwa skarbowego lub konieczność zabezpieczenia dowodów jego popełnienia, z zastrzeżeniem § 2.
 
-§ 2. Dyrektor izby administracji skarbowej może, w celu usprawnienia lub przyspieszenia kontroli podatkowej lub postępowania podatkowego, wyznaczyć, w drodze postanowienia, nadzorowanego naczelnika urzędu skarbowego jako właściwego do przeprowadzenia tych kontroli lub postępowań w sprawach dotyczących podatników lub płatników pozostających w zakresie właściwości miejscowej różnych nadzorowanych naczelników, jeżeli kontrole albo postępowania, które są prowadzone lub które mają być wszczęte, są ze sobą powiązane, w szczególności ze względu na wspólne elementy stanu faktycznego lub materiału dowodowego kontroli albo postępowania lub ze względu na wpływ rozstrzygnięcia w jednym postępowaniu na inne postępowanie.
+§ 2. Dyrektor izby administracji skarbowej może, w celu usprawnienia i przyspieszenia kontroli podatkowej lub postępowania podatkowego, wyznaczyć, w drodze postanowienia, nadzorowanego naczelnika urzędu skarbowego jako właściwego do przeprowadzenia tych kontroli lub postępowań w sprawach dotyczących podatników pozostających w zakresie właściwości miejscowej różnych nadzorowanych naczelników, jeżeli zachodzi uzasadnione podejrzenie popełnienia przestępstwa skarbowego lub konieczność zabezpieczenia dowodów jego popełnienia.
 
-§ 3. Organem podatkowym wyznaczonym do przeprowadzenia kontroli podatkowej lub postępowania podatkowego może być wyłącznie organ właściwy przynajmniej dla jednego z podatników lub płatników.
+§ 3. Wyznaczonym organem podatkowym może być wyłącznie organ właściwy przynajmniej dla jednego z podatników.
 
 § 4. W razie wyznaczenia organu po wszczęciu kontroli podatkowej lub postępowania podatkowego wyznaczony organ podatkowy przejmuje kontrolę lub postępowanie do dalszego prowadzenia. Czynności podjęte w toku kontroli podatkowej oraz we wszczętym postępowaniu podatkowym pozostają w mocy.
 
-§ 5. Postanowienie w sprawie wyznaczenia organu podatkowego wskazuje podatnika lub płatnika, dla których został wyznaczony organ podatkowy, oraz zakres spraw tego podatnika lub płatnika objętych właściwością wyznaczonego organu podatkowego, a także zawiera uzasadnienie faktyczne i prawne.
+§ 5. Postanowienie w sprawie wyznaczenia organu podatkowego określa podatnika, dla którego został wyznaczony organ podatkowy, oraz zakres spraw tego podatnika objętych właściwością wyznaczonego organu podatkowego.
 
-§ 6. Postanowienie w sprawie wyznaczenia organu podatkowego doręcza się podatnikowi lub płatnikowi, dla których został wyznaczony organ podatkowy, wyznaczonemu organowi podatkowemu oraz organom podatkowym właściwym uprzednio, a w przypadku, o którym mowa w § 1, także dyrektorom izb administracji skarbowej.
+§ 6. Postanowienie w sprawie wyznaczenia organu podatkowego doręcza się podatnikowi, dla którego został wyznaczony organ podatkowy, wyznaczonemu organowi podatkowemu oraz organom podatkowym właściwym uprzednio, a w przypadku, o którym mowa w § 1, także dyrektorom izb administracji skarbowej.
 
 **Art. 18ca.** Szef Krajowej Administracji Skarbowej może, w celu usprawnienia i przyspieszenia kontroli podatkowej lub postępowania podatkowego w pierwszej instancji, wyznaczyć, w drodze postanowienia, naczelnika urzędu skarbowego jako właściwego do przeprowadzenia tych kontroli lub postępowań w sprawach dotyczących podatników lub płatników pozostających w zakresie właściwości miejscowej różnych organów, jeżeli zachodzi uzasadnione przypuszczenie wydania w tych sprawach decyzji z zastosowaniem art. 119a lub środków ograniczających umowne korzyści. Wyznaczenie organu podatkowego nie obejmuje przeprowadzenia postępowania podatkowego określonego w rozdziale 2 działu IIIA lub wydania decyzji, o których mowa w zdaniu pierwszym. Przepisy art. 18c § 3–6 stosuje się odpowiednio.
 
@@ -1393,7 +1390,7 @@ source: pdf
 
 § 3. Jeżeli w postępowaniu podatkowym organ podatkowy stwierdzi, że podatnik, mimo ciążącego na nim obowiązku, nie zapłacił w całości lub w części podatku, nie złożył deklaracji albo że wysokość zobowiązania podatkowego jest inna niż wykazana w deklaracji, albo powstałego zobowiązania nie wykazano, organ podatkowy wydaje decyzję, w której określa wysokość zobowiązania podatkowego.
 
-§ 3a. Jeżeli w postępowaniu podatkowym organ podatkowy stwierdzi, że w złożonej deklaracji wykazano nieprawidłową wysokość zwrotu podatku lub podatku naliczonego albo nadwyżki podatku naliczonego nad należnym w rozumieniu przepisów o podatku od towarów i usług do odliczenia w następnych okresach rozliczeniowych, w deklaracji nie wykazano tego zwrotu, tego podatku albo tej nadwyżki albo podatnik nie złożył deklaracji mimo ciążącego na nim obowiązku, organ podatkowy wydaje decyzję, w której określa prawidłową wysokość zwrotu podatku lub podatku naliczonego albo nadwyżki podatku naliczonego nad należnym do odliczenia w następnych okresach rozliczeniowych.
+§ 3a. Jeżeli w postępowaniu podatkowym organ podatkowy stwierdzi, że w złożonej deklaracji wykazano nieprawidłową kwotę zwrotu podatku lub kwotę podatku naliczonego przeniesionego do rozliczenia lub kwotę nadwyżki podatku naliczonego nad należnym w rozumieniu przepisów o podatku od towarów i usług do odliczenia w następnych okresach rozliczeniowych, w deklaracji nie wykazano tych kwot albo podatnik nie złożył deklaracji, mimo ciążącego na nim obowiązku, organ podatkowy wydaje decyzję, w której określa prawidłową wysokość zwrotu podatku lub nadwyżki podatku naliczonego nad należnym do odliczenia w następnych okresach rozliczeniowych.
 
 § 4. Przepisy § 3 i art. 53a stosuje się odpowiednio, gdy podatnik lub inny podmiot jest obowiązany do zapłaty podatku, zaliczki na podatek lub raty podatku bez złożenia deklaracji, a obowiązku tego nie wykonał w całości lub w części.
 
@@ -1883,7 +1880,7 @@ source: pdf
 - **1)** nadpłata lub zwrot podatku wykazane nienależnie lub w wysokości większej od należnej, ujęte w deklaracji lub we wniosku o zwrot podatku w rozumieniu przepisów rozdziału 7b ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub rozdziału 6a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych;
 - **2)** nadpłata lub zwrot podatku:
     - **a)** określone lub stwierdzone w decyzji, która następnie została uchylona, zmieniona lub stwierdzono jej nieważność albo stwierdzono jej wygaśnięcie,
-    - **b)** stwierdzone w trybie art. 75 § 4 albo na wniosek w trybie przepisów rozdziału 7b ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub rozdziału 6a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w zakresie wynikającym odpowiednio ze skorygowanej deklaracji albo z tego wniosku, nienależnie lub w wysokości większej od należnej,
+    - **b)** stwierdzone na wniosek w trybie art. 75 § 4 albo przepisów rozdziału 7b ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub rozdziału 6a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w zakresie wynikającym z tego wniosku, nienależnie lub w wysokości większej od należnej,
     - **c)** wykazane dodatkowo, w korekcie deklaracji dokonanej w trybie art. 274, nienależnie lub w wysokości większej od należnej.
 
 § 2. W przypadku, o którym mowa w § 1 pkt 1, kwoty podlegające zwrotowi traktuje się jako zaległości podatkowe.
@@ -2072,7 +2069,7 @@ source: pdf
 - **5)** zaniechania poboru;
 - **6)** przeniesienia własności rzeczy lub praw majątkowych;
 - **7)** przejęcia własności nieruchomości lub prawa majątkowego w postępowaniu egzekucyjnym;
-- **8)** umorzenia podatku albo zaległości;
+- **8)** umorzenia zaległości;
 - **9)** przedawnienia;
 - **10)** zwolnienia z obowiązku zapłaty na podstawie art. 14m lub art. 14zl;
 - **11)** nabycia spadku w całości przez Skarb Państwa albo jednostkę samorządu terytorialnego stwierdzonego przez prawomocne postanowienie o stwierdzeniu nabycia spadku – ze skutkiem na dzień otwarcia spadku.
@@ -2096,7 +2093,7 @@ source: pdf
 
 § 1a. W przypadku polecenia przelewu z rachunku bankowego podatnika w banku lub instytucji kredytowej lub rachunku płatniczego podatnika w unijnej instytucji płatniczej w rozumieniu art. 2 pkt 32 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych lub unijnej instytucji pieniądza elektronicznego, niemających siedziby lub oddziału na terytorium Rzeczypospolitej Polskiej za termin zapłaty podatku uważa się dzień złożenia zlecenia płatniczego przez podatnika, jeżeli wpłacana kwota zostanie uznana na rachunku bankowym organu podatkowego w terminie wskazanym w art. 54 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych. W razie przekroczenia tego terminu za termin zapłaty uważa się dzień uznania kwoty na rachunku bankowym organu podatkowego.
 
-§ 1b. W przypadku zapłaty podatku za pomocą innego instrumentu płatniczego, z którego podatnik korzysta za pośrednictwem konta w e-Urzędzie Skarbowym lub na Platformie Usług Elektronicznych Skarbowo-Celnych, podatnik jest obowiązany złożyć oświadczenie, że środki pieniężne przekazywane na zapłatę podatku pochodzą z rachunku tego podatnika. W takim przypadku przepisu art. 62b nie stosuje się.
+§ 1b. W przypadku zapłaty podatku za pomocą innego instrumentu płatniczego, z którego podatnik korzysta za pośrednictwem konta w e-Urzędzie Skarbowym, podatnik jest obowiązany złożyć oświadczenie, że środki pieniężne przekazywane na zapłatę podatku pochodzą z rachunku tego podatnika. W takim przypadku przepisu art. 62b nie stosuje się.
 
 § 1c. Oświadczenie, o którym mowa w § 1b, jest składane pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia i zawiera klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -2165,7 +2162,7 @@ source: pdf
 
 § 2. Jeżeli na podatniku ciążą zobowiązania z tytułu zaliczek na podatek, dokonaną wpłatę zalicza się na poczet zaliczki, począwszy od zobowiązania o najwcześniejszym terminie płatności.
 
-§ 3. Wpłaty dokonane na poczet rat, na które rozłożono podatek lub zaległość podatkową wraz z odsetkami za zwłokę, oraz rat podatku zalicza się na poczet raty o najwcześniejszym terminie płatności.
+§ 3. Przepis § 1 stosuje się odpowiednio w razie dokonywania wpłat na poczet rat, na jakie rozłożono podatek lub zaległość podatkową wraz z odsetkami za zwłokę oraz rat podatku.
 
 § 4. W sprawie zaliczenia wpłaty na poczet zaległości podatkowych, odsetek za zwłokę oraz kosztów upomnienia organ podatkowy, na wniosek podatnika, wydaje postanowienie, na które służy zażalenie.
 
@@ -2183,7 +2180,7 @@ source: pdf
 
 - **1)** małżonka podatnika, jego zstępnych, wstępnych, pasierba, rodzeństwo, ojczyma i macochę;
 - **2)** aktualnego właściciela przedmiotu hipoteki przymusowej lub zastawu skarbowego, jeżeli podatek zabezpieczony jest hipoteką przymusową lub zastawem skarbowym;
-- **3)** inny podmiot, w przypadku gdy wysokość podatku nie przekracza kwoty 5000 zł.
+- **3)** inny podmiot, w przypadku gdy kwota podatku nie przekracza 1000 zł.
 
 § 2. W przypadkach, o których mowa w § 1 pkt 1 i 3, jeżeli treść dowodu zapłaty nie budzi wątpliwości co do przeznaczenia zapłaty na zobowiązanie podatnika uznaje się, że wpłata pochodzi ze środków podatnika.
 
@@ -2197,7 +2194,7 @@ source: pdf
 
 § 2. Zaokrąglania podstaw opodatkowania i kwot podatków nie stosuje się do opłat, o których mowa w przepisach o podatkach i opłatach lokalnych.
 
-§ 3. W przypadku zaliczenia wpłaty, zaliczenia nadpłaty lub zaliczenia zwrotu podatku na poczet zaległości podatkowej, niepokrywających w całości zaległości podatkowej wraz z odsetkami za zwłokę, przepisu § 1 nie stosuje się do części podatku i odsetek za zwłokę, pokrywanych zgodnie z art. 55 § 2 z zaliczanej wpłaty, zaliczanej nadpłaty lub zaliczanego zwrotu podatku.
+§ 3. Przepisu § 1 nie stosuje się do zaliczenia wpłaty, zaliczenia nadpłaty lub zaliczenia zwrotu podatku.
 
 **Art. 64.**
 
@@ -2272,47 +2269,9 @@ source: pdf
 
 - **1)** odroczyć termin płatności podatku lub rozłożyć zapłatę podatku na raty;
 - **2)** odroczyć lub rozłożyć na raty zapłatę zaległości podatkowej wraz z odsetkami za zwłokę lub odsetki od nieuregulowanych w terminie zaliczek na podatek;
-- **3)** umorzyć w całości albo w części podatek, zaległość podatkową, odsetki za zwłokę lub opłatę prolongacyjną.
+- **3)** umorzyć w całości lub w części zaległości podatkowe, odsetki za zwłokę lub opłatę prolongacyjną.
 
-§ 2. Umorzenie zaległości podatkowej powoduje również umorzenie odsetek za zwłokę w całości lub w takiej części, w jakiej została umorzona zaległość podatkowa. <§ 3. W przypadku wniosku o umorzenie w całości lub w części zaległości podatkowych, odsetek za zwłokę lub opłaty prolongacyjnej sprawę uznaje się za załatwioną milcząco w sposób w całości uwzględniający żądanie wnioskodawcy, jeżeli w terminie 60 dni od dnia złożenia wniosku o umorzenie w całości lub w części zaległości podatkowych, odsetek za zwłokę lub opłaty prolongacyjnej organ podatkowy nie wydał decyzji lub postanowienia kończącego postępowanie w tej sprawie.
-
-§ 4. Przepis § 3 stosuje się, pod warunkiem że kwota zaległości podatkowych, odsetek za zwłokę lub opłaty prolongacyjnej objęta umorzeniem wnioskowanym przez tego samego podatnika do jednego organu podatkowego w zakresie danego podatku, ustalona z uwzględnieniem § 2, nie przekracza w roku podatkowym wysokości minimalnego wynagrodzenia za pracę ustalonego na podstawie ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę, obowiązującego w dniu złożenia wniosku.
-
-§ 5. Przepisu § 3 nie stosuje się, jeżeli:
-
-- **1)** przed upływem terminu, o którym mowa w § 3, organ podatkowy dokonał wezwania na podstawie art. 155 § 1 lub art. 169 § 1;
-- **2)** organ, którego zgoda jest wymagana do udzielenia ulgi określonej w § 3, odmówił wyrażenia zgody;
-- **3)** termin, o którym mowa w § 3, upływa w czasie trwania:
-    - **a)** stanu klęski żywiołowej albo stanu wyjątkowego,
-    - **b)** stanu epidemii albo stanu zagrożenia epidemicznego – na obszarze, na którym znajduje się siedziba organu podatkowego, do którego złożono wniosek, lub organu, którego stanowisko jest wymagane do rozpatrzenia wniosku, oraz w okresie 60 dni od dnia zniesienia, odwołania albo zakończenia tego stanu.
-
-§ 6. Zawieszenie postępowania wstrzymuje bieg terminu, o którym mowa w § 3.
-
-§ 7. Milczące załatwienie sprawy, o której mowa w § 3, następuje w dniu następującym po upływie terminu, o którym mowa w tym przepisie.
-
-§ 8. W aktach sprawy, o której mowa w § 3, zamieszcza się adnotację o milczącym załatwieniu sprawy, wskazując treść i przesłanki rozstrzygnięcia oraz jego podstawę prawną.
-
-§ 9. Na wniosek podatnika organ podatkowy, w drodze postanowienia, wydaje zaświadczenie o milczącym załatwieniu sprawy, o której mowa w § 3, albo odmawia wydania takiego zaświadczenia.
-
-§ 10. Na postanowienie, o którym mowa w § 9, przysługuje zażalenie.
-
-§ 11. Zaświadczenie o milczącym załatwieniu sprawy, o której mowa w § 3, zawiera:
-
-- **1)** oznaczenie organu podatkowego i wnioskodawcy;
-- **2)** datę wydania zaświadczenia o milczącym załatwieniu sprawy;
-- **3)** powołanie podstawy prawnej;
-- **4)** treść rozstrzygnięcia sprawy załatwionej milcząco;
-- **5)** datę milczącego załatwienia sprawy;
-- **6)** pouczenie o możliwości wniesienia zażalenia;
-- **7)** podpis z podaniem imienia i nazwiska oraz stanowiska służbowego pracownika organu podatkowego upoważnionego do wydania zaświadczenia.
-
-§ 12. W zakresie nieuregulowanym w § 9–11 do zaświadczenia o milczącym załatwieniu sprawy stosuje się przepisy działu VIIIA.
-
-§ 13. Do milczącego załatwienia sprawy, o którym mowa w § 3, przepisy działu IV rozdziałów 17–19 stosuje się odpowiednio. Przyjmuje się, że skutek wydania decyzji ostatecznej powstał w terminie 14 dni od dnia upływu terminu, o którym mowa w § 7.
-
-§ 14. W sprawach, o których mowa w § 3, załatwianych milcząco organ podatkowy udostępnia informacje, o których mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, na swojej stronie internetowej oraz w widocznym miejscu w swojej siedzibie.
-
-§ 15. Przekazanie informacji, o których mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, w sposób określony w § 14, nie zwalnia organu podatkowego z obowiązku ich przekazania przy pierwszej czynności skierowanej do strony.
+§ 2. Umorzenie zaległości podatkowej powoduje również umorzenie odsetek za zwłokę w całości lub w takiej części, w jakiej została umorzona zaległość podatkowa.
 
 **Art. 67b.**
 
@@ -2353,7 +2312,7 @@ source: pdf
 
 **Art. 67d.**
 
-§ 1. Organ podatkowy może z urzędu udzielać ulg w spłacie zobowiązań podatkowych, o których mowa w art. 67a § 1 pkt 3, z wyjątkiem umorzenia podatku, jeżeli:
+§ 1. Organ podatkowy może z urzędu udzielać ulg w spłacie zobowiązań podatkowych, o których mowa w art. 67a § 1 pkt 3, jeżeli:
 
 - **1)** zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty przewyższającej wydatki egzekucyjne;
 - **2)** kwota zaległości podatkowej nie przekracza pięciokrotnej wartości kosztów upomnienia w postępowaniu egzekucyjnym;
@@ -2456,8 +2415,7 @@ source: pdf
 - **1)** wszczęcia postępowania w sprawie o przestępstwo skarbowe lub wykroczenie skarbowe, o którym podatnik został zawiadomiony, jeżeli podejrzenie popełnienia przestępstwa lub wykroczenia wiąże się z niewykonaniem tego zobowiązania;
 - **2)** wniesienia skargi do sądu administracyjnego na decyzję dotyczącą tego zobowiązania;
 - **3)** wniesienia żądania ustalenia przez sąd powszechny istnienia lub nieistnienia stosunku prawnego lub prawa;
-- **3a)** przekazania do sądu powszechnego odwołania od decyzji w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. );
-- **3b)** skierowania do właściwego sądu pracy powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
+- **3a)** przekazania do sądu powszechnego odwołania od decyzji w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ); 3b) skierowania do właściwego sądu pracy powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
 - **4)** doręczenia postanowienia o przyjęciu zabezpieczenia, o którym mowa w art. 33d § 2, lub doręczenia zarządzenia zabezpieczenia w trybie przepisów o postępowaniu egzekucyjnym w administracji;
 - **5)** doręczenia zawiadomienia o przystąpieniu do zabezpieczenia w przypadkach określonych w art. 32a § 3 i art. 35 § 2 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268 i 516);
 - **6)** wystąpienia przez Szefa Krajowej Administracji Skarbowej, na wniosek strony, o którym mowa w art. 119h § 2, o opinię Rady do Spraw Przeciwdziałania Unikaniu Opodatkowania, zwanej dalej „Radą”, co do zasadności zastosowania art. 119a lub środków ograniczających umowne korzyści.
@@ -2467,8 +2425,7 @@ source: pdf
 - **1)** prawomocnego zakończenia postępowania w sprawie o przestępstwo skarbowe lub wykroczenie skarbowe;
 - **2)** doręczenia organowi podatkowemu odpisu orzeczenia sądu administracyjnego, ze stwierdzeniem jego prawomocności;
 - **3)** uprawomocnienia się orzeczenia sądu powszechnego w sprawie ustalenia istnienia lub nieistnienia stosunku prawnego lub prawa;
-- **3a)** uprawomocnienia się orzeczenia sądu powszechnego w sprawie decyzji stwierdzającej istnienie stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
-- **3b)** uprawomocnienia się orzeczenia sądu powszechnego wydanego w wyniku skierowania powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
+- **3a)** uprawomocnienia się orzeczenia sądu powszechnego w sprawie decyzji stwierdzającej istnienie stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy; 3b) uprawomocnienia się orzeczenia sądu powszechnego wydanego w wyniku skierowania powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
 - **4)** wygaśnięcia decyzji o zabezpieczeniu;
 - **5)** zakończenia postępowania zabezpieczającego w trybie przepisów o postępowaniu egzekucyjnym w administracji;
 - **6)** doręczenia stronie opinii Rady wydanej po wystąpieniu przez Szefa Krajowej Administracji Skarbowej, na wniosek strony, o którym mowa w art. 119h § 2, co do zasadności zastosowania art. 119a lub środków ograniczających umowne korzyści, lub po dniu upływu terminu na wydanie tej opinii.
@@ -2502,7 +2459,7 @@ source: pdf
 
 § 2. Zawieszenie terminu przedawnienia, o którym mowa w § 1, następuje z dniem złożenia wniosku o wydanie decyzji określającej warunki cofnięcia skutków unikania opodatkowania i trwa do dnia następującego po dniu wydania ostatecznej decyzji określającej warunki cofnięcia skutków unikania opodatkowania lub innego aktu kończącego postępowanie w tej sprawie, a w przypadku wniesienia skargi do sądu administracyjnego na tę decyzję lub akt – do dnia następującego po dniu doręczenia organowi podatkowemu odpisu orzeczenia sądu administracyjnego ze stwierdzeniem jego prawomocności.
 
-**Art. 71.** Przepisy art. 70, art. 70a, art. 70c, art. 70ca i art. 70e stosuje się odpowiednio do:
+**Art. 71.** [Przepisy art. 70, art. 70a, art. 70c i art. 70e stosuje się odpowiednio do:] <Przepisy art. 70, art. 70a, art. 70c, art. 70ca i art. 70e stosuje się odpowiednio do:>
 
 - **1)** należności płatników lub inkasentów;
 - **2)** zaległości, o których mowa w art. 52 i art. 52a, z tym że bieg terminu przedawnienia liczy się od końca roku kalendarzowego, w którym organ podatkowy dokonał zwrotu lub zaliczenia nienależnej kwoty lub płatnik pobrał nienależne wynagrodzenie.
@@ -2552,7 +2509,7 @@ source: pdf
 **Art. 74.** Jeżeli nadpłata powstała w wyniku orzeczenia Trybunału Konstytucyjnego lub orzeczenia Trybunału Sprawiedliwości Unii Europejskiej, a podatnik, którego zobowiązanie podatkowe powstaje w sposób przewidziany w art. 21 § 1 pkt 1:
 
 - **1)** złożył jedną z deklaracji, o których mowa w art. 73 § 2, lub inną deklarację, z której wynika wysokość zobowiązania podatkowego – wysokość nadpłaty określa podatnik we wniosku o jej zwrot, składając równocześnie skorygowaną deklarację;
-- **2)** został rozliczony przez płatnika – wysokość nadpłaty określa podatnik we wniosku o jej zwrot, składając równocześnie zeznanie, o którym mowa w art. 73 § 2 pkt 1;
+- **2)** został rozliczony przez płatnika – wysokość nadpłaty określa podatnik we wniosku o jej zwrot, składając równocześnie zeznanie (deklarację), o którym mowa w art. 73 § 2 pkt 1;
 - **3)** nie był obowiązany do składania deklaracji – wysokość nadpłaty określa podatnik we wniosku o jej zwrot.
 
 **Art. 74a.** W przypadkach niewymienionych w art. 73 § 2 i art. 74 wysokość nadpłaty określa organ podatkowy.
@@ -2561,26 +2518,26 @@ source: pdf
 
 § 1. Jeżeli podatnik kwestionuje zasadność pobrania przez płatnika podatku albo wysokość pobranego podatku, może złożyć wniosek o stwierdzenie nadpłaty podatku.
 
-§ 2. Uprawnienie do złożenia wniosku o stwierdzenie nadpłaty przysługuje podatnikom, płatnikom i inkasentom oraz osobom, które były wspólnikami spółki cywilnej w momencie rozwiązania spółki, w zakresie zobowiązań spółki, chyba że nadpłata wynika ze skorygowanej deklaracji składanej po upływie terminu do jej złożenia. Równocześnie z wnioskiem należy złożyć umowę spółki aktualną na dzień rozwiązania spółki. Płatnik lub inkasent jest uprawniony do złożenia wniosku o stwierdzenie nadpłaty, jeżeli wpłacony podatek nie został pobrany od podatnika.
+§ 2. Uprawnienie do złożenia wniosku o stwierdzenie nadpłaty przysługuje podatnikom, płatnikom i inkasentom oraz osobom, które były wspólnikami spółki cywilnej w momencie rozwiązania spółki w zakresie zobowiązań spółki. Płatnik lub inkasent jest uprawniony do złożenia wniosku o stwierdzenie nadpłaty, jeżeli wpłacony podatek nie został pobrany od podatnika.
 
-§ 2a. Uprawnienie do złożenia wniosku o stwierdzenie nadpłaty przysługuje także:
+§ 2a. Uprawnienie do złożenia wniosku o stwierdzenie nadpłaty przysługuje:
 
-- **1)** spółkom, które tworzyły podatkową grupę kapitałową w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w momencie utraty przez tę grupę statusu podatnika, w zakresie zobowiązań tej grupy,
-- **2)** przedstawicielowi grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, po utracie przez tę grupę statusu podatnika – chyba że nadpłata wynika ze skorygowanej deklaracji składanej po upływie terminu do jej złożenia.
+- **1)** spółkom, które tworzyły podatkową grupę kapitałową w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w momencie utraty przez tę grupę statusu podatnika, w zakresie zobowiązań tej grupy;
+- **2)** przedstawicielowi grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, po utracie przez tę grupę statusu podatnika.
 
-§ 3. (uchylony)
+§ 3. Jeżeli z przepisów prawa podatkowego wynika obowiązek złożenia zeznania (deklaracji), to podatnik, płatnik lub inkasent równocześnie z wnioskiem o stwierdzenie nadpłaty jest obowiązany złożyć skorygowane zeznanie (deklarację).
 
-§ 3a. (uchylony)
+§ 3a. Osoba, która była wspólnikiem spółki cywilnej w momencie rozwiązania spółki, jest obowiązana złożyć równocześnie z wnioskiem o stwierdzenie nadpłaty skorygowane zeznanie (deklarację) w zakresie zobowiązań spółki oraz umowę spółki aktualną na dzień rozwiązania spółki.
 
-§ 4. Jeżeli prawidłowość skorygowanej deklaracji nie budzi wątpliwości, organ podatkowy zwraca nadpłatę bez wydawania decyzji stwierdzającej nadpłatę. W takim przypadku korekta wywołuje skutki prawne.
+§ 4. Jeżeli prawidłowość skorygowanego zeznania (deklaracji) nie budzi wątpliwości, organ podatkowy zwraca nadpłatę bez wydawania decyzji stwierdzającej nadpłatę. W takim przypadku korekta wywołuje skutki prawne.
 
-§ 4a. W decyzji stwierdzającej nadpłatę organ podatkowy określa wysokość zobowiązania podatkowego w prawidłowej wysokości w takim zakresie, w jakim powstanie nadpłaty jest związane ze zmianą wysokości zobowiązania podatkowego. W zakresie, w jakim wniosek albo korekta deklaracji są niezasadne, organ odmawia stwierdzenia nadpłaty.
+§ 4a. W decyzji stwierdzającej nadpłatę organ podatkowy określa wysokość zobowiązania podatkowego w prawidłowej wysokości w takim zakresie, w jakim powstanie nadpłaty jest związane ze zmianą wysokości zobowiązania podatkowego. W zakresie, w jakim wniosek jest niezasadny, organ odmawia stwierdzenia nadpłaty.
 
 § 4b. Przepis § 4a nie ogranicza możliwości wydania decyzji w trybie art. 21 § 3, o czym informuje się adresata w decyzji stwierdzającej nadpłatę.
 
-§ 5. Jeżeli zwrotu nadpłaty w trybie, o którym mowa w § 4, dokonano nienależnie lub w wysokości wyższej od należnej, w zakresie nadpłaty będącej następstwem skorygowanej deklaracji, nie wszczyna się postępowania w sprawach o przestępstwa i wykroczenia skarbowe.
+§ 5. Jeżeli zwrotu nadpłaty w trybie, o którym mowa w § 4, dokonano nienależnie lub w wysokości wyższej od należnej, w zakresie nadpłaty będącej przedmiotem wniosku nie wszczyna się postępowania w sprawach o przestępstwa i wykroczenia skarbowe.
 
-§ 5a. Zwrotu nadpłaty osobom, które były wspólnikami spółki cywilnej w chwili rozwiązania spółki, dokonuje się w proporcjach wynikających z prawa do udziału w zysku określonego fw umowie spółki. Jeżeli z dołączonej umowy nie wynikają te udziały w zysku, przyjmuje się, że prawa do udziału w zysku są równe.
+§ 5a. Zwrotu nadpłaty osobom, które były wspólnikami spółki cywilnej w chwili rozwiązania spółki, dokonuje się w proporcjach wynikających z prawa do udziału w zysku określonego w umowie spółki. Jeżeli z dołączonej umowy nie wynikają te udziały w zysku, przyjmuje się, że prawa do udziału w zysku są równe.
 
 § 6. Przepisu § 2 nie stosuje się, jeżeli ustawy podatkowe przewidują inny tryb zwrotu podatku.
 
@@ -2614,22 +2571,7 @@ source: pdf
 
 **Art. 76b.**
 
-§ 1. Przepisy art. 76, art. 76a, art. 77b, art. 79 i art. 80 stosuje się odpowiednio do zwrotu podatku. Zaliczenie, o którym mowa w art. 76a § 2 pkt 1, następuje odpowiednio z dniem złożenia deklaracji wykazującej zwrot podatku lub korekty takiej deklaracji albo z dniem wydania decyzji określającej wysokość zwrotu podatku.
-
-§ 1a. Jeżeli odrębne przepisy nie stanowią inaczej, zwrot podatku następuje w terminie:
-
-- **1)** 30 dni od dnia wydania decyzji określającej wysokość zwrotu podatku;
-- **2)** 30 dni od dnia złożenia deklaracji wykazującej zwrot podatku lub korekty takiej deklaracji.
-
-§ 1b. Jeżeli prawidłowość deklaracji wykazującej zwrot podatku lub korekty takiej deklaracji nie budzi wątpliwości, organ podatkowy zwraca podatek bez wydawania decyzji określającej wysokość zwrotu podatku.
-
-§ 1c. Jeżeli odrębne przepisy nie stanowią inaczej, oprocentowanie zwrotu podatku przysługuje od dnia złożenia:
-
-- **1)** wniosku o zwrot podatku, jeżeli podatek nie został zwrócony w terminie 30 dni od dnia wydania decyzji określającej wysokość zwrotu podatku;
-- **2)** deklaracji wykazującej zwrot podatku lub korekty takiej deklaracji, jeżeli podatek nie został zwrócony w terminie 30 dni od dnia jej złożenia;
-- **3)** wniosku o zwrot podatku, jeżeli decyzja określająca wysokość zwrotu podatku nie została wydana w terminie 2 miesięcy od dnia złożenia wniosku o zwrot podatku, chyba że do opóźnienia w wydaniu decyzji przyczynił się podatnik.
-
-§ 1d. Jeżeli odrębne przepisy nie stanowią inaczej, do oprocentowania zwrotu podatku stosuje się odpowiednio przepisy art. 78 § 1 i 2.
+§ 1. Przepisy art. 76, art. 76a, art. 77b, art. 79 i art. 80 stosuje się odpowiednio do zwrotu podatku. Zaliczenie, o którym mowa w art. 76a § 2 pkt 1, następuje odpowiednio z dniem złożenia deklaracji wykazującej zwrot podatku lub korekty takiej deklaracji.
 
 § 2. W przypadku złożenia przez podatnika upoważnienia organu podatkowego na podstawie przepisów o podatku od towarów i usług, zwrot podatku wraz z oprocentowaniem może być przekazany, w całości lub w części, na wskazany rachunek banku lub spółdzielczej kasy oszczędnościowo-kredytowej, jako zabezpieczenie kredytu udzielanego przez ten bank lub przez tę kasę, jeżeli w dniu złożenia deklaracji wykazującej zwrot podatku, w stosunku do podatnika nie jest prowadzone postępowanie mające na celu ustalenie lub określenie wysokości zobowiązań podatkowych.
 
@@ -2648,18 +2590,18 @@ source: pdf
 
 - **1)** 30 dni od dnia wydania nowej decyzji – jeżeli nadpłata powstała w związku z uchyleniem albo stwierdzeniem nieważności decyzji;
 - **2)** 30 dni od dnia wydania decyzji stwierdzającej nadpłatę lub określającej wysokość nadpłaty;
-- **3)** 30 dni od dnia wydania decyzji o zmianie, uchyleniu albo stwierdzeniu nieważności decyzji albo od dnia doręczenia organowi podatkowemu odpisu orzeczenia sądu administracyjnego ze stwierdzeniem jego prawomocności, uchylającego decyzję albo stwierdzającego jej nieważność – jeżeli w związku z uchyleniem albo stwierdzeniem nieważności decyzji nie wystąpi obowiązek wydania nowej decyzji;
+- **3)** 30 dni od dnia wydania decyzji o zmianie, uchyleniu albo stwierdzeniu nieważności decyzji – jeżeli w związku z uchyleniem albo stwierdzeniem nieważności decyzji nie wystąpi obowiązek wydania nowej decyzji;
 - **4)** 30 dni od dnia złożenia wniosku, o którym mowa w art. 74;
 - **4a)** 30 dni od dnia wejścia w życie orzeczenia Trybunału Konstytucyjnego lub publikacji sentencji orzeczenia Trybunału Sprawiedliwości Unii Europejskiej w Dzienniku Urzędowym Unii Europejskiej lub od dnia, w którym uchylono lub zmieniono w całości lub w części akt normatywny, jeżeli wniosek, o którym mowa w art. 74, został złożony przed terminem wejścia w życie orzeczenia Trybunału Konstytucyjnego lub publikacji sentencji orzeczenia Trybunału Sprawiedliwości Unii Europejskiej w Dzienniku Urzędowym Unii Europejskiej;
 - **5)** 3 miesięcy od dnia złożenia zeznania lub deklaracji, o których mowa w art. 73 § 2 pkt 1–3, z zastrzeżeniem pkt 5a i § 2;
 - **5a)** 45 dni od dnia złożenia za pomocą środków komunikacji elektronicznej zeznania, o którym mowa w art. 73 § 2 pkt 1, przez podatników podatku dochodowego od osób fizycznych, z zastrzeżeniem § 2;
-- **6)** 2 miesięcy od dnia złożenia:
-    - **a)** skorygowanej deklaracji, o której mowa w art. 165 § 8a,
-    - **b)** skorygowanej deklaracji wraz z umową spółki – w przypadku, o którym mowa w art. 81 § 1a – lecz niewcześniej niż w terminie 3 miesięcy od dnia złożenia zeznania lub deklaracji, o których mowa w art. 73 § 2, albo 45 dni od dnia złożenia za pomocą środków komunikacji elektronicznej zeznania, o którym mowa w art. 73 § 2 pkt 1, przez podatników podatku dochodowego od osób fizycznych;
+- **6)** 2 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty wraz ze:
+    - **a)** skorygowanym zeznaniem (deklaracją) – w przypadkach, o których mowa w art. 75 § 3,
+    - **b)** skorygowanym zeznaniem (deklaracją) i z umową spółki aktualną na dzień rozwiązania spółki – w przypadku, o którym mowa w art. 75 § 3a – lecz niewcześniej niż w terminie 3 miesięcy od dnia złożenia zeznania lub deklaracji, o których mowa w art. 73 § 2, albo 45 dni od dnia złożenia za pomocą środków komunikacji elektronicznej zeznania, o którym mowa w art. 73 § 2 pkt 1, przez podatników podatku dochodowego od osób fizycznych.
 
 - **7)** (uchylony)
 
-§ 2. Nadpłata wynikająca ze skorygowanej deklaracji złożonej do czasu upływu terminu do jej złożenia podlega zwrotowi w terminie:
+§ 2. Nadpłata wynikająca ze skorygowanej deklaracji podlega zwrotowi w terminie:
 
 - **1)** 45 dni od dnia jej skorygowania – w przypadku skorygowania za pomocą środków komunikacji elektronicznej zeznania, o którym mowa w art. 73 § 2 pkt 1, przez podatnika podatku dochodowego od osób fizycznych;
 - **2)** 3 miesięcy od dnia upływu terminu do wniesienia sprzeciwu, o którym mowa w art. 274 § 3 – w przypadku skorygowania zeznania w trybie określonym w art. 274 § 1 pkt 1;
@@ -2668,7 +2610,7 @@ source: pdf
 § 2a. W przypadku, o którym mowa w art. 119g § 1 pkt 3, nadpłata podlega zwrotowi w terminie:
 
 - **1)** 6 miesięcy od dnia wszczęcia lub przejęcia tych postępowań;
-- **2)** 3 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty albo skorygowanej deklaracji, o której mowa w art. 165 § 8a – w przypadku tych postępowań podatkowych, co do których złożono wniosek o ich przejęcie, o którym mowa w art. 119g § 1.
+- **2)** 3 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty – w przypadku tych postępowań podatkowych, co do których złożono wniosek o ich przejęcie, o którym mowa w art. 119g § 1.
 
 § 3. (uchylony)
 
@@ -2718,22 +2660,19 @@ source: pdf
 
 § 3. Oprocentowanie przysługuje:
 
-- **1)** w przypadkach przewidzianych w art. 77 § 1 pkt 1 i 3 – od dnia powstania nadpłaty, a jeżeli organ podatkowy nie przyczynił się do powstania przesłanki zmiany albo uchylenia decyzji, a nadpłata nie została zwrócona w terminie – odpowiednio od dnia wydania decyzji o zmianie albo uchyleniu decyzji albo od dnia wydania orzeczenia sądu administracyjnego o uchyleniu decyzji albo stwierdzeniu jej nieważności;
+- **1)** w przypadkach przewidzianych w art. 77 § 1 pkt 1 i 3 – od dnia powstania nadpłaty, a jeżeli organ podatkowy nie przyczynił się do powstania przesłanki zmiany lub uchylenia decyzji, a nadpłata nie została zwrócona w terminie – od dnia wydania decyzji o zmianie lub uchyleniu decyzji;
 - **2)** (uchylony)
-- **3)** w przypadkach przewidzianych w art. 77 § 1 pkt 2:
-    - **a)** od dnia złożenia wniosku o stwierdzenie nadpłaty albo skorygowanej deklaracji, o której mowa w art. 165 § 8a: – jeżeli nadpłata nie została zwrócona w terminie 30 dni od dnia wydania decyzji stwierdzającej nadpłatę, – jeżeli decyzja stwierdzająca nadpłatę nie została wydana w terminie 2 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty albo skorygowanej deklaracji, o której mowa w art. 165 § 8a, chyba że do opóźnienia w wydaniu decyzji przyczynił się podatnik, płatnik lub inkasent,
-    - **b)** od dnia powstania nadpłaty, jeżeli nadpłata powstała w wyniku zastosowania się do interpretacji indywidualnej, która następnie została zmieniona, której wygaśnięcie stwierdzono albo która została uchylona prawomocnym orzeczeniem sądu administracyjnego;
+- **3)** w przypadkach przewidzianych w art. 77 § 1 pkt 2 i pkt 6 – od dnia złożenia wniosku o stwierdzenie nadpłaty wraz ze skorygowanym zeznaniem (deklaracją):
+    - **a)** jeżeli nadpłata nie została zwrócona w terminie 30 dni od dnia wydania decyzji stwierdzającej nadpłatę,
+    - **b)** jeżeli decyzja stwierdzająca nadpłatę nie została wydana w terminie 2 miesięcy od dnia złożenia wniosku o stwierdzenie nadpłaty, chyba że do opóźnienia w wydaniu decyzji przyczynił się podatnik, płatnik lub inkasent,
+    - **c)** jeżeli nadpłata nie została zwrócona w terminie, o którym mowa w art. 77 § 1 pkt 6, chyba że do opóźnienia w zwrocie nadpłaty przyczynił się podatnik, płatnik lub inkasent;
 
 - **3a)** w przypadkach przewidzianych w art. 77 § 1 pkt 4 i 4a – od dnia powstania nadpłaty;
-- **3b)** w przypadkach przewidzianych w art. 77 § 1 pkt 6:
-    - **a)** od dnia złożenia skorygowanej deklaracji, jeżeli nadpłata nie została zwrócona w terminie, o którym mowa w tym przepisie, chyba że do opóźnienia w zwrocie nadpłaty przyczynił się podatnik, płatnik lub inkasent,
-    - **b)** od dnia powstania nadpłaty, jeżeli nadpłata powstała w wyniku zastosowania się do interpretacji indywidualnej, która następnie została zmieniona, której wygaśnięcie stwierdzono albo która została uchylona prawomocnym orzeczeniem sądu administracyjnego;
-
 - **4)** w przypadku przewidzianym w art. 77 § 1 pkt 5 i § 2 pkt 2 i 3 – od dnia powstania nadpłaty, jeżeli nadpłata nie została zwrócona w terminie 3 miesięcy od dnia złożenia zeznania lub deklaracji, o których mowa w art. 73 § 2 pkt 1–3, lub od dnia skorygowania zeznania lub deklaracji w trybie art. 274 lub art. 274a;
 - **4a)** w przypadkach przewidzianych w art. 77 § 1 pkt 5a i § 2 pkt 1 – od dnia powstania nadpłaty, jeżeli nadpłata nie została zwrócona w terminie 45 dni od dnia złożenia zeznania, o którym mowa w art. 73 § 2 pkt 1, lub od dnia skorygowania zeznania w trybie art. 274 lub art. 274a;
 - **5)** (uchylony)
 - **6)** w przypadku przewidzianym w art. 77 § 2a pkt 1 – od dnia wszczęcia lub przejęcia postępowań określonych w art. 119g § 1 pkt 3, jeżeli decyzja stwierdzająca nadpłatę nie została wydana albo nadpłata nie została zwrócona w terminie, o którym mowa w tym przepisie, chyba że do opóźnienia w wydaniu decyzji albo zwrocie nadpłaty przyczynił się podatnik, płatnik lub inkasent;
-- **7)** w przypadku przewidzianym w art. 77 § 2a pkt 2: a) od dnia złożenia wniosku o stwierdzenie nadpłaty albo korekty deklaracji, jeżeli nadpłata nie została zwrócona w terminie, o którym mowa w tym przepisie, chyba że do opóźnienia w zwrocie nadpłaty przyczynił się podatnik, płatnik lub inkasent, b) od dnia powstania nadpłaty, jeżeli nadpłata powstała w wyniku zastosowania się do interpretacji indywidualnej, która następnie została zmieniona, której wygaśnięcie stwierdzono albo która została uchylona prawomocnym orzeczeniem sądu administracyjnego.
+- **7)** w przypadku przewidzianym w art. 77 § 2a pkt 2 – od dnia złożenia wniosku o stwierdzenie nadpłaty, jeżeli nadpłata nie została zwrócona w terminie, o którym mowa w tym przepisie, chyba że do opóźnienia w zwrocie nadpłaty przyczynił się podatnik, płatnik lub inkasent.
 
 § 4. Oprocentowanie z tytułu nadpłaty przysługuje do dnia zwrotu nadpłaty, zaliczenia jej na poczet zaległych lub bieżących zobowiązań podatkowych lub dnia złożenia wniosku o zaliczenie nadpłaty na poczet przyszłych zobowiązań podatkowych.
 
@@ -2745,9 +2684,11 @@ source: pdf
 
 § 1. Postępowanie w sprawie stwierdzenia nadpłaty nie może zostać wszczęte w czasie trwania postępowania podatkowego, kontroli podatkowej lub kontroli celno-skarbowej – w zakresie zobowiązań podatkowych, których dotyczy postępowanie lub kontrola. W razie wszczęcia z urzędu postępowania podatkowego w sprawie, w której został złożony wniosek o stwierdzenie nadpłaty, żądanie zawarte we wniosku o stwierdzenie nadpłaty podlega rozpatrzeniu w tym postępowaniu.
 
-§ 2. Prawo do złożenia wniosku o stwierdzenie nadpłaty oraz wniosku o zwrot nadpłaty wygasa po upływie terminu przedawnienia zobowiązania podatkowego, chyba że ustawy podatkowe przewidują inny tryb zwrotu podatku. 3. Decyzję w sprawie stwierdzenia nadpłaty na wniosek złożony przed upływem terminu przedawnienia albo w związku ze skorygowaną deklaracją, o której mowa w art. 165 § 8a, złożoną przed upływem terminu przedawnienia, można wydać także po upływie tego terminu.
+§ 2. Prawo do złożenia wniosku o stwierdzenie nadpłaty oraz wniosku o zwrot nadpłaty wygasa po upływie terminu przedawnienia zobowiązania podatkowego, chyba że ustawy podatkowe przewidują inny tryb zwrotu podatku.
 
-§ 4. Wniosek o stwierdzenie nadpłaty albo skorygowaną deklarację, o której mowa w art. 165 § 8a, można złożyć po upływie terminu przedawnienia, jeżeli istnienie nadpłaty wynika z wprowadzenia w życie rozstrzygnięcia zapadłego w ramach procedury rozstrzygania sporów dotyczących podwójnego opodatkowania w przypadkach, o których mowa w:
+§ 3. Decyzję w sprawie stwierdzenia nadpłaty na wniosek złożony przed upływem terminu przedawnienia można wydać także po upływie tego terminu.
+
+§ 4. Wniosek o stwierdzenie nadpłaty można złożyć po upływie terminu przedawnienia, jeżeli istnienie nadpłaty wynika z wprowadzenia w życie rozstrzygnięcia zapadłego w ramach procedury rozstrzygania sporów dotyczących podwójnego opodatkowania w przypadkach, o których mowa w:
 
 - **1)** dziale II rozdziale 2 ustawy z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych lub
 - **2)** umowie o unikaniu podwójnego opodatkowania lub innej ratyfikowanej umowie międzynarodowej, której stroną jest Rzeczpospolita Polska, jeżeli umowa ta przewiduje możliwość wprowadzenia w życie rozstrzygnięcia po upływie terminu przedawnienia – przy czym przepis § 3 stosuje się odpowiednio.
@@ -2758,10 +2699,7 @@ source: pdf
 
 § 2. Po upływie terminu określonego w § 1 wygasa również prawo do złożenia wniosku o zaliczenie nadpłaty na poczet przyszłych zobowiązań podatkowych oraz możliwość zaliczenia nadpłaty na poczet zaległych oraz bieżących zobowiązań podatkowych.
 
-§ 3. Bieg terminu do zwrotu nadpłaty przerywa złożenie:
-
-- **1)** wniosku o stwierdzenie nadpłaty, zwrot nadpłaty lub zaliczenie jej na poczet przyszłych zobowiązań podatkowych;
-- **2)** skorygowanej deklaracji, o której mowa w art. 165 § 8a.
+§ 3. Złożenie wniosku o stwierdzenie nadpłaty, zwrot nadpłaty lub zaliczenie jej na poczet przyszłych zobowiązań podatkowych przerywa bieg terminu do zwrotu nadpłaty.
 
 #### Rozdział 9a Podpisywanie deklaracji
 
@@ -2791,18 +2729,9 @@ source: pdf
 
 § 1. Jeżeli odrębne przepisy nie stanowią inaczej, podatnicy, płatnicy i inkasenci mogą skorygować uprzednio złożoną deklarację.
 
-§ 1a. Osoba, która była wspólnikiem spółki cywilnej w momencie rozwiązania spółki, może skorygować uprzednio złożoną przez spółkę deklarację, wykazując nadpłatę. Równocześnie ze skorygowaną deklaracją należy złożyć umowę spółki aktualną na dzień rozwiązania spółki.
-
-§ 1b. Przepis § 1a zdanie pierwsze stosuje się odpowiednio do:
-
-- **1)** spółek, które tworzyły podatkową grupę kapitałową w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w momencie utraty przez tę grupę statusu podatnika, w zakresie zobowiązań tej grupy;
-- **2)** przedstawiciela grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, po utracie przez tę grupę statusu podatnika.
+§ 1a. Osoba, która była wspólnikiem spółki cywilnej w chwili rozwiązania spółki, może skorygować uprzednio złożoną deklarację w zakresie wskazanym w art. 75 § 3a.
 
 § 2. Skorygowanie deklaracji następuje przez złożenie korygującej deklaracji.
-
-§ 2a. Podmiot uprawniony do skorygowania deklaracji może przedstawić pisemne uzasadnienie przyczyn korekty.
-
-§ 2b. Korektę deklaracji, z której wynika nadpłata w wysokości większej niż 10 000 zł, składa się wraz z pisemnym uzasadnieniem przyczyn korekty.
 
 § 3. (uchylony)
 
@@ -2834,7 +2763,7 @@ source: pdf
 
 § 2. Korekta złożona w przypadku, o którym mowa w § 1 pkt 1, nie wywołuje skutków prawnych. Organ podatkowy zawiadamia na piśmie składającego korektę o jej bezskuteczności.
 
-§ 2a. Skorygowana deklaracja nie wywołuje skutków prawnych w razie odmowy stwierdzenia nadpłaty w całości albo w części. W uzasadnieniu wydanej decyzji organ podatkowy wskazuje bezskuteczność takiej korekty.
+§ 2a. Korekta złożona wraz z wnioskiem o stwierdzenie nadpłaty nie wywołuje skutków prawnych w razie odmowy stwierdzenia nadpłaty w całości lub w części oraz w razie umorzenia postępowania w związku z wycofaniem wniosku lub w przypadku, o którym mowa w art. 201 § 5. W uzasadnieniu wydanej decyzji organ podatkowy wskazuje bezskuteczność takiej korekty.
 
 § 3. (uchylony)
 
@@ -2946,133 +2875,150 @@ source: pdf
 
 **Art. 86a.**
 
-§ 1. Przepisy niniejszego rozdziału mają zastosowanie do uzgodnień dotyczących podatków, z wyłączeniem podatku od wartości dodanej, w tym podatku od towarów i usług, oraz podatku akcyzowego.
+§ 1. Ilekroć w niniejszym rozdziale jest mowa o:
 
-§ 2. Ilekroć w niniejszym rozdziale jest mowa o:
+- **1)** innej szczególnej cesze rozpoznawczej – rozumie się przez to właściwość uzgodnienia polegającą na tym, że spełniony jest co najmniej jeden z poniższych warunków:
+    - **a)** wpływ na część odroczoną podatku dochodowego lub aktywa albo rezerwy z tytułu podatku odroczonego, wynikający lub oczekiwany w związku z wykonaniem uzgodnienia u korzystającego jest istotny dla danej jednostki w rozumieniu przepisów o rachunkowości oraz przekracza w trakcie roku kalendarzowego kwotę 5 000 000 zł,
+    - **b)** płatnik podatku dochodowego byłby zobowiązany do pobrania podatku przekraczającego w trakcie roku kalendarzowego kwotę 5 000 000 zł, jeżeli w odniesieniu do wypłat należności wynikających lub oczekiwanych w związku z wykonaniem uzgodnienia nie miałyby zastosowania właściwe umowy o unikaniu podwójnego opodatkowania lub zwolnienia podatkowe,
+    - **c)** dochody (przychody) podatnika, o którym mowa w art. 3 ust. 2a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub art. 3 ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, wynikające lub oczekiwane w związku z wykonaniem uzgodnienia, przekraczają łącznie w trakcie roku kalendarzowego kwotę 25 000 000 zł,
+    - **d)** różnica pomiędzy polskim podatkiem dochodowym, który byłby należny w związku z wykonaniem uzgodnienia od korzystającego nieposiadającego siedziby, zarządu ani miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej, gdyby był on podatnikiem, o którym mowa w art. 3 ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub art. 3 ust. 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, a podlegającym faktycznej zapłacie podatkiem dochodowym w państwie siedziby, zarządu lub miejsca zamieszkania korzystającego w związku z wykonaniem uzgodnienia, przekracza łącznie w trakcie roku kalendarzowego kwotę 5 000 000 zł;
 
-- **1)** cesze rozpoznawczej – rozumie się przez to typową właściwość lub typowy element uzgodnienia wymienione w pkt 8 i 15, które wskazują na potencjalne ryzyko wystąpienia unikania opodatkowania;
-- **2)** czynnościach wspomagających – rozumie się przez to udzielenie pomocy, wsparcia lub porad dotyczących opracowywania, wprowadzenia do obrotu, organizowania, udostępnienia do wdrożenia lub nadzorowania wdrożenia schematu podatkowego;
-- **3)** instytucji finansowej – rozumie się przez to instytucję finansową w rozumieniu art. 24 ust. 1 pkt 8 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami lub instytucję finansową w rozumieniu art. 1 ust. 1 lit. g umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r. (Dz. U. z 2015 r. poz. 1647 oraz z 2017 r. poz. 158);
-- **4)** korzystającym – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, której jest udostępniany lub u której jest wdrażany schemat podatkowy, lub która jest gotowa do wdrożenia schematu podatkowego lub dokonała pierwszej czynności służącej wdrożeniu takiego schematu podatkowego;
-- **5)** kryterium głównej korzyści – rozumie się przez to spełnienie warunku polegającego na tym, że głównym efektem lub jednym z głównych efektów, które na podstawie istniejących okoliczności oraz faktów dany podmiot może spodziewać się osiągnąć dzięki wdrożeniu uzgodnienia, jest korzyść podatkowa;
-- **6)** NSP – rozumie się przez to numer schematu podatkowego;
-- **7)** NZSPT – rozumie się przez to numer zgłoszenia nadawany schematowi podatkowemu przez Szefa Krajowej Administracji Skarbowej w celu automatycznej wymiany informacji o schematach podatkowych;
-- **8)** ogólnej cesze rozpoznawczej – rozumie się przez to właściwość uzgodnienia polegającą na tym, że wraz ze spełnieniem kryterium głównej korzyści jest spełniony co najmniej jeden z następujących warunków:
-    - **a)** korzystający lub uczestnik uzgodnienia zobowiązali się do zachowania poufności poprzez nieujawnianie innym promotorom lub organom podatkowym sposobu, w jaki uzgodnienie pozwala na uzyskanie korzyści podatkowej,
-    - **b)** promotor jest uprawniony do otrzymania wynagrodzenia, którego wysokość uzależniona jest od wysokości korzyści podatkowej wynikającej z uzgodnienia,
-    - **c)** promotor jest uprawniony do otrzymania wynagrodzenia uzależnionego od uzyskania korzyści podatkowej wynikającej z uzgodnienia lub zobowiązał się do zwrotu wynagrodzenia albo jego części, w przypadku gdy korzyść podatkowa nie powstanie albo powstanie w wysokości niższej, niż zakładano,
-    - **d)** dokonywane w ramach uzgodnienia czynności opierają się na znacznie ujednoliconej dokumentacji albo przyjmują znacznie ujednoliconą formę, które nie wymagają istotnych zmian w celu wdrożenia uzgodnienia u więcej niż jednego korzystającego,
-    - **e)** podejmowane są celowe czynności dotyczące nabycia spółki lub przedsiębiorstwa przynoszących straty, zaprzestania głównej działalności takiej spółki lub takiego przedsiębiorstwa i wykorzystywania strat takiej spółki lub takiego przedsiębiorstwa w celu zmniejszenia zobowiązań podatkowych, w tym poprzez przeniesienie tych strat do podmiotu na terytorium innego państwa lub przyspieszenie wykorzystania tych strat,
-    - **f)** dochodzi do zmiany kwalifikacji dochodów (przychodów) do innego źródła dochodów (przychodów), której skutkiem jest faktycznie niższe opodatkowanie, zwolnienie lub wyłączenie z opodatkowania,
-    - **g)** czynności prowadzą do okrężnego obiegu środków pieniężnych poprzez zaangażowanie podmiotów pośredniczących niepełniących istotnych funkcji gospodarczych lub do działań, które wzajemnie się znoszą lub kompensują lub prowadzą do uzyskania stanu identycznego lub zbliżonego do stanu istniejącego przed dokonaniem tych czynności albo mają inne podobne funkcje,
-    - **h)** uzgodnienie obejmuje podlegające zaliczeniu do kosztów uzyskania przychodów transgraniczne płatności pomiędzy podmiotami powiązanymi w przypadku, gdy: – odbiorca płatności jest rezydentem do celów podatkowych w jurysdykcji, w której nie pobiera się podatku od osób prawnych lub pobiera podatek od osób prawnych według stawki zerowej albo niewiększej niż 1 %, lub – płatności te są objęte całkowitym zwolnieniem z podatku w jurysdykcji, w której odbiorca jest rezydentem do celów podatkowych, lub – płatności te są objęte preferencyjnymi zasadami opodatkowania w jurysdykcji, w której odbiorca jest rezydentem do celów podatkowych;
+- **2)** instytucji finansowej – oznacza to instytucję finansową w rozumieniu art. 24 ust. 1 pkt 8 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz.
+- **347)** lub instytucję finansową w rozumieniu art. 1 ust. 1 lit. g umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r. (Dz. U. z 2015 r. poz. 1647 oraz z 2017 r. poz. 158);
+- **3)** korzystającym – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, której udostępniane jest lub u której wdrażane jest uzgodnienie, lub która jest przygotowana do wdrożenia uzgodnienia lub dokonała czynności służącej wdrożeniu takiego uzgodnienia;
+- **4)** korzyści podatkowej – rozumie się przez to korzyść podatkową w rozumieniu art. 3 pkt 18 lub:
+    - **a)** podwyższenie kwoty nadwyżki podatku naliczonego nad należnym, w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, do przeniesienia na następny okres rozliczeniowy,
+    - **b)** niepowstanie obowiązku lub odsunięcie w czasie powstania obowiązku sporządzania i przekazywania informacji podatkowych, w tym informacji o schematach podatkowych;
 
-- **9)** osobie kontrolującej – rozumie się przez to beneficjenta rzeczywistego w rozumieniu przepisów ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
-- **10)** podmiocie powiązanym – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej powiązaną z innym podmiotem poprzez co najmniej jeden z następujących sposobów:
-    - **a)** osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej uczestniczy w zarządzaniu innym podmiotem i wywiera znaczący wpływ w rozumieniu art. 11a ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych oraz art. 23m ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych na podmiot zarządzany,
+- **5)** NSP – rozumie się przez to numer schematu podatkowego;
+- **5a)** NZSPT – rozumie się przez to numer zgłoszenia schematu podatkowego transgranicznego nadawany przez Szefa Krajowej Administracji Skarbowej w celu automatycznej wymiany informacji o schematach podatkowych transgranicznych;
+- **6)** ogólnej cesze rozpoznawczej – rozumie się przez to właściwość uzgodnienia polegającą na tym, że spełniony jest co najmniej jeden z poniższych warunków:
+    - **a)** promotor lub korzystający zobowiązali się do zachowania w poufności wobec osób trzecich, w szczególności wobec innych korzystających, promotorów lub organów podatkowych, sposobu, w jaki uzgodnienie pozwala na uzyskanie korzyści podatkowej,
+    - **b)** promotor uprawniony jest do otrzymania wynagrodzenia, którego wysokość uzależniona jest od wysokości korzyści podatkowej wynikającej z uzgodnienia,
+    - **c)** promotor uprawniony jest do otrzymania wynagrodzenia uzależnionego od uzyskania korzyści podatkowej wynikającej z uzgodnienia lub zobowiązał się do zwrotu wynagrodzenia lub jego części, w przypadku gdy korzyść podatkowa nie powstanie lub powstanie w wysokości niższej, niż zakładano,
+    - **d)** dokonywane w ramach uzgodnienia czynności opierają się na znacznie ujednoliconej dokumentacji albo przyjmują znacznie ujednoliconą formę, które nie wymagają istotnych zmian w celu wdrożenia schematu u więcej niż jednego korzystającego,
+    - **e)** podejmowane są celowe czynności dotyczące nabycia spółki przynoszącej straty, zaprzestania głównej działalności takiej spółki i wykorzystywania strat takiej spółki w celu zmniejszenia zobowiązań podatkowych, w tym poprzez przeniesienie tych strat do podmiotu na terytorium innego państwa lub przyspieszenie wykorzystania tych strat,
+    - **f)** dochodzi do zmiany kwalifikacji dochodów (przychodów) do innego źródła dochodów (przychodów) lub zmiany zasad opodatkowania, których skutkiem jest faktycznie niższe opodatkowanie, zwolnienie lub wyłączenie z opodatkowania,
+    - **g)** czynności prowadzą do okrężnego obiegu środków pieniężnych poprzez zaangażowanie podmiotów pośredniczących niepełniących istotnych funkcji gospodarczych, lub działań, które wzajemnie się znoszą lub kompensują lub prowadzą do uzyskania stanu identycznego lub zbliżonego do stanu istniejącego przed dokonaniem tych czynności albo mają inne podobne cechy,
+    - **h)** obejmuje ono podlegające zaliczeniu do kosztów uzyskania przychodów transgraniczne płatności pomiędzy podmiotami powiązanymi, a w państwie miejsca zamieszkania, siedziby lub zarządu odbiorcy: – nie nakłada się podatku dochodowego od osób prawnych lub pobiera się podatek dochodowy od osób prawnych według stawki zerowej lub stawki mniejszej niż 5 %, – płatności te korzystają z całkowitego zwolnienia lub objęte są preferencyjnymi zasadami opodatkowania,
+    - **i)** korzystający zobowiązał się, że w przypadku wdrożenia uzgodnienia będzie współpracował z promotorem, który udostępnił uzgodnienie, albo zapłaci promotorowi wynagrodzenie lub odszkodowanie,
+    - **j)** promotor lub korzystający faktycznie respektują co najmniej jedno z zobowiązań wskazanych w lit. b i c,
+    - **k)** na podstawie istniejących okoliczności należy przyjąć, że rozsądnie działający promotor lub korzystający, do których nie stosowałyby się obowiązki przewidziane w przepisach niniejszego rozdziału, chcieliby, żeby co najmniej jedno ze zobowiązań wskazanych w lit. a–c było faktycznie respektowane;
+
+- **6a)** osobie kontrolującej – rozumie się przez to beneficjenta rzeczywistego, o którym mowa w art. 2 ust. 2 pkt 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
+- **7)** podmiocie powiązanym – rozumie się przez to podmiot powiązany z innym podmiotem poprzez co najmniej jeden ze sposobów określonych poniżej:
+    - **a)** osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej uczestniczy w zarządzaniu innym podmiotem i wywiera znaczący wpływ na podmiot zarządzany,
     - **b)** osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej uczestniczy w sprawowaniu kontroli nad innym podmiotem poprzez udział kapitałowy, który uprawnia do ponad 25 % praw głosu,
     - **c)** osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej posiada bezpośrednio lub pośrednio udział w kapitale innego podmiotu w wysokości ponad 25 % kapitału, przy czym wysokość udziału pośredniego ustala się, mnożąc wysokość udziału na kolejnych poziomach, oraz uznaje się, że osoba posiadająca ponad 50 % praw głosu posiada 100 % tych praw,
     - **d)** osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej jest uprawniona do co najmniej 25 % zysków innego podmiotu;
 
-- **11)** promotorze – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, która:
-    - **a)** opracowuje, wdraża lub udostępnia do wdrożenia schemat podatkowy, organizuje wdrożenie lub zarządza wdrażaniem schematu podatkowego i spełnia co najmniej jeden z następujących warunków dodatkowych: – jest rezydentem do celów podatkowych w państwie członkowskim Unii Europejskiej lub – posiada stały zakład w państwie członkowskim Unii Europejskiej, za którego pośrednictwem są świadczone usługi dotyczące uzgodnienia, lub – jest zarejestrowana w państwie członkowskim Unii Europejskiej lub podlega przepisom prawa państwa członkowskiego Unii Europejskiej, lub – jest zarejestrowana w stowarzyszeniu zawodowym związanym z usługami prawnymi, podatkowymi lub doradczymi w państwie członkowskim Unii Europejskiej, albo
-    - **b)** przy zachowaniu staranności ogólnie wymaganej w dokonywanych czynnościach, przy uwzględnieniu zawodowego charakteru działalności, obszaru specjalizacji oraz przedmiotu wykonywanych czynności, zdaje sobie sprawę lub powinna zdawać sobie sprawę, że podjęła się wobec schematu podatkowego, bezpośrednio lub za pośrednictwem innych osób, czynności wspomagających, i spełnia co najmniej jeden z warunków dodatkowych wymienionych w lit. a;
+- **8)** promotorze – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, w szczególności doradcę podatkowego, adwokata, radcę prawnego, pracownika banku lub innej instytucji finansowej doradzającego klientom, również w przypadku gdy podmiot ten nie posiada miejsca zamieszkania, siedziby ani zarządu na terytorium kraju, która opracowuje, oferuje, udostępnia lub wdraża uzgodnienie lub zarządza wdrażaniem uzgodnienia;
+- **9)** rachunku finansowym – oznacza to rachunek finansowy w rozumieniu art. 24 ust. 1 pkt 38 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami lub rachunek finansowy w rozumieniu art. 1 ust. 1 lit. s umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r.;
+- **10)** schemacie podatkowym – rozumie się przez to uzgodnienie, które:
+    - **a)** spełnia kryterium głównej korzyści oraz posiada ogólną cechę rozpoznawczą,
+    - **b)** posiada szczególną cechę rozpoznawczą, lub
+    - **c)** posiada inną szczególną cechę rozpoznawczą;
 
-- **12)** rachunku finansowym – rozumie się przez to rachunek finansowy w rozumieniu art. 24 ust. 1 pkt 38 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami lub rachunek finansowy w rozumieniu art. 1 ust. 1 lit. s umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r.;
-- **13)** schemacie podatkowym – rozumie się przez to podlegające zgłoszeniu uzgodnienie transgraniczne, posiadające ogólną cechę rozpoznawczą lub szczególną cechę rozpoznawczą, które dotyczy więcej niż jednego państwa członkowskiego Unii Europejskiej albo państwa członkowskiego Unii Europejskiej i państwa trzeciego, jeżeli jest spełniony co najmniej jeden z następujących warunków:
-    - **a)** nie wszyscy uczestnicy uzgodnienia mają miejsce zamieszkania, siedzibę lub zarząd na terytorium tego samego państwa,
-    - **b)** co najmniej jeden uczestnik uzgodnienia ma miejsce zamieszkania, siedzibę lub zarząd na terytorium więcej niż jednego państwa,
-    - **c)** co najmniej jeden uczestnik uzgodnienia prowadzi działalność na terytorium innego państwa za pośrednictwem zagranicznego zakładu w tym państwie, a uzgodnienie stanowi część albo całość działalności gospodarczej tego zagranicznego zakładu,
-    - **d)** co najmniej jeden uczestnik uzgodnienia prowadzi działalność na terytorium innego państwa, nie mając miejsca zamieszkania ani siedziby na terytorium tego państwa oraz nie posiadając zagranicznego zakładu na terytorium tego państwa,
-    - **e)** uzgodnienie może mieć wpływ na automatyczną wymianę informacji, o której mowa w dziale III ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami, lub na wskazanie beneficjenta rzeczywistego w rozumieniu przepisów ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
+- **11)** schemacie podatkowym standaryzowanym – rozumie się przez to schemat podatkowy możliwy do wdrożenia lub udostępnienia u więcej niż jednego korzystającego bez konieczności zmiany jego istotnych założeń, w szczególności dotyczących rodzaju czynności podejmowanych lub planowanych w ramach schematu podatkowego;
+- **12)** schemacie podatkowym transgranicznym – rozumie się przez to uzgodnienie, które spełnia kryterium transgraniczne oraz:
+    - **a)** spełnia kryterium głównej korzyści oraz posiada którąkolwiek z ogólnych cech rozpoznawczych, o których mowa w pkt 6 lit. a–h, lub
+    - **b)** posiada szczególną cechę rozpoznawczą;
 
-- **14)** schemacie podatkowym standaryzowanym – rozumie się przez to schemat podatkowy możliwy do udostępnienia więcej niż jednemu korzystającemu lub wdrożenia u więcej niż jednego korzystającego, bez konieczności zmiany jego istotnych założeń, w szczególności dotyczących rodzaju czynności podejmowanych lub planowanych w ramach uzgodnienia;
-- **15)** szczególnej cesze rozpoznawczej – rozumie się przez to właściwość uzgodnienia polegającą na tym, że jest spełniony co najmniej jeden z następujących warunków:
-    - **a)** uzgodnienie obejmuje podlegające zaliczeniu do kosztów uzyskania przychodów transgraniczne płatności pomiędzy podmiotami powiązanymi, jeżeli odbiorca płatności nie ma miejsca zamieszkania, siedziby ani zarządu w żadnym z państw,
-    - **b)** uzgodnienie obejmuje podlegające zaliczeniu do kosztów uzyskania przychodów transgraniczne płatności pomiędzy podmiotami powiązanymi, jeżeli odbiorca płatności ma miejsce zamieszkania, siedzibę lub zarząd w kraju lub na terytorium określonym w przepisach wydanych na podstawie art. 23v ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub art. 11j ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych lub unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, ogłaszanym zgodnie z § 8,
-    - **c)** w odniesieniu do tego samego środka trwałego lub tej samej wartości niematerialnej i prawnej dokonywane są odpisy amortyzacyjne w więcej niż jednym państwie,
-    - **d)** w ramach uzgodnienia ten sam dochód lub majątek korzysta z ulg lub zwolnień mających na celu unikanie podwójnego opodatkowania w więcej niż jednym państwie,
-    - **e)** uzgodnienie obejmuje przeniesienie aktywów, w ramach którego określone dla celów podatkowych wynagrodzenie z tego tytułu różni się co najmniej o 25 % pomiędzy systemami podatkowymi właściwymi dla stron uzgodnienia,
-    - **f)** uzgodnienie może skutkować obejściem obowiązku raportowania wynikającego z ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami lub równoważnych przepisów, umów lub porozumień w zakresie automatycznej wymiany informacji o rachunkach finansowych, włączając umowy lub porozumienia z państwami trzecimi lub wykorzystywać brak równoważnych przepisów, umów lub porozumień, lub ich niewłaściwe wdrożenie, przy czym takie uzgodnienie obejmuje: – wykorzystywanie rachunku, produktu lub inwestycji, które nie są rachunkami finansowymi, lecz posiadają cechy rachunku finansowego, lub – przeniesienie rachunku finansowego lub aktywów do innych państw lub wykorzystanie regulacji prawnych innych państw – w przypadku gdy te państwa nie mają podstawy prawnej do automatycznej wymiany informacji z państwem rezydencji posiadacza rachunku, lub – przekwalifikowanie dochodu lub majątku na produkty lub płatności, które nie podlegają automatycznej wymianie informacji o rachunkach finansowych, lub – przeniesienie lub przekwalifikowanie instytucji finansowej, rachunku finansowego lub znajdujących się w nich aktywów na instytucję finansową, rachunek finansowy lub aktywa, które nie podlegają obowiązkowi raportowania w ramach automatycznej wymiany informacji o rachunkach finansowych, lub – wykorzystywanie podmiotów, porozumień umownych lub struktur, które prowadzą lub których celem jest doprowadzenie do braku raportowania o przynajmniej jednym posiadaczu rachunku lub przynajmniej jednej osobie kontrolującej w ramach automatycznej wymiany informacji o rachunkach finansowych, lub – wykorzystywanie państw, których procedury należytej staranności stosowane przez instytucje finansowe w celu wywiązania się z obowiązku raportowania informacji o rachunkach finansowych są nieskuteczne lub niedoskonałe, w tym: – – państw z nieadekwatnymi lub nieefektywnymi systemami egzekwowania przepisów dotyczących przeciwdziałania praniu pieniędzy lub – – państw posiadających nieefektywne przepisy dotyczące przejrzystości w odniesieniu do osób prawnych, jednostek organizacyjnych niemających osobowości prawnej lub porozumień prawnych,
-    - **g)** występuje nieprzejrzysta struktura własności prawnej lub trudny do ustalenia jest beneficjent rzeczywisty w rozumieniu przepisów ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu ze względu na wykorzystanie osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych: – które nie prowadzą znaczącej działalności gospodarczej z wykorzystaniem wykwalifikowanego personelu, lokalu oraz wyposażenia wykorzystywanego w prowadzonej działalności gospodarczej oraz – które znajdują się, są zarejestrowane, zarządzane, kontrolowane lub założone w państwie lub na terytorium innym niż państwo lub terytorium miejsca zamieszkania, siedziby lub zarządu beneficjenta rzeczywistego aktywów będących w posiadaniu takich osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych, oraz – jeżeli nie można wskazać beneficjenta rzeczywistego osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych,
-    - **h)** uzgodnienie wykorzystuje wprowadzone jednostronnie w danym państwie uproszczenie w stosowaniu przepisów związanych z ustalaniem cen transferowych, przy czym nie uznaje się za uproszczenie wprowadzone jednostronnie uproszczenia, które wynika bezpośrednio z Wytycznych Organizacji Współpracy Gospodarczej i Rozwoju w sprawie cen transferowych dla przedsiębiorstw wielonarodowych oraz administracji podatkowych, a także innych międzynarodowych regulacji, wytycznych lub rekomendacji w zakresie cen transferowych,
-    - **i)** pomiędzy podmiotami powiązanymi dochodzi do przeniesienia praw do trudnych do wyceny wartości niematerialnych,
-    - **j)** pomiędzy podmiotami powiązanymi dochodzi do transgranicznego przeniesienia funkcji, ryzyka lub aktywów, jeżeli przewidywany roczny wynik finansowy podmiotu przenoszącego lub podmiotów przenoszących przed odsetkami i opodatkowaniem (EBIT) w trzyletnim okresie po tym przeniesieniu wyniósłby mniej niż 50 % przewidywanego rocznego EBIT, gdyby nie dokonano przeniesienia;
+- **13)** szczególnej cesze rozpoznawczej – rozumie się przez to właściwość uzgodnienia polegającą na tym, że spełniony jest co najmniej jeden z poniższych warunków:
+    - **a)** obejmuje ono podlegające zaliczeniu do kosztów uzyskania przychodów transgraniczne płatności pomiędzy podmiotami powiązanymi oraz: – odbiorca płatności nie ma miejsca zamieszkania, siedziby ani zarządu w żadnym z państw, – odbiorca płatności posiada miejsce zamieszkania, siedzibę lub zarząd na terytorium lub w kraju stosującym szkodliwą konkurencję podatkową, wskazanych w aktach wykonawczych wydanych na podstawie przepisów o podatku dochodowym od osób fizycznych oraz przepisów o podatku dochodowym od osób prawnych oraz w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej,
+    - **b)** w odniesieniu do tego samego środka trwałego lub wartości niematerialnej i prawnej dokonywane są odpisy amortyzacyjne w więcej niż jednym państwie,
+    - **c)** ten sam dochód lub majątek korzysta z metod mających na celu unikanie podwójnego opodatkowania w więcej niż jednym państwie,
+    - **d)** w ramach uzgodnienia dochodzi do przeniesienia aktywów i określone przez dwa państwa wynagrodzenie z tego tytułu dla celów podatkowych różni się co najmniej o 25 %,
+    - **e)** może skutkować obejściem obowiązku raportowania wynikającego z ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami lub równoważnych ustaw, umów lub porozumień w zakresie automatycznej wymiany informacji o rachunkach finansowych, włączając umowy lub porozumienia z państwami trzecimi lub wykorzystywać brak równoważnych przepisów, umów lub porozumień lub ich niewłaściwe wdrożenie,
+    - **f)** występuje nieprzejrzysta struktura własności prawnej lub trudny do ustalenia jest beneficjent rzeczywisty z uwagi na wykorzystanie osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych: – które nie prowadzą znaczącej działalności gospodarczej z wykorzystaniem lokalu, personelu oraz wyposażenia wykorzystywanego w prowadzonej działalności gospodarczej, – które są zarejestrowane, zarządzane, znajdują się, są kontrolowane lub założone w państwie lub na terytorium innym niż państwo lub terytorium miejsca zamieszkania, siedziby lub zarządu beneficjenta rzeczywistego aktywów będących w posiadaniu takich osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych – jeżeli nie można wskazać beneficjenta rzeczywistego osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, konstrukcji lub struktur prawnych, w rozumieniu przepisów ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
+    - **g)** wykorzystuje wprowadzone jednostronnie w danym państwie uproszczenie w stosowaniu przepisów związanych z ustalaniem cen transferowych, przy czym nie uważa się za uproszczenie wprowadzone jednostronnie uproszczenia, które wynika bezpośrednio z Wytycznych Organizacji Współpracy Gospodarczej i Rozwoju w sprawie cen transferowych dla przedsiębiorstw wielonarodowych oraz administracji podatkowych, a także innych międzynarodowych regulacji, wytycznych lub rekomendacji w zakresie cen transferowych,
+    - **h)** dochodzi do przeniesienia praw do trudnych do wyceny wartości niematerialnych,
+    - **i)** pomiędzy podmiotami powiązanymi dochodzi do przeniesienia funkcji, ryzyka lub aktywów, jeżeli przewidywany roczny wynik finansowy podmiotu przenoszącego lub podmiotów przenoszących przed odsetkami i opodatkowaniem (EBIT) w trzyletnim okresie po tym przeniesieniu wyniósłby mniej niż 50 % przewidywanego rocznego EBIT, gdyby nie dokonano przeniesienia;
 
-- **16)** trudnych do wyceny wartościach niematerialnych – rozumie się przez to wartości niematerialne, a także prawa do tych wartości, dla których w momencie ich przenoszenia między podmiotami powiązanymi nie istniały wiarygodne dane porównawcze oraz prognozy dotyczące przyszłych przepływów pieniężnych lub przewidywanych przychodów z tych wartości lub założenia zastosowane przy wycenie tych wartości obarczone były wysokim stopniem niepewności, co powoduje, że ostateczny rezultat ekonomiczny przeniesienia tych wartości był trudny do określenia;
-- **17)** uczestniku uzgodnienia – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, biorącą udział w schemacie podatkowym lub w czynności, transakcji lub działaniu będącym elementem schematu podatkowego, w tym promotora lub korzystającego;
-- **18)** udostępnieniu – rozumie się przez to przekazanie korzystającemu, w jakiejkolwiek postaci, w szczególności elektronicznej lub papierowej, lub w jakikolwiek sposób, w tym drogą telefoniczną, teleinformatyczną lub osobiście, informacji o schemacie podatkowym, w szczególności poprzez przedstawienie jego założeń, etapów, mechanizmu funkcjonowania lub wdrażania, lub sposobu uzyskania korzyści podatkowej;
-- **19)** uzgodnieniu – rozumie się przez to planowane lub dokonane czynności lub zespół powiązanych ze sobą czynności, w tym podzielonych na etapy lub części, których co najmniej jedna strona jest podatnikiem lub które mają lub mogą mieć wpływ na powstanie albo niepowstanie obowiązku podatkowego lub na wysokość zobowiązania podatkowego, przy czym uzgodnienie oznacza również szereg uzgodnień;
-- **20)** wdrażaniu – rozumie się przez to dokonywanie czynności faktycznych lub prawnych umożliwiających wykonanie lub zmierzających do wykonania schematu podatkowego, w tym zarządzanie, faktyczne uczestniczenie w podejmowaniu decyzji, a także przeprowadzanie lub dokonywanie czynności związanych ze schematem podatkowym lub będących jego elementem, także gdy podejmowanie decyzji lub czynności dotyczy wykonania schematu podatkowego przez inny podmiot.
+- **14)** trudnych do wyceny wartościach niematerialnych – rozumie się przez to wartości niematerialne, w tym wartości prawne, a także prawa do tych wartości, które w momencie ich przenoszenia między podmiotami powiązanymi nie miały wiarygodnie określonej wartości porównywalnej, oraz prognozy przyszłych przepływów pieniężnych lub spodziewanych przychodów z tych wartości, lub założenia zastosowane przy ich wycenie, obarczone są wysokim poziomem niepewności;
+- **15)** udostępnianiu – rozumie się przez to:
+    - **a)** oferowanie uzgodnienia korzystającemu, zawarcie umowy, której przedmiotem jest przekazanie informacji o uzgodnieniu, lub przyjmowanie wynagrodzenia z tytułu przekazania informacji o uzgodnieniu, lub
+    - **b)** przekazywanie korzystającemu w jakiejkolwiek formie, w tym drogą elektroniczną, telefoniczną lub osobiście, informacji o uzgodnieniu, w szczególności poprzez przedstawianie jego założeń;
 
-§ 3. W przypadku gdy korzystającym jest spółka wchodząca w skład podatkowej grupy kapitałowej w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, przepisy niniejszego rozdziału stosuje się odpowiednio.
+- **16)** uzgodnieniu – rozumie się przez to czynność lub zespół powiązanych ze sobą czynności, w tym czynność planowaną lub zespół czynności planowanych, których co najmniej jedna strona jest podatnikiem lub które mają lub mogą mieć wpływ na powstanie lub niepowstanie obowiązku podatkowego;
+- **17)** wdrażaniu – rozumie się przez to dokonywanie czynności faktycznych lub prawnych umożliwiających wykonanie lub zmierzających do wykonania uzgodnienia, w tym:
+    - **a)** zarządzanie, faktyczne uczestniczenie w podejmowaniu decyzji lub przeprowadzanie czynności związanych z uzgodnieniem, także gdy podejmowanie decyzji lub czynności dotyczy wykonania uzgodnienia przez inny podmiot,
+    - **b)** pośredniczenie lub udzielanie pomocy w czynnościach związanych z uzgodnieniem,
+    - **c)** dokonywanie innych czynności będących elementem uzgodnienia, lub
+    - **d)** oferowanie czynności wskazanych w lit. a–c, zawarcie umowy, której przedmiotem są te czynności, lub przyjmowanie wynagrodzenia z tytułu tych czynności lub umowy;
 
-§ 4. Na potrzeby przepisów niniejszego rozdziału przez korzyść podatkową rozumie się także niepowstanie obowiązku albo odsunięcie w czasie powstania obowiązku sporządzania i przekazywania informacji podatkowych, w tym informacji o schematach podatkowych.
+- **18)** wspomagającym – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną nieposiadającą osobowości prawnej, w szczególności biegłego rewidenta, notariusza, osobę świadczącą usługi prowadzenia ksiąg rachunkowych, księgowego lub dyrektora finansowego, bank lub inną instytucję finansową, a także ich pracownika, która przy zachowaniu staranności ogólnie wymaganej w dokonywanych czynnościach, przy uwzględnieniu zawodowego charakteru działalności, obszaru specjalizacji oraz przedmiotu wykonywanych czynności, podjęła się udzielić, bezpośrednio lub za pośrednictwem innych osób, pomocy, wsparcia lub porad dotyczących opracowania, wprowadzenia do obrotu, organizowania, udostępnienia do wdrożenia lub nadzorowania wdrożenia uzgodnienia.
 
-§ 5. Przy ustalaniu podmiotu powiązanego uznaje się, że:
+§ 2. Kryterium głównej korzyści uważa się za spełnione, jeżeli na podstawie istniejących okoliczności oraz faktów należy przyjąć, że podmiot działający rozsądnie i kierujący się zgodnymi z prawem celami innymi niż osiągnięcie korzyści podatkowej mógłby zasadnie wybrać inny sposób postępowania, z którym nie wiązałoby się uzyskanie korzyści podatkowej rozsądnie oczekiwanej lub wynikającej z wykonania uzgodnienia, a korzyść podatkowa jest główną lub jedną z głównych korzyści, którą podmiot spodziewa się osiągnąć w związku z wykonaniem uzgodnienia.
 
-- **1)** jeżeli w zarządzaniu, sprawowaniu kontroli, kapitale lub zyskach tego samego podmiotu uczestniczy, zgodnie z § 2 pkt 10, więcej niż jeden podmiot, wszystkie takie podmioty są podmiotami powiązanymi;
-- **2)** jeżeli te same podmioty uczestniczą w zarządzaniu lub sprawowaniu kontroli lub posiadają udział w kapitale lub zyskach, zgodnie z § 2 pkt 10, więcej niż jednego podmiotu, wszystkie takie podmioty są podmiotami powiązanymi;
+§ 3. Kryterium transgraniczne uważa się za spełnione, jeżeli uzgodnienie dotyczy więcej niż jednego państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Unii Europejskiej i państwa trzeciego oraz spełnia co najmniej jeden z poniższych warunków:
+
+- **1)** nie wszyscy uczestnicy uzgodnienia mają miejsce zamieszkania, siedzibę lub zarząd na terytorium tego samego państwa,
+- **2)** co najmniej jeden uczestnik uzgodnienia ma miejsce zamieszkania, siedzibę lub zarząd na terytorium więcej niż jednego państwa,
+- **3)** co najmniej jeden uczestnik uzgodnienia prowadzi działalność na terytorium danego państwa za pośrednictwem zagranicznego zakładu w tym państwie, a uzgodnienie stanowi część albo całość działalności gospodarczej tego zagranicznego zakładu,
+- **4)** co najmniej jeden uczestnik uzgodnienia prowadzi działalność na terytorium innego państwa nie mając miejsca zamieszkania ani siedziby na terytorium tego państwa oraz nie posiadając zagranicznego zakładu na terytorium tego państwa,
+- **5)** uzgodnienie może mieć wpływ na automatyczną wymianę informacji, o której mowa w dziale III ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami, lub na wskazanie beneficjenta rzeczywistego w rozumieniu ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu – z wyjątkiem sytuacji, gdy uzgodnienie dotyczy wyłącznie podatku od wartości dodanej, w tym podatku od towarów i usług, podatku akcyzowego lub ceł, nakładanych na terytorium państwa członkowskiego Unii Europejskiej.
+
+§ 4. Kryterium kwalifikowanego korzystającego uważa się za spełnione, jeżeli przychody lub koszty korzystającego albo wartość aktywów tego podmiotu w rozumieniu przepisów o rachunkowości, ustalone na podstawie prowadzonych ksiąg rachunkowych, przekroczyły w roku poprzedzającym lub w bieżącym roku obrotowym równowartość 10 000 000 euro lub jeżeli udostępniane lub wdrażane uzgodnienie dotyczy rzeczy lub praw o wartości rynkowej przekraczającej równowartość 2 500 000 euro lub jeżeli korzystający jest podmiotem powiązanym w rozumieniu art. 23m ust. 1 pkt 4 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub art. 11a ust. 1 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych z takim podmiotem. W przypadku podmiotów, które nie prowadzą ksiąg rachunkowych, przychody i koszty ustala się odpowiednio zgodnie z ustawą z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub ustawą z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych w odpowiednich latach podatkowych, a wartość aktywów – zgodnie z ich wartością rynkową w odpowiednich latach kalendarzowych.
+
+§ 5. Obowiązek przekazania informacji o schemacie podatkowym nie powstaje, gdy schemat podatkowy, inny niż schemat podatkowy transgraniczny, dotyczy wyłącznie:
+
+- **1)** korzystającego, dla którego nie jest spełnione kryterium kwalifikowanego korzystającego, lub
+- **2)** korzystającego, który jest stroną umowy o współdziałanie, jeżeli w ramach audytu wstępnego Szef Krajowej Administracji Skarbowej potwierdził wykonywanie przez niego obowiązków, o których mowa w niniejszym rozdziale.
+
+§ 5a. Obowiązek przekazania informacji o schemacie podatkowym, innym niż schemat podatkowy transgraniczny, w zakresie podatku dochodowego od osób prawnych nie powstaje w okresie opodatkowania ryczałtem od dochodów spółek zgodnie z przepisami rozdziału 6b ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych.
+
+§ 6. W przypadku gdy korzystającym jest spółka wchodząca w skład podatkowej grupy kapitałowej w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych lub członek grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, przepisy niniejszego rozdziału stosuje się odpowiednio.
+
+§ 7. Przy ustalaniu podmiotu powiązanego uznaje się, że:
+
+- **1)** jeżeli w zarządzaniu, kontroli, kapitale lub zyskach tego samego podmiotu uczestniczy, zgodnie z § 1 pkt 7, więcej niż jeden podmiot, wszystkie takie podmioty są podmiotami powiązanymi;
+- **2)** jeżeli te same podmioty uczestniczą w zarządzaniu lub kontroli lub posiadają udział w kapitale lub zyskach, zgodnie z § 1 pkt 7, więcej niż jednego podmiotu, wszystkie takie podmioty są podmiotami powiązanymi;
 - **3)** podmiot, który działa wspólnie z drugim podmiotem w odniesieniu do praw głosu lub udziału w kapitale trzeciego podmiotu, jest podmiotem dysponującym prawami głosu w tym trzecim podmiocie lub udziałem w kapitale tego trzeciego podmiotu, które należą do drugiego podmiotu;
-- **4)** osoba fizyczna, jej małżonek oraz wstępni i zstępni w linii prostej stanowią jedną osobę.
+- **4)** osoba fizyczna, jej małżonek oraz wstępni lub zstępni w linii prostej stanowią jedną osobę.
 
-§ 6. Jeżeli czynności, o których mowa w § 2 pkt 11 lit. a i b, są wykonywane jako obowiązki służbowe pracownika w ramach umowy o pracę, za promotora uznaje się pracodawcę.
+§ 8. Wyrażone w euro kwoty, o których mowa w § 4, przelicza się na złote według średniego kursu ogłaszanego przez Narodowy Bank Polski w ostatnim dniu roku kalendarzowego poprzedzającego rok, w którym nastąpiło zdarzenie skutkujące obowiązkiem przekazania informacji o schemacie podatkowym innym niż schemat podatkowy transgraniczny.
 
-§ 7. Jeżeli dla danego schematu podatkowego innego niż schemat podatkowy standaryzowany korzystający jest również promotorem, wykonuje on obowiązki wynikające z niniejszego rozdziału wyłącznie jako korzystający.
+§ 9. Warunek, o którym mowa w § 1 pkt 13 lit. e, dotyczy w szczególności uzgodnień, w których:
 
-§ 8. Minister właściwy do spraw finansów publicznych ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”:
+- **1)** wykorzystywany jest rachunek, produkt lub inwestycja, które nie są rachunkami finansowymi, lecz posiadają cechy rachunku finansowego;
+- **2)** dochodzi do przeniesienia rachunku finansowego lub aktywów do państw lub dochodzi do wykorzystania regulacji prawnych państw – w przypadku gdy te państwa nie mają podstawy prawnej do automatycznej wymiany informacji z państwem rezydencji posiadacza rachunku;
+- **3)** dochodzi do przekwalifikowania dochodu lub majątku na produkty lub płatności, które nie podlegają automatycznej wymianie informacji o rachunkach finansowych;
+- **4)** dochodzi do przeniesienia lub przekwalifikowania instytucji finansowej, rachunku finansowego lub znajdujących się w nich aktywów na instytucję finansową, rachunek finansowy lub aktywa, które nie podlegają obowiązkowi raportowania w ramach automatycznej wymiany informacji o rachunkach finansowych;
+- **5)** wykorzystywane są podmioty, porozumienia umowne lub struktury, które prowadzą lub których celem jest doprowadzenie do braku raportowania o przynajmniej jednym posiadaczu rachunku lub przynajmniej jednej osobie kontrolującej w ramach automatycznej wymiany informacji o rachunkach finansowych;
+- **6)** wykorzystywana jest nieskuteczność lub niedoskonałość procedur należytej staranności stosowanych przez instytucje finansowe w celu wywiązania się z obowiązków raportowania informacji o rachunkach finansowych, włączając wykorzystanie państw z nieadekwatnymi lub nieefektywnymi systemami egzekwowania przepisów dotyczących przeciwdziałania praniu pieniędzy lub posiadających nieefektywne przepisy dotyczące przejrzystości w odniesieniu do osób prawnych, jednostek organizacyjnych niemających osobowości prawnej lub porozumień prawnych.
 
-- **1)** listę krajów i terytoriów wskazanych w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, które nie zostały określone w przepisach wydanych na podstawie art. 23v ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych lub art. 11j ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych,
-- **2)** dzień ogłoszenia wykazu, o którym mowa w pkt 1, na stronie Dziennika Urzędowego Unii Europejskiej – w terminie 21 dni od dnia ogłoszenia tego wykazu na stronie Dziennika Urzędowego Unii Europejskiej.
+§ 10. Minister właściwy do spraw finansów publicznych ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”:
+
+- **1)** listę krajów i terytoriów wskazanych w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, które nie zostały ujęte w wykazie krajów i terytoriów stosujących szkodliwą konkurencję podatkową wydawanym na podstawie przepisów o podatku dochodowym od osób fizycznych oraz przepisów o podatku dochodowym od osób prawnych,
+- **2)** dzień przyjęcia wykazu, o którym mowa w pkt 1, przez Radę Unii Europejskiej – w terminie 7 dni od dnia przyjęcia tego wykazu.
 
 **Art. 86b.**
 
-§ 1. Promotor przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym zgodnie z posiadaną wiedzą w terminie 30 dni:
+§ 1. Promotor przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym w terminie 30 dni od dnia następnego po udostępnieniu schematu podatkowego, od następnego dnia po przygotowaniu do wdrożenia schematu podatkowego lub od dnia dokonania pierwszej czynności związanej z wdrażaniem schematu podatkowego – w zależności od tego, które z tych zdarzeń nastąpi wcześniej.
 
-- **1)** od dnia następnego po udostępnieniu przez siebie schematu podatkowego, od dnia następnego po przygotowaniu przez siebie do wdrożenia schematu podatkowego lub od dnia dokonania przez siebie pierwszej czynności związanej z wdrażaniem schematu podatkowego – w zależności od tego, które z tych zdarzeń nastąpi wcześniej, albo
-- **2)** od dnia następnego po udzieleniu przez siebie, bezpośrednio lub za pośrednictwem innych osób, pomocy, wsparcia lub porad dotyczących opracowywania, wprowadzenia do obrotu, organizowania, udostępnienia do wdrożenia lub nadzorowania wdrożenia schematu podatkowego.
+§ 2. Promotor informuje na piśmie korzystającego o NSP tego schematu podatkowego, załączając potwierdzenie nadania NSP, niezwłocznie po jego otrzymaniu.
 
-§ 1a. Jeżeli promotor, któremu inny promotor lub korzystający zlecił wykonanie czynności wspomagających, przy zachowaniu staranności ogólnie wymaganej w dokonywanych przez niego czynnościach, przy uwzględnieniu zawodowego charakteru jego działalności, obszaru jego specjalizacji oraz przedmiotu wykonywanych przez niego czynności, zdał sobie sprawę lub powinien zdawać sobie sprawę, że uzgodnienie, w odniesieniu do którego podjął się udzielenia bezpośrednio lub za pośrednictwem innych osób czynności wspomagających, może stanowić schemat podatkowy, i nie posiada on potwierdzenia nadania NSP ani potwierdzenia przekazania informacji o tym schemacie podatkowym, może wystąpić na piśmie do podmiotów zlecających mu wykonanie czynności wspomagających o przekazanie mu sporządzonego na piśmie oświadczenia, że uzgodnienie, w odniesieniu do którego podjął się udzielenia tych czynności, nie stanowi schematu podatkowego.
+§ 2a. W przypadku, o którym mowa w art. 86g § 2c, promotor przekazuje korzystającemu NSP wraz z załącznikiem zawierającym wyłącznie dane identyfikujące tego korzystającego.
 
-§ 1b. Jeżeli uzgodnienie nie stanowi schematu podatkowego, oświadczenie przekazuje się niezwłocznie, niepóźniej niż w terminie 7 dni, licząc od dnia doręczenia pisma.
+§ 3. W przypadku gdy w terminie, o którym mowa w § 1, schemat podatkowy nie posiada jeszcze NSP, promotor informuje o tym na piśmie korzystającego oraz przekazuje mu dane, o których mowa w art. 86f, dotyczące schematu podatkowego.
 
-§ 1c. Promotor może wstrzymać się z wykonaniem zleconych mu czynności wspomagających w odniesieniu do schematu podatkowego do dnia otrzymania oświadczenia, potwierdzenia nadania NSP lub informacji, o których mowa w § 3 lub art. 86c § 9, pod warunkiem że wystąpił on o przekazanie mu tego oświadczenia zgodnie z § 1a.
+§ 4. W przypadku gdy przekazanie przez promotora informacji o schemacie podatkowym innym niż schemat podatkowy standaryzowany naruszałoby obowiązek zachowania prawnie chronionej tajemnicy zawodowej i promotor nie został zwolniony przez korzystającego z obowiązku jej zachowania w tym zakresie, promotor niezwłocznie:
 
-§ 1d. W przypadku, o którym mowa w § 1c, promotor nie ponosi odpowiedzialności cywilnej względem zlecającego mu czynności wspomagające w zakresie związanym ze wstrzymaniem się z wykonaniem tych czynności oraz odpowiedzialności dyscyplinarnej związanej ze wstrzymaniem się z wykonaniem czynności w odniesieniu do uzgodnienia.
+- **1)** informuje na piśmie korzystającego w terminie, o którym mowa w § 1, o obowiązku przekazania schematu podatkowego do Szefa Krajowej Administracji Skarbowej oraz
+- **2)** przekazuje korzystającemu dane, o których mowa w art. 86f § 1, dotyczące schematu podatkowego.
 
-§ 1e. Jeżeli w terminie, o którym mowa w § 1b, oświadczenie nie zostało przekazane, domniemywa się, że promotor, któremu zlecono przez innego promotora lub korzystającego wykonanie czynności wspomagających, zdał sobie sprawę, że uzgodnienie, w odniesieniu do którego podjął się wykonania bezpośrednio lub za pośrednictwem innych osób czynności wspomagających, stanowi schemat podatkowy.
+§ 5. W sytuacji, o której mowa w § 4, gdy więcej niż jeden promotor jest obowiązany do przekazania informacji o schemacie podatkowym, promotor wskazany w tym przepisie, równocześnie z poinformowaniem korzystającego, informuje na piśmie inne znane mu podmioty obowiązane do przekazania informacji o schemacie podatkowym, że nie przekaże informacji o schemacie podatkowym do Szefa Krajowej Administracji Skarbowej.
 
-§ 1f. Domniemanie ulega obaleniu, jeżeli po upływie terminu wskazanego w § 1b promotor, któremu zlecono przez innego promotora lub korzystającego wykonanie czynności wspomagających, otrzyma oświadczenie, o którym mowa w § 1c.
+§ 6. Promotor, w terminie 30 dni od dnia, w którym poinformował korzystającego lub inne podmioty o obowiązku przekazania informacji o schemacie podatkowym, zawiadamia Szefa Krajowej Administracji Skarbowej o poinformowaniu korzystającego lub innych podmiotów o obowiązku przekazania schematu podatkowego do Szefa Krajowej Administracji Skarbowej, wskazując datę udostępnienia schematu podatkowego lub dokonania czynności związanej z wdrażaniem schematu podatkowego oraz liczbę podmiotów, które poinformował na podstawie § 4 lub 5.
 
-§ 2. Promotor informuje na piśmie korzystających, którzy zlecili mu wykonanie czynności w ramach uzgodnienia, lub promotorów, którym zlecił wykonanie czynności w ramach uzgodnienia, lub promotorów, którzy zlecili mu wykonanie czynności w ramach uzgodnienia, o:
+§ 7. Nie stanowi naruszenia obowiązku zachowania prawnie chronionej tajemnicy zawodowej:
 
-- **1)** NSP schematu podatkowego, załączając potwierdzenie nadania NSP, albo
-- **2)** odmowie nadania NSP, załączając postanowienie o odmowie nadania NSP, albo
-- **3)** unieważnieniu NSP, załączając postanowienie o unieważnieniu NSP – niezwłocznie, niepóźniej niż w terminie 5 dni roboczych od dnia jego otrzymania.
+- **1)** przekazanie informacji o schemacie podatkowym w sytuacji, w której przekazujący tę informację został zwolniony z obowiązku jej zachowania;
+- **2)** przekazanie informacji o schemacie podatkowym standaryzowanym;
+- **3)** przesłanie do Szefa Krajowej Administracji Skarbowej informacji, o której mowa w § 6.
 
-§ 2a. W przypadku, o którym mowa w art. 86g § 2c, promotor przekazuje innemu uczestnikowi uzgodnienia NSP wraz z załącznikiem zawierającym wyłącznie dane tego uczestnika uzgodnienia.
-
-§ 2b. Jeżeli promotor otrzymał potwierdzenie nadania NSP, postanowienie o odmowie nadania NSP albo postanowienie o unieważnieniu NSP, za pośrednictwem innego podmiotu, nie przekazuje informacji, o których mowa w § 2, temu podmiotowi.
-
-§ 2c. W przypadku zlecenia innemu promotorowi wykonania czynności związanych z określonym schematem podatkowym termin przekazania NSP dla tego promotora biegnie od dnia zlecenia mu wykonania tych czynności.
-
-§ 3. W przypadku gdy w terminie 14 dni od dnia przekazania informacji o schemacie podatkowym Szef Krajowej Administracji Skarbowej nie nadał jeszcze NSP, promotor informuje o tym na piśmie:
-
-- **1)** zlecających mu wykonanie czynności korzystających lub
-- **2)** promotorów zlecających mu wykonanie czynności, lub
-- **3)** promotorów, wobec których jest zlecającym wykonanie czynności – załączając dowód przekazania informacji o schemacie podatkowym zawierający informację o identyfikatorze dokumentu oraz dane przekazane w informacji o schemacie podatkowym, o których mowa w art. 86f § 1, w terminie, o którym mowa w § 2, przy czym jeżeli dane, o których mowa w art. 86f § 1, zawierają dane identyfikacyjne osoby fizycznej, promotor przekazuje te dane identyfikacyjne wyłącznie tej osobie fizycznej.
-
-§ 4. W przypadku gdy przekazanie informacji o schemacie podatkowym przez promotora będącego adwokatem, radcą prawnym, doradcą podatkowym, rzecznikiem patentowym lub osobą, która wykonuje swoją działalność zawodową zgodnie z jednym z tytułów zawodowych wymienionych w art. 1 ust. 2 lit. a dyrektywy 98/5/WE Parlamentu Europejskiego i Rady z dnia 16 lutego 1998 r. mającej na celu ułatwienie stałego wykonywania zawodu prawnika w Państwie Członkowskim innym niż państwo uzyskania kwalifikacji zawodowych (Dz. Urz. WE L 77 z 14.03.1998, str. 36), naruszałoby obowiązek zachowania prawnie chronionej tajemnicy zawodowej, jest on zwolniony z obowiązku przekazania tej informacji.
-
-§ 4a. W przypadku, o którym mowa w § 4, promotor niezwłocznie, niepóźniej niż w terminie 7 dni od dnia rozpoczęcia biegu terminu, o którym mowa w § 1, informuje na piśmie zlecającego mu wykonanie czynności promotora, a jeżeli taki nie występuje, to zlecającego mu wykonanie czynności korzystającego, o obowiązku przekazania informacji o schemacie podatkowym Szefowi Krajowej Administracji Skarbowej oraz o tym, że nie przekaże tej informacji wraz z danymi, o których mowa w art. 86f § 1, ze względu na obowiązek zachowania prawnie chronionej tajemnicy zawodowej.
-
-§ 5. (uchylony)
-
-§ 6. (uchylony)
-
-§ 7. (uchylony)
-
-§ 8. Jeżeli promotor jest obowiązany do przekazania informacji o schemacie podatkowym w więcej niż jednym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG (Dz. Urz. UE L 64 z 11.03.2011, str. 1, z późn. zm. ), obowiązek ten podlega wykonaniu wyłącznie w tym państwie członkowskim Unii Europejskiej, które widnieje wyżej na poniższej liście:
+§ 8. Jeżeli promotor jest obowiązany do przekazania informacji o schemacie podatkowym transgranicznym w więcej niż jednym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG (Dz. Urz. UE L 64 z 11.03.2011, str. 1, z późn. zm. ), obowiązek ten podlega wykonaniu wyłącznie w tym państwie członkowskim Unii Europejskiej, które widnieje wyżej na poniższej liście:
 
 - **1)** państwo, w którym ma miejsce zamieszkania, siedzibę lub zarząd;
 - **2)** państwo, w którym za pośrednictwem zagranicznego zakładu świadczy usługi dotyczące schematu podatkowego;
@@ -3081,60 +3027,60 @@ source: pdf
 
 **Art. 86c.**
 
-§ 1. Korzystający przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym w terminie 30 dni od dnia następnego po udostępnieniu mu schematu podatkowego do wdrożenia, od dnia następnego po przygotowaniu schematu podatkowego do wdrożenia lub od dnia dokonania pierwszej czynności związanej z wdrażaniem schematu podatkowego w odniesieniu do tego korzystającego, w zależności od tego, które z tych zdarzeń nastąpi wcześniej, jeżeli:
+§ 1. Jeżeli korzystający nie został poinformowany zgodnie z art. 86b § 2 lub 3, przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym w terminie 30 dni od dnia następującego po udostępnieniu mu schematu podatkowego, przygotowaniu przez niego schematu podatkowego do wdrożenia lub od dnia dokonania pierwszej czynności związanej z wdrażaniem schematu podatkowego przez korzystającego, w zależności od tego, które z tych zdarzeń nastąpi wcześniej.
 
-- **1)** promotor nie występuje albo
-- **2)** korzystający nie został poinformowany przez promotora o okolicznościach wskazanych w art. 86b § 2 lub 3, albo
-- **3)** korzystający został poinformowany o obowiązku przekazania informacji o schemacie podatkowym Szefowi Krajowej Administracji Skarbowej zgodnie z art. 86b § 4a przez promotora, z wyłączeniem promotora, wobec którego korzystający nie jest zlecającym.
+§ 2. Korzystający, który został poinformowany zgodnie z art. 86b § 4, przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym również w sytuacji, w której uzgodnienie, w ocenie korzystającego, nie stanowi schematu podatkowego, w terminie, o którym mowa w § 1. Przekazując informację o schemacie podatkowym, korzystający weryfikuje dane otrzymane od promotora oraz modyfikuje je dla zapewnienia ich zgodności ze stanem rzeczywistym w tej informacji. Informacja o schemacie podatkowym przekazana przez korzystającego zawiera również dane otrzymane od promotora zgodnie z art. 86b § 4.
 
-§ 2. Korzystający, który został poinformowany zgodnie z art. 86b § 4a, przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym w terminie, o którym mowa w § 1, również w przypadku, w którym uzgodnienie, w ocenie korzystającego, nie stanowi schematu podatkowego. Przekazując informację o schemacie podatkowym, korzystający weryfikuje dane otrzymane od promotora oraz modyfikuje je dla zapewnienia w tej informacji ich zgodności ze stanem rzeczywistym. Informacja o schemacie podatkowym przekazana przez korzystającego zawiera również dane otrzymane od promotora zgodnie z art. 86b § 4a.
-
-§ 3. Jeżeli korzystający jest obowiązany do przekazania informacji o schemacie podatkowym w więcej niż jednym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, obowiązek ten podlega wykonaniu wyłącznie w tym państwie członkowskim Unii Europejskiej, które widnieje wyżej na poniższej liście:
+§ 3. Jeżeli korzystający jest obowiązany do przekazania informacji o schemacie podatkowym transgranicznym w więcej niż jednym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, obowiązek ten podlega wykonaniu wyłącznie w tym państwie członkowskim Unii Europejskiej, które widnieje wyżej na poniższej liście:
 
 - **1)** państwo, w którym posiada miejsce zamieszkania, siedzibę lub zarząd;
 - **2)** państwo, w którym za pośrednictwem zagranicznego zakładu korzysta ze schematu podatkowego;
 - **3)** państwo, w którym uzyskuje dochody lub osiąga zyski, mimo że nie posiada miejsca zamieszkania, siedziby, zarządu ani zagranicznego zakładu w żadnym państwie członkowskim Unii Europejskiej;
 - **4)** państwo, w którym prowadzi działalność, mimo że nie posiada miejsca zamieszkania, siedziby, zarządu ani zagranicznego zakładu w żadnym państwie członkowskim Unii Europejskiej.
 
-§ 4. Jeżeli więcej niż jeden korzystający ma obowiązek przekazania informacji o tym samym schemacie podatkowym, obowiązek ten podlega wykonaniu przez korzystającego, który widnieje wyżej na poniższej liście:
+§ 4. Jeżeli więcej niż jeden korzystający ma obowiązek przekazania informacji o tym samym schemacie podatkowym transgranicznym, obowiązek ten podlega wykonaniu przez korzystającego, który widnieje wyżej na poniższej liście:
 
-- **1)** korzystający, który uzgodnił schemat podatkowy z promotorem,
-- **2)** korzystający, który zarządza wdrożeniem schematu podatkowego – przy czym pozostali korzystający są zwolnieni z tego obowiązku, jeżeli udowodnią, że informacja o tym uzgodnieniu została przekazana Szefowi Krajowej Administracji Skarbowej lub została przekazana w innym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, w szczególności poprzez przedstawienie potwierdzenia nadania NSP, przy czym przepis art. 86b § 3 stosuje się odpowiednio.
+- **1)** korzystający, który uzgodnił schemat podatkowy transgraniczny z promotorem lub wspomagającym,
+- **2)** korzystający, który zarządza wdrożeniem schematu podatkowego transgranicznego – przy czym pozostali korzystający są zwolnieni z tego obowiązku, jeżeli udowodnią, że informacja o tym schemacie podatkowym transgranicznym została przekazana przez tego korzystającego, w szczególności poprzez przedstawienie potwierdzenia nadania NSP. Przepis art. 86b § 3 stosuje się odpowiednio.
 
-§ 5. Korzystający, który został poinformowany zgodnie z art. 86b § 4a po upływie terminu, o którym mowa w § 1, przekazuje Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym niezwłocznie, niepóźniej niż w terminie 14 dni od dnia otrzymania tej informacji.
+**Art. 86d.**
 
-§ 6. Korzystający informuje na piśmie innych uczestników uzgodnienia, wobec których jest zlecającym, o:
+§ 1. Promotor lub korzystający zlecający wspomagającemu wykonanie czynności pozostających w zakresie jego działania w odniesieniu do schematu podatkowego informują go na piśmie o NSP tego schematu podatkowego, załączając potwierdzenie nadania NSP, najpóźniej w dniu poprzedzającym wykonanie tych czynności. Przepisy art. 86b § 2a i 3 stosuje się odpowiednio.
 
-- **1)** NSP schematu podatkowego, załączając potwierdzenie nadania NSP, albo
-- **2)** odmowie nadania NSP, załączając postanowienie o odmowie nadania NSP, albo
-- **3)** unieważnieniu NSP, załączając postanowienie o unieważnieniu NSP – niezwłocznie po jego otrzymaniu, niepóźniej niż w terminie 5 dni roboczych od dnia jego otrzymania, przy czym przepis art. 86b § 2a stosuje się odpowiednio.
+§ 2. Jeżeli wspomagający:
 
-§ 7. Jeżeli korzystający otrzymał potwierdzenie nadania NSP, postanowienie o odmowie nadania NSP albo postanowienie o unieważnieniu NSP, za pośrednictwem innego podmiotu, nie przekazuje informacji, o których mowa w § 6, temu podmiotowi.
+- **1)** nie został poinformowany o NSP schematu podatkowego zgodnie z § 1 lub nie została mu przekazana informacja, o której mowa w art. 86b § 3, oraz
+- **2)** przy zachowaniu staranności ogólnie wymaganej w dokonywanych przez niego czynnościach, przy uwzględnieniu zawodowego charakteru jego działalności, obszaru jego specjalizacji oraz przedmiotu wykonywanych przez niego czynności, powziął lub powinien był powziąć wątpliwości, że uzgodnienie, w odniesieniu do którego jest wspomagającym, może stanowić schemat podatkowy – jest on obowiązany niezwłocznie, niepóźniej jednak niż w terminie 5 dni roboczych od dnia, w którym powziął lub powinien był powziąć wątpliwości, o których mowa w pkt 2, wystąpić z odrębnym pismem do promotora lub korzystającego zlecających wykonanie czynności o przekazanie mu sporządzonego na piśmie oświadczenia, że uzgodnienie nie stanowi schematu podatkowego.
 
-§ 8. W przypadku zlecenia wykonania czynności promotorowi w zakresie tego schematu podatkowego po upływie terminu, o którym mowa w § 6, termin przekazania NSP dla tego promotora biegnie od dnia zlecenia mu wykonania czynności.
+§ 3. W terminie, o którym mowa w § 2, wspomagający obowiązany jest zawiadomić Szefa Krajowej Administracji Skarbowej o wystąpieniu sytuacji wskazanej w § 2, wskazując dzień, w którym powziął wątpliwości, że uzgodnienie stanowi schemat podatkowy, oraz liczbę podmiotów, do których wystąpił o przekazanie mu sporządzonego na piśmie oświadczenia, że uzgodnienie nie stanowi schematu podatkowego. Wspomagający może wstrzymać się z wykonaniem czynności w odniesieniu do uzgodnienia do dnia otrzymania tego oświadczenia, potwierdzenia nadania NSP lub informacji, o której mowa w art. 86b § 3.
 
-§ 9. W przypadku gdy w terminie 14 dni od dnia przekazania informacji o schemacie podatkowym Szef Krajowej Administracji Skarbowej nie nadał jeszcze NSP, korzystający informuje o tym na piśmie innych korzystających i uczestników uzgodnienia oraz promotorów, wobec których jest zlecającym, załączając dowód przekazania informacji o schemacie podatkowym zawierający informację o identyfikatorze dokumentu oraz dane przekazane w informacji o schemacie podatkowym, o których mowa w art. 86f § 1, w terminie, o którym mowa w § 6. Jeżeli dane, o których mowa w art. 86f § 1, zawierają dane identyfikacyjne osoby fizycznej, korzystający przekazuje te dane identyfikacyjne wyłącznie tej osobie fizycznej.
+§ 4. Jeżeli wspomagający nie został poinformowany o NSP schematu podatkowego zgodnie z § 1, jest on obowiązany przekazać Szefowi Krajowej Administracji Skarbowej informację o schemacie podatkowym, jeżeli dostrzegł lub powinien był dostrzec, że uzgodnienie, w odniesieniu do którego jest wspomagającym, stanowi schemat podatkowy przy zachowaniu staranności ogólnie wymaganej w dokonywanych przez niego czynnościach, przy uwzględnieniu zawodowego charakteru jego działalności, obszaru jego specjalizacji oraz przedmiotu wykonywanych przez niego czynności. Przepis art. 86b § 1 stosuje się odpowiednio, przy czym wspomagający jest również obowiązany do przekazania informacji o schemacie podatkowym w terminie 30 dni od następnego dnia po udzieleniu bezpośrednio lub za pośrednictwem innych osób, pomocy, wsparcia lub porad dotyczących opracowania, wprowadzenia do obrotu, organizowania, udostępnienia do wdrożenia lub nadzorowania wdrożenia schematu podatkowego.
 
-**Art. 86d.** (uchylony)
+§ 5. W przypadku gdy przekazanie przez wspomagającego informacji o schemacie podatkowym naruszałoby obowiązek zachowania prawnie chronionej tajemnicy zawodowej i wspomagający nie został zwolniony z obowiązku zachowania tajemnicy przez korzystającego w tym zakresie, jest on obowiązany niezwłocznie poinformować na piśmie korzystającego lub promotora zlecających mu czynności, że w jego opinii uzgodnienie stanowi schemat podatkowy, o którym należy przekazać informację Szefowi Krajowej Administracji Skarbowej. Jednocześnie w terminie, o którym mowa w § 4, wspomagający obowiązany jest zawiadomić Szefa Krajowej Administracji Skarbowej o wystąpieniu sytuacji wskazanej w zdaniu poprzedzającym, wskazując dzień, w którym dostrzegł, że uzgodnienie stanowi schemat podatkowy, oraz liczbę podmiotów, które poinformował o obowiązku przekazania informacji Szefowi Krajowej Administracji Skarbowej. Przepis art. 86b § 7 stosuje się odpowiednio.
+
+§ 6. W przypadku, o którym mowa w § 3, wspomagający, który wstrzymał się z wykonaniem czynności w odniesieniu do uzgodnienia, nie ponosi odpowiedzialności cywilnej względem zlecającego mu te czynności w zakresie związanym ze wstrzymaniem się z wykonaniem tych czynności. W sytuacji wskazanej w zdaniu poprzedzającym wspomagający nie ponosi również odpowiedzialności dyscyplinarnej związanej ze wstrzymaniem się z wykonaniem czynności w odniesieniu do uzgodnienia.
+
+§ 7. Jeżeli wspomagający jest obowiązany do przekazania informacji o schemacie podatkowym transgranicznym w więcej niż jednym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, obowiązek ten podlega wykonaniu wyłącznie w tym państwie członkowskim Unii Europejskiej, które widnieje wyżej na poniższej liście:
+
+- **1)** państwo, w którym posiada miejsca zamieszkania, siedzibę lub zarząd;
+- **2)** państwo, w którym za pośrednictwem zagranicznego zakładu świadczy usługi dotyczące schematu podatkowego;
+- **3)** państwo, w którym jest zarejestrowany lub którego przepisom prawa podlega;
+- **4)** państwo, w którym jest członkiem samorządu zawodowego lub innej organizacji pozarządowej posiadającej siedzibę lub zarząd na terytorium tego państwa reprezentujących osoby lub podmioty świadczące usługi prawne, doradztwa podatkowego lub doradcze.
 
 **Art. 86da.**
 
-§ 1. Promotor przekazujący informację o schemacie podatkowym jest obowiązany do udzielania na piśmie osobie fizycznej, której informacje o schemacie podatkowym dotyczą, informacji o:
+§ 1. Promotor i wspomagający przekazujący informację o schemacie podatkowym są obowiązani do udzielania na piśmie osobie fizycznej, której informacje o schemacie podatkowym dotyczą, informacji o:
 
 - **1)** gromadzeniu, przetwarzaniu i przekazywaniu informacji zgodnie z niniejszym rozdziałem oraz
 - **2)** przysługującym tej osobie prawie do uzyskania od administratora danych informacji, jakie ma prawo od tego administratora danych uzyskać, w czasie wystarczającym do skorzystania z jej praw do ochrony danych osobowych, zanim informacje zostaną przekazane.
 
-§ 2. Promotor przekazujący informację o schemacie podatkowym zawiadamia niezwłocznie na piśmie osobę fizyczną, której informacje o schemacie podatkowym dotyczą, o prawdopodobieństwie naruszenia bezpieczeństwa jej danych osobowych gromadzonych i przetwarzanych na potrzeby automatycznej wymiany informacji, w przypadku gdy istnieje prawdopodobieństwo, że naruszenie to wpłynie negatywnie na ochronę danych osobowych tej osoby fizycznej.
+§ 2. Promotor i wspomagający przekazujący informację o schemacie podatkowym zawiadamiają niezwłocznie na piśmie osobę fizyczną, której informacje o schemacie podatkowym dotyczą, o prawdopodobieństwie naruszenia bezpieczeństwa jej danych osobowych gromadzonych i przetwarzanych na potrzeby automatycznej wymiany informacji, w przypadku gdy istnieje prawdopodobieństwo, że naruszenie to wpłynie negatywnie na ochronę danych osobowych tej osoby fizycznej.
 
 **Art. 86e.**
 
-§ 1. W przypadku gdy więcej niż jeden promotor jest obowiązany do przekazania informacji o schemacie podatkowym, obowiązek ten spoczywa na wszystkich promotorach. Wykonanie tego obowiązku przez jednego z nich zwalnia pozostałych z obowiązku przekazania informacji o schemacie podatkowym, jeżeli posiadają dowód, że informacja o tym schemacie podatkowym została przekazana Szefowi Krajowej Administracji Skarbowej lub została przekazana w innym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, w szczególności poprzez przedstawienie potwierdzenia nadania NSP. Przepisy art. 86b § 3 i art. 86c § 9 stosuje się odpowiednio.
+§ 1. W przypadku gdy więcej niż jeden podmiot jest obowiązany do przekazania informacji o schemacie podatkowym, wykonanie tego obowiązku przez jednego z nich zwalnia pozostałych, którzy zostali wskazani w informacji o schemacie podatkowym i poinformowani na piśmie o NSP tego schematu podatkowego, z załączeniem potwierdzenia nadania NSP. Przepis art. 86b § 3 stosuje się odpowiednio.
 
-§ 1a. Promotor posiadający dowód, że informacja o schemacie podatkowym została przekazana Szefowi Krajowej Administracji Skarbowej lub została przekazana w innym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, w szczególności posiadający potwierdzenie nadania NSP, który nie został wskazany w przekazanej informacji o schemacie podatkowym, przekazuje, w terminie 30 dni od dnia otrzymania potwierdzenia nadania NSP lub otrzymania informacji o danych, które zostały przekazane w informacji o schemacie podatkowym na podstawie art. 86b § 3, Szefowi Krajowej Administracji Skarbowej uzupełnienie przekazanej pierwotnie informacji o schemacie podatkowym, wskazując w nim pełen zakres danych, o których mowa w art. 86f § 1, oraz dodatkowo swoje dane.
-
-§ 1b. Jeżeli informacje na temat uzgodnienia będące w posiadaniu promotora lub korzystającego nie zostały przekazane w informacji o schemacie podatkowym przekazanej przez inny podmiot, promotor lub korzystający w terminie 30 dni od dnia otrzymania potwierdzenia nadania NSP przekazuje Szefowi Krajowej Administracji Skarbowej uzupełnienie przekazanej pierwotnie informacji o schemacie podatkowym, wskazując w nim NSP nadany przez Szefa Krajowej Administracji Skarbowej temu schematowi podatkowemu i pełen zakres danych, o których mowa w art. 86f § 1, ze wskazaniem pominiętych lub zmienionych informacji.
-
-§ 2. W przypadkach, o których mowa w art. 86b § 8 oraz art. 86c § 3, gdy odpowiednio promotor lub korzystający udowodni, że schemat podatkowy został poprawnie przekazany w innym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, jest on zwolniony z obowiązku przekazania Szefowi Krajowej Administracji Skarbowej informacji o tym schemacie podatkowym. Przepis art. 86b § 3 stosuje się odpowiednio.
+§ 2. W przypadkach, o których mowa w art. 86b § 8, art. 86c § 3 oraz art. 86d § 7, gdy odpowiednio promotor, korzystający lub wspomagający udowodni, że schemat podatkowy transgraniczny został poprawnie przekazany właściwym organom w innym państwie członkowskim Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z przepisu art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG, jest on zwolniony z obowiązku przekazania Szefowi Krajowej Administracji Skarbowej informacji o tym schemacie podatkowym. Przepis art. 86b § 3 stosuje się odpowiednio.
 
 § 3. Z obowiązku przekazania informacji o schemacie podatkowym nie zwalnia trwające postępowanie w przedmiocie wydania uprzedniego porozumienia cenowego, o którym mowa w ustawie z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych, lub wydanie takiego porozumienia.
 
@@ -3142,94 +3088,63 @@ source: pdf
 
 § 1. Informacja o schemacie podatkowym zawiera:
 
-- **1)** NSP, jeżeli został wcześniej nadany schematowi podatkowemu, którego dotyczy przekazywana informacja, w tym nadany przez inne państwo członkowskie Unii Europejskiej na podstawie przepisów tego państwa implementujących wymogi wynikające z art. 8ab dyrektywy Rady 2011/16/UE z dnia 15 lutego 2011 r. w sprawie współpracy administracyjnej w dziedzinie opodatkowania i uchylającej dyrektywę 77/799/EWG;
-- **2)** podstawę prawną przekazywania informacji o schemacie podatkowym wraz ze wskazaniem, czy przekazujący informację składa ją jako promotor czy jako korzystający, oraz wskazanie jego danych identyfikacyjnych, w tym:
-    - **a)** firmy (nazwy), adresu siedziby lub zarządu, a w przypadku osób fizycznych – imienia i nazwiska, daty i miejsca urodzenia oraz adresu zamieszkania,
-    - **b)** rezydencji podatkowej, TIN w rozumieniu art. 24 ust. 1 pkt 45 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami, a w przypadku osób fizycznych niemających miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej – dodatkowo wskazanie numeru i serii paszportu lub innego dokumentu potwierdzającego tożsamość;
+- **1)** dane identyfikujące przekazującego informację oraz korzystającego, któremu udostępniony został schemat podatkowy, w tym informacje dotyczące firmy lub imię i nazwisko, datę i miejsce urodzenia, identyfikator podatkowy, miejsce zamieszkania, siedziby lub zarządu, a w przypadku osoby niemającej na terytorium Rzeczypospolitej Polskiej miejsca zamieszkania lub podmiotu niemającego na terytorium Rzeczypospolitej Polskiej siedziby lub zarządu – numer i serię paszportu lub innego dokumentu potwierdzającego tożsamość, lub inny numer identyfikacyjny, jeżeli osoba ta nie posiada identyfikatora podatkowego oraz w przypadkach, gdy uzgodnienie dotyczy osób będących podmiotami powiązanymi z promotorem lub korzystającym;
+- **2)** podstawę prawną przekazywania informacji o schematach podatkowych wraz ze wskazaniem przesłanek skutkujących uznaniem danego uzgodnienia za schemat podatkowy, w tym wskazaniem cechy rozpoznawczej oraz roli przekazującego tę informację;
+- **3)** wskazanie, czy przekazywana informacja o schemacie podatkowym dotyczy schematu podatkowego standaryzowanego lub schematu podatkowego transgranicznego;
+- **4)** streszczenie opisu uzgodnienia stanowiącego schemat podatkowy, nazwę uzgodnienia, jeżeli ją nadano, opis działalności gospodarczej, do której ma zastosowanie schemat podatkowy, bez ujawnienia danych objętych tajemnicą handlową, przemysłową, zawodową lub procesu produkcyjnego;
+- **5)** wyczerpujący, według wiedzy przekazującego informację, opis uzgodnienia stanowiącego schemat podatkowy, wraz ze wskazaniem wartości przedmiotów tych czynności, założeń uzgodnienia, czynności dokonywanych w ramach uzgodnienia i ich chronologii oraz występujących powiązań pomiędzy podmiotami powiązanymi;
+- **6)** wskazanie znanych przekazującemu informację celów, których realizacji schemat podatkowy ma służyć;
+- **7)** przepisy prawa podatkowego znajdujące, według wiedzy przekazującego informację, zastosowanie w schemacie podatkowym;
+- **8)** szacunkową wartość korzyści podatkowej lub przybliżoną wartość aktywa w podatku odroczonym, jeżeli występują i są znane przekazującemu informację lub możliwe do oszacowania przez niego;
+- **9)** wskazanie dokonanych czynności, które skutkowały przekazaniem informacji o schemacie podatkowym, wraz ze wskazaniem dnia, w którym została lub zostanie dokonana pierwsza czynność służąca wdrożeniu tego schematu;
+- **10)** wskazanie etapu, na jakim zgodnie z wiedzą przekazującego informację znajduje się schemat podatkowy, w szczególności informacji o terminach jego udostępniania lub wdrażania lub o dacie czynności w ramach uzgodnienia;
+- **11)** wskazanie danych identyfikujących, o których mowa w pkt 1, znanych przekazującemu informację podmiotów uczestniczących, mających uczestniczyć w schemacie podatkowym lub na które może mieć wpływ schemat podatkowy, oraz państw i terytoriów, w których podmioty te posiadają miejsce zamieszkania, siedzibę lub zarząd, lub których schemat ten może dotyczyć;
+- **12)** wskazanie danych identyfikujących, o których mowa w pkt 1, znanych przekazującemu informację innych podmiotów obowiązanych do przekazania informacji o schemacie podatkowym, jeżeli występują;
+- **13)** adres do doręczeń elektronicznych, na który będą doręczane potwierdzenie nadania NSP oraz inne pisma w zakresie związanym ze stosowaniem przepisów art. 86g–86i, przy czym wskazanie tego adresu traktuje się na równi z wyrażeniem zgody na ich doręczanie wyłącznie za pomocą środków komunikacji elektronicznej;
+- **14)** wskazanie NSP nadanego przez inne państwo członkowskie Unii Europejskiej w odniesieniu do schematu podatkowego transgranicznego – w przypadku gdy NSP został nadany temu schematowi przez inne państwo członkowskie Unii Europejskiej.
 
-- **3)** wskazanie czynności lub zdarzenia, które skutkowały przekazaniem informacji o schemacie podatkowym, oraz ich daty;
-- **4)** wskazanie, czy przekazywana informacja o schemacie podatkowym dotyczy schematu podatkowego standaryzowanego;
-- **5)** dane identyfikacyjne znanych przekazującemu informację:
-    - **a)** promotorów, korzystających i podmiotów powiązanych z korzystającym, w przypadkach gdy schemat podatkowy dotyczy osób będących podmiotami powiązanymi z korzystającym lub ma wpływ na podmioty powiązane z korzystającym,
-    - **b)** innych podmiotów w państwie członkowskim Unii Europejskiej, na które schemat podatkowy może mieć wpływ lub których może dotyczyć, wraz ze wskazaniem państw członkowskich Unii Europejskiej, z którymi są powiązane takie podmioty – ze wskazaniem wykonywanych przez te podmioty czynności oraz ich danych, o których mowa w pkt 2 lit. a i b, z wyłączeniem danych promotorów zwolnionych z obowiązku przekazania informacji o schemacie podatkowym ze względu na prawnie chronioną tajemnicę zawodową, będących adwokatem, radcą prawnym, doradcą podatkowym, rzecznikiem patentowym lub osobą, która wykonuje swoją działalność zawodową zgodnie z jednym z tytułów zawodowych wymienionych w art. 1 ust. 2 lit. a dyrektywy 98/5/WE Parlamentu Europejskiego i Rady z dnia 16 lutego 1998 r. mającej na celu ułatwienie stałego wykonywania zawodu prawnika w Państwie Członkowskim innym niż państwo uzyskania kwalifikacji zawodowych;
+§ 2. Jeżeli promotor lub wspomagający jest obowiązany do zachowania prawnie chronionej tajemnicy zawodowej i nie został zwolniony przez korzystającego z obowiązku jej zachowania, przekazywana przez niego informacja o schemacie podatkowym, który jest schematem podatkowym standaryzowanym, nie zawiera danych identyfikujących korzystającego, któremu udostępniony został schemat podatkowy, oraz informacji, o których mowa w § 1 pkt 11 i 12.
 
-- **6)** wskazanie państw członkowskich Unii Europejskiej oraz innych terytoriów, których może dotyczyć schemat podatkowy;
-- **7)** wskazanie cech rozpoznawczych schematu podatkowego;
-- **8)** wskazanie podatków, których dotyczy schemat podatkowy;
-- **9)** wskazanie przepisów prawa podatkowego znajdujących zastosowanie w schemacie podatkowym;
-- **10)** wskazanie, jakich działań, zdarzeń, transakcji, typów podmiotów oraz umów o unikaniu podwójnego opodatkowania dotyczy schemat podatkowy;
-- **11)** wskazanie nazwy schematu podatkowego, jeżeli ją nadano;
-- **12)** streszczenie schematu podatkowego wraz z opisem stosownych ustaleń oraz wskazanie innych informacji, które mogłyby pomóc Szefowi Krajowej Administracji Skarbowej w ocenie potencjalnego ryzyka podatkowego, bez ujawnienia tajemnicy handlowej, przemysłowej, zawodowej lub procesu produkcyjnego lub ujawnienia informacji, które byłoby sprzeczne z porządkiem publicznym, wraz ze wskazaniem założeń uzgodnienia, czynności dokonywanych w ramach uzgodnienia i ich chronologii oraz występujących powiązań pomiędzy podmiotami powiązanymi;
-- **13)** wskazanie wartości schematu podatkowego;
-- **14)** wskazanie szacunkowej wysokości korzyści podatkowej, jeżeli występuje;
-- **15)** wskazanie, na jakim etapie znajduje się schemat podatkowy, w szczególności wskazanie informacji o terminach jego udostępniania, przygotowania do wdrożenia lub wdrażania lub informacji o dacie czynności będących elementem schematu podatkowego;
-- **16)** wskazanie dnia, w którym została lub zostanie dokonana pierwsza czynność służąca wdrożeniu schematu podatkowego.
+§ 3. Jeżeli promotor lub wspomagający nie jest obowiązany do zachowania prawnie chronionej tajemnicy zawodowej lub został zwolniony z obowiązku jej zachowania przez korzystającego, łącznie z informacją o schemacie podatkowym, o której mowa w § 2, przekazuje dane identyfikujące korzystającego, któremu udostępniony został schemat podatkowy i który jest lub był pierwszym podmiotem, któremu udostępnił ten schemat podatkowy, oraz informacje, o których mowa w § 1 pkt 11 i 12.
 
-§ 1a. Kwoty, o których mowa w § 1 pkt 13 i 14, wyrażone w innej walucie niż złoty, przelicza się na złote według średniego kursu danej waluty obcej ogłoszonego przez Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień przekazania informacji o schemacie podatkowym.
-
-§ 2. (uchylony)
-
-§ 3. (uchylony)
-
-§ 4. W terminie 30 dni po zakończeniu kwartału promotor, który w trakcie tego kwartału udostępnił korzystającemu schemat podatkowy standaryzowany, przekazuje Szefowi Krajowej Administracji Skarbowej aktualizację informacji o schemacie podatkowym zawierającą nowe informacje podlegające zgłoszeniu, wymienione w § 1 pkt 2 lit. a i b, pkt 5, 6 i 16, które stały się dostępne od czasu poprzedniego zgłoszenia, oraz wskazuje NSP.
+§ 4. W terminie 30 dni po zakończeniu kwartału promotor lub wspomagający przekazuje Szefowi Krajowej Administracji Skarbowej informację zawierającą dane identyfikujące korzystającego, określone w § 1 pkt 1, 9 i 11, któremu w trakcie tego kwartału udostępnił schemat podatkowy standaryzowany, wskazując NSP. W przypadku, w którym przekazanie danych, o których mowa w zdaniu pierwszym, naruszałoby obowiązek zachowania prawnie chronionej tajemnicy zawodowej, obowiązek ich przekazania nie obejmuje danych korzystającego oraz danych identyfikujących podmiot uczestniczący określony w § 1 pkt 11, który nie zwolnił promotora lub wspomagającego z obowiązku zachowania tajemnicy w tym zakresie.
 
 **Art. 86g.**
 
 § 1. Informacja o schemacie podatkowym przekazywana jest drogą elektroniczną do Szefa Krajowej Administracji Skarbowej.
 
-§ 2. Po otrzymaniu informacji o schemacie podatkowym Szef Krajowej Administracji Skarbowej nadaje NSP, chyba że w przekazanej informacji został już wskazany NSP zgodnie z art. 86f § 1 pkt 1.
+§ 2. Szef Krajowej Administracji Skarbowej nadaje NSP, chyba że informacja o schemacie podatkowym zawiera NSP nadany przez inne państwo członkowskie Unii Europejskiej.
 
-§ 2a. Szef Krajowej Administracji Skarbowej doręcza przekazującemu informację o schemacie podatkowym potwierdzenie nadania NSP zawierające NSP, NZSPT oraz dane wskazane w przekazanej informacji o schemacie podatkowym.
+§ 2a. Szef Krajowej Administracji Skarbowej przekazuje potwierdzenie nadania NSP zawierające NSP oraz dane wskazane w przekazanej informacji o schemacie podatkowym. W przypadku schematów podatkowych transgranicznych potwierdzenie nadania NSP zawiera również NZSPT.
 
-§ 2b. W przypadku gdy przekazującym informację o schemacie podatkowym jest osoba fizyczna, potwierdzenie nadania NSP w zakresie danych identyfikacyjnych przekazującego tę informację zawiera wyłącznie imię i nazwisko oraz TIN w rozumieniu art. 24 ust. 1 pkt 45 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami tej osoby, a w przypadku osób fizycznych niemających miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej – dodatkowo numer i serię paszportu lub innego dokumentu potwierdzającego tożsamość.
+§ 2b. W przypadku gdy przekazującym informację o schemacie podatkowym jest osoba fizyczna, potwierdzenie nadania NSP w zakresie danych identyfikujących przekazującego tę informację zawiera wyłącznie imię i nazwisko oraz identyfikator podatkowy tej osoby.
 
-§ 2c. W przypadku gdy korzystającym, promotorem lub podmiotem, o którym mowa w art. 86f § 1 pkt 5, jest osoba fizyczna, dane identyfikacyjne tego podmiotu są wskazane w potwierdzeniu nadania NSP, przy czym odrębnie ujmuje się dane osobowe jednej osoby fizycznej.
+§ 2c. W przypadku gdy korzystającym lub podmiotami, o których mowa w art. 86f § 1 pkt 1, 11 i 12, są osoby fizyczne, dane identyfikujące tego korzystającego i te podmioty wskazuje się wyłącznie w załącznikach do potwierdzenia nadania NSP, przy czym jeden załącznik zawiera dane osobowe dotyczące jednej osoby fizycznej.
 
-§ 3. Potwierdzenie nadania NSP jest wydawane niezwłocznie, niepóźniej niż w terminie 14 dni od dnia wpływu poprawnej informacji o schemacie podatkowym do Szefa Krajowej Administracji Skarbowej.
+§ 3. Potwierdzenie nadania NSP jest wydawane niezwłocznie, niepóźniej niż w terminie 7 dni od dnia wpływu poprawnej informacji o schemacie podatkowym do Szefa Krajowej Administracji Skarbowej.
 
 § 4. (uchylony)
 
-§ 5. Za pomocą internetowego narzędzia dostępnego na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych zainteresowany może potwierdzić poprawność lub ważność NSP nadanego przez Szefa Krajowej Administracji Skarbowej. Potwierdzenie zawiera informację tylko o poprawności lub ważności NSP.
-
-§ 6. Nadanie NSP jest równoznaczne z potwierdzeniem, że opisane w informacji o schemacie podatkowym uzgodnienie jest schematem podatkowym.
-
-§ 7. Nadanie NSP nie stanowi potwierdzenia, że:
-
-- **1)** przekazana informacja o schemacie podatkowym została wypełniona zgodnie ze stanem rzeczywistym;
-- **2)** opisane w przekazanej informacji o schemacie podatkowym zdarzenia, czynności lub sposoby opodatkowania są zgodne z prawem.
+§ 5. Za pomocą internetowego narzędzia dostępnego na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych zainteresowany może potwierdzić poprawność lub ważność NSP. Potwierdzenie zawiera informację tylko o poprawności lub ważności NSP.
 
 **Art. 86h.**
 
-§ 1. Szef Krajowej Administracji Skarbowej może zwrócić się do przekazującego informacje na podstawie przepisów niniejszego rozdziału o ich uzupełnienie lub wyjaśnienie wątpliwości co do ich treści zarówno przed nadaniem NSP, jak i po nadaniu NSP, w szczególności w celu automatycznej wymiany informacji o schematach podatkowych.
+§ 1. Szef Krajowej Administracji Skarbowej może zwrócić się do przekazującego informacje na podstawie przepisów niniejszego rozdziału o ich uzupełnienie lub wyjaśnienie wątpliwości co do ich treści zarówno przed, jak i po nadaniu NSP, w szczególności w celu automatycznej wymiany informacji o schematach podatkowych transgranicznych.
 
-§ 1a. Promotor lub korzystający przekazujący informację, o której mowa w art. 86b § 1 oraz art. 86c § 1, w terminie 7 dni od dnia jej złożenia może uzupełnić uprzednio przekazane przez siebie dane o schemacie podatkowym również bez wezwania Szefa Krajowej Administracji Skarbowej, w szczególności jeżeli dane przekazane w dokumencie pierwotnym są niepełne lub zawierają błędy.
+§ 1a. Uzupełnienie informacji o schemacie podatkowym polega na przekazaniu pełnego zakresu danych, o których mowa w art. 86f § 1.
 
-§ 1b. Uzupełnienie przekazanych danych, o których mowa w § 1 i 1a, następuje przez ponowne przekazanie wymaganych dla danej informacji danych.
-
-§ 1c. Promotor, korzystający lub ich pełnomocnik, który bezzasadnie odmówi lub nie dokona w terminie wyznaczonym w wezwaniu przekazania uzupełnienia lub wyjaśnień, o których mowa w § 1, może zostać ukarany karą porządkową. Karę porządkową nakłada Szef Krajowej Administracji Skarbowej w trybie i na zasadach określonych w przepisach działu IV rozdziału 22. 2. Nie wszczyna się postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe wyłącznie w oparciu o informacje przekazane na podstawie przepisów niniejszego rozdziału, z wyłączeniem czynów polegających na:
-
-- **1)** przekazaniu po terminie informacji, o których mowa w art. 80f § 1 i 2 ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy;
-- **2)** posługiwaniu się unieważnionym NSP.
+§ 2. Nie wszczyna się postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe wyłącznie w oparciu o informacje przekazywane na podstawie niniejszego rozdziału.
 
 **Art. 86i.**
 
-§ 1. Szef Krajowej Administracji Skarbowej wydaje niezwłocznie, niepóźniej niż w terminie 30 dni od dnia wpływu informacji o schemacie podatkowym, postanowienie o odmowie nadania NSP, w przypadku stwierdzenia, że:
+§ 1. Szef Krajowej Administracji Skarbowej wydaje postanowienie o odmowie nadania NSP w przypadku stwierdzenia, że przekazana informacja o schemacie podatkowym nie spełnia wymogów określonych dla tej informacji.
 
-- **1)** przekazana informacja o schemacie podatkowym nie spełnia wymogów:
-    - **a)** uznania danego uzgodnienia za schemat podatkowy,
-    - **b)** określonych w art. 86f § 1 i art. 86n § 1;
+§ 2. Szef Krajowej Administracji Skarbowej unieważnia z urzędu, w drodze postanowienia, NSP nadany schematowi podatkowemu w przypadku:
 
-- **2)** przekazana informacja o schemacie podatkowym dotyczy uzgodnienia, które zostało wskazane w innej informacji o schemacie podatkowym przekazanej Szefowi Krajowej Administracji Skarbowej, spełniającej wymogi, o których mowa w art. 86f § 1 i art. 86n § 1.
+- **1)** wielokrotnego nadania NSP temu samemu schematowi podatkowemu;
+- **2)** nadania NSP na podstawie fałszywych lub fikcyjnych danych.
 
-§ 2. Szef Krajowej Administracji Skarbowej unieważnia z urzędu, w drodze postanowienia, NSP w przypadku stwierdzenia:
-
-- **1)** wielokrotnego nadania NSP temu samemu schematowi podatkowemu, rozumianemu jako uzgodnienie, które posiada te same cechy rozpoznawcze i dotyczy tych samych uczestników uzgodnienia;
-- **2)** nadania NSP na podstawie fałszywych lub fikcyjnych danych;
-- **3)** wyjścia na jaw istotnych dla sprawy nowych okoliczności, istniejących w dniu nadania NSP, lecz nieznanych Szefowi Krajowej Administracji Skarbowej w momencie nadania NSP.
-
-§ 2a. Szef Krajowej Administracji Skarbowej, w drodze postanowienia, może unieważnić NSP na wniosek przekazującego informację o schemacie podatkowym, w przypadku gdy schematowi podatkowemu przekazanemu w tej informacji NSP został nadany przez Szefa Krajowej Administracji Skarbowej na podstawie przekazania innej informacji o schemacie podatkowym. We wniosku o unieważnienie NSP składający wniosek jest obowiązany wskazać NSP, którego unieważnienia żąda.
-
-§ 3. W postanowieniu, o którym mowa w § 2 pkt 1, Szef Krajowej Administracji Skarbowej wskazuje również właściwy NSP, którym należy się posługiwać w odniesieniu do schematu podatkowego.
+§ 3. W postanowieniu, o którym mowa w § 2 pkt 1, Szef Krajowej Administracji Skarbowej wskazuje właściwy NSP dla danego schematu podatkowego.
 
 § 4. Nie można posługiwać się unieważnionym NSP, a unieważniony NSP nie może zostać ponownie nadany.
 
@@ -3237,61 +3152,80 @@ source: pdf
 
 § 6. W sytuacji braku możliwości potwierdzenia tożsamości lub istnienia podmiotu, który przekazał informację o schemacie podatkowym, Szef Krajowej Administracji Skarbowej pozostawia informację o schemacie podatkowym bez rozpatrzenia.
 
-§ 7. Zastosowanie się do postanowienia o odmowie nadania NSP, o którym mowa w § 1 pkt 1 lit. a, ze względu na uznanie, że dane uzgodnienie nie jest schematem podatkowym, nie może szkodzić:
-
-- **1)** przekazującemu informację, o którym mowa w art. 86b § 1 i art. 86c § 1 i 2;
-- **2)** uczestnikom tego uzgodnienia.
-
-**Art. 86ia.** (uchylony)
+**Art. 86ia.** Szef Krajowej Administracji Skarbowej doręcza potwierdzenie nadania NSP oraz inne pisma w zakresie związanym ze stosowaniem przepisów art. 86g–86i, za pomocą środków komunikacji elektronicznej, na adres do doręczeń elektronicznych wskazany przez przekazującego w informacji o schemacie podatkowym.
 
 **Art. 86j.**
 
-§ 1. Korzystający, który dokonywał w danym okresie rozliczeniowym jakichkolwiek czynności będących elementem schematu podatkowego lub uzyskiwał wynikającą z niego korzyść podatkową, przekazuje Szefowi Krajowej Administracji Skarbowej informację o stosowaniu schematu podatkowego w terminie do końca czwartego miesiąca następującego po zakończeniu:
-
-- **1)** roku podatkowego:
-    - **a)** w przypadku korzystającego będącego podatnikiem podatku dochodowego od osób fizycznych albo podatku dochodowego od osób prawnych,
-    - **b)** podatkowej grupy kapitałowej w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych – w przypadku korzystającego wchodzącego w skład tej podatkowej grupy kapitałowej;
-
-- **2)** roku kalendarzowego – w przypadku korzystającego niebędącego podatnikiem podatku dochodowego od osób fizycznych albo podatnikiem podatku dochodowego od osób prawnych.
-
-§ 1a. Informacja o stosowaniu schematu podatkowego jest przekazywana dla każdego schematu podatkowego na odrębnym formularzu i zawiera:
+§ 1. Korzystający, który dokonywał w danym okresie rozliczeniowym jakichkolwiek czynności będących elementem schematu podatkowego lub uzyskiwał wynikającą z niego korzyść podatkową, w terminie złożenia deklaracji podatkowej dotyczącej tego okresu rozliczeniowego przekazuje do Szefa Krajowej Administracji Skarbowej informację, według ustalonego wzoru, o zastosowaniu schematu podatkowego zawierającą:
 
 - **1)** NSP tego schematu podatkowego;
-- **2)** wysokość uzyskanej przez korzystającego w tym roku podatkowym lub kalendarzowym korzyści podatkowej wynikającej z tego schematu podatkowego, jeżeli wystąpiła, a w przypadku braku możliwości wskazania wysokości korzyści podatkowej – szacunkową wysokość korzyści podatkowej.
+- **2)** wysokość korzyści podatkowej wynikającej ze schematu podatkowego – jeżeli korzystający uzyskiwał w danym okresie rozliczeniowym taką korzyść.
 
-§ 1b. Kwoty, o których mowa w § 1a pkt 2, wyrażone w innej walucie niż złoty, przelicza się na złote według średniego kursu danej waluty obcej ogłoszonego przez Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień przekazania informacji o stosowaniu schematu podatkowego.
+§ 2. W przypadku gdy schemat podatkowy, o którym mowa w § 1, nie posiada NSP, informacja, o której mowa w § 1, zawiera również dane, o których mowa w art. 86f.
 
-§ 2. (uchylony)
+§ 3. Jeżeli korzystający posiada dane, o których mowa w art. 86f, dotyczące schematu podatkowego, które odbiegają od danych zawartych w otrzymanym przez niego potwierdzeniu nadania NSP lub informacji, o której mowa w art. 86f § 4, w informacji, o której mowa w § 1, korzystający modyfikuje te dane dla zapewnienia ich zgodności ze stanem rzeczywistym.
 
-§ 3. (uchylony)
+§ 4. Przekazywana informacja, o której mowa w § 1, w tym zawierająca dane wskazane w § 2 lub 3, jest podpisywana przez:
 
-§ 4. (uchylony)
+- **1)** osobę fizyczną – w przypadku podatnika będącego osobą fizyczną,
+- **2)** osobę upoważnioną przez przedsiębiorcę zagranicznego do reprezentowania go w oddziale – w przypadku podatnika będącego przedsiębiorcą zagranicznym posiadającym oddział działający na terytorium Rzeczypospolitej Polskiej,
+- **3)** osobę uprawnioną do reprezentacji – w przypadku pozostałych podatników – przy czym nie jest dopuszczalne podpisanie tej informacji przez pełnomocnika.
 
 § 5. (uchylony)
 
-§ 6. (uchylony)
+§ 6. W przypadku korzystającego wchodzącego w skład podatkowej grupy kapitałowej w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych lub grupy VAT w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług informację, o której mowa w § 1, korzystający przekazuje w terminie złożenia deklaracji podatkowej dotyczącej danego okresu rozliczeniowego odpowiednio podatkowej grupy kapitałowej albo grupy VAT.
 
 § 7. Informacja, o której mowa w § 1, składana jest pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia i zawiera klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
-**Art. 86k.** (uchylony)
+**Art. 86k.**
 
-**Art. 86l.** (uchylony)
+§ 1. Minister właściwy do spraw finansów publicznych może wydać i opublikować w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych ogólne wyjaśnienia dotyczące możliwości zastosowania klauzuli przeciwko unikaniu opodatkowania lub innych przepisów mających na celu przeciwdziałanie unikaniu opodatkowania w przypadku zastosowania schematu podatkowego lub kategorii schematów podatkowych.
 
-**Art. 86m.** (uchylony)
+§ 2. W celu wydania wyjaśnień, o których mowa w § 1, minister właściwy do spraw finansów publicznych może zwrócić się o opinię do Rady, a także do Szefa Krajowej Administracji Skarbowej, przedstawiając założenia takich wyjaśnień lub ich projekt.
+
+§ 3. Publikując wyjaśnienia, o których mowa w § 1, minister właściwy do spraw finansów publicznych może wskazać NSP schematów podatkowych, których te wyjaśnienia dotyczą. Niewskazanie NSP schematu podatkowego nie wyklucza możliwości zastosowania klauzuli przeciwko unikaniu opodatkowania lub innych przepisów mających na celu przeciwdziałanie unikaniu opodatkowania do takiego schematu podatkowego.
+
+**Art. 86l.**
+
+§ 1. Osoby prawne oraz jednostki organizacyjne nieposiadające osobowości prawnej będące promotorami, zatrudniające promotorów lub faktycznie wypłacające im wynagrodzenie, których przychody lub koszty, w rozumieniu przepisów o rachunkowości, ustalone na podstawie prowadzonych ksiąg rachunkowych, przekroczyły w roku poprzedzającym rok obrotowy równowartość 8 000 000 zł, wprowadzają i stosują wewnętrzną procedurę w zakresie przeciwdziałania niewywiązywaniu się z obowiązku przekazywania informacji o schematach podatkowych, zwaną dalej „wewnętrzną procedurą”.
+
+§ 2. Wewnętrzna procedura określa – z uwzględnieniem charakteru, rodzaju i rozmiaru prowadzonej działalności – stosowane zasady postępowania i obejmuje w szczególności:
+
+- **1)** określenie czynności lub działań podejmowanych w celu, o którym mowa w § 1;
+- **2)** środki stosowane w celu właściwego wypełnienia obowiązku przekazywania informacji o schematach podatkowych;
+- **3)** określenie zasad przechowywania dokumentów oraz informacji;
+- **4)** określenie zasad wykonywania obowiązków obejmujących przekazywanie Szefowi Krajowej Administracji Skarbowej informacji o schematach podatkowych;
+- **5)** określenie zasad upowszechniania wśród pracowników tego podmiotu wiedzy z zakresu przepisów niniejszego rozdziału;
+- **6)** określenie zasad zgłaszania przez pracowników rzeczywistych lub potencjalnych naruszeń przepisów niniejszego rozdziału;
+- **7)** określenie zasad kontroli wewnętrznej lub audytu przestrzegania przepisów niniejszego rozdziału oraz zasad postępowania określonych w wewnętrznej procedurze.
+
+§ 3. Wewnętrzna procedura podlega akceptacji przez członków kadry kierowniczej wyższego szczebla danego podmiotu, w tym członków zarządu lub dyrektorów posiadających wiedzę z zakresu prawa podatkowego oraz podejmujących decyzje mające wpływ na ryzyko jego nieprzestrzegania przez kontrahentów będących korzystającymi.
+
+§ 4. Podmiot obowiązany do stosowania w roku obrotowym wewnętrznej procedury zgodnie z § 1 jest obowiązany do jej stosowania przez okres kolejno następujących po tym roku 3 lat obrotowych, w przypadku gdy wysokość przychodów lub kosztów, o których mowa w § 1, nie przekroczyła w roku poprzedzającym ten okres równowartości 8 000 000 zł.
+
+**Art. 86m.**
+
+§ 1. Podmioty, o których mowa w art. 86l § 1, w przypadku niedopełnienia obowiązków, o których mowa w art. 86l, podlegają karze pieniężnej. Karę pieniężną nakłada Szef Krajowej Administracji Skarbowej, w drodze decyzji, w wysokości niewiększej niż 2 000 000 zł.
+
+§ 2. W przypadku stwierdzenia prawomocnym wyrokiem sądu popełnienia czynu wymienionego w art. 80f ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633 oraz z 2026 r. poz. 347 i 421) przez promotora będącego osobą fizyczną zatrudnioną lub faktycznie otrzymującą wynagrodzenie od podmiotu, o którym mowa w art. 86l § 1, który nie dopełnił obowiązków, o których mowa w art. 86l, kara pieniężna, o której mowa w § 1, może zostać nałożona w wysokości niewiększej niż 10 000 000 zł.
+
+§ 3. W zakresie nieuregulowanym w niniejszym rozdziale do nakładania kary pieniężnej stosuje się przepisy działu IVA Kodeksu postępowania administracyjnego.
+
+§ 4. Do postępowania w sprawie nałożenia kary pieniężnej, o której mowa w § 1, stosuje się odpowiednio przepisy działu IV, przy czym od decyzji w sprawie nałożenia kary pieniężnej przysługuje odwołanie do ministra właściwego do spraw finansów publicznych.
 
 **Art. 86n.**
 
-§ 1. Informacje, o których mowa w art. 86b § 1, art. 86c § 1 i 2, art. 86f § 4 i art. 86j § 1, są opatrywane podpisem elektronicznym i przesyłane za pomocą środków komunikacji elektronicznej w postaci elektronicznej odpowiadającej strukturze logicznej, o której mowa w § 2.
+§ 1. Informacje i zawiadomienia, o których mowa w art. 86b § 1 i 6, art. 86c § 1 i 2, art. 86d § 3, 4 i 5, art. 86f § 4 oraz art. 86j § 1, są przesyłane za pomocą środków komunikacji elektronicznej w postaci elektronicznej odpowiadającej strukturze logicznej, o której mowa w § 2.
 
-§ 2. Struktura logiczna postaci elektronicznej informacji, o których mowa w art. 86b § 1, art. 86c § 1 i 2, art. 86f § 4 i art. 86j § 1, jest dostępna w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych.
+§ 2. Struktura logiczna postaci elektronicznej informacji i zawiadomień, o których mowa w art. 86b § 1 i 6, art. 86c § 1 i 2, art. 86d § 3, 4 i 5, art. 86f § 4 oraz art. 86j § 1, jest dostępna w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych.
 
-§ 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób przesyłania informacji, o których mowa w art. 86b § 1, art. 86c § 1 i 2, art. 86f § 4 i art. 86j § 1, za pomocą środków komunikacji elektronicznej, mając na uwadze usprawnienie wypełniania, przekazywania i przetwarzania tych informacji oraz uwzględniając potrzebę zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności danych w nich zawartych i potrzebę ich ochrony przed nieuprawnionym dostępem.
+§ 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób przesyłania informacji, o których mowa w art. 86b § 1 i 6, art. 86c § 1 i 2, art. 86d § 3, 4 i 5, art. 86f § 4 oraz art. 86j § 1, za pomocą środków komunikacji elektronicznej, mając na uwadze usprawnienie wypełniania, przekazywania i przetwarzania tych informacji oraz uwzględniając potrzebę zapewnienia bezpieczeństwa, wiarygodności i niezaprzeczalności danych w nich zawartych i potrzebę ich ochrony przed nieuprawnionym dostępem.
 
 § 4. (uchylony)
 
-**Art. 86na.** Pełnomocnictwo szczególne do działania w sprawie z zakresu stosowania przepisów niniejszego rozdziału upoważnia również do działania w innych sprawach z tego samego zakresu, chyba że w pełnomocnictwie zastrzeżono inaczej.
+**Art. 86na.** Pełnomocnictwo szczególne do działania w sprawie z zakresu stosowania art. 86b–86ia upoważnia również do działania w innych sprawach z tego samego zakresu, chyba że w pełnomocnictwie zastrzeżono inaczej.
 
-**Art. 86o.** W zakresie nieuregulowanym w przepisach niniejszego rozdziału stosuje się odpowiednio przepisy art. 120, art. 125, art. 126, art. 129, art. 130, art. 140, art. 208, art. 211–215 oraz działu IV rozdziałów 3, 3a, 5–8, 11, 14, 16 i 22.
+**Art. 86o.** W zakresie nieuregulowanym w art. 86b–86ia stosuje się odpowiednio przepisy art. 120, art. 125, art. 126, art. 129, art. 130, art. 135, art. 140, art. 165 § 3b, art. 165a, art. 168, art. 170, art. 171, art. 189 § 3, art. 208, działu IV rozdziału 3a, rozdziału 5 z wyłączeniem art. 144a § 1b, rozdziałów 6, 7, 14, 16 i 23 oraz działu VIIIA.
 
 #### Rozdział 12 Rachunki
 
@@ -3729,8 +3663,6 @@ source: pdf
 - **4)** została dokonana z zastosowaniem mechanizmu podzielonej płatności, o którym mowa w art. 108a ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, lub
 - **5)** wynika z faktury dokumentującej czynności z tytułu wewnątrzwspólnotowego nabycia towarów, importu towarów, importu usług lub dostawy towarów rozliczanej przez nabywcę.
 
-§ 3a. Pełnomocnictwo do podpisywania deklaracji udzielone na podstawie art. 80a § 1 obejmuje również upoważnienie do podpisywania zawiadomienia, o którym mowa w § 3 pkt 2.
-
 § 4. Zawiadomienie, o którym mowa w § 3 pkt 2, zawiera:
 
 - **1)** numer identyfikacyjny, firmę (nazwę) oraz adres siedziby albo, w przypadku podatnika będącego osobą fizyczną, imię i nazwisko oraz adres stałego miejsca prowadzenia działalności, a w przypadku nieposiadania stałego miejsca prowadzenia działalności – adres miejsca zamieszkania, podatnika, który dokonał zapłaty należności;
@@ -3956,7 +3888,7 @@ source: pdf
 
 § 2. Zadaniem Rady jest także opiniowanie projektów ustaw podatkowych i zmian w przepisach prawa podatkowego zawartych w innych aktach normatywnych związanych z przeciwdziałaniem unikaniu opodatkowania.
 
-§ 3. (uchylony)
+§ 3. Na wniosek ministra właściwego do spraw finansów publicznych, o którym mowa w art. 86k § 2, Rada może również wydawać opinie dotyczące przedstawionych założeń lub projektów ogólnych wyjaśnień, o których mowa w art. 86k § 2.
 
 § 4. Rada może wydawać opinie w sprawach dotyczących cofnięcia skutków unikania opodatkowania.
 
@@ -4438,7 +4370,8 @@ source: pdf
 
 - **1)** banku – rozumie się przez to:
     - **a)** bank krajowy w rozumieniu art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331 i 340),
-    - **b)** oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, [c) oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;] <c) oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;>
+    - **b)** oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe,
+    - **c)** oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 
 - **2)** blokadzie rachunku podmiotu kwalifikowanego – rozumie się przez to czasowe uniemożliwienie dysponowania środkami pieniężnymi zgromadzonymi na rachunku podmiotu kwalifikowanego prowadzonym przez bank lub spółdzielczą kasę oszczędnościowo-kredytową i korzystania z tych środków;
 - **3)** izbie rozliczeniowej – rozumie się przez to izbę rozliczeniową, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, która w roku kalendarzowym poprzedzającym o 2 lata rok kalendarzowy, w którym będą wykonywane obowiązki określone w niniejszym dziale, rozliczyła największą liczbę poleceń przelewu w złotych ze wszystkich izb rozliczeniowych działających na podstawie tego przepisu;
@@ -4987,7 +4920,7 @@ source: pdf
 - **1)** dane identyfikujące wnioskodawcę;
 - **2)** wskazanie podmiotów dokonujących czynności;
 - **3)** wyczerpujący opis czynności wraz ze wskazaniem występujących między podmiotami powiązań w rozumieniu art. 23m ust. 1 pkt 5 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych i art. 11a ust. 1 pkt 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych;
-- **4)** NSP w rozumieniu art. 86a § 2 pkt 6 odnoszący się do uzgodnienia albo wyjaśnienie, z jakich powodów faktycznych lub prawnych uzgodnienie nie podlegało zgłoszeniu celem nadania NSP w rozumieniu art. 86a § 2 pkt 6.
+- **4)** NSP w rozumieniu art. 86a § 1 pkt 5 odnoszący się do uzgodnienia albo wyjaśnienie, z jakich powodów faktycznych lub prawnych uzgodnienie nie podlegało zgłoszeniu w celu jego nadania;
 - **5)** wskazanie celów, których realizacji czynność ma służyć;
 - **6)** wskazanie ekonomicznego lub gospodarczego uzasadnienia czynności;
 - **7)** określenie skutków podatkowych, w tym korzyści podatkowych, będących rezultatem czynności objętych wnioskiem;
@@ -5163,7 +5096,7 @@ source: pdf
 
 **Art. 133.**
 
-§ 1. Stroną w postępowaniu podatkowym jest podatnik, płatnik, inkasent lub ich następca prawny, a także osoba trzecia, o której mowa w art. 110– 117e, która z uwagi na swój interes prawny żąda czynności organu podatkowego, do której czynność organu podatkowego się odnosi lub której interesu prawnego działanie organu podatkowego dotyczy.
+§ 1. Stroną w postępowaniu podatkowym jest podatnik, płatnik, inkasent lub ich następca prawny, a także osoba trzecia, o której mowa w art. 110– 117c, która z uwagi na swój interes prawny żąda czynności organu podatkowego, do której czynność organu podatkowego się odnosi lub której interesu prawnego działanie organu podatkowego dotyczy.
 
 § 2. Stroną w postępowaniu podatkowym może być również osoba fizyczna, osoba prawna lub jednostka organizacyjna niemająca osobowości prawnej inna niż wymieniona w § 1, jeżeli zgodnie z przepisami prawa podatkowego przed powstaniem obowiązku podatkowego ciążą na niej szczególne obowiązki lub zamierza skorzystać z uprawnień wynikających z tego prawa.
 
@@ -5175,11 +5108,6 @@ source: pdf
 
 - **1)** spółki, które tworzyły podatkową grupę kapitałową w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, w momencie upływu obowiązywania umowy lub utraty przez tę grupę statusu podatnika, albo
 - **2)** członkowie, którzy tworzyli grupę VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, w momencie utraty przez tę grupę statusu podatnika.
-
-§ 2d. Stroną w postępowaniu podatkowym w sprawie stwierdzenia nadpłaty w zakresie zobowiązań podatkowej grupy kapitałowej w rozumieniu przepisów ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych albo grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług mogą być:
-
-- **1)** spółki, które tworzyły podatkową grupę kapitałową w rozumieniu przepisów o podatku dochodowym od osób prawnych, w momencie utraty przez tę grupę statusu podatnika, albo
-- **2)** przedstawiciel grupy VAT w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, po utracie przez tę grupę statusu podatnika.
 
 § 3. W przypadku, o którym mowa w art. 92 § 3, jedną stroną postępowania są małżonkowie i każdy z nich jest uprawniony do działania w imieniu obojga.
 
@@ -5224,8 +5152,6 @@ source: pdf
 
 § 5. (uchylony)
 
-§ 6. Osoba niebędąca stroną, wzywana na podstawie art. 155 § 1 do złożenia wyjaśnień lub przedłożenia dokumentów, może działać przez pełnomocnika ogólnego lub szczególnego. Przepis art. 138b § 1 stosuje się odpowiednio.
-
 **Art. 138b.**
 
 § 1. Pełnomocnikiem strony może być osoba fizyczna mająca pełną zdolność do czynności prawnych.
@@ -5236,7 +5162,7 @@ source: pdf
 
 **Art. 138c.**
 
-§ 1. Pełnomocnictwo wskazuje dane identyfikacyjne mocodawcy, w tym jego identyfikator podatkowy, dane identyfikacyjne pełnomocnika, w tym jego identyfikator podatkowy i adres pełnomocnika do doręczeń w kraju. W przypadku pełnomocnika będącego nierezydentem pełnomocnictwo wskazuje także numer i serię paszportu lub innego dokumentu potwierdzającego tożsamość lub inny numer identyfikacyjny, o ile nie posiada on identyfikatora podatkowego.
+§ 1. Pełnomocnictwo wskazuje dane identyfikujące mocodawcę, w tym jego identyfikator podatkowy, dane identyfikujące pełnomocnika, w tym jego identyfikator podatkowy, a w przypadku nierezydenta – numer i serię paszportu lub innego dokumentu potwierdzającego tożsamość, lub inny numer identyfikacyjny, o ile nie posiada identyfikatora podatkowego, adres tego pełnomocnika do doręczeń w kraju, chyba że wskazuje adres do doręczeń elektronicznych, na który organy podatkowe mają doręczać pisma. Adwokat, radca prawny lub doradca podatkowy wskazuje adres do doręczeń elektronicznych.
 
 § 2. Pełnomocnik ustanowiony w procedurach szczególnych rozliczania podatku od towarów i usług, będący nierezydentem i nieposiadający identyfikatora podatkowego, ma obowiązek wskazać numer służący do identyfikacji dla celów podatkowych nadany w jego państwie. W przypadku braku takiego numeru pełnomocnik ten podaje numer i serię paszportu lub innego dokumentu potwierdzającego tożsamość. Pełnomocnik ten ma również obowiązek wskazać swój adres do doręczeń elektronicznych, chyba że posiada adres do doręczeń elektronicznych wpisany do bazy adresów elektronicznych, o której mowa w art. 25 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, zwanej dalej „bazą adresów elektronicznych”, albo wskaże inny adres do doręczeń elektronicznych, na który organ podatkowy będzie doręczał pisma.
 
@@ -5254,9 +5180,7 @@ source: pdf
 
 § 4. Informacje o udzieleniu pełnomocnictwa, o jego zmianie, odwołaniu lub wypowiedzeniu Szef Krajowej Administracji Skarbowej umieszcza w Centralnym Rejestrze Pełnomocnictw Ogólnych, zwanym dalej „Centralnym Rejestrem”.
 
-§ 5. Adwokat, radca prawny oraz doradca podatkowy mogą sami zgłaszać udzielenie im pełnomocnictwa ogólnego.
-
-§ 5a. Pełnomocnik może sam zawiadamiać o zmianie, odwołaniu lub wypowiedzeniu pełnomocnictwa ogólnego, ze wskazaniem daty zwolnienia z obowiązku reprezentacji.
+§ 5. Adwokat, radca prawny oraz doradca podatkowy mogą sami zgłaszać udzielenie im pełnomocnictwa ogólnego oraz zawiadamiać o jego zmianie, odwołaniu lub wypowiedzeniu, ze wskazaniem daty zwolnienia z obowiązku reprezentacji.
 
 § 6. W przypadku, o którym mowa w art. 138c § 3, pełnomocnictwo ogólne, zawiadomienie o jego zmianie, odwołaniu lub wypowiedzeniu zgłasza osoba sprawująca opiekę nad osobą, która nie może się podpisać, a w przypadku zgłoszenia pełnomocnictwa ustnie do protokołu – organ podatkowy.
 
@@ -5421,7 +5345,7 @@ source: pdf
 
 § 4. W przypadku braku możliwości doręczenia w sposób, o którym mowa w § 1a, gdy organem podatkowym jest wójt, burmistrz (prezydent miasta), pisma może doręczać sołtys, za pokwitowaniem.
 
-§ 5. (uchylony)
+§ 5. Doręczanie pism pełnomocnikowi będącemu adwokatem, radcą prawnym lub doradcą podatkowym oraz organom administracji publicznej następuje za pomocą środków komunikacji elektronicznej albo w siedzibie organu podatkowego.
 
 **Art. 144a.**
 
@@ -5436,9 +5360,9 @@ source: pdf
 
 **Art. 144b.**
 
-§ 1. W przypadku pism utrwalonych w postaci elektronicznej, które zostały opatrzone kwalifikowanym podpisem elektronicznym lub kwalifikowaną pieczęcią elektroniczną organu podatkowego, podpisem zaufanym albo podpisem osobistym, doręczenie może polegać na doręczeniu wydruku pisma odzwierciedlającego treść tego pisma.
+§ 1. W przypadku pism utrwalonych w postaci elektronicznej, które zostały opatrzone kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, doręczenie może polegać na doręczeniu wydruku pisma odzwierciedlającego treść tego pisma.
 
-§ 1a. (uchylony)
+§ 1a. Organ podatkowy oznacza pismo utrwalone w postaci elektronicznej klauzulą: „Tajemnica skarbowa”.
 
 § 2. Wydruk pisma, o którym mowa w § 1, zawiera:
 
@@ -5455,9 +5379,9 @@ source: pdf
 
 § 1. Pisma doręcza się stronie, a gdy strona działa przez przedstawiciela – temu przedstawicielowi.
 
-§ 2. Jeżeli ustanowiono pełnomocnika, pisma doręcza się pełnomocnikowi. W przypadku doręczania w sposób określony w art. 144 § 1b i 1c pisma doręcza się pełnomocnikowi pod adresem wskazanym w pełnomocnictwie.
+§ 2. Jeżeli ustanowiono pełnomocnika, pisma doręcza się pełnomocnikowi pod adresem wskazanym w pełnomocnictwie.
 
-§ 2a. (uchylony)
+§ 2a. Pełnomocnikowi mającemu miejsce zamieszkania za granicą, który nie wskazuje adresu do doręczeń w kraju, pisma doręcza się za pomocą środków komunikacji elektronicznej na wskazany adres elektroniczny.
 
 § 3. W razie niewyznaczenia pełnomocnika do doręczeń, o którym mowa w art. 138g, organ podatkowy doręcza pisma jednemu z pełnomocników.
 
@@ -5479,7 +5403,7 @@ source: pdf
 
 **Art. 148.**
 
-§ 1. W przypadku doręczania w sposób określony w art. 144 § 1b i 1c osobom fizycznym pisma doręcza się pod adresem miejsca ich zamieszkania albo pod adresem do doręczeń w kraju.
+§ 1. Pisma doręcza się osobom fizycznym pod adresem miejsca ich zamieszkania albo pod adresem do doręczeń w kraju.
 
 § 2. Pisma osobom fizycznym mogą być także doręczane:
 
@@ -5510,7 +5434,7 @@ source: pdf
 
 **Art. 151.**
 
-§ 1. W przypadku doręczania w sposób określony w art. 144 § 1b i 1c osobom prawnym oraz jednostkom organizacyjnym niemającym osobowości prawnej pisma doręcza się w lokalu ich siedziby lub w miejscu prowadzenia działalności – osobie upoważnionej do odbioru korespondencji lub prokurentowi. Przepisy art. 146, art. 148 § 2 pkt 1 oraz art. 150 i art. 150a stosuje się odpowiednio.
+§ 1. Osobom prawnym oraz jednostkom organizacyjnym niemającym osobowości prawnej pisma doręcza się w lokalu ich siedziby lub w miejscu prowadzenia działalności – osobie upoważnionej do odbioru korespondencji lub prokurentowi. Przepisy art. 146, art. 148 § 2 pkt 1 oraz art. 150 i art. 150a stosuje się odpowiednio.
 
 § 2. W razie niemożności doręczenia pisma w lokalu siedziby pisma doręcza się za pokwitowaniem zarządcy budynku lub dozorcy, gdy osoby te podjęły się oddania pisma adresatowi. Zawiadomienie o doręczeniu pisma zarządcy budynku lub dozorcy umieszcza się w oddawczej skrzynce pocztowej, na drzwiach lokalu siedziby adresata lub w widocznym miejscu przy wejściu na posesję, na której mieści się lokal tej siedziby.
 
@@ -5530,8 +5454,6 @@ source: pdf
 
 § 2. W przypadkach, o których mowa w § 1, uznaje się, że pismo doręczone zostało w dniu odmowy jego przyjęcia przez adresata.
 
-§ 3. Przepisy § 1 i 2 stosuje się odpowiednio do doręczania pisma w siedzibie organu podatkowego.
-
 **Art. 154.**
 
 § 1. Pisma skierowane do osób prawnych oraz jednostek organizacyjnych niemających osobowości prawnej, które nie mają organów, doręcza się kuratorowi wyznaczonemu przez sąd.
@@ -5546,7 +5468,7 @@ source: pdf
 
 § 2. Wnioski o doręczenie przekazywane są obcej władzy za pośrednictwem organu wyznaczonego przez ministra właściwego do spraw finansów publicznych.
 
-§ 3. Wójt, burmistrz (prezydent miasta), starosta, marszałek województwa oraz samorządowe kolegium odwoławcze przekazują wniosek o doręczenie do organu wyznaczonego przez ministra właściwego do spraw finansów publicznych za pośrednictwem dyrektora izby administracji skarbowej właściwego miejscowo ze względu na siedzibę wójta, burmistrza (prezydenta miasta), starosty, marszałka województwa albo samorządowego kolegium odwoławczego.
+§ 3. Wójt, burmistrz (prezydent miasta), starosta, marszałek województwa oraz samorządowe kolegium odwoławcze przekazują wniosek o doręczenie do organu wyznaczonego przez ministra właściwego do spraw finansów publicznych za pośrednictwem dyrektora izby skarbowej właściwego miejscowo ze względu na siedzibę wójta, burmistrza (prezydenta miasta), starosty, marszałka województwa albo samorządowego kolegium odwoławczego.
 
 § 4. Wniosek o doręczenie powinien zawierać dane niezbędne do identyfikacji podmiotu, któremu ma być doręczone pismo, w szczególności nazwisko lub nazwę (firmę) oraz adres, a także dane dotyczące przedmiotu pisma.
 
@@ -5662,10 +5584,7 @@ source: pdf
 
 § 5. Przepisów § 2 i § 4 nie stosuje się do postępowania w sprawie:
 
-- **1)** ustalenia zobowiązań podatkowych, które zgodnie z odrębnymi przepisami ustalane są corocznie, jeżeli:
-    - **a)** stan faktyczny, na podstawie którego ustalono wysokość zobowiązania podatkowego za poprzedni okres, nie uległ zmianie lub
-    - **b)** wydanie decyzji ustalającej wysokość zobowiązania podatkowego jest możliwe na podstawie danych znanych organowi podatkowemu z urzędu, a podatnik nie złożył w terminie informacji, o której mowa w przepisach prawa podatkowego;
-
+- **1)** ustalenia zobowiązań podatkowych, które zgodnie z odrębnymi przepisami ustalane są corocznie, jeżeli stan faktyczny, na podstawie którego ustalono wysokość zobowiązania podatkowego za poprzedni okres, nie uległ zmianie;
 - **2)** umorzenia zaległości podatkowych w przypadkach, o których mowa w art. 67d § 1;
 - **3)** nadania decyzji rygoru natychmiastowej wykonalności;
 - **4)** zabezpieczenia;
@@ -5683,8 +5602,6 @@ source: pdf
 - **4)** informacji o schemacie podatkowym.
 
 § 8. W przypadkach wymienionych w § 7 za datę wszczęcia postępowania przyjmuje się odpowiednio datę złożenia zeznania, deklaracji lub informacji.
-
-§ 8a. Przepisów § 3 i 3b nie stosuje się do postępowania w sprawie stwierdzenia nadpłaty, jeżeli nadpłata wynika ze skorygowanej deklaracji składanej po upływie terminu do jej złożenia. W takim przypadku za datę wszczęcia postępowania przyjmuje się datę złożenia tej korekty.
 
 § 9. Organ podatkowy przekazuje informacje, o których mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, przy pierwszej czynności skierowanej do strony, chyba że strona posiada te informacje, a ich zakres lub treść nie uległy zmianie.
 
@@ -6061,14 +5978,6 @@ source: pdf
 
 § 3. Jeżeli z dowodów zgromadzonych w toku postępowania, w szczególności zeznań strony, chyba że strona odmawia składania zeznań, wynikają wątpliwości co do istnienia lub nieistnienia stosunku prawnego lub prawa, z którym związane są skutki podatkowe, organ podatkowy występuje do sądu powszechnego o ustalenie istnienia lub nieistnienia tego stosunku prawnego lub prawa.
 
-**Art. 199b.**
-
-§ 1. Przesłuchanie strony lub świadka przez organ podatkowy może nastąpić przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość z jednoczesnym bezpośrednim przekazem obrazu i dźwięku, jeżeli organ podatkowy posiada odpowiednie środki techniczne.
-
-§ 2. Przesłuchanie strony lub świadka, w tym również przesłuchanie, o którym mowa w § 1, może zostać utrwalone za pomocą urządzenia rejestrującego obraz i dźwięk albo dźwięk, jeżeli organ podatkowy posiada odpowiednie środki techniczne.
-
-§ 3. Do czynności, o której mowa w § 1 i 2, przepisy art. 76 ust. 2, 4 i 5 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej oraz przepisy wydane na podstawie art. 76 ust. 6 tej ustawy stosuje się odpowiednio.
-
 **Art. 200.**
 
 § 1. Przed wydaniem decyzji organ podatkowy wyznacza stronie siedmiodniowy termin do wypowiedzenia się w sprawie zebranego materiału dowodowego.
@@ -6132,7 +6041,7 @@ source: pdf
 - **7)** w razie wniesienia skargi do sądu administracyjnego na decyzję uchylającą w całości decyzję organu pierwszej instancji i przekazującą sprawę do ponownego rozpatrzenia przez ten organ lub stwierdzającą nieważność decyzji;
 - **8)** w razie wystąpienia o opinię Rady.
 
-§ 1a. Organ podatkowy zawiesza postępowanie w sprawie dotyczącej odpowiedzialności osoby trzeciej do dnia, w którym decyzja, o której mowa w art. 108 § 2 pkt 2, stanie się ostateczna, z zastrzeżeniem art. 108 § 3 oraz art. 115 § 4. § 1aa. Ostateczna decyzja w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, albo prawomocne orzeczenie sądu powszechnego w sprawie, w której została wydana taka decyzja, oraz prawomocne orzeczenie sądu powszechnego zapadłe w wyniku skierowania przez okręgowego inspektora pracy powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, jest rozstrzygnięciem zagadnienia wstępnego w rozumieniu § 1 pkt 2.
+§ 1a. Organ podatkowy zawiesza postępowanie w sprawie dotyczącej odpowiedzialności osoby trzeciej do dnia, w którym decyzja, o której mowa w art. 108 § 2 pkt 2, stanie się ostateczna, z zastrzeżeniem art. 108 § 3 oraz art. 115 § 4. <§ 1aa. Ostateczna decyzja w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, albo prawomocne orzeczenie sądu powszechnego w sprawie, w której została wydana taka decyzja, oraz prawomocne orzeczenie sądu powszechnego zapadłe w wyniku skierowania przez okręgowego inspektora pracy powództwa o ustalenie istnienia lub treści stosunku pracy, o którym mowa w art. 33a ust. 3 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, jest rozstrzygnięciem zagadnienia wstępnego w rozumieniu § 1 pkt 2.>
 
 § 1b. Organ podatkowy może zawiesić postępowanie:
 
@@ -6258,10 +6167,7 @@ source: pdf
 - **7)** pouczenie o trybie odwoławczym – jeżeli od decyzji służy odwołanie;
 - **8)** podpis osoby upoważnionej, z podaniem jej imienia i nazwiska oraz stanowiska służbowego.
 
-§ 1a. Decyzja w sprawie ustalenia zobowiązania podatkowego w podatku od nieruchomości, podatku rolnym lub podatku leśnym, w tym w formie łącznego zobowiązania pieniężnego, sporządzana z wykorzystaniem systemu teleinformatycznego, może zamiast podpisu osoby upoważnionej do jej wydania zawierać:
-
-- **1)** podpis mechanicznie odtwarzany tej osoby lub nadruk imienia i nazwiska wraz ze stanowiskiem służbowym osoby upoważnionej do jej wydania – w przypadku decyzji w postaci papierowej;
-- **2)** wskazanie imienia i nazwiska wraz ze stanowiskiem służbowym osoby upoważnionej do jej wydania – w przypadku decyzji w postaci elektronicznej.
+§ 1a. Decyzja w sprawie ustalenia zobowiązania podatkowego w podatku od nieruchomości, podatku rolnym lub podatku leśnym, w tym w formie łącznego zobowiązania pieniężnego, sporządzana z wykorzystaniem systemu teleinformatycznego, może zamiast podpisu własnoręcznego osoby upoważnionej do jej wydania, zawierać podpis mechanicznie odtwarzany tej osoby lub nadruk imienia i nazwiska wraz ze stanowiskiem służbowym osoby upoważnionej do jej wydania.
 
 § 2. Decyzja, w stosunku do której może zostać wniesiona skarga do sądu administracyjnego, zawiera pouczenie o możliwości wniesienia skargi.
 
@@ -6291,7 +6197,7 @@ source: pdf
 
 § 4. W przypadku wydania decyzji o uzupełnieniu lub sprostowaniu decyzji termin do wniesienia odwołania lub skargi biegnie od dnia doręczenia tej decyzji.
 
-§ 5. Odmowa uzupełnienia lub sprostowania decyzji następuje w drodze postanowienia. W takim przypadku termin do wniesienia odwołania od decyzji lub skargi biegnie od dnia doręczenia tego postanowienia.
+§ 5. Odmowa uzupełnienia lub sprostowania decyzji następuje w drodze postanowienia, na które służy zażalenie. Przepis § 4 stosuje się odpowiednio.
 
 **Art. 214.** Nie może szkodzić stronie błędne pouczenie w decyzji co do prawa odwołania lub skargi do sądu administracyjnego albo brak takiego pouczenia.
 
@@ -6388,7 +6294,7 @@ source: pdf
 
 - **1)** niedopuszczalność odwołania;
 - **2)** uchybienie terminowi do wniesienia odwołania;
-- **3)** pozostawienie odwołania bez rozpatrzenia, jeżeli nie spełnia warunków wynikających z art. 168 § 2, 3 lub 3a lub art. 222.
+- **3)** pozostawienie odwołania bez rozpatrzenia, jeżeli nie spełnia warunków wynikających z art. 222.
 
 § 2. Postanowienia w sprawach wymienionych w § 1 są ostateczne.
 
@@ -6847,12 +6753,15 @@ source: pdf
 
 § 1. W razie stwierdzenia, że deklaracja zawiera błędy rachunkowe lub inne oczywiste omyłki bądź że wypełniono ją niezgodnie z ustalonymi wymaganiami, organ podatkowy w zależności od charakteru i zakresu uchybień:
 
-- **1)** koryguje deklarację, dokonując stosownych poprawek lub uzupełnień, jeżeli zmiana wysokości zobowiązania podatkowego, nadpłaty, zwrotu podatku, podatku naliczonego albo nadwyżki podatku naliczonego nad należnym w rozumieniu przepisów o podatku od towarów i usług do odliczenia w następnych okresach rozliczeniowych lub wysokości straty w wyniku tej korekty nie przekracza kwoty 10 000 zł;
+- **1)** koryguje deklarację, dokonując stosownych poprawek lub uzupełnień, jeżeli zmiana wysokości zobowiązania podatkowego, kwoty nadpłaty, kwoty zwrotu podatku albo kwoty nadwyżki podatku do przeniesienia lub wysokości straty w wyniku tej korekty nie przekracza kwoty 5000 zł;
 - **2)** zwraca się do składającego deklarację o jej skorygowanie oraz złożenie niezbędnych wyjaśnień, wskazując przyczyny, z powodu których informacje zawarte w deklaracji podaje się w wątpliwość.
 
-§ 2. W przypadku, o którym mowa w § 1 pkt 1, organ podatkowy doręcza podatnikowi informację o przyczynie korekty oraz związanej z korektą deklaracji zmianie wysokości zobowiązania podatkowego, nadpłaty, zwrotu podatku, podatku naliczonego albo nadwyżki podatku naliczonego nad należnym w rozumieniu przepisów o podatku od towarów i usług do odliczenia w następnych okresach rozliczeniowych, wysokości straty lub podatku do zapłaty, albo informację o braku takich zmian. Informacja ta zawiera pouczenie o prawie wniesienia sprzeciwu.
+§ 2. Organ podatkowy:
 
-§ 3. Na korektę deklaracji, o której mowa w § 1 pkt 1, podatnik może wnieść sprzeciw do organu, który dokonuje korekty, w terminie 14 dni od dnia doręczenia informacji, o której mowa w § 2. Wniesienie sprzeciwu anuluje korektę.
+- **1)** uwierzytelnia kopię skorygowanej deklaracji, o której mowa w § 1 pkt 1;
+- **2)** doręcza podatnikowi uwierzytelnioną kopię skorygowanej deklaracji wraz z informacją o związanej z korektą deklaracji zmianie wysokości zobowiązania podatkowego, kwoty nadpłaty lub zwrotu podatku albo kwoty nadwyżki podatku do przeniesienia lub wysokości straty, albo informacją o braku takich zmian, oraz pouczeniem o prawie wniesienia sprzeciwu.
+
+§ 3. Na korektę, o której mowa w § 1 pkt 1, podatnik może wnieść sprzeciw do organu, który dokonuje korekty, w terminie 14 dni od dnia doręczenia uwierzytelnionej kopii skorygowanej deklaracji. Wniesienie sprzeciwu anuluje korektę.
 
 § 4. W razie niewniesienia sprzeciwu w terminie, korekta deklaracji, o której mowa w § 1 pkt 1, wywołuje skutki prawne jak korekta deklaracji złożona przez podatnika.
 
@@ -7258,7 +7167,7 @@ source: pdf
 
 - **1)** informacjach podatkowych przekazywanych organom podatkowym przez podmioty inne niż wymienione w § 1;
 - **2)** aktach dokumentujących czynności sprawdzające;
-- **3)** aktach postępowania podatkowego, kontroli podatkowej, kontroli celno-skarbowej, aktach postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe i aktach postępowania w sprawach o przestępstwa, o których mowa w art. 2 ust. 1 pkt 15 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
+- **3)** aktach postępowania podatkowego, kontroli podatkowej, kontroli celno-skarbowej oraz aktach postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe;
 - **4)** dokumentacji rachunkowej organu podatkowego;
 - **5)** informacjach uzyskanych przez organy Krajowej Administracji Skarbowej z banków oraz z innych źródeł niż wymienione w § 1 lub w pkt 1;
 - **6)** informacjach uzyskanych w toku procedur rozstrzygania sporów dotyczących podwójnego opodatkowania oraz w toku postępowania w sprawie wydania uprzednich porozumień cenowych, o których mowa w ustawie z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych;
@@ -7290,12 +7199,10 @@ source: pdf
 - **3)** członkowie samorządowych kolegiów odwoławczych, a także pracownicy biur tych kolegiów;
 - **4)** minister właściwy do spraw finansów publicznych oraz pracownicy urzędu obsługującego tego ministra;
 - **4a)** Szef Krajowej Administracji Skarbowej;
-- **4b)** pracownicy jednostek organizacyjnych podległych ministrowi właściwemu do spraw finansów publicznych lub przez niego nadzorowanych, do których podstawowej działalności należy świadczenie usług informatycznych na rzecz urzędu obsługującego ministra właściwego do spraw finansów publicznych lub innych jednostek organizacyjnych podległych temu ministrowi lub przez niego nadzorowanych;
-- **5)** osoby odbywające staż, wolontariat i praktykę w urzędzie obsługującym ministra właściwego do spraw finansów publicznych lub w innych organach podatkowych;
+- **5)** osoby odbywające staż, praktykę zawodową lub studencką w urzędzie obsługującym ministra właściwego do spraw finansów publicznych lub w innych organach podatkowych;
 - **6)** przedstawiciele obcej władzy przebywający w siedzibach organów podatkowych, obecni w toku postępowania podatkowego lub obecni w toku czynności kontrolnych, w związku z wymianą informacji;
 - **7)** członkowie Rady GLOBE i Rady;
-- **8)** członkowie komisji doradczej i komisji do spraw pozasądowego rozstrzygania sporów oraz osoby, których dotyczy spór, ich przedstawiciele i pełnomocnicy, o których mowa w ustawie z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych;
-- **9)** osoby działające w imieniu podmiotów świadczących usługi informatyczne na rzecz organów podatkowych.
+- **8)** członkowie komisji doradczej i komisji do spraw pozasądowego rozstrzygania sporów oraz osoby, których dotyczy spór, ich przedstawiciele i pełnomocnicy, o których mowa w ustawie z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych.
 
 § 2. Osoby wymienione w § 1 są obowiązane do złożenia na piśmie przyrzeczenia następującej treści: „Przyrzekam, że będę przestrzegał tajemnicy skarbowej. Oświadczam, że są mi znane przepisy o odpowiedzialności karnej za ujawnienie tajemnicy skarbowej.”.
 
@@ -7318,7 +7225,7 @@ source: pdf
 
 **Art. 295b.** W toku kontroli, o której mowa w dziale III rozdziale 9, dziale IIIA rozdziale 5 oraz dziale VB rozdziale 6 ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami, dostęp do akt przysługuje pracownikowi załatwiającemu sprawę, jego przełożonemu oraz organowi przeprowadzającemu tę kontrolę.
 
-**Art. 295c.** Dostęp do informacji o schematach podatkowych oraz innych dokumentów związanych z tymi informacjami, zbieranych na podstawie działu III rozdziału 11a, przysługuje pracownikowi załatwiającemu sprawę lub prowadzącemu działalność analityczną i jego przełożonym oraz pracownikowi, funkcjonariuszowi i jego przełożonym przeprowadzającym kontrolę, o której mowa w art. 54 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.
+**Art. 295c.** Dostęp do informacji o schematach podatkowych oraz innych dokumentów związanych z tą informacją, zbieranych na podstawie działu III rozdziału 11a, przysługuje pracownikowi załatwiającemu sprawę lub prowadzącemu działalność analityczną i jego przełożonym.
 
 **Art. 295d.**
 
@@ -7330,30 +7237,29 @@ source: pdf
 
 **Art. 296.**
 
-§ 1. Akta [spraw] zawierające informacje:
+§ 1. Akta spraw zawierające informacje:
 
 - **1)** pochodzące z banków lub spółdzielczych kas oszczędnościowo-kredytowych oraz z innych instytucji finansowych,
 - **2)** określone w ustawie z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami, uzyskane od obcych państw, pochodzące z banków i innych instytucji finansowych, od raportujących operatorów platform w rozumieniu art. 75a ust. 1 pkt 14 tej ustawy oraz od raportujących dostawców usług w zakresie kryptoaktywów w rozumieniu art. 88e ust. 1 pkt 15 tej ustawy,
 - **3)** uzyskane w postępowaniu w sprawie wydania uprzedniego porozumienia cenowego, o którym mowa w dziale III ustawy z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych,
 - **4)** przekazane przez podatnika w ramach realizacji współdziałania, o którym mowa w dziale IIB, zawierające tajemnicę przedsiębiorstwa – przechowuje się w pomieszczeniach zabezpieczonych zgodnie z przepisami o ochronie informacji niejawnych.
 
-§ 2. Informacje, o których mowa w § 1, po ich wykorzystaniu są wyłączane z akt i przechowywane z zachowaniem zasad określonych dla informacji niejawnych o klauzuli „zastrzeżone”. Adnotacji o wyłączeniu dokonuje się w aktach.
+§ 2. Informacje, o których mowa w § 1, po ich wykorzystaniu są wyłączane z akt sprawy i przechowywane z zachowaniem zasad określonych dla informacji niejawnych o klauzuli „zastrzeżone”. Adnotacji o wyłączeniu dokonuje się w aktach sprawy.
 
-§ 3. Ponowne włączenie do akt informacji, o których mowa w § 1, następuje wyłącznie w przypadkach określonych w art. 297 i 297a.
+§ 3. Ponowne włączenie do akt sprawy informacji, o których mowa w § 1, następuje wyłącznie w przypadkach określonych w art. 297 i 297a.
 
 **Art. 297.**
 
-§ 1. [Akta, w tym akta zawierające informacje wymienione w art. 182, organy podatkowe, z wyjątkiem organów podatkowych wymienionych w art. 13 § 1 pkt 3, udostępniają wyłącznie:]<Akta, w tym akta zawierające informacje wymienione w art. 182 lub informacje dotyczące aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), organy podatkowe, z wyjątkiem organów podatkowych wymienionych w art. 13 § 1 pkt 3, udostępniają wyłącznie:>
+§ 1. Akta, w tym akta zawierające informacje wymienione w art. 182, naczelnicy urzędów skarbowych i naczelnicy urzędów celno-skarbowych udostępniają wyłącznie:
 
 - **1)** ministrowi właściwemu do spraw finansów publicznych, Szefowi Krajowej Administracji Skarbowej, dyrektorowi izby administracji skarbowej – w toku postępowania podatkowego, postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe, kontroli podatkowej lub kontroli celno-skarbowej;
 - **2)** innym naczelnikom urzędów skarbowych lub naczelnikom urzędów celno-skarbowych – w związku ze wszczętym postępowaniem podatkowym, postępowaniem w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe, kontrolą podatkową, kontrolą celno-skarbową lub w związku z postępowaniem przejętym w trybie art. 18d;
 - **2a)** Generalnemu Inspektorowi Informacji Finansowej – zgodnie z przepisami o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
-- **2b)** ministrowi właściwemu do spraw wewnętrznych, ministrowi właściwemu do spraw gospodarki, Generalnemu Inspektorowi Informacji Finansowej oraz Szefowi Krajowej Administracji Skarbowej – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego (Dz. U. z 2025 r. poz. 514) oraz w dziale Va ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
+- **2b)** ministrowi właściwemu do spraw wewnętrznych, Generalnemu Inspektorowi Informacji Finansowej oraz Szefowi Krajowej Administracji Skarbowej – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego (Dz. U. z 2025 r. poz. 514) oraz w dziale Va ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
 - **2c)** ministrowi właściwemu do spraw zagranicznych – w zakresie niezbędnym do podejmowania środków ograniczających w związku z działaniami destabilizującymi sytuację w Ukrainie;
 - **2d)** ministrowi właściwemu do spraw finansów publicznych – w zakresie niezbędnym do realizacji zadań określonych w rozdziale 6 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
 - **3)** sądom lub prokuratorowi – w związku z toczącym się postępowaniem;
-- **4)** Rzecznikowi Praw Obywatelskich – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 15 lipca 1987 r. o Rzeczniku Praw Obywatelskich (Dz. U. z 2024 r. poz. 1264);
-- **4a)** Rzecznikowi Małych i Średnich Przedsiębiorców – w zakresie niezbędnym do realizacji zadań określonych w art. 9 ust. 1 pkt 8 ustawy z dnia 6 marca 2018 r. o Rzeczniku Małych i Średnich Przedsiębiorców (Dz. U. z 2026 r. poz. 461);
+- **4)** Rzecznikowi Praw Obywatelskich – w związku z jego udziałem w postępowaniu przed sądem administracyjnym;
 - **5)** Prokuratorowi Generalnemu – na wniosek właściwego prokuratora:
     - **a)** w przypadkach określonych w dziale IV Kodeksu postępowania administracyjnego,
     - **b)** w związku z udziałem prokuratora w postępowaniu przed sądem administracyjnym;
@@ -7375,7 +7281,9 @@ source: pdf
 
 § 2. W przypadkach określonych w § 1 pkt 1 lub 2 stosuje się odpowiednio przepis art. 295.
 
-§ 3. W przypadkach, o których mowa w § 1, akta są oznaczane oraz przekazywane w sposób przewidziany w art. 184 § 2a. [§ 4. Naczelnicy urzędów skarbowych oraz naczelnicy urzędów celno-skarbowych udostępniają Najwyższej Izbie Kontroli, w związku z toczącym się postępowaniem kontrolnym, akta, o których mowa w § 1, po wyłączeniu z nich informacji wymienionych w art. 182, chyba że informacje takie zostały uprzednio udzielone Najwyższej Izbie Kontroli na podstawie odrębnych przepisów.] <§ 4. Naczelnicy urzędów skarbowych oraz naczelnicy urzędów celno-skarbowych udostępniają Najwyższej Izbie Kontroli, w związku z toczącym się postępowaniem kontrolnym, akta, o których mowa w § 1, po wyłączeniu z nich informacji wymienionych w art. 182 i informacji dotyczących aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, chyba że informacje takie zostały uprzednio udzielone Najwyższej Izbie Kontroli na podstawie odrębnych przepisów.
+§ 3. W przypadkach, o których mowa w § 1, akta spraw są oznaczane oraz przekazywane w sposób przewidziany w art. 184 § 2a.
+
+§ 4. Naczelnicy urzędów skarbowych oraz naczelnicy urzędów celno-skarbowych udostępniają Najwyższej Izbie Kontroli, w związku z toczącym się postępowaniem kontrolnym, akta, o których mowa w § 1, po wyłączeniu z nich informacji wymienionych w art. 182, chyba że informacje takie zostały uprzednio udzielone Najwyższej Izbie Kontroli na podstawie odrębnych przepisów.
 
 § 5. Naczelnicy urzędów skarbowych udostępniają Państwowej Komisji Wyborczej, w związku z badaniem sprawozdania komitetu wyborczego, informacji, o której mowa w art. 34 ust. 1, lub sprawozdania, o którym mowa w art. 38 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2023 r. poz. 1215), akta, o których mowa w § 1.
 
@@ -7391,7 +7299,7 @@ source: pdf
 
 § 4. Akta i dokumenty zawierające informacje, o których mowa w § 1 i 2, oznacza się klauzulą: „Tajemnica skarbowa”, a ich przekazanie następuje w trybie przewidzianym dla dokumentów zawierających informacje niejawne o klauzuli „zastrzeżone”.
 
-**Art. 297b.** Akta dotyczące wydania uprzedniego porozumienia cenowego, o którym mowa w dziale III ustawy z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych, oraz informacje wynikające z tych akt są udostępniane wyłącznie organom wymienionym w art. 297 § 1 pkt 1, 2a–5 i 7 na zasadach określonych w tym przepisie.
+**Art. 297b.** Akta sprawy dotyczącej wydania uprzedniego porozumienia cenowego, o którym mowa w dziale III ustawy z dnia 16 października 2019 r. o rozstrzyganiu sporów dotyczących podwójnego opodatkowania oraz zawieraniu uprzednich porozumień cenowych, oraz informacje wynikające z tych akt są udostępniane wyłącznie organom wymienionym w art. 297 § 1 pkt 1, 2a–5 i 7 na zasadach określonych w tym przepisie.
 
 **Art. 297c.**
 
@@ -7403,11 +7311,7 @@ source: pdf
 
 § 2. Udostępnienie, o którym mowa w § 1, może następować za pośrednictwem systemu teleinformatycznego.
 
-**Art. 297d.**
-
-§ 1. Minister właściwy do spraw finansów publicznych ma dostęp do informacji o schematach podatkowych oraz innych dokumentów związanych z tymi informacjami, zebranych w ramach czynności prowadzonych na podstawie działu III rozdziału 11a. Z danych tych korzysta w toku prowadzonych działań, w tym do realizowanych czynności analitycznych.
-
-§ 2. Naczelnik urzędu celno-skarbowego oraz dyrektor izby administracji skarbowej mają dostęp do informacji o schematach podatkowych oraz do innych dokumentów związanych z tymi informacjami, zebranych w ramach czynności prowadzonych na podstawie przepisów działu III rozdziału 11a, w celu weryfikacji wykonywania obowiązków wynikających z tych przepisów przez podmioty obowiązane, o których mowa w art. 2 ust. 1 pkt 16c ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej, lub w toku postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe określone w art. 80f ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy.
+**Art. 297d.** Minister właściwy do spraw finansów publicznych ma dostęp do informacji o schematach podatkowych oraz innych dokumentów związanych z tymi informacjami, zebranych w ramach czynności prowadzonych na podstawie działu III rozdziału 11a. Z danych tych korzysta w toku prowadzonych działań, w tym do realizowanych czynności analitycznych.
 
 **Art. 297e.**
 
@@ -7415,12 +7319,12 @@ source: pdf
 
 - **1)** Centralnemu Biuru Antykorupcyjnemu – w zakresie niezbędnym do realizacji zadań określonych w art. 2 ust. 1 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym,
 - **2)** Agencji Bezpieczeństwa Wewnętrznego – w zakresie niezbędnym do realizacji zadań określonych w art. 5 ust. 1 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu,
-- **3)** ministrowi właściwemu do spraw wewnętrznych oraz ministrowi właściwemu do spraw gospodarki – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego, 3a) ministrowi właściwemu do spraw informatyzacji – w zakresie niezbędnym do zapewnienia funkcjonowania usług dostępnych w e-Urzędzie Skarbowym udostępnianych przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019),
+- **3)** ministrowi właściwemu do spraw wewnętrznych – w zakresie niezbędnym do realizacji zadań określonych w ustawie z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego, 3a) ministrowi właściwemu do spraw informatyzacji – w zakresie niezbędnym do zapewnienia funkcjonowania usług dostępnych w e-Urzędzie Skarbowym udostępnianych przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019),
 - **4)** Policji – w zakresie niezbędnym do realizacji zadań określonych w art. 1 ust. 2 pkt 4 ustawy z dnia 6 kwietnia 1990 r. o Policji,
 - **5)** Straży Granicznej – w zakresie niezbędnym do realizacji zadań określonych w art. 1 ust. 2 pkt 4 ustawy z dnia 12 października 1990 r. o Straży Granicznej,
 - **6)** ministrowi właściwemu do spraw zagranicznych – w zakresie niezbędnym do podejmowania środków ograniczających w związku z działaniami destabilizującymi sytuację w Ukrainie,
 - **7)** prokuratorowi – w zakresie niezbędnym do realizacji zadań określonych w art. 3 § 1 pkt 1 i 8 ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390, z 2025 r. poz. 304 i 1178 oraz z 2026 r. poz. 26 i 370), 8) Przewodniczącemu Komisji Nadzoru Finansowego – w zakresie niezbędnym do realizacji zadań określonych w art. 4 ust. 1 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym,
-- **9)** Ubezpieczeniowemu Funduszowi Gwarancyjnemu – w zakresie i na zasadach określonych w rozdziale 8a ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695, z 2025 r. poz. 758, 1077, 1167 i 1669 oraz z 2026 r. poz. 27) – dane inne niż określone w art. 297c, jeżeli znajdują się w Centralnym Rejestrze Danych Podatkowych.
+- **9)** Ubezpieczeniowemu Funduszowi Gwarancyjnemu – w zakresie i na zasadach określonych w rozdziale 8a ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695, z 2025 r. poz. 758, 1077, 1167 i 1669 oraz z 2026 r. poz. 27) – dane niezawarte w aktach spraw podatkowych inne niż określone w art. 297c, jeżeli znajdują się w Centralnym Rejestrze Danych Podatkowych.
 
 § 2. Dane, o których mowa w § 1, mogą być udostępniane również za pośrednictwem systemu teleinformatycznego.
 
@@ -7441,7 +7345,7 @@ source: pdf
 
 § 2. Do faktur oraz innych danych wynikających z Krajowego Systemu e-Faktur, udostępnianych organom wymienionym w art. 297 § 1 pkt 2a–3 i 7–9, przepis art. 297 § 3 stosuje się odpowiednio.
 
-**Art. 298.** [Akta niezawierające informacji, o których mowa w art. 182, organy podatkowe udostępniają:] <Akta niezawierające informacji, o których mowa w art. 182, lub informacji dotyczących aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, organy podatkowe udostępniają:>
+**Art. 298.** Akta niezawierające informacji, o których mowa w art. 182, organy podatkowe udostępniają:
 
 - **1)** ministrowi właściwemu do spraw finansów publicznych;
 - **1a)** Szefowi Krajowej Administracji Skarbowej;
@@ -7459,7 +7363,6 @@ source: pdf
 - **6e)** organom właściwym w sprawach o naruszenie dyscypliny finansów publicznych – w zakresie niezbędnym do przeprowadzenia czynności sprawdzających i postępowania na podstawie przepisów o odpowiedzialności za naruszenie dyscypliny finansów publicznych;
 - **6f)** Prezesowi Urzędu Ochrony Konkurencji i Konsumentów – w związku z toczącym się postępowaniem prowadzonym na podstawie przepisów ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów, przepisów ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych oraz przepisów ustawy z dnia 17 listopada 2021 r. o przeciwdziałaniu nieuczciwemu wykorzystywaniu przewagi kontraktowej w obrocie produktami rolnymi i spożywczymi;
 - **6f)** (uchylony) 6g) Europejskiemu Urzędowi ds. Zwalczania Nadużyć Finansowych (OLAF) – w związku z toczącym się dochodzeniem administracyjnym prowadzonym przez ten Urząd lub przed wszczęciem dochodzenia;
-- **6h)** ministrowi właściwemu do spraw informatyzacji – w związku ze sprawowanym nadzorem nad dostawcami usług cyfrowych w zakresie wykonywania obowiązków dotyczących zgłaszania incydentów istotnych, wynikających z ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252 i 815);
 - **7)** innym organom – w przypadkach i na zasadach określonych w odrębnych ustawach oraz ratyfikowanych umowach międzynarodowych, których stroną jest Rzeczpospolita Polska, a także w porozumieniach zawartych na podstawie tych umów.
 
 **Art. 298a.**
@@ -7468,9 +7371,11 @@ source: pdf
 
 § 2. Dane, o których mowa w § 1, są udostępniane za pośrednictwem systemu teleinformatycznego.
 
-**Art. 299.** [§ 1. Organy podatkowe udostępniają informacje zawarte w aktach, z wyłączeniem informacji określonych w art. 182, organom i osobom wymienionym w art. 298.] <§ 1. Organy podatkowe udostępniają informacje zawarte w aktach, z wyłączeniem informacji określonych w art. 182 i informacji dotyczących aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, organom i osobom wymienionym w art. 298.
+**Art. 299.**
 
-§ 2. Organy podatkowe udostępniają informacje wynikające z akt w zakresie i na zasadach określonych w odrębnych ustawach oraz ratyfikowanych umowach międzynarodowych, których stroną jest Rzeczpospolita Polska, a także w porozumieniach zawartych na podstawie tych umów.
+§ 1. Organy podatkowe udostępniają informacje zawarte w aktach spraw podatkowych, z wyłączeniem informacji określonych w art. 182, organom i osobom wymienionym w art. 298.
+
+§ 2. Organy podatkowe udostępniają informacje wynikające z akt spraw podatkowych w zakresie i na zasadach określonych w odrębnych ustawach oraz ratyfikowanych umowach międzynarodowych, których stroną jest Rzeczpospolita Polska, a także w porozumieniach zawartych na podstawie tych umów.
 
 § 3. Informacje, o których mowa w § 1, udostępniane są również:
 
@@ -7491,17 +7396,16 @@ source: pdf
 - **12)** instytucjom zajmującym się obsługą, kontrolą lub audytem środków pochodzących z budżetu Unii Europejskiej lub środków niepodlegających zwrotowi, pochodzących z innych źródeł zagranicznych;
 - **13)** organizacjom pożytku publicznego – w zakresie i na zasadach określonych w ustawach podatkowych;
 - **14)** akredytowanym agencjom płatniczym realizującym zadania w ramach Wspólnej Polityki Rolnej;
-- **14a)** ministrowi właściwemu do spraw zdrowia i Prezesowi Narodowego Funduszu Zdrowia w celu realizacji zadań ustawowych związanych z zapewnieniem dostępu do świadczeń opieki zdrowotnej finansowanych ze środków publicznych, w szczególności w zakresie produktów leczniczych, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych;
+- **14a)** ministrowi właściwemu do spraw zdrowia w celu realizacji zadań ustawowych związanych z zapewnieniem dostępu do świadczeń opieki zdrowotnej finansowanych ze środków publicznych, w szczególności w zakresie produktów leczniczych, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych;
 - **15)** organom Państwowej Inspekcji Farmaceutycznej w celu realizacji jej zadań ustawowych;
 - **15a)** organom Państwowej Inspekcji Pracy – w zakresie niezbędnym do realizacji jej zadań ustawowych, o których mowa w art. 10 ust. 1 pkt 1, 3, 4, 9a, 14, 14b, 15, 15b–15d ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. );
 - **16)** Prezesowi Urzędu Regulacji Energetyki w celu realizacji jego zadań ustawowych;
 - **16a)** Prezesowi Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych – w zakresie realizacji zadań, o których mowa w art. 50 oraz art. 64 ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U. z 2024 r. poz. 1620);
-- **17)** organom Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych w związku z kontrolami przeprowadzanymi na podstawie art. 17 ust. 1 pkt 1 lit. a oraz b ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2023 r. poz. 1980 oraz z 2026 r. poz. 1154), w związku z kontrolami i postępowaniami dotyczącymi czynów, o których mowa w art. 39k tej ustawy, oraz w zakresie prowadzonych postępowań w sprawie wymierzenia kar pieniężnych na podstawie art. 40a ust. 1–3a tej ustawy;
+- **17)** organom Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych w związku z kontrolami przeprowadzanymi na podstawie art. 17c ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2023 r. poz. 1980) oraz w zakresie prowadzonych postępowań w sprawie wymierzenia kar pieniężnych na podstawie art. 40a ust. 1–3a tej ustawy;
 - **18)** wojewodom w zakresie prowadzonych postępowań w sprawach zezwoleń na pracę;
 - **19)** starostom w zakresie prowadzonych postępowań o wydanie zezwolenia na pracę sezonową lub wpis oświadczenia o powierzeniu pracy cudzoziemcowi do ewidencji oświadczeń o powierzeniu pracy cudzoziemcowi, o której mowa w art. 73 ust. 2 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621 i 1794 oraz z 2026 r. poz. 203 i 473);
 - **20)** ministrowi właściwemu do spraw pracy w zakresie prowadzonych postępowań w sprawach zezwoleń na pracę i oświadczeń o powierzeniu pracy cudzoziemcowi;
-- **21)** Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy;
-- **22)** ministrowi właściwemu do spraw gospodarki w celu realizacji zadań ustawowych związanych z udzielaniem przedsiębiorcom wsparcia na realizację nowych inwestycji, o których mowa w ustawie z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji.
+- **21)** Krajowemu ośrodkowi bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, Mazowieckiemu Wojewódzkiemu Inspektorowi Ochrony Środowiska oraz Głównemu Inspektorowi Ochrony Środowiska w zakresie niezbędnym do realizacji ich zadań ustawowych, o których mowa w rozdziale 9b tej ustawy.
 
 § 4. Informacje o numerach rachunków bankowych posiadanych przez podatników mogą być udostępniane:
 
@@ -7525,41 +7429,28 @@ source: pdf
 - **2)** wysokość opłaty uiszczanej za udostępnienie informacji komornikom sądowym, uwzględniając formę udostępnienia informacji i ponoszone przez organy podatkowe koszty związane z ich udostępnieniem;
 - **3)** tryb pobierania przez organy podatkowe inne niż organy Krajowej Administracji Skarbowej opłaty uiszczanej za udostępnienie informacji komornikom sądowym oraz sposób uiszczania tej opłaty, uwzględniając organizację czynności związanych z poborem opłaty i formę jej zapłaty.
 
-**Art. 299a.** Akta, o których mowa w art. 298, i dokumenty zawierające informacje, o których mowa w art. 299, przekazywane organom i osobom wymienionym w art. 298 pkt 4–7, art. 299 § 2–4 i art. 299aa oznacza się klauzulą „Tajemnica skarbowa”.
-
-**Art. 299aa.** Minister właściwy do spraw finansów publicznych udostępnia akta, o których mowa w art. 298, oraz informacje, o których mowa w art. 299 § 1:
-
-- **1)** ministrowi właściwemu do spraw członkostwa Rzeczypospolitej Polskiej w Unii Europejskiej – w związku z toczącymi się postępowaniami w sprawie naruszenia przez Rzeczpospolitą Polską prawa Unii Europejskiej, prowadzonymi przez instytucje i organy Unii Europejskiej;
-- **2)** ministrowi właściwemu do spraw zagranicznych – w zakresie niezbędnym do reprezentowania i ochrony interesów Rzeczypospolitej Polskiej przed sądami i trybunałami międzynarodowymi oraz w postępowaniach przed innymi organami międzynarodowymi;
-- **3)** ministrowi właściwemu do spraw gospodarki – w zakresie niezbędnym do wyjaśnienia spraw rozpatrywanych w ramach systemu SOLVIT.
+**Art. 299a.** Akta, o których mowa w art. 298, i dokumenty zawierające informacje, o których mowa w art. 299, przekazywane organom i osobom wymienionym w art. 298 pkt 4–7 oraz art. 299 § 2–4 oznacza się klauzulą „Tajemnica skarbowa”.
 
 **Art. 299b.**
 
-§ 1. Szef Krajowej Administracji Skarbowej może:
+§ 1. Szef Krajowej Administracji Skarbowej może wyrazić zgodę na ujawnienie przez naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych, dyrektorów izb administracji skarbowej, określonych informacji stanowiących tajemnicę skarbową, z wyłączeniem informacji stanowiących tajemnicę inną niż skarbowa i objętych ochroną na podstawie odrębnych ustaw, wskazując jednocześnie sposób udostępnienia i wykorzystania ujawnianych informacji.
 
-- **1)** ujawnić określone informacje objęte tajemnicą skarbową, z wyłączeniem informacji stanowiących tajemnicę inną niż tajemnica skarbowa i objętych ochroną na podstawie odrębnych ustaw, lub
-- **2)** wyrazić zgodę na ujawnienie informacji, o których mowa w pkt 1, przez naczelników urzędów skarbowych, naczelników urzędów celno-skarbowych lub dyrektorów izb administracji skarbowej, wskazując jednocześnie sposób udostępnienia i wykorzystania ujawnianych informacji.
-
-§ 2. Ujawnienie informacji, o których mowa w § 1 pkt 1, lub wyrażenie zgody na ich ujawnienie, o której mowa w § 1 pkt 2, może nastąpić wyłącznie ze względu na ważny interes publiczny oraz gdy jest to konieczne dla osiągnięcia celów kontroli podatkowej, kontroli celno-skarbowej lub postępowania podatkowego lub gdy ujawnienie tych informacji urzeczywistni prawo obywateli do ich rzetelnego informowania o działaniach organów podatkowych i jawności życia publicznego.
+§ 2. Wyrażenie zgody, o której mowa w § 1, może nastąpić wyłącznie ze względu na ważny interes publiczny oraz gdy jest to konieczne dla osiągnięcia celów kontroli podatkowej, kontroli celno-skarbowej lub postępowania podatkowego lub jeżeli ujawnienie tych informacji urzeczywistni prawo obywateli do ich rzetelnego informowania o działaniach organów podatkowych i jawności życia publicznego.
 
 § 3. Wyrażenie zgody, o której mowa w § 1, następuje na piśmie, na uzasadniony wniosek naczelnika urzędu skarbowego, naczelnika urzędu celno-skarbowego lub dyrektora izby administracji skarbowej.
 
-**Art. 299c.** Organy podatkowe udostępniają informacje zawarte w aktach, z wyłączeniem informacji określonych w art. 182 i informacji dotyczących aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, organom, które na podstawie odrębnych przepisów są obowiązane do przyjęcia zaświadczenia albo oświadczenia o wysokości dochodów (przychodów) lub zaświadczenia albo oświadczenia o niezaleganiu w podatkach, w zakresie niezbędnym do weryfikacji treści oświadczenia.
+**Art. 299c.** Organy podatkowe udostępniają informacje zawarte w aktach spraw podatkowych, z wyłączeniem informacji określonych w art. 182, organom, które na podstawie odrębnych ustaw są obowiązane do przyjęcia zaświadczenia albo oświadczenia o wysokości dochodów (przychodów) lub zaświadczenia albo oświadczenia o niezaleganiu w podatkach, w zakresie niezbędnym do weryfikacji treści oświadczenia.
 
-**Art. 299d.** Do informacji, o których mowa w art. 293 § 2 pkt 1 i 5, stosuje się przepisy niniejszego działu dotyczące udostępniania informacji wynikających z akt.
+**Art. 299d.** Do informacji, o których mowa w art. 293 § 2 pkt 1 i 5, stosuje się przepisy niniejszego działu dotyczące udostępniania informacji wynikających z akt spraw podatkowych.
 
 **Art. 299e.**
 
-§ 1. Szef Krajowej Administracji Skarbowej może udostępniać dane:
+§ 1. Dane z akt podatkowych Szef Krajowej Administracji Skarbowej może udostępniać:
 
 - **1)** organom, o których mowa w art. 297 § 1 i art. 298, również za pośrednictwem systemu teleinformatycznego,
 - **2)** komornikom sądowym w zakresie, o którym mowa w art. 299 § 3 pkt 8 i § 4 pkt 2, za pośrednictwem konta w e-Urzędzie Skarbowym – jeżeli dane te znajdują się w Centralnym Rejestrze Danych Podatkowych.
 
-§ 2. Szef Krajowej Administracji Skarbowej udostępnia służbom statystyki publicznej dane w zakresie wynikającym z programu badań statystycznych, jeżeli znajdują się w Centralnym Rejestrze Danych Podatkowych.
-
-§ 3. Szef Krajowej Administracji Skarbowej udostępnia Polskiej Agencji Nadzoru Audytowego dane zawarte w sprawozdaniach finansowych oraz dokumentach ich dotyczących, znajdujące się w Centralnym Rejestrze Danych Podatkowych, w zakresie niezbędnym do realizacji zadań określonych w art. 90 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640 i 644).
-
-§ 4. Szef Krajowej Administracji Skarbowej udostępnia Szefowi Krajowego Centrum Informacji Kryminalnych dane znajdujące się w Centralnym Rejestrze Danych Podatkowych w celu realizacji zadań określonych w ustawie z dnia 6 lipca 2001 r. o przetwarzaniu informacji kryminalnych (Dz. U. z 2025 r. poz. 1759).
+§ 2. Szef Krajowej Administracji Skarbowej udostępnia służbom statystyki publicznej dane niezawarte w aktach spraw podatkowych w zakresie wynikającym z programu badań statystycznych, jeżeli znajdują się w Centralnym Rejestrze Danych Podatkowych.
 
 **Art. 299f.**
 
@@ -7618,21 +7509,6 @@ source: pdf
 
 § 2. Szczegółowy zakres danych, o których mowa w § 1, oraz sposób ich udostępniania określają porozumienia zawarte między Szefem Krajowej Administracji Skarbowej a Zakładem Ubezpieczeń Społecznych oraz Państwową Inspekcją Pracy.
 
-**Art. 299k.**
-
-§ 1. Podmioty świadczące usługi informatyczne na rzecz organów podatkowych oraz osoby działające w imieniu tych podmiotów uzyskują dostęp do danych objętych tajemnicą skarbową w zakresie, w jakim jest to niezbędne do świadczenia tych usług, wyłącznie w przypadku, gdy usług tych nie da się wykonać bez udostępnienia danych objętych tajemnicą skarbową, a treść zawieranej umowy zapewnia w szczególności, że:
-
-- **1)** podmiotowi, któremu zlecono usługę, określono zasady przetwarzania i ochrony danych prawnie chronionych, w szczególności z uwzględnieniem zasady ograniczenia celu, zasady minimalizacji danych, zasady ograniczenia przechowywania, zasady integralności, zasady poufności i zasady rozliczalności dostępu do danych;
-- **2)** zakres udostępnianych danych objętych tajemnicą skarbową zostanie ograniczony przez podmiot zlecający wyłącznie do danych niezbędnych do prawidłowego wykonania usług informatycznych;
-- **3)** dane mogą być wykorzystane wyłącznie do wykonania usług informatycznych objętych umową;
-- **4)** po zakończeniu wykonywania usług wynikających z umowy nastąpi odebranie dostępu do danych, a w przypadku przekazania danych – nastąpi zwrot albo trwałe usunięcie danych;
-- **5)** podmiot, któremu zlecono usługę, zapewni współpracę w obsłudze zdarzeń mogących stanowić incydenty bezpieczeństwa danych;
-- **6)** dane objęte tajemnicą skarbową nie zostaną udostępnione innym osobom bez uzyskania zgody podmiotu zlecającego wykonanie usług informatycznych;
-- **7)** sposób świadczenia usług informatycznych przez podmiot, któremu zostaną one zlecone, umożliwi identyfikację osób, które wykonują czynności wymagające dostępu do danych objętych tajemnicą skarbową, i identyfikację oraz pełną rozliczalność dostępu do danych;
-- **8)** osoby działające w imieniu lub na rzecz podmiotu wykonującego usługi informatyczne najpóźniej w chwili rozpoczęcia wykonywania czynności wymagających dostępu do danych objętych tajemnicą skarbową złożą przyrzeczenie, o którym mowa w art. 294 § 2.
-
-§ 2. Podmiot oraz osoby, o których mowa w § 1, mogą udostępnić dane objęte tajemnicą skarbową swoim podwykonawcom, jeżeli zostaną spełnione warunki, o których mowa w § 1, i podmiot zlecający wyrazi zgodę na udostępnienie.
-
 **Art. 300.** (uchylony)
 
 **Art. 301.** Przepisy art. 297–299 nie naruszają uprawnień strony przewidzianych w art. 178 i art. 179.
@@ -7684,7 +7560,9 @@ source: pdf
 
 **Art. 306.**
 
-§ 1. Kto, będąc obowiązanym do zachowania tajemnicy skarbowej, ujawnia informacje objęte tą tajemnicą, podlega karze pozbawienia wolności do lat 5. [§ 2. Kto, będąc obowiązanym do zachowania tajemnicy skarbowej, ujawnia informacje określone w art. 182, podlega karze pozbawienia wolności od 6 miesięcy do lat 5.] <§ 2. Kto, będąc obowiązanym do zachowania tajemnicy skarbowej, ujawnia informacje określone w art. 182 lub informacje dotyczące aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, podlega karze pozbawienia wolności od 6 miesięcy do lat 5.>
+§ 1. Kto, będąc obowiązanym do zachowania tajemnicy skarbowej, ujawnia informacje objęte tą tajemnicą, podlega karze pozbawienia wolności do lat 5.
+
+§ 2. Kto, będąc obowiązanym do zachowania tajemnicy skarbowej, ujawnia informacje określone w art. 182, podlega karze pozbawienia wolności od 6 miesięcy do lat 5.
 
 § 3. Jeżeli sprawca czynu określonego w § 1 lub 2 działa nieumyślnie, podlega karze pozbawienia wolności do lat 2.
 
@@ -7788,7 +7666,7 @@ source: pdf
 - **4)** wspólnika spółek wymienionych w art. 115 § 1;
 - **5)** podmiotu certyfikującego, o którym mowa w art. 14 ust. 1 ustawy z dnia 5 sierpnia 2025 r. o certyfikacji wykonawców zamówień publicznych (Dz. U. poz. 1235 oraz z 2026 r. poz. 421), w zakresie niezbędnym do udzielenia certyfikacji niepodlegania wykluczeniu z postępowania o udzielenie zamówienia, w tym w procedurze certyfikacji, w okresie prowadzenia stałego nadzoru nad aktualnością ważności udzielonej certyfikacji oraz na potrzeby przeprowadzenia aktualizacji jej ważności.
 
-§ 2. Zgoda podatnika nie jest wymagana, jeżeli z żądaniem wydania zaświadczenia, o którym mowa w § 1, występuje małżonek podatnika pozostający z nim we wspólności majątkowej. Małżonek podatnika składa oświadczenie o pozostawaniu z podatnikiem we wspólności majątkowej pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Oświadczenie to zawiera klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+§ 2. Zgoda podatnika nie jest wymagana, jeżeli z żądaniem wydania zaświadczenia, o którym mowa w § 1, występuje małżonek podatnika pozostający z nim we wspólności majątkowej. Małżonek podatnika składa oświadczenie o pozostawaniu z podatnikiem we wspólności majątkowej pod rygorem odpowiedzialności karnej za fałszywe zeznania.
 
 § 3. Organy podatkowe wydają zaświadczenie o wysokości zaległości podatkowych rozwiązanej spółki cywilnej na żądanie byłego wspólnika tej spółki.
 

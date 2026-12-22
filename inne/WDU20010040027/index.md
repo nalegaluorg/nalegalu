@@ -96,7 +96,7 @@ source: pdf
 - **6)** prawomocnego rozstrzygnięcia przez sąd w postępowaniu nieprocesowym lub wyboru dokonanego przez spółdzielnię, o których mowa w art. 15 ust. 4, w przypadkach przewidzianych w art. 15 ust. 2 i 3, jeżeli pisemne zapewnienie o gotowości zawarcia umowy o ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego zgłosiła więcej niż jedna osoba;
 - **7)** wpisania spółdzielni do Krajowego Rejestru Sądowego w przypadku osób będących założycielami spółdzielni.
 
-3. Przepisy ust. 1 i 3 stosuje się odpowiednio do osób, którym przysługuje prawo do miejsca postojowego w garażu wielostanowiskowym lub garażu wolnostojącego, o których mowa w art. 17 , lub do ułamkowego udziału we współwłasności garażu wielostanowiskowego, o którym mowa w art. 27 .
+3. Przepisy ust. 1 i 3 stosuje się odpowiednio do osób, którym przysługuje prawo do miejsca postojowego w garażu wielostanowiskowym lub garażu wolnostojącego, o których mowa w art. 17¹⁹, lub do ułamkowego udziału we współwłasności garażu wielostanowiskowego, o którym mowa w art. 27¹.
 
 3. Członkiem spółdzielni może być najemca, o którym mowa w art. 48 ust. 1. Przepisy dotyczące członkostwa właścicieli lokali stosuje się odpowiednio.
 
@@ -113,7 +113,7 @@ source: pdf
 - **5)** wygaśnięcia roszczenia o ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego;
 - **6)** rozwiązania umowy o budowę lokalu, o której mowa w art. 18.
 
-7. Członkostwo w spółdzielni ustaje także w przypadkach określonych w art. 24 ust. 1 i art. 26. Do osób, które w następstwie tego utraciły członkostwo w spółdzielni, przepisy art. 108b ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze dotyczące członków spółdzielni stosuje się odpowiednio.
+7. Członkostwo w spółdzielni ustaje także w przypadkach określonych w art. 24¹ ust. 1 i art. 26. Do osób, które w następstwie tego utraciły członkostwo w spółdzielni, przepisy art. 108b ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze dotyczące członków spółdzielni stosuje się odpowiednio.
 
 8. Jeżeli członkowi przysługuje w danej spółdzielni więcej niż jeden tytuł prawny do lokalu będący podstawą uzyskania członkostwa, utrata członkostwa następuje dopiero w przypadku utraty wszystkich tytułów prawnych do lokali w ramach tej spółdzielni. Przepis ten stosuje się odpowiednio do członka, który jest stroną umowy lub umów o budowę lokalu lub lokali.
 
@@ -243,7 +243,7 @@ source: pdf
 - **2)** adwokat lub radca prawny;
 - **3)** inny członek tej samej spółdzielni.
 
-1. Do pełnomocnictwa udzielonego osobie bliskiej dołącza się oświadczenie, w którym pełnomocnik potwierdza pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, wynikającej z art. 27 , że spełnia wymóg, o którym mowa w ust. 1 pkt 1. W oświadczeniu zamieszcza się klauzulę w brzmieniu: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”.
+1. Do pełnomocnictwa udzielonego osobie bliskiej dołącza się oświadczenie, w którym pełnomocnik potwierdza pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, wynikającej z art. 27³a, że spełnia wymóg, o którym mowa w ust. 1 pkt 1. W oświadczeniu zamieszcza się klauzulę w brzmieniu: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”.
 
 1. Pełnomocnictwo udzielone osobie bliskiej bez dołączonego oświadczenia, o którym mowa w ust. 1 zdanie pierwsze, jest nieważne.
 
@@ -302,7 +302,7 @@ source: pdf
 
 **Art. 9².**
 
-1. Lokale, o których mowa w art. 9 , nie mogą być wyodrębniane na własność.
+1. Lokale, o których mowa w art. 9¹, nie mogą być wyodrębniane na własność.
 
 2. (uchylony)
 
@@ -335,11 +335,11 @@ source: pdf
 
 1. (uchylony) 1 . Z chwilą gdy orzeczenie sądu, o którym mowa w ust. 1 i 1 , stanie się prawomocne, spółdzielcze lokatorskie prawo do lokalu mieszkalnego wygasa. W przypadku, o którym mowa w ust. 1 , spółdzielcze lokatorskie prawo do lokalu mieszkalnego wygasa wobec jednego z małżonków albo wobec obojga małżonków.
 
-2. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia, z zastrzeżeniem art. 15 i art. 16 , ogłasza niepóźniej niż w ciągu 3 miesięcy od dnia opróżnienia lokalu, zgodnie z postanowieniami statutu, przetarg na ustanowienie odrębnej własności tego lokalu, zawiadamiając o przetargu w sposób określony w statucie oraz przez publikację ogłoszenia w prasie lokalnej. Warunkiem przeniesienia odrębnej własności lokalu jest wpłata wartości rynkowej lokalu.
+2. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia, z zastrzeżeniem art. 15 i art. 16¹, ogłasza niepóźniej niż w ciągu 3 miesięcy od dnia opróżnienia lokalu, zgodnie z postanowieniami statutu, przetarg na ustanowienie odrębnej własności tego lokalu, zawiadamiając o przetargu w sposób określony w statucie oraz przez publikację ogłoszenia w prasie lokalnej. Warunkiem przeniesienia odrębnej własności lokalu jest wpłata wartości rynkowej lokalu.
 
 2a. Spółdzielnia nie przenosi odrębnej własności lokalu, jeżeli:
 
-- **1)** osoba, której przysługiwało spółdzielcze lokatorskie prawo do lokalu mieszkalnego, a której prawo wygasło, zgłosi roszczenie o ponowne ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego w przypadku, o którym mowa w art. 16 ;
+- **1)** osoba, której przysługiwało spółdzielcze lokatorskie prawo do lokalu mieszkalnego, a której prawo wygasło, zgłosi roszczenie o ponowne ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego w przypadku, o którym mowa w art. 16¹;
 - **2)** osoba, o której mowa w art. 15 ust. 2, zgłosi roszczenie o ustanowienie spółdzielczego lokatorskiego prawa do tego lokalu.
 
 2. W wypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia wypłaca osobie uprawnionej wartość rynkową tego lokalu. Przysługująca osobie uprawnionej wartość rynkowa nie może być wyższa od kwoty, jaką spółdzielnia uzyska od osoby obejmującej lokal w wyniku przetargu przeprowadzonego przez spółdzielnię zgodnie z postanowieniami statutu.
@@ -501,7 +501,7 @@ source: pdf
 
 2. Prawo do lokalu, nabyte w sposób określony w ust. 1, spółdzielnia powinna zbyć w drodze przetargu w terminie 6 miesięcy.
 
-3. Spółdzielnia jest obowiązana uiścić osobie uprawnionej wartość nabytego prawa po potrąceniu należności wymienionych w art. 17 ust. 2 oraz z tytułu obciążenia hipoteką. Obowiązek spółdzielni powstaje dopiero z chwilą zbycia prawa w drodze przetargu.
+3. Spółdzielnia jest obowiązana uiścić osobie uprawnionej wartość nabytego prawa po potrąceniu należności wymienionych w art. 17¹¹ ust. 2 oraz z tytułu obciążenia hipoteką. Obowiązek spółdzielni powstaje dopiero z chwilą zbycia prawa w drodze przetargu.
 
 **Art. 17¹³.** Do egzekucji ze spółdzielczego własnościowego prawa do lokalu stosuje się odpowiednio przepisy o egzekucji z nieruchomości.
 
@@ -520,9 +520,9 @@ source: pdf
 
 **Art. 17¹⁵.**
 
-1. Na pisemne żądanie członka spółdzielni mieszkaniowej albo osoby niebędącej członkiem spółdzielni, którym przysługuje prawo do miejsca postojowego w wielostanowiskowym garażu, spółdzielnia jest obowiązana przenieść na te osoby ułamkowy udział we współwłasności tego garażu, przy zachowaniu zasady, jeżeli statut spółdzielni nie stanowi inaczej, że udziały przypadające na każde miejsce postojowe są równe, po dokonaniu przez nich spłat, o których mowa w art. 17 ust. 1.
+1. Na pisemne żądanie członka spółdzielni mieszkaniowej albo osoby niebędącej członkiem spółdzielni, którym przysługuje prawo do miejsca postojowego w wielostanowiskowym garażu, spółdzielnia jest obowiązana przenieść na te osoby ułamkowy udział we współwłasności tego garażu, przy zachowaniu zasady, jeżeli statut spółdzielni nie stanowi inaczej, że udziały przypadające na każde miejsce postojowe są równe, po dokonaniu przez nich spłat, o których mowa w art. 17¹⁴ ust. 1.
 
-2. Koszty ustanowienia odrębnej własności wielostanowiskowego garażu stanowiącego współwłasność osób, o których mowa w ust. 1, pokrywają w odpowiednich ułamkowych częściach te osoby, zgodnie z przepisami art. 17 ust. 2 i 3.
+2. Koszty ustanowienia odrębnej własności wielostanowiskowego garażu stanowiącego współwłasność osób, o których mowa w ust. 1, pokrywają w odpowiednich ułamkowych częściach te osoby, zgodnie z przepisami art. 17¹⁴ ust. 2 i 3.
 
 **Art. 17¹⁶.**
 
@@ -540,7 +540,7 @@ source: pdf
 
 3. Przez byłego członka, o którym mowa w ust. 2, należy rozumieć członka, którego członkostwo ustało na skutek wykreślenia spółdzielni z rejestru w związku z zakończeniem postępowania likwidacyjnego lub upadłościowego i któremu przysługiwało spółdzielcze własnościowe prawo do lokalu.
 
-**Art. 17¹⁹.** Przepisy art. 17 ust. 6, art. 17 ust. 1, 3, 4 i 6, art. 17 , art. 17 , art. 17 –17 i art. 17 –17 stosuje się odpowiednio do miejsc postojowych w garażach wielostanowiskowych i garaży wolno stojących.
+**Art. 17¹⁹.** Przepisy art. 17¹ ust. 6, art. 17² ust. 1, 3, 4 i 6, art. 17⁶, art. 17⁷, art. 17⁹ –17 i art. 17¹⁶ –17 stosuje się odpowiednio do miejsc postojowych w garażach wielostanowiskowych i garaży wolno stojących.
 
 #### Rozdział 3 Prawo odrębnej własności lokalu
 
@@ -620,21 +620,21 @@ source: pdf
 
 3. Spółdzielnia w terminie 14 dni od dnia wyodrębnienia własności ostatniego lokalu w określonym budynku lub budynkach położonych w obrębie danej nieruchomości zawiadamia o tym na piśmie właścicieli lokali w tej nieruchomości.
 
-4. W przypadku, o którym mowa w ust. 1, stosuje się przepisy art. 24 ust. 3 i 4.
+4. W przypadku, o którym mowa w ust. 1, stosuje się przepisy art. 24¹ ust. 3 i 4.
 
 **Art. 27.**
 
 1. W zakresie nieuregulowanym w ustawie do prawa odrębnej własności lokalu stosuje się odpowiednio przepisy ustawy o własności lokali, z zastrzeżeniem ust. 2 i 3.
 
-2. Zarząd nieruchomościami wspólnymi stanowiącymi współwłasność spółdzielni jest wykonywany przez spółdzielnię jak zarząd powierzony, o którym mowa w art. 18 ust. 1 ustawy z dnia 24 czerwca 1994 r. o własności lokali, z zastrzeżeniem art. 24 i art. 26. Przepisów ustawy z dnia 24 czerwca 1994 r. o własności lokali o zarządzie nieruchomością wspólną nie stosuje się, z wyjątkiem art. 22 oraz art. 29 ust. 1 i 1a, które stosuje się odpowiednio.
+2. Zarząd nieruchomościami wspólnymi stanowiącymi współwłasność spółdzielni jest wykonywany przez spółdzielnię jak zarząd powierzony, o którym mowa w art. 18 ust. 1 ustawy z dnia 24 czerwca 1994 r. o własności lokali, z zastrzeżeniem art. 24¹ i art. 26. Przepisów ustawy z dnia 24 czerwca 1994 r. o własności lokali o zarządzie nieruchomością wspólną nie stosuje się, z wyjątkiem art. 22 oraz art. 29 ust. 1 i 1a, które stosuje się odpowiednio.
 
-3. Przepisów ustawy, o której mowa w ust. 2, o wspólnocie mieszkaniowej i zebraniu właścicieli nie stosuje się, z zastrzeżeniem ust. 2, art. 24 i art. 26. Do podjęcia uchwały, o której mowa w art. 22 ust. 2 i 4 ustawy, o której mowa w ust. 2, stosuje się odpowiednio przepisy tej ustawy.
+3. Przepisów ustawy, o której mowa w ust. 2, o wspólnocie mieszkaniowej i zebraniu właścicieli nie stosuje się, z zastrzeżeniem ust. 2, art. 24¹ i art. 26. Do podjęcia uchwały, o której mowa w art. 22 ust. 2 i 4 ustawy, o której mowa w ust. 2, stosuje się odpowiednio przepisy tej ustawy.
 
 4. Uchwałę, o której mowa w art. 12 ust. 3 ustawy o własności lokali, podejmuje rada nadzorcza spółdzielni na wniosek większości właścicieli lokali w budynku lub budynkach położonych w obrębie danej nieruchomości obliczanej według wielkości udziałów w nieruchomości wspólnej.
 
 5. Z żądaniem, o którym mowa w art. 16 ust. 1 ustawy o własności lokali, występuje zarząd spółdzielni na wniosek większości właścicieli lokali w budynku lub budynkach położonych w obrębie danej nieruchomości.
 
-**Art. 27¹.** Przepisy art. 18–22, art. 23 ust. 2, art. 24, art. 24 , art. 26 i art. 27 stosuje się odpowiednio do ułamkowego udziału we współwłasności garażu wielostanowiskowego.
+**Art. 27¹.** Przepisy art. 18–22, art. 23 ust. 2, art. 24, art. 24¹, art. 26 i art. 27 stosuje się odpowiednio do ułamkowego udziału we współwłasności garażu wielostanowiskowego.
 
 #### Rozdział 3 Przepisy karne
 
@@ -642,12 +642,12 @@ source: pdf
 
 **Art. 27³.** Kto, będąc członkiem zarządu spółdzielni mieszkaniowej, pełnomocnikiem, albo likwidatorem, wbrew obowiązkowi dopuszcza do tego, że spółdzielnia:
 
-- **1)** nie udostępnia członkowi spółdzielni mieszkaniowej odpisów oraz kopii dokumentów, o których mowa w art. 8 ,
+- **1)** nie udostępnia członkowi spółdzielni mieszkaniowej odpisów oraz kopii dokumentów, o których mowa w art. 8¹,
 - **2)** nie rozlicza kosztów budowy lokalu w terminach, o których mowa w art. 10 ust. 3 albo art. 18 ust. 4 – podlega karze grzywny.
 
-**Art. 27³a.** Kto składa fałszywe oświadczenie, o którym mowa w art. 8 ust. 1 zdanie pierwsze, podlega karze grzywny.
+**Art. 27³a.** Kto składa fałszywe oświadczenie, o którym mowa w art. 8³ ust. 1 zdanie pierwsze, podlega karze grzywny.
 
-**Art. 27⁴.** W sprawach o czyny, o których mowa w art. 27 i art. 27 , orzekanie następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
+**Art. 27⁴.** W sprawach o czyny, o których mowa w art. 27³ i art. 27³a, orzekanie następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
 
 #### Rozdział 4 Zmiany w przepisach obowiązujących
 
@@ -770,7 +770,7 @@ source: pdf
 
 2. Wierzyciel, którego wierzytelność w dniu zawarcia umowy przeniesienia własności lokalu była zabezpieczona hipoteką na ograniczonym prawie rzeczowym, może dochodzić zaspokojenia z lokalu stanowiącego odrębną własność, powstałą w wyniku zawarcia tej umowy.
 
-3. Do księgi wieczystej prowadzonej dla ograniczonego prawa rzeczowego stosuje się art. 24 ust. 2 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119).
+3. Do księgi wieczystej prowadzonej dla ograniczonego prawa rzeczowego stosuje się art. 24¹ ust. 2 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119).
 
 **Art. 46.** (uchylony)
 
@@ -809,7 +809,7 @@ source: pdf
 
 1. Po śmierci członka spółdzielni, który wystąpił z żądaniem przeniesienia własności lokalu określonym w art. 12, jeżeli brak jest osób uprawnionych, o których mowa w art. 15 ust. 2, jego spadkobiercy mogą żądać przeniesienia na nich własności lokalu, nawet jeżeli żaden z nich nie jest członkiem spółdzielni. W tym wypadku nie stosuje się art. 15 ust. 6 oraz uznaje się, iż wniosek o przeniesienie własności lokalu został złożony w dniu pierwszego wystąpienia z żądaniem przez członka spółdzielni.
 
-2. Po śmierci członka spółdzielni albo osoby niebędącej członkiem spółdzielni, której przysługiwało spółdzielcze własnościowe prawo do lokalu, a które to osoby wystąpiły z żądaniem przeniesienia własności określonym w art. 17 lub 17 , ich spadkobiercy mogą żądać przeniesienia na nich własności lokalu lub udziału we współwłasności garażu. W tym przypadku uznaje się, iż wniosek o przeniesienie własności lokalu został złożony w dniu pierwszego wystąpienia z żądaniem przez członka spółdzielni lub osobę niebędącą członkiem spółdzielni, której przysługiwało spółdzielcze własnościowe prawo do lokalu.
+2. Po śmierci członka spółdzielni albo osoby niebędącej członkiem spółdzielni, której przysługiwało spółdzielcze własnościowe prawo do lokalu, a które to osoby wystąpiły z żądaniem przeniesienia własności określonym w art. 17¹⁴ lub 17 , ich spadkobiercy mogą żądać przeniesienia na nich własności lokalu lub udziału we współwłasności garażu. W tym przypadku uznaje się, iż wniosek o przeniesienie własności lokalu został złożony w dniu pierwszego wystąpienia z żądaniem przez członka spółdzielni lub osobę niebędącą członkiem spółdzielni, której przysługiwało spółdzielcze własnościowe prawo do lokalu.
 
 3. Po śmierci najemcy, który wystąpił z żądaniem przeniesienia własności określonym w art. 39 i 48, jeżeli brak jest osób, które wstępują w stosunek najmu na podstawie art. 691 Kodeksu cywilnego, jego spadkobiercy mogą żądać przeniesienia na nich własności lokalu, nawet jeżeli żaden z nich nie jest członkiem spółdzielni. W tym przypadku uznaje się, iż wniosek o przeniesienie własności lokalu został złożony w dniu pierwszego wystąpienia z żądaniem przez najemcę.
 

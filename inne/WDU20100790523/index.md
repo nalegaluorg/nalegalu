@@ -1833,13 +1833,13 @@ source: pdf
 
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi 70 % miesięcznego uposażenia, o którym mowa w art. 60.
 
-3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
+3. Funkcjonariusz – kobieta, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej uposażenia za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
 
-4. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
+4. Funkcjonariusz, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu uposażenia za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka, w wysokości 81,5 % uposażenia, o którym mowa w art. 60.
 
-5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
+5. W przypadku złożenia wniosku, o którym mowa w ust. 3, funkcjonariusz – kobieta może dzielić się z ojcem dziecka korzystaniem z uposażenia za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy. Przepis stosuje się odpowiednio do wniosku, o którym mowa w ust. 4.
 
-6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 60.
+6. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej funkcjonariuszowi – ojcu dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 60.
 
 7. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 60.
 
@@ -1972,7 +1972,7 @@ source: pdf
 
 1. Funkcjonariusz ma prawo do zwolnienia od służby z powodu działania siły wyższej w pilnych sprawach rodzinnych spowodowanych chorobą lub wypadkiem, jeżeli jest niezbędna natychmiastowa obecność tego funkcjonariusza, w wymiarze 2 dni albo 16 godzin w roku kalendarzowym, z zachowaniem prawa do połowy uposażenia, o którym mowa w art. 60.
 
-2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 148 § 2–6 Kodeksu pracy.
+2. Przy udzielaniu zwolnienia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 148¹ § 2–6 Kodeksu pracy.
 
 **Art. 61.**
 
@@ -2706,7 +2706,7 @@ source: pdf
 
 3. Wysokość kwoty stanowiącej równowartość kosztów wyżywienia, zakwaterowania i umundurowania ustala się według stawek obowiązujących w dniu zwolnienia funkcjonariusza ze służby.
 
-4. Koszty zakwaterowania funkcjonariusza, o których mowa w ust. 2 pkt 1 i ust. 3, otrzymane w czasie szkolenia lub nauki ustala się na podstawie wysokości diety określonej w przepisach wykonawczych o zasadach ustalania oraz wysokości należności przysługujących pracownikowi z tytułu podróży służbowej na obszarze kraju wydanych na podstawie art. 77 § 2 Kodeksu pracy, w wysokości:
+4. Koszty zakwaterowania funkcjonariusza, o których mowa w ust. 2 pkt 1 i ust. 3, otrzymane w czasie szkolenia lub nauki ustala się na podstawie wysokości diety określonej w przepisach wykonawczych o zasadach ustalania oraz wysokości należności przysługujących pracownikowi z tytułu podróży służbowej na obszarze kraju wydanych na podstawie art. 77⁵ § 2 Kodeksu pracy, w wysokości:
 
 - **1)** za miejsce w pokoju z łazienką i WC zajmowanym samodzielnie – 1,2 diety za dobę;
 - **2)** za miejsce w pokoju bez łazienki i WC zajmowanym samodzielnie – 1 diety za dobę;
@@ -2753,7 +2753,7 @@ source: pdf
 - **1)** prowadzić przygotowań do zwolnienia funkcjonariusza ze służby albo do stwierdzenia wygaśnięcia jego stosunku służbowego;
 - **2)** zwolnić funkcjonariusza ze służby albo stwierdzić wygaśnięcia jego stosunku służbowego, z wyjątkiem przypadków określonych w art. 96 ust. 1 pkt 2 oraz ust. 2 pkt 2 i 4 i przypadków określonych w art. 97 ust. 1 pkt 2–10.
 
-2. W przypadku złożenia przez funkcjonariusza wniosku, o którym mowa w ust. 1, wcześniej niż w terminach określonych w art. 180 § 9, art. 180 § 4, art. 182 § 1, art. 182 § 2 oraz art. 183 § 6 Kodeksu pracy zakaz, o którym mowa w ust. 1, zaczyna obowiązywać na:
+2. W przypadku złożenia przez funkcjonariusza wniosku, o którym mowa w ust. 1, wcześniej niż w terminach określonych w art. 180 § 9, art. 180² § 4, art. 182¹d § 1, art. 182³ § 2 oraz art. 183 § 6 Kodeksu pracy zakaz, o którym mowa w ust. 1, zaczyna obowiązywać na:
 
 - **1)** 14 dni przed rozpoczęciem korzystania z części urlopu macierzyńskiego oraz części urlopu na warunkach urlopu macierzyńskiego;
 - **2)** 21 dni przed rozpoczęciem korzystania z uzupełniającego urlopu macierzyńskiego oraz urlopu rodzicielskiego albo jego części;
@@ -2954,7 +2954,7 @@ source: pdf
 
 3. Za osobę kierującą pracownikami w rozumieniu przepisów działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisów wykonawczych wydanych na jego podstawie, uważa się przełożonego lub funkcjonariusza albo pracownika odpowiedzialnego za funkcjonowanie służby, działu, oddziału, zespołu lub grupy funkcjonariuszy.
 
-4. W sprawach bezpieczeństwa i higieny służby do funkcjonariuszy stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 209 , art. 209 , art. 210, art. 229 § 1, art. 230, art. 231, art. 234 § 2, art. 235–235 , art. 237–237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 , art. 237 § 3, art. 237 § 4 i art. 237 –237 .
+4. W sprawach bezpieczeństwa i higieny służby do funkcjonariuszy stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 209², art. 209³, art. 210, art. 229 § 1, art. 230, art. 231, art. 234 § 2, art. 235–235², art. 237–237², art. 237⁷ § 1 pkt 1 i § 2–4, art. 237⁸, art. 237⁹ § 3, art. 237¹¹ § 4 i art. 237¹¹a –237 .
 
 5. Funkcjonariusz jest obowiązany:
 
@@ -2963,7 +2963,7 @@ source: pdf
 - **3)** stosować się do zaleceń lekarza medycyny pracy Służby Więziennej;
 - **4)** stosować środki ochrony zbiorowej, a także używać przydzielonych środków ochrony indywidualnej oraz odzieży i obuwia roboczego zgodnie z przeznaczeniem, również w przypadku realizowanych zadań związanych z dozorowaniem osób pozbawionych wolności wykonujących pracę w warunkach zagrożeń czynnikami występującymi w środowisku służby.
 
-6. Przełożony, w celu realizacji zadań w dziedzinie bezpieczeństwa i higieny służby, przestrzega przepisów i zasad bezpieczeństwa i higieny pracy określonych w art. 217–222 , art. 228 § 3, art. 229 § 2–7, art. 237 i art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+6. Przełożony, w celu realizacji zadań w dziedzinie bezpieczeństwa i higieny służby, przestrzega przepisów i zasad bezpieczeństwa i higieny pracy określonych w art. 217–222¹, art. 228 § 3, art. 229 § 2–7, art. 237³ i art. 237⁵ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 **Art. 117a.**
 
@@ -3426,7 +3426,7 @@ source: pdf
 
 4. Do funkcjonariusza, o którym mowa w ust. 1, stosuje się odpowiednio art. 165a.
 
-**Art. 152.** W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą stosuje się odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
+**Art. 152.** W sprawach dotyczących udzielania zwolnień od zajęć służbowych oraz sposobu usprawiedliwiania nieobecności w służbie w zakresie nieuregulowanym niniejszą ustawą stosuje się odpowiednio przepisy wydane na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, ustawy z dnia 23 maja 1991 r. o związkach zawodowych i ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
 
 **Art. 153.** Właściwym przełożonym w sprawach określonych w niniejszym rozdziale jest kierownik jednostki organizacyjnej, a w stosunku do funkcjonariuszy zajmujących wyższe stanowiska kierownicze – odpowiedni przełożony, o którym mowa w art. 63 ust. 2.
 
@@ -3488,7 +3488,7 @@ source: pdf
 
 3. O odmowie wykonania polecenia funkcjonariusz powinien zameldować wyższemu przełożonemu, Dyrektorowi Generalnemu lub Ministrowi Sprawiedliwości z pominięciem drogi służbowej.
 
-4. Przełożony jest obowiązany przeciwdziałać mobbingowi. Przepisy art. 94 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
+4. Przełożony jest obowiązany przeciwdziałać mobbingowi. Przepisy art. 94³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
 **Art. 157a.**
 
@@ -3650,7 +3650,7 @@ source: pdf
 
 **Art. 165.**
 
-1. Funkcjonariuszowi przysługują szczególne uprawnienia związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Funkcjonariuszowi przysługują szczególne uprawnienia związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷ i art. 188¹, jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Funkcjonariusz po zakończeniu urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu rodzicielskiego, urlopu ojcowskiego, urlopu opiekuńczego lub urlopu wychowawczego pełni służbę na dotychczasowym stanowisku służbowym, a jeżeli nie jest to możliwe – na stanowisku równorzędnym z zajmowanym przed rozpoczęciem urlopu, na warunkach niemniej korzystnych od tych, które obowiązywałyby, gdyby funkcjonariusz nie korzystał z urlopu.
 
@@ -3658,7 +3658,7 @@ source: pdf
 
 1. Funkcjonariusz wychowujący dziecko, do ukończenia przez nie 8 roku życia, może wystąpić z wnioskiem o zastosowanie do niego elastycznej organizacji służby. Wniosek składa się w terminie niekrótszym niż 21 dni przed planowanym rozpoczęciem korzystania z elastycznej organizacji służby.
 
-2. Do elastycznej organizacji służby stosuje się odpowiednio art. 139, art. 140 i art. 142–143 Kodeksu pracy.
+2. Do elastycznej organizacji służby stosuje się odpowiednio art. 139, art. 140¹ i art. 142–143 Kodeksu pracy.
 
 3. We wniosku wskazuje się:
 
@@ -4017,7 +4017,7 @@ source: pdf
 
 - **1)** z urlopu wypoczynkowego, urlopu wychowawczego, urlopu dodatkowego, urlopu krótkoterminowego, urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu ojcowskiego, urlopu rodzicielskiego;
 - **2)** ze zwolnienia od wykonywania zajęć służbowych, z przyczyn, o których mowa w art. 185 § 2 lub art. 188 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
-- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wydanymi na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **3)** ze zwolnienia od wykonywania zajęć służbowych w razie urodzenia się dziecka funkcjonariusza, zgodnie z przepisami wydanymi na podstawie art. 298² ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **4)** ze zwolnienia od wykonywania zajęć służbowych z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 33 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
 
 4. Okresy służby krótsze od miesiąca kalendarzowego sumuje się, przyjmując, że każde 30 dni służby stanowi pełny miesiąc kalendarzowy.

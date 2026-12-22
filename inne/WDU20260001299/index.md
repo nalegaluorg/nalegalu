@@ -562,7 +562,7 @@ source: pdf
 
 8. Minister właściwy do spraw rozwoju regionalnego określi, w drodze rozporządzenia, wysokość wynagrodzenia członków Rady Nadzorczej za udział w jej pracach, mając na względzie zapewnienie proporcjonalności wysokości tego wynagrodzenia do zakresu i charakteru powierzonych obowiązków oraz efektywność prac Rady Nadzorczej, z uwzględnieniem przepisów o wynagrodzeniu członków rad nadzorczych spółek Skarbu Państwa.
 
-9. Członkom Rady Nadzorczej zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
+9. Członkom Rady Nadzorczej zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 10. Członkowie Rady Nadzorczej pobierają wynagrodzenie na zasadach określonych w art. 8 pkt 8 ustawy z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi (Dz. U. z 2019 r. poz. 2136), z tym że wysokość wynagrodzenia ustala minister, o którym mowa w ust. 4.
 

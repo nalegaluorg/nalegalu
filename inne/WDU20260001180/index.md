@@ -30,7 +30,7 @@ w sprawie określenia procedur, w których dokumenty elektroniczne oraz usługi 
 § 1. Rozporządzenie określa procedury, w których dokument elektroniczny, o którym mowa w art. 110d ust. 1 pkt 1 i ust. 2 pkt 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej, zwanej dalej „ustawą”, oraz usługi mogą być wykorzystywane do stwierdzania tożsamości beneficjenta ochrony czasowej.
 § 2. Określa się procedury, w których dokument elektroniczny, o którym mowa w art. 110d ust. 1 pkt 1 i ust. 2 pkt 1 ustawy, może być wykorzystywany do stwierdzania tożsamości beneficjenta ochrony czasowej:
 1) uzyskiwanie pomocy lub korzystanie z uprawnień, o których mowa w art. 112 ust. 1 i 3, art. 112a ust. 1, art. 112b ust. 1, art. 112c ust. 1, art. 112d oraz art. 116 ustawy;
-2) potwierdzanie danych osobowych, o którym mowa w art. 22 § 5 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. );
+2) potwierdzanie danych osobowych, o którym mowa w art. 22¹ § 5 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. );
 3) ubieganie się o udzielenie świadczenia opieki zdrowotnej, w przypadku warunku, o którym mowa w art. 50 ust. 2 pkt 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U.
 z 2025 r. poz. 1461, z późn. zm. );
 4) legitymowanie przez:

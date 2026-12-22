@@ -32,7 +32,7 @@ source: pdf
 - **1)** w art. 2:
     - **a)** po pkt 3 dodaje się pkt 3a w brzmieniu: „3a) poprzedniku – rozumie się przez to bezpośredniego poprzedniego pracodawcę uprawnionych pracowników, którego zespół składników majątkowych wszedł w skład komercjalizowanego przedsiębiorstwa państwowego lub przedsiębiorstwa państwowego sprywatyzowanego przez wniesienie do spółki,”,
     - **b)** w pkt 5 lit. c i d otrzymują brzmienie: „c) osoby, które przepracowały co najmniej dziesięć lat w komercjalizowanym przedsiębiorstwie państwowym oraz jego poprzedniku albo w przedsiębiorstwie, które zostało sprywatyzowane przez wniesienie do spółki oraz jego poprzedniku, a rozwiązanie stosunku pracy nastąpiło wskutek przejścia na emeryturę lub rentę albo z przyczyn niedotyczących pracowników,
-    - **d)** osoby, które po przepracowaniu dziesięciu lat w przedsiębiorstwie państwowym podlegającym prywatyzacji oraz jego poprzedniku, zostały przejęte przez inne zakłady pracy w trybie art. 23 Kodeksu pracy,”;
+    - **d)** osoby, które po przepracowaniu dziesięciu lat w przedsiębiorstwie państwowym podlegającym prywatyzacji oraz jego poprzedniku, zostały przejęte przez inne zakłady pracy w trybie art. 23¹ Kodeksu pracy,”;
 
 - **2)** po art. 2 dodaje się art. 2a-2d w brzmieniu: „Art. 2a. Przebieg procesów prywatyzacyjnych, prowadzonych na podstawie przepisów działu IV i V ustawy, jest jawny.
 

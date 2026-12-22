@@ -884,7 +884,7 @@ poz. 473);
 
 2. Poza przypadkami, o których mowa w art. 18 ust. 1, zmiana lub wydanie nowego zezwolenia na pracę na rzecz polskiego podmiotu powierzającego pracę cudzoziemcowi nie są wymagane, jeżeli:
 
-- **1)** nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9 lub art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 1694);
+- **1)** nastąpiła zmiana warunków pracy cudzoziemca na zasadach określonych przepisami art. 9¹ lub art. 23¹a ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) lub art. 4 ustawy z dnia 11 października 2013 r. o szczególnych rozwiązaniach związanych z ochroną miejsc pracy (Dz. U. z 2025 r. poz. 1694);
 - **2)** zwiększono wymiar czasu pracy określony w zezwoleniu na pracę niewięcej niż do pełnego wymiaru czasu pracy, przy jednoczesnym proporcjonalnym zwiększeniu wynagrodzenia;
 - **3)** polski podmiot powierzający pracę cudzoziemcowi i cudzoziemiec zawarli umowę o pracę zamiast umowy cywilnoprawnej albo w decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ), stwierdzono istnienie stosunku pracy.
 

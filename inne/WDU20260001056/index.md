@@ -45,7 +45,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
     - **b)** art. 25 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473),
     - **c)** art. 50 ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798) – zwanych dalej „umową”;
 
-- **2)** umów, o których mowa w art. 101 § 1, art. 101 § 1, art. 103 § 1 i art. 125 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanych dalej „umową związaną z zatrudnieniem”;
+- **2)** umów, o których mowa w art. 101¹ § 1, art. 101² § 1, art. 103⁴ § 1 i art. 125 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, zwanych dalej „umową związaną z zatrudnieniem”;
 - **3)** porozumienia, o którym mowa w art. 44 ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338), zwanego dalej „porozumieniem”.
 
 2. Przez obsługę w Systemie umowy, umowy związanej z zatrudnieniem albo porozumienia należy rozumieć zawarcie, zmianę, rozwiązanie albo wygaśnięcie umowy, umowy związanej z zatrudnieniem albo porozumienia oraz dokonywanie innych czynności służących realizacji praw i obowiązków wynikających z umowy, umowy związanej z zatrudnieniem albo porozumienia za pośrednictwem Systemu.
@@ -154,7 +154,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 4. Za pośrednictwem Systemu:
 
-- **1)** pracodawca jest powiadamiany o obowiązkach wynikających z art. 29 § 3–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1)** pracodawca jest powiadamiany o obowiązkach wynikających z art. 29 § 3–3³ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **2)** osoba, z którą umowa została rozwiązana, jest powiadamiana o warunkach nabycia zasiłku dla bezrobotnych i uzyskania ubezpieczenia zdrowotnego.
 
 #### Rozdział 2 Zawieranie i obsługa umowy w Systemie
@@ -175,13 +175,13 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 2c. W przypadku gdy pracodawca zadeklaruje, że dokumentacja pracownicza będzie prowadzona w Systemie:
 
-- **1)** przenosi do Systemu dokumentację pracowniczą prowadzoną w postaci elektronicznej, stosując odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dotyczące:
+- **1)** przenosi do Systemu dokumentację pracowniczą prowadzoną w postaci elektronicznej, stosując odpowiednio przepisy wydane na podstawie art. 298¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dotyczące:
     - **a)** przenoszenia dokumentacji pracowniczej między systemami teleinformatycznymi,
     - **b)** doręczania informacji lub zawiadomienia o możliwości odbioru dokumentacji pracowniczej oraz sposobu odbioru tej dokumentacji;
 
-- **2)** wprowadza do Systemu odwzorowanie cyfrowe dokumentów pracowniczych sporządzonych w postaci papierowej, których kompletność, autentyczność, integralność oraz zgodność odwzorowania cyfrowego z dokumentem papierowym zostały potwierdzone poza Systemem przez opatrzenie tych dokumentów kwalifikowaną pieczęcią elektroniczną pracodawcy, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, stosując odpowiednio przepisy wydane na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dotyczące doręczania informacji lub zawiadomienia o możliwości odbioru dokumentacji pracowniczej oraz sposobu odbioru tej dokumentacji.
+- **2)** wprowadza do Systemu odwzorowanie cyfrowe dokumentów pracowniczych sporządzonych w postaci papierowej, których kompletność, autentyczność, integralność oraz zgodność odwzorowania cyfrowego z dokumentem papierowym zostały potwierdzone poza Systemem przez opatrzenie tych dokumentów kwalifikowaną pieczęcią elektroniczną pracodawcy, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym, stosując odpowiednio przepisy wydane na podstawie art. 298¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dotyczące doręczania informacji lub zawiadomienia o możliwości odbioru dokumentacji pracowniczej oraz sposobu odbioru tej dokumentacji.
 
-2d. Pracodawca wprowadza do Systemu odwzorowanie cyfrowe dokumentów pracowniczych spełniające minimalne wymagania techniczne określone w przepisach wydanych na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+2d. Pracodawca wprowadza do Systemu odwzorowanie cyfrowe dokumentów pracowniczych spełniające minimalne wymagania techniczne określone w przepisach wydanych na podstawie art. 298¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 2e. Opatrzenie dokumentu, o którym mowa w ust. 2c pkt 2, kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym jest równoznaczne z potwierdzeniem zgodności odwzorowanego dokumentu z dokumentacją pracowniczą prowadzoną dotychczas przez pracodawcę w postaci papierowej.
 
@@ -217,7 +217,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 1. W przypadku obsługi za pośrednictwem Systemu umowy, o której mowa w art. 25 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, pracodawca wprowadza do Systemu:
 
-- **1)** dane, o których mowa w art. 22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a w przypadku cudzoziemca – również obywatelstwo oraz płeć;
+- **1)** dane, o których mowa w art. 22¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a w przypadku cudzoziemca – również obywatelstwo oraz płeć;
 - **2)** dane pracodawcy:
     - **a)** imię i nazwisko, nazwę lub firmę,
     - **b)** adres: – o którym mowa w art. 5 ust. 1 pkt 6 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy – w przypadku osoby fizycznej wykonującej działalność gospodarczą, – miejsca zamieszkania – w przypadku osoby fizycznej niewykonującej działalności gospodarczej, – siedziby – w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej,
@@ -228,7 +228,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 - **3)** rodzaj umowy;
 - **4)** datę zawarcia umowy, termin rozpoczęcia pracy oraz datę wygaśnięcia i rozwiązania umowy;
 - **5)** warunki pracy i płacy, o których mowa w art. 29 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, a w przypadku cudzoziemca – również stanowisko;
-- **6)** informacje, o których mowa w art. 29 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy – jeżeli umowę o pracę zawarto na czas określony w celu lub w przypadku określonym w tym przepisie.
+- **6)** informacje, o których mowa w art. 29 § 1¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy – jeżeli umowę o pracę zawarto na czas określony w celu lub w przypadku określonym w tym przepisie.
 
 2. W przypadku obsługi za pośrednictwem Systemu umów, o których mowa w art. 734 i art. 750 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, zleceniodawca wprowadza do Systemu:
 
@@ -293,7 +293,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 1a. Do Systemu stosuje się:
 
-- **1)** wymogi techniczne określone w przepisach wydanych na podstawie art. 298 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1)** wymogi techniczne określone w przepisach wydanych na podstawie art. 298¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **2)** minimalne wymogi dostępności cyfrowej określone w załączniku do ustawy z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych (Dz. U. z 2023 r. poz. 1440).
 
 2. W przypadku dokumentu sporządzonego w postaci papierowej pracodawca, zleceniodawca albo rodzic wprowadzają do Systemu odwzorowanie cyfrowe tego dokumentu i opatrują go kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym potwierdzającym zgodność odwzorowania cyfrowego z dokumentem papierowym. W takim przypadku dokumentem stanowiącym dokumentację pracowniczą albo dokumentację umowy jest dokument umieszczony w Systemie.
@@ -319,15 +319,15 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 1. Strony umowy mogą pobrać z Systemu dokumentację pracowniczą lub dokumentację umowy.
 
-2. Pracownik albo były pracownik może pobrać z Systemu dokumentację pracowniczą w terminie, o którym mowa w art. 94 pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+2. Pracownik albo były pracownik może pobrać z Systemu dokumentację pracowniczą w terminie, o którym mowa w art. 94⁶ pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
-3. W przypadku śmierci pracownika lub byłego pracownika osobom, o których mowa w art. 94 § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługuje prawo odbioru od pracodawcy dokumentacji pracowniczej pobranej z Systemu.
+3. W przypadku śmierci pracownika lub byłego pracownika osobom, o których mowa w art. 94⁹ § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przysługuje prawo odbioru od pracodawcy dokumentacji pracowniczej pobranej z Systemu.
 
 **Art. 11.**
 
 1. Minister właściwy do spraw pracy lub osoba przez niego upoważniona umożliwia dostęp do Systemu:
 
-- **1)** nowemu pracodawcy – w przypadku, o którym mowa w art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **1)** nowemu pracodawcy – w przypadku, o którym mowa w art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **2)** zarządcy sukcesyjnemu, o którym mowa w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507), albo osobie, o której mowa w art. 14 tej ustawy – w przypadku śmierci pracodawcy.
 
 2. Dostęp do Systemu następuje na wniosek podmiotów wskazanych w ust. 1.
@@ -357,7 +357,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 
 **Art. 13.** Minister właściwy do spraw pracy niszczy w Systemie dokumentację pracowniczą albo dokumentację umowy w sposób uniemożliwiający odtworzenie jej treści:
 
-- **1)** w terminie, o którym mowa w art. 94 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy – w przypadku dokumentacji pracowniczej;
+- **1)** w terminie, o którym mowa w art. 94⁷ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy – w przypadku dokumentacji pracowniczej;
 - **2)** po upływie terminu, o którym mowa w art. 12 pkt 2 – w przypadku dokumentacji umowy.
 
 #### Rozdział 3 Zawieranie i obsługa w Systemie umowy związanej z zatrudnieniem lub porozumienia
@@ -373,7 +373,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 1. W przypadku obsługi za pośrednictwem Systemu umowy związanej z zatrudnieniem pracodawca wprowadza do Systemu:
 
 - **1)** dane, o których mowa w art. 6 ust. 1 pkt 2;
-- **2)** dane pracownika, o których mowa w art. 22 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+- **2)** dane pracownika, o których mowa w art. 22¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 - **3)** dane dotyczące rodzaju umowy związanej z zatrudnieniem;
 - **4)** datę zawarcia, rozwiązania albo wygaśnięcia umowy związanej z zatrudnieniem;
 - **5)** inne postanowienia wynikające z przepisów prawa pracy w rozumieniu art. 9 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, w tym wzajemne prawa i obowiązki.
@@ -406,7 +406,7 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 - **1)** przepisy ust. 1 i 2 stosuje się;
 - **2)** przepisy art. 5 ust. 1–2f, ust. 3 zdanie drugie i ust. 6a, art. 6 ust. 6 i 7, art. 7 ust. 1, 2 i 7, art. 8 ust. 1, 2 i 2a oraz art. 9–13 stosuje się odpowiednio.
 
-5. Umowy, o których mowa w art. 101 § 1, art. 101 § 1 i art. 125 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, obsługiwane w Systemie mogą być podpisywane kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym.
+5. Umowy, o których mowa w art. 101¹ § 1, art. 101² § 1 i art. 125 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, obsługiwane w Systemie mogą być podpisywane kwalifikowanym podpisem elektronicznym, podpisem osobistym albo podpisem zaufanym.
 
 **Art. 14.** (uchylony)
 

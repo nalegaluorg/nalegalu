@@ -1712,7 +1712,7 @@ source: pdf
 
 1. Nauczyciel może być obowiązany do realizowania tygodniowego obowiązkowego wymiaru godzin zajęć wychowawczych także w porze nocnej.
 
-2. Za każdą godzinę pracy w porze nocnej nauczycielowi przysługuje dodatkowe wynagrodzenie w wysokości 15 % godzinowej stawki wynagrodzenia zasadniczego, jednakże nieniższej niż ustalona na podstawie art. 151 § 1 Kodeksu pracy.
+2. Za każdą godzinę pracy w porze nocnej nauczycielowi przysługuje dodatkowe wynagrodzenie w wysokości 15 % godzinowej stawki wynagrodzenia zasadniczego, jednakże nieniższej niż ustalona na podstawie art. 151⁸ § 1 Kodeksu pracy.
 
 3. Minister właściwy do spraw zabezpieczenia społecznego, w porozumieniu z właściwymi ministrami, określi, w drodze rozporządzenia, szkoły i przypadki, w których nauczyciel może być obowiązany do realizowania tygodniowego obowiązkowego wymiaru godzin zajęć wychowawczych także w porze nocnej, oraz warunki, na jakich może się to odbywać, uwzględniając w szczególności:
 
@@ -1995,7 +1995,7 @@ source: pdf
 
 1. Nauczyciel uprawniony do urlopu wychowawczego może złożyć dyrektorowi szkoły pisemny wniosek o obniżenie jego wymiaru czasu pracy oraz odpowiednio obniżenie wymiaru zatrudnienia do wymiaru nieniższego niż połowa pełnego wymiaru zatrudnienia w okresie, w którym mógłby korzystać z takiego urlopu. Dyrektor szkoły jest obowiązany uwzględnić wniosek nauczyciela.
 
-2. Wniosek, o którym mowa w ust. 1, składa się na 21 dni przed rozpoczęciem wykonywania pracy w obniżonym wymiarze zatrudnienia. Do wniosku dołącza się dokumenty określone w przepisach wydanych na podstawie art. 186 Kodeksu pracy. Jeżeli wniosek został złożony bez zachowania terminu, dyrektor szkoły obniża wymiar zatrudnienia nie później niż z upływem 21 dni od dnia złożenia wniosku.
+2. Wniosek, o którym mowa w ust. 1, składa się na 21 dni przed rozpoczęciem wykonywania pracy w obniżonym wymiarze zatrudnienia. Do wniosku dołącza się dokumenty określone w przepisach wydanych na podstawie art. 186⁸a Kodeksu pracy. Jeżeli wniosek został złożony bez zachowania terminu, dyrektor szkoły obniża wymiar zatrudnienia nie później niż z upływem 21 dni od dnia złożenia wniosku.
 
 3. W przypadku nauczycieli szkół, w których organizacji pracy przewidziano ferie szkolne, obniżenie wymiaru zatrudnienia może nastąpić bezpośrednio po zaprzestaniu korzystania przez nauczyciela lub drugiego rodzica, lub opiekuna dziecka z urlopu macierzyńskiego, uzupełniającego urlopu macierzyńskiego, urlopu na warunkach urlopu macierzyńskiego, urlopu rodzicielskiego lub urlopu wychowawczego, a w innych przypadkach – z początkiem roku szkolnego.
 
@@ -2011,7 +2011,7 @@ source: pdf
 
 3. Jeżeli oboje rodzice lub opiekunowie dziecka są zatrudnieni, z uprawnienia, o którym mowa w ust. 1, może korzystać jedno z nich.
 
-**Art. 67f.** Jeżeli przepisy niniejszej ustawy nie stanowią inaczej, nauczycielowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 188 .
+**Art. 67f.** Jeżeli przepisy niniejszej ustawy nie stanowią inaczej, nauczycielowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 188¹.
 
 **Art. 67g.**
 
@@ -2127,7 +2127,7 @@ source: pdf
 
 7. Za czas zwolnienia z całości lub części dnia pracy nauczyciel, o którym mowa w ust. 6, zachowuje prawo do wynagrodzenia.
 
-8. Nauczycielowi odbywającemu szkolenie branżowe w innej miejscowości niż miejsce zamieszkania lub miejsce pracy nauczyciela przysługują należności na pokrycie kosztów związanych z podróżą służbową na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+8. Nauczycielowi odbywającemu szkolenie branżowe w innej miejscowości niż miejsce zamieszkania lub miejsce pracy nauczyciela przysługują należności na pokrycie kosztów związanych z podróżą służbową na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 9. Nauczyciel, w terminie 30 dni od dnia zakończenia szkolenia branżowego, przedkłada dyrektorowi szkoły, placówki lub centrum, o których mowa w ust. 1, informację o zakresie i wymiarze odbytego szkolenia branżowego, potwierdzoną przez dyrektora branżowego centrum umiejętności, pracodawcę lub osobę prowadzącą indywidualne gospodarstwo rolne.
 

@@ -41,7 +41,7 @@ source: pdf
 
 4b. Narodowy Instytut Leków posiada, przetwarza, przerabia, przechowuje oraz nabywa środki, substancje i preparaty, o których mowa w ust. 2, w związku z wykonywaniem zadań Państwowego Laboratorium Kontroli Produktów Leczniczych (OMCL – Official Medicines Control Laboratory) w zakresie i ilości niezbędnych do wykonywania tych zadań.”;
 
-- **4)** w art. 24 w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Jednostki naukowe, o których mowa w art. 23 ust. 2, oraz podmioty, o których mowa w art. 24 ust. 2 i 4–4b, są obowiązane do:”;
+- **4)** w art. 24¹ w ust. 2 wprowadzenie do wyliczenia otrzymuje brzmienie: „Jednostki naukowe, o których mowa w art. 23 ust. 2, oraz podmioty, o których mowa w art. 24 ust. 2 i 4–4b, są obowiązane do:”;
 - **5)** w art. 24b w ust. 2 pkt 8 otrzymuje brzmienie: „8) inne informacje wymagane przez protokół Agencji Unii Europejskiej do spraw Narkotyków niebędące danymi osobowymi, o których mowa w art. 14 ust. 1 ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2023 r. poz. 1206).”;
 - **6)** art. 28 otrzymuje brzmienie: „Art. 28. 1. Osoba uzależniona może być leczona z zastosowaniem leczenia substytucyjnego prowadzonego w ramach programu leczenia substytucyjnego albo otrzymywać produkt leczniczy zawierający substancję czynną buprenorfinę w ramach ordynacji lekarskiej.
 

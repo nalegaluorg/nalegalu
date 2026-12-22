@@ -90,7 +90,7 @@ source: pdf
 
 2. Do postępowania i uchwał podejmowanych przez okręgową radę adwokacką w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio art. 12, art. 46, art. 68, art. 69 i art. 69a oraz przepisy działu VI ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2019 r. poz. 1513, 1673 i
 
-- **2020)** . Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29 , art. 31, art. 31 i art. 31 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
+- **2020)** . Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29¹, art. 31, art. 31¹ i art. 31² ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
 
 3. Skreślenie z listy, niezależnie od przyczyn określonych w przepisach wymienionych w ust. 2, następuje także wtedy, gdy prawnik zagraniczny utracił na stałe lub czasowo w państwie macierzystym uprawnienie do wykonywania zawodu, o którym mowa w art. 2 pkt 2 lub 3, albo gdy został wpisany na listę adwokatów lub na listę radców prawnych.
 
@@ -228,7 +228,7 @@ source: pdf
 
 **Art. 26.**
 
-1. Test umiejętności dla kandydatów, którzy ubiegają się o wpis na listę adwokatów, przeprowadzają komisje egzaminacyjne, o których mowa w art. 75a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, a dla kandydatów, którzy ubiegają się o wpis na listę radców prawnych – komisje egzaminacyjne, o których mowa w art. 33 ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
+1. Test umiejętności dla kandydatów, którzy ubiegają się o wpis na listę adwokatów, przeprowadzają komisje egzaminacyjne, o których mowa w art. 75a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, a dla kandydatów, którzy ubiegają się o wpis na listę radców prawnych – komisje egzaminacyjne, o których mowa w art. 33¹ ustawy z dnia 6 lipca 1982 r. o radcach prawnych.
 
 1a. W celu przeprowadzenia testu umiejętności, komisje egzaminacyjne sporządzają listę zagadnień ustaloną w wyniku porównania zakresu kształcenia wymaganego w Rzeczypospolitej Polskiej z zakresem kształcenia odbytego przez kandydata, których nie obejmuje posiadany przez niego dyplom lub inny dokument potwierdzający posiadanie kwalifikacji zawodowych. Test umiejętności obejmuje zagadnienia niezbędne do wykonywania zawodów adwokata lub radcy prawnego w Rzeczypospolitej Polskiej, których znajomości kandydat nie wykazał. Wyboru zagadnień dokonuje się z uwzględnieniem posiadanych przez kandydata kwalifikacji zawodowych wymaganych w państwie członkowskim Unii Europejskiej do wykonywania zawodu przy użyciu jednego z tytułów, o których mowa w art. 2 pkt 2.
 

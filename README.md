@@ -23,7 +23,7 @@ Akty z największą liczbą powiązanych orzeczeń sądowych:
 
 ## Orzecznictwo
 
-Repozytorium zawiera kompaktowe indeksy orzecznictwa — łącznie **654 755** powiązań między orzeczeniami a aktami prawnymi.
+Repozytorium zawiera kompaktowe indeksy orzecznictwa — łącznie **654 756** powiązań między orzeczeniami a aktami prawnymi.
 
 Każdy akt prawny, na który powołują się orzeczenia, posiada plik `orzecznictwo.md` z listą cytujących orzeczeń pogrupowanych wg artykułu. Dla największych aktów (np. Kodeks cywilny) orzecznictwo jest podzielone na osobne pliki per artykuł.
 
@@ -75,7 +75,7 @@ Dane aktualizują się automatycznie. Najnowszą wersję można pobrać jako [ZI
 | [Prawo telekomunikacyjne](prawo-telekomunikacyjne/README.md) | 6 | [Pełna lista aktów →](prawo-telekomunikacyjne/README.md) (2 z orzecznictwem) |
 | [Prawo upadłościowe](prawo-upadlosciowe/README.md) | 15 | [Pełna lista aktów →](prawo-upadlosciowe/README.md) (4 z orzecznictwem) |
 | [Prawo zamówień publicznych](prawo-zamowien/README.md) | 18 | [Pełna lista aktów →](prawo-zamowien/README.md) (7 z orzecznictwem) |
-| [Inne](inne/README.md) | 19813 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
+| [Inne](inne/README.md) | 19835 | [Pełna lista aktów →](inne/README.md) (1205 z orzecznictwem) |
 
 ## Bramka jakości
 
@@ -98,9 +98,9 @@ Każdy akt przed publikacją przechodzi automatyczną kontrolę jakości. Dokume
 
 ## Testy
 
-**PASSED** — 309 tests — 309 passed, 0 failed, 0 errors, 33 skipped
+**PASSED** — 428 tests — 428 passed, 0 failed, 0 errors, 33 skipped
 
-Ostatni przebieg: 2026-12-21 20:43 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESULTS.md).
+Ostatni przebieg: 2026-07-13 15:42 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESULTS.md).
 
 <!-- STATS:START -->
 ## Statystyki
@@ -109,23 +109,23 @@ Ostatni przebieg: 2026-12-21 20:43 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESU
 
 | | Wartość |
 |---|---:|
-| Opublikowane akty | **20,712** |
-| Odrzucone (jakość) | 5,943 |
-| Artykuły | 203,307 |
-| Znaki treści | 609.7M |
-| Śr. znaków/akt | 29,434 |
+| Opublikowane akty | **20,734** |
+| Odrzucone (jakość) | 5,951 |
+| Artykuły | 202,526 |
+| Znaki treści | 608.3M |
+| Śr. znaków/akt | 29,336 |
 | Śr. artykułów/akt | 9.8 |
 
 **Źródła danych:**
 
-- PDF: 20,527 (99%)
+- PDF: 20,549 (99%)
 - ELI HTML: 185 (1%)
 
-*Odrzucone: 5446 skanów bez OCR, 5782 zablokowanych przez bramkę jakości, 497 inne*
+*Odrzucone: 5446 skanów bez OCR, 5797 zablokowanych przez bramkę jakości, 505 inne*
 
-*Od 2026-05-18: +7,391 aktów*
+*Od 2026-05-18: +7,413 aktów*
 
-*Ostatnia aktualizacja: 2026-12-21*
+*Ostatnia aktualizacja: 2026-12-22*
 <!-- STATS:END -->
 
 ## Zakres i ograniczenia
@@ -136,4 +136,4 @@ Repozytorium zawiera obowiązujące akty prawne z Dziennika Ustaw (teksty jednol
 
 Treść aktów prawnych jest wyłączona spod ochrony prawa autorskiego na mocy art. 4 ustawy o prawie autorskim i prawach pokrewnych. Struktura i metadane: [CC0 1.0 — Public Domain](LICENSE).
 
-*20712 aktów • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-12-21*
+*20734 aktów • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-12-22*

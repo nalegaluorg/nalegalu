@@ -155,15 +155,15 @@ source: pdf
 - **5)** gospodarczy – do spraw gospodarczych oraz innych spraw z zakresu prawa gospodarczego i cywilnego należących do sądu gospodarczego na podstawie odrębnych ustaw;
 - **6)** ksiąg wieczystych – do prowadzenia ksiąg wieczystych;
 - **7)** egzekucyjny – do rozpoznawania spraw:
-    - **a)** o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 3–6 oraz art. 781 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ), w tym również w przypadkach, o których mowa w art. 778 , art. 787, art. 787 , art. 788 i art. 789 tej ustawy, o ile nadanie klauzuli wykonalności nie należy do właściwości sądów gospodarczych,
+    - **a)** o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 3–6 oraz art. 781 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ), w tym również w przypadkach, o których mowa w art. 778¹, art. 787, art. 787¹, art. 788 i art. 789 tej ustawy, o ile nadanie klauzuli wykonalności nie należy do właściwości sądów gospodarczych,
     - **b)** o nadanie klauzuli wykonalności tytułowi egzekucyjnemu, którym jest wydane w wydziale egzekucyjnym orzeczenie sądu albo referendarza sądowego prawomocne lub podlegające natychmiastowemu wykonaniu,
     - **c)** ze skarg na czynności komornika sądowego wnoszonych na podstawie przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego oraz spraw, w których przepisy te stosuje się odpowiednio,
     - **d)** w trybie art. 759 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
     - **e)** o wyłączenie komornika sądowego,
     - **f)** o ustanowienie kuratora w postępowaniu egzekucyjnym,
-    - **g)** o wydanie zaświadczenia dla tytułów egzekucyjnych, o których mowa w art. 795 § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
-    - **h)** w trybie art. 801 § 2, art. 807 § 1, art. 813, art. 820 i art. 821 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
-    - **i)** w trybie art. 1153 i art. 1153 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **g)** o wydanie zaświadczenia dla tytułów egzekucyjnych, o których mowa w art. 795¹ § 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **h)** w trybie art. 801¹ § 2, art. 807 § 1, art. 813, art. 820² i art. 821¹ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
+    - **i)** w trybie art. 1153¹⁶ i art. 1153¹⁸ ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego,
     - **j)** o których mowa w tytułach II i III części trzeciej ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, w zakresie zastrzeżonym dla kompetencji sądu, z wyłączeniem spraw z zakresu prawa rodzinnego i opiekuńczego oraz spraw o wyjawienie majątku,
     - **k)** o zwolnienie od kosztów sądowych przed wszczęciem postępowania w sprawach, o których mowa w przepisach poprzedzających, oraz zwolnienie od kosztów komorniczych.
 
@@ -1404,7 +1404,7 @@ source: pdf
 
 § 6. Do oceny kwalifikacji kandydata zajmującego stanowisko radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej dołącza się protokoły okresowych ocen kwalifikacyjnych oraz odpisy prawomocnych orzeczeń o ukaraniu karą dyscyplinarną, chyba że kara została uznana za niebyłą.
 
-§ 7. Do oceny kwalifikacji kandydata wykonującego zawód adwokata, radcy prawnego albo notariusza dołącza się protokoły wizytacji, kontroli lub ocen przeprowadzonych w trybie art. 36 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, art. 22 ustawy z dnia 6 lipca 1982 r. o radcach prawnych albo art. 44 § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2022 r. poz. 1799 oraz z 2023 r. poz. 1394 i 1615).
+§ 7. Do oceny kwalifikacji kandydata wykonującego zawód adwokata, radcy prawnego albo notariusza dołącza się protokoły wizytacji, kontroli lub ocen przeprowadzonych w trybie art. 36 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze, art. 22¹ ustawy z dnia 6 lipca 1982 r. o radcach prawnych albo art. 44 § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2022 r. poz. 1799 oraz z 2023 r. poz. 1394 i 1615).
 
 **Art. 57g.**
 
@@ -1678,7 +1678,7 @@ source: pdf
     - **a)** zwrotu kosztów faktycznie poniesionych – w wysokości określonej w fakturze,
     - **b)** miesięcznego ryczałtu – w kwocie nie wyższej niż 78 % podstawy ustalenia wynagrodzenia zasadniczego sędziego, o której mowa w art. 91 § 1c;
 
-- **2)** zwrot kosztów pierwszego przejazdu z miejsca stałego zamieszkania do miejsca delegowania, zwrot kosztów ostatniego przejazdu z miejsca delegowania do miejsca stałego zamieszkania oraz zwrot kosztów przejazdów odbywanych nie częściej niż raz w tygodniu do miejsca stałego zamieszkania i z powrotem na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) według zasad obowiązujących przy podróżach służbowych na obszarze kraju;
+- **2)** zwrot kosztów pierwszego przejazdu z miejsca stałego zamieszkania do miejsca delegowania, zwrot kosztów ostatniego przejazdu z miejsca delegowania do miejsca stałego zamieszkania oraz zwrot kosztów przejazdów odbywanych nie częściej niż raz w tygodniu do miejsca stałego zamieszkania i z powrotem na warunkach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465) według zasad obowiązujących przy podróżach służbowych na obszarze kraju;
 - **3)** ryczałt na pokrycie kosztów dojazdów środkami komunikacji miejscowej, o którym mowa w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju;
 - **4)** diety, o których mowa w przepisach w sprawie wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej na obszarze kraju;
 - **5)** zwrot kosztów poniesionych z tytułu używania pojazdów, stanowiących własność pracownika, do celów służbowych, o którym mowa w przepisach w sprawie warunków ustalania oraz sposobu dokonywania zwrotu kosztów używania do celów służbowych samochodów osobowych, motocykli i motorowerów niebędących własnością pracodawcy;
@@ -2880,7 +2880,7 @@ source: pdf
 
 § 1. Okres zawieszenia w czynnościach służbowych stanowi okres zatrudnienia, od którego zależą uprawnienia pracownicze.
 
-§ 2. W okresie zawieszenia w czynnościach służbowych sędzia nie nabywa prawa do urlopu wypoczynkowego. Przepisy art. 155 § 1 pkt 2 i art. 155 § 2 Kodeksu pracy stosuje się odpowiednio.
+§ 2. W okresie zawieszenia w czynnościach służbowych sędzia nie nabywa prawa do urlopu wypoczynkowego. Przepisy art. 155¹ § 1 pkt 2 i art. 155² § 2 Kodeksu pracy stosuje się odpowiednio.
 
 **Art. 133.** Koszty postępowania dyscyplinarnego ponosi Skarb Państwa.
 
@@ -3054,7 +3054,7 @@ source: pdf
 
 § 2k. Jeżeli wymagają tego szczególne potrzeby sądu, prezes sądu lub przewodniczący wydziału może polecić referendarzowi wykonywanie pracy poza obowiązującym go czasem pracy, a w wyjątkowych wypadkach także w niedzielę i święta.
 
-§ 2l. Referendarzowi sądowemu za pracę wykonywaną poza obowiązującym go czasem pracy przysługuje według jego wyboru czas wolny w tym samym wymiarze albo wynagrodzenie, bez dodatków, o których mowa w art. 151 § 1 Kodeksu pracy. Za pracę wykonaną ponad obowiązujący referendarza sądowego czas pracy w niedzielę lub święto przysługuje inny dzień wolny. Przepis art. 151 Kodeksu pracy stosuje się odpowiednio.
+§ 2l. Referendarzowi sądowemu za pracę wykonywaną poza obowiązującym go czasem pracy przysługuje według jego wyboru czas wolny w tym samym wymiarze albo wynagrodzenie, bez dodatków, o których mowa w art. 151¹ § 1 Kodeksu pracy. Za pracę wykonaną ponad obowiązujący referendarza sądowego czas pracy w niedzielę lub święto przysługuje inny dzień wolny. Przepis art. 151¹¹ Kodeksu pracy stosuje się odpowiednio.
 
 § 3. Przepisy art. 45 § 1, art. 82a § 1 i 3, art. 83a, art. 87–89, art. 92 § 1 i 2, art. 93 oraz art. 97 § 1 i 2 stosuje się odpowiednio do referendarzy, z tym że urlopu, o którym mowa w art. 93, udziela prezes właściwego sądu apelacyjnego.
 
@@ -3240,7 +3240,7 @@ source: pdf
 
 **Art. 157a.** Stałym mediatorem może być osoba fizyczna, która:
 
-- **1)** spełnia warunki określone w art. 183 § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
+- **1)** spełnia warunki określone w art. 183² § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **2)** ma wiedzę i umiejętności w zakresie prowadzenia mediacji;
 - **3)** ukończyła 26 lat;
 - **4)** zna język polski;
@@ -3267,7 +3267,7 @@ source: pdf
 
 - **1)** śmierci stałego mediatora;
 - **2)** złożenia przez stałego mediatora wniosku o skreślenie z listy;
-- **3)** zaprzestania przez stałego mediatora spełniania któregokolwiek z warunków określonych w art. 183 § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
+- **3)** zaprzestania przez stałego mediatora spełniania któregokolwiek z warunków określonych w art. 183² § 1 i 2 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **4)** prawomocnego skazania stałego mediatora za umyślne przestępstwo lub umyślne przestępstwo skarbowe;
 - **5)** stwierdzenia nienależytego wykonywania obowiązków przez stałego mediatora.
 
@@ -3290,7 +3290,7 @@ source: pdf
 
 - **1)** numer telefonu stałego mediatora;
 - **2)** adres poczty elektronicznej stałego mediatora;
-- **3)** informację o wpisie na listę mediatorów, o której mowa w art. 183 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
+- **3)** informację o wpisie na listę mediatorów, o której mowa w art. 183² § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
 
 § 4. Prawomocna decyzja o wpisie na listę stałych mediatorów stanowi podstawę do wpisania mediatora na listę stałych mediatorów prowadzoną w innym sądzie okręgowym, na wniosek mediatora złożony do prezesa tego sądu.
 

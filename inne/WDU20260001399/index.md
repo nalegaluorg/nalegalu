@@ -1308,7 +1308,7 @@ o bezpieczeństwie żywności i żywienia
 
 7. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw rolnictwa określi, w drodze rozporządzenia, regulamin pracy Rady, biorąc pod uwagę zakres jej zadań.
 
-8. Członkom Rady, z wyjątkiem członków Rady będących pracownikami urzędów organów administracji rządowej, za udział w posiedzeniach przysługują diety oraz zwrot kosztów podróży na obszarze kraju przewidziane w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
+8. Członkom Rady, z wyjątkiem członków Rady będących pracownikami urzędów organów administracji rządowej, za udział w posiedzeniach przysługują diety oraz zwrot kosztów podróży na obszarze kraju przewidziane w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 9. Obsługę sekretariatu Rady oraz publikację raportu zapewnia minister właściwy do spraw zdrowia.
 

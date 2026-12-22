@@ -1245,7 +1245,7 @@ source: pdf
 
 6. Połączenie, o którym mowa w ust. 1, następuje bez przeprowadzenia postępowania likwidacyjnego podmiotu przejmowanego albo łączących się podmiotów.
 
-7. Do pracowników zakładu przejmowanego oraz do pracowników zakładów łączących się stosuje się art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+7. Do pracowników zakładu przejmowanego oraz do pracowników zakładów łączących się stosuje się art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 8. W przypadku gdy podmiotem tworzącym dla przynajmniej jednego z łączących się samodzielnych publicznych zakładów opieki zdrowotnej jest uczelnia medyczna nadzorowana przez:
 
@@ -1574,11 +1574,11 @@ source: pdf
 
 3. Czas pełnienia dyżuru medycznego wlicza się do czasu pracy.
 
-4. Praca w ramach pełnienia dyżuru medycznego może być planowana również w zakresie, w jakim będzie przekraczać 37 godzin 55 minut na tydzień w przyjętym okresie rozliczeniowym. Do pracy w ramach pełnienia dyżuru nie stosuje się przepisów art. 151 § 3, art. 151 i art. 151 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+4. Praca w ramach pełnienia dyżuru medycznego może być planowana również w zakresie, w jakim będzie przekraczać 37 godzin 55 minut na tydzień w przyjętym okresie rozliczeniowym. Do pracy w ramach pełnienia dyżuru nie stosuje się przepisów art. 151 § 3, art. 151³ i art. 151⁴ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
-5. Do wynagrodzenia za pracę w ramach pełnienia dyżuru medycznego stosuje się odpowiednio przepisy art. 151 § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+5. Do wynagrodzenia za pracę w ramach pełnienia dyżuru medycznego stosuje się odpowiednio przepisy art. 151¹ § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
-6. Zasad wynagradzania, o których mowa w przepisach art. 151 § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, nie stosuje się do lekarzy stażystów, których zasady wynagradzania określają odrębne przepisy.
+6. Zasad wynagradzania, o których mowa w przepisach art. 151¹ § 1–3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, nie stosuje się do lekarzy stażystów, których zasady wynagradzania określają odrębne przepisy.
 
 **Art. 97.**
 

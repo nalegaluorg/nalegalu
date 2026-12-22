@@ -5902,7 +5902,7 @@ source: pdf
 
 10. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, szczegółowe warunki wynagradzania członków rad nadzorczych wojewódzkich funduszy za udział w pracach rady oraz wysokość wynagrodzenia członków rad nadzorczych wojewódzkich funduszy za udział w pracach rady, kierując się przepisami o wynagrodzeniu członków rad nadzorczych spółek Skarbu Państwa.
 
-**Art. 400g.** Członkom Rady Nadzorczej Narodowego Funduszu i rad nadzorczych wojewódzkich funduszy zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77 § 2 Kodeksu pracy.
+**Art. 400g.** Członkom Rady Nadzorczej Narodowego Funduszu i rad nadzorczych wojewódzkich funduszy zamieszkałym poza miejscowością, w której odbywa się posiedzenie, i biorącym udział w posiedzeniu przysługuje prawo do zwrotu kosztów podróży i noclegów na warunkach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 Kodeksu pracy.
 
 **Art. 400h.**
 
@@ -6234,7 +6234,7 @@ source: pdf
 - **2a)** wpływy z opłat gwarancyjnych i uzupełniających opłat gwarancyjnych, o których mowa w art. 28e ust. 4 i art. 28f ust. 1 ustawy – Prawo geologiczne i górnicze;
 - **3)** (uchylony)
 - **4)** (uchylony) 4a) wpływy z opłaty zastępczej, o której mowa w art. 11 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711);
-- **4b)** wpływy z opłaty zastępczej, opłaty wyrównawczej oraz ze zwrotu nienależnie wypłaconej pomocy publicznej, o których mowa odpowiednio w art. 52 ust. 1 pkt 2, art. 53a ust. 1 i art. 55 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **4b)** wpływy z opłaty zastępczej, opłaty wyrównawczej oraz ze zwrotu nienależnie wypłaconej pomocy publicznej, o których mowa odpowiednio w art. 52 ust. 1 pkt 2, art. 53a ust. 1 i art. 55¹ ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 - **4c)** (uchylony)
 - **5)** (uchylony)
 - **6)** (uchylony)

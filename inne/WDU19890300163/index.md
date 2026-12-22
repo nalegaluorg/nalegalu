@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1989-05-17 |
 | Data wydania | 1989-05-26 |
-| Ostatnia zmiana | 2026-11-02 |
+| Ostatnia zmiana | 2026-03-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19890300163) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1989/163/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -62,7 +62,7 @@ source: pdf
 - **7b)** geodezyjnej inwentaryzacji powykonawczej obiektów budowlanych – rozumie się przez to wykonanie pomiarów sytuacyjnych i wysokościowych mających na celu zebranie aktualnych danych o przestrzennym rozmieszczeniu elementów zagospodarowania terenu objętego zamierzeniem budowlanym i sporządzenie dokumentacji geodezyjnej zawierającej wyniki tych pomiarów, w tym mapę opatrzoną, z uwzględnieniem art. 12c ust. 1 pkt 1, klauzulą urzędową, o której mowa w art. 40 ust. 3g pkt 3, stanowiącą potwierdzenie przyjęcia do państwowego zasobu geodezyjnego i kartograficznego zbiorów danych lub dokumentów, o których mowa w art. 12a ust. 1, w oparciu o które mapa ta została sporządzona, albo oświadczenie wykonawcy prac geodezyjnych o uzyskaniu pozytywnego wyniku weryfikacji;
 - **8)** ewidencji gruntów i budynków (katastrze nieruchomości) – rozumie się przez to system informacyjny zapewniający gromadzenie, aktualizację oraz udostępnianie, w sposób jednolity dla kraju, informacji o gruntach, budynkach i lokalach, ich właścicielach oraz o innych podmiotach władających lub gospodarujących tymi gruntami, budynkami lub lokalami;
 - **8a)** operacie opisowo-kartograficznym – rozumie się przez to bazę danych ewidencyjnych, utworzoną z wykorzystaniem wyników prac geodezyjnych wykonanych w procesie modernizacji ewidencji gruntów i budynków, oraz utworzone na podstawie danych tej bazy rejestry, kartoteki oraz mapę ewidencyjną;
-- **8b)** lokalu – rozumie się przez to samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, w rozumieniu przepisów art. 2 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232);
+- **8b)** lokalu – rozumie się przez to samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, w rozumieniu przepisów art. 2 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688);
 - **9)** terenach zamkniętych – rozumie się przez to tereny o charakterze zastrzeżonym ze względu na obronność i bezpieczeństwo państwa, określone przez właściwych ministrów i kierowników urzędów centralnych;
 - **10)** państwowym zasobie geodezyjnym i kartograficznym – rozumie się przez to zbiory danych prowadzone na podstawie ustawy przez organy Służby Geodezyjnej i Kartograficznej, utworzone na podstawie tych zbiorów danych opracowania kartograficzne, rejestry, wykazy i zestawienia, dokumentację zawierającą wyniki prac geodezyjnych lub prac kartograficznych lub dokumenty utworzone w wyniku tych prac, a także zobrazowania lotnicze i satelitarne;
 - **10a)** centralnym zasobie geodezyjnym i kartograficznym – rozumie się przez to centralną część państwowego zasobu geodezyjnego i kartograficznego prowadzoną przez Głównego Geodetę Kraju;
@@ -106,9 +106,9 @@ source: pdf
 - **9)** obiektów ogólnogeograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skalach 1:250 000 i mniejszych, w tym kartograficznych opracowań numerycznego modelu rzeźby terenu;
 - **10)** szczegółowych osnów geodezyjnych;
 - **11)** zobrazowań lotniczych i satelitarnych oraz ortofotomapy i numerycznego modelu terenu;
-- **12)** obiektów topograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skalach 1:500–1:5000. 1aa. Bazy danych, o których mowa w ust. 1a pkt 2, 3, 6, 7, 10 i 12, są zakładane i prowadzone dla obszaru kraju z wyjątkiem morza terytorialnego, o którym mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125, z 2025 r. poz. 409, 1535 i 1668 oraz z 2026 r. poz. 252).
+- **12)** obiektów topograficznych o szczegółowości zapewniającej tworzenie standardowych opracowań kartograficznych w skalach 1:500–1:5000. 1aa. Bazy danych, o których mowa w ust. 1a pkt 2, 3, 6, 7, 10 i 12, są zakładane i prowadzone dla obszaru kraju z wyjątkiem morza terytorialnego, o którym mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2023 r. poz. 960, 1688 i 2029 oraz z 2024 r. poz. 731 i 834).
 
-1b. (uchylony) 1ba. (uchylony) 1c. Dla zbiorów danych objętych bazami danych, o których mowa w ust. 1a, oraz dla związanych z nimi usług tworzy się metadane opisujące te zbiory i usługi zgodnie z art. 5 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2025 r. poz. 242).
+1b. (uchylony) 1ba. (uchylony) 1c. Dla zbiorów danych objętych bazami danych, o których mowa w ust. 1a, oraz dla związanych z nimi usług tworzy się metadane opisujące te zbiory i usługi zgodnie z art. 5 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2021 r. poz. 214).
 
 1d. Bazy danych, o których mowa w ust. 1a, aktualizuje się i prowadzi w sposób zapewniający interoperacyjność zawartych w nich zbiorów danych i związanych z nimi usług, w rozumieniu ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej.
 
@@ -154,7 +154,7 @@ source: pdf
 
 2. Podmioty, o których mowa w ust. 1, informują o ograniczeniu, o którym mowa w ust. 1, przy pierwszej czynności skierowanej do osoby, której dane są przetwarzane.
 
-3. W przypadku gdy okres przechowywania danych osobowych, o których mowa w ust. 1, nie wynika z przepisów ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173) albo przepisów odrębnych, podmioty, o których mowa w ust. 1, przechowują dane przez okres ustalony zgodnie z przepisami wydanymi na podstawie art. 6 ust. 2 i 2b ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach.
+3. W przypadku gdy okres przechowywania danych osobowych, o których mowa w ust. 1, nie wynika z przepisów ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164) albo przepisów odrębnych, podmioty, o których mowa w ust. 1, przechowują dane przez okres ustalony zgodnie z przepisami wydanymi na podstawie art. 6 ust. 2 i 2b ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach.
 
 4. Dane osobowe, o których mowa w ust. 1, podlegają zabezpieczeniom zapobiegającym nadużyciom lub niezgodnemu z prawem dostępowi lub przekazaniu polegającym co najmniej na:
 
@@ -239,13 +239,13 @@ source: pdf
 
 8. Członek zespołu oraz osoba, o której mowa w ust. 7, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-9. W toku naboru zespół wyłania niewięcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
+9. W toku naboru zespół wyłania nie więcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
 
 10. Z przeprowadzonego naboru zespół sporządza protokół zawierający:
 
 - **1)** nazwę i adres urzędu;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata;
 - **6)** skład zespołu.
@@ -328,7 +328,7 @@ source: pdf
 - **18)** tworzy system i program szkoleń w dziedzinie geodezji i kartografii oraz współdziała z ośrodkami naukowymi, badawczo-rozwojowymi i organizacjami zawodowymi w realizacji tych szkoleń;
 - **19)** utrzymuje i rozbudowuje infrastrukturę i systemy teleinformatyczne umożliwiające dostęp do danych przestrzennych centralnego zasobu geodezyjnego i kartograficznego oraz usług związanych z tymi danymi.
 
-2. Główny Geodeta Kraju oraz Minister Obrony Narodowej współdziałają przy realizacji zadań w zakresie geodezji i kartografii mających znaczenie dla obronności państwa, w tym przy tworzeniu standardowych opracowań kartograficznych w skalach: 1:25 000, 1:50 000, 1:100 000, 1:250 000, 1:500 000 oraz 1:1 000 000. <3. Główny Geodeta Kraju współdziała z Prezesem Głównego Urzędu Statystycznego przy wyjaśnianiu poprawności informacji gromadzonych w rejestrze TERYT w rozumieniu art. 2 pkt 12b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851) w zakresie rejestrów, o których mowa w art. 4 ust. 1a pkt 4 i 5.
+2. Główny Geodeta Kraju oraz Minister Obrony Narodowej współdziałają przy realizacji zadań w zakresie geodezji i kartografii mających znaczenie dla obronności państwa, w tym przy tworzeniu standardowych opracowań kartograficznych w skalach: 1:25 000, 1:50 000, 1:100 000, 1:250 000, 1:500 000 oraz 1:1 000 000. <3. Główny Geodeta Kraju współdziała z Prezesem Głównego Urzędu Statystycznego przy wyjaśnianiu poprawności informacji gromadzonych w rejestrze TERYT w rozumieniu art. 2 pkt 12b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792) w zakresie rejestrów, o których mowa w art. 4 ust. 1a pkt 4 i 5.
 
 **Art. 7b.**
 
@@ -406,11 +406,11 @@ source: pdf
 
 4. Główny Geodeta Kraju w ramach kontroli działalności wojewódzkich inspektorów nadzoru geodezyjnego i kartograficznego może objąć kontrolą działalność organów administracji geodezyjnej i kartograficznej oraz przedsiębiorców i jednostek organizacyjnych.
 
-5. Do kontroli działalności organów administracji geodezyjnej i kartograficznej oraz jednostek organizacyjnych stosuje się przepisy art. 11–57 ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2026 r. poz. 158).
+5. Do kontroli działalności organów administracji geodezyjnej i kartograficznej oraz jednostek organizacyjnych stosuje się przepisy art. 11–57 ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224).
 
 6. Okresowy plan kontroli, o którym mowa w art. 12 ust. 1 ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej, opracowany przez wojewódzkiego inspektora nadzoru geodezyjnego i kartograficznego, przed jego zatwierdzeniem przez wojewodę, podlega uzgodnieniu z Głównym Geodetą Kraju.
 
-7. Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
+7. Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236).
 
 8. Kontrola działalności przedsiębiorcy oraz jednostki organizacyjnej, w zakresie wykonywania prac geodezyjnych, może dotyczyć:
 
@@ -453,7 +453,7 @@ source: pdf
 
 1a. Minister Obrony Narodowej, w porozumieniu z ministrem właściwym do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, określi, w drodze rozporządzenia, zakres i tryb sprawowania nadzoru nad pracami geodezyjnymi i kartograficznymi na terenach zamkniętych, a w szczególności określi rodzaje prac, nad którymi sprawowany jest nadzór, uwzględniając potrzeby obronności i bezpieczeństwa państwa oraz ochrony informacji niejawnych.
 
-2. Materiały geodezyjne lub kartograficzne, o których mowa w przepisach wydanych na podstawie art. 7 ust. 2, mogą wykonywać wyłącznie podmioty posiadające odpowiednią zdolność do ochrony informacji niejawnych w rozumieniu przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2025 r. poz. 1209).
+2. Materiały geodezyjne lub kartograficzne, o których mowa w przepisach wydanych na podstawie art. 7 ust. 2, mogą wykonywać wyłącznie podmioty posiadające odpowiednią zdolność do ochrony informacji niejawnych w rozumieniu przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632).
 
 3. Na wniosek podmiotu, który planuje wykonywać dla określonego obszaru zobrazowania lotnicze, Główny Geodeta Kraju w terminie 7 dni roboczych od dnia otrzymania wniosku udziela informacji, czy w granicach tego obszaru znajdują się tereny zamknięte, zawierające obiekty, o których informacje objęte są klauzulą tajności.
 
@@ -497,7 +497,7 @@ source: pdf
     - **k)** sporządzenie dokumentacji geodezyjnej na potrzeby rozgraniczenia nieruchomości,
     - **l)** wykonanie innych niż wymienione w lit. b, c oraz f–k czynności lub dokumentacji geodezyjnej w postaci map, rejestrów lub wykazów, których wykonanie może skutkować zmianą w bazach danych, o których mowa w art. 4 ust. 1a pkt 2, 3, 10 lub 12, z wyjątkiem prac wykonywanych na zamówienie organu Służby Geodezyjnej i Kartograficznej.
 
-1a. Zgłoszenie prac geodezyjnych, zwane dalej „zgłoszeniem prac”, może nastąpić po ich rozpoczęciu, jednak niepóźniej niż w terminie 5 dni roboczych od dnia rozpoczęcia tych prac.
+1a. Zgłoszenie prac geodezyjnych, zwane dalej „zgłoszeniem prac”, może nastąpić po ich rozpoczęciu, jednak nie później niż w terminie 5 dni roboczych od dnia rozpoczęcia tych prac.
 
 2. Zgłoszenie prac zawiera:
 
@@ -508,7 +508,7 @@ source: pdf
 - **2)** cel zgłaszanych prac geodezyjnych;
 - **3)** dane określające obszar objęty zgłaszanymi pracami geodezyjnymi;
 - **3a)** termin rozpoczęcia zgłaszanych prac geodezyjnych;
-- **4)** przewidywany termin przekazania do organu Służby Geodezyjnej i Kartograficznej zbiorów danych lub dokumentów, o których mowa w art. 12a ust. 1, niedłuższy niż rok od dnia rozpoczęcia zgłaszanych prac geodezyjnych.
+- **4)** przewidywany termin przekazania do organu Służby Geodezyjnej i Kartograficznej zbiorów danych lub dokumentów, o których mowa w art. 12a ust. 1, nie dłuższy niż rok od dnia rozpoczęcia zgłaszanych prac geodezyjnych.
 - **5)** (uchylony) 2a. W przypadku prac, o których mowa w ust. 1 pkt 3 lit. j, przewidywany termin przekazania do organu Służby Geodezyjnej i Kartograficznej zbiorów danych lub dokumentów, o których mowa w art. 12a ust. 1, może być dłuższy niż rok od dnia rozpoczęcia tych prac.
 
 2b. Zgłoszenie prac obejmuje prace:
@@ -527,13 +527,13 @@ source: pdf
 
 2e. W szczególnie uzasadnionych przypadkach organ Służby Geodezyjnej i Kartograficznej może, na wniosek wykonawcy prac geodezyjnych, przywrócić termin na uzupełnienie zgłoszenia prac mającego na celu wydłużenie przewidywanego terminu przekazania do organu Służby Geodezyjnej i Kartograficznej zbiorów danych lub dokumentów, o których mowa w art. 12a ust. 1. Przepisy art. 58 i art. 59 Kodeksu postępowania administracyjnego stosuje się.
 
-3. Organ Służby Geodezyjnej i Kartograficznej, który otrzymał zgłoszenie prac, udostępnia kopie zbiorów danych lub innych materiałów państwowego zasobu geodezyjnego i kartograficznego, zwanych dalej „materiałami zasobu”, dotyczących danego zgłoszenia prac niezwłocznie, niepóźniej niż w terminie 5 dni roboczych od dnia otrzymania opłaty, o której mowa w art. 40a ust. 1.
+3. Organ Służby Geodezyjnej i Kartograficznej, który otrzymał zgłoszenie prac, udostępnia kopie zbiorów danych lub innych materiałów państwowego zasobu geodezyjnego i kartograficznego, zwanych dalej „materiałami zasobu”, dotyczących danego zgłoszenia prac niezwłocznie, nie później niż w terminie 5 dni roboczych od dnia otrzymania opłaty, o której mowa w art. 40a ust. 1.
 
 4. Termin określony w ust. 3 ma zastosowanie również do udostępnienia materiałów zasobu w związku z uzupełnieniem zgłoszenia prac. W przypadku braku konieczności uiszczenia opłaty, o której mowa w art. 40a ust. 1, termin określony w ust. 3 jest liczony od dnia otrzymania przez organ Służby Geodezyjnej i Kartograficznej uzupełnienia zgłoszenia prac.
 
 5. Z inicjatywy wykonawcy prac geodezyjnych, na etapie zgłoszenia prac lub jego uzupełnienia, organ Służby Geodezyjnej i Kartograficznej i wykonawca mogą uzgodnić zakres materiałów zasobu niezbędnych lub przydatnych do wykonania tych prac lub inny niż określony w ust. 3 termin udostępnienia tych materiałów.
 
-6. Na pisemne wystąpienie wykonawcy prac geodezyjnych złożone w trakcie wykonywania zgłoszonych prac organ Służby Geodezyjnej i Kartograficznej udostępnia wskazane w tym wystąpieniu dodatkowe materiały zasobu niezbędne lub przydatne do wykonania tych prac. Udostępnianie dodatkowych materiałów zasobu następuje niezwłocznie, niepóźniej niż w terminie 5 dni roboczych od dnia otrzymania wystąpienia.
+6. Na pisemne wystąpienie wykonawcy prac geodezyjnych złożone w trakcie wykonywania zgłoszonych prac organ Służby Geodezyjnej i Kartograficznej udostępnia wskazane w tym wystąpieniu dodatkowe materiały zasobu niezbędne lub przydatne do wykonania tych prac. Udostępnianie dodatkowych materiałów zasobu następuje niezwłocznie, nie później niż w terminie 5 dni roboczych od dnia otrzymania wystąpienia.
 
 7. Organ Służby Geodezyjnej i Kartograficznej, który otrzymał zgłoszenie prac, przekazuje wykonawcy zgłoszonych prac geodezyjnych, razem z udostępnianymi materiałami zasobu, informację o innych zgłoszonych pracach geodezyjnych wykonywanych na obszarze objętym tym zgłoszeniem.
 
@@ -554,7 +554,7 @@ source: pdf
 
 1c. Ponowne podjęcie zaniechanych prac geodezyjnych wymaga dokonania nowego zgłoszenia prac.
 
-2. Wykonawca prac geodezyjnych przekazuje właściwemu organowi Służby Geodezyjnej i Kartograficznej wyniki wykonanych na zamówienie podmiotów publicznych, o których mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), lub wykonanych na zamówienie podmiotu, któremu podmiot publiczny powierzył lub zlecił realizację zadania publicznego, i sfinansowanych ze środków publicznych następujących prac geodezyjnych:
+2. Wykonawca prac geodezyjnych przekazuje właściwemu organowi Służby Geodezyjnej i Kartograficznej wyniki wykonanych na zamówienie podmiotów publicznych, o których mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307), lub wykonanych na zamówienie podmiotu, któremu podmiot publiczny powierzył lub zlecił realizację zadania publicznego, i sfinansowanych ze środków publicznych następujących prac geodezyjnych:
 
 - **1)** zobrazowań lotniczych;
 - **2)** ortofotomapy wraz z wykorzystanymi do jej opracowania zbiorami danych geodezyjnych i fotogrametrycznych;
@@ -572,9 +572,9 @@ source: pdf
 
 1a. Weryfikacja jest dokonywana niezwłocznie, a w przypadku prac, o których mowa w art. 12 ust. 1 pkt 3, dla obszaru objętego zgłoszeniem prac:
 
-- **1)** do 1 ha – niepóźniej niż w terminie 7 dni roboczych,
-- **2)** powyżej 1 ha do 10 ha – niepóźniej niż w terminie 10 dni roboczych,
-- **3)** powyżej 10 ha – niepóźniej niż w terminie 20 dni roboczych – od dnia otrzymania przez organ Służby Geodezyjnej i Kartograficznej zawiadomienia o przekazaniu wyników zgłoszonych prac.
+- **1)** do 1 ha – nie później niż w terminie 7 dni roboczych,
+- **2)** powyżej 1 ha do 10 ha – nie później niż w terminie 10 dni roboczych,
+- **3)** powyżej 10 ha – nie później niż w terminie 20 dni roboczych – od dnia otrzymania przez organ Służby Geodezyjnej i Kartograficznej zawiadomienia o przekazaniu wyników zgłoszonych prac.
 
 1b. Do terminów, o których mowa w ust. 1a, nie wlicza się okresów opóźnień spowodowanych z przyczyn niezależnych od organu.
 
@@ -582,7 +582,7 @@ source: pdf
 
 3. Wyniki weryfikacji utrwala się w protokole. Wynik weryfikacji może być pozytywny albo negatywny.
 
-3a. O wyniku weryfikacji organ Służby Geodezyjnej i Kartograficznej informuje wykonawcę prac geodezyjnych za pomocą środków komunikacji elektronicznej niepóźniej niż w dniu roboczym następującym po dniu sporządzenia protokołu.
+3a. O wyniku weryfikacji organ Służby Geodezyjnej i Kartograficznej informuje wykonawcę prac geodezyjnych za pomocą środków komunikacji elektronicznej nie później niż w dniu roboczym następującym po dniu sporządzenia protokołu.
 
 4. Podstawę przyjęcia wyników zgłoszonych prac geodezyjnych do państwowego zasobu geodezyjnego i kartograficznego stanowi pozytywny wynik weryfikacji albo dokument potwierdzający odbiór zbiorów danych lub innych materiałów jako przedmiotu zamówienia publicznego realizowanego w związku z wykonywaniem zadań Głównego Geodety Kraju lub organów administracji geodezyjnej i kartograficznej.
 
@@ -717,7 +717,7 @@ source: pdf
 - **3)** (uchylony)
 - **4)** (uchylony)
 - **5)** (uchylony)
-- **6)** (uchylony) 2a. Przepisy ust. 2 nie naruszają przepisów ustawy z dnia 29 czerwca 1963 r. o zagospodarowaniu wspólnot gruntowych (Dz. U. z 2025 r. poz. 1454).
+- **6)** (uchylony) 2a. Przepisy ust. 2 nie naruszają przepisów ustawy z dnia 29 czerwca 1963 r. o zagospodarowaniu wspólnot gruntowych (Dz. U. z 2022 r. poz. 140).
 
 2b. Wykazanie w ewidencji gruntów i budynków podmiotów, o których mowa w ust. 2 pkt 1 lit. b, może nastąpić w wyniku przeprowadzenia modernizacji tej ewidencji lub w ramach bieżącej jej aktualizacji przeprowadzonej w drodze decyzji administracyjnej.
 
@@ -744,20 +744,17 @@ source: pdf
 3. Jeżeli uzyskanie danych niezbędnych do aktualizacji bazy danych ewidencji gruntów i budynków nie jest możliwe w inny sposób, starosta może, w drodze decyzji administracyjnej, nałożyć na podmioty, o których mowa w art. 20 ust. 2 pkt 1, obowiązek:
 
 - **1)** opracowania dokumentacji geodezyjnej niezbędnej do aktualizacji bazy danych ewidencji gruntów i budynków, w przypadku ustalenia, że stan faktyczny nieruchomości jest inny niż ujawniony w tej bazie danych;
-- **2)** udostępnienia dokumentacji budowy lub dokumentacji powykonawczej, o których mowa w art. 3 pkt 13 i 14 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161), jeżeli jest to niezbędne do ujawnienia w bazie danych ewidencji gruntów i budynków danych dotyczących budynku lub działki;
+- **2)** udostępnienia dokumentacji budowy lub dokumentacji powykonawczej, o których mowa w art. 3 pkt 13 i 14 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725 i 834), jeżeli jest to niezbędne do ujawnienia w bazie danych ewidencji gruntów i budynków danych dotyczących budynku lub działki;
 - **3)** udzielenia informacji o sposobie użytkowania budynków i lokali.
 
-4. W przypadku uchylania się obowiązanych podmiotów od wykonania nałożonego decyzją administracyjną obowiązku opracowania dokumentacji geodezyjnej niezbędnej do aktualizacji bazy danych ewidencji gruntów i budynków, następuje egzekucja tego obowiązku w drodze wykonania zastępczego w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
+4. W przypadku uchylania się obowiązanych podmiotów od wykonania nałożonego decyzją administracyjną obowiązku opracowania dokumentacji geodezyjnej niezbędnej do aktualizacji bazy danych ewidencji gruntów i budynków, następuje egzekucja tego obowiązku w drodze wykonania zastępczego w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2023 r. poz. 2505 i 2760 oraz z 2024 r. poz. 858 i 859).
 
 5. Właściwy organ, na wniosek podmiotu obowiązanego do poniesienia kosztów wykonania zastępczego dokumentacji geodezyjnej niezbędnej do aktualizacji bazy danych ewidencji gruntów i budynków, złożony w terminie 7 dni od dnia otrzymania zawiadomienia, o którym mowa w art. 133 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji, może:
 
-- **1)** umorzyć koszty w całości lub w części, jeżeli obowiązany przedstawi dokument potwierdzający:
-    - **a)** pobieranie zasiłku, o którym mowa w art. 37 lub art. 38 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639, 974 i
+- **1)** umorzyć koszty w całości lub w części, jeżeli obowiązany przedstawi dokument potwierdzający: zm. ), lub pobieranie takich zasiłków w okresie 2 lat, lub
+    - **a)** pobieranie zasiłku, o którym mowa w art. 37 lub art. 38 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2023 r. poz. 901, z późn.
+    - **b)** otrzymanie zasiłku, o którym mowa w art. 5 ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2024 r. poz. 654), lub art. 40 ust. 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, lub otrzymanie takich zasiłków w okresie ostatnich 3 lat poprzedzających złożenie wniosku;
 
-- **986)** , lub pobieranie takich zasiłków w okresie 2 lat, lub
-    - **b)** otrzymanie zasiłku, o którym mowa w art. 5 ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 1402 i 1847 oraz z 2026 r. poz. 875, 1123 i
-
-- **1155)** , lub art. 40 ust. 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, lub otrzymanie takich zasiłków w okresie ostatnich 3 lat poprzedzających złożenie wniosku;
 - **2)** rozłożyć koszty na raty, jeżeli przemawia za tym ważny interes obowiązanego.
 
 **Art. 23.**
@@ -802,7 +799,7 @@ source: pdf
 
 6. Przepisów ust. 3–5 nie stosuje się do organów prowadzących ewidencję gruntów i budynków.
 
-7. Starosta niezwłocznie, niepóźniej jednak niż w terminie 30 dni od dnia otrzymania dokumentów, o których mowa w ust. 1–3, wpisuje dane z nich wynikające do ewidencji gruntów i budynków oraz do rejestru cen nieruchomości w zakresie wynikającym z tej ewidencji lub rejestru.
+7. Starosta niezwłocznie, nie później jednak niż w terminie 30 dni od dnia otrzymania dokumentów, o których mowa w ust. 1–3, wpisuje dane z nich wynikające do ewidencji gruntów i budynków oraz do rejestru cen nieruchomości w zakresie wynikającym z tej ewidencji lub rejestru.
 
 **Art. 24.**
 
@@ -858,15 +855,11 @@ source: pdf
 - **1)** właścicieli oraz osób i jednostek organizacyjnych władających gruntami, budynkami lub lokalami, których dotyczy udostępniany zbiór danych lub wypis;
 - **2)** organów administracji publicznej albo podmiotów niebędących organami administracji publicznej, realizujących, na skutek powierzenia lub zlecenia przez organ administracji publicznej, zadania publiczne związane z gruntami, budynkami lub lokalami, których dotyczy udostępniany zbiór danych lub wypis;
 - **2a)** operatorów:
-    - **a)** sieci, w rozumieniu ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562 i 815),
-    - **b)** systemu przesyłowego, systemu dystrybucyjnego oraz systemu połączonego, w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900);
+    - **a)** sieci, w rozumieniu ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2024 r. poz. 604 i 834),
+    - **b)** systemu przesyłowego, systemu dystrybucyjnego oraz systemu połączonego, w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834 i 859);
 
 - **2b)** sądów na potrzeby prowadzonych postępowań;
-- **3)** innych podmiotów niż wymienione w pkt 1–2b, które mają interes prawny w tym zakresie.
-
-6. Starosta na potrzeby rejestru TERYT w rozumieniu art. 2 pkt 12b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej powiadamia właściwy miejscowo urząd statystyczny o każdej zmianie w numeracji i przebiegu granic obrębów ewidencyjnych, o których mowa w przepisach wydanych na podstawie art. 26 ust.
-
-2.
+- **3)** innych podmiotów niż wymienione w pkt 1–2b, które mają interes prawny w tym zakresie. <6. Starosta na potrzeby rejestru TERYT w rozumieniu art. 2 pkt 12b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej powiadamia właściwy miejscowo urząd statystyczny o każdej zmianie w numeracji i przebiegu granic obrębów ewidencyjnych, o których mowa w przepisach wydanych na podstawie art. 26 ust. 2.>
 
 **Art. 24a.**
 
@@ -876,7 +869,7 @@ source: pdf
 
 3. Informacje, o których mowa w ust. 2, podlegają wywieszeniu na okres 14 dni na tablicy ogłoszeń w siedzibie starostwa powiatowego.
 
-4. Projekt operatu opisowo-kartograficznego podlega, na okres 15 dni roboczych, wyłożeniu do wglądu osób fizycznych, osób prawnych i jednostek organizacyjnych nieposiadających osobowości prawnej, w siedzibie starostwa powiatowego, a także udostępnieniu za pomocą środków komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
+4. Projekt operatu opisowo-kartograficznego podlega, na okres 15 dni roboczych, wyłożeniu do wglądu osób fizycznych, osób prawnych i jednostek organizacyjnych nieposiadających osobowości prawnej, w siedzibie starostwa powiatowego, a także udostępnieniu za pomocą środków komunikacji elektronicznej w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344).
 
 5. Starosta informuje o terminie i miejscu wyłożenia, o którym mowa w ust. 4, poprzez wywieszenie tej informacji na tablicy ogłoszeń w siedzibie starostwa powiatowego i właściwego urzędu gminy, na co najmniej 14 dni przed dniem wyłożenia, oraz ogłoszenia jej w prasie o zasięgu krajowym.
 
@@ -901,7 +894,7 @@ source: pdf
 - **1)** prowadzenie centralnego repozytorium kopii zbiorów danych ewidencji gruntów i budynków;
 - **2)** monitorowanie w skali poszczególnych województw oraz całego kraju spójności i jakości zbiorów danych ewidencji gruntów i budynków;
 - **3)** wymianę danych w formie dokumentów elektronicznych między ewidencją gruntów i budynków a innymi rejestrami publicznymi, takimi jak: księga wieczysta, państwowy rejestr granic i powierzchni jednostek podziałów terytorialnych kraju, krajowy rejestr urzędowy podziału terytorialnego kraju, krajowy rejestr urzędowy podmiotów gospodarki narodowej, krajowy system ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności, w zakresie niezbędnym do prowadzenia tych rejestrów publicznych, a także przekazywanie w formie dokumentów elektronicznych zawiadomień o zmianach danych, dokonywanych w poszczególnych rejestrach publicznych, mających znaczenie dla innych rejestrów publicznych włączonych do zintegrowanego systemu informacji o nieruchomościach;
-- **4)** dokonywanie przez sądy prowadzące księgi wieczyste sprawdzeń, o których mowa w art. 626 § 4 Kodeksu postępowania cywilnego;
+- **4)** dokonywanie przez sądy prowadzące księgi wieczyste sprawdzeń, o których mowa w art. 6268 § 4 Kodeksu postępowania cywilnego;
 - **5)** weryfikację zgodności danych ewidencji gruntów i budynków z danymi zawartymi w: księgach wieczystych, Powszechnym Elektronicznym Systemie Ewidencji Ludności, krajowym rejestrze urzędowym podmiotów gospodarki narodowej oraz krajowym rejestrze urzędowym podziału terytorialnego kraju, a także pozyskiwanie danych zawartych w tych rejestrach na potrzeby ewidencji gruntów i budynków;
 - **6)** udostępnianie organom administracji publicznej oraz innym podmiotom, realizującym zadania publiczne na podstawie odrębnych przepisów albo na skutek ich powierzenia lub zlecenia przez organ administracji publicznej, danych ewidencji gruntów i budynków, niezbędnych do realizacji przez te podmioty zadań publicznych, a także sądom na potrzeby prowadzonych postępowań;
 - **7)** przeprowadzanie analiz przestrzennych na zbiorach danych ewidencji gruntów i budynków obejmujących obszary większe niż jeden powiat.
@@ -988,7 +981,7 @@ source: pdf
 
 4. W przypadku gdy plan sytuacyjny, o którym mowa w ust. 3, ma postać nieelektroniczną, doręcza się go staroście w co najmniej dwóch egzemplarzach.
 
-5. Termin narady koordynacyjnej starosta wyznacza na dzień przypadający niepóźniej niż po upływie 14 dni od dnia otrzymania od inwestora lub projektanta planu sytuacyjnego, o którym mowa w ust. 3.
+5. Termin narady koordynacyjnej starosta wyznacza na dzień przypadający nie później niż po upływie 14 dni od dnia otrzymania od inwestora lub projektanta planu sytuacyjnego, o którym mowa w ust. 3.
 
 5a. W przypadku gdy narada koordynacyjna ma zostać przeprowadzona za pomocą środków komunikacji elektronicznej zamiast terminu narady, o którym mowa w ust. 5, starosta wyznacza termin jej zakończenia, który nie może być krótszy niż 5 dni roboczych i dłuższy niż 10 dni roboczych od dnia dokonania zawiadomienia podmiotów, o których mowa w ust. 3.
 
@@ -1022,7 +1015,7 @@ source: pdf
 
 3. Zmiany, o których mowa w ust. 2, uznaje się za uzgodnione, jeżeli zawiadomione o nich podmioty nie zgłoszą zastrzeżeń w terminie 7 dni od dnia otrzymania zawiadomienia w tej sprawie. Zastrzeżenia zgłoszone w tym terminie staroście i wnioskodawcy mogą podlegać rozpatrzeniu na dodatkowej naradzie koordynacyjnej, o ile wnioskodawca wystąpi o jej przeprowadzenie. Za przeprowadzenie tej narady nie pobiera się opłaty.
 
-4. Termin dodatkowej narady koordynacyjnej wyznacza się na dzień przypadający niepóźniej niż po upływie 14 dni od dnia wystąpienia wnioskodawcy o jej przeprowadzenie.
+4. Termin dodatkowej narady koordynacyjnej wyznacza się na dzień przypadający nie później niż po upływie 14 dni od dnia wystąpienia wnioskodawcy o jej przeprowadzenie.
 
 5. Do zawiadomienia o terminie dodatkowej narady koordynacyjnej starosta załącza dokument określający treść zastrzeżeń, o których mowa w ust. 3.
 
@@ -1119,13 +1112,13 @@ source: pdf
 
 **Art. 32.**
 
-1. Wezwanie do stawienia się na gruncie doręcza się stronom za zwrotnym poświadczeniem odbioru, niepóźniej niż 7 dni przed wyznaczonym terminem.
+1. Wezwanie do stawienia się na gruncie doręcza się stronom za zwrotnym poświadczeniem odbioru, nie później niż 7 dni przed wyznaczonym terminem.
 
 2. W wezwaniu należy poinformować strony o skutkach niestawiennictwa.
 
 3. Nieusprawiedliwione niestawiennictwo stron nie wstrzymuje czynności geodety.
 
-4. W razie usprawiedliwionego niestawiennictwa strony, geodeta wstrzymuje czynności do czasu ustania przeszkody lub wyznaczenia pełnomocnika – niedłużej jednak niż na okres jednego miesiąca.
+4. W razie usprawiedliwionego niestawiennictwa strony, geodeta wstrzymuje czynności do czasu ustania przeszkody lub wyznaczenia pełnomocnika – nie dłużej jednak niż na okres jednego miesiąca.
 
 5. Z czynności ustalenia przebiegu granic sporządza się protokół graniczny lub akt ugody.
 
@@ -1260,10 +1253,10 @@ source: pdf
     - **j)** dotyczących budynków w zakresie ich identyfikatorów, geometrii i rodzaju według Klasyfikacji Środków Trwałych,
     - **k)** rejestru cen nieruchomości;
 
-- **2)** udostępnianie w postaci elektronicznej zbiorów danych państwowego zasobu geodezyjnego i kartograficznego: zm. ), – podmiotom, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040), poz. 937, 1003 i 1123),
-    - **a)** w celu edukacyjnym: – jednostkom organizacyjnym wchodzącym w skład systemu oświaty, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), – uczelniom w rozumieniu ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn.
+- **2)** udostępnianie w postaci elektronicznej zbiorów danych państwowego zasobu geodezyjnego i kartograficznego: poz. 812),
+    - **a)** w celu edukacyjnym: – jednostkom organizacyjnym wchodzącym w skład systemu oświaty, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737 i 854), – uczelniom w rozumieniu ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742, z późn. zm. ), – podmiotom, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571 oraz z 2024 r. poz. 834),
     - **b)** w celu prowadzenia badań naukowych oraz prac rozwojowych: – podmiotom, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, oraz innym podmiotom posiadającym siedzibę na terytorium Rzeczypospolitej Polskiej, będącym organizacjami prowadzącymi badania i upowszechniającymi wiedzę w rozumieniu art. 2 pkt 83 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm. ), – podmiotom, o których mowa w art. 3 ust. 2 i 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie,
-    - **c)** w celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego – służbom specjalnym w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r.
+    - **c)** w celu realizacji ustawowych zadań w zakresie ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego – służbom specjalnym w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2024 r.
     - **d)** w celu realizacji zadań w zakresie obronności państwa – Ministrowi Obrony Narodowej;
 
 - **3)** udostępnianie wykonawcy prac geodezyjnych lub prac kartograficznych materiałów zasobu – w przypadku prac geodezyjnych lub prac kartograficznych wykonywanych w celu realizacji określonych w ustawie zadań organów administracji geodezyjnej i kartograficznej lub Głównego Geodety Kraju, po podpisaniu umowy w sprawie udzielenia zamówienia publicznego obejmującego takie prace, a w przypadku prac scaleniowych lub wymiennych realizowanych na podstawie ustawy z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów (Dz. U. z 2023 r. poz. 1197) po podpisaniu porozumienia na wykonanie takich prac;
@@ -1299,7 +1292,7 @@ source: pdf
     - **b)** przeniesienie praw do nieruchomości Skarbu Państwa na rzecz jednostki samorządu terytorialnego,
     - **c)** przeniesienie praw do nieruchomości jednostki samorządu terytorialnego na rzecz Skarbu Państwa;
 
-- **5)** Krajowego Zasobu Nieruchomości w związku z jego działaniami mającymi na celu regulację stanu prawnego nieruchomości wchodzących w skład Zasobu, o którym mowa w art. 2 ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986), oraz zbycie lub udostępnienie nieruchomości wchodzących w skład tego zasobu.
+- **5)** Krajowego Zasobu Nieruchomości w związku z jego działaniami mającymi na celu regulację stanu prawnego nieruchomości wchodzących w skład Zasobu, o którym mowa w art. 2 ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2023 r. poz. 1054, 1688 i 1693), oraz zbycie lub udostępnienie nieruchomości wchodzących w skład tego zasobu.
 
 **Art. 40c.**
 
@@ -1352,7 +1345,7 @@ source: pdf
 
 1a. W przypadku udostępniania materiałów zasobu w związku ze zgłoszeniem prac lub jego uzupełnieniem Dokument Obliczenia Opłaty zawiera informacje, o których mowa w ust. 1 pkt 1, 2, 5 i 6, oraz powierzchnię obszaru objętego tym zgłoszeniem lub jego uzupełnieniem.
 
-1b. W przypadku udostępniania materiałów zasobu w związku ze zgłoszeniem prac lub jego uzupełnieniem Dokument Obliczenia Opłaty wystawia się niepóźniej niż w dniu roboczym następującym po dniu otrzymania zgłoszenia prac lub jego uzupełnienia.
+1b. W przypadku udostępniania materiałów zasobu w związku ze zgłoszeniem prac lub jego uzupełnieniem Dokument Obliczenia Opłaty wystawia się nie później niż w dniu roboczym następującym po dniu otrzymania zgłoszenia prac lub jego uzupełnienia.
 
 2. Dokument Obliczenia Opłaty wystawiany w postaci elektronicznej i generowany z systemu teleinformatycznego w sposób umożliwiający jego wydruk nie wymaga podpisu ani pieczęci.
 
@@ -1384,7 +1377,7 @@ source: pdf
 
 **Art. 41.**
 
-1. Tworzy się Fundusz Gospodarki Zasobem Geodezyjnym i Kartograficznym, zwany dalej „Funduszem”, będący państwowym funduszem celowym w rozumieniu ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
+1. Tworzy się Fundusz Gospodarki Zasobem Geodezyjnym i Kartograficznym, zwany dalej „Funduszem”, będący państwowym funduszem celowym w rozumieniu ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2023 r. poz. 1270, z późn. zm. ).
 
 2. Przychodami Funduszu są wpływy z opłat:
 
@@ -1421,7 +1414,7 @@ source: pdf
 
 2a. (uchylony)
 
-3. Z budżetu odpowiednio samorządu województwa i powiatu, w wysokości niemniejszej niż uzyskana w roku poprzednim kwota wpływów, o których mowa w ust. 1 i 2, są finansowane zadania związane z gromadzeniem, aktualizacją, uzupełnianiem, udostępnianiem i zabezpieczaniem zasobu geodezyjnego i kartograficznego oraz wyłączaniem materiałów z zasobu, w szczególności:
+3. Z budżetu odpowiednio samorządu województwa i powiatu, w wysokości nie mniejszej niż uzyskana w roku poprzednim kwota wpływów, o których mowa w ust. 1 i 2, są finansowane zadania związane z gromadzeniem, aktualizacją, uzupełnianiem, udostępnianiem i zabezpieczaniem zasobu geodezyjnego i kartograficznego oraz wyłączaniem materiałów z zasobu, w szczególności:
 
 - **1)** przebudowa i remont lokali przeznaczonych do prowadzenia zasobu;
 - **2)** wyposażenie i utrzymanie w należytym stanie technicznym lokali przeznaczonych do prowadzenia zasobu;
@@ -1577,20 +1570,20 @@ source: pdf
 
 1. Przed przystąpieniem do postępowania kwalifikacyjnego osoby zainteresowane ponoszą opłatę za przeprowadzenie tego postępowania.
 
-2. Wysokość opłaty za przeprowadzenie postępowania kwalifikacyjnego nie może być większa niż połowa wysokości kwoty przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym przeprowadzenie postępowania kwalifikacyjnego, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
+2. Wysokość opłaty za przeprowadzenie postępowania kwalifikacyjnego nie może być większa niż połowa wysokości kwoty przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej w roku poprzedzającym przeprowadzenie postępowania kwalifikacyjnego, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834 i 858).
 
 3. W przypadku gdy postępowanie kwalifikacyjne obejmuje tylko część wstępną, o której mowa w art. 45a ust. 2 pkt 1, wysokość opłaty nie może być większa niż 20 % opłaty, o której mowa w ust. 2.
 
 4. Wniesiona opłata za przeprowadzenie postępowania kwalifikacyjnego podlega zwrotowi:
 
-- **1)** w całości, w przypadku gdy osoba zainteresowana niepóźniej niż w terminie 14 dni przed wyznaczoną datą przeprowadzenia części wstępnej wycofa wniosek o nadanie uprawnień zawodowych;
+- **1)** w całości, w przypadku gdy osoba zainteresowana nie później niż w terminie 14 dni przed wyznaczoną datą przeprowadzenia części wstępnej wycofa wniosek o nadanie uprawnień zawodowych;
 - **2)** za część sprawdzającą, o której mowa w art. 45a ust. 2 pkt 2, w przypadku gdy osoba zainteresowana:
     - **a)** nie została dopuszczona do egzaminu,
     - **b)** nie przystąpiła do egzaminu w wyznaczonym terminie z przyczyn losowych i złożyła udokumentowany wniosek o zwrot opłaty w terminie 7 dni od wyznaczonej daty egzaminu.
 
 5. Opłatę wniesioną za przeprowadzenie postępowania kwalifikacyjnego, na wniosek osoby zainteresowanej, zwraca się na podany przez tę osobę numer rachunku bankowego albo przekazem pocztowym.
 
-**Art. 45e.** Postępowanie kwalifikacyjne w sprawie nadania uprawnień zawodowych trwa niedłużej niż 4 miesiące od dnia jego wszczęcia, a w przypadku postępowania obejmującego tylko część wstępną – niedłużej niż 2 miesiące.
+**Art. 45e.** Postępowanie kwalifikacyjne w sprawie nadania uprawnień zawodowych trwa nie dłużej niż 4 miesiące od dnia jego wszczęcia, a w przypadku postępowania obejmującego tylko część wstępną – nie dłużej niż 2 miesiące.
 
 **Art. 45f.**
 
@@ -1628,7 +1621,7 @@ source: pdf
 - **10)** informacje o orzeczonych karach dyscyplinarnych, w tym datę wydania i oznaczenie orzeczenia oraz rodzaj orzeczonej kary dyscyplinarnej;
 - **11)** informacje o wykreśleniach z rejestru oraz przyczynach tych wykreśleń.
 
-4. W rejestrze wpisuje się również dane dotyczące osób, którym uznano kwalifikacje do wykonywania zawodów regulowanych w dziedzinie geodezji i kartografii na terytorium Rzeczypospolitej Polskiej na zasadach określonych w ustawie z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2026 r. poz. 166).
+4. W rejestrze wpisuje się również dane dotyczące osób, którym uznano kwalifikacje do wykonywania zawodów regulowanych w dziedzinie geodezji i kartografii na terytorium Rzeczypospolitej Polskiej na zasadach określonych w ustawie z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2023 r. poz. 334).
 
 5. Wyciągi z rejestru zawierające dane wymienione w ust. 3 pkt 1–3, 8 i 9 podlegają publikacji w Biuletynie Informacji Publicznej na stronie podmiotowej Głównego Urzędu Geodezji i Kartografii. Publikacji podlegają także zmiany w rejestrze.
 
@@ -1678,7 +1671,7 @@ source: pdf
 
 1. Nie można wszcząć postępowania dyscyplinarnego, jeżeli od chwili popełnienia czynu upłynęły trzy lata.
 
-2. Jeżeli jednak czyn zawiera znamiona przestępstwa, przedawnienie dyscyplinarne nie następuje wcześniej niż przedawnienie przewidziane w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
+2. Jeżeli jednak czyn zawiera znamiona przestępstwa, przedawnienie dyscyplinarne nie następuje wcześniej niż przedawnienie przewidziane w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17).
 
 3. Wszczęcie postępowania wyjaśniającego przerywa bieg terminu przedawnienia, o którym mowa w ust. 1.
 
@@ -1770,7 +1763,7 @@ source: pdf
 
 **Art. 46p.**
 
-1. Od orzeczeń Odwoławczej Komisji Dyscyplinarnej stronom służy odwołanie do właściwego ze względu na miejsce zamieszkania obwinionego sądu apelacyjnego – sądu pracy i ubezpieczeń społecznych. Do rozpoznania odwołania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) o apelacji.
+1. Od orzeczeń Odwoławczej Komisji Dyscyplinarnej stronom służy odwołanie do właściwego ze względu na miejsce zamieszkania obwinionego sądu apelacyjnego – sądu pracy i ubezpieczeń społecznych. Do rozpoznania odwołania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) o apelacji.
 
 2. Odwołanie wnosi się za pośrednictwem Odwoławczej Komisji Dyscyplinarnej w terminie 30 dni od dnia doręczenia orzeczenia wraz z uzasadnieniem.
 
@@ -1782,7 +1775,7 @@ source: pdf
 
 **Art. 46s.**
 
-1. Komisje dyscyplinarne oraz sądy niezwłocznie, niepóźniej niż w terminie 14 dni od dnia uprawomocnienia się orzeczenia, przesyłają Głównemu Geodecie Kraju odpisy prawomocnych orzeczeń o ukaraniu.
+1. Komisje dyscyplinarne oraz sądy niezwłocznie, nie później niż w terminie 14 dni od dnia uprawomocnienia się orzeczenia, przesyłają Głównemu Geodecie Kraju odpisy prawomocnych orzeczeń o ukaraniu.
 
 2. Prawomocne orzeczenie o ukaraniu stanowi podstawę wpisu odpowiedniej wzmianki w centralnym rejestrze osób posiadających uprawnienia zawodowe albo wykreślenia ukaranego z tego rejestru.
 
@@ -1805,7 +1798,7 @@ source: pdf
 
 3. Wpływy z tytułu zwrotu kosztów postępowania dyscyplinarnego stanowią dochód budżetu państwa.
 
-**Art. 46w.** Do postępowań przed komisjami dyscyplinarnymi w sprawach odpowiedzialności dyscyplinarnej, w zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), z tym że nie stosuje się przepisów o oskarżycielu prywatnym, przedstawicielu społecznym, postępowaniu przygotowawczym oraz środkach przymusu, z wyjątkiem przepisów o karze pieniężnej.
+**Art. 46w.** Do postępowań przed komisjami dyscyplinarnymi w sprawach odpowiedzialności dyscyplinarnej, w zakresie nieuregulowanym w ustawie stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2024 r. poz. 37), z tym że nie stosuje się przepisów o oskarżycielu prywatnym, przedstawicielu społecznym, postępowaniu przygotowawczym oraz środkach przymusu, z wyjątkiem przepisów o karze pieniężnej.
 
 **Art. 47.** Jeżeli przy wykonywaniu funkcji mierniczych górniczych lub biegłych sądowych jest niezbędne prowadzenie prac geodezyjnych podlegających obowiązkowi zgłoszenia do organu Służby Geodezyjnej i Kartograficznej, osoby wykonujące te prace powinny posiadać uprawnienia zawodowe zgodnie z przepisami ustawy.
 
@@ -1835,7 +1828,7 @@ source: pdf
 - **1)** nazwy miejscowości oraz dane określające położenie tych miejscowości;
 - **2)** nazwy ulic i placów oraz dane określające położenie tych ulic i placów;
 - **3)** identyfikatory miejscowości, ulic i placów pochodzące z krajowego rejestru urzędowego podziału terytorialnego kraju;
-- **4)** dodatkowe tradycyjne nazwy miejscowości, ulic i placów w języku mniejszości, jeżeli zachodzą okoliczności, o których mowa w art. 12 ustawy z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (Dz. U. z 2026 r. poz. 75 i 780);
+- **4)** dodatkowe tradycyjne nazwy miejscowości, ulic i placów w języku mniejszości, jeżeli zachodzą okoliczności, o których mowa w art. 12 ustawy z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (Dz. U. z 2017 r. poz. 823);
 - **5)** dane adresowe określające:
     - **a)** numery porządkowe budynków mieszkalnych oraz innych budynków przeznaczonych do stałego lub czasowego przebywania ludzi, w tym w szczególności budynków: biurowych, ogólnodostępnych wykorzystywanych na cele kultury i kultury fizycznej, o charakterze edukacyjnym, szpitali i opieki medycznej oraz przeznaczonych do działalności gospodarczej, wybudowanych, w trakcie budowy i prognozowanych do wybudowania,
     - **b)** kody pocztowe,
@@ -1908,7 +1901,7 @@ source: pdf
 
 1. (pominięty)
 
-2. W stosunku do osób wykonujących prace geodezyjne i kartograficzne nie mają zastosowania przepisy ustawy z dnia 22 marca 1989 r. o rzemiośle (Dz. U. z 2026 r. poz. 46).
+2. W stosunku do osób wykonujących prace geodezyjne i kartograficzne nie mają zastosowania przepisy ustawy z dnia 22 marca 1989 r. o rzemiośle (Dz. U. z 2020 r. poz. 2159).
 
 **Art. 50.**
 
@@ -1926,7 +1919,7 @@ source: pdf
 
 **Art. 53b.**
 
-1. Organ administracji może prowadzić mapę zasadniczą w postaci analogowej do czasu jej przekształcenia do postaci cyfrowej i utworzenia baz danych, o których mowa w art. 4 ust. 1a pkt 2, 3 i 10 oraz ust. 1b, niedłużej jednak niż do dnia 31 grudnia 2013 r.
+1. Organ administracji może prowadzić mapę zasadniczą w postaci analogowej do czasu jej przekształcenia do postaci cyfrowej i utworzenia baz danych, o których mowa w art. 4 ust. 1a pkt 2, 3 i 10 oraz ust. 1b, nie dłużej jednak niż do dnia 31 grudnia 2013 r.
 
 2. W okresie od dnia 1 stycznia 2014 r. do dnia 31 grudnia 2027 r., w przypadku nieutworzenia baz danych, o których mowa w art. 4 ust. 1a pkt 2, 3, 10 i 12, mapa zasadnicza może być prowadzona w postaci wektorowej lub w postaci rastrowej uzupełnianej systematycznie danymi wektorowymi, na zasadach stosowanych przed dniem 1 stycznia 2014 r.
 
@@ -1935,10 +1928,10 @@ source: pdf
 - **1)** art. 1 i 4 dekretu z dnia 6 września 1951 r. o obszarach szczególnie ważnych dla obrony kraju (Dz. U. poz. 341 oraz z 2001 r. poz. 725) ;
 - **2)** dekretu z dnia 6 maja 1953 r. – Prawo górnicze (Dz. U. z 1978 r. poz. 12, z późn. zm. ) ;
 - **3)** art. 5 i art. 18 ust. 2 pkt 4 dekretu z dnia 23 marca 1956 r. o ochronie granic państwowych (Dz. U. poz. 51, z 1959 r. poz. 168, z 1969 r. poz. 95, z 1977 r. poz. 162 oraz z 1990 r. poz. 198) ;
-- **4)** ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875);
+- **4)** ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2022 r. poz. 840 oraz z 2023 r. poz. 951, 1688 i 1904);
 - **5)** ustawy z dnia 24 października 1974 r. – Prawo budowlane (Dz. U. poz. 229, z późn. zm. ) ;
 - **6)** ustawy z dnia 24 października 1974 r. – Prawo wodne (Dz. U. poz. 230, z późn. zm. ) ;
-- **7)** ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
+- **7)** ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917).
 
 **Art. 55–57.** (pominięte)
 
@@ -1951,5 +1944,5 @@ source: pdf
 
 **Art. 59.** Do czasu wydania przepisów wykonawczych przewidzianych w ustawie pozostają w mocy dotychczasowe przepisy, jeżeli nie są z nią sprzeczne.
 
-**Art. 60.** Ustawa wchodzi w życie z dniem 1 lipca 1989 r.
+**Art. 60.** Ustawa wchodzi w życie z dniem 1 lipca 1989 r. Załącznik do ustawy z dnia 17 Wop = Sp × Ljr × CL × SU × PD gdzie Ljr jest liczbą jednostek rozliczeniowych udostępnianych materiałów zasobu. Wop = Sp × [L1 + (Ljr – L1) × LR1] x CL Wop = Sp × [L1 + (L2 – L1) × LR1 + (Ljr – L2) × LR2] UDOSTĘPNIANIE MATERIAŁÓW ZASOBU DOTYCZĄCYCH O KTÓRYCH MOWA W ART. 12
 

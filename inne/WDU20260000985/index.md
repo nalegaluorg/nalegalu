@@ -84,7 +84,7 @@ source: pdf
 
 2. Przepis ust. 1 stosuje się odpowiednio do rozstrzygnięcia o kosztach procesu w przypadku umorzenia postępowania na skutek cofnięcia pozwu przez konsumenta wynikającego ze złożonego przez kredytodawcę oświadczenia o potrąceniu.
 
-**Art. 6.** Sąd może przesłuchać świadka poza salą sądową w ramach posiedzenia zdalnego mimo złożenia sprzeciwu, o którym mowa w art. 263 Kodeksu postępowania cywilnego.
+**Art. 6.** Sąd może przesłuchać świadka poza salą sądową w ramach posiedzenia zdalnego mimo złożenia sprzeciwu, o którym mowa w art. 263¹ Kodeksu postępowania cywilnego.
 
 **Art. 7.** Strona może być przesłuchana przez złożenie zeznań na piśmie, jeżeli nie zachodzi potrzeba odebrania przyrzeczenia i sąd tak postanowi. W takim przypadku sąd doręcza stronie listę pytań wraz z pouczeniem, że może zostać wezwana na rozprawę. Przepis art. 165 § 2 Kodeksu postępowania cywilnego stosuje się odpowiednio.
 
@@ -109,7 +109,7 @@ source: pdf
 
 **Art. 11.**
 
-1. Sąd drugiej instancji rozpoznaje sprawę w składzie jednego sędziego, z uwzględnieniem art. 367 § 3 Kodeksu postępowania cywilnego.
+1. Sąd drugiej instancji rozpoznaje sprawę w składzie jednego sędziego, z uwzględnieniem art. 367¹ § 3 Kodeksu postępowania cywilnego.
 
 2. Sąd pierwszej oraz drugiej instancji rozpoznaje zażalenie w składzie jednego sędziego.
 
@@ -161,7 +161,7 @@ source: pdf
 
 **Art. 20.**
 
-1. W sprawach, o których mowa w art. 1 ust. 1 lub 2, w których przed dniem wejścia w życie niniejszej ustawy przyjęto do rozpoznania skargę kasacyjną kredytodawcy, Sąd Najwyższy może zmienić postanowienie o przyjęciu do rozpoznania skargi kasacyjnej i odmówić przyjęcia jej do rozpoznania, jeżeli w sprawie nie występuje już istotne zagadnienie prawne lub nie istnieje potrzeba wykładni przepisów prawnych budzących poważne wątpliwości lub wywołujących rozbieżności w orzecznictwie sądów, a zarazem nie zachodzą okoliczności określone w art. 398 § 1 pkt 3 lub 4 Kodeksu postępowania cywilnego.
+1. W sprawach, o których mowa w art. 1 ust. 1 lub 2, w których przed dniem wejścia w życie niniejszej ustawy przyjęto do rozpoznania skargę kasacyjną kredytodawcy, Sąd Najwyższy może zmienić postanowienie o przyjęciu do rozpoznania skargi kasacyjnej i odmówić przyjęcia jej do rozpoznania, jeżeli w sprawie nie występuje już istotne zagadnienie prawne lub nie istnieje potrzeba wykładni przepisów prawnych budzących poważne wątpliwości lub wywołujących rozbieżności w orzecznictwie sądów, a zarazem nie zachodzą okoliczności określone w art. 398⁹ § 1 pkt 3 lub 4 Kodeksu postępowania cywilnego.
 
 2. Postanowienie, o którym mowa w ust. 1, Sąd Najwyższy wydaje na posiedzeniu niejawnym w składzie jednego sędziego.
 

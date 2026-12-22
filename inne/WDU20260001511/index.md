@@ -177,7 +177,7 @@ o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administra
 
 5. Z tytułu działalności w Radzie Naukowej nie przysługuje dodatkowe wynagrodzenie.
 
-6. Członkom Rady Naukowej mającym inne miejsce zamieszkania niż miejsce posiedzeń Rady Naukowej przysługują diety oraz zwrot kosztów podróży i noclegów związanych z uczestnictwem w tych posiedzeniach na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+6. Członkom Rady Naukowej mającym inne miejsce zamieszkania niż miejsce posiedzeń Rady Naukowej przysługują diety oraz zwrot kosztów podróży i noclegów związanych z uczestnictwem w tych posiedzeniach na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 7. Rada Naukowa działa na podstawie uchwalonego przez siebie regulaminu.
 
@@ -309,7 +309,7 @@ o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administra
 
 4. Kierownicy komórek organizacyjnych Centralnego Szpitala Klinicznego Ministerstwa Spraw Wewnętrznych i Administracji w Warszawie oraz ich zastępcy stają się z dniem wejścia w życie ustawy kierownikami komórek organizacyjnych Instytutu oraz ich zastępcami.
 
-5. W zakresie nieuregulowanym w ustawie do przekształcenia Centralnego Szpitala Klinicznego Ministerstwa Spraw Wewnętrznych i Administracji w Instytut stosuje się odpowiednio przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+5. W zakresie nieuregulowanym w ustawie do przekształcenia Centralnego Szpitala Klinicznego Ministerstwa Spraw Wewnętrznych i Administracji w Instytut stosuje się odpowiednio przepisy art. 23¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 **Art. 30.**
 

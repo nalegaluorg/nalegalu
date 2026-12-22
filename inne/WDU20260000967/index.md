@@ -1029,7 +1029,7 @@ do dnia 30 kwietnia 2004 r.
     - **b)** podmiotów utworzonych z zakładów lub jednostek organizacyjnych wydzielonych z przedsiębiorstw państwowych po dniu 1 sierpnia 1990 r.
 
 - **4)** jeżeli rozwiązanie z nimi stosunku pracy nastąpiło w związku ze zmianami organizacyjnymi lub zmniejszeniem stanu zatrudnienia w PKP lub PKP SA;
-- **5)** jeżeli zostały przejęte przez innych pracodawców w trybie przepisu art. 23 Kodeksu pracy.
+- **5)** jeżeli zostały przejęte przez innych pracodawców w trybie przepisu art. 23¹ Kodeksu pracy.
 
 1a. Uprawnienie, o którym mowa w ust. 1, przysługuje osobom bliskim również w stosunku do lokalu, którego prawo najmu osoby te uzyskały w zamian za lokal dotychczas zajmowany w dniu śmierci pracownika lub byłego pracownika PKP. Uprawnienie to przysługuje tylko jednej osobie bliskiej i tylko przy nabyciu jednego lokalu.
 
@@ -1284,8 +1284,8 @@ do dnia 30 kwietnia 2004 r.
 
 - **1)** osoby będące pracownikami PKP w dniu, w którym stało się skuteczne wykreślenie PKP z rejestru przedsiębiorstw państwowych ,
 - **2)** osoby, które przepracowały w PKP co najmniej 10 lat, a rozwiązanie stosunku pracy nastąpiło wskutek przejścia na emeryturę lub rentę albo z przyczyn określonych w art. 1 ust. 1 i art. 10 ust. 1 ustawy , o której mowa w art. 50 ust. 2,
-- **3)** osoby, które po okresie zatrudnienia w PKP co najmniej 10 lat zostały przejęte przez innych pracodawców w trybie art. 23 Kodeksu pracy,
-- **4)** osoby, które przepracowały łącznie co najmniej 10 lat w PKP lub w podmiocie gospodarczym utworzonym lub współutworzonym przez PKP przed dniem, w którym stało się skuteczne wykreślenie PKP z rejestru przedsiębiorstw państwowych , a rozwiązanie stosunku pracy nastąpiło wskutek przejścia na emeryturę lub rentę albo z przyczyn określonych w art. 1 ust. 1 ustawy , o której mowa w art. 50 ust. 2, albo zostały przejęte przez innych pracodawców w trybie art. 23 Kodeksu pracy, z tym że nie wyłącza się uprawnienia do dziedziczenia jednostek uczestnictwa.
+- **3)** osoby, które po okresie zatrudnienia w PKP co najmniej 10 lat zostały przejęte przez innych pracodawców w trybie art. 23¹ Kodeksu pracy,
+- **4)** osoby, które przepracowały łącznie co najmniej 10 lat w PKP lub w podmiocie gospodarczym utworzonym lub współutworzonym przez PKP przed dniem, w którym stało się skuteczne wykreślenie PKP z rejestru przedsiębiorstw państwowych , a rozwiązanie stosunku pracy nastąpiło wskutek przejścia na emeryturę lub rentę albo z przyczyn określonych w art. 1 ust. 1 ustawy , o której mowa w art. 50 ust. 2, albo zostały przejęte przez innych pracodawców w trybie art. 23¹ Kodeksu pracy, z tym że nie wyłącza się uprawnienia do dziedziczenia jednostek uczestnictwa.
 
 2. Uczestnikiem Funduszu nie może być osoba, która skorzystała z prawa do nieodpłatnego nabycia akcji Skarbu Państwa na podstawie odrębnych przepisów.
 

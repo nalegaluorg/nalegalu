@@ -143,8 +143,8 @@ source: pdf
 - **1)** urlopu bezpłatnego;
 - **2)** urlopu wychowawczego;
 - **3)** tymczasowego aresztowania lub odbywania kary pozbawienia wolności, z wyjątkiem przypadków, w których prawo do zasiłku wynika z ubezpieczenia chorobowego osób wykonujących odpłatnie pracę na podstawie skierowania do pracy w czasie odbywania kary pozbawienia wolności lub tymczasowego aresztowania;
-- **4)** usprawiedliwionej nieobecności w pracy, o której mowa w art. 63 § 8 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473);
-- **5)** urlopu opiekuńczego, o którym mowa w art. 173 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+- **4)** usprawiedliwionej nieobecności w pracy, o której mowa w art. 63² § 8 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473);
+- **5)** urlopu opiekuńczego, o którym mowa w art. 173¹ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 2a. Przepisu ust. 2 pkt 4 nie stosuje się, jeżeli niezdolność do pracy powstała do dnia śmierci pracodawcy i trwa nieprzerwanie po tym dniu.
 
@@ -321,11 +321,11 @@ source: pdf
 
 **Art. 30a.**
 
-1. Ubezpieczona – matka dziecka, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego ojcu dziecka.
+1. Ubezpieczona – matka dziecka, niepóźniej niż 21 dni po porodzie, może złożyć pisemny wniosek o wypłacenie jej zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego ojcu dziecka.
 
-2. Ubezpieczony, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka.
+2. Ubezpieczony, niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, może złożyć pisemny wniosek o wypłacenie mu zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy, przysługującego drugiemu rodzicowi dziecka.
 
-3. W przypadku złożenia wniosku, o którym mowa w ust. 1, ubezpieczona – matka dziecka może dzielić się z ubezpieczonym – ojcem dziecka korzystaniem z zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+3. W przypadku złożenia wniosku, o którym mowa w ust. 1, ubezpieczona – matka dziecka może dzielić się z ubezpieczonym – ojcem dziecka korzystaniem z zasiłku macierzyńskiego za okres odpowiadający okresowi urlopu rodzicielskiego albo jego części, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
 4. Przepis ust. 3 stosuje się odpowiednio do wniosku, o którym mowa w ust. 2.
 
@@ -343,7 +343,7 @@ source: pdf
 
 3c. W przypadku gdy zasiłek macierzyński przysługuje za część miesiąca, podwyższenie, o którym mowa w ust. 3a, ustala się proporcjonalnie do okresu, za który jest wypłacany zasiłek macierzyński.
 
-3d. (uchylony) 3e. (uchylony) 3f. Zasiłek macierzyński za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % podstawy wymiaru zasiłku.
+3d. (uchylony) 3e. (uchylony) 3f. Zasiłek macierzyński za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % podstawy wymiaru zasiłku.
 
 3g. W przypadku niewykorzystania ani jednego dnia zasiłku macierzyńskiego za okres urlopu rodzicielskiego w pierwszym roku życia dziecka zasiłek macierzyński za okres urlopu rodzicielskiego przysługuje w wysokości 70 % podstawy wymiaru zasiłku.
 

@@ -425,7 +425,7 @@ source: pdf
 
 § 7. Uprawnionym do złożenia wniosku jest strona lub uczestnik postępowania przed Sądem Najwyższym w sprawach, o których mowa w § 6.
 
-§ 8. Wniosek składa się w terminie tygodnia od dnia zawiadomienia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę. Po upływie terminu, o którym mowa w zdaniu pierwszym, prawo do złożenia wniosku wygasa. Sąd przy doręczeniu pierwszego pisma w sprawie zawiadamia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę, a przy każdym kolejnym – jeżeli skład rozpoznający sprawę uległ zmianie. Przepis art. 87 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) stosuje się.
+§ 8. Wniosek składa się w terminie tygodnia od dnia zawiadomienia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę. Po upływie terminu, o którym mowa w zdaniu pierwszym, prawo do złożenia wniosku wygasa. Sąd przy doręczeniu pierwszego pisma w sprawie zawiadamia uprawnionego do złożenia wniosku o składzie rozpoznającym sprawę, a przy każdym kolejnym – jeżeli skład rozpoznający sprawę uległ zmianie. Przepis art. 87¹ § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ) stosuje się.
 
 § 9. Wniosek powinien czynić zadość wymaganiom przewidzianym dla pisma procesowego, a ponadto zawierać:
 
@@ -1122,7 +1122,7 @@ source: pdf
 
 **Art. 95.** W zakresie nieuregulowanym przepisami ustawy do skargi nadzwyczajnej, w tym postępowania w sprawie tej skargi, stosuje się w zakresie spraw:
 
-- **1)** cywilnych – przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego dotyczące skargi kasacyjnej, z wyłączeniem art. 398 § 2 oraz art. 398 ;
+- **1)** cywilnych – przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego dotyczące skargi kasacyjnej, z wyłączeniem art. 398⁴ § 2 oraz art. 398⁹;
 - **2)** karnych – przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego dotyczące kasacji.
 
 **Art. 96.**

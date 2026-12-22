@@ -78,11 +78,11 @@ b) z narażeniem na działanie substancji toksycznych kumulujących się w organ
 c) z narażeniem na drgania działające na organizm człowieka przez kończyny górne,
 d) z narażeniem na hałas – jeżeli w środowisku pełnienia służby są przekroczone najwyższe dopuszczalne stężenia i natężenia czynników szkodliwych dla zdrowia określone w przepisach wydanych na podstawie art. 228 § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
 e) z narażeniem na obniżone lub podwyższone ciśnienie wynikające z procesu technologicznego, w szczególności w komorach ciśnieniowych i kesonowych,
-f) w pomieszczeniach zlokalizowanych całkowicie poniżej poziomu otaczającego terenu, o których mowa w przepisach wydanych na podstawie art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
+f) w pomieszczeniach zlokalizowanych całkowicie poniżej poziomu otaczającego terenu, o których mowa w przepisach wydanych na podstawie art. 237¹⁵ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
 g) przy montażu, demontażu, konserwacji i naprawie akumulatorów,
 h) przy magazynowaniu i dystrybucji niebezpiecznych środków o działaniu chemicznym, promieniotwórczym i biologicznym,
 i) przy załadunku, rozładunku, transporcie i magazynowaniu paliw oraz uzupełnianiu nimi sprzętu,
-j) w warunkach narażenia na działanie szkodliwych czynników biologicznych zakwalifikowanych do 2, 3 lub 4 grupy zagrożenia, których wykaz jest określony w przepisach wydanych na podstawie art. 222 § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
+j) w warunkach narażenia na działanie szkodliwych czynników biologicznych zakwalifikowanych do 2, 3 lub 4 grupy zagrożenia, których wykaz jest określony w przepisach wydanych na podstawie art. 222¹ § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy;
 3) 4 zł – w przypadku gdy żołnierz wykonuje czynności:
 a) z narażeniem na działanie substancji, preparatów lub czynników o działaniu rakotwórczym lub mutagennym, których wykaz jest określony w przepisach wydanych na podstawie art. 222 § 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
 b) z narażeniem na promieniowanie jonizujące,
@@ -93,7 +93,7 @@ a) związane z wytwarzaniem, remontowaniem, niszczeniem oraz magazynowaniem i tr
 b) związane z wytwarzaniem, magazynowaniem, transportowaniem oraz napełnianiem i instalowaniem zbiorników gazów sprężonych i rozpuszczonych pod ciśnieniem,
 c) z narażeniem na działanie fazy ciekłej lub gazowej paliw, w szczególności benzyny, RMN oraz niebezpiecznych środków o działaniu chemicznym, promieniotwórczym i biologicznym – w laboratoriach oraz przy pracach naukowo-badawczych z tymi materiałami,
 d) związane z wykonywaniem prób z bronią i materiałami wybuchowymi,
-e) przy urządzeniach elektroenergetycznych znajdujących się pod napięciem, wykonywane zgodnie z ogólnymi przepisami w sprawie bezpieczeństwa i higieny pracy przy urządzeniach i instalacjach energetycznych wydanymi na podstawie art. 237 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
+e) przy urządzeniach elektroenergetycznych znajdujących się pod napięciem, wykonywane zgodnie z ogólnymi przepisami w sprawie bezpieczeństwa i higieny pracy przy urządzeniach i instalacjach energetycznych wydanymi na podstawie art. 237¹⁵ ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
 f) związane z rozbudową, remontem, konserwacją kanalizacji teletechnicznej oraz naprawą i konserwacją linii kablowych w studzienkach i komorach kablowych,
 g) wewnątrz zbiorników, aparatów, kanałów, studni,
 h) przy neutralizacji niebezpiecznych środków o działaniu chemicznym, promieniotwórczym i biologicznym,

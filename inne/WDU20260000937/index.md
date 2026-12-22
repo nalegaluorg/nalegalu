@@ -1177,7 +1177,7 @@ source: pdf
 
 **Art. 51b.**
 
-1. Szef ABW lub upoważniony przez niego funkcjonariusz realizują w stosunku do funkcjonariusza ABW pełniącego służbę w formie zdalnej obowiązki określone w art. 52a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473), zwanej dalej „Kodeksem pracy”.
+1. Szef ABW lub upoważniony przez niego funkcjonariusz realizują w stosunku do funkcjonariusza ABW pełniącego służbę w formie zdalnej obowiązki określone w art. 52a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209¹ –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473), zwanej dalej „Kodeksem pracy”.
 
 2. Szef ABW lub upoważniony przez niego funkcjonariusz przed rozpoczęciem przez funkcjonariusza ABW służby pełnionej w formie zdalnej przekazują mu informacje dotyczące:
 
@@ -1211,7 +1211,7 @@ source: pdf
 
 **Art. 52a.**
 
-1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 , art. 230 § 2, art. 231, art. 234 § 1, 3 i 3 , art. 235–235 , art. 237–237 , art. 237 § 4 oraz art. 237 –237 .
+1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209¹ § 4, art. 228, art. 229 § 1–1², art. 230 § 2, art. 231, art. 234 § 1, 3 i 3 , art. 235–235², art. 237–237², art. 237¹¹ § 4 oraz art. 237¹¹a –237 .
 
 2. W zakresie określonym w ust. 1:
 
@@ -1219,7 +1219,7 @@ source: pdf
 - **2)** przełożony funkcjonariusza realizuje obowiązki i uprawnienia osoby kierującej pracownikami;
 - **3)** funkcjonariusz realizuje obowiązki i uprawnienia pracownika.
 
-3. Przepisy art. 209 , art. 209 , art. 210 § 1–5, art. 229 § 4 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych przez:
+3. Przepisy art. 209², art. 209³, art. 210 § 1–5, art. 229 § 4 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych przez:
 
 - **1)** funkcjonariuszy ABW, w celu realizacji zadań, o których mowa w art. 5 ust. 1;
 - **2)** funkcjonariuszy AW, w celu realizacji zadań, o których mowa w art. 6 ust. 1.
@@ -1726,7 +1726,7 @@ source: pdf
 
 9. Prezes Rady Ministrów określi, w drodze rozporządzenia, tryb i terminy przekazywania do Zakładu Ubezpieczeń Społecznych składek, o których mowa w ust. 1, 3, 4 i 7, oraz jednostki do tego właściwe, mając na uwadze konieczność zapewnienia prawidłowego i niezwłocznego wykonywania czynności związanych z przekazywaniem tych składek.
 
-**Art. 93.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
+**Art. 93.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186⁷, jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189¹ stosuje się odpowiednio.
 
 **Art. 94.** Prezes Rady Ministrów określi, w drodze rozporządzeń, odrębnie dla każdej Agencji, przebieg służby funkcjonariuszy. Rozporządzenie powinno określać zwłaszcza:
 
@@ -2455,17 +2455,17 @@ source: pdf
 2. Miesięczne uposażenie funkcjonariusza za okres ustalony przepisami Kodeksu pracy jako okres urlopu rodzicielskiego wynosi:
 
 - **1)** 100 % miesięcznego uposażenia, o którym mowa w art. 136, za okres do:
-    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4 pkt 1, § 4 pkt 1 i § 4 pkt 1 Kodeksu pracy,
-    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182 § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4 pkt 2, § 4 pkt 2 i § 4 pkt 2 Kodeksu pracy,
-    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4 i § 4 pkt 3 Kodeksu pracy;
+    - **a)** 6 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 1 i § 2 pkt 1 oraz art. 183 § 4 pkt 1, § 4¹ pkt 1, § 4³ pkt 1 i § 4⁴ pkt 1 Kodeksu pracy,
+    - **b)** 8 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 182¹a § 1 pkt 2 i § 2 pkt 2 oraz art. 183 § 4 pkt 2, § 4¹ pkt 2, § 4³ pkt 2 i § 4⁴ pkt 2 Kodeksu pracy,
+    - **c)** 3 tygodni urlopu rodzicielskiego – w przypadkach, o których mowa w art. 183 § 4 pkt 3, § 4² i § 4³ pkt 3 Kodeksu pracy;
 
 - **2)** 70 % miesięcznego uposażenia, o którym mowa w art. 136, za okres urlopu rodzicielskiego przypadający po okresach, o których mowa w pkt 1.
 
-3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym niepóźniej niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym niepóźniej niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182¹a § 4 Kodeksu pracy.
 
-5. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem ABW albo AW, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 136.
+5. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem ABW albo AW, o której mowa w art. 182¹a § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 136.
 
 6. W przypadku niewykorzystania przez funkcjonariusza ani jednego dnia urlopu rodzicielskiego w pierwszym roku życia dziecka uposażenie za okres urlopu rodzicielskiego przysługuje w wysokości 70 % miesięcznego uposażenia, o którym mowa w art. 136.
 

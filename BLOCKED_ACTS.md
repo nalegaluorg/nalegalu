@@ -2,7 +2,7 @@
 
 Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów z jakością ekstrakcji tekstu z PDF. Pracujemy nad ich naprawą.
 
-**Łącznie:** 5943 aktów
+**Łącznie:** 5951 aktów
 
 | Adres | Tytuł | Problem |
 |-------|-------|---------|
@@ -5746,6 +5746,7 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20200000233 | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej … | character-spaced text — 10 line(s) with >30% single-letter w… |
 | WDU20200000288 | Ustawa z dnia 13 lutego 2020 r. o zmianie ustawy - Kodeks po… | rendered round-trip failed: AST=66 rendered=66 dup_rendered=… |
 | WDU20200000348 | Rozporządzenie Ministra Aktywów Państwowych z dnia 25 lutego… | character-spaced text — 5 line(s) with >30% single-letter wo… |
+| WDU20200000502 | Rozporządzenie Ministra Sprawiedliwości z dnia 18 marca 2020… | Reference audit: character-spaced text |
 | WDU20200000666 | Rozporządzenie Ministra Zdrowia z dnia 6 kwietnia 2020 r. w … | excessive repetition — '…………………………………………………………………………………………..… |
 | WDU20200000931 | Rozporządzenie Ministra Zdrowia z dnia 19 marca 2020 r. w sp… | character-spaced text — 35 line(s) with >30% single-letter w… |
 | WDU20200001010 | Obwieszczenie Ministra Infrastruktury z dnia 29 kwietnia 202… | character-spaced text — 2 line(s) with >30% single-letter wo… |
@@ -5835,6 +5836,7 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20240000453 | Obwieszczenie Ministra Nauki z dnia 9 lutego 2024 r. w spraw… | CID font encoding failure — unreadable glyphs (2 occurrence(… |
 | WDU20240000458 | Rozporządzenie Ministra Obrony Narodowej z dnia 25 marca 202… | character-spaced text — 2 line(s) with >30% single-letter wo… |
 | WDU20240000515 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | character-spaced text — 2 line(s) with >30% single-letter wo… |
+| WDU20240000569 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | Reference audit: Counter({('art.', '77', '³'): 1}); characte… |
 | WDU20240000674 | Rozporządzenie Ministra Zdrowia z dnia 19 kwietnia 2024 r. w… | CID font encoding failure — unreadable glyphs (2 occurrence(… |
 | WDU20240000823 | Rozporządzenie Ministra Obrony Narodowej z dnia 22 maja 2024… | CID font encoding failure — unreadable glyphs (4 occurrence(… |
 | WDU20240000871 | Rozporządzenie Ministra Sprawiedliwości z dnia 12 czerwca 20… | CID font encoding failure — unreadable glyphs (2 occurrence(… |
@@ -5843,10 +5845,12 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20240000992 | Rozporządzenie Ministra Przemysłu z dnia 25 czerwca 2024 r. … | CID font encoding failure — unreadable glyphs (2 occurrence(… |
 | WDU20240000997 | Rozporządzenie Ministra Infrastruktury z dnia 2 lipca 2024 r… | CID font encoding failure — unreadable glyphs (1 occurrence(… |
 | WDU20240001014 | Rozporządzenie Rady Ministrów z dnia 31 maja 2024 r. w spraw… | excessive repetition — 'o obszarach morskich Rzeczypospolite… |
+| WDU20240001016 | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej … | Reference audit: Counter({('art.', '36', '¹'): 2, ('art.', '… |
 | WDU20240001019 | Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. z… | CID font encoding failure — unreadable glyphs (2 occurrence(… |
 | WDU20240001082 | Obwieszczenie Ministra Finansów z dnia 14 czerwca 2024 r. w … | CID font encoding failure — unreadable glyphs (4 occurrence(… |
 | WDU20240001184 | Rozporządzenie Rady Ministrów z dnia 19 lipca 2024 r. w spra… | CID font encoding failure — unreadable glyphs (1 occurrence(… |
 | WDU20240001249 | Rozporządzenie Ministra Finansów z dnia 29 lipca 2024 r. w s… | CID font encoding failure — unreadable glyphs (1 occurrence(… |
+| WDU20240001256 | Obwieszczenie Ministra Sprawiedliwości z dnia 19 lipca 2024 … | Reference audit: Counter({('art.', '759', '²'): 1}); shrank … |
 | WDU20240001337 | Rozporządzenie Rady Ministrów z dnia 16 sierpnia 2024 r. w s… | excessive repetition — 'o obszarach morskich Rzeczypospolite… |
 | WDU20240001367 | Obwieszczenie Ministra Finansów z dnia 4 września 2024 r. w … | CID font encoding failure — unreadable glyphs (3 occurrence(… |
 | WDU20240001404 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | excessive repetition — '....................................… |
@@ -5870,6 +5874,7 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20250000156 | Obwieszczenie Ministra Infrastruktury z dnia 28 stycznia 202… | CID font encoding failure — unreadable glyphs (1 occurrence(… |
 | WDU20250000201 | Obwieszczenie Ministra Sprawiedliwości z dnia 17 stycznia 20… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20250000217 | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia … | excessive repetition — '1) nieznajomy, znajomy;' appears 40 … |
+| WDU20250000227 | Obwieszczenie Prezesa Rady Ministrów z dnia 19 lutego 2025 r… | Reference audit: Counter({('art.', '298', '²'): 1, ('art.', … |
 | WDU20250000306 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 lu… | CID font encoding failure — unreadable glyphs (3 occurrence(… |
 | WDU20250000328 | Obwieszczenie Ministra Zdrowia z dnia 3 lutego 2025 r. w spr… | character-spaced text — 5 line(s) with >30% single-letter wo… |
 | WDU20250000391 | Rozporządzenie Ministra Infrastruktury z dnia 5 marca 2025 r… | character-spaced text — 1 line(s) with >30% single-letter wo… |
@@ -5916,8 +5921,11 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20260001035 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 27 lipca … | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001043 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 cze… | character-spaced text — 2 line(s) with >30% single-letter wo… |
 | WDU20260001107 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 31 lipc… | excessive repetition — '4 Obowiązek | Warunek Obligatoryjny.… |
+| WDU20260001158 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 31 lipca… | Reference audit: Counter({('art.', '300', '³¹'): 6, ('art.',… |
 | WDU20260001178 | Obwieszczenie Ministra Obrony Narodowej z dnia 18 sierpnia 2… | excessive repetition — '....................................… |
 | WDU20260001197 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | excessive repetition — '....................................… |
+| WDU20260001200 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | Reference audit: Counter({('art.', '36', '¹'): 1}) |
+| WDU20260001212 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | Reference audit: Counter({('art.', '77', '³'): 1}) |
 | WDU20260001214 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=65 rendered=65 dup_rendered=… |
 | WDU20260001224 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 wrze… | character-spaced text — 7 line(s) with >30% single-letter wo… |
 | WDU20260001232 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=52 rendered=52 dup_rendered=… |

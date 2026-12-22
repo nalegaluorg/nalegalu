@@ -713,3 +713,4 @@ Nazwy mierników wykazuje się wraz z jednostkami miary, w której będą wyraż
 #### Rozdział 8 Układ zadaniowy – instrukcje szczegółowe Instrukcja ogólna do wypełnienia formularzy BZ i BZK Formularze BZ i BZK należy przygotować przy pomocy aplikacji TrezorBZ udostępnionej na stronie internetowej Ministerstwa Finansów.
 
 #### Rozdział 9 Plany finansowe w układzie zadaniowym Instrukcja szczegółowa do wypełnienia formularza UB-BZ „Zestawienie planowanych wydatków budżetowych zgodnych z ustawą budżetową w układzie zadaniowym na rok bieżący” Formularz UB-BZ należy przygotować przy pomocy aplikacji TrezorBZ udostępnionej na stronie internetowej Ministerstwa Finansów.
+

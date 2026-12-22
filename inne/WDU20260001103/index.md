@@ -329,3 +329,4 @@ e) element graficzny wykonany farbą irydyscentną.
 2. Blankiet wzoru dyplomu jest wykonany na podłożu papierowym w formacie jednostronnym A4.
 3. Pozostałe zabezpieczenia: numeracja typograficzna wykonana farbą aktywną w promieniowaniu ultrafioletowym.
 W brzmieniu ustalonym przez § 1 pkt 4 rozporządzenia, o którym mowa w odnośniku 3.
+

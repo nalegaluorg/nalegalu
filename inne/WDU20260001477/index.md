@@ -30,8 +30,8 @@ source: pdf
 
 **Art. 1.** W ustawie z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2025 r. poz. 24 oraz z 2026 r. poz. 1296) wprowadza się następujące zmiany:
 
-- **1)** w art. 35 ust. 7 otrzymuje brzmienie: „7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 10 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.”;
-- **2)** po art. 127 dodaje się art. 127 w brzmieniu: „Art. 127 . 1. W latach 2026–2035 maksymalny limit wydatków z tytułu wypłacanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego ze środków Funduszu Promocji Kultury dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczanego zgodnie z art. 35 ust. 7, wynosi 124 336 000 zł, z tego:
+- **1)** w art. 35¹ ust. 7 otrzymuje brzmienie: „7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 10 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.”;
+- **2)** po art. 127¹ dodaje się art. 127² w brzmieniu: „Art. 127 . 1. W latach 2026–2035 maksymalny limit wydatków z tytułu wypłacanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego ze środków Funduszu Promocji Kultury dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczanego zgodnie z art. 35¹ ust. 7, wynosi 124 336 000 zł, z tego:
 - **1)** w 2026 r. – 11 096 000 zł;
 - **2)** w 2027 r. – 11 384 000 zł;
 - **3)** w 2028 r. – 11 669 000 zł;
@@ -45,7 +45,7 @@ source: pdf
 
 2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego monitoruje wykorzystanie rocznych limitów wydatków, o których mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
 
-3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczona w danym roku zgodnie z art. 35 ust. 7, wyniesie więcej niż limit na dany rok określony w ust. 1, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.”.
+3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczona w danym roku zgodnie z art. 35¹ ust. 7, wyniesie więcej niż limit na dany rok określony w ust. 1, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.”.
 
 **Art. 2.** W ustawie z dnia 11 września 2015 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych oraz ustawy o grach hazardowych (Dz. U. poz. 1639 oraz z 2024 r. poz. 1926) w art. 5 uchyla się ust. 1a–3.
 

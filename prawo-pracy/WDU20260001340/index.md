@@ -32,7 +32,7 @@ o zmianie ustawy o związkach zawodowych oraz ustawy o informowaniu pracowników
 **Art. 1.** W ustawie z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2026 r. poz. 549) wprowadza się następujące zmiany:
 
 - **1)** w art. 32 w ust. 9 zdanie drugie otrzymuje brzmienie: „Powiadomienie następuje w terminie 7 dni od dnia otrzymania wniosku zarządu zakładowej organizacji związkowej złożonego na piśmie lub w formie dokumentowej lub elektronicznej.”;
-- **2)** po art. 32 dodaje się art. 32 w brzmieniu: „Art. 32 . Pracodawca i zakładowa organizacja związkowa w układzie zbiorowym pracy lub porozumieniu mogą przewidzieć przekazywanie informacji, o których mowa w art. 26 ust. 1 i art. 32 ust. 9 zdanie pierwsze, również w formie dokumentowej lub elektronicznej.”.
+- **2)** po art. 32 dodaje się art. 32¹ w brzmieniu: „Art. 32 . Pracodawca i zakładowa organizacja związkowa w układzie zbiorowym pracy lub porozumieniu mogą przewidzieć przekazywanie informacji, o których mowa w art. 26¹ ust. 1 i art. 32 ust. 9 zdanie pierwsze, również w formie dokumentowej lub elektronicznej.”.
 
 **Art. 2.** W ustawie z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. poz. 550, z 2008 r. poz. 584 i 778 oraz z 2009 r. poz. 805) wprowadza się następujące zmiany:
 

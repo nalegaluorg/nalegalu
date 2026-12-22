@@ -204,7 +204,7 @@ source: pdf
 
 2. Podstawą oznaczenia lokalu w księdze wieczystej jest zaświadczenie o położeniu i powierzchni lokalu, wydane przez spółdzielnię mieszkaniową, a domu jednorodzinnego – zaświadczenie wydane przez spółdzielnię oraz dane katastru nieruchomości .
 
-3. O założeniu księgi wieczystej, o której mowa w art. 24 , oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię. <4. Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
+3. O założeniu księgi wieczystej, o której mowa w art. 24¹, oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię. <4. Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
 **Art. 27.**
 
@@ -380,7 +380,7 @@ source: pdf
 
 2. Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw finansów publicznych, określi, w drodze rozporządzenia, wysokość opłat, o których mowa w ust. 1, uwzględniając potrzebę pokrycia kosztów administracyjnych oraz zróżnicowania opłat od wniosków o uzyskanie poszczególnych dokumentów w zależności od sposobu złożenia wniosku, sposobu doręczenia dokumentów oraz postaci wydawanego dokumentu, a także konieczność realizacji ustawowych zadań przez podmiot wnioskujący o wyszukanie ksiąg wieczystych.
 
-3. Nie pobiera się opłat od wniosków o wydanie odpisu księgi wieczystej, wyciągu z księgi wieczystej, zaświadczenia o zamknięciu księgi wieczystej oraz wniosku o wyszukanie ksiąg wieczystych złożonego przez podmioty, o których mowa w art. 36 ust. 8 pkt 1–6, 7a, 8–17, 19, 22, 24 i 28, lub organ administracji rządowej.
+3. Nie pobiera się opłat od wniosków o wydanie odpisu księgi wieczystej, wyciągu z księgi wieczystej, zaświadczenia o zamknięciu księgi wieczystej oraz wniosku o wyszukanie ksiąg wieczystych złożonego przez podmioty, o których mowa w art. 36⁴ ust. 8 pkt 1–6, 7a, 8–17, 19, 22, 24 i 28, lub organ administracji rządowej.
 
 **Art. 37–57.** (uchylone)
 
@@ -531,7 +531,7 @@ source: pdf
 
 **Art. 83.** Przepisów oddziału niniejszego nie stosuje się do przelewu roszczeń o świadczenia uboczne.
 
-**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79 .
+**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79¹.
 
 ##### Oddział 3 Zakres obciążenia hipoteką i ochrona hipoteki
 
@@ -569,7 +569,7 @@ source: pdf
 
 ##### Oddział 4 Wygaśnięcie hipoteki
 
-**Art. 94.** Wygaśnięcie wierzytelności zabezpieczonej hipoteką pociąga za sobą wygaśnięcie hipoteki, chyba że z danego stosunku prawnego mogą powstać w przyszłości kolejne wierzytelności podlegające zabezpieczeniu. Przepis art. 99 ust. 1 stosuje się odpowiednio.
+**Art. 94.** Wygaśnięcie wierzytelności zabezpieczonej hipoteką pociąga za sobą wygaśnięcie hipoteki, chyba że z danego stosunku prawnego mogą powstać w przyszłości kolejne wierzytelności podlegające zabezpieczeniu. Przepis art. 99¹ ust. 1 stosuje się odpowiednio.
 
 **Art. 94¹.** Hipoteka zabezpieczająca kilka wierzytelności wygasa z chwilą wygaśnięcia ostatniej wierzytelności, jeżeli nie może już powstać żadna wierzytelność ze stosunków prawnych stanowiących źródło pierwotnie zabezpieczonych wierzytelności.
 
@@ -609,7 +609,7 @@ source: pdf
 
 2. Jeżeli hipoteka wygasła tylko częściowo, właściciel może rozporządzać opróżnionym miejscem hipotecznym w tej części.
 
-**Art. 101².** Przepisy art. 101 stosuje się również, gdy opróżniło się miejsce wskutek przeniesienia jednej z hipotek na miejsce opróżnione przez inną hipotekę.
+**Art. 101².** Przepisy art. 101¹ stosuje się również, gdy opróżniło się miejsce wskutek przeniesienia jednej z hipotek na miejsce opróżnione przez inną hipotekę.
 
 **Art. 101³.**
 

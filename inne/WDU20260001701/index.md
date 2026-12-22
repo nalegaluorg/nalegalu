@@ -79,7 +79,7 @@ w sprawie wewnętrznej organizacji i trybu pracy Rady do Spraw Polaków poza Gra
 7) wykonuje inne zadania przewidziane przepisami prawa.
 2. Zadania przewodniczącego Rady w czasie jego nieobecności wykonuje, na podstawie pisemnego upoważnienia, wyznaczony członek Rady.
 § 10. 1. Wydatki związane z pracami Rady są realizowane po akceptacji wniosku przewodniczącego Rady przez dyrektora komórki organizacyjnej zapewniającej obsługę Rady w urzędzie obsługującym ministra właściwego do spraw zagranicznych.
-2. Należności z tytułu odbytych przez członków Rady podróży krajowych lub zagranicznych są pokrywane w zakresie i na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej, wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
+2. Należności z tytułu odbytych przez członków Rady podróży krajowych lub zagranicznych są pokrywane w zakresie i na zasadach określonych w przepisach dotyczących wysokości oraz warunków ustalania należności przysługujących pracownikowi zatrudnionemu w państwowej lub samorządowej jednostce sfery budżetowej z tytułu podróży służbowej, wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 § 11. 1. Członkom Rady przysługuje wynagrodzenie za udział w pracach Rady, płatne z dołu, w wysokości:
 1) 5500 zł – wynagrodzenie miesięczne dla przewodniczącego Rady;
 2) 2900 zł – wynagrodzenie miesięczne dla pozostałych członków Rady;

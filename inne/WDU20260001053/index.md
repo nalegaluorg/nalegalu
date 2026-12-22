@@ -340,7 +340,7 @@ o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powod
 
 5. Właściwa w sprawie opiniowania wniosków jest rada działająca w województwie, w którym osoba składająca wniosek prowadziła działalność, o której mowa w art. 2 lub art. 3, lub w którym miało miejsce wystąpienie wolnościowe, o którym mowa w art. 3 pkt 3.
 
-6. Członkom rady przysługuje zwrot kosztów przejazdów na posiedzenia rady na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
+6. Członkom rady przysługuje zwrot kosztów przejazdów na posiedzenia rady na zasadach określonych w przepisach wydanych na podstawie art. 77⁵ § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
 
 7. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, organizację i tryb pracy rady, uwzględniając efektywność działania rady, w tym biorąc pod uwagę, aby częstotliwość posiedzeń rady uzależniona była od liczby przekazanych wniosków oraz konieczności ich terminowego zaopiniowania.
 

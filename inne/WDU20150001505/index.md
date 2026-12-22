@@ -28,7 +28,7 @@ source: pdf
 USTAWA z dnia 5 sierpnia 2015 r.
 o zmianie ustaw regulujących warunki dostępu do wykonywania niektórych zawodów
 
-**Art. 1.** W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2014 r. poz. 101, z późn. zm. ) w art. 87 § 1 otrzymuje brzmienie: „§ 1. W postępowaniu przed Sądem Najwyższym obowiązuje zastępstwo stron przez adwokatów lub radców prawnych, a w sprawach własności przemysłowej także przez rzeczników patentowych. Zastępstwo to dotyczy także czynności procesowych związanych z postępowaniem przed Sądem Najwyższym, podejmowanych przed sądem niższej instancji.”.
+**Art. 1.** W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2014 r. poz. 101, z późn. zm. ) w art. 87¹ § 1 otrzymuje brzmienie: „§ 1. W postępowaniu przed Sądem Najwyższym obowiązuje zastępstwo stron przez adwokatów lub radców prawnych, a w sprawach własności przemysłowej także przez rzeczników patentowych. Zastępstwo to dotyczy także czynności procesowych związanych z postępowaniem przed Sądem Najwyższym, podejmowanych przed sądem niższej instancji.”.
 
 **Art. 2.** W ustawie z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2009 r. Nr 178, poz. 1380, z późn. zm. ) wprowadza się następujące zmiany:
 

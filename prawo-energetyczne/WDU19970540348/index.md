@@ -3069,7 +3069,7 @@ source: pdf
 
 3g. Decyzja, o której mowa w ust. 3e, wiąże z dniem następującym po dniu wygaśnięcia dotychczasowej umowy powierzającej pełnienie obowiązków operatora systemu przesyłowego gazowego, o której mowa w ust. 3b.
 
-3h. Decyzja, o której mowa w ust. 3e, podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ) nie stosuje się.
+3h. Decyzja, o której mowa w ust. 3e, podlega natychmiastowemu wykonaniu. Wniesienie odwołania nie wstrzymuje wykonania decyzji – przepis art. 479⁵² ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ) nie stosuje się.
 
 3i. Decyzja, o której mowa w ust. 3e, zastępuje umowę powierzającą pełnienie obowiązków operatora systemu przesyłowego gazowego w zakresie objętym tą decyzją.
 
@@ -5090,7 +5090,7 @@ source: pdf
 - **3a)** opracowywanie i zamieszczanie, nie później niż 9 miesięcy przed terminem określonym w art. 16 ust. 15b, w Biuletynie Urzędu Regulacji Energetyki wytycznych co do kierunku rozwoju sieci i realizacji inwestycji priorytetowych oraz wytycznych i zaleceń zapewniających jednolitą formę planów, o których mowa w art. 16 ust. 1; 3aa) opracowywanie, aktualizowanie i zamieszczanie w Biuletynie Urzędu Regulacji Energetyki wytycznych w zakresie rodzaju i sposobu określenia strategii zabezpieczającej środków, o których mowa w art. 10e ust. 2, zapewniających jednolitą formę strategii zabezpieczających;
 - **3b)** kontrolowanie wykonania realizacji planu w zakresie, o którym mowa w art. 16 ust. 18a –18d;
 - **4)** (uchylony) 4a) kontrolowanie wykonywania obowiązków, o których mowa w art. 49b ust. 1;
-- **5)** uzgadnianie projektów planów, o których mowa w art. 16 i art. 16 ;
+- **5)** uzgadnianie projektów planów, o których mowa w art. 16 i art. 16¹;
 - **6)** wyznaczanie operatorów, o których mowa w art. 9h ust. 1, 1c, 9 i 9a, i cofanie wyznaczenia operatorów, o których mowa w art. 9h ust. 8d–8f, oraz publikowanie w Biuletynie Urzędu Regulacji Energetyki i zamieszczanie na swojej stronie internetowej w Biuletynie Informacji Publicznej Urzędu Regulacji Energetyki informacji o danych adresowych, obszarze działania, okresie wyznaczenia tych operatorów, a także o dacie wydania decyzji o cofnięciu wyznaczenia operatorów, o których mowa w art. 9h ust. 8d–8f;
 - **6a)** przyznawanie certyfikatu niezależności;
 - **6b)** kontrolowanie wypełniania przez właściciela sieci przesyłowej oraz operatora systemu przesyłowego gazowego obowiązków określonych w niniejszej ustawie oraz umowie, o której mowa w art. 9h ust. 3 pkt 2, w tym monitorowanie powiązań pomiędzy właścicielem sieci przesyłowej a operatorem systemu przesyłowego gazowego oraz przepływu informacji między nimi;
