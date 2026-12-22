@@ -995,4 +995,3 @@ source: pdf
 #### Rozdział 7 Przepis końcowy
 
 **Art. 72.** Ustawa wchodzi w życie w terminie i na zasadach określonych w ustawie z dnia 6 marca 2018 r. – Przepisy wprowadzające ustawę – Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej (Dz. U. poz. 650).
-

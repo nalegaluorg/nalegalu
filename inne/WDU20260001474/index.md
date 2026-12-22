@@ -3896,5 +3896,3 @@ poz. 473);
 - **3)** art. 39 ust. 1–4, który wchodzi w życie z dniem 1 października 1999 r.;
 - **4)** art. 15 ust. 2, art. 22 ust. 1 pkt 4 i ust. 2, które wchodzą w życie z dniem 1 stycznia 2000 r.;
 - **5)** art. 22 ust. 4, który wchodzi w życie z dniem 1 stycznia 2002 r.
-
-

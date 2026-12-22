@@ -1177,5 +1177,3 @@ source: pdf
 
 - **1)** art. 12 ust. 10–16, art. 72 oraz art. 89, które wchodzą w życie z dniem następującym po dniu ogłoszenia;
 - **2)** art. 95, który wchodzi w życie z dniem 27 marca 2022 r.
-
-

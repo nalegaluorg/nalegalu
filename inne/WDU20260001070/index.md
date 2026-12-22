@@ -3184,5 +3184,3 @@ source: pdf
 - **1)** art. 199–214 i art. 230, które wchodzą w życie z dniem 1 maja 1998 r.;
 - **2)** art. 1–60, art. 92–94, art. 152, art. 157–164, art. 197, art. 215–222 i art. 230a, które wchodzą w życie z dniem 1 sierpnia 1998 r.;
 - **3)** art. 81–85, art. 90, art. 98 i art. 189–190, które wchodzą w życie z dniem 1 marca 1999 r.
-
-

@@ -409,4 +409,3 @@ o stanie wojennym oraz o kompetencjach Naczelnego Dowódcy Sił Zbrojnych i zasa
 - **3)** ustawa z dnia 18 grudnia 1982 r. o szczególnej regulacji prawnej w okresie zawieszenia stanu wojennego (Dz. U. poz. 273 oraz z 1983 r. poz. 297).
 
 **Art. 39.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia .
-

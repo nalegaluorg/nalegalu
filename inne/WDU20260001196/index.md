@@ -266,4 +266,3 @@ source: pdf
 **Art. 32.** Pierwsze sprawozdanie, o którym mowa w art. 23, Pełnomocnik Rządu do Spraw Równego Traktowania przedkłada Radzie Ministrów do dnia 31 marca 2012 r., przy czym pierwszy raport z realizacji Krajowego Programu Działań na rzecz Równego Traktowania – do dnia 31 marca 2013 r.
 
 **Art. 33.** Ustawa wchodzi w życie z dniem 1 stycznia 2011 r.
-

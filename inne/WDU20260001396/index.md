@@ -637,4 +637,3 @@ Art. 12‒14. (pominięte)
 2. Organem właściwym do monitorowania wykorzystania limitu wypłat z tytułu gwarancji oraz spłat rodzinnych jest minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
 
 **Art. 18.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia , z wyjątkiem art. 11 i art. 13–15, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia.
-

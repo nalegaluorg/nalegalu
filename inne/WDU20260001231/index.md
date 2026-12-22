@@ -988,4 +988,3 @@ o publicznym transporcie zbiorowym
 **Art. 89.** (pominięty)
 
 **Art. 90.** Ustawa wchodzi w życie z dniem 1 marca 2011 r., z wyjątkiem art. 46 ust. 1 pkt 1, art. 68 pkt 2 i 3, które wchodzą w życie z dniem 1 stycznia 2026 r.
-

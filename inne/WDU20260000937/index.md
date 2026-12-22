@@ -2829,4 +2829,3 @@ source: pdf
 **Art. 234.** Traci moc ustawa z dnia 6 kwietnia 1990 r. o Urzędzie Ochrony Państwa (Dz. U. z 1999 r. poz. 526, 548 i 1255, z 2000 r. poz. 852 oraz z 2001 r. poz. 877 i 1149).
 
 **Art. 235.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia , z wyjątkiem art. 227 i art. 233, które wchodzą w życie z dniem ogłoszenia.
-

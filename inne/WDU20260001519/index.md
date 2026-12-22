@@ -1218,4 +1218,3 @@ o narodowym zasobie archiwalnym i archiwach
 **Art. 59.** Traci moc dekret z dnia 29 marca 1951 r. o archiwach państwowych (Dz. U. poz. 149 oraz z 1975 r. poz. 91).
 
 **Art. 60.** Ustawa wchodzi w życie z dniem 1 stycznia 1984 r.
-

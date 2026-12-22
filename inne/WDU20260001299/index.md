@@ -1558,4 +1558,3 @@ source: pdf
 - **3)** po trzech kwartałach – co najmniej o 10 % – minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa zobowiązuje Prezesa KZN do stosowania mechanizmu korygującego polegającego na obniżeniu kosztów realizacji zadań przez KZN.
 
 **Art. 141.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia , z wyjątkiem art. 4 ust. 6, art. 17, art. 129, art. 130, art. 132–134 i art. 140, które wchodzą w życie w dniu następującym po dniu ogłoszenia.
-

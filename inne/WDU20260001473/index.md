@@ -3510,4 +3510,3 @@ source: pdf
 **Art. 134.** Z chwilą wejścia w życie ustawy traci moc dekret z dnia 27 grudnia 1974 r. o służbie funkcjonariuszy pożarnictwa (Dz. U. poz. 321, z 1975 r. poz. 106, z 1988 r. poz. 132 oraz z 1990 r. poz. 198), z wyjątkiem art. 32 ust. 1 pkt 6, art. 39 ust. 2 i art. 40, które tracą moc z chwilą utworzenia Państwowej Straży Pożarnej.
 
 **Art. 135.** Ustawa wchodzi w życie z dniem 1 stycznia 1992 r.
-

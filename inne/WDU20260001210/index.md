@@ -605,5 +605,3 @@ o pomocy państwa w oszczędzaniu na cele mieszkaniowe
 - **2)** art. 27, art. 28, art. 33 i art. 34, które wchodzą w życie po upływie 30 dni od dnia ogłoszenia;
 - **3)** art. 29 pkt 14 w zakresie art. 9b ust. 7 i 8 oraz art. 46 ust. 2 i 3, które wchodzą w życie z dniem 1 stycznia 2024 r.;
 - **4)** art. 15 i art. 29 pkt 5 lit. c w zakresie art. 3 ust. 2a, które wchodzą w życie z dniem 1 marca 2024 r.
-
-

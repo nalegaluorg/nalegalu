@@ -1340,5 +1340,3 @@ source: pdf
 
 - **1)** art. 36 i 40, które wchodzą w życie z dniem 31 grudnia 2003 r.;
 - **2)** art. 6 ust. 2, który wchodzi w życie z dniem 1 września 2006 r.
-
-

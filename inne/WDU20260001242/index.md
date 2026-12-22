@@ -863,4 +863,3 @@ o społecznych formach rozwoju mieszkalnictwa
 **Art. 43.** Traci moc ustawa z dnia 3 lipca 1947 r. o popieraniu budownictwa (Dz. U. poz. 270 i 467, z 1951 r. poz. 75 i 110 oraz z 1952 r. poz. 108).
 
 **Art. 44.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia , z wyjątkiem przepisów art. 35, 38 i 39, które wchodzą w życie z dniem 1 stycznia 1996 r.
-

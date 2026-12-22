@@ -1892,4 +1892,3 @@ o zawodzie ratownika medycznego oraz samorządzie ratowników medycznych
 **Art. 233.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 11b ust. 12 i 13 ustawy zmienianej w art. 207 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 72 i art. 73 ustawy, jednak niedłużej niż przez 12 miesięcy od dnia wejścia w życie ustawy.
 
 **Art. 234.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia , z wyjątkiem art. 217 oraz art. 227–232, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia.
-

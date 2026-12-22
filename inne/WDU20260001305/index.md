@@ -1683,4 +1683,3 @@ poz. 182, 1828 i 1847), od dnia 1 stycznia 2026 r.
 - **3)** ustawa z dnia 17 grudnia 1977 r. o szelfie kontynentalnym Polskiej Rzeczypospolitej Ludowej (Dz. U. poz. 164 oraz z 1989 r. poz. 192).
 
 **Art. 71.** Ustawa wchodzi w życie z dniem 1 lipca 1991 r.
-

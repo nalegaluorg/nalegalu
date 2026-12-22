@@ -1014,4 +1014,3 @@ source: pdf
 4. Minister właściwy do spraw turystyki monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
 
 **Art. 76.** Ustawa wchodzi w życie z dniem 1 lipca 2018 r.
-

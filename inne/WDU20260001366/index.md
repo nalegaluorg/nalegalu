@@ -2311,4 +2311,3 @@ source: pdf
 2. Do spraw wszczętych i niezakończonych na podstawie ustawy, o której mowa w ust. 1, w tym do umów i postępowań sądowych, stosuje się przepisy dotychczasowe.
 
 **Art. 56.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia , z wyjątkiem art. 38, 39 i 44–50, które wchodzą w życie z dniem 1 stycznia 2007 r.
-

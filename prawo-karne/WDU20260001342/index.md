@@ -3412,5 +3412,3 @@ source: pdf
 § 1. Żołnierz, który samowolnie rozporządza przedmiotem swojego wyposażenia, w szczególności przedmiot taki zbywa, zastawia lub go użycza innej osobie, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2.
 
 § 2. Ściganie następuje na wniosek dowódcy jednostki.
-
-

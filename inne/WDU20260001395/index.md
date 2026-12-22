@@ -734,5 +734,3 @@ source: pdf
 - **6)** jeżeli dotyczy pełnomocnictwa ogólnego w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. )
 - **7)** jeżeli pełnomocnictwo udzielane jest do złożenia lub zmiany zgłoszenia rejestracyjnego uproszczonego lub zgłoszenia o zaprzestaniu wykonywania czynności jako pośredniczący podmiot olejowy lub zużywający podmiot olejowy w rozumieniu ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym
 - **8)** jeżeli dotyczy pełnomocnictwa szczególnego w rozumieniu ustawy z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r. poz. 1753 oraz z 2026 r. poz. 1206).
-
-

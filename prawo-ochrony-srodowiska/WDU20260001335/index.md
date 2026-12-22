@@ -8695,5 +8695,3 @@ source: pdf
 - **2)** art. 532 ust. 5 i 6, które wchodzą w życie z dniem 31 grudnia 2017 r.;
 - **3)** art. 524, który wchodzi w życie z dniem 1 stycznia 2019 r.; 4) (uchylony) [5) art. 36 ust. 1–3 oraz 6 i 7 oraz art. 303 ust. 1 i 4, które wchodzą w życie z dniem 1 stycznia 2027 r.]
 - **5)** art. 36 ust. 1–3 oraz 6 i 7 oraz art. 303 ust. 1 i 4, które wchodzą w życie z dniem 1 stycznia 2030 r.
-
-

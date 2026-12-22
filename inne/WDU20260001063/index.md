@@ -637,4 +637,3 @@ o inwestycjach w zakresie budowy portów zewnętrznych
 3. Umarza się wszczęte i niezakończone przed dniem wejścia w życie niniejszej ustawy decyzją ostateczną postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla inwestycji w zakresie budowy portu zewnętrznego, jeżeli zmiana decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego lub decyzji, o której mowa w art. 16 ust. 1, nie powoduje zmian, o których mowa w art. 72 ust. 2 pkt 1c ustawy zmienianej w art. 41 .
 
 **Art. 43.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

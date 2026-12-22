@@ -1285,5 +1285,3 @@ poz. 1881).
 - **9)** art. 55:
     - **a)** pkt 1 w zakresie dodawanego art. 65l ust. 4 pkt 3, który wchodzi w życie z dniem 1 lipca 2019 r.,
     - **b)** pkt 2, który wchodzi w życie z dniem 1 stycznia 2020 r.
-
-

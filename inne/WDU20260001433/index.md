@@ -2651,4 +2651,3 @@ source: pdf
 **Art. 133.** Sekretarz stanu pełniący funkcję Pełnomocnika, o którym mowa w rozporządzeniu Rady Ministrów z dnia 27 kwietnia 2017 r. w sprawie ustanowienia Pełnomocnika Rządu do spraw Centralnego Portu Komunikacyjnego dla Rzeczypospolitej Polskiej (Dz. U. poz. 874 oraz z 2018 r. poz. 269) staje się Pełnomocnikiem.
 
 **Art. 134.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

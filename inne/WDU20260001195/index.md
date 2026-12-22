@@ -172,4 +172,3 @@ o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przycz
 **Art. 29.** Traci moc ustawa z dnia 28 grudnia 1989 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn dotyczących zakładu pracy (Dz. U. z 2002 r. poz. 980, 1146 i 1679 oraz z 2003 r. poz. 844).
 
 **Art. 30.** Ustawa wchodzi w życie z dniem 1 stycznia 2004 r., z wyjątkiem art. 15, który wchodzi w życie z dniem 1 lipca 2003 r.
-

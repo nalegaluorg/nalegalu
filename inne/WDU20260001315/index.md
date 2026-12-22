@@ -3648,5 +3648,3 @@ poz. 426);
 - **21)** Wielkopolski Park Narodowy z siedzibą w Jeziorach;
 - **22)** Wigierski Park Narodowy z siedzibą w Krzywem;
 - **23)** Woliński Park Narodowy z siedzibą w Międzyzdrojach.
-
-

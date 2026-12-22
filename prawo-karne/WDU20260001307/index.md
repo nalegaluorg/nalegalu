@@ -4352,4 +4352,3 @@ source: pdf
 **Art. 258.** Jeżeli do któregokolwiek z przedmiotów unormowanych w niniejszym kodeksie przewidziane jest wydanie przepisów wykonawczych, do czasu ich wydania zachowują moc przepisy dotychczasowe, jeżeli nie są sprzeczne z przepisami niniejszego kodeksu.
 
 **Art. 259.** Ustawa wchodzi w życie z dniem 1 września 1998 r., z tym że przepisy art. 251–254 obowiązują niedłużej niż przez 10 lat od dnia jej wejścia w życie.
-

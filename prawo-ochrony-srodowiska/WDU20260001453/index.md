@@ -6865,4 +6865,3 @@ source: pdf
 ## TYTUŁ IX Przepis końcowy
 
 **Art. 442.** Ustawa wchodzi w życie w terminie i na zasadach określonych w odrębnej ustawie. Załącznik do ustawy z dnia 27 kwietnia 2001 r. (Dz. U. z 2026 r. poz. 1453) STREFY, W KTÓRYCH DOKONUJE SIĘ OCENY JAKOŚCI POWIETRZA, ORAZ ICH NAZWY, KODY I OBSZARY
-

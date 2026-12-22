@@ -5435,4 +5435,3 @@ source: pdf
 ### DZIAŁ IX Przepis końcowy
 
 **Art. 279.** Ustawa wchodzi w życie w terminie i na zasadach określonych w ustawie z dnia 16 listopada 2016 r. – Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej (Dz. U. poz. 1948, z późn. zm. ).
-

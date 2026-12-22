@@ -1540,4 +1540,3 @@ o bezpieczeństwie żywności i żywienia
 - **2)** ustawa z dnia 6 września 2001 r. o materiałach i wyrobach przeznaczonych do kontaktu z żywnością (Dz. U. poz. 1408, z 2003 r. poz. 1662, z 2004 r. poz. 1808 oraz z 2005 r. poz. 1480).
 
 **Art. 128.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia .
-

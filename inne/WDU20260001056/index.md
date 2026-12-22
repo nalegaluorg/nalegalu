@@ -448,5 +448,3 @@ z 2024 r. poz. 1661), z uwzględnieniem stanu prawnego na dzień 29 lipca 2026 r
 - **5)** art. 18, art. 19 pkt 1 i art. 21, które wchodzą w życie z dniem następującym po dniu ogłoszenia;
 - **6)** art. 19 pkt 2 i 3, które wchodzą w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 1 października 2022 r.;
 - **7)** art. 20, który wchodzi w życie z dniem 1 stycznia 2023 r.
-
-

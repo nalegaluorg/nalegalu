@@ -1346,4 +1346,3 @@ source: pdf
 **Art. 63a.** Środki wypłacone z tytułu rekompensat dla przedsiębiorstw energetycznych, o których mowa w art. 3 ust. 1 i 2, świadczenia wyrównawcze dla sprzedawców ciepła, o których mowa w art. 15a ust. 1, oraz wyrównania dla przedsiębiorstw energetycznych, o których mowa w art. 3a ust. 1 i 3 oraz art. 3b ust. 1 i 2, i sprzedawców ciepła, o których mowa w art. 12c ust. 10, zalicza się do kategorii drugiej należności podlegających zaspokojeniu z funduszów masy upadłości, o której mowa w art. 342 ust. 1 pkt 2 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913).
 
 **Art. 64.** Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia .
-

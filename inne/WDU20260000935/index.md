@@ -1904,5 +1904,3 @@ source: pdf
 
 - **1)** art. 79, który wchodzi w życie z dniem ogłoszenia;
 - **2)** art. 25 pkt 1 lit. c i pkt 3 lit. a, art. 27–30, art. 33 pkt 1 i 5–10, art. 34, art. 35 pkt 1, 2 i 4–7, art. 41 pkt 1, art. 42, art. 45, art. 47, art. 49, art. 50 pkt 2 i art. 51, które wchodzą w życie z dniem 1 stycznia 2008 r.
-
-

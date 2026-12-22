@@ -4686,4 +4686,3 @@ poz. 739), które stanowią: „Art. 2. 1. Minister właściwy do spraw finansó
 **Art. 173.** (uchylony)
 
 **Art. 174.** Rada Ministrów może, w drodze rozporządzenia, rozciągnąć stosowanie w całości lub w części przepisów działu II rozdziału 6 w zakresie przechowywania, oszacowania i sprzedaży zajętych ruchomości na określone ruchomości, które stały się własnością Skarbu Państwa albo powiatu na podstawie przepisów o likwidacji mienia, o przepadku mienia, z tytułu spadków lub z innych tytułów albo gdy Skarb Państwa na podstawie szczególnych przepisów jest upoważniony do sprzedaży cudzej ruchomości. Rozporządzenie to w szczególności określi przypadki, w których może nastąpić nieodpłatne przekazanie ruchomości przez Skarb Państwa albo powiat lub ich niszczenie, a także sposób rozliczania wydatków związanych z przechowywaniem lub sprzedażą ruchomości niestanowiących własności Skarbu Państwa.
-

@@ -1066,5 +1066,3 @@ o giełdach towarowych
 
 - **1)** art. 26 ust. 2, który wchodzi w życie po upływie 18 miesięcy od dnia ogłoszenia;
 - **2)** art. 29, który wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.
-
-

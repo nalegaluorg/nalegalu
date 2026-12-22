@@ -1413,5 +1413,3 @@ do dnia 30 kwietnia 2004 r.
 - **2)** art. 69 pkt 10, który wchodzi w życie z dniem 31 grudnia 2000 r.;
 - **3)** art. 69 pkt 9 i pkt 21 oraz art. 74, które wchodzą w życie z dniem 1 stycznia 2001 r.;
 - **4)** art. 71, który wchodzi w życie w terminie, o którym mowa w art. 8 ust. 3, jednak niewcześniej niż dnia 2 stycznia 2001 r.
-
-

@@ -1364,5 +1364,3 @@ Kodeks postępowania w sprawach o wykroczenia
 § 1. Do kosztów postępowania stosuje się odpowiednio przepisy art. 616, art. 618 § 1 i 3, art. 618a–618l, art. 623, art. 624 § 1, art. 625, art. 626, art. 630, art. 632a–635, art. 636 § 1 i 2, art. 637–639 i art. 641 Kodeksu postępowania karnego, przy czym wydatkami są także wydatki Skarbu Państwa i jednostki samorządu terytorialnego ponoszone w toku czynności wyjaśniających.
 
 § 2. Rodzaje i wysokość opłat oraz zasady i tryb ich wymierzania określa odrębna ustawa.
-
-

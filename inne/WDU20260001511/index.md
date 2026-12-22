@@ -335,4 +335,3 @@ o Państwowym Instytucie Medycznym Ministerstwa Spraw Wewnętrznych i Administra
 **Art. 32a.** Instytutowi przysługują uprawnienia podmiotu posiadającego kategorię naukową B+, o której mowa w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, w dyscyplinach naukowych nauki medyczne i nauki o zdrowiu, niedłużej jednak niż do zakończenia pierwszej po utworzeniu Instytutu ewaluacji jakości działalności naukowej.
 
 **Art. 33.** Ustawa wchodzi w życie z dniem 1 stycznia 2023 r.
-

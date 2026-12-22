@@ -583,4 +583,3 @@ source: pdf
 **Art. 19a.** Przepis art. 14a traci moc z dniem określonym w decyzji Rady dotyczącej pełnego stosowania dorobku Schengen w Rzeczypospolitej Polskiej .
 
 **Art. 20.** Ustawa wchodzi w życie z dniem ogłoszenia .
-

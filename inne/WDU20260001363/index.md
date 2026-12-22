@@ -270,4 +270,3 @@ o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cy
 3. W przypadku gdy wysokość wydatków, o których mowa w ust. 1, po trzech kwartałach wyniesie łącznie więcej niż 75 % limitu przewidzianego na dany rok, wysokość wydatków w czwartym kwartale obniża się o kwotę przekroczenia, określając zakres ograniczeń dla poszczególnych zadań realizowanych na podstawie ustawy.
 
 **Art. 28.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia , z wyjątkiem art. 22, który wchodzi w życie z dniem następującym po dniu ogłoszenia.
-

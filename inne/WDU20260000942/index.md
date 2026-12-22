@@ -906,4 +906,3 @@ o Agencji Restrukturyzacji i Modernizacji Rolnictwa
 **Art. 47.** Traci moc ustawa z dnia 29 grudnia 1993 r. o utworzeniu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2005 r. poz. 264, z późn. zm. ).
 
 **Art. 48.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

@@ -843,4 +843,3 @@ o działach administracji rządowej
 2. Pozostają w mocy przepisy ustawy z dnia 14 grudnia 1995 r. o urzędzie Ministra Obrony Narodowej (Dz. U. z 2025 r. poz. 445).
 
 **Art. 97.** Ustawa wchodzi w życie z dniem 1 kwietnia 1999 r.
-

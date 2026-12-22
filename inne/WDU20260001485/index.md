@@ -990,4 +990,3 @@ source: pdf
 **Art. 43.** Traci moc rozporządzenie Prezydenta Rzeczypospolitej z dnia 22 marca 1928 r. o ochronie zwierząt (Dz. U. z 1932 r. poz. 417, z 1969 r. poz. 95, z 1971 r. poz. 115 oraz z 1997 r. poz. 554).
 
 **Art. 44.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia , z tym że przepis art. 12 ust. 4 oraz art. 34 ust. 3 w zakresie wykonywania uboju przez przyuczonego ubojowca wchodzi w życie z dniem 1 stycznia 1999 r.
-

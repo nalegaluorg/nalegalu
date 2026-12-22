@@ -5399,4 +5399,3 @@ poz. 1823);
 **Art. 273.** Traci moc ustawa z dnia 26 kwietnia 1996 r. o Służbie Więziennej (Dz. U. z 2002 r. poz. 1761, z późn. zm. ).
 
 **Art. 274.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia .
-

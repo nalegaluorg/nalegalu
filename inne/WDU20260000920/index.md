@@ -1241,5 +1241,3 @@ poz. 1847), które stanowią: „Art. 11. 1. W sprawach wszczętych i niezakońc
 
 - **b)** wskaźnik kosztu przedsięwzięcia, jeśli wskaźnik ten jest niemniejszy od 0,5 i niewiększy od 0,7,
 - **c)** 0,7, jeśli wskaźnik kosztu przedsięwzięcia jest większy od 0,7;
-
-

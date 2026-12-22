@@ -1447,5 +1447,3 @@ Kodeks wykroczeń
 - **1)** z polowaniem,
 - **2)** ze szkoleniem psów będących zwierzętami wykorzystywanymi do celów specjalnych w rozumieniu art. 4 pkt 20 ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005), albo ich udziałem w akcji ratowniczej, w działaniach poszukiwawczych lub w działaniach związanych z ochroną granicy państwowej lub zapewnieniem bezpieczeństwa i porządku publicznego,
 - **3)** ze szkoleniem psów ratowniczych albo ich udziałem w akcji ratowniczej prowadzonej przez podmioty uprawnione do wykonywania ratownictwa na podstawie przepisów odrębnych, podlega karze grzywny albo karze nagany.
-
-

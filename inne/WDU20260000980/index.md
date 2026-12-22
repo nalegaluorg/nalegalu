@@ -3739,4 +3739,3 @@ o wspieraniu rodziny i systemie pieczy zastępczej Dla dobra dzieci, które potr
 **Art. 250.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 , zachowują moc do dnia wejścia w życie aktów wykonawczych wydanych na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 251.** Ustawa wchodzi w życie z dniem 1 stycznia 2012 r., z wyjątkiem art. 77 ust. 1, który wchodzi w życie z dniem 1 stycznia 2015 r., i art. 241, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

@@ -417,4 +417,3 @@ o zakładach leczniczych dla zwierząt
 **Art. 34.** Traci moc ustawa z dnia 1 lipca 1949 r. o zakładach leczniczych dla zwierząt (Dz. U. poz. 297, z 1988 r. poz. 324, z 1990 r. poz. 198, z 1998 r. poz. 668 oraz z 2003 r. poz. 450).
 
 **Art. 35.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

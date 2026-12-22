@@ -2079,4 +2079,3 @@ o rynku mocy
 4. W przypadku gdy wielkość wydatków w poszczególnych miesiącach jest zgodna z planem finansowym, przepisu ust. 3 nie stosuje się.
 
 **Art. 107.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-

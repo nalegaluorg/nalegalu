@@ -269,4 +269,3 @@ poz. 677), z uwzględnieniem stanu prawnego na dzień 7 lipca 2026 r. oraz zmian
 **Art. 21–23.** (pominięte)
 
 **Art. 24.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia .
-

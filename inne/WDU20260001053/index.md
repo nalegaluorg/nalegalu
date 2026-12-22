@@ -349,4 +349,3 @@ o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powod
 **Art. 17–21.** (pominięte)
 
 **Art. 22.** Ustawa wchodzi w życie z dniem 31 sierpnia 2015 r.
-

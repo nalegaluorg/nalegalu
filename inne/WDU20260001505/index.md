@@ -1182,5 +1182,3 @@ poz. 176);
 
 - **1)** przepisów art. 6, art. 19 ust. 4, art. 48, art. 54, art. 83 i art. 87, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia ;
 - **2)** przepisów art. 85, które wchodzą w życie z dniem 1 stycznia 1998 r.
-
-

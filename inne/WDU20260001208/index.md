@@ -640,5 +640,3 @@ o dokumentach publicznych
 - **4)** art. 17 ust. 2 i art. 22–33, które wchodzą w życie z dniem 1 sierpnia 2019 r.;
 - **5)** art. 42, który wchodzi w życie po upływie 24 miesięcy od dnia ogłoszenia;
 - **6)** art. 67, który wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia.
-
-

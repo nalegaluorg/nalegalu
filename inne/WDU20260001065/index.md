@@ -1634,4 +1634,3 @@ o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z t
 **Art. 104.** Traci moc ustawa z dnia 27 lipca 2002 r. o zasadach i warunkach wjazdu i pobytu obywateli państw członkowskich Unii Europejskiej oraz członków ich rodzin na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 1180, z 2003 r. poz. 1175, z 2004 r. poz. 959 i 1808 oraz z 2005 r. poz. 757).
 
 **Art. 105.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia , z wyjątkiem art. 94 pkt 2 i 3 oraz art. 96, które wchodzą w życie z dniem 1 stycznia 2007 r.
-

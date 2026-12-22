@@ -777,4 +777,3 @@ poz. 1792), który stanowi: „Art. 19. Ustawa wchodzi w życie po upływie 14 d
 **Art. 127.** Do czasu wydania przepisów wykonawczych na podstawie niniejszej ustawy obowiązują przepisy dotychczasowe, jeżeli nie są sprzeczne z przepisami tej ustawy.
 
 **Art. 128.** Ustawa wchodzi w życie z dniem 1 stycznia 1983 r.
-

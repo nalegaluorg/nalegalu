@@ -772,4 +772,3 @@ source: pdf
 **Art. 54.** (pominięty)
 
 **Art. 55.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia .
-
