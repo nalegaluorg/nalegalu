@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo budowlane**.
 
-Łącznie: **43** aktów
+Łącznie: **44** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001161](WDU20260001161/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o samorządach zawodowych ar | Ustawa | obowiązujący |  |
 | [WDU20260000781](WDU20260000781/index.md) | Ustawa z dnia 30 kwietnia 2026 r. o zmianie ustawy o planowaniu i zagospoda | Ustawa | obowiązujący |  |
 | [WDU20260000524](WDU20260000524/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000226](WDU20260000226/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 lutego 2026 r. w sp | Rozporządzenie | obowiązujący |  |

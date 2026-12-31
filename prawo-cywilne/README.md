@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo cywilne**.
 
-Łącznie: **138** aktów
+Łącznie: **139** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001046](WDU20260001046/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Kodeks pracy oraz ustaw | Ustawa | obowiązujący |  |
 | [WDU20260000795](WDU20260000795/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000468](WDU20260000468/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000236](WDU20260000236/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 lutego 20 | Obwieszczenie | obowiązujący |  |

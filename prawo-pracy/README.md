@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo pracy**.
 
-Łącznie: **62** aktów
+Łącznie: **63** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001340](WDU20260001340/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o związkach zawodowych or | Ustawa | obowiązujący |  |
 | [WDU20260000549](WDU20260000549/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000025](WDU20260000025/index.md) | Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Kodeks pracy oraz ustawy | Ustawa | obowiązujący |  |
 | [WDU20250001423](WDU20250001423/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy - Kodeks pracy oraz niek | Ustawa | obowiązujący |  |

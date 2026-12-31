@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo karne**.
 
-Łącznie: **159** aktów
+Łącznie: **160** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001600](WDU20260001600/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Kodeks postępowania | Ustawa | obowiązujący |  |
 | [WDU20260000902](WDU20260000902/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks karny | Ustawa | obowiązujący |  |
 | [WDU20260000901](WDU20260000901/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy - Kodeks postępowania kar | Ustawa | obowiązujący |  |
 | [WDU20260000882](WDU20260000882/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks postępowania karneg | Ustawa | obowiązujący |  |
