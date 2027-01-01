@@ -44,7 +44,9 @@ Claude sam otworzy Kodeks cywilny, znajdzie art. 415, sprawdzi orzecznictwo i pr
 
 ## Aktualizacja danych
 
-**31 grudnia 2026 r. · Aktualizacja częściowa** — nowe akty (159) i dwie zaktualizowane ustawy. Liczba aktów w repozytorium wynosi teraz 20437.
+**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Baza zawiera 20 491 aktów. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
+
+**31 grudnia 2026 r. · Aktualizacja częściowa** — nowe akty (159) i dwie zaktualizowane ustawy. Liczba aktów w repozytorium wynosiła po tej partii 20 437.
 
 [Wykaz pozycji do sprawdzenia w ELI](WERYFIKACJA-2026-12-31.csv) obejmuje pominięte pozycje z tej partii i wcześniejsze wersje, w tym 347 aktów ze statusem wskazującym na uchylenie lub wygaśnięcie. Samo odnotowanie zmiany w ELI może dotyczyć wyłącznie metadanych. Przed użyciem sprawdź status aktu i termin wejścia w życie konkretnego przepisu w źródle.
 
@@ -73,13 +75,13 @@ Raporty zbiorcze, statystyki i wyniki testów poniżej dotyczą poprzedniego pe�
 | [Prawo karne](prawo-karne/README.md) | 160 | [Pełna lista aktów →](prawo-karne/README.md) (53 z orzecznictwem) |
 | [Prawo konstytucyjne](prawo-konstytucyjne/README.md) | 2 | [Pełna lista aktów →](prawo-konstytucyjne/README.md) |
 | [Prawo morskie](prawo-morskie/README.md) | 7 | [Pełna lista aktów →](prawo-morskie/README.md) (2 z orzecznictwem) |
-| [Prawo ochrony środowiska](prawo-ochrony-srodowiska/README.md) | 64 | [Pełna lista aktów →](prawo-ochrony-srodowiska/README.md) (9 z orzecznictwem) |
-| [Prawo podatkowe](prawo-podatkowe/README.md) | 198 | [Pełna lista aktów →](prawo-podatkowe/README.md) (32 z orzecznictwem) |
+| [Prawo ochrony środowiska](prawo-ochrony-srodowiska/README.md) | 65 | [Pełna lista aktów →](prawo-ochrony-srodowiska/README.md) (9 z orzecznictwem) |
+| [Prawo podatkowe](prawo-podatkowe/README.md) | 202 | [Pełna lista aktów →](prawo-podatkowe/README.md) (32 z orzecznictwem) |
 | [Prawo pracy](prawo-pracy/README.md) | 63 | [Pełna lista aktów →](prawo-pracy/README.md) (26 z orzecznictwem) |
 | [Prawo telekomunikacyjne](prawo-telekomunikacyjne/README.md) | 6 | [Pełna lista aktów →](prawo-telekomunikacyjne/README.md) (2 z orzecznictwem) |
 | [Prawo upadłościowe](prawo-upadlosciowe/README.md) | 15 | [Pełna lista aktów →](prawo-upadlosciowe/README.md) (3 z orzecznictwem) |
 | [Prawo zamówień publicznych](prawo-zamowien/README.md) | 17 | [Pełna lista aktów →](prawo-zamowien/README.md) (7 z orzecznictwem) |
-| [Inne](inne/README.md) | 19562 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
+| [Inne](inne/README.md) | 19611 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
 
 ## Bramka jakości
 
@@ -140,4 +142,4 @@ Repozytorium zawiera obowiązujące akty prawne z Dziennika Ustaw (teksty jednol
 
 Treść aktów prawnych jest wyłączona spod ochrony prawa autorskiego na mocy art. 4 ustawy o prawie autorskim i prawach pokrewnych. Struktura i metadane: [CC0 1.0 — Public Domain](LICENSE).
 
-*Liczba aktów w bazie wynosi 20437 • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-07-13*
+*Liczba aktów w bazie wynosi 20491 • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-07-13*

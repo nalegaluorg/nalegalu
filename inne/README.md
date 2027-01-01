@@ -2,26 +2,66 @@
 
 Akty prawne z dziedziny: **Inne**.
 
-Łącznie: **19562** aktów
+Łącznie: **19611** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001816](WDU20260001816/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 23 grud | Rozporządzenie | obowiązujący |  |
+| [WDU20260001809](WDU20260001809/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 22 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001808](WDU20260001808/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260001803](WDU20260001803/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001802](WDU20260001802/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001801](WDU20260001801/index.md) | Ustawa z dnia 3 grudnia 2026 r. o zmianie ustawy o przeciwdziałaniu praniu  | Ustawa | obowiązujący |  |
+| [WDU20260001800](WDU20260001800/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 22 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001799](WDU20260001799/index.md) | Ustawa z dnia 4 grudnia 2026 r. zmieniająca ustawę o zmianie ustawy o ochro | Ustawa | obowiązujący |  |
+| [WDU20260001798](WDU20260001798/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 22 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001795](WDU20260001795/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 21 grudnia 2026  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001792](WDU20260001792/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001790](WDU20260001790/index.md) | Ustawa z dnia 3 grudnia 2026 r. o zmianie ustawy o rachunkowości oraz niekt | Ustawa | obowiązujący |  |
 | [WDU20260001789](WDU20260001789/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2026 r. w sprawie karty p | Rozporządzenie | obowiązujący |  |
+| [WDU20260001788](WDU20260001788/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 22 grudnia 2026 | Rozporządzenie | obowiązujący |  |
 | [WDU20260001783](WDU20260001783/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2026 r. w sprawie zmiany  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001771](WDU20260001771/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001766](WDU20260001766/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 grudnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001765](WDU20260001765/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001764](WDU20260001764/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001759](WDU20260001759/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001757](WDU20260001757/index.md) | Rozporządzenie Ministra Energii z dnia 10 grudnia 2026 r. w sprawie szczegó | Rozporządzenie | obowiązujący |  |
+| [WDU20260001756](WDU20260001756/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001751](WDU20260001751/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001749](WDU20260001749/index.md) | Rozporządzenie Rady Ministrów z dnia 15 grudnia 2026 r. w sprawie Narodoweg | Rozporządzenie | obowiązujący |  |
+| [WDU20260001747](WDU20260001747/index.md) | Ustawa z dnia 6 listopada 2026 r. o szczególnych rozwiązaniach służących re | Ustawa | obowiązujący |  |
 | [WDU20260001743](WDU20260001743/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001728](WDU20260001728/index.md) | Ustawa z dnia 6 listopada 2026 r. zmieniająca ustawę o zmianie ustawy - Pra | Ustawa | obowiązujący |  |
+| [WDU20260001721](WDU20260001721/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001719](WDU20260001719/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001710](WDU20260001710/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001706](WDU20260001706/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001700](WDU20260001700/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 grudnia 2 | Rozporządzenie | obowiązujący |  |
 | [WDU20260001697](WDU20260001697/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001693](WDU20260001693/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001692](WDU20260001692/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001691](WDU20260001691/index.md) | Rozporządzenie Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001689](WDU20260001689/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001685](WDU20260001685/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001682](WDU20260001682/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001681](WDU20260001681/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001672](WDU20260001672/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 9 grudnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
 | [WDU20260001671](WDU20260001671/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001670](WDU20260001670/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 4 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001668](WDU20260001668/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o ubezpieczeniach gw | Ustawa | obowiązujący |  |
+| [WDU20260001667](WDU20260001667/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001666](WDU20260001666/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001662](WDU20260001662/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001661](WDU20260001661/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001659](WDU20260001659/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001653](WDU20260001653/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260001642](WDU20260001642/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001641](WDU20260001641/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001640](WDU20260001640/index.md) | Rozporządzenie Ministra Zdrowia z dnia 30 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001638](WDU20260001638/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001637](WDU20260001637/index.md) | Rozporządzenie Rady Ministrów z dnia 25 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001630](WDU20260001630/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20260001626](WDU20260001626/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
 | [WDU20260001625](WDU20260001625/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001622](WDU20260001622/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
@@ -31,11 +71,15 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001614](WDU20260001614/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001613](WDU20260001613/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260001606](WDU20260001606/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001590](WDU20260001590/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o służbie zagraniczn | Ustawa | obowiązujący |  |
 | [WDU20260001588](WDU20260001588/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001587](WDU20260001587/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001580](WDU20260001580/index.md) | Rozporządzenie Rady Ministrów z dnia 26 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001578](WDU20260001578/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001576](WDU20260001576/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20260001572](WDU20260001572/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 listopada 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001571](WDU20260001571/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001569](WDU20260001569/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20260001567](WDU20260001567/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. w sprawie świad | Rozporządzenie | obowiązujący |  |
 | [WDU20260001559](WDU20260001559/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001555](WDU20260001555/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
@@ -46,14 +90,17 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001523](WDU20260001523/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 listopada 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20260001521](WDU20260001521/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. w sprawie zapot | Rozporządzenie | obowiązujący |  |
 | [WDU20260001518](WDU20260001518/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Prawo farmaceutycz | Ustawa | obowiązujący |  |
+| [WDU20260001516](WDU20260001516/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001508](WDU20260001508/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20260001493](WDU20260001493/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 listopada 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001491](WDU20260001491/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001489](WDU20260001489/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 10 listopada 2026 r. w sprawie st | Rozporządzenie | obowiązujący |  |
 | [WDU20260001481](WDU20260001481/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20260001480](WDU20260001480/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 listopa | Rozporządzenie | obowiązujący |  |
 | [WDU20260001470](WDU20260001470/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
 | [WDU20260001451](WDU20260001451/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001449](WDU20260001449/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001448](WDU20260001448/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001443](WDU20260001443/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 października 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001437](WDU20260001437/index.md) | Rozporządzenie Rady Ministrów z dnia 23 października 2026 r. w sprawie plan | Rozporządzenie | obowiązujący |  |
 | [WDU20260001434](WDU20260001434/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -64,9 +111,11 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001414](WDU20260001414/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 października 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001408](WDU20260001408/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001406](WDU20260001406/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001403](WDU20260001403/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001402](WDU20260001402/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026 | Rozporządzenie | obowiązujący |  |
 | [WDU20260001394](WDU20260001394/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001384](WDU20260001384/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001373](WDU20260001373/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001365](WDU20260001365/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20260001357](WDU20260001357/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 9 października 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001356](WDU20260001356/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 października 2026 | Rozporządzenie | obowiązujący |  |

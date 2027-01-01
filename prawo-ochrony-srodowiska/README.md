@@ -2,10 +2,11 @@
 
 Akty prawne z dziedziny: **Prawo ochrony środowiska**.
 
-Łącznie: **64** aktów
+Łącznie: **65** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001156](WDU20260001156/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy - Prawo wodne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260001033](WDU20260001033/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Prawo wodne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000445](WDU20260000445/index.md) | Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o zmianie ustawy o szczegó | Ustawa | obowiązujący |  |
 | [WDU20250001812](WDU20250001812/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Prawo ochrony środowis | Ustawa | obowiązujący |  |
