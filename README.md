@@ -4,6 +4,15 @@ Polskie prawo w formacie Markdown — akty prawne z Dziennika Ustaw oraz powiąz
 
 Więcej informacji: [nalegalu.org](https://nalegalu.org)
 
+## Aktualizacja danych
+
+<!-- Przy każdej publikacji przyrostowej zaktualizuj datę i sumę aktów ze wszystkich dziedzin w poniższej tabeli. -->
+| Opublikowane akty | Ostatnia aktualizacja przyrostowa | Ostatni pełny przebieg |
+|---:|:---:|:---:|
+| **20 522** | 2027-01-01 | [2026-07-13](#statystyki-pełnego-przebiegu) |
+
+[Szczegóły aktualizacji](#historia-aktualizacji) · [Akty według dziedzin](#dziedziny-prawa)
+
 ## Najczęściej cytowane akty prawne
 
 Akty z największą liczbą powiązanych orzeczeń sądowych:
@@ -42,9 +51,9 @@ w świetle najnowszego orzecznictwa SN? Podaj sygnatury z bazy.
 
 Claude sam otworzy Kodeks cywilny, znajdzie art. 415, sprawdzi orzecznictwo i przygotuje analizę z konkretnymi sygnaturami.
 
-## Aktualizacja danych
+## Historia aktualizacji
 
-**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.md) z 6 listopada 2026 r. Dodano też 30 wcześniej odłożonych aktów po porównaniu ich treści z PDF-ami Sejmu. Baza zawiera 20 522 akty. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
+**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.md) z 6 listopada 2026 r. Dodano też 30 wcześniej odłożonych aktów po porównaniu ich treści z PDF-ami Sejmu. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
 
 **31 grudnia 2026 r. · Aktualizacja częściowa** — nowe akty (159) i dwie zaktualizowane ustawy. Liczba aktów w repozytorium wynosiła po tej partii 20 437.
 
@@ -102,20 +111,22 @@ Każdy akt przed publikacją przechodzi automatyczną kontrolę jakości. Dokume
 | Znacznik daty | Stopka z datą (np. `05/21/99`) na osobnej linii | dowolne wystąpienie |
 | Powtórzenia | Ta sama linia (> 20 znaków) powtarza się wielokrotnie — prawdopodobnie nagłówek/stopka PDF | > 20 powtórzeń |
 
-## Testy
+## Testy pełnego przebiegu z 13 lipca 2026 r.
 
 **PASSED** — 422 tests — 422 passed, 0 failed, 0 errors, 33 skipped
 
-Ostatni przebieg: 2026-07-13 13:24 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESULTS.md).
+[Raport z 13 lipca 2026 r., godz. 13:24 UTC](TEST_RESULTS.md)
 
 <!-- STATS:START -->
-## Statystyki z 13 lipca 2026 r.
+## Statystyki pełnego przebiegu
+
+Dane i wykres obejmują okres do 13 lipca 2026 r. [Bieżąca liczba aktów i daty aktualizacji](#aktualizacja-danych).
 
 ![Wzrost bazy aktów](docs/growth.svg)
 
 | | Wartość |
 |---|---:|
-| Opublikowane akty | **20,278** |
+| Akty opublikowane do 13 lipca 2026 r. | **20 278** |
 | Odrzucone (jakość) | 6,118 |
 | Artykuły | 201,529 |
 | Znaki treści | 596.9M |
@@ -131,7 +142,6 @@ Ostatni przebieg: 2026-07-13 13:24 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESU
 
 *Od 2026-05-18: +6,957 aktów*
 
-*Ostatnia aktualizacja: 2026-07-13*
 <!-- STATS:END -->
 
 ## Zakres i ograniczenia
@@ -142,4 +152,4 @@ Repozytorium zawiera obowiązujące akty prawne z Dziennika Ustaw (teksty jednol
 
 Treść aktów prawnych jest wyłączona spod ochrony prawa autorskiego na mocy art. 4 ustawy o prawie autorskim i prawach pokrewnych. Struktura i metadane: [CC0 1.0 — Public Domain](LICENSE).
 
-*Liczba aktów w bazie wynosi 20522 • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-07-13*
+[Aktualizacja danych](#aktualizacja-danych) · [nalegalu](https://github.com/nalegaluorg/nalegalu) · [ISAP](https://isap.sejm.gov.pl) · [SAOS](https://www.saos.org.pl)
