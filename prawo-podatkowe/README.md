@@ -2,11 +2,12 @@
 
 Akty prawne z dziedziny: **Prawo podatkowe**.
 
-Łącznie: **202** aktów
+Łącznie: **203** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
 | [WDU20260001762](WDU20260001762/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o podatku dochodowym od | Ustawa | obowiązujący |  |
+| [WDU20260001745](WDU20260001745/index.md) | Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o podatku od towarów i u | Ustawa | obowiązujący |  |
 | [WDU20260001695](WDU20260001695/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260001586](WDU20260001586/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
 | [WDU20260001509](WDU20260001509/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów | Ustawa | obowiązujący |  |
