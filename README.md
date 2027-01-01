@@ -53,7 +53,7 @@ Claude sam otworzy Kodeks cywilny, znajdzie art. 415, sprawdzi orzecznictwo i pr
 
 ## Historia aktualizacji
 
-**1 stycznia 2027 r.** Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.md) z 6 listopada 2026 r. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
+**1 stycznia 2027 r.** Zaktualizowano [Kodeks pracy](prawo-pracy/WDU19740240141/index.md) i [Kodeks postępowania cywilnego](prawo-cywilne/WDU19640430296/index.md) na podstawie tekstów ujednoliconych Sejmu. Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.md) z 6 listopada 2026 r. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
 
 **31 grudnia 2026 r. · Aktualizacja częściowa** — nowe akty (159) i dwie zaktualizowane ustawy. Liczba aktów w repozytorium wynosiła po tej partii 20 437.
 
