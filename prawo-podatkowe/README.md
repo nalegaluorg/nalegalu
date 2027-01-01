@@ -2,13 +2,17 @@
 
 Akty prawne z dziedziny: **Prawo podatkowe**.
 
-Łącznie: **198** aktów
+Łącznie: **202** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001762](WDU20260001762/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o podatku dochodowym od | Ustawa | obowiązujący |  |
 | [WDU20260001695](WDU20260001695/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001586](WDU20260001586/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
+| [WDU20260001509](WDU20260001509/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów | Ustawa | obowiązujący |  |
 | [WDU20260001446](WDU20260001446/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy o podatku od towarów  | Ustawa | obowiązujący |  |
 | [WDU20260001444](WDU20260001444/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001354](WDU20260001354/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatkach i opłatach l | Ustawa | obowiązujący |  |
 | [WDU20260000846](WDU20260000846/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Ordynacja podatkowa oraz n | Ustawa | obowiązujący |  |
 | [WDU20260000825](WDU20260000825/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy - Ordynacja podatkowa | Ustawa | obowiązujący |  |
 | [WDU20260000779](WDU20260000779/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy o podatku dochodowym od osób | Ustawa | obowiązujący |  |
