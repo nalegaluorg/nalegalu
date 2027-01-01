@@ -22,16 +22,14 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
-| Data ogłoszenia | 1964-11-17 |
-| Data wydania | 1964-12-01 |
-| Ostatnia zmiana | 2026-06-23 |
-| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640430296) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1964/296/text.pdf) |
+| Data wydania | 1964-11-17 |
+| Data ogłoszenia | 1964-12-01 |
+| Ostatnia zmiana | 2026-12-09 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640430296) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1964/296/text/U/D19640296Lj.pdf) |
 
 ### TYTUŁ WSTĘPNY Przepisy ogólne
 
-**Art. 1.**
-
-- **2)** Kodeks postępowania cywilnego normuje postępowanie sądowe w sprawach ze stosunków z zakresu prawa cywilnego, rodzinnego i opiekuńczego oraz prawa pracy, jak również w sprawach z zakresu ubezpieczeń społecznych oraz w innych sprawach, do których przepisy tego Kodeksu stosuje się z mocy ustaw szczególnych (sprawy cywilne).
+**Art. 1.** Kodeks postępowania cywilnego normuje postępowanie sądowe w sprawach ze stosunków z zakresu prawa cywilnego, rodzinnego i opiekuńczego oraz prawa pracy, jak również w sprawach z zakresu ubezpieczeń społecznych oraz w innych sprawach, do których przepisy tego Kodeksu stosuje się z mocy ustaw szczególnych (sprawy cywilne).
 
 **Art. 2.**
 
@@ -47,7 +45,7 @@ source: pdf
 
 **Art. 4.** (uchylony)
 
-**Art. 4¹.** Z uprawnienia przewidzianego w przepisach postępowania stronom i uczestnikom postępowania nie wolno czynić użytku niezgodnego z celem, dla którego je ustanowiono (nadużycie prawa procesowego).
+**Art. 4¹.** Z uprawnienia przewidzianego w przepisach postępowania stronom i uczestnikom postępowania nie wolno czynić użytku niezgodnego z celem, dla którego je ustanowiono (nadużycie prawa procesowego). Czynność procesowa strony lub uczestnika postępowania stanowiąca nadużycie prawa procesowego jest niedopuszczalna, chyba że przepis szczególny stanowi inaczej.
 
 **Art. 5.** W razie uzasadnionej potrzeby sąd może udzielić stronom i uczestnikom postępowania występującym w sprawie bez adwokata, radcy prawnego, rzecznika patentowego lub radcy Prokuratorii Generalnej Rzeczypospolitej Polskiej niezbędnych pouczeń co do czynności procesowych.
 
@@ -65,7 +63,7 @@ source: pdf
 
 § 1. Rozpoznawanie spraw odbywa się jawnie, chyba że przepis szczególny stanowi inaczej. Strony i uczestnicy postępowania mają prawo przeglądać akta sprawy i otrzymywać odpisy, kopie lub wyciągi z tych akt.
 
-§ 1. Przeglądanie akt sprawy oraz udostępnianie stronom i uczestnikom postępowania odpisów, kopii lub wyciągów z akt sprawy może się odbywać za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe, zwanego dalej „systemem teleinformatycznym”, albo systemu teleinformatycznego, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ), zwanego dalej „portalem informacyjnym”.
+§ 1¹. Przeglądanie akt sprawy oraz udostępnianie stronom i uczestnikom postępowania odpisów, kopii lub wyciągów z akt sprawy może się odbywać za pośrednictwem systemu teleinformatycznego obsługującego postępowanie sądowe, zwanego dalej „systemem teleinformatycznym”, albo systemu teleinformatycznego, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ), zwanego dalej „portalem informacyjnym”.
 
 § 2. Strony i uczestnicy postępowania mają prawo do otrzymania z akt sprawy zapisu dźwięku albo obrazu i dźwięku, chyba że protokół został sporządzony wyłącznie pisemnie. Przewodniczący wydaje z akt sprawy zapis dźwięku, jeżeli wydaniu zapisu obrazu i dźwięku sprzeciwia się ważny interes publiczny lub prywatny.
 
@@ -120,7 +118,13 @@ source: pdf
 - **1)** o prawa niemajątkowe i łącznie z nimi dochodzone roszczenia majątkowe oprócz spraw o ustalenie lub zaprzeczenie pochodzenia dziecka, o ustalenie bezskuteczności uznania ojcostwa oraz o rozwiązanie przysposobienia;
 - **2)** (uchylony)
 - **3)** o roszczenia wynikające z Prawa prasowego;
-- **4)** o prawa majątkowe, w których wartość przedmiotu sporu przewyższa sto tysięcy złotych, oprócz spraw o alimenty, o naruszenie posiadania, o ustanowienie rozdzielności majątkowej między małżonkami oraz spraw rozpoznawanych w elektronicznym postępowaniu upominawczym; 4 ) o wydanie orzeczenia zastępującego uchwałę o podziale spółdzielni; 4 ) o uchylenie, stwierdzenie nieważności albo o ustalenie istnienia lub nieistnienia uchwał organów osób prawnych lub jednostek organizacyjnych niebędących osobami prawnymi, którym ustawa przyznaje zdolność prawną; 4 ) (uchylony) 4 ) o odszkodowanie z tytułu szkody wyrządzonej przez wydanie prawomocnego orzeczenia niezgodnego z prawem; 4 ) o roszczenia wynikające z naruszenia praw przysługujących na mocy przepisów o ochronie danych osobowych.
+- **4)** o prawa majątkowe, w których wartość przedmiotu sporu przewyższa sto tysięcy złotych, oprócz spraw o alimenty, o naruszenie posiadania, o ustanowienie rozdzielności majątkowej między małżonkami oraz spraw rozpoznawanych w elektronicznym postępowaniu upominawczym;
+- **4¹)** o wydanie orzeczenia zastępującego uchwałę o podziale spółdzielni;
+- **4²)** o uchylenie, stwierdzenie nieważności albo o ustalenie istnienia lub nieistnienia uchwał organów osób prawnych lub jednostek organizacyjnych niebędących osobami prawnymi, którym ustawa przyznaje zdolność prawną;
+- **4³)** (uchylony)
+- **4⁴)** o odszkodowanie z tytułu szkody wyrządzonej przez wydanie prawomocnego orzeczenia niezgodnego z prawem;
+- **4⁵)** o roszczenia wynikające z naruszenia praw przysługujących na mocy przepisów o ochronie danych osobowych;
+- **4⁶)** o roszczenia odszkodowawcze, o których mowa w rozdziale 4e ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513 oraz z 2026 r. poz. 1296).
 - **5)** (uchylony)
 - **6)** (uchylony)
 
@@ -292,7 +296,8 @@ source: pdf
 - **1)** z zakresu prawa pracy o:
     - **a)** ustalenie istnienia lub treści, nawiązanie lub wygaśnięcie stosunku pracy, o uznanie bezskuteczności wypowiedzenia stosunku pracy, o przywrócenie do pracy i przywrócenie poprzednich warunków pracy lub płacy oraz łącznie z nimi dochodzone roszczenia i o odszkodowanie w przypadku nieuzasadnionego lub naruszającego przepisy wypowiedzenia oraz rozwiązania stosunku pracy,
     - **b)** naruszenia zasady równego traktowania w zatrudnieniu i o roszczenia z tym związane,
-    - **c)** odszkodowanie lub zadośćuczynienie w wyniku stosowania mobbingu;
+    - **c)** odszkodowanie lub zadośćuczynienie w wyniku stosowania mobbingu,
+    - **d)** naruszenie dóbr osobistych i o roszczenia z tym związane;
 
 - **2)** ze stosunków rodzinnych o:
     - **a)** rozwód,
@@ -302,9 +307,9 @@ source: pdf
 
 § 3. Postanowienia poza rozprawą wydaje sąd w składzie jednego sędziego.
 
-§ 3. Zarządzenia wydaje przewodniczący.
+§ 3¹. Zarządzenia wydaje przewodniczący.
 
-§ 3. W sprawach rozpoznawanych w składzie jednego sędziego sędzia ten ma prawa i obowiązki przewodniczącego.
+§ 3². W sprawach rozpoznawanych w składzie jednego sędziego sędzia ten ma prawa i obowiązki przewodniczącego.
 
 § 4. Prezes sądu może zarządzić rozpoznanie sprawy w składzie trzech sędziów, jeżeli uzna to za wskazane ze względu na szczególną zawiłość lub precedensowy charakter sprawy.
 
@@ -378,7 +383,7 @@ source: pdf
 
 § 3. W przypadku złożenia ustnie wniosku, o którym mowa w § 1, przewodniczący zawiadamia stronę o jego bezskuteczności.
 
-**Art. 54.** Przepisy niniejszego działu, z wyłączeniem przepisu art. 48 , stosuje się odpowiednio do wyłączenia referendarza sądowego, ławnika, jak również innych organów sądowych oraz prokuratora. Wniosek o wyłączenie referendarza sądowego oraz ławnika sąd rozstrzyga zgodnie z przepisami niniejszego działu, a w pozostałych przypadkach przekazuje odpowiedniemu organowi nadrzędnemu.
+**Art. 54.** Przepisy niniejszego działu, z wyłączeniem przepisu art. 48¹, stosuje się odpowiednio do wyłączenia referendarza sądowego, ławnika, jak również innych organów sądowych oraz prokuratora. Wniosek o wyłączenie referendarza sądowego oraz ławnika sąd rozstrzyga zgodnie z przepisami niniejszego działu, a w pozostałych przypadkach przekazuje odpowiedniemu organowi nadrzędnemu.
 
 ### TYTUŁ II Prokurator
 
@@ -430,11 +435,15 @@ source: pdf
 
 ### TYTUŁ IIIA Państwowa Inspekcja Pracy
 
+**Art. 63¹.** W sprawach o ustalenie istnienia lub treści stosunku pracy okręgowi inspektorzy pracy mogą wytaczać powództwa na rzecz obywateli, a także wstępować, za zgodą powoda, do postępowania w tych sprawach w każdym jego stadium.
+
+**Art. 63².** W sprawach wymienionych w art. 63¹ do okręgowych inspektorów pracy stosuje się odpowiednio przepisy o prokuratorze.
+
 ### TYTUŁ IIIb Powiatowy (miejski) rzecznik konsumentów
 
 **Art. 63³.** W sprawach o ochronę konsumentów powiatowy (miejski) rzecznik konsumentów może wytaczać powództwa na rzecz konsumentów, a także wstępować, za ich zgodą, do postępowań w tych sprawach w każdym ich stadium.
 
-**Art. 63⁴.** W sprawach, o których mowa w art. 63 , do powiatowego (miejskiego) rzecznika konsumentów stosuje się odpowiednio przepisy o prokuratorze.
+**Art. 63⁴.** W sprawach, o których mowa w art. 63³, do powiatowego (miejskiego) rzecznika konsumentów stosuje się odpowiednio przepisy o prokuratorze.
 
 ### TYTUŁ IIIc Podmioty uprawnione do udziału w postępowaniu na podstawie odrębnych przepisów
 
@@ -452,13 +461,13 @@ source: pdf
 
 § 1. Każda osoba fizyczna i prawna ma zdolność występowania w procesie jako strona (zdolność sądowa).
 
-§ 1. Zdolność sądową mają także jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną.
+§ 1¹. Zdolność sądową mają także jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną.
 
 § 2. (uchylony)
 
 **Art. 65.**
 
-§ 1. Zdolność do czynności procesowych (zdolność procesową) mają osoby fizyczne posiadające pełną zdolność do czynności prawnych, osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1 .
+§ 1. Zdolność do czynności procesowych (zdolność procesową) mają osoby fizyczne posiadające pełną zdolność do czynności prawnych, osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1¹.
 
 § 2. Osoba fizyczna ograniczona w zdolności do czynności prawnych ma zdolność procesową w sprawach wynikających z czynności prawnych, których może dokonywać samodzielnie.
 
@@ -466,9 +475,9 @@ source: pdf
 
 **Art. 67.**
 
-§ 1. Osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1 , dokonują czynności procesowych przez swoje organy albo przez osoby uprawnione do działania w ich imieniu.
+§ 1. Osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1¹, dokonują czynności procesowych przez swoje organy albo przez osoby uprawnione do działania w ich imieniu.
 
-§ 1. W zakresie określonym odrębną ustawą za inne niż Skarb Państwa państwowe osoby prawne, osoby z udziałem Skarbu Państwa i osoby prawne z udziałem państwowych osób prawnych czynności procesowe może podejmować Prokuratoria Generalna Rzeczypospolitej Polskiej.
+§ 1¹. W zakresie określonym odrębną ustawą za inne niż Skarb Państwa państwowe osoby prawne, osoby z udziałem Skarbu Państwa i osoby prawne z udziałem państwowych osób prawnych czynności procesowe może podejmować Prokuratoria Generalna Rzeczypospolitej Polskiej.
 
 § 2. Za Skarb Państwa podejmuje czynności procesowe organ państwowej jednostki organizacyjnej, z której działalnością wiąże się dochodzone roszczenie, lub organ jednostki nadrzędnej. W zakresie określonym odrębną ustawą za Skarb Państwa czynności procesowe podejmuje Prokuratoria Generalna Rzeczypospolitej Polskiej.
 
@@ -484,7 +493,7 @@ source: pdf
 
 **Art. 69.**
 
-§ 1. Sąd orzekający, na wniosek strony przeciwnej, ustanawia kuratora dla strony niemającej zdolności procesowej, która nie ma przedstawiciela ustawowego, dla strony będącej osobą prawną, gdy w jej organie zachodzą braki uniemożliwiające jej reprezentację, albo dla strony będącej jednostką organizacyjną, o której mowa w art. 64 § 1 , gdy brak jest osób uprawnionych do jej reprezentowania. W toku postępowania sąd orzekający w uzasadnionych przypadkach może z urzędu ustanowić kuratora dla osoby prawnej lub jednostki organizacyjnej, o której mowa w art. 64 § 1 .
+§ 1. Sąd orzekający, na wniosek strony przeciwnej, ustanawia kuratora dla strony niemającej zdolności procesowej, która nie ma przedstawiciela ustawowego, dla strony będącej osobą prawną, gdy w jej organie zachodzą braki uniemożliwiające jej reprezentację, albo dla strony będącej jednostką organizacyjną, o której mowa w art. 64 § 1¹, gdy brak jest osób uprawnionych do jej reprezentowania. W toku postępowania sąd orzekający w uzasadnionych przypadkach może z urzędu ustanowić kuratora dla osoby prawnej lub jednostki organizacyjnej, o której mowa w art. 64 § 1¹.
 
 § 2. Sąd niezwłocznie zawiadamia właściwy sąd rejestrowy o ustanowieniu kuratora dla strony wpisanej do Krajowego Rejestru Sądowego.
 
@@ -533,7 +542,7 @@ source: pdf
 
 § 1. Interwenient uboczny składa oświadczenie o wstąpieniu do sprawy w piśmie procesowym, w którym wskazuje, jaki ma interes prawny we wstąpieniu i do której ze stron przystępuje. Pismo to doręcza się stronom.
 
-§ 1. Do pisma procesowego niespełniającego wymogów, o których mowa w § 1, przepis art. 130 stosuje się odpowiednio.
+§ 1¹. Do pisma procesowego niespełniającego wymogów, o których mowa w § 1, przepis art. 130 stosuje się odpowiednio.
 
 § 2. Interwenient uboczny może ze wstąpieniem do sprawy połączyć dokonanie innej czynności procesowej.
 
@@ -593,7 +602,7 @@ source: pdf
 
 **Art. 87².**
 
-§ 1. W postępowaniu w sprawach własności intelektualnej obowiązuje zastępstwo stron przez adwokatów, radców prawnych lub rzeczników patentowych. Przepisy art. 87 § 2 i 3 stosuje się odpowiednio.
+§ 1. W postępowaniu w sprawach własności intelektualnej obowiązuje zastępstwo stron przez adwokatów, radców prawnych lub rzeczników patentowych. Przepisy art. 87¹ § 2 i 3 stosuje się odpowiednio.
 
 § 2. Przepisu § 1 nie stosuje się w postępowaniu, w którym wartość przedmiotu sporu nie przekracza dwudziestu tysięcy złotych.
 
@@ -611,7 +620,9 @@ source: pdf
 
 § 1. Pełnomocnik jest obowiązany przy pierwszej czynności procesowej dołączyć do akt sprawy pełnomocnictwo z podpisem mocodawcy lub wierzytelny odpis pełnomocnictwa wraz z odpisem dla strony przeciwnej. Adwokat, radca prawny, rzecznik patentowy, a także radca Prokuratorii Generalnej Rzeczypospolitej Polskiej mogą sami uwierzytelnić odpis udzielonego im pełnomocnictwa oraz odpisy innych dokumentów wykazujących ich umocowanie. Złożenie dokumentu wykazującego umocowanie lub jego uwierzytelnionego odpisu nie jest wymagane, jeżeli stwierdzenie przez sąd umocowania jest możliwe na podstawie wykazu lub innego rejestru, do którego sąd ma dostęp drogą elektroniczną.
 
-§ 1. (uchylony) § 1 . Pełnomocnictwo udzielone w postaci elektronicznej opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
+§ 1¹. (uchylony)
+
+§ 1². Pełnomocnictwo udzielone w postaci elektronicznej opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
 § 2. W toku sprawy pełnomocnictwo może być udzielone ustnie na posiedzeniu sądu przez oświadczenie złożone przez stronę i wciągnięte do protokołu.
 
@@ -655,9 +666,9 @@ source: pdf
 
 § 1. Strona przegrywająca sprawę obowiązana jest zwrócić przeciwnikowi na jego żądanie koszty niezbędne do celowego dochodzenia praw i celowej obrony (koszty procesu).
 
-§ 1. Od kwoty zasądzonej tytułem zwrotu kosztów procesu należą się odsetki, w wysokości odsetek ustawowych za opóźnienie w spełnieniu świadczenia pieniężnego, za czas od dnia uprawomocnienia się orzeczenia, którym je zasądzono, do dnia zapłaty. Jeżeli orzeczenie to jest prawomocne z chwilą wydania, odsetki należą się za czas po upływie tygodnia od dnia jego ogłoszenia do dnia zapłaty, a jeżeli orzeczenie takie podlega doręczeniu z urzędu – za czas po upływie tygodnia od dnia jego doręczenia zobowiązanemu do dnia zapłaty. O obowiązku zapłaty odsetek sąd orzeka z urzędu.
+§ 1¹. Od kwoty zasądzonej tytułem zwrotu kosztów procesu należą się odsetki, w wysokości odsetek ustawowych za opóźnienie w spełnieniu świadczenia pieniężnego, za czas od dnia uprawomocnienia się orzeczenia, którym je zasądzono, do dnia zapłaty. Jeżeli orzeczenie to jest prawomocne z chwilą wydania, odsetki należą się za czas po upływie tygodnia od dnia jego ogłoszenia do dnia zapłaty, a jeżeli orzeczenie takie podlega doręczeniu z urzędu – za czas po upływie tygodnia od dnia jego doręczenia zobowiązanemu do dnia zapłaty. O obowiązku zapłaty odsetek sąd orzeka z urzędu.
 
-§ 1. W szczególnie uzasadnionym przypadku, na wniosek strony, która w toku procesu poniosła szczególnie wysoki wydatek podlegający zwrotowi, sąd może przyznać jej odsetki przewidziane w § 1 od kwoty równej temu wydatkowi za czas od dnia jego poniesienia przez stronę do dnia zapłaty.
+§ 1². W szczególnie uzasadnionym przypadku, na wniosek strony, która w toku procesu poniosła szczególnie wysoki wydatek podlegający zwrotowi, sąd może przyznać jej odsetki przewidziane w § 1¹ od kwoty równej temu wydatkowi za czas od dnia jego poniesienia przez stronę do dnia zapłaty.
 
 § 2. Do niezbędnych kosztów procesu prowadzonego przez stronę osobiście lub przez pełnomocnika, który nie jest adwokatem, radcą prawnym lub rzecznikiem patentowym, zalicza się poniesione przez nią koszty sądowe, koszty przejazdów do sądu strony lub jej pełnomocnika oraz równowartość zarobku utraconego wskutek stawiennictwa w sądzie. Równowartość utraconego zarobku nie może przekraczać wynagrodzenia jednego adwokata wykonującego zawód w siedzibie sądu prowadzącego postępowanie.
 
@@ -691,7 +702,8 @@ source: pdf
 
 § 3. Jeżeli strona:
 
-- **1)** pomimo wezwania do osobistego stawiennictwa nie stawiła się w celu udziału w czynności sądu i nie usprawiedliwiła swego niestawiennictwa, 1 ) bez uzasadnionej przyczyny odmówiła poddania się mediacji,
+- **1)** pomimo wezwania do osobistego stawiennictwa nie stawiła się w celu udziału w czynności sądu i nie usprawiedliwiła swego niestawiennictwa,
+- **1¹)** bez uzasadnionej przyczyny odmówiła poddania się mediacji,
 - **2)** w toku postępowania bez usprawiedliwienia nie stawiła się na posiedzenie mediacyjne pomimo wcześniejszego wyrażenia zgody na mediację – sąd może, niezależnie od wyniku sprawy, włożyć na tę stronę obowiązek zwrotu kosztów w części wyższej, niż nakazywałby to wynik sprawy, a nawet zwrotu kosztów w całości.
 
 § 4. O możliwości tej sąd poucza strony przy wezwaniu do osobistego stawiennictwa lub przy skierowaniu stron do mediacji.
@@ -752,16 +764,16 @@ source: pdf
 
 § 5. Sąd uwzględni wniosek, jeżeli udział adwokata lub radcy prawnego w sprawie uzna za potrzebny. Podstawą oddalenia wniosku nie może być skorzystanie przez osobę fizyczną z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2026 r. poz. 44).
 
-§ 5. Prokurator, w terminie 14 dni od dnia wydania postanowienia o przedstawieniu zarzutów popełnienia przestępstwa przeciwko bezpieczeństwu w komunikacji w ruchu lądowym określonego w przepisach rozdziału XXI ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, którego następstwem jest śmierć człowieka albo ciężki uszczerbek na zdrowiu, lub zarzutów popełnienia z użyciem pojazdu mechanicznego w ruchu lądowym przestępstwa zabójstwa lub umyślnego spowodowania ciężkiego uszczerbku na zdrowiu:
+§ 5¹. Prokurator, w terminie 14 dni od dnia wydania postanowienia o przedstawieniu zarzutów popełnienia przestępstwa przeciwko bezpieczeństwu w komunikacji w ruchu lądowym określonego w przepisach rozdziału XXI ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, którego następstwem jest śmierć człowieka albo ciężki uszczerbek na zdrowiu, lub zarzutów popełnienia z użyciem pojazdu mechanicznego w ruchu lądowym przestępstwa zabójstwa lub umyślnego spowodowania ciężkiego uszczerbku na zdrowiu:
 
 - **1)** składa wniosek o ustanowienie pełnomocnika, będącego adwokatem lub radcą prawnym, do wytoczenia powództwa o rentę przez osoby do tego uprawnione, o których mowa w art. 444 § 2 oraz art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184), jeżeli osoba uprawniona ze względu na wiek, stan zdrowia lub stan majątkowy nie jest w stanie samodzielnie dochodzić swoich roszczeń lub dochodzenie przez nią tych roszczeń byłoby znacznie utrudnione, a nie ustanowiła będącego adwokatem lub radcą prawnym pełnomocnika z wyboru i nie zachodzi wysokie prawdopodobieństwo istotnego przyczynienia się poszkodowanego lub osoby uprawnionej do zdarzenia, którego dotyczy przedstawiony zarzut;
 - **2)** może złożyć wniosek, o którym mowa w pkt 1, w przypadku gdy szczególne okoliczności odnoszące się do osoby uprawnionej, inne niż wskazane w pkt 1, uzasadniają konieczność ochrony jej interesów.
 
-§ 5. Przepis § 5 stosuje się odpowiednio, jeżeli wydanie postanowienia o przedstawieniu zarzutów popełnienia przestępstwa, o którym mowa w tym przepisie, nie jest możliwe z uwagi na stan zdrowia sprawcy lub z powodów, o których mowa w art. 17 § 1 pkt 5, 6, 8 lub 11 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178, 1420 i 1872 oraz z 2026 r. poz. 187).
+§ 5². Przepis § 5¹ stosuje się odpowiednio, jeżeli wydanie postanowienia o przedstawieniu zarzutów popełnienia przestępstwa, o którym mowa w tym przepisie, nie jest możliwe z uwagi na stan zdrowia sprawcy lub z powodów, o których mowa w art. 17 § 1 pkt 5, 6, 8 lub 11 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178, 1420 i 1872 oraz z 2026 r. poz. 187).
 
-§ 5. We wniosku, o którym mowa w § 5 , należy określić osobę, na rzecz której ma zostać ustanowiony pełnomocnik, oraz wskazać okoliczności uzasadniające ustanowienie pełnomocnika i wytoczenie powództwa na podstawie art. 444 § 2 lub art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
+§ 5³. We wniosku, o którym mowa w § 5¹, należy określić osobę, na rzecz której ma zostać ustanowiony pełnomocnik, oraz wskazać okoliczności uzasadniające ustanowienie pełnomocnika i wytoczenie powództwa na podstawie art. 444 § 2 lub art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
 
-§ 5. Sąd uwzględnia wniosek prokuratora, o którym mowa w § 5 . Pełnomocnictwo udzielone w tym trybie obejmuje umocowanie jedynie do żądania udzielenia zabezpieczenia w formie miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753 § 1, oraz wytoczenia powództwa, na podstawie art. 444 § 2 lub art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny na rzecz osoby uprawnionej i uczestnictwa w postępowaniach zainicjowanych żądaniem i powództwem. Ten sam pełnomocnik może być umocowany dla więcej niż jednego uprawnionego.
+§ 5⁴. Sąd uwzględnia wniosek prokuratora, o którym mowa w § 5¹. Pełnomocnictwo udzielone w tym trybie obejmuje umocowanie jedynie do żądania udzielenia zabezpieczenia w formie miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753³ § 1, oraz wytoczenia powództwa, na podstawie art. 444 § 2 lub art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny na rzecz osoby uprawnionej i uczestnictwa w postępowaniach zainicjowanych żądaniem i powództwem. Ten sam pełnomocnik może być umocowany dla więcej niż jednego uprawnionego.
 
 § 6. Wniosek o ustanowienie adwokata lub radcy prawnego zgłoszony po raz pierwszy w postępowaniu kasacyjnym lub postępowaniu ze skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia sąd przekazuje do rozpoznania sądowi pierwszej instancji, chyba że uzna wniosek za oczywiście uzasadniony.
 
@@ -793,7 +805,7 @@ source: pdf
 
 § 3. Jeżeli strona we wniosku wskazała adwokata lub radcę prawnego, właściwa okręgowa rada adwokacka lub rada okręgowej izby radców prawnych, w miarę możliwości i w porozumieniu ze wskazanym adwokatem lub radcą prawnym, wyznaczy adwokata lub radcę prawnego wskazanego przez stronę.
 
-§ 4. W sprawach, w których jest to możliwe, korespondencja między sądem a właściwą okręgową radą adwokacką lub radą okręgowej izby radców prawnych odbywa się za pośrednictwem portalu informacyjnego. Przepisy art. 131 § 1 i 2 stosuje się odpowiednio.
+§ 4. W sprawach, w których jest to możliwe, korespondencja między sądem a właściwą okręgową radą adwokacką lub radą okręgowej izby radców prawnych odbywa się za pośrednictwem portalu informacyjnego. Przepisy art. 131¹a § 1 i 2 stosuje się odpowiednio.
 
 **Art. 118.**
 
@@ -801,13 +813,13 @@ source: pdf
 
 § 2. Adwokat lub radca prawny ustanowiony przez sąd jest obowiązany zastępować stronę w zakresie wynikającym z art. 91, chyba że z postanowienia sądu wynika, iż obowiązek zastępowania strony ustaje wcześniej.
 
-§ 3. Z ważnych przyczyn adwokat lub radca prawny może wnosić o zwolnienie od obowiązku zastępowania strony w procesie. Sąd, zwalniając adwokata lub radcę prawnego, zwraca się jednocześnie do właściwej okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych o wyznaczenie innego adwokata lub radcy prawnego. Przepis art. 117 § 2 stosuje się odpowiednio.
+§ 3. Z ważnych przyczyn adwokat lub radca prawny może wnosić o zwolnienie od obowiązku zastępowania strony w procesie. Sąd, zwalniając adwokata lub radcę prawnego, zwraca się jednocześnie do właściwej okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych o wyznaczenie innego adwokata lub radcy prawnego. Przepis art. 117³ § 2 stosuje się odpowiednio.
 
-§ 4. Jeżeli adwokat lub radca prawny ustanowiony przez sąd ma podjąć czynności poza siedzibą sądu orzekającego, sąd, na uzasadniony wniosek ustanowionego adwokata lub radcy prawnego, zwróci się w razie potrzeby do właściwej okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych o wyznaczenie adwokata lub radcy prawnego z innej miejscowości. Przepis art. 117 § 2 stosuje się odpowiednio.
+§ 4. Jeżeli adwokat lub radca prawny ustanowiony przez sąd ma podjąć czynności poza siedzibą sądu orzekającego, sąd, na uzasadniony wniosek ustanowionego adwokata lub radcy prawnego, zwróci się w razie potrzeby do właściwej okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych o wyznaczenie adwokata lub radcy prawnego z innej miejscowości. Przepis art. 117³ § 2 stosuje się odpowiednio.
 
 § 5. Jeżeli adwokat lub radca prawny ustanowiony przez sąd lub w związku z postępowaniem ze skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia, nie stwierdza podstaw do wniesienia tej skargi lub skargi kasacyjnej, jest obowiązany niezwłocznie zawiadomić na piśmie o tym stronę oraz sąd, niepóźniej niż w terminie dwóch tygodni od dnia doręczenia orzeczenia z uzasadnieniem albo zawiadomienia go o wyznaczeniu. Do zawiadomienia adwokat lub radca prawny dołącza sporządzoną przez siebie opinię o braku podstaw do wniesienia skargi. Opinia nie jest załączana do akt sprawy i nie jest doręczana stronie przeciwnej.
 
-§ 6. Jeżeli opinia, o której mowa w § 5, nie została sporządzona z zachowaniem zasad należytej staranności, sąd zawiadamia o tym właściwy organ samorządu zawodowego, do którego należy adwokat lub radca prawny. W takim przypadku właściwa okręgowa rada adwokacka lub rada okręgowej izby radców prawnych wyznaczy innego adwokata lub radcę prawnego. Przepis art. 117 § 2 stosuje się odpowiednio.
+§ 6. Jeżeli opinia, o której mowa w § 5, nie została sporządzona z zachowaniem zasad należytej staranności, sąd zawiadamia o tym właściwy organ samorządu zawodowego, do którego należy adwokat lub radca prawny. W takim przypadku właściwa okręgowa rada adwokacka lub rada okręgowej izby radców prawnych wyznaczy innego adwokata lub radcę prawnego. Przepis art. 117³ § 2 stosuje się odpowiednio.
 
 **Art. 119.** Ustanowienie adwokata lub radcy prawnego wygasa ze śmiercią strony, która je uzyskała. Jednakże na zasadzie tego ustanowienia adwokat lub radca prawny strony podejmuje czynności niecierpiące zwłoki.
 
@@ -861,19 +873,19 @@ source: pdf
 
 § 2. Jeżeli przepis szczególny tak stanowi, pisma procesowe wnosi się na urzędowych formularzach.
 
-§ 2. Jeżeli przepis szczególny tak stanowi albo dokonano wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego, pisma procesowe w tej sprawie wnosi się wyłącznie za pośrednictwem systemu teleinformatycznego. Pisma niewniesione za pośrednictwem systemu teleinformatycznego nie wywołują skutków prawnych, jakie ustawa wiąże z wniesieniem pisma do sądu, o czym sąd poucza wnoszącego pismo.
+§ 2¹. Jeżeli przepis szczególny tak stanowi albo dokonano wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego, pisma procesowe w tej sprawie wnosi się wyłącznie za pośrednictwem systemu teleinformatycznego. Pisma niewniesione za pośrednictwem systemu teleinformatycznego nie wywołują skutków prawnych, jakie ustawa wiąże z wniesieniem pisma do sądu, o czym sąd poucza wnoszącego pismo.
 
-§ 2. Dokonanie wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego oraz dalsze wnoszenie tych pism za pośrednictwem tego systemu jest dopuszczalne, jeżeli z przyczyn technicznych, leżących po stronie sądu, jest to możliwe.
+§ 2¹a. Dokonanie wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego oraz dalsze wnoszenie tych pism za pośrednictwem tego systemu jest dopuszczalne, jeżeli z przyczyn technicznych, leżących po stronie sądu, jest to możliwe.
 
-§ 2. W przypadku niewniesienia pisma za pośrednictwem systemu teleinformatycznego przewodniczący zawiadamia wnoszącego pismo o bezskuteczności czynności.
+§ 2². W przypadku niewniesienia pisma za pośrednictwem systemu teleinformatycznego przewodniczący zawiadamia wnoszącego pismo o bezskuteczności czynności.
 
-§ 2. Jeżeli z przyczyn technicznych leżących po stronie sądu nie jest możliwe wniesienie pisma za pośrednictwem systemu teleinformatycznego w wymaganym terminie, stosuje się przepisy art. 168–172.
+§ 2³. Jeżeli z przyczyn technicznych leżących po stronie sądu nie jest możliwe wniesienie pisma za pośrednictwem systemu teleinformatycznego w wymaganym terminie, stosuje się przepisy art. 168–172.
 
-§ 2. Oświadczenie o wyborze lub rezygnacji z wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego składa się za pośrednictwem tego systemu. Oświadczenie to jest wiążące tylko w stosunku do osoby, która je złożyła.
+§ 2⁴. Oświadczenie o wyborze lub rezygnacji z wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego składa się za pośrednictwem tego systemu. Oświadczenie to jest wiążące tylko w stosunku do osoby, która je złożyła.
 
 § 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory i sposób udostępniania stronom urzędowych formularzy, o których mowa w § 2, odpowiadających wymaganiom przewidzianym dla pism procesowych, szczególnym wymaganiom postępowania, w którym mają być stosowane, oraz zawierających niezbędne pouczenia dla stron, co do sposobu ich wypełniania, wnoszenia i skutków niedostosowania pisma do tych wymagań, uwzględniając, że urzędowe formularze powinny być udostępniane w siedzibach sądów oraz bezpłatnie w sieci Internet w formie pozwalającej na dogodną edycję treści formularza.
 
-§ 3. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, sposób wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego, mając na względzie skuteczność wnoszenia pism, szczególne wymagania postępowań obsługiwanych przez ten system oraz ochronę praw osób wnoszących pisma.
+§ 3¹. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, sposób wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego, mając na względzie skuteczność wnoszenia pism, szczególne wymagania postępowań obsługiwanych przez ten system oraz ochronę praw osób wnoszących pisma.
 
 § 4. (uchylony)
 
@@ -881,18 +893,7 @@ source: pdf
 
 **Art. 125¹.**
 
-§ 1. Jeżeli przepis szczególny tak stanowi i nie jest możliwe wniesienie pisma procesowego za pośrednictwem systemu teleinformatycznego, pismo procesowe wnosi się za pośrednictwem portalu informacyjnego. <§ 2. Adwokat, radca prawny, rzecznik patentowy, Prokuratoria Generalna Rzeczypospolitej Polskiej lub prokurator wnosi w sposób wskazany w § 1:
-
-- **1)** zgłoszenie się do udziału w sprawie;
-- **2)** zawiadomienie o wypowiedzeniu pełnomocnictwa procesowego;
-- **3)** zawiadomienia, o których mowa w art. 136 § 1, 4 i 5 oraz art. 387 ;
-- **4)** oświadczenie w przedmiocie zgody na mediację;
-- **5)** wniosek o przeprowadzenie posiedzenia zdalnego;
-- **6)** apelację, zażalenie, z wyłączeniem zażaleń, o których mowa w art. 394 § 1 i 1 , lub skargę na orzeczenie referendarza sądowego;
-- **7)** pisma procesowe w toku postępowań wywołanych wniesieniem apelacji, zażalenia lub skargi na orzeczenie referendarza sądowego;
-- **8)** wniosek o doręczenie orzeczenia wraz z uzasadnieniem, jak również pismo uzupełniające braki formalne takiego wniosku;
-- **9)** wniosek o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 i 1 , z wyłączeniem wniosków w przypadkach, o których mowa w art. 778 , art. 778 , art. 778 , art. 787, art. 787 , art. 788 oraz art. 789;
-- **10)** wniosek o wydanie odpisu prawomocnego orzeczenia.
+§ 1. Jeżeli przepis szczególny tak stanowi i nie jest możliwe wniesienie pisma procesowego za pośrednictwem systemu teleinformatycznego, pismo procesowe wnosi się za pośrednictwem portalu informacyjnego.
 
 § 3. Przepisu § 1 nie stosuje się do pism procesowych wnoszonych do Sądu Najwyższego.
 
@@ -906,7 +907,7 @@ source: pdf
 
 **Art. 125³.**
 
-§ 1. Jeżeli przepis szczególny stanowi, że pismo procesowe wnosi się za pośrednictwem portalu informacyjnego i nie zachodzi okoliczność, o której mowa w art. 125 § 1, pismo procesowe wniesione w inny sposób nie wywołuje skutków prawnych, jakie ustawa wiąże z wniesieniem pisma procesowego do sądu, o czym przewodniczący zawiadamia wnoszącego to pismo.
+§ 1. Jeżeli przepis szczególny stanowi, że pismo procesowe wnosi się za pośrednictwem portalu informacyjnego i nie zachodzi okoliczność, o której mowa w art. 125² § 1, pismo procesowe wniesione w inny sposób nie wywołuje skutków prawnych, jakie ustawa wiąże z wniesieniem pisma procesowego do sądu, o czym przewodniczący zawiadamia wnoszącego to pismo.
 
 § 2. Pismo procesowe wniesione za pośrednictwem portalu informacyjnego w przypadku nieprzewidzianym w przepisie szczególnym lub przez osobę nieuprawnioną nie wywołuje skutków prawnych, jakie ustawa wiąże z wniesieniem pisma procesowego do sądu, o czym przewodniczący zawiadamia wnoszącego to pismo.
 
@@ -924,19 +925,20 @@ source: pdf
 - **6)** podpis strony albo jej przedstawiciela ustawowego lub pełnomocnika;
 - **7)** wymienienie załączników.
 
-§ 1. Do pisma procesowego dołącza się załączniki wymienione w tym piśmie.
+§ 1¹. Do pisma procesowego dołącza się załączniki wymienione w tym piśmie.
 
 § 2. Gdy pismo procesowe jest pierwszym pismem w sprawie, powinno ponadto zawierać oznaczenie przedmiotu sporu oraz:
 
-- **1)** oznaczenie miejsca zamieszkania lub siedziby i adresy stron albo, w przypadku gdy strona jest przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – adres do doręczeń wpisany do Centralnej Ewidencji i Informacji o Działalności Gospodarczej; 1 ) oznaczenie miejsca zamieszkania lub siedziby i adresy przedstawicieli ustawowych i pełnomocników stron;
+- **1)** oznaczenie miejsca zamieszkania lub siedziby i adresy stron albo, w przypadku gdy strona jest przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej – adres do doręczeń wpisany do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;
+- **1¹)** oznaczenie miejsca zamieszkania lub siedziby i adresy przedstawicieli ustawowych i pełnomocników stron;
 - **2)** numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL) lub numer identyfikacji podatkowej (NIP) powoda będącego osobą fizyczną, jeżeli jest on obowiązany do jego posiadania lub posiada go nie mając takiego obowiązku lub
 - **3)** numer w Krajowym Rejestrze Sądowym, a w przypadku jego braku – numer w innym właściwym rejestrze, ewidencji lub NIP powoda niebędącego osobą fizyczną, który nie ma obowiązku wpisu we właściwym rejestrze lub ewidencji, jeżeli jest on obowiązany do jego posiadania.
 
-§ 2. Dalsze pisma procesowe, poza elementami określonymi w § 1, powinny zawierać sygnaturę akt.
+§ 2¹. Dalsze pisma procesowe, poza elementami określonymi w § 1, powinny zawierać sygnaturę akt.
 
 § 3. Do pisma procesowego należy dołączyć pełnomocnictwo albo jego uwierzytelniony odpis, jeżeli pismo to wnosi pełnomocnik, który wcześniej nie złożył pełnomocnictwa. Jeżeli pełnomocnik wnosi pismo procesowe za pośrednictwem systemu teleinformatycznego albo portalu informacyjnego, pełnomocnictwo udzielone w postaci elektronicznej albo jego elektronicznie uwierzytelniony odpis wnosi się wraz z tym pismem. W piśmie tym podaje się numer wpisu pełnomocnika na właściwą listę, w przypadku gdy pismo to jest wnoszone przez pełnomocnika strony będącego adwokatem, radcą prawnym lub rzecznikiem patentowym.
 
-§ 3. Przepisu § 3 nie stosuje się do pism wnoszonych w elektronicznym postępowaniu upominawczym.
+§ 3¹. Przepisu § 3 nie stosuje się do pism wnoszonych w elektronicznym postępowaniu upominawczym.
 
 § 4. Za stronę, która nie może się podpisać, podpisuje pismo osoba przez nią upoważniona, z wymienieniem przyczyny, dla której strona sama się nie podpisała.
 
@@ -982,7 +984,7 @@ source: pdf
 
 § 2. Zamiast oryginału dokumentu strona może złożyć odpis dokumentu, jeżeli jego zgodność z oryginałem została poświadczona przez notariusza albo występującego w sprawie pełnomocnika strony będącego adwokatem, radcą prawnym lub rzecznikiem patentowym, albo radcę lub referendarza Prokuratorii Generalnej Rzeczypospolitej Polskiej.
 
-§ 2. Występujący w sprawie pełnomocnik będący adwokatem, radcą prawnym lub rzecznikiem patentowym albo radca lub referendarz Prokuratorii Generalnej Rzeczypospolitej Polskiej może elektronicznie poświadczyć dokument w systemie teleinformatycznym albo portalu informacyjnym.
+§ 2¹. Występujący w sprawie pełnomocnik będący adwokatem, radcą prawnym lub rzecznikiem patentowym albo radca lub referendarz Prokuratorii Generalnej Rzeczypospolitej Polskiej może elektronicznie poświadczyć dokument w systemie teleinformatycznym albo portalu informacyjnym.
 
 § 3. Zawarte w odpisie dokumentu poświadczenie zgodności z oryginałem przez występującego w sprawie pełnomocnika strony, będącego adwokatem, radcą prawnym lub rzecznikiem patentowym albo radcę lub referendarza Prokuratorii Generalnej Rzeczypospolitej Polskiej, ma charakter dokumentu urzędowego.
 
@@ -994,7 +996,7 @@ source: pdf
 
 § 1. Jeżeli pismo procesowe nie może otrzymać prawidłowego biegu wskutek niezachowania warunków formalnych lub jeżeli od pisma nie uiszczono należnej opłaty, przewodniczący wzywa stronę, pod rygorem zwrócenia pisma, do poprawienia, uzupełnienia lub opłacenia go w terminie tygodniowym. Mylne oznaczenie pisma procesowego lub inne oczywiste niedokładności nie stanowią przeszkody do nadania pismu biegu i rozpoznania go w trybie właściwym.
 
-§ 1. Jeżeli pismo wniosła osoba zamieszkała lub mająca siedzibę za granicą, która nie ma w kraju przedstawiciela, przewodniczący wyznacza termin do poprawienia lub uzupełnienia pisma albo uiszczenia opłaty niekrótszy niż miesiąc, przy czym gdyby doręczenie wezwania miało mieć miejsce poza terytorium Unii Europejskiej, oznacza się termin niekrótszy niż trzy miesiące.
+§ 1¹. Jeżeli pismo wniosła osoba zamieszkała lub mająca siedzibę za granicą, która nie ma w kraju przedstawiciela, przewodniczący wyznacza termin do poprawienia lub uzupełnienia pisma albo uiszczenia opłaty niekrótszy niż miesiąc, przy czym gdyby doręczenie wezwania miało mieć miejsce poza terytorium Unii Europejskiej, oznacza się termin niekrótszy niż trzy miesiące.
 
 § 2. Po bezskutecznym upływie terminu przewodniczący zwraca pismo stronie. Pismo zwrócone nie wywołuje żadnych skutków, jakie ustawa wiąże z wniesieniem pisma procesowego do sądu.
 
@@ -1002,7 +1004,7 @@ source: pdf
 
 § 4. Zarządzenie przewodniczącego o zwrocie pozwu doręcza się tylko powodowi.
 
-§ 5. Pisma procesowe sporządzone z naruszeniem art. 87 podlegają zwrotowi bez wzywania do usunięcia braków, chyba że ustawa stanowi inaczej.
+§ 5. Pisma procesowe sporządzone z naruszeniem art. 87¹ podlegają zwrotowi bez wzywania do usunięcia braków, chyba że ustawa stanowi inaczej.
 
 § 6. Jeżeli przepis szczególny przewiduje, że pismo może być wniesione wyłącznie za pośrednictwem systemu teleinformatycznego, pismo wnosi się wraz z opłatą. Pismo wniesione bez opłaty nie wywołuje skutków, jakie ustawa wiąże z wniesieniem pisma do sądu, o czym sąd poucza wnoszącego pismo. W razie jednoczesnego wniesienia za pośrednictwem systemu teleinformatycznego więcej niż jednego pisma podlegającego opłacie żadne z tych pism nie wywołuje skutków, jakie ustawa wiąże z wniesieniem pisma do sądu, jeżeli nie uiszczono opłaty w wysokości sumy opłat należnych od wszystkich pism.
 
@@ -1012,7 +1014,9 @@ source: pdf
 
 **Art. 130¹.**
 
-§ 1. (utracił moc) § 1 . Jeżeli pismo procesowe, które powinno być wniesione na urzędowym formularzu, nie zostało wniesione na takim formularzu lub nie może otrzymać prawidłowego biegu na skutek niezachowania innych warunków formalnych, przewodniczący wzywa stronę do jego poprawienia lub uzupełnienia w terminie tygodniowym, przesyłając złożone pismo. Wezwanie powinno wskazywać wszystkie braki pisma oraz zawierać pouczenie o treści § 2.
+§ 1. (utracił moc)
+
+§ 1¹. Jeżeli pismo procesowe, które powinno być wniesione na urzędowym formularzu, nie zostało wniesione na takim formularzu lub nie może otrzymać prawidłowego biegu na skutek niezachowania innych warunków formalnych, przewodniczący wzywa stronę do jego poprawienia lub uzupełnienia w terminie tygodniowym, przesyłając złożone pismo. Wezwanie powinno wskazywać wszystkie braki pisma oraz zawierać pouczenie o treści § 2.
 
 § 2. W razie bezskutecznego upływu terminu lub ponownego złożenia pisma dotkniętego brakami przewodniczący zarządza zwrot pisma. Sprzeciw od wyroku zaocznego, zarzuty od nakazu zapłaty oraz sprzeciw od nakazu zapłaty sąd odrzuca.
 
@@ -1036,7 +1040,7 @@ source: pdf
 
 **Art. 130³.**
 
-§ 1. Przepisy art. 126 , art. 126 , art. 130 § 1 i § 1 , art. 130 stosuje się odpowiednio, gdy przed wysłaniem odpisu pisma innym stronom, a w braku takich stron – przed wysłaniem zawiadomienia o terminie posiedzenia, powstał obowiązek uiszczenia lub uzupełnienia opłaty na skutek ustalenia przez sąd wyższej wartości przedmiotu sporu, cofnięcia zwolnienia od kosztów sądowych albo uchylenia kurateli.
+§ 1. Przepisy art. 126¹, art. 126², art. 130 § 1 i § 1¹, art. 130² stosuje się odpowiednio, gdy przed wysłaniem odpisu pisma innym stronom, a w braku takich stron – przed wysłaniem zawiadomienia o terminie posiedzenia, powstał obowiązek uiszczenia lub uzupełnienia opłaty na skutek ustalenia przez sąd wyższej wartości przedmiotu sporu, cofnięcia zwolnienia od kosztów sądowych albo uchylenia kurateli.
 
 § 2. Jeżeli obowiązek uiszczenia lub uzupełnienia opłaty powstał z innych przyczyn niż wymienione w § 1 albo po wysłaniu odpisu pisma innym stronom, a w przypadku braku takich stron – po wysłaniu zawiadomienia o terminie posiedzenia, przewodniczący wzywa zobowiązanego do uiszczenia należnej opłaty w terminie tygodnia. W przypadku bezskutecznego upływu terminu sąd prowadzi sprawę bez wstrzymywania biegu postępowania, a o obowiązku uiszczenia opłaty orzeka w orzeczeniu kończącym sprawę w instancji, stosując odpowiednio zasady obowiązujące przy zwrocie kosztów procesu.
 
@@ -1054,7 +1058,7 @@ source: pdf
 
 § 5. W razie nieuiszczenia zaliczki sąd pominie czynność połączoną z wydatkami.
 
-**Art. 130⁵.** W przypadkach, o których mowa w art. 125 oraz art. 130–130 , czynności przewodniczącego może wykonywać referendarz sądowy.
+**Art. 130⁵.** W przypadkach, o których mowa w art. 125 oraz art. 130–130⁴, czynności przewodniczącego może wykonywać referendarz sądowy.
 
 ##### Rozdział 2 Doręczenia
 
@@ -1062,7 +1066,7 @@ source: pdf
 
 § 1. Sąd dokonuje doręczeń przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456), osoby zatrudnione w sądzie, lub sądową służbę doręczeniową. Sąd może również dokonywać doręczeń za pośrednictwem komornika w sposób określony w ustawie z dnia 22 marca 2018 r. o komornikach sądowych (Dz. U. z 2024 r. poz. 1458, z 2025 r. poz. 1018 i 1172 oraz z 2026 r. poz. 26).
 
-§ 1. W wypadkach wskazanych w ustawie sąd może dokonać doręczeń przez Policję lub Żandarmerię Wojskową.
+§ 1¹. W wypadkach wskazanych w ustawie sąd może dokonać doręczeń przez Policję lub Żandarmerię Wojskową.
 
 § 2. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw łączności określi, w drodze rozporządzenia, szczegółowy tryb i sposób doręczania pism sądowych przez podmioty, o których mowa w § 1 zdanie pierwsze, mając na uwadze konieczność zapewnienia sprawnego toku postępowania, a także realizacji gwarancji procesowych jego uczestników, ochronę praw osób, którym pisma są doręczane, oraz ochronę ich danych osobowych.
 
@@ -1076,7 +1080,7 @@ source: pdf
 
 § 2. W przypadku doręczenia elektronicznego pismo uznaje się za doręczone w chwili wskazanej w elektronicznym potwierdzeniu odbioru korespondencji. Przepisu art. 134 § 1 nie stosuje się. W przypadku braku takiego potwierdzenia doręczenie elektroniczne uznaje się za skuteczne z upływem 14 dni od daty umieszczenia pisma w systemie teleinformatycznym.
 
-§ 2. Adresat, który dokonał wyboru wnoszenia pism za pośrednictwem systemu teleinformatycznego, może zrezygnować z doręczenia elektronicznego.
+§ 2¹. Adresat, który dokonał wyboru wnoszenia pism za pośrednictwem systemu teleinformatycznego, może zrezygnować z doręczenia elektronicznego.
 
 § 3. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, tryb i sposób dokonywania doręczeń elektronicznych, mając na względzie zapewnienie skuteczności doręczeń oraz ochronę praw osób, którym pisma są doręczane.
 
@@ -1084,7 +1088,7 @@ source: pdf
 
 § 1. W razie niemożności doręczenia za pośrednictwem systemu teleinformatycznego sąd doręcza adwokatowi, radcy prawnemu, rzecznikowi patentowemu, prokuratorowi, organowi emerytalnemu określonemu przez ministra właściwego do spraw wewnętrznych, Prokuratorii Generalnej Rzeczypospolitej Polskiej, komornikowi sądowemu lub stałemu mediatorowi, a także stronie, która dokonała wyboru takiego sposobu doręczania, pisma sądowe oraz odpisy pism procesowych lub innych dokumentów niepochodzących od sądu, którymi sąd dysponuje w postaci elektronicznej, wyłącznie przez umieszczenie ich treści w portalu informacyjnym w sposób umożliwiający uzyskanie przez odbiorcę dokumentu potwierdzającego doręczenie. Nie dotyczy to pism sądowych, które podlegają doręczeniu wraz z odpisami pism procesowych stron lub innymi dokumentami niepochodzącymi od sądu, chyba że sąd dysponuje nimi w postaci elektronicznej.
 
-§ 1. Oświadczenie o wyborze sposobu doręczeń, o którym mowa w § 1, lub oświadczenie o rezygnacji z nich strona składa za pośrednictwem portalu informacyjnego i opatruje kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Oświadczenie o rezygnacji ze sposobu doręczeń, o którym mowa w § 1, strona może złożyć również na piśmie. Oświadczenie o rezygnacji ze sposobu doręczeń, o którym mowa w § 1, odnosi skutek prawny z chwilą zawiadomienia sądu.
+§ 1¹. Oświadczenie o wyborze sposobu doręczeń, o którym mowa w § 1, lub oświadczenie o rezygnacji z nich strona składa za pośrednictwem portalu informacyjnego i opatruje kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym. Oświadczenie o rezygnacji ze sposobu doręczeń, o którym mowa w § 1, strona może złożyć również na piśmie. Oświadczenie o rezygnacji ze sposobu doręczeń, o którym mowa w § 1, odnosi skutek prawny z chwilą zawiadomienia sądu.
 
 § 2. W przypadku, o którym mowa w § 1, pismo uznaje się za doręczone w chwili wskazanej w dokumencie potwierdzającym doręczenie. Przepisu art. 134 § 1 nie stosuje się. W przypadku braku dokumentu potwierdzającego doręczenie, doręczenie uznaje się za skuteczne z upływem 14 dni od daty umieszczenia treści pisma w portalu informacyjnym w sposób, o którym mowa w § 1 zdanie pierwsze.
 
@@ -1098,19 +1102,21 @@ source: pdf
 
 § 1. W toku sprawy adwokat, radca prawny, rzecznik patentowy oraz Prokuratoria Generalna Rzeczypospolitej Polskiej doręczają sobie nawzajem bezpośrednio odpisy pism procesowych z załącznikami. W razie wątpliwości co do dochowania obowiązku, o którym mowa w zdaniu poprzedzającym, sąd może, na wniosek albo z urzędu, zażądać dowodu nadania pisma procesowego za pośrednictwem operatora, o którym mowa w art. 165 § 2, lub dowodu doręczenia. W razie nieprzedstawienia w wyznaczonym terminie dowodów, o których mowa w zdaniu drugim, pismo procesowe podlega zwrotowi.
 
-§ 1. Przepis § 1 nie dotyczy interwencji, zmiany powództwa, zarzutu potrącenia, pozwu wzajemnego, apelacji, skargi kasacyjnej, zażalenia, sprzeciwu od wyroku zaocznego, sprzeciwu od nakazu zapłaty, zarzutów od nakazu zapłaty, wniosku o zabezpieczenie powództwa, skargi o wznowienie postępowania, skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia i skargi na orzeczenia referendarza sądowego, które należy złożyć w sądzie z odpisami dla strony przeciwnej.
+§ 1¹. Przepis § 1 nie dotyczy interwencji, zmiany powództwa, zarzutu potrącenia, pozwu wzajemnego, apelacji, skargi kasacyjnej, zażalenia, sprzeciwu od wyroku zaocznego, sprzeciwu od nakazu zapłaty, zarzutów od nakazu zapłaty, wniosku o zabezpieczenie powództwa, skargi o wznowienie postępowania, skargi o stwierdzenie niezgodności z prawem prawomocnego orzeczenia i skargi na orzeczenia referendarza sądowego, które należy złożyć w sądzie z odpisami dla strony przeciwnej.
 
-§ 1. Przepis § 1 nie dotyczy pism procesowych wnoszonych za pośrednictwem systemu teleinformatycznego, podlegających doręczeniu adwokatowi, radcy prawnemu, rzecznikowi patentowemu lub Prokuratorii Generalnej Rzeczypospolitej Polskiej, którzy dokonali wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego i nie zrezygnowali z doręczenia elektronicznego.
+§ 1². Przepis § 1 nie dotyczy pism procesowych wnoszonych za pośrednictwem systemu teleinformatycznego, podlegających doręczeniu adwokatowi, radcy prawnemu, rzecznikowi patentowemu lub Prokuratorii Generalnej Rzeczypospolitej Polskiej, którzy dokonali wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego i nie zrezygnowali z doręczenia elektronicznego.
 
-§ 1. (uchylony) § 1 . W toku sprawy wniesienie do sądu pisma procesowego za pośrednictwem portalu informacyjnego oraz uzyskanie przez wnoszącego dokumentu potwierdzającego przekazanie tego pisma drugiej stronie jest równoznaczne z wykonaniem obowiązku, o którym mowa w § 1 zdanie pierwsze.
+§ 1³. (uchylony)
 
-§ 1. W toku sprawy, w przypadku pism procesowych wnoszonych do sądu w inny sposób niż za pośrednictwem portalu informacyjnego, adwokat, radca prawny, rzecznik patentowy lub Prokuratoria Generalna Rzeczypospolitej Polskiej mogą doręczać sobie nawzajem bezpośrednio odpisy pism procesowych z załącznikami za pośrednictwem portalu informacyjnego w sposób umożliwiający uzyskanie przez wnoszącego dokumentu potwierdzającego ich przekazanie drugiej stronie.
+§ 1⁴. W toku sprawy wniesienie do sądu pisma procesowego za pośrednictwem portalu informacyjnego oraz uzyskanie przez wnoszącego dokumentu potwierdzającego przekazanie tego pisma drugiej stronie jest równoznaczne z wykonaniem obowiązku, o którym mowa w § 1 zdanie pierwsze.
 
-§ 1. W razie wątpliwości co do przekazania pisma procesowego drugiej stronie za pośrednictwem portalu informacyjnego sąd może, na wniosek albo z urzędu, zażądać dowodu przekazania tego pisma drugiej stronie. W razie nieprzedstawienia dowodu przekazania pisma procesowego drugiej stronie w wyznaczonym terminie pismo to podlega zwrotowi.
+§ 1⁵. W toku sprawy, w przypadku pism procesowych wnoszonych do sądu w inny sposób niż za pośrednictwem portalu informacyjnego, adwokat, radca prawny, rzecznik patentowy lub Prokuratoria Generalna Rzeczypospolitej Polskiej mogą doręczać sobie nawzajem bezpośrednio odpisy pism procesowych z załącznikami za pośrednictwem portalu informacyjnego w sposób umożliwiający uzyskanie przez wnoszącego dokumentu potwierdzającego ich przekazanie drugiej stronie.
 
-§ 1. Przepisów § 1 i 1 nie stosuje się do pism procesowych wymienionych w § 1 i 1 .
+§ 1⁶. W razie wątpliwości co do przekazania pisma procesowego drugiej stronie za pośrednictwem portalu informacyjnego sąd może, na wniosek albo z urzędu, zażądać dowodu przekazania tego pisma drugiej stronie. W razie nieprzedstawienia dowodu przekazania pisma procesowego drugiej stronie w wyznaczonym terminie pismo to podlega zwrotowi.
 
-§ 1. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, sposób bezpośredniego wzajemnego doręczania odpisów pism procesowych z załącznikami pomiędzy adwokatami, radcami prawnymi, rzecznikami patentowymi lub Prokuratorią Generalną Rzeczypospolitej Polskiej za pośrednictwem portalu informacyjnego oraz ich elektroniczną postać, w tym wymagania dotyczące dokumentów składanych w postaci elektronicznej, jak również treść dokumentu w postaci elektronicznej potwierdzającego przekazanie pisma procesowego drugiej stronie, mając na względzie skuteczność ich bezpośredniego wzajemnego doręczania, konieczność zapewnienia sprawnego toku postępowania, a także ochronę praw osób, którym te pisma są doręczane.
+§ 1⁷. Przepisów § 1⁴ i 1⁵ nie stosuje się do pism procesowych wymienionych w § 1¹ i 1².
+
+§ 1⁸. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, sposób bezpośredniego wzajemnego doręczania odpisów pism procesowych z załącznikami pomiędzy adwokatami, radcami prawnymi, rzecznikami patentowymi lub Prokuratorią Generalną Rzeczypospolitej Polskiej za pośrednictwem portalu informacyjnego oraz ich elektroniczną postać, w tym wymagania dotyczące dokumentów składanych w postaci elektronicznej, jak również treść dokumentu w postaci elektronicznej potwierdzającego przekazanie pisma procesowego drugiej stronie, mając na względzie skuteczność ich bezpośredniego wzajemnego doręczania, konieczność zapewnienia sprawnego toku postępowania, a także ochronę praw osób, którym te pisma są doręczane.
 
 § 2. Doręczenie adresatowi może nastąpić także przez wręczenie mu pisma bezpośrednio w sekretariacie sądu.
 
@@ -1120,15 +1126,17 @@ source: pdf
 
 § 2. Pisma procesowe lub orzeczenia dla osoby prawnej, jak również dla organizacji, która nie ma osobowości prawnej, doręcza się organowi uprawnionemu do reprezentowania ich przed sądem lub do rąk pracownika upoważnionego do odbioru pism.
 
-§ 2. Pisma procesowe lub orzeczenia dla przedsiębiorcy wpisanego do Centralnej Ewidencji i Informacji o Działalności Gospodarczej doręcza się na adres do doręczeń udostępniony w tej ewidencji, chyba że przedsiębiorca wskazał inny adres do doręczeń.
+§ 2¹. Pisma procesowe lub orzeczenia dla przedsiębiorcy wpisanego do Centralnej Ewidencji i Informacji o Działalności Gospodarczej doręcza się na adres do doręczeń udostępniony w tej ewidencji, chyba że przedsiębiorca wskazał inny adres do doręczeń.
 
-§ 2. Pisma procesowe lub orzeczenia dla przedsiębiorcy wpisanego do rejestru sądowego doręcza się na adres udostępniony w tym rejestrze, chyba że przedsiębiorca wskazał inny adres do doręczeń. Jeżeli ostatni udostępniony adres został wykreślony jako niezgodny z rzeczywistym stanem rzeczy i nie zgłoszono wniosku o wpis nowego adresu, który podlegałby udostępnieniu, adres wykreślony jest uważany za adres udostępniony w rejestrze.
+§ 2². Pisma procesowe lub orzeczenia dla przedsiębiorcy wpisanego do rejestru sądowego doręcza się na adres udostępniony w tym rejestrze, chyba że przedsiębiorca wskazał inny adres do doręczeń. Jeżeli ostatni udostępniony adres został wykreślony jako niezgodny z rzeczywistym stanem rzeczy i nie zgłoszono wniosku o wpis nowego adresu, który podlegałby udostępnieniu, adres wykreślony jest uważany za adres udostępniony w rejestrze.
 
 § 2a. (uchylony)
 
-§ 2b. (uchylony) § 2 . Pisma procesowe lub orzeczenia dla osób reprezentujących podmiot wpisany do Krajowego Rejestru Sądowego, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu doręcza się na adres do doręczeń wskazany zgodnie z przepisami art. 19a ust. 5–5b i 5d ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, z późn. zm. ).
+§ 2b. (uchylony)
 
-§ 3. Jeżeli ustanowiono pełnomocnika procesowego lub pełnomocnika do doręczeń, pisma sądowe doręcza się tym osobom. Pismo wzywające stronę do osobistego stawiennictwa doręcza się tylko bezpośrednio tej stronie, z wyjątkiem strony, o której mowa w art. 1135 § 1.
+§ 2³. Pisma procesowe lub orzeczenia dla osób reprezentujących podmiot wpisany do Krajowego Rejestru Sądowego, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu doręcza się na adres do doręczeń wskazany zgodnie z przepisami art. 19a ust. 5–5b i 5d ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, z późn. zm. ).
+
+§ 3. Jeżeli ustanowiono pełnomocnika procesowego lub pełnomocnika do doręczeń, pisma sądowe doręcza się tym osobom. Pismo wzywające stronę do osobistego stawiennictwa doręcza się tylko bezpośrednio tej stronie, z wyjątkiem strony, o której mowa w art. 1135⁵ § 1.
 
 **Art. 134.**
 
@@ -1152,7 +1160,7 @@ source: pdf
 
 § 4. Strona, która zgłosiła wniosek o dokonywanie doręczeń na adres oznaczonej skrytki pocztowej, ma obowiązek zawiadamiać sąd o każdej zmianie tego adresu. Przepisy § 2 i 3 stosuje się odpowiednio.
 
-§ 5. Strona będąca przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej ma obowiązek zawiadamiać sąd o każdej zmianie adresu do doręczeń, o którym mowa w art. 133 § 2 . Przepisy § 2 i 3 stosuje się odpowiednio.
+§ 5. Strona będąca przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej ma obowiązek zawiadamiać sąd o każdej zmianie adresu do doręczeń, o którym mowa w art. 133 § 2¹. Przepisy § 2 i 3 stosuje się odpowiednio.
 
 **Art. 137.**
 
@@ -1170,19 +1178,19 @@ source: pdf
 
 § 1. W razie niemożności doręczenia w sposób przewidziany w artykułach poprzedzających, pismo przesłane za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe należy złożyć w placówce pocztowej tego operatora, a doręczane w inny sposób – w urzędzie właściwej gminy. Zawiadomienie o złożeniu pisma umieszcza się w drzwiach mieszkania lub biura adresata lub oddawczej skrzynce pocztowej, ze wskazaniem, gdzie i kiedy pismo złożono, oraz z pouczeniem, że należy je odebrać w terminie siedmiu dni od dnia umieszczenia zawiadomienia. W przypadku bezskutecznego upływu tego terminu, czynność zawiadomienia należy powtórzyć.
 
-§ 1. Pismo złożone w placówce pocztowej w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe może zostać odebrane także przez osobę upoważnioną na podstawie pełnomocnictwa pocztowego do odbioru przesyłek pocztowych, w rozumieniu tej ustawy.
+§ 1¹. Pismo złożone w placówce pocztowej w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe może zostać odebrane także przez osobę upoważnioną na podstawie pełnomocnictwa pocztowego do odbioru przesyłek pocztowych, w rozumieniu tej ustawy.
 
 § 2. Jeżeli adresat odmawia przyjęcia pisma, doręczenie uważa się za dokonane. W takim przypadku doręczający zwraca pismo do sądu z adnotacją o odmowie jego przyjęcia.
 
-§ 2. Jeżeli stronie będącej przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie można doręczyć pierwszego pisma w sprawie w sposób przewidziany w artykułach poprzedzających lub w § 1 ze względu na nieujawnienie w tej ewidencji zmiany adresu do doręczeń, pismo to doręcza się na adres, pod którym strona zamieszkuje. W razie potrzeby doręczenia stronie pisma w sposób przewidziany w art. 139 koszty doręczenia obciążają tę stronę niezależnie od wyniku sprawy.
+§ 2¹. Jeżeli stronie będącej przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie można doręczyć pierwszego pisma w sprawie w sposób przewidziany w artykułach poprzedzających lub w § 1 ze względu na nieujawnienie w tej ewidencji zmiany adresu do doręczeń, pismo to doręcza się na adres, pod którym strona zamieszkuje. W razie potrzeby doręczenia stronie pisma w sposób przewidziany w art. 139¹ koszty doręczenia obciążają tę stronę niezależnie od wyniku sprawy.
 
 § 3. Jeżeli stronie podlegającej wpisowi do rejestru sądowego nie można doręczyć pisma w sposób przewidziany w artykułach poprzedzających ze względu na nieujawnienie w tym rejestrze zmiany adresu, pismo to pozostawia się w aktach sprawy ze skutkiem doręczenia, chyba że nowy adres jest sądowi znany.
 
-§ 3. Pisma dla osób reprezentujących podmiot wpisany do Krajowego Rejestru Sądowego, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu, w razie niemożności doręczenia ich w sposób przewidziany w artykułach poprzedzających z uwagi na niezgłoszenie oświadczenia o zmianie adresu do doręczeń, pozostawia się w aktach sprawy ze skutkiem doręczenia, chyba że inny adres do doręczeń lub miejsce zamieszkania i adres są sądowi znane.
+§ 3¹. Pisma dla osób reprezentujących podmiot wpisany do Krajowego Rejestru Sądowego, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu, w razie niemożności doręczenia ich w sposób przewidziany w artykułach poprzedzających z uwagi na niezgłoszenie oświadczenia o zmianie adresu do doręczeń, pozostawia się w aktach sprawy ze skutkiem doręczenia, chyba że inny adres do doręczeń lub miejsce zamieszkania i adres są sądowi znane.
 
 § 4. Sąd rejestrowy przy ogłoszeniu lub doręczeniu postanowienia o pierwszym wpisie poucza wnioskodawcę o skutkach zaniedbania ujawnienia w rejestrze zmian określonych w § 3.
 
-§ 4. Sąd rejestrowy przy doręczeniu postanowienia w przedmiocie wpisu do Krajowego Rejestru Sądowego osób reprezentujących podmiot, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu poucza podmiot wpisany do rejestru o określonych w § 3 skutkach zaniedbania zgłoszenia oświadczenia o zmianie adresu do doręczeń. Pouczenie podmiotu wpisanego do Krajowego Rejestru Sądowego jest jednoznaczne z pouczeniem osób, o których mowa w zdaniu pierwszym.
+§ 4¹. Sąd rejestrowy przy doręczeniu postanowienia w przedmiocie wpisu do Krajowego Rejestru Sądowego osób reprezentujących podmiot, likwidatorów, prokurentów, członków organów lub osób uprawnionych do powołania zarządu poucza podmiot wpisany do rejestru o określonych w § 3¹ skutkach zaniedbania zgłoszenia oświadczenia o zmianie adresu do doręczeń. Pouczenie podmiotu wpisanego do Krajowego Rejestru Sądowego jest jednoznaczne z pouczeniem osób, o których mowa w zdaniu pierwszym.
 
 § 5. Na wniosek strony wydaje się zaświadczenie, że wyrok zaoczny albo nakaz zapłaty został uznany za doręczony na oznaczony adres w sposób przewidziany w § 1. W zaświadczeniu stwierdza się z urzędu fakt uchylenia zarządzenia o uznaniu wyroku albo nakazu za doręczony.
 
@@ -1190,13 +1198,13 @@ source: pdf
 
 § 1. Jeżeli pozwany będący osobą fizyczną, pomimo powtórzenia zawiadomienia zgodnie z art. 139 § 1 zdanie drugie, nie odebrał wysłanego pod wskazany adres pozwu, innego pisma procesowego lub orzeczenia wywołującego potrzebę podjęcia obrony jego praw, a w sprawie nie doręczono mu wcześniej żadnego pisma w sposób przewidziany w artykułach poprzedzających ani nie ma zastosowania art. 139 § 2 lub inny przepis szczególny przewidujący skutek doręczenia, przewodniczący zawiadamia o tym powoda, przesyłając mu odpis pisma sądowego dla pozwanego i zobowiązując do doręczenia tego odpisu pisma pozwanemu za pośrednictwem komornika.
 
-§ 1. Przepisu § 1 nie stosuje się, jeżeli pomimo nieodebrania przez adresata korespondencji aktualność wskazanego w pozwie adresu pozwanego nie budzi wątpliwości.
+§ 1¹. Przepisu § 1 nie stosuje się, jeżeli pomimo nieodebrania przez adresata korespondencji aktualność wskazanego w pozwie adresu pozwanego nie budzi wątpliwości.
 
 § 2. Powód w terminie dwóch miesięcy od dnia doręczenia mu zobowiązania, o którym mowa w § 1, składa do akt potwierdzenie doręczenia korespondencji pozwanemu za pośrednictwem komornika albo zwraca korespondencję wraz z dowodem na piśmie, że pozwany zamieszkuje pod adresem wskazanym w pozwie. Po bezskutecznym upływie terminu stosuje się przepis art. 177 § 1 pkt 6.
 
 § 3. W przypadku wykazania przez powoda dowodem na piśmie, że pozwany zamieszkuje pod adresem wskazanym w pozwie, korespondencję przesłaną w sposób przewidziany w art. 139 § 1 uważa się za doręczoną. Późniejsze doręczenie tej korespondencji przez komornika na ten sam adres nie powoduje ponownego rozpoczęcia biegu terminów, które ustawa wiąże z doręczeniem, o czym należy pouczyć pozwanego przy tej czynności.
 
-**Art. 139².** W przypadku, o którym mowa w art. 139 § 1, jeżeli powód mieszka lub ma siedzibę za granicą i nie jest zastępowany przez adwokata, radcę prawnego lub rzecznika patentowego wykonującego zawód w Rzeczypospolitej Polskiej, sąd z urzędu nakazuje doręczenie korespondencji pozwanemu za pośrednictwem komornika. Przepis art. 130 § 2 zdanie drugie stosuje się odpowiednio.
+**Art. 139².** W przypadku, o którym mowa w art. 139¹ § 1, jeżeli powód mieszka lub ma siedzibę za granicą i nie jest zastępowany przez adwokata, radcę prawnego lub rzecznika patentowego wykonującego zawód w Rzeczypospolitej Polskiej, sąd z urzędu nakazuje doręczenie korespondencji pozwanemu za pośrednictwem komornika. Przepis art. 130⁴ § 2 zdanie drugie stosuje się odpowiednio.
 
 **Art. 140.**
 
@@ -1285,11 +1293,11 @@ source: pdf
 
 § 2. Przewodniczący może zarządzić przeprowadzenie posiedzenia jawnego przy użyciu urządzeń technicznych umożliwiających jego przeprowadzenie na odległość (posiedzenie zdalne), jeżeli nie stoi temu na przeszkodzie wzgląd na charakter czynności, które mają być dokonane na posiedzeniu, a przeprowadzenie posiedzenia zdalnego zagwarantuje pełną ochronę praw procesowych stron i prawidłowy tok postępowania. W takim przypadku na sali sądowej przebywają sąd i protokolant, a pozostałe osoby uczestniczące w posiedzeniu nie muszą przebywać w budynku sądu prowadzącego postępowanie. Zapis obrazu i dźwięku z czynności procesowych odbywających się na sali sądowej przekazuje się do miejsca przebywania tych uczestników posiedzenia, którzy zgłosili zamiar zdalnego udziału w posiedzeniu sądu, oraz z miejsca przebywania tych uczestników posiedzenia do budynku sądu prowadzącego postępowanie.
 
-§ 3. Przewodniczący może zarządzić przeprowadzenie posiedzenia zdalnego z urzędu lub na wniosek osoby, która ma uczestniczyć w posiedzeniu i wskazała adres poczty elektronicznej. Termin do złożenia wniosku wynosi 7 dni od dnia doręczenia zawiadomienia albo wezwania na posiedzenie. Zarządzając przeprowadzenie posiedzenia zdalnego, przewodniczący może zastrzec, że określona osoba weźmie udział w posiedzeniu zdalnym poza budynkiem sądu prowadzącego postępowanie, jeżeli będzie przebywać w budynku innego sądu. O treści zarządzeń, o których mowa w zdaniach poprzedzających, w tym zmierzających do przeprowadzenia dowodu w sposób zdalny, o odmowie uwzględnienia wniosku lub zmianie zarządzeń w tym przedmiocie informuje się w sposób przewidziany w art. 149 .
+§ 3. Przewodniczący może zarządzić przeprowadzenie posiedzenia zdalnego z urzędu lub na wniosek osoby, która ma uczestniczyć w posiedzeniu i wskazała adres poczty elektronicznej. Termin do złożenia wniosku wynosi 7 dni od dnia doręczenia zawiadomienia albo wezwania na posiedzenie. Zarządzając przeprowadzenie posiedzenia zdalnego, przewodniczący może zastrzec, że określona osoba weźmie udział w posiedzeniu zdalnym poza budynkiem sądu prowadzącego postępowanie, jeżeli będzie przebywać w budynku innego sądu. O treści zarządzeń, o których mowa w zdaniach poprzedzających, w tym zmierzających do przeprowadzenia dowodu w sposób zdalny, o odmowie uwzględnienia wniosku lub zmianie zarządzeń w tym przedmiocie informuje się w sposób przewidziany w art. 149¹.
 
 § 4. Przewodniczący może zarządzić, że osoba pozbawiona wolności będzie uczestniczyć w czynnościach procesowych wyłącznie w ramach posiedzenia zdalnego. W takim przypadku w miejscu przebywania tej osoby bierze udział w posiedzeniu zdalnym przedstawiciel administracji zakładu karnego lub aresztu śledczego, pełnomocnik, jeżeli został ustanowiony, oraz tłumacz, jeżeli został powołany. Przepis powyższy stosuje się odpowiednio do osób objętych postępowaniem terapeutycznym na podstawie odrębnych przepisów.
 
-§ 5. Wzywając na posiedzenie zdalne, informuje się jego uczestników o możliwości stawiennictwa na sali sądowej lub zgłoszenia zamiaru zdalnego udziału w posiedzeniu, a także poucza się, że zamiar ten należy zgłosić najpóźniej na 3 dni robocze przed wyznaczonym terminem posiedzenia oraz że do skutecznego zgłoszenia wystarcza zachowanie formy określonej w art. 226 pkt 2 lit. b, przy jednoczesnym wskazaniu adresu poczty elektronicznej. W takim przypadku informuje się także co najmniej na 24 godziny przed terminem posiedzenia o treści § 2, 3 oraz 6–8, adresie strony internetowej zawierającej obwieszczenie, o którym mowa w § 9, oraz o sposobie przyłączenia się do posiedzenia zdalnego. Obowiązek zgłoszenia zamiaru zdalnego udziału w posiedzeniu nie dotyczy osoby pozbawionej wolności. Powyższe stosuje się odpowiednio do uczestników zgłaszających swój udział w posiedzeniu w charakterze publiczności lub osób zaufania.
+§ 5. Wzywając na posiedzenie zdalne, informuje się jego uczestników o możliwości stawiennictwa na sali sądowej lub zgłoszenia zamiaru zdalnego udziału w posiedzeniu, a także poucza się, że zamiar ten należy zgłosić najpóźniej na 3 dni robocze przed wyznaczonym terminem posiedzenia oraz że do skutecznego zgłoszenia wystarcza zachowanie formy określonej w art. 226¹ pkt 2 lit. b, przy jednoczesnym wskazaniu adresu poczty elektronicznej. W takim przypadku informuje się także co najmniej na 24 godziny przed terminem posiedzenia o treści § 2, 3 oraz 6–8, adresie strony internetowej zawierającej obwieszczenie, o którym mowa w § 9, oraz o sposobie przyłączenia się do posiedzenia zdalnego. Obowiązek zgłoszenia zamiaru zdalnego udziału w posiedzeniu nie dotyczy osoby pozbawionej wolności. Powyższe stosuje się odpowiednio do uczestników zgłaszających swój udział w posiedzeniu w charakterze publiczności lub osób zaufania.
 
 § 6. Osoba, która nie zgłosiła skutecznie wniosku, o którym mowa w § 3 zdanie pierwsze, albo nie zgłosiła zamiaru zdalnego udziału w posiedzeniu zgodnie z § 5 zdanie pierwsze, ma obowiązek stawić się na posiedzeniu w budynku sądu prowadzącego postępowanie bez dodatkowego wezwania.
 
@@ -1313,7 +1321,7 @@ source: pdf
 
 § 1. Sąd z urzędu zarządza odbycie całego posiedzenia lub jego części przy drzwiach zamkniętych, jeżeli publiczne rozpoznanie sprawy zagraża porządkowi publicznemu lub moralności lub jeżeli mogą być ujawnione okoliczności objęte ochroną informacji niejawnych.
 
-§ 1. Sąd na wniosek strony zarządza odbycie posiedzenia lub jego części przy drzwiach zamkniętych, gdy mogą być ujawnione okoliczności stanowiące tajemnicę jej przedsiębiorstwa.
+§ 1¹. Sąd na wniosek strony zarządza odbycie posiedzenia lub jego części przy drzwiach zamkniętych, gdy mogą być ujawnione okoliczności stanowiące tajemnicę jej przedsiębiorstwa.
 
 § 2. Sąd może ponadto zarządzić odbycie posiedzenia lub jego części przy drzwiach zamkniętych na wniosek strony, jeżeli podane przez nią przyczyny uzna za uzasadnione lub jeżeli roztrząsane być mają szczegóły życia rodzinnego. Postępowanie dotyczące tego wniosku odbywa się przy drzwiach zamkniętych. Postanowienie w tym przedmiocie sąd ogłasza publicznie.
 
@@ -1346,7 +1354,7 @@ source: pdf
 
 § 1. Z przebiegu posiedzenia jawnego protokolant sporządza protokół. Protokół sporządza się, utrwalając przebieg posiedzenia za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk oraz pisemnie, pod kierunkiem przewodniczącego, zgodnie z art. 158 § 1.
 
-§ 1. Jeżeli ze względów technicznych utrwalenie przebiegu posiedzenia za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk nie jest możliwe, protokół jest sporządzany wyłącznie pisemnie, pod kierunkiem przewodniczącego, zgodnie z art. 158 § 2.
+§ 1¹. Jeżeli ze względów technicznych utrwalenie przebiegu posiedzenia za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk nie jest możliwe, protokół jest sporządzany wyłącznie pisemnie, pod kierunkiem przewodniczącego, zgodnie z art. 158 § 2.
 
 § 2. Przy wydawaniu wyroków zaocznych wystarcza zaznaczenie w aktach, że pozwany nie stawił się na posiedzenie, nie żądał przeprowadzenia rozprawy w swej nieobecności i nie złożył żadnych wyjaśnień, oraz wzmianka co do ogłoszenia wyroku.
 
@@ -1356,7 +1364,7 @@ source: pdf
 
 § 1. Protokół sporządzony pisemnie zawiera oznaczenie sądu, miejsca i daty posiedzenia, nazwiska sędziów, protokolanta, prokuratora, stron, interwenientów, jak również obecnych na posiedzeniu przedstawicieli ustawowych i pełnomocników oraz oznaczenie sprawy i wzmianki co do jawności. Ponadto protokół sporządzony pisemnie zawiera wymienienie zarządzeń i orzeczeń wydanych na posiedzeniu oraz stwierdzenie, czy zostały ogłoszone, streszczenie wyników postępowania dowodowego, a także czynności stron wpływające na rozstrzygnięcie sądu (ugoda, zrzeczenie się roszczenia, uznanie powództwa, cofnięcie, zmiana, rozszerzenie lub ograniczenie żądania pozwu) oraz inne czynności stron, które według szczególnych przepisów ustawy powinny być wciągnięte, wpisane, przyjęte, złożone, zgłoszone lub wniesione do protokołu. Jeżeli sporządzenie odrębnej sentencji orzeczenia nie jest wymagane, wystarcza zamieszczenie w protokole treści samego rozstrzygnięcia. Czynności wymagające podpisu strony mogą być zamieszczane w odrębnym dokumencie stanowiącym część protokołu.
 
-§ 1. Protokół, o którym mowa w § 1, może zawierać wnioski i twierdzenia stron oraz inne okoliczności istotne dla przebiegu posiedzenia; zamiast wniosków i twierdzeń można w protokole powołać się na pisma przygotowawcze.
+§ 1¹. Protokół, o którym mowa w § 1, może zawierać wnioski i twierdzenia stron oraz inne okoliczności istotne dla przebiegu posiedzenia; zamiast wniosków i twierdzeń można w protokole powołać się na pisma przygotowawcze.
 
 § 2. Jeżeli przebiegu posiedzenia nie utrwala się za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, protokół sporządzony pisemnie zawiera, oprócz danych i okoliczności określonych w § 1, wnioski oraz twierdzenia stron, udzielone pouczenia, a także wyniki postępowania dowodowego oraz inne okoliczności istotne dla przebiegu posiedzenia; zamiast wniosków i twierdzeń można w protokole powołać się na pisma przygotowawcze.
 
@@ -1480,10 +1488,11 @@ source: pdf
 
 - **1)** jeżeli rozstrzygnięcie sprawy zależy od wyniku innego toczącego się postępowania cywilnego;
 - **2)** jeżeli osoba trzecia wystąpiła przeciwko obu stronom z interwencją główną;
-- **3)** jeżeli rozstrzygnięcie sprawy zależy od uprzedniej decyzji organu administracji publicznej; 3 ) jeżeli rozstrzygnięcie sprawy zależy od wyniku postępowania toczącego się przed Trybunałem Konstytucyjnym albo Trybunałem Sprawiedliwości Unii Europejskiej;
+- **3)** jeżeli rozstrzygnięcie sprawy zależy od uprzedniej decyzji organu administracji publicznej;
+- **3¹)** jeżeli rozstrzygnięcie sprawy zależy od wyniku postępowania toczącego się przed Trybunałem Konstytucyjnym albo Trybunałem Sprawiedliwości Unii Europejskiej;
 - **4)** jeżeli ujawni się czyn, którego ustalenie w drodze karnej lub dyscyplinarnej mogłoby wywrzeć wpływ na rozstrzygnięcie sprawy cywilnej;
 - **5)** w razie niestawiennictwa obu stron na rozprawie, jeżeli ustawa nie stanowi inaczej, oraz w razie niestawiennictwa powoda, gdy powód nie żądał rozpoznania sprawy w jego nieobecności, a pozwany nie zgłosił wniosku o rozpoznanie sprawy;
-- **6)** jeżeli na skutek braku lub wskazania złego adresu powoda albo niewskazania przez powoda w wyznaczonym terminie adresu pozwanego lub danych pozwalających sądowi na ustalenie numerów, o których mowa w art. 208 , lub niewykonania przez powoda innych zarządzeń nie można nadać sprawie dalszego biegu.
+- **6)** jeżeli na skutek braku lub wskazania złego adresu powoda albo niewskazania przez powoda w wyznaczonym terminie adresu pozwanego lub danych pozwalających sądowi na ustalenie numerów, o których mowa w art. 208¹, lub niewykonania przez powoda innych zarządzeń nie można nadać sprawie dalszego biegu.
 
 § 2. Jeżeli postępowanie karne, dyscyplinarne lub administracyjne nie jest jeszcze rozpoczęte, a jego rozpoczęcie zależy od wniosku strony, sąd wyznaczy termin do wszczęcia postępowania, w innych wypadkach może zwrócić się do właściwego organu.
 
@@ -1505,7 +1514,8 @@ source: pdf
 
 - **1)** w razie śmierci strony – z chwilą zgłoszenia się lub wskazania następców prawnych zmarłego albo z chwilą ustanowienia we właściwej drodze kuratora spadku;
 - **2)** w razie utraty zdolności sądowej – z chwilą ustalenia ogólnego następcy prawnego;
-- **3)** w razie braku przedstawiciela ustawowego – z chwilą jego ustanowienia; 3 ) w razie braku w składzie organów jednostki organizacyjnej będącej stroną – z chwilą wyboru albo powołania tego organu, a w przypadku gdy dla strony ustanowiono kuratora umocowanego do podejmowania czynności za stronę – z chwilą jego ustanowienia;
+- **3)** w razie braku przedstawiciela ustawowego – z chwilą jego ustanowienia;
+- **3¹)** w razie braku w składzie organów jednostki organizacyjnej będącej stroną – z chwilą wyboru albo powołania tego organu, a w przypadku gdy dla strony ustanowiono kuratora umocowanego do podejmowania czynności za stronę – z chwilą jego ustanowienia;
 - **4)** gdy rozstrzygnięcie sprawy zależy od wyniku innego postępowania – z chwilą uprawomocnienia się orzeczenia kończącego to postępowanie; sąd może jednak i przedtem, stosownie do okoliczności, podjąć dalsze postępowanie;
 - **5)** w przypadku:
     - **a)** ustanowienia zarządcy przymusowego w postępowaniu w przedmiocie ogłoszenia upadłości – z chwilą ustalenia osoby pełniącej funkcję zarządcy przymusowego,
@@ -1560,7 +1570,7 @@ source: pdf
 
 § 1. Mediacja jest dobrowolna.
 
-§ 2. Mediację prowadzi się na podstawie umowy o mediację albo postanowienia sądu kierującego strony do mediacji. Umowa może być zawarta także przez wyrażenie przez stronę zgody na mediację, gdy druga strona złożyła wniosek, o którym mowa w art. 183 § 1.
+§ 2. Mediację prowadzi się na podstawie umowy o mediację albo postanowienia sądu kierującego strony do mediacji. Umowa może być zawarta także przez wyrażenie przez stronę zgody na mediację, gdy druga strona złożyła wniosek, o którym mowa w art. 183⁶ § 1.
 
 § 3. W umowie o mediację strony określają w szczególności przedmiot mediacji, osobę mediatora albo sposób wyboru mediatora.
 
@@ -1574,7 +1584,7 @@ source: pdf
 
 § 3. Organizacje pozarządowe w zakresie swoich zadań statutowych oraz uczelnie mogą prowadzić listy mediatorów oraz tworzyć ośrodki mediacyjne. Wpis na listę wymaga wyrażonej na piśmie zgody mediatora. Informację o listach mediatorów oraz ośrodkach mediacyjnych przekazuje się prezesowi sądu okręgowego.
 
-§ 3. Ilekroć w dalszych przepisach niniejszego kodeksu jest mowa o mediatorze, należy przez to rozumieć także stałego mediatora, chyba że przepisy niniejszego kodeksu stanowią inaczej.
+§ 3¹. Ilekroć w dalszych przepisach niniejszego kodeksu jest mowa o mediatorze, należy przez to rozumieć także stałego mediatora, chyba że przepisy niniejszego kodeksu stanowią inaczej.
 
 § 4. Stały mediator może odmówić prowadzenia mediacji tylko z ważnych powodów, o których jest obowiązany niezwłocznie powiadomić strony, a jeżeli strony do mediacji skierował sąd – również sąd.
 
@@ -1658,9 +1668,9 @@ source: pdf
 
 § 2. Jeżeli strony zawarły ugodę przed mediatorem, ugodę zamieszcza się w protokole albo załącza się do niego. Strony podpisują ugodę. Niemożność podpisania ugody mediator stwierdza w protokole.
 
-§ 2. Przez podpisanie ugody strony wyrażają zgodę na wystąpienie do sądu z wnioskiem o jej zatwierdzenie, o czym mediator informuje strony.
+§ 2¹. Przez podpisanie ugody strony wyrażają zgodę na wystąpienie do sądu z wnioskiem o jej zatwierdzenie, o czym mediator informuje strony.
 
-§ 2. Protokół lub ugoda w postaci elektronicznej mogą zostać opatrzone kwalifikowanym podpisem elektronicznym.
+§ 2². Protokół lub ugoda w postaci elektronicznej mogą zostać opatrzone kwalifikowanym podpisem elektronicznym.
 
 § 3. Mediator doręcza stronom odpis protokołu.
 
@@ -1668,9 +1678,9 @@ source: pdf
 
 § 1. Strona, po zawarciu ugody w ramach mediacji prowadzonej na podstawie umowy o mediację, może wystąpić z wnioskiem o zatwierdzenie ugody, do sądu rejonowego właściwego ze względu na miejsce zawarcia ugody, chyba że strony w ugodzie wskażą inny sąd rejonowy. W braku tych podstaw właściwy jest sąd rejonowy miejsca zamieszkania albo siedziby wnioskodawcy.
 
-§ 1. Do wniosku, o którym mowa w § 1, dołącza się protokół mediacji oraz ugodę, chyba że została ona zamieszczona w protokole mediacji, a w przypadku wniosku wniesionego za pośrednictwem portalu informacyjnego – dokumenty w postaci elektronicznej opatrzone kwalifikowanym podpisem elektronicznym albo poświadczone elektronicznie odpisy tych dokumentów.
+§ 1¹. Do wniosku, o którym mowa w § 1, dołącza się protokół mediacji oraz ugodę, chyba że została ona zamieszczona w protokole mediacji, a w przypadku wniosku wniesionego za pośrednictwem portalu informacyjnego – dokumenty w postaci elektronicznej opatrzone kwalifikowanym podpisem elektronicznym albo poświadczone elektronicznie odpisy tych dokumentów.
 
-§ 1. W postępowaniu o zatwierdzenie ugody zawartej w ramach mediacji prowadzonej na podstawie umowy o mediację, adwokat, radca prawny, rzecznik patentowy, Prokuratoria Generalna Rzeczypospolitej Polskiej albo prokurator wnosi wniosek oraz dalsze pisma procesowe za pośrednictwem portalu informacyjnego.
+§ 1². W postępowaniu o zatwierdzenie ugody zawartej w ramach mediacji prowadzonej na podstawie umowy o mediację, adwokat, radca prawny, rzecznik patentowy, Prokuratoria Generalna Rzeczypospolitej Polskiej albo prokurator wnosi wniosek oraz dalsze pisma procesowe za pośrednictwem portalu informacyjnego.
 
 § 2. W razie skierowania przez sąd stron do mediacji mediator składa protokół oraz ugodę, o ile została zawarta, w sądzie rozpoznającym sprawę. Strony mogą objąć ugodą również roszczenia nieobjęte pozwem.
 
@@ -1680,7 +1690,7 @@ source: pdf
 
 § 2. Jeżeli ugoda podlega wykonaniu w drodze egzekucji, sąd zatwierdza ją przez nadanie jej klauzuli wykonalności; w przeciwnym przypadku sąd zatwierdza ugodę postanowieniem.
 
-§ 2. Jeżeli ugoda dotyczy roszczeń objętych różnymi postępowaniami sądowymi, strony wymieniają w ugodzie te postępowania oraz wskazują sąd, który podejmie czynności przewidziane w § 1 i 2. Jeżeli postępowania prowadzą sądy różnego rzędu, właściwy jest sąd wyższego rzędu. Odpis postanowienia o zatwierdzeniu ugody lub nadaniu ugodzie klauzuli wykonalności sąd doręcza pozostałym sądom wymienionym w ugodzie.
+§ 2¹. Jeżeli ugoda dotyczy roszczeń objętych różnymi postępowaniami sądowymi, strony wymieniają w ugodzie te postępowania oraz wskazują sąd, który podejmie czynności przewidziane w § 1 i 2. Jeżeli postępowania prowadzą sądy różnego rzędu, właściwy jest sąd wyższego rzędu. Odpis postanowienia o zatwierdzeniu ugody lub nadaniu ugodzie klauzuli wykonalności sąd doręcza pozostałym sądom wymienionym w ugodzie.
 
 § 3. Sąd odmawia nadania klauzuli wykonalności albo zatwierdzenia ugody zawartej przed mediatorem, w całości lub części, jeżeli ugoda jest sprzeczna z prawem lub zasadami współżycia społecznego albo zmierza do obejścia prawa, a także gdy jest niezrozumiała lub zawiera sprzeczności.
 
@@ -1698,7 +1708,7 @@ source: pdf
 
 § 1. O zawezwanie do próby ugodowej – bez względu na właściwość rzeczową – można zwrócić się do sądu rejonowego ogólnie właściwego dla przeciwnika, a w braku podstaw do ustalenia tej właściwości – do sądu rejonowego właściwego dla miejsca zamieszkania albo siedziby wzywającego.
 
-§ 1. W wezwaniu należy zwięźle oznaczyć sprawę i przedstawić propozycje ugodowe. Do wezwania niespełniającego tych wymogów przepis art. 130 stosuje się odpowiednio.
+§ 1¹. W wezwaniu należy zwięźle oznaczyć sprawę i przedstawić propozycje ugodowe. Do wezwania niespełniającego tych wymogów przepis art. 130 stosuje się odpowiednio.
 
 § 2. Postępowanie pojednawcze przeprowadza sąd w składzie jednego sędziego.
 
@@ -1718,7 +1728,8 @@ source: pdf
 
 § 1. Pozew powinien czynić zadość warunkom pisma procesowego, a nadto zawierać:
 
-- **1)** dokładnie określone żądanie, a w sprawach o prawa majątkowe także oznaczenie wartości przedmiotu sporu, chyba że przedmiotem sprawy jest oznaczona kwota pieniężna; 1 ) oznaczenie daty wymagalności roszczenia w sprawach o zasądzenie roszczenia;
+- **1)** dokładnie określone żądanie, a w sprawach o prawa majątkowe także oznaczenie wartości przedmiotu sporu, chyba że przedmiotem sprawy jest oznaczona kwota pieniężna;
+- **1¹)** oznaczenie daty wymagalności roszczenia w sprawach o zasądzenie roszczenia;
 - **2)** wskazanie faktów, na których powód opiera swoje żądanie, a w miarę potrzeby uzasadniających również właściwość sądu;
 - **3)** informację, czy strony podjęły próbę mediacji lub innego pozasądowego sposobu rozwiązania sporu, a w przypadku gdy takich prób nie podjęto, wyjaśnienie przyczyn ich niepodjęcia.
 
@@ -1765,7 +1776,7 @@ source: pdf
 
 § 2. Jeżeli w myśl przepisu poprzedzającego zmiana nie jest dopuszczalna, a powód zmienia powództwo w ten sposób, że występuje z nowym roszczeniem obok pierwotnego, sąd rozpoznaje nowe roszczenie jako sprawę oddzielną, jeżeli jest dla niej rzeczowo i miejscowo właściwy, w przeciwnym zaś razie przekazuje sprawę sądowi właściwemu. Gdy jednak zmiana taka następuje w sądzie rejonowym, należy przekazać całe zmienione powództwo sądowi okręgowemu, który dla zmienionego powództwa jest rzeczowo i miejscowo właściwy.
 
-§ 2. Z wyjątkiem spraw o roszczenia alimentacyjne zmiana powództwa może być dokonana jedynie w piśmie procesowym. Przepis art. 187 stosuje się odpowiednio.
+§ 2¹. Z wyjątkiem spraw o roszczenia alimentacyjne zmiana powództwa może być dokonana jedynie w piśmie procesowym. Przepis art. 187 stosuje się odpowiednio.
 
 § 3. Jeżeli powód występuje z nowym roszczeniem zamiast lub obok roszczenia pierwotnego, skutki przewidziane w artykule poprzedzającym rozpoczynają się z chwilą, w której roszczenie to powód zgłosił na rozprawie w obecności pozwanego, w innych zaś wypadkach – z chwilą doręczenia pozwanemu pisma zawierającego zmianę i odpowiadającego wymaganiom pozwu.
 
@@ -1822,13 +1833,15 @@ source: pdf
 
 **Art. 200.**
 
-§ 1. (uchylony) § 1 . Swoją właściwość sąd bierze pod rozwagę z urzędu w każdym stanie sprawy.
+§ 1. (uchylony)
 
-§ 1. Niewłaściwość dającą się usunąć za pomocą umowy stron sąd bierze pod rozwagę z urzędu tylko do czasu doręczenia pozwu. Po doręczeniu pozwu sąd bierze tę niewłaściwość pod rozwagę tylko na zarzut pozwanego, zgłoszony i należycie uzasadniony przed wdaniem się w spór co do istoty sprawy.
+§ 1¹. Swoją właściwość sąd bierze pod rozwagę z urzędu w każdym stanie sprawy.
 
-§ 1. Przepisy § 1 i 1 nie uchybiają przepisowi art. 15.
+§ 1². Niewłaściwość dającą się usunąć za pomocą umowy stron sąd bierze pod rozwagę z urzędu tylko do czasu doręczenia pozwu. Po doręczeniu pozwu sąd bierze tę niewłaściwość pod rozwagę tylko na zarzut pozwanego, zgłoszony i należycie uzasadniony przed wdaniem się w spór co do istoty sprawy.
 
-§ 1. Sąd, który stwierdzi swą niewłaściwość, przekaże sprawę sądowi właściwemu.
+§ 1³. Przepisy § 1¹ i 1² nie uchybiają przepisowi art. 15.
+
+§ 1⁴. Sąd, który stwierdzi swą niewłaściwość, przekaże sprawę sądowi właściwemu.
 
 § 2. Sąd, któremu sprawa została przekazana, jest związany postanowieniem o przekazaniu sprawy. Nie dotyczy to wypadku przekazania sprawy sądowi wyższego rzędu. Sąd ten w razie stwierdzenia swej niewłaściwości przekaże sprawę innemu sądowi, który uzna za właściwy, nie wyłączając sądu przekazującego.
 
@@ -1912,7 +1925,7 @@ source: pdf
 
 § 1. Po złożeniu odpowiedzi na pozew, a także gdy odpowiedź na pozew nie została złożona, ale wyrok zaoczny nie został wydany, przewodniczący wyznacza posiedzenie przygotowawcze.
 
-§ 1. Na posiedzenie przygotowawcze wzywa się do osobistego stawiennictwa strony i ich pełnomocników. Przewodniczący może odstąpić od wzywania strony na posiedzenie przygotowawcze, jeżeli z okoliczności sprawy wynika, że udział pełnomocnika będzie wystarczający. Jeżeli stroną jest podmiot, o którym mowa w art. 205 § 3, wzywa się tylko jej pełnomocnika, chyba że nie został ustanowiony.
+§ 1¹. Na posiedzenie przygotowawcze wzywa się do osobistego stawiennictwa strony i ich pełnomocników. Przewodniczący może odstąpić od wzywania strony na posiedzenie przygotowawcze, jeżeli z okoliczności sprawy wynika, że udział pełnomocnika będzie wystarczający. Jeżeli stroną jest podmiot, o którym mowa w art. 205² § 3, wzywa się tylko jej pełnomocnika, chyba że nie został ustanowiony.
 
 § 2. Przewodniczący i sąd są obowiązani podejmować czynności tak, by termin pierwszego posiedzenia przygotowawczego przypadł niepóźniej niż dwa miesiące po dniu złożenia odpowiedzi na pozew albo ostatniego pisma przygotowawczego złożonego w wykonaniu zarządzenia przewodniczącego, a jeżeli odpowiedź na pozew albo pismo przygotowawcze nie zostaną złożone – niepóźniej niż dwa miesiące po upływie terminu do złożenia tych pism.
 
@@ -1928,17 +1941,17 @@ source: pdf
 
 § 2. O obowiązku, o którym mowa w § 1 pkt 1, i skutkach jego niedopełnienia poucza się bezpośrednio stronę, chyba że przewodniczący uznał udział pełnomocnika za wystarczający.
 
-§ 3. Do pouczeń, o których mowa w § 1, przepis art. 205 § 3 stosuje się odpowiednio.
+§ 3. Do pouczeń, o których mowa w § 1, przepis art. 205² § 3 stosuje się odpowiednio.
 
 **Art. 205⁵.**
 
 § 1. Posiedzenie przygotowawcze służy rozwiązaniu sporu bez potrzeby prowadzenia dalszych posiedzeń, zwłaszcza rozprawy. Jeżeli nie uda się rozwiązać sporu, na posiedzeniu przygotowawczym sporządza się z udziałem stron plan rozprawy.
 
-§ 1. Jeżeli w toku posiedzenia przygotowawczego nie udało się rozwiązać sporu, a zachodzą przesłanki rozpoznania sprawy w sposób przewidziany w art. 148 § 1, przewodniczący może wyznaczyć posiedzenie niejawne. W takim przypadku przepisu art. 148 § 3 nie stosuje się.
+§ 1¹. Jeżeli w toku posiedzenia przygotowawczego nie udało się rozwiązać sporu, a zachodzą przesłanki rozpoznania sprawy w sposób przewidziany w art. 148¹ § 1, przewodniczący może wyznaczyć posiedzenie niejawne. W takim przypadku przepisu art. 148¹ § 3 nie stosuje się.
 
 § 2. Posiedzenie przygotowawcze odbywa się według przepisów o posiedzeniu niejawnym. Z uwzględnieniem przepisów niniejszego rozdziału, przewodniczący może prowadzić posiedzenie przygotowawcze w taki sposób, jaki uzna za właściwy, a jeżeli przyczyni się to do osiągnięcia celów tego posiedzenia, przestrzeganie przepisów o posiedzeniach sądu nie jest konieczne. Przewodniczący może zarządzić przeprowadzenie posiedzenia jawnego przy użyciu urządzeń technicznych umożliwiających jego przeprowadzenie na odległość, z jednoczesną transmisją obrazu i dźwięku. W takim przypadku uczestnicy postępowania nie muszą przebywać w budynku sądu.
 
-§ 2. Jeżeli przepis szczególny nie stanowi inaczej, postanowienia wydane w toku posiedzenia przygotowawczego ogłasza się w obecności stron i nie podlegają one doręczeniu. Protokół posiedzenia przygotowawczego zawiera wymienienie wydanych postanowień i stwierdzenie, czy zostały ogłoszone.
+§ 2¹. Jeżeli przepis szczególny nie stanowi inaczej, postanowienia wydane w toku posiedzenia przygotowawczego ogłasza się w obecności stron i nie podlegają one doręczeniu. Protokół posiedzenia przygotowawczego zawiera wymienienie wydanych postanowień i stwierdzenie, czy zostały ogłoszone.
 
 § 3. Do udziału w posiedzeniu przygotowawczym są obowiązane osoby wezwane. Sąd dopuści do udziału w postępowaniu przygotowawczym stronę, która mimo braku wezwania stawiła się na posiedzenie.
 
@@ -1968,7 +1981,7 @@ source: pdf
 
 **Art. 205⁸.**
 
-§ 1. Z przebiegu posiedzenia przygotowawczego protokół sporządza się pisemnie. W protokole tym nie zamieszcza się oświadczeń stron złożonych w ramach prób ugodowego rozwiązania sporu; przepis art. 183 § 3 stosuje się odpowiednio. Przewodniczący może również odstąpić od zamieszczenia innych wzmianek, jeżeli może to ułatwić rozwiązanie sporu bez rozprawy. Przebieg posiedzenia przygotowawczego w części obejmującej próbę ugodowego rozwiązania sporu nie podlega utrwaleniu w sposób przewidziany w art. 9 .
+§ 1. Z przebiegu posiedzenia przygotowawczego protokół sporządza się pisemnie. W protokole tym nie zamieszcza się oświadczeń stron złożonych w ramach prób ugodowego rozwiązania sporu; przepis art. 183⁴ § 3 stosuje się odpowiednio. Przewodniczący może również odstąpić od zamieszczenia innych wzmianek, jeżeli może to ułatwić rozwiązanie sporu bez rozprawy. Przebieg posiedzenia przygotowawczego w części obejmującej próbę ugodowego rozwiązania sporu nie podlega utrwaleniu w sposób przewidziany w art. 9¹.
 
 § 2. Jeżeli zawarto ugodę, jej osnowę wciąga się do protokołu albo zamieszcza w odrębnym dokumencie, podpisanym przez strony, stanowiącym załącznik do protokołu. Przepis art. 223 § 1 zdanie trzecie stosuje się odpowiednio.
 
@@ -1998,13 +2011,13 @@ source: pdf
 
 § 3. W razie sporu co do poszczególnych zagadnień objętych planem rozprawy, odmowy lub niemożności złożenia przez stronę podpisu na projekcie planu rozprawy lub w razie braku podstaw do zatwierdzenia projektu planu rozprawy sąd postanowieniem sporządza plan rozprawy przez spisanie odrębnej sentencji.
 
-§ 4. Plan rozprawy z urzędu doręcza się stronom. Jeżeli plan rozprawy zawiera zobowiązanie adresowane do strony, w szczególności do osobistego stawiennictwa lub przedstawienia dokumentu, doręcza się go bezpośrednio stronie, nawet jeżeli ustanowiła pełnomocnika, z wyjątkiem strony, o której mowa w art. 1135 § 1.
+§ 4. Plan rozprawy z urzędu doręcza się stronom. Jeżeli plan rozprawy zawiera zobowiązanie adresowane do strony, w szczególności do osobistego stawiennictwa lub przedstawienia dokumentu, doręcza się go bezpośrednio stronie, nawet jeżeli ustanowiła pełnomocnika, z wyjątkiem strony, o której mowa w art. 1135⁵ § 1.
 
 § 5. Doręczenie planu rozprawy zastępuje zawiadomienie strony o terminach objętych nim posiedzeń i innych czynności, a także zastępuje wezwanie strony do wykonania wskazanych w nim obowiązków, o czym należy stronę pouczyć.
 
 **Art. 205¹¹.**
 
-§ 1. Plan rozprawy wiąże sąd w zakresie zawartych w nim rozstrzygnięć, o których mowa w art. 205 § 1. Zmiany planu rozprawy w tym zakresie sąd może dokonać postanowieniem. Zmiana terminów rozprawy następuje w drodze zarządzenia przewodniczącego.
+§ 1. Plan rozprawy wiąże sąd w zakresie zawartych w nim rozstrzygnięć, o których mowa w art. 205⁹ § 1. Zmiany planu rozprawy w tym zakresie sąd może dokonać postanowieniem. Zmiana terminów rozprawy następuje w drodze zarządzenia przewodniczącego.
 
 § 2. W razie potrzeby rozstrzygnięcia o dowodach nieobjętych planem rozprawy sąd wydaje odrębne postanowienie dowodowe.
 
@@ -2054,9 +2067,9 @@ source: pdf
 
 § 2. Każda ze stron jest obowiązana do złożenia oświadczenia co do twierdzeń strony przeciwnej dotyczących faktów. Strona jest przy tym obowiązana wyszczególnić fakty, którym zaprzecza.
 
-§ 2. Sąd poucza stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej o treści art. 162 § 1, art. 205 § 2, art. 229 i art. 230.
+§ 2¹. Sąd poucza stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej o treści art. 162 § 1, art. 205¹² § 2, art. 229 i art. 230.
 
-§ 2. Sąd poucza strony o możliwości ugodowego załatwienia sporu, w szczególności w drodze mediacji.
+§ 2². Sąd poucza strony o możliwości ugodowego załatwienia sporu, w szczególności w drodze mediacji.
 
 § 3. Ponadto rozprawa obejmuje, stosownie do okoliczności, postępowanie dowodowe i roztrząsanie jego wyników.
 
@@ -2157,9 +2170,9 @@ source: pdf
 
 - **1)** stronę nadużywającą skazać na grzywnę;
 - **2)** niezależnie od wyniku sprawy, odpowiednio do spowodowanej tym nadużyciem prawa procesowego zwłoki w jej rozpoznaniu, włożyć na stronę nadużywającą obowiązek zwrotu kosztów w części większej, niż wskazywałby wynik sprawy, a nawet zwrotu kosztów w całości;
-- **3)** na wniosek strony przeciwnej: przepisów o maksymalnej dopuszczalnej wysokości odsetek ustawowych za opóźnienie nie stosuje się.
+- **3)** na wniosek strony przeciwnej:
     - **a)** przyznać od strony nadużywającej koszty procesu podwyższone odpowiednio do spowodowanego tym nadużyciem zwiększenia nakładu pracy strony przeciwnej na prowadzenie sprawy, niewięcej jednak niż dwukrotnie,
-    - **b)** podwyższyć stopę odsetek zasądzonych od strony, której nadużycie spowodowało zwłokę w rozpoznaniu sprawy, za czas odpowiadający tej zwłoce, z tym że stopa może zostać podwyższona niewięcej niż dwukrotnie;
+    - **b)** podwyższyć stopę odsetek zasądzonych od strony, której nadużycie spowodowało zwłokę w rozpoznaniu sprawy, za czas odpowiadający tej zwłoce, z tym że stopa może zostać podwyższona niewięcej niż dwukrotnie; przepisów o maksymalnej dopuszczalnej wysokości odsetek ustawowych za opóźnienie nie stosuje się.
 
 #### DZIAŁ III Dowody
 
@@ -2212,7 +2225,7 @@ source: pdf
 - **3)** nieprzydatny do wykazania danego faktu;
 - **4)** niemożliwy do przeprowadzenia;
 - **5)** zmierzający jedynie do przedłużenia postępowania;
-- **6)** gdy wniosek strony nie odpowiada wymogom art. 235 , a strona mimo wezwania nie usunęła tego braku.
+- **6)** gdy wniosek strony nie odpowiada wymogom art. 235¹, a strona mimo wezwania nie usunęła tego braku.
 
 § 2. Pomijając dowód, sąd wydaje postanowienie, w którym wskazuje podstawę prawną tego rozstrzygnięcia.
 
@@ -2228,7 +2241,7 @@ source: pdf
 
 **Art. 238.**
 
-§ 1. Protokół sporządzony zgodnie z art. 157 § 1 , zawierający przebieg postępowania dowodowego przed sędzią wyznaczonym lub przed sądem wezwanym, podpisują, oprócz sędziego i protokolanta, także osoby przesłuchane oraz strony, jeżeli są obecne.
+§ 1. Protokół sporządzony zgodnie z art. 157 § 1¹, zawierający przebieg postępowania dowodowego przed sędzią wyznaczonym lub przed sądem wezwanym, podpisują, oprócz sędziego i protokolanta, także osoby przesłuchane oraz strony, jeżeli są obecne.
 
 § 2. Odmowę lub niemożność podpisania stwierdza się w protokole.
 
@@ -2300,13 +2313,13 @@ source: pdf
 
 § 1. Badania prawdziwości dokumentu można dokonać z udziałem biegłego.
 
-§ 1. Badanie prawdziwości pisma może nastąpić przez porównanie pisma na zakwestionowanym dokumencie z pismem tej samej osoby na innych dokumentach niewątpliwie prawdziwych. Sąd w razie potrzeby może wezwać osobę, od której pismo pochodzi, w celu napisania podyktowanych jej wyrazów.
+§ 1¹. Badanie prawdziwości pisma może nastąpić przez porównanie pisma na zakwestionowanym dokumencie z pismem tej samej osoby na innych dokumentach niewątpliwie prawdziwych. Sąd w razie potrzeby może wezwać osobę, od której pismo pochodzi, w celu napisania podyktowanych jej wyrazów.
 
 § 2. Od obowiązku złożenia próby pisma zwolniony jest ten, kto na zapytanie, czy pismo na dokumencie jest prawdziwe, mógłby jako świadek odmówić zeznania.
 
-§ 2. Sąd w razie potrzeby może wezwać wystawcę dokumentu sporządzonego w postaci elektronicznej do udostępnienia informatycznego nośnika danych, na którym ten dokument został zapisany.
+§ 2¹. Sąd w razie potrzeby może wezwać wystawcę dokumentu sporządzonego w postaci elektronicznej do udostępnienia informatycznego nośnika danych, na którym ten dokument został zapisany.
 
-§ 2. Od obowiązku udostępnienia informatycznego nośnika danych zwolniony jest ten, kto na pytanie, czy dokument sporządzono na tym informatycznym nośniku danych lub czy pochodzi on od niego, mógłby jako świadek odmówić zeznań.
+§ 2². Od obowiązku udostępnienia informatycznego nośnika danych zwolniony jest ten, kto na pytanie, czy dokument sporządzono na tym informatycznym nośniku danych lub czy pochodzi on od niego, mógłby jako świadek odmówić zeznań.
 
 § 3. Sąd może zastosować do osoby trzeciej, która nie wykonała zarządzeń sądu wydanych w myśl paragrafów poprzedzających, takie same środki przymusowe, jak wobec świadków.
 
@@ -2387,7 +2400,7 @@ source: pdf
 
 **Art. 273.**
 
-§ 1. Zeznanie świadka, po zapisaniu do protokołu, sporządzonego zgodnie z art. 157 § 1 , będzie mu odczytane i stosownie do okoliczności na podstawie jego uwag uzupełnione i sprostowane.
+§ 1. Zeznanie świadka, po zapisaniu do protokołu, sporządzonego zgodnie z art. 157 § 1¹, będzie mu odczytane i stosownie do okoliczności na podstawie jego uwag uzupełnione i sprostowane.
 
 § 2. Świadek może oddalić się z sądu niewcześniej niż po uzyskaniu na to zezwolenia przewodniczącego.
 
@@ -2441,9 +2454,9 @@ source: pdf
 
 § 1. Biegły składa przed rozpoczęciem czynności przyrzeczenie w następującym brzmieniu: „Świadomy znaczenia mych słów i odpowiedzialności przed prawem przyrzekam uroczyście, że powierzone mi obowiązki biegłego wykonam z całą sumiennością i bezstronnością”.
 
-§ 1. Biegły, któremu zlecono sporządzenie opinii na piśmie, może złożyć przyrzeczenie przez podpisanie tekstu przyrzeczenia, który załącza do opinii.
+§ 1¹. Biegły, któremu zlecono sporządzenie opinii na piśmie, może złożyć przyrzeczenie przez podpisanie tekstu przyrzeczenia, który załącza do opinii.
 
-§ 1. Od biegłego wpisanego na listę biegłych sądowych nie odbiera się przyrzeczenia. Biegły taki powołuje się na przyrzeczenie złożone przy ustanowieniu go w tym charakterze.
+§ 1². Od biegłego wpisanego na listę biegłych sądowych nie odbiera się przyrzeczenia. Biegły taki powołuje się na przyrzeczenie złożone przy ustanowieniu go w tym charakterze.
 
 § 2. Poza tym do przyrzeczenia biegłych stosuje się odpowiednio przepisy dotyczące przyrzeczenia świadków.
 
@@ -2477,7 +2490,7 @@ source: pdf
 
 § 3. Jeżeli opinia jest niezrozumiała, zawiera sprzeczności lub istotne braki, sąd może zarządzić, że przyznanie wynagrodzenia i zwrot wydatków nastąpi po jej uzupełnieniu lub wyjaśnieniu. Na postanowienie sądu zażalenie nie przysługuje.
 
-**Art. 289.** Do wezwania i przesłuchania biegłych stosuje się ponadto odpowiednio przepisy o świadkach, z wyjątkiem art. 263 oraz przepisów o przymusowym sprowadzeniu.
+**Art. 289.** Do wezwania i przesłuchania biegłych stosuje się ponadto odpowiednio przepisy o świadkach, z wyjątkiem art. 263¹ oraz przepisów o przymusowym sprowadzeniu.
 
 **Art. 290.**
 
@@ -2535,7 +2548,7 @@ source: pdf
 
 **Art. 303.** Sąd przesłucha najpierw strony bez odbierania przyrzeczenia. Jeżeli przesłuchanie to nie wyświetli dostatecznie faktów, sąd może przesłuchać według swego wyboru jedną ze stron ponownie, po uprzednim odebraniu od niej przyrzeczenia. Przesłuchanie jednej ze stron co do pewnego faktu z odebraniem od niej przyrzeczenia nie wyłącza takiego przesłuchania drugiej strony co do innego faktu.
 
-**Art. 304.** Przed przystąpieniem do przesłuchania sąd uprzedza strony, że obowiązane są zeznawać prawdę i że stosownie do okoliczności mogą być przesłuchane ponownie po odebraniu od nich przyrzeczenia. Przed odebraniem przyrzeczenia sąd uprzedza stronę o odpowiedzialności karnej za złożenie fałszywych zeznań. Poza tym do przesłuchania stron i składania przyrzeczenia stosuje się odpowiednio przepisy dotyczące świadków, w tym art. 263 , z wyjątkiem przepisów o środkach przymusowych.
+**Art. 304.** Przed przystąpieniem do przesłuchania sąd uprzedza strony, że obowiązane są zeznawać prawdę i że stosownie do okoliczności mogą być przesłuchane ponownie po odebraniu od nich przyrzeczenia. Przed odebraniem przyrzeczenia sąd uprzedza stronę o odpowiedzialności karnej za złożenie fałszywych zeznań. Poza tym do przesłuchania stron i składania przyrzeczenia stosuje się odpowiednio przepisy dotyczące świadków, w tym art. 263¹, z wyjątkiem przepisów o środkach przymusowych.
 
 ###### Oddział 7 Inne środki dowodowe
 
@@ -2551,7 +2564,7 @@ source: pdf
 
 § 3. Pobranie krwi i przesłanie jej do instytutu, o jakim mowa w art. 290, można zlecić biegłemu miejsca zamieszkania stron lub siedziby sądu.
 
-**Art. 308.** Dowody z innych dokumentów niż wymienione w art. 243 , w szczególności zawierających zapis obrazu, dźwięku albo obrazu i dźwięku, sąd przeprowadza, stosując odpowiednio przepisy o dowodzie z oględzin oraz o dowodzie z dokumentów.
+**Art. 308.** Dowody z innych dokumentów niż wymienione w art. 243¹, w szczególności zawierających zapis obrazu, dźwięku albo obrazu i dźwięku, sąd przeprowadza, stosując odpowiednio przepisy o dowodzie z oględzin oraz o dowodzie z dokumentów.
 
 **Art. 309.** Sposób przeprowadzenia dowodu innymi środkami dowodowymi niż wymienione w artykułach poprzedzających określi sąd zgodnie z ich charakterem, stosując odpowiednio przepisy o dowodach.
 
@@ -2627,9 +2640,7 @@ source: pdf
 
 § 4. W postępowaniu wszczętym za pośrednictwem systemu teleinformatycznego wyrok może być utrwalony w systemie teleinformatycznym i opatrzony kwalifikowanym podpisem elektronicznym.
 
-**Art. 325.**
-
-- **12)** Sentencja wyroku powinna zawierać wymienienie sądu, sędziów, protokolanta oraz prokuratora, jeżeli brał udział w sprawie, datę i miejsce rozpoznania sprawy i wydania wyroku, wymienienie stron i oznaczenie przedmiotu sprawy oraz rozstrzygnięcie sądu o żądaniach stron.
+**Art. 325.** Sentencja wyroku powinna zawierać wymienienie sądu, sędziów, protokolanta oraz prokuratora, jeżeli brał udział w sprawie, datę i miejsce rozpoznania sprawy i wydania wyroku, wymienienie stron i oznaczenie przedmiotu sprawy oraz rozstrzygnięcie sądu o żądaniach stron.
 
 **Art. 326.**
 
@@ -2784,7 +2795,7 @@ source: pdf
 
 § 1. Pozwany, przeciwko któremu zapadł wyrok zaoczny, może złożyć sprzeciw w ciągu dwóch tygodni od doręczenia mu wyroku.
 
-§ 2. W piśmie zawierającym sprzeciw pozwany powinien przytoczyć zarzuty, które pod rygorem ich utraty należy zgłosić przed wdaniem się w spór co do istoty sprawy, oraz twierdzenia i dowody. Przepis art. 205 § 1 zdanie drugie stosuje się odpowiednio.
+§ 2. W piśmie zawierającym sprzeciw pozwany powinien przytoczyć zarzuty, które pod rygorem ich utraty należy zgłosić przed wdaniem się w spór co do istoty sprawy, oraz twierdzenia i dowody. Przepis art. 205¹² § 1 zdanie drugie stosuje się odpowiednio.
 
 § 3. Sąd odrzuca sprzeciw niedopuszczalny, spóźniony, nieopłacony lub dotknięty brakami, których nie usunięto pomimo wezwania.
 
@@ -2794,7 +2805,7 @@ source: pdf
 
 § 1. Na wniosek pozwanego sąd zawiesi rygor natychmiastowej wykonalności nadany wyrokowi zaocznemu, jeżeli wyrok ten został wydany z naruszeniem przepisów o dopuszczalności jego wydania albo jeżeli pozwany uprawdopodobni, że jego niestawiennictwo było niezawinione, a przedstawione w sprzeciwie okoliczności wywołują wątpliwości co do zasadności wyroku zaocznego. Zawieszając wykonalność wyroku, sąd może zarządzić środki zabezpieczenia w myśl oddziału poprzedzającego.
 
-§ 1. Sąd może uchylić rygor natychmiastowej wykonalności nadany wyrokowi zaocznemu, jeżeli pozwany wykaże, że odpis pozwu doręczono w trybie przewidzianym w art. 139 § 1 na inny adres aniżeli aktualne w dacie doręczenia miejsce zamieszkania pozwanego.
+§ 1¹. Sąd może uchylić rygor natychmiastowej wykonalności nadany wyrokowi zaocznemu, jeżeli pozwany wykaże, że odpis pozwu doręczono w trybie przewidzianym w art. 139 § 1 na inny adres aniżeli aktualne w dacie doręczenia miejsce zamieszkania pozwanego.
 
 § 2. (uchylony)
 
@@ -2864,13 +2875,13 @@ source: pdf
 
 § 2. Postanowienie wydane na posiedzeniu niejawnym sąd doręcza z urzędu stronom, chyba że przepis szczególny stanowi inaczej. Doręczając postanowienie stronie niezastępowanej przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej, należy ją pouczyć o dopuszczalności, warunkach, terminie i sposobie złożenia wniosku o doręczenie uzasadnienia tego postanowienia i wniesienia środka zaskarżenia albo o tym, że postanowienie nie podlega uzasadnieniu lub zaskarżeniu.
 
-§ 2. Postanowienie wydane na posiedzeniu niejawnym sąd uzasadnia tylko wtedy, gdy podlega ono zaskarżeniu, i tylko na żądanie strony zgłoszone w terminie tygodnia od dnia doręczenia postanowienia. Postanowienie z uzasadnieniem doręcza się tylko tej stronie, która zażądała sporządzenia uzasadnienia i doręczenia postanowienia z uzasadnieniem.
+§ 2¹. Postanowienie wydane na posiedzeniu niejawnym sąd uzasadnia tylko wtedy, gdy podlega ono zaskarżeniu, i tylko na żądanie strony zgłoszone w terminie tygodnia od dnia doręczenia postanowienia. Postanowienie z uzasadnieniem doręcza się tylko tej stronie, która zażądała sporządzenia uzasadnienia i doręczenia postanowienia z uzasadnieniem.
 
-§ 2. Ilekroć przepis szczególny nakazuje sądowi uzasadnić z urzędu postanowienie wydane na posiedzeniu niejawnym, postanowienie to doręcza się z urzędu z uzasadnieniem.
+§ 2². Ilekroć przepis szczególny nakazuje sądowi uzasadnić z urzędu postanowienie wydane na posiedzeniu niejawnym, postanowienie to doręcza się z urzędu z uzasadnieniem.
 
-§ 2. Podlegające zaskarżeniu postanowienie wydane na posiedzeniu niejawnym sąd może z urzędu uzasadnić, jeżeli pozwoli to na usprawnienie postępowania lub jeżeli postanowienie dotyczy przyznania zwrotu kosztów osobie niebędącej stroną. W takim przypadku postanowienie z uzasadnieniem doręcza się wszystkim stronom lub osobom, których to postanowienie dotyczy.
+§ 2³. Podlegające zaskarżeniu postanowienie wydane na posiedzeniu niejawnym sąd może z urzędu uzasadnić, jeżeli pozwoli to na usprawnienie postępowania lub jeżeli postanowienie dotyczy przyznania zwrotu kosztów osobie niebędącej stroną. W takim przypadku postanowienie z uzasadnieniem doręcza się wszystkim stronom lub osobom, których to postanowienie dotyczy.
 
-§ 2. Doręczenie przez sąd z urzędu postanowienia z uzasadnieniem wydanego na posiedzeniu niejawnym zwalnia stronę od obowiązku zgłoszenia wniosku o doręczenie postanowienia z uzasadnieniem.
+§ 2⁴. Doręczenie przez sąd z urzędu postanowienia z uzasadnieniem wydanego na posiedzeniu niejawnym zwalnia stronę od obowiązku zgłoszenia wniosku o doręczenie postanowienia z uzasadnieniem.
 
 § 3. O ile przepis szczególny nie nakazuje doręczyć z urzędu postanowienia z uzasadnieniem, uzasadnienie sporządza się w terminie tygodnia od dnia wpływu do właściwego sądu wniosku o doręczenie postanowienia z uzasadnieniem, a jeżeli wniosek był dotknięty brakami – od dnia usunięcia tych braków.
 
@@ -2930,7 +2941,9 @@ source: pdf
 
 § 2. Apelację od wyroku sądu rejonowego rozpoznaje sąd okręgowy, a od wyroku sądu okręgowego jako pierwszej instancji – sąd apelacyjny.
 
-§ 3. (uchylony) § 3 . Sąd może zlecić przeprowadzenie dowodu sędziemu wyznaczonemu, także gdy przyczyni się to do przyspieszenia postępowania.
+§ 3. (uchylony)
+
+§ 3¹. Sąd może zlecić przeprowadzenie dowodu sędziemu wyznaczonemu, także gdy przyczyni się to do przyspieszenia postępowania.
 
 § 4. (uchylony)
 
@@ -2956,11 +2969,11 @@ source: pdf
 - **4)** powołanie, w razie potrzeby, nowych faktów lub dowodów;
 - **5)** wniosek o zmianę lub o uchylenie wyroku z zaznaczeniem zakresu żądanej zmiany lub uchylenia.
 
-§ 1. W zarzutach co do podstawy faktycznej rozstrzygnięcia należy wskazać fakty ustalone przez sąd pierwszej instancji niezgodnie z rzeczywistym stanem rzeczy lub istotne dla rozstrzygnięcia fakty nieustalone przez sąd pierwszej instancji.
+§ 1¹. W zarzutach co do podstawy faktycznej rozstrzygnięcia należy wskazać fakty ustalone przez sąd pierwszej instancji niezgodnie z rzeczywistym stanem rzeczy lub istotne dla rozstrzygnięcia fakty nieustalone przez sąd pierwszej instancji.
 
-§ 1. Powołując nowe fakty lub dowody, należy uprawdopodobnić, że ich powołanie w postępowaniu przed sądem pierwszej instancji nie było możliwe albo potrzeba ich powołania wynikła później.
+§ 1². Powołując nowe fakty lub dowody, należy uprawdopodobnić, że ich powołanie w postępowaniu przed sądem pierwszej instancji nie było możliwe albo potrzeba ich powołania wynikła później.
 
-§ 1. Powołując fakt wykazany dowodem utrwalonym za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, należy oznaczyć część zapisu dotyczącą tego faktu.
+§ 1³. Powołując fakt wykazany dowodem utrwalonym za pomocą urządzenia rejestrującego dźwięk albo obraz i dźwięk, należy oznaczyć część zapisu dotyczącą tego faktu.
 
 § 2. W sprawach o prawa majątkowe należy oznaczyć wartość przedmiotu zaskarżenia. Wartość ta może być oznaczona na kwotę wyższą od wartości przedmiotu sporu wskazanej w pozwie jedynie wtedy, gdy powód rozszerzył powództwo lub sąd orzekł ponad żądanie. Przepisy art. 19–24 i 25 § 1 stosuje się odpowiednio.
 
@@ -2968,11 +2981,11 @@ source: pdf
 
 § 1. Apelację wnosi się do sądu, który wydał zaskarżony wyrok, w terminie dwutygodniowym od doręczenia stronie skarżącej wyroku z uzasadnieniem.
 
-§ 1. W przypadku przedłużenia terminu do sporządzenia pisemnego uzasadnienia wyroku termin, o którym mowa w § 1, wynosi trzy tygodnie. O terminie tym sąd zawiadamia stronę doręczając jej wyrok z uzasadnieniem. Jeżeli w zawiadomieniu termin ten wskazano błędnie, a strona się do niego zastosowała, apelację uważa się za wniesioną w terminie.
+§ 1¹. W przypadku przedłużenia terminu do sporządzenia pisemnego uzasadnienia wyroku termin, o którym mowa w § 1, wynosi trzy tygodnie. O terminie tym sąd zawiadamia stronę doręczając jej wyrok z uzasadnieniem. Jeżeli w zawiadomieniu termin ten wskazano błędnie, a strona się do niego zastosowała, apelację uważa się za wniesioną w terminie.
 
 § 2. (uchylony)
 
-§ 3. Terminy, o których mowa w § 1 i 1 , uważa się za zachowane także wtedy, gdy przed ich upływem strona wniosła apelację do sądu drugiej instancji. W takich przypadkach sąd ten zawiadamia sąd pierwszej instancji o wniesieniu apelacji i żąda przedstawienia akt sprawy.
+§ 3. Terminy, o których mowa w § 1 i 1¹, uważa się za zachowane także wtedy, gdy przed ich upływem strona wniosła apelację do sądu drugiej instancji. W takich przypadkach sąd ten zawiadamia sąd pierwszej instancji o wniesieniu apelacji i żąda przedstawienia akt sprawy.
 
 **Art. 370.** (uchylony)
 
@@ -2992,7 +3005,7 @@ source: pdf
 
 **Art. 374.** Sąd drugiej instancji może rozpoznać sprawę na posiedzeniu niejawnym, jeżeli przeprowadzenie rozprawy nie jest konieczne. Rozpoznanie sprawy na posiedzeniu niejawnym jest niedopuszczalne, jeżeli strona w apelacji lub odpowiedzi na apelację złożyła wniosek o przeprowadzenie rozprawy, chyba że cofnięto pozew lub apelację albo zachodzi nieważność postępowania.
 
-**Art. 375.** Poza przypadkami określonymi w art. 391 , art. 373 i art. 374 przewodniczący wyznacza rozprawę.
+**Art. 375.** Poza przypadkami określonymi w art. 391¹, art. 373 i art. 374 przewodniczący wyznacza rozprawę.
 
 **Art. 376.** Rozprawa przed sądem drugiej instancji odbywa się bez względu na niestawiennictwo jednej lub obu stron. Wydany wyrok nie jest zaoczny.
 
@@ -3043,15 +3056,15 @@ source: pdf
 
 § 1. Sąd drugiej instancji uzasadnia z urzędu wyrok oraz postanowienie kończące postępowanie w sprawie.
 
-§ 1. W sprawach, w których:
+§ 1¹. W sprawach, w których:
 
 - **1)** apelację oddalono,
 - **2)** zmieniono zaskarżony wyrok lub
 - **3)** skarga kasacyjna ani zażalenie do Sądu Najwyższego nie przysługują – pisemne uzasadnienie sporządza się tylko wówczas, gdy strona zgłosiła wniosek o doręczenie orzeczenia z uzasadnieniem.
 
-§ 2. Pisemne uzasadnienie albo transkrypcję wygłoszonego uzasadnienia sporządza się w terminie dwóch tygodni od dnia ogłoszenia orzeczenia. Jeżeli ogłoszenia nie było, termin ten liczy się od dnia wydania orzeczenia. W sprawach, o których mowa w § 1 , pisemne uzasadnienie albo transkrypcję wygłoszonego uzasadnienia sporządza się w terminie dwóch tygodni od dnia zgłoszenia wniosku o doręczenie wyroku z uzasadnieniem.
+§ 2. Pisemne uzasadnienie albo transkrypcję wygłoszonego uzasadnienia sporządza się w terminie dwóch tygodni od dnia ogłoszenia orzeczenia. Jeżeli ogłoszenia nie było, termin ten liczy się od dnia wydania orzeczenia. W sprawach, o których mowa w § 1¹, pisemne uzasadnienie albo transkrypcję wygłoszonego uzasadnienia sporządza się w terminie dwóch tygodni od dnia zgłoszenia wniosku o doręczenie wyroku z uzasadnieniem.
 
-§ 2. W uzasadnieniu wyroku sądu drugiej instancji:
+§ 2¹. W uzasadnieniu wyroku sądu drugiej instancji:
 
 - **1)** wskazanie podstawy faktycznej rozstrzygnięcia może ograniczyć się do stwierdzenia, że sąd drugiej instancji przyjął za własne ustalenia sądu pierwszej instancji, chyba że sąd drugiej instancji zmienił lub uzupełnił te ustalenia; jeżeli sąd drugiej instancji przeprowadził postępowanie dowodowe lub odmiennie ocenił dowody przeprowadzone przed sądem pierwszej instancji, uzasadnienie powinno także zawierać ustalenie faktów, które sąd drugiej instancji uznał za udowodnione, dowodów, na których się oparł, i przyczyn, dla których innym dowodom odmówił wiarygodności i mocy dowodowej;
 - **2)** wyjaśnienie podstawy prawnej wyroku z przytoczeniem przepisów prawa powinno objąć ocenę poszczególnych zarzutów apelacyjnych, a poza tym może ograniczyć się do stwierdzenia, że sąd drugiej instancji przyjął za własne oceny sądu pierwszej instancji.
@@ -3066,7 +3079,7 @@ source: pdf
 
 § 1. Jeżeli na skutek wykonania orzeczenia stronie może być wyrządzona niepowetowana szkoda, sąd drugiej instancji na wniosek strony może wstrzymać wykonanie swego orzeczenia do czasu ukończenia postępowania kasacyjnego. Jeżeli apelację oddalono, sąd drugiej instancji może wstrzymać wykonanie także orzeczenia sądu pierwszej instancji.
 
-§ 1. W przypadku, o którym mowa w § 1, sąd drugiej instancji na wniosek strony może także uzależnić wykonanie orzeczenia od złożenia przez powoda stosownego zabezpieczenia.
+§ 1¹. W przypadku, o którym mowa w § 1, sąd drugiej instancji na wniosek strony może także uzależnić wykonanie orzeczenia od złożenia przez powoda stosownego zabezpieczenia.
 
 § 2. Zabezpieczenie może również polegać na wstrzymaniu wydania powodowi sum pieniężnych po ich wyegzekwowaniu od pozwanego lub na wstrzymaniu sprzedaży zajętego majątku.
 
@@ -3076,17 +3089,17 @@ source: pdf
 
 **Art. 388¹.**
 
-§ 1. W sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r. (Dz. U. z 1995 r. poz. 528 oraz z 1999 r. poz. 1085), zwanej dalej „konwencją haską z 1980 r.”, na żądanie podmiotu wymienionego w art. 519 § 2 zgłoszone sądowi, o którym mowa w art. 518 § 1, w terminie nieprzekraczającym dwóch tygodni od dnia uprawomocnienia się postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, wstrzymuje się z mocy prawa wykonanie tego postanowienia.
+§ 1. W sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie Konwencji dotyczącej cywilnych aspektów uprowadzenia dziecka za granicę, sporządzonej w Hadze dnia 25 października 1980 r. (Dz. U. z 1995 r. poz. 528 oraz z 1999 r. poz. 1085), zwanej dalej „konwencją haską z 1980 r.”, na żądanie podmiotu wymienionego w art. 519¹ § 2² zgłoszone sądowi, o którym mowa w art. 518² § 1, w terminie nieprzekraczającym dwóch tygodni od dnia uprawomocnienia się postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, wstrzymuje się z mocy prawa wykonanie tego postanowienia.
 
-§ 2. Wstrzymanie wykonania postanowienia, o którym mowa w § 1, ustaje, jeżeli podmiot wymieniony w art. 519 § 2 nie wniesie skargi kasacyjnej w terminie dwóch miesięcy od dnia uprawomocnienia się tego postanowienia.
+§ 2. Wstrzymanie wykonania postanowienia, o którym mowa w § 1, ustaje, jeżeli podmiot wymieniony w art. 519¹ § 2² nie wniesie skargi kasacyjnej w terminie dwóch miesięcy od dnia uprawomocnienia się tego postanowienia.
 
-§ 3. W przypadku wniesienia przez podmiot wymieniony w art. 519 § 2 skargi kasacyjnej w terminie dwóch miesięcy od dnia uprawomocnienia się postanowienia, o którym mowa w § 1, wstrzymanie wykonania tego postanowienia przedłuża się z mocy prawa do czasu ukończenia postępowania kasacyjnego.
+§ 3. W przypadku wniesienia przez podmiot wymieniony w art. 519¹ § 2² skargi kasacyjnej w terminie dwóch miesięcy od dnia uprawomocnienia się postanowienia, o którym mowa w § 1, wstrzymanie wykonania tego postanowienia przedłuża się z mocy prawa do czasu ukończenia postępowania kasacyjnego.
 
-§ 4. Podmiot, który zgłosił żądanie wstrzymania wykonania postanowienia, o którym mowa w § 1, może je cofnąć w terminie dwóch miesięcy od dnia uprawomocnienia się postanowienia, chyba że podmiot wymieniony w art. 519 § 2 wniósł skargę kasacyjną.
+§ 4. Podmiot, który zgłosił żądanie wstrzymania wykonania postanowienia, o którym mowa w § 1, może je cofnąć w terminie dwóch miesięcy od dnia uprawomocnienia się postanowienia, chyba że podmiot wymieniony w art. 519¹ § 2² wniósł skargę kasacyjną.
 
 § 5. Wskutek cofnięcia żądania wstrzymania wykonania postanowienia, o którym mowa w § 1, postanowienie to staje się wykonalne.
 
-**Art. 388².** Niezgłoszenie żądania zgodnie z art. 388 § 1 nie wyłącza możliwości wstrzymania wykonania postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką na wniosek strony złożony na podstawie art. 388 § 1.
+**Art. 388².** Niezgłoszenie żądania zgodnie z art. 388¹ § 1 nie wyłącza możliwości wstrzymania wykonania postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką na wniosek strony złożony na podstawie art. 388 § 1.
 
 **Art. 388³.** Wniesienie skargi nadzwyczajnej, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2024 r. poz. 622 oraz z 2026 r. poz. 26), w sprawie o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonej na podstawie konwencji haskiej z 1980 r. wstrzymuje z mocy prawa wykonanie postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką do czasu zakończenia postępowania z tej skargi.
 
@@ -3106,7 +3119,7 @@ source: pdf
 
 **Art. 391¹.**
 
-§ 1. W przypadku wniesienia apelacji od wyroku wydanego na podstawie art. 191 można pominąć czynności, które ustawa nakazuje podjąć na skutek wniesienia apelacji, w szczególności nie wzywać powoda do usunięcia jej braków ani uiszczenia opłaty. Sąd drugiej instancji może rozpoznać apelację na posiedzeniu niejawnym, nie doręczając apelacji osobie wskazanej jako pozwany ani nie rozpoznając wniosków złożonych wraz z tą apelacją.
+§ 1. W przypadku wniesienia apelacji od wyroku wydanego na podstawie art. 191¹ można pominąć czynności, które ustawa nakazuje podjąć na skutek wniesienia apelacji, w szczególności nie wzywać powoda do usunięcia jej braków ani uiszczenia opłaty. Sąd drugiej instancji może rozpoznać apelację na posiedzeniu niejawnym, nie doręczając apelacji osobie wskazanej jako pozwany ani nie rozpoznając wniosków złożonych wraz z tą apelacją.
 
 § 2. W przypadku wątpliwości apelację uważa się za wniesioną co do całości wyroku z wnioskiem o jego uchylenie i przekazanie sprawy do ponownego rozpoznania.
 
@@ -3116,14 +3129,14 @@ source: pdf
 
 § 5. Wyrok z pisemnym uzasadnieniem, o ile je sporządzono, i wymaganymi przez ustawę pouczeniami z urzędu doręcza się tylko powodowi.
 
-§ 6. Przepisu art. 394 § 1 nie stosuje się.
+§ 6. Przepisu art. 394¹ § 1¹ nie stosuje się.
 
-§ 7. W przypadku uchylenia wyroku wydanego na podstawie art. 191 w toku ponownego rozpoznania:
+§ 7. W przypadku uchylenia wyroku wydanego na podstawie art. 191¹ w toku ponownego rozpoznania:
 
 - **1)** ilekroć ustawa przewiduje zwrot pozwu, sąd umarza postępowanie;
 - **2)** wraz z odpisem pozwu doręcza się pozwanemu odpisy apelacji oraz wyroków sądów obu instancji z uzasadnieniami.
 
-##### Rozdział 1 (zawierający art. 392–393 [20] – uchylony)
+##### Rozdział 1¹ (zawierający art. 392–393 [20] – uchylony)
 
 ##### Rozdział 2 Zażalenie
 
@@ -3135,7 +3148,8 @@ source: pdf
 - **2)** zwrot pozwu;
 - **3)** odmowa odrzucenia pozwu;
 - **4)** przekazanie sprawy sądowi równorzędnemu lub niższemu albo podjęcie postępowania w innym trybie;
-- **5)** zawieszenie postępowania i odmowa podjęcia zawieszonego postępowania; 5 ) sprostowanie lub wykładnia orzeczenia albo ich odmowa;
+- **5)** zawieszenie postępowania i odmowa podjęcia zawieszonego postępowania;
+- **5¹)** sprostowanie lub wykładnia orzeczenia albo ich odmowa;
 - **6)** zwrot kosztów, określenie zasad ponoszenia przez strony kosztów procesu, zwrot opłaty lub obciążenie kosztami sądowymi – jeżeli strona nie składa środka zaskarżenia co do istoty sprawy.
 
 § 2. Termin do wniesienia zażalenia wynosi tydzień od dnia doręczenia postanowienia z uzasadnieniem, w tym także w przypadku, gdy doręczenie to nastąpiło z urzędu. Jeżeli przy wydaniu postanowienia sąd odstąpił od jego uzasadnienia, termin liczy się od dnia ogłoszenia postanowienia, a jeżeli podlegało ono doręczeniu – od dnia jego doręczenia.
@@ -3148,11 +3162,11 @@ source: pdf
 
 § 1. Zażalenie do Sądu Najwyższego przysługuje na postanowienie sądu drugiej instancji odrzucające skargę kasacyjną oraz na postanowienie sądu drugiej lub pierwszej instancji odrzucające skargę o stwierdzenie niezgodności z prawem prawomocnego orzeczenia.
 
-§ 1. Zażalenie do Sądu Najwyższego przysługuje także w razie uchylenia przez sąd drugiej instancji wyroku sądu pierwszej instancji i przekazania sprawy do ponownego rozpoznania.
+§ 1¹. Zażalenie do Sądu Najwyższego przysługuje także w razie uchylenia przez sąd drugiej instancji wyroku sądu pierwszej instancji i przekazania sprawy do ponownego rozpoznania.
 
 § 2. (uchylony)
 
-§ 3. Do postępowania przed Sądem Najwyższym toczącego się na skutek zażalenia stosuje się odpowiednio art. 394 § 2 i 3, art. 395, art. 397 § 1 i 1 , art. 398 § 3, art. 398 , art. 398 § 1 zdanie pierwsze, art. 398 , art. 398 i art. 398 .
+§ 3. Do postępowania przed Sądem Najwyższym toczącego się na skutek zażalenia stosuje się odpowiednio art. 394 § 2 i 3, art. 395, art. 397 § 1 i 1¹, art. 398⁶ § 3, art. 398¹⁴, art. 398¹⁵ § 1 zdanie pierwsze, art. 398¹⁶, art. 398¹⁷ i art. 398²¹.
 
 **Art. 394¹a.**
 
@@ -3174,35 +3188,37 @@ source: pdf
 - **14)** zatwierdzenie ugody w sprawie odwołania do sądu ochrony konkurencji i konsumentów;
 - **15)** wstrzymanie wykonania decyzji, w przypadku zawieszenia postępowania, na zgodny wniosek stron zamierzających zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
 
-§ 1. Sąd, który wydał zaskarżone postanowienie, odrzuca w składzie jednego sędziego zażalenie spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne, jak również zażalenie, którego braków strona nie usunęła w wyznaczonym terminie.
+§ 1¹. Sąd, który wydał zaskarżone postanowienie, odrzuca w składzie jednego sędziego zażalenie spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne, jak również zażalenie, którego braków strona nie usunęła w wyznaczonym terminie.
 
-§ 1. Sąd rozpoznaje zażalenie, o którym mowa w § 1, w składzie trzech sędziów.
+§ 1². Sąd rozpoznaje zażalenie, o którym mowa w § 1, w składzie trzech sędziów.
 
 § 2. W postępowaniu toczącym się na skutek zażalenia, o którym mowa w § 1, przepisy art. 394 § 2 i 3 oraz art. 395–397 stosuje się odpowiednio.
 
 § 3. Jeżeli w sądzie pierwszej instancji nie można utworzyć składu do rozpoznania zażalenia, zażalenie rozpoznaje sąd drugiej instancji. Okoliczność, o której mowa w zdaniu pierwszym, nie podlega badaniu przez sąd drugiej instancji.
 
-**Art. 394¹b.** Jeżeli zaskarżono postanowienie, o którym mowa w art. 394 § 1 i zarazem w art. 394 § 1, zażalenie rozpoznaje sąd drugiej instancji.
+**Art. 394¹b.** Jeżeli zaskarżono postanowienie, o którym mowa w art. 394 § 1 i zarazem w art. 394¹a § 1, zażalenie rozpoznaje sąd drugiej instancji.
 
 **Art. 394².**
 
 § 1. Zażalenie do innego składu sądu drugiej instancji przysługuje na postanowienie tego sądu o odrzuceniu apelacji, postanowienie o odrzuceniu skargi o wznowienie postępowania i postanowienie o umorzeniu postępowania wywołanego wniesieniem apelacji.
 
-§ 1. Zażalenie do innego składu sądu drugiej instancji przysługuje także na postanowienia tego sądu, których przedmiotem jest:
+§ 1¹. Zażalenie do innego składu sądu drugiej instancji przysługuje także na postanowienia tego sądu, których przedmiotem jest:
 
 - **1)** odmowa zwolnienia od kosztów sądowych lub cofnięcie takiego zwolnienia oraz odmowa ustanowienia adwokata lub radcy prawnego lub ich odwołanie,
 - **2)** oddalenie wniosku o wyłączenie sędziego,
 - **3)** zwrot kosztów procesu, o ile nie wniesiono skargi kasacyjnej,
-- **4)** zwrot kosztów nieopłaconej pomocy prawnej udzielonej z urzędu, 4 ) wynagrodzenie biegłego, mediatora i należności świadka,
-- **5)** skazanie świadka, biegłego, strony, jej pełnomocnika oraz osoby trzeciej na grzywnę, 5 ) odmowa uzasadnienia orzeczenia oraz jego doręczenia,
+- **4)** zwrot kosztów nieopłaconej pomocy prawnej udzielonej z urzędu,
+- **4¹)** wynagrodzenie biegłego, mediatora i należności świadka,
+- **5)** skazanie świadka, biegłego, strony, jej pełnomocnika oraz osoby trzeciej na grzywnę,
+- **5¹)** odmowa uzasadnienia orzeczenia oraz jego doręczenia,
 - **6)** zarządzenie przymusowego sprowadzenia i aresztowania świadka,
 - **7)** odmowa zwolnienia świadka i biegłego od grzywny i świadka od przymusowego sprowadzenia – z wyjątkiem postanowień wydanych w wyniku rozpoznania zażalenia na postanowienie sądu pierwszej instancji.
 
-§ 1. Jeżeli zażalenie, o którym mowa w § 1 i 1 , jest spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne albo jego braków strona nie usunęła w wyznaczonym terminie, sąd odrzuca je w składzie jednego sędziego. Na postanowienie przysługuje zażalenie do innego składu sądu drugiej instancji.
+§ 1². Jeżeli zażalenie, o którym mowa w § 1 i 1¹, jest spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne albo jego braków strona nie usunęła w wyznaczonym terminie, sąd odrzuca je w składzie jednego sędziego. Na postanowienie przysługuje zażalenie do innego składu sądu drugiej instancji.
 
-§ 1. Sąd rozpoznaje zażalenie, o którym mowa w § 1 i 1 , w składzie trzech sędziów.
+§ 1³. Sąd rozpoznaje zażalenie, o którym mowa w § 1 i 1¹, w składzie trzech sędziów.
 
-§ 2. W postępowaniu toczącym się na skutek zażalenia, o którym mowa w § 1– 1 , przepisy art. 394 § 2 i 3 oraz art. 395–397 stosuje się odpowiednio.
+§ 2. W postępowaniu toczącym się na skutek zażalenia, o którym mowa w § 1– 1², przepisy art. 394 § 2 i 3 oraz art. 395–397 stosuje się odpowiednio.
 
 **Art. 394³.**
 
@@ -3223,7 +3239,7 @@ source: pdf
 
 § 1. W przypadku wniesienia zażalenia sąd pierwszej instancji niezwłocznie przedstawia je wraz z aktami sądowi właściwemu do jego rozpoznania, chyba że zażalenie jest spóźnione lub z mocy prawa niedopuszczalne. W takim przypadku sąd, który wydał zaskarżone postanowienie, odrzuca zażalenie w składzie jednego sędziego.
 
-§ 1. Strona przeciwna może wnieść odpowiedź na zażalenie w terminie tygodnia od dnia doręczenia zażalenia, a w przypadkach gdy ustawa przewiduje doręczenie zaskarżonego postanowienia tylko jednej ze stron oraz w przypadkach wskazanych w art. 394 § 1 pkt 6 – od dnia wniesienia zażalenia.
+§ 1¹. Strona przeciwna może wnieść odpowiedź na zażalenie w terminie tygodnia od dnia doręczenia zażalenia, a w przypadkach gdy ustawa przewiduje doręczenie zaskarżonego postanowienia tylko jednej ze stron oraz w przypadkach wskazanych w art. 394¹a § 1 pkt 6 – od dnia wniesienia zażalenia.
 
 § 2. Jeżeli zażalenie zarzuca nieważność postępowania lub jest oczywiście uzasadnione, sąd, który wydał zaskarżone postanowienie, może, nie przesyłając akt sądowi drugiej instancji, uchylić zaskarżone postanowienie i w miarę potrzeby sprawę rozpoznać na nowo. Od ponownie wydanego postanowienia przysługują środki odwoławcze na zasadach ogólnych.
 
@@ -3233,7 +3249,7 @@ source: pdf
 
 § 1. Sąd rozpoznaje zażalenie na posiedzeniu niejawnym w składzie jednego sędziego.
 
-§ 1. Sąd drugiej instancji odrzuca zażalenie, jeżeli podlegało ono odrzuceniu przez sąd pierwszej instancji, jak również zażalenie, którego braków strona nie usunęła w wyznaczonym terminie.
+§ 1¹. Sąd drugiej instancji odrzuca zażalenie, jeżeli podlegało ono odrzuceniu przez sąd pierwszej instancji, jak również zażalenie, którego braków strona nie usunęła w wyznaczonym terminie.
 
 § 2. W postępowaniu toczącym się na skutek zażalenia sąd uzasadnia z urzędu postanowienie kończące to postępowanie. W sprawach, w których zażalenie oddalono lub zmieniono treść sentencji zaskarżonego postanowienia, pisemne uzasadnienie sporządza się tylko wówczas, gdy strona zgłosiła wniosek o doręczenie postanowienia z uzasadnieniem.
 
@@ -3264,12 +3280,12 @@ source: pdf
 
 § 3. Niedopuszczalna jest skarga kasacyjna od wyroku ustalającego nieistnienie małżeństwa lub orzekającego unieważnienie małżeństwa, jeżeli choćby jedna ze stron po uprawomocnieniu się wyroku zawarła związek małżeński.
 
-§ 4. Skarga kasacyjna jest niedopuszczalna w sprawach, w których powództwo oddalono na podstawie art. 191 . Skargę kasacyjną wniesioną w takich sprawach pozostawia się w aktach sprawy bez żadnych dalszych czynności. To samo dotyczy pism związanych z jej wniesieniem. O pozostawieniu skargi kasacyjnej i pism związanych z jej wniesieniem zawiadamia się powoda tylko raz – przy wniesieniu pierwszego pisma.
+§ 4. Skarga kasacyjna jest niedopuszczalna w sprawach, w których powództwo oddalono na podstawie art. 191¹. Skargę kasacyjną wniesioną w takich sprawach pozostawia się w aktach sprawy bez żadnych dalszych czynności. To samo dotyczy pism związanych z jej wniesieniem. O pozostawieniu skargi kasacyjnej i pism związanych z jej wniesieniem zawiadamia się powoda tylko raz – przy wniesieniu pierwszego pisma.
 
 § 5. Przepisu § 4 nie stosuje się:
 
-- **1)** gdy w wyniku uchylenia przez sąd drugiej instancji wyroku wydanego na podstawie art. 191 i przekazania sprawy sądowi pierwszej instancji do ponownego rozpoznania została ona rozpoznana na zasadach ogólnych;
-- **2)** do skargi kasacyjnej wniesionej przez podmiot, o którym mowa w art. 398 § 1, inny niż powód.
+- **1)** gdy w wyniku uchylenia przez sąd drugiej instancji wyroku wydanego na podstawie art. 191¹ i przekazania sprawy sądowi pierwszej instancji do ponownego rozpoznania została ona rozpoznana na zasadach ogólnych;
+- **2)** do skargi kasacyjnej wniesionej przez podmiot, o którym mowa w art. 398¹ § 1, inny niż powód.
 
 **Art. 398³.**
 
@@ -3302,13 +3318,13 @@ source: pdf
 
 **Art. 398⁶.**
 
-§ 1. Jeżeli skarga kasacyjna nie spełnia wymagań przewidzianych w art. 398 § 2 lub 3, przewodniczący w sądzie drugiej instancji wzywa skarżącego do usunięcia braków w terminie tygodniowym pod rygorem odrzucenia skargi.
+§ 1. Jeżeli skarga kasacyjna nie spełnia wymagań przewidzianych w art. 398⁴ § 2 lub 3, przewodniczący w sądzie drugiej instancji wzywa skarżącego do usunięcia braków w terminie tygodniowym pod rygorem odrzucenia skargi.
 
-§ 2. Sąd drugiej instancji odrzuca skargę kasacyjną wniesioną po upływie terminu, skargę niespełniającą wymagań określonych w art. 398 § 1, nieopłaconą oraz skargę, której braków nie usunięto w terminie lub z innych przyczyn niedopuszczalną.
+§ 2. Sąd drugiej instancji odrzuca skargę kasacyjną wniesioną po upływie terminu, skargę niespełniającą wymagań określonych w art. 398⁴ § 1, nieopłaconą oraz skargę, której braków nie usunięto w terminie lub z innych przyczyn niedopuszczalną.
 
 § 3. Sąd Najwyższy odrzuca skargę kasacyjną, która podlegała odrzuceniu przez sąd drugiej instancji, albo zwraca ją temu sądowi w celu usunięcia dostrzeżonych braków.
 
-§ 4. O odrzuceniu skargi kasacyjnej niespełniającej wymagań określonych w art. 398 § 1 sąd drugiej instancji albo Sąd Najwyższy zawiadamia właściwy organ samorządu zawodowego, do którego należy pełnomocnik.
+§ 4. O odrzuceniu skargi kasacyjnej niespełniającej wymagań określonych w art. 398⁴ § 1 sąd drugiej instancji albo Sąd Najwyższy zawiadamia właściwy organ samorządu zawodowego, do którego należy pełnomocnik.
 
 **Art. 398⁷.**
 
@@ -3345,7 +3361,7 @@ source: pdf
 
 § 4. Jeżeli w rozprawie bierze udział Prokurator Generalny lub upoważniony przez niego prokurator, przewodniczący udziela mu głosu po wysłuchaniu stron.
 
-**Art. 398¹².** Z wyjątkiem wypadków określonych w art. 173–175 , postępowanie przed Sądem Najwyższym ulega zawieszeniu jedynie na zgodny wniosek stron.
+**Art. 398¹².** Z wyjątkiem wypadków określonych w art. 173–175¹, postępowanie przed Sądem Najwyższym ulega zawieszeniu jedynie na zgodny wniosek stron.
 
 **Art. 398¹³.**
 
@@ -3403,7 +3419,7 @@ source: pdf
 
 § 1. Wniesienie skargi na postanowienie referendarza sądowego w przedmiocie kosztów sądowych lub kosztów procesu oraz na postanowienie o odmowie ustanowienia adwokata lub radcy prawnego wstrzymuje wykonalność tego postanowienia.
 
-§ 1. Orzeczenia, o których mowa w § 1, doręcza się wraz z uzasadnieniem. Uzasadnienie może ograniczać się do wskazania podstawy prawnej rozstrzygnięcia wraz z przytoczeniem przepisów prawa.
+§ 1¹. Orzeczenia, o których mowa w § 1, doręcza się wraz z uzasadnieniem. Uzasadnienie może ograniczać się do wskazania podstawy prawnej rozstrzygnięcia wraz z przytoczeniem przepisów prawa.
 
 § 2. Jeżeli wniesiono skargę na postanowienie referendarza sądowego wydane na podstawie art. 395 § 2, ponowne wydanie postanowienia na tej podstawie przez referendarza sądowego nie jest dopuszczalne.
 
@@ -3417,7 +3433,7 @@ source: pdf
 
 § 1. W wypadkach przewidzianych w dziale niniejszym można żądać wznowienia postępowania, które zostało zakończone prawomocnym wyrokiem.
 
-§ 2. Na podstawie określonej w art. 401 postępowanie może być wznowione również w razie zakończenia go postanowieniem.
+§ 2. Na podstawie określonej w art. 401¹ postępowanie może być wznowione również w razie zakończenia go postanowieniem.
 
 **Art. 400.** Niedopuszczalna jest skarga o wznowienie od wyroku orzekającego unieważnienie małżeństwa lub rozwód albo ustalającego nieistnienie małżeństwa, jeżeli choćby jedna ze stron zawarła po jego uprawomocnieniu się nowy związek małżeński.
 
@@ -3441,11 +3457,11 @@ source: pdf
 
 § 3. (uchylony)
 
-§ 4. Można żądać wznowienia, jeżeli na treść wyroku miało wpływ postanowienie niekończące postępowania w sprawie, wydane na podstawie aktu normatywnego uznanego przez Trybunał Konstytucyjny za niezgodny z Konstytucją, ratyfikowaną umową międzynarodową lub z ustawą, uchylone lub zmienione zgodnie z art. 416 .
+§ 4. Można żądać wznowienia, jeżeli na treść wyroku miało wpływ postanowienie niekończące postępowania w sprawie, wydane na podstawie aktu normatywnego uznanego przez Trybunał Konstytucyjny za niezgodny z Konstytucją, ratyfikowaną umową międzynarodową lub z ustawą, uchylone lub zmienione zgodnie z art. 416¹.
 
 **Art. 404.** Z powodu przestępstwa można żądać wznowienia jedynie wówczas, gdy czyn został ustalony prawomocnym wyrokiem skazującym, chyba że postępowanie karne nie może być wszczęte lub że zostało umorzone z innych przyczyn niż brak dowodów.
 
-**Art. 405.** Do wznowienia postępowania z przyczyn nieważności oraz na podstawie przewidzianej w art. 401 właściwy jest sąd, który wydał zaskarżone orzeczenie, a jeżeli zaskarżono orzeczenia sądów różnych instancji, właściwy jest sąd instancji wyższej. Do wznowienia postępowania na innej podstawie właściwy jest sąd, który ostatnio orzekał co do istoty sprawy.
+**Art. 405.** Do wznowienia postępowania z przyczyn nieważności oraz na podstawie przewidzianej w art. 401¹ właściwy jest sąd, który wydał zaskarżone orzeczenie, a jeżeli zaskarżono orzeczenia sądów różnych instancji, właściwy jest sąd instancji wyższej. Do wznowienia postępowania na innej podstawie właściwy jest sąd, który ostatnio orzekał co do istoty sprawy.
 
 **Art. 406.** Do postępowania ze skargi o wznowienie stosuje się odpowiednio przepisy o postępowaniu przed sądem pierwszej instancji, jeżeli przepisy poniższe nie stanowią inaczej.
 
@@ -3453,7 +3469,7 @@ source: pdf
 
 § 1. Skargę o wznowienie wnosi się w terminie trzymiesięcznym; termin ten liczy się od dnia, w którym strona dowiedziała się o podstawie wznowienia, a gdy podstawą jest pozbawienie możności działania lub brak należytej reprezentacji – od dnia, w którym o wyroku dowiedziała się strona, jej organ lub jej przedstawiciel ustawowy.
 
-§ 2. W sytuacji określonej w art. 401 skargę o wznowienie wnosi się w terminie trzech miesięcy od dnia wejścia w życie orzeczenia Trybunału Konstytucyjnego. Jeżeli w chwili wydania orzeczenia Trybunału Konstytucyjnego orzeczenie, o którym mowa w art. 401 , nie było jeszcze prawomocne na skutek wniesienia środka odwoławczego, który został następnie odrzucony, termin biegnie od dnia doręczenia postanowienia o odrzuceniu, a w wypadku wydania go na posiedzeniu jawnym – od dnia ogłoszenia tego postanowienia.
+§ 2. W sytuacji określonej w art. 401¹ skargę o wznowienie wnosi się w terminie trzech miesięcy od dnia wejścia w życie orzeczenia Trybunału Konstytucyjnego. Jeżeli w chwili wydania orzeczenia Trybunału Konstytucyjnego orzeczenie, o którym mowa w art. 401¹, nie było jeszcze prawomocne na skutek wniesienia środka odwoławczego, który został następnie odrzucony, termin biegnie od dnia doręczenia postanowienia o odrzuceniu, a w wypadku wydania go na posiedzeniu jawnym – od dnia ogłoszenia tego postanowienia.
 
 **Art. 408.** Po upływie lat dziesięciu od dnia uprawomocnienia się wyroku nie można żądać wznowienia, z wyjątkiem przypadku, gdy strona była pozbawiona możności działania lub nie była należycie reprezentowana.
 
@@ -3469,7 +3485,7 @@ source: pdf
 
 § 1. Niedopuszczalna jest skarga o wznowienie postępowania ponownie wniesiona w tej samej sprawie przez tę samą stronę i oparta na tych samych podstawach, chyba że okoliczności sprawy wykluczają taką ocenę.
 
-§ 2. Do skargi, o której mowa w § 1, przepisy art. 394 § 3 i 4 stosuje się odpowiednio.
+§ 2. Do skargi, o której mowa w § 1, przepisy art. 394³ § 3 i 4 stosuje się odpowiednio.
 
 **Art. 411.** (uchylony)
 
@@ -3493,7 +3509,7 @@ source: pdf
 
 § 1. Niedopuszczalne jest dalsze wznowienie postępowania zakończonego prawomocnym orzeczeniem wydanym na skutek skargi o wznowienie.
 
-§ 2. Przepisu § 1 nie stosuje się, jeżeli skarga o wznowienie postępowania została oparta na podstawie wznowienia określonej w art. 401 .
+§ 2. Przepisu § 1 nie stosuje się, jeżeli skarga o wznowienie postępowania została oparta na podstawie wznowienia określonej w art. 401¹.
 
 **Art. 416¹.** W sprawie zakończonej prawomocnym wyrokiem mogą być uchylone postanowienia niekończące postępowania w sprawie, jeżeli zostały wydane na podstawie aktu normatywnego uznanego przez Trybunał Konstytucyjny za niezgodny z Konstytucją, ratyfikowaną umową międzynarodową lub z ustawą. Przepisy o wznowieniu postępowania stosuje się odpowiednio.
 
@@ -3515,7 +3531,7 @@ source: pdf
 
 **Art. 424¹b.** W wypadku prawomocnych orzeczeń, od których skarga nie przysługuje, odszkodowania z tytułu szkody wyrządzonej przez wydanie prawomocnego orzeczenia niezgodnego z prawem można domagać się bez uprzedniego stwierdzenia niezgodności orzeczenia z prawem w postępowaniu ze skargi, chyba że strona nie skorzystała z przysługujących jej środków prawnych.
 
-**Art. 424².** W wypadkach określonych w art. 424 skargę może wnieść także Prokurator Generalny, jeżeli niezgodność wyroku z prawem wynika z naruszenia podstawowych zasad porządku prawnego, Rzecznik Praw Obywatelskich – jeżeli niezgodność wyroku z prawem wynika z naruszenia konstytucyjnych wolności albo praw człowieka i obywatela, albo Rzecznik Praw Dziecka – jeżeli niezgodność wyroku z prawem wynika z naruszenia praw dziecka.
+**Art. 424².** W wypadkach określonych w art. 424¹ skargę może wnieść także Prokurator Generalny, jeżeli niezgodność wyroku z prawem wynika z naruszenia podstawowych zasad porządku prawnego, Rzecznik Praw Obywatelskich – jeżeli niezgodność wyroku z prawem wynika z naruszenia konstytucyjnych wolności albo praw człowieka i obywatela, albo Rzecznik Praw Dziecka – jeżeli niezgodność wyroku z prawem wynika z naruszenia praw dziecka.
 
 **Art. 424³.** Od tego samego wyroku strona może wnieść tylko jedną skargę.
 
@@ -3529,7 +3545,7 @@ source: pdf
 - **2)** przytoczenie jej podstaw oraz ich uzasadnienie;
 - **3)** wskazanie przepisu prawa, z którym zaskarżony wyrok jest niezgodny;
 - **4)** uprawdopodobnienie wyrządzenia szkody, spowodowanej przez wydanie wyroku, którego skarga dotyczy;
-- **5)** wykazanie, że wzruszenie zaskarżonego wyroku w drodze innych środków prawnych przysługujących stronie na podstawie kodeksu nie było ani nie jest możliwe, a ponadto – gdy skargę wniesiono na podstawie art. 424 § 2 – że występuje wyjątkowy przypadek uzasadniający wniesienie skargi;
+- **5)** wykazanie, że wzruszenie zaskarżonego wyroku w drodze innych środków prawnych przysługujących stronie na podstawie kodeksu nie było ani nie jest możliwe, a ponadto – gdy skargę wniesiono na podstawie art. 424¹ § 2 – że występuje wyjątkowy przypadek uzasadniający wniesienie skargi;
 - **6)** wniosek o stwierdzenie niezgodności wyroku z prawem.
 
 § 2. Ponadto skarga powinna czynić zadość wymaganiom przewidzianym dla pisma procesowego. Do skargi – oprócz jej odpisów dla doręczenia ich uczestniczącym w sprawie osobom – dołącza się dwa odpisy przeznaczone do akt Sądu Najwyższego.
@@ -3538,19 +3554,17 @@ source: pdf
 
 § 1. Skargę wnosi się do sądu, który wydał zaskarżony wyrok, w terminie dwóch lat od dnia jego uprawomocnienia się.
 
-§ 2. W razie stwierdzenia niezachowania warunków formalnych określonych w art. 424 § 2, przewodniczący wzywa o poprawienie lub uzupełnienie skargi.
+§ 2. W razie stwierdzenia niezachowania warunków formalnych określonych w art. 424⁵ § 2, przewodniczący wzywa o poprawienie lub uzupełnienie skargi.
 
-§ 3. Sąd odrzuca skargę wniesioną z naruszeniem art. 87 § 1, spóźnioną, nieopłaconą lub z innych przyczyn niedopuszczalną, jak również skargę, której braków strona nie usunęła w wyznaczonym terminie.
+§ 3. Sąd odrzuca skargę wniesioną z naruszeniem art. 87¹ § 1, spóźnioną, nieopłaconą lub z innych przyczyn niedopuszczalną, jak również skargę, której braków strona nie usunęła w wyznaczonym terminie.
 
 **Art. 424⁷.** Po doręczeniu skargi stronie przeciwnej, a gdy skargę wniósł Prokurator Generalny, Rzecznik Praw Obywatelskich lub Rzecznik Praw Dziecka – obydwu stronom, sąd przedstawia niezwłocznie akta sprawy Sądowi Najwyższemu.
 
 **Art. 424⁸.**
 
-§ 1. Sąd Najwyższy odrzuca skargę, jeżeli ulegała ona odrzuceniu przez sąd niższej instancji, skargę niespełniającą wymagań określonych w art. 424 § 1, jak również skargę z innych przyczyn niedopuszczalną.
+§ 1. Sąd Najwyższy odrzuca skargę, jeżeli ulegała ona odrzuceniu przez sąd niższej instancji, skargę niespełniającą wymagań określonych w art. 424⁵ § 1, jak również skargę z innych przyczyn niedopuszczalną.
 
-§ 2. Skarga podlega także odrzuceniu, jeżeli zmiana zaskarżonego wyroku w drodze innych środków prawnych przysługujących stronie na podstawie kodeksu była lub jest możliwa albo jeżeli nie zachodzi wyjątek, o którym mowa w art. 424
-
-§ 2
+§ 2. Skarga podlega także odrzuceniu, jeżeli zmiana zaskarżonego wyroku w drodze innych środków prawnych przysługujących stronie na podstawie kodeksu była lub jest możliwa albo jeżeli nie zachodzi wyjątek, o którym mowa w art. 424¹ § 2.
 
 **Art. 424⁹.** Sąd Najwyższy odmawia przyjęcia skargi do rozpoznania, jeżeli jest oczywiście bezzasadna.
 
@@ -3658,7 +3672,7 @@ source: pdf
 
 **Art. 445².** W każdym stanie sprawy o rozwód lub separację sąd może skierować strony do mediacji w celu ugodowego załatwienia spornych kwestii dotyczących zaspokojenia potrzeb rodziny, alimentów, sposobu sprawowania władzy rodzicielskiej, kontaktów z dziećmi oraz spraw majątkowych podlegających rozstrzygnięciu w wyroku orzekającym rozwód lub separację. Przepis art. 436 § 4 stosuje się odpowiednio.
 
-**Art. 445³.** Na wniosek strony stosuje się przepisy art. 582 § 2 lub 3.
+**Art. 445³.** Na wniosek strony stosuje się przepisy art. 582¹ § 2 lub 3.
 
 **Art. 446.** W razie śmierci jednego z małżonków postępowanie umarza się.
 
@@ -3694,9 +3708,9 @@ source: pdf
 
 **Art. 451.**
 
-§ 1. Przepisy art. 444, art. 445, art. 445 i art. 446 stosuje się odpowiednio w sprawach o unieważnienie małżeństwa.
+§ 1. Przepisy art. 444, art. 445, art. 445¹ i art. 446¹ stosuje się odpowiednio w sprawach o unieważnienie małżeństwa.
 
-§ 2. Przepis art. 446 stosuje się w sprawach o ustalenie istnienia lub nieistnienia małżeństwa.
+§ 2. Przepis art. 446¹ stosuje się w sprawach o ustalenie istnienia lub nieistnienia małżeństwa.
 
 **Art. 452.** W sprawach o ustanowienie rozdzielności majątkowej między małżonkami stosuje się odpowiednio przepisy art. 426, 431, 432, 435 § 1, 441 i 446.
 
@@ -3710,7 +3724,7 @@ source: pdf
 
 § 1. W sprawach o ustalenie macierzyństwa albo ojcostwa prokurator wytaczając powództwo wskazuje w pozwie dziecko, na którego rzecz wytacza powództwo, oraz pozywa odpowiednio matkę dziecka albo domniemanego ojca, a jeżeli osoby te nie żyją – kuratora ustanowionego na ich miejsce.
 
-§ 1. W sprawach o zaprzeczenie macierzyństwa prokurator, wytaczając powództwo, pozywa kobietę wpisaną jako matka w akcie urodzenia dziecka, mężczyznę, którego ojcostwo zostało ustalone z uwzględnieniem jej macierzyństwa, oraz dziecko, a jeżeli osoby te nie żyją – kuratora ustanowionego na ich miejsce.
+§ 1¹. W sprawach o zaprzeczenie macierzyństwa prokurator, wytaczając powództwo, pozywa kobietę wpisaną jako matka w akcie urodzenia dziecka, mężczyznę, którego ojcostwo zostało ustalone z uwzględnieniem jej macierzyństwa, oraz dziecko, a jeżeli osoby te nie żyją – kuratora ustanowionego na ich miejsce.
 
 § 2. W sprawach o zaprzeczenie ojcostwa prokurator, wytaczając powództwo, pozywa męża matki dziecka, a jeżeli ten nie żyje – kuratora ustanowionego na jego miejsce, matkę dziecka, jeżeli ta żyje, oraz dziecko, a jeżeli dziecko nie żyje – kuratora ustanowionego na jego miejsce.
 
@@ -3754,7 +3768,7 @@ source: pdf
 
 **Art. 458¹.**
 
-§ 1. Przepisy niniejszego działu stosuje się w sprawach gospodarczych podlegających rozpoznaniu w procesie. Nie dotyczy to spraw, o których mowa w art. 458 § 1 pkt 5 i 6, jeżeli jedną ze stron jest konsument, z tym że sprawy te podlegają rozpoznaniu przez sąd gospodarczy.
+§ 1. Przepisy niniejszego działu stosuje się w sprawach gospodarczych podlegających rozpoznaniu w procesie. Nie dotyczy to spraw, o których mowa w art. 458² § 1 pkt 5 i 6, jeżeli jedną ze stron jest konsument, z tym że sprawy te podlegają rozpoznaniu przez sąd gospodarczy.
 
 § 2. W sprawach gospodarczych rozpoznawanych według przepisów niniejszego działu przepisy o innych postępowaniach odrębnych stosuje się w zakresie, w którym nie są sprzeczne z przepisami niniejszego działu. Nie dotyczy to spraw gospodarczych rozpoznawanych w europejskim postępowaniu nakazowym, europejskim postępowaniu w sprawie drobnych roszczeń oraz elektronicznym postępowaniu upominawczym.
 
@@ -3764,7 +3778,7 @@ source: pdf
 
 - **1)** ze stosunków cywilnych między przedsiębiorcami w zakresie prowadzonej przez nich działalności gospodarczej;
 - **2)** określone w pkt 1, choćby którakolwiek ze stron zaprzestała prowadzenia działalności gospodarczej;
-- **3)** ze stosunku spółki oraz dotyczące roszczeń, o których mowa w art. 21 –21 , art. 291–300, art. 300 –300 i art. 479–490 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176 i 187);
+- **3)** ze stosunku spółki oraz dotyczące roszczeń, o których mowa w art. 21¹²–21¹⁴, art. 291–300, art. 300¹²³–300¹³⁴ i art. 479–490 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176 i 187);
 - **4)** przeciwko przedsiębiorcom o zaniechanie naruszania środowiska i przywrócenie do stanu poprzedniego lub o naprawienie szkody z tym związanej oraz o zakazanie albo ograniczenie działalności zagrażającej środowisku;
 - **5)** z umów o roboty budowlane oraz ze ściśle związanych z procesem budowlanym umów służących wykonaniu robót budowlanych;
 - **6)** z umów leasingu;
@@ -3784,7 +3798,7 @@ source: pdf
 
 **Art. 458³a.**
 
-§ 1. W sprawach, o których mowa w art. 458 § 1 pkt 5, sąd przed posiedzeniem przygotowawczym albo pierwszym posiedzeniem wyznaczonym na rozprawę kieruje strony do mediacji.
+§ 1. W sprawach, o których mowa w art. 458² § 1 pkt 5, sąd przed posiedzeniem przygotowawczym albo pierwszym posiedzeniem wyznaczonym na rozprawę kieruje strony do mediacji.
 
 § 2. Przepisu § 1 nie stosuje się do spraw podlegających rozpoznaniu w postępowaniu upominawczym, elektronicznym postępowaniu upominawczym albo postępowaniu nakazowym. W przypadku gdy po wydaniu nakazu zapłaty wniesiono sprzeciw w postępowaniu upominawczym albo zarzuty w postępowaniu nakazowym, sąd przed posiedzeniem przygotowawczym albo pierwszym posiedzeniem wyznaczonym na rozprawę kieruje strony do mediacji.
 
@@ -3792,7 +3806,7 @@ source: pdf
 
 **Art. 458⁴.**
 
-§ 1. Stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej sąd poucza o treści art. 458 § 1 i 4, art. 458 , art. 458 oraz art. 458 .
+§ 1. Stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej sąd poucza o treści art. 458⁵ § 1 i 4, art. 458⁶, art. 458¹⁰ oraz art. 458¹¹.
 
 § 2. Pouczeń, o których mowa w § 1, udziela się powodowi niezwłocznie po wniesieniu pozwu, a pozwanemu – równocześnie z doręczeniem odpisu pozwu. Jeżeli zachodzą przesłanki wydania nakazu zapłaty, pouczeń udziela się równocześnie z doręczeniem nakazu zapłaty.
 
@@ -3804,7 +3818,7 @@ source: pdf
 
 § 1. Powód jest obowiązany powołać wszystkie twierdzenia i dowody w pozwie, a pozwany – w odpowiedzi na pozew.
 
-§ 2. Doręczając pouczenia, o których mowa w art. 458 § 1, przewodniczący wzywa stronę, by w wyznaczonym terminie, niekrótszym niż tydzień, powołała wszystkie twierdzenia i dowody.
+§ 2. Doręczając pouczenia, o których mowa w art. 458⁴ § 1, przewodniczący wzywa stronę, by w wyznaczonym terminie, niekrótszym niż tydzień, powołała wszystkie twierdzenia i dowody.
 
 § 3. Stosownie do okoliczności sprawy przewodniczący może określić inny termin do powołania przez stronę twierdzeń i dowodów.
 
@@ -3814,7 +3828,7 @@ source: pdf
 
 § 1. Na wniosek strony, która nie jest przedsiębiorcą lub jest przedsiębiorcą będącym osobą fizyczną, sąd rozpoznaje sprawę z pominięciem przepisów niniejszego działu.
 
-§ 2. Wniosek, o którym mowa w § 1, strona może złożyć w terminie tygodnia od dnia doręczenia jej na piśmie pouczeń, o których mowa w art. 458 § 1, a jeżeli doręczenie pouczeń nie było wymagane – w pozwie albo pierwszym piśmie procesowym pozwanego.
+§ 2. Wniosek, o którym mowa w § 1, strona może złożyć w terminie tygodnia od dnia doręczenia jej na piśmie pouczeń, o których mowa w art. 458⁴ § 1, a jeżeli doręczenie pouczeń nie było wymagane – w pozwie albo pierwszym piśmie procesowym pozwanego.
 
 **Art. 458⁷.**
 
@@ -3850,7 +3864,7 @@ source: pdf
 
 **Art. 458¹⁰.** Dowód z zeznań świadków sąd może dopuścić jedynie wtedy, gdy po wyczerpaniu innych środków dowodowych lub w ich braku pozostały niewyjaśnione fakty istotne dla rozstrzygnięcia sprawy.
 
-**Art. 458¹¹.** Czynność strony, w szczególności oświadczenie woli lub wiedzy, z którą prawo łączy nabycie, utratę lub zmianę uprawnienia strony w zakresie danego stosunku prawnego, może być wykazana tylko dokumentem, o którym mowa w art. 77 Kodeksu cywilnego, chyba że strona wykaże, że nie może przedstawić dokumentu z przyczyn od niej niezależnych.
+**Art. 458¹¹.** Czynność strony, w szczególności oświadczenie woli lub wiedzy, z którą prawo łączy nabycie, utratę lub zmianę uprawnienia strony w zakresie danego stosunku prawnego, może być wykazana tylko dokumentem, o którym mowa w art. 77³ Kodeksu cywilnego, chyba że strona wykaże, że nie może przedstawić dokumentu z przyczyn od niej niezależnych.
 
 **Art. 458¹².** Niezależnie od wyniku sprawy sąd może obciążyć kosztami procesu w całości lub części stronę, która przed wytoczeniem powództwa zaniechała próby dobrowolnego rozwiązania sporu, uchyliła się od udziału w niej lub uczestniczyła w niej w złej wierze i przez to przyczyniła się do zbędnego wytoczenia powództwa lub wadliwego określenia przedmiotu sprawy.
 
@@ -3886,7 +3900,9 @@ source: pdf
 
 **Art. 459.** Przepisy niniejszego rozdziału stosuje się w sprawach z zakresu prawa pracy, a także w sprawach z zakresu ubezpieczeń społecznych.
 
-**Art. 460.** [§ 1. Zdolność sądową i procesową ma także pracodawca, chociażby nie posiadał osobowości prawnej, a w sprawach z zakresu ubezpieczeń społecznych zdolność tę ma organ rentowy i wojewódzki zespół do spraw orzekania o niepełnosprawności.] <§ 1. Zdolność sądową i procesową ma także:
+**Art. 460.**
+
+§ 1. Zdolność sądową i procesową ma także:
 
 - **1)** pracodawca, choćby nie posiadał osobowości prawnej;
 - **2)** okręgowy inspektor pracy – w sprawach z zakresu prawa pracy;
@@ -3896,19 +3912,25 @@ source: pdf
 
 **Art. 461.**
 
-§ 1. Powództwo w sprawie z zakresu prawa pracy można wytoczyć bądź przed sąd ogólnie właściwy dla pozwanego, bądź przed sąd, w którego obszarze właściwości praca jest, była lub miała być wykonywana. [§ 1 . Do właściwości sądów rejonowych, bez względu na wartość przedmiotu sporu, należą sprawy z zakresu prawa pracy o ustalenie istnienia lub treści stosunku pracy, o uznanie bezskuteczności wypowiedzenia stosunku pracy, o przywrócenie do pracy i przywrócenie poprzednich warunków pracy lub płacy oraz łącznie z nimi dochodzone roszczenia i o odszkodowanie w przypadku nieuzasadnionego lub naruszającego przepisy wypowiedzenia oraz rozwiązania stosunku pracy, a także sprawy dotyczące kar porządkowych i świadectwa pracy oraz roszczenia z tym związane.] <§ 1 . Do właściwości sądów rejonowych, bez względu na wartość przedmiotu sporu, należą sprawy z zakresu prawa pracy o ustalenie istnienia lub treści stosunku pracy, o uznanie bezskuteczności wypowiedzenia stosunku pracy, o przywrócenie do pracy i przywrócenie poprzednich warunków pracy lub płacy oraz łącznie z nimi dochodzone roszczenia i o odszkodowanie w przypadku nieuzasadnionego lub naruszającego przepisy wypowiedzenia oraz rozwiązania stosunku pracy, sprawy dotyczące kar porządkowych i świadectwa pracy oraz roszczenia z tym związane, a także sprawy dotyczące odwołań od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.> <§ 1 . Do właściwości sądów okręgowych, bez względu na wartość przedmiotu sporu, należą sprawy z zakresu prawa pracy dotyczące odwołań od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.
+§ 1. Powództwo w sprawie z zakresu prawa pracy można wytoczyć bądź przed sąd ogólnie właściwy dla pozwanego, bądź przed sąd, w którego obszarze właściwości praca jest, była lub miała być wykonywana.
+
+§ 1¹. Do właściwości sądów rejonowych, bez względu na wartość przedmiotu sporu, a także majątkowy lub niemajątkowy charakter sprawy, należą sprawy z zakresu prawa pracy o ustalenie istnienia lub treści stosunku pracy, o uznanie bezskuteczności wypowiedzenia stosunku pracy, o przywrócenie do pracy i przywrócenie poprzednich warunków pracy lub płacy oraz łącznie z nimi dochodzone roszczenia i o odszkodowanie w przypadku nieuzasadnionego lub naruszającego przepisy wypowiedzenia oraz rozwiązania stosunku pracy, sprawy dotyczące kar porządkowych i świadectwa pracy oraz roszczenia z tym związane, sprawy dotyczące ochrony dóbr osobistych, mobbingu, naruszenia zasady równego traktowania w zatrudnieniu, a także sprawy dotyczące odwołań od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.
+
+§ 1². Do właściwości sądów okręgowych, bez względu na wartość przedmiotu sporu, należą sprawy z zakresu prawa pracy dotyczące odwołań od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.
 
 § 2. W sprawach z zakresu ubezpieczeń społecznych właściwy jest sąd, w którego obszarze właściwości ma miejsce zamieszkania albo siedzibę strona odwołująca się od decyzji wydanej przez organ rentowy lub orzeczenia wydanego przez wojewódzki zespół do spraw orzekania o niepełnosprawności lub decyzji wydanej przez ten zespół, jak również występująca z żądaniem w pozostałych sprawach z zakresu ubezpieczeń społecznych wymienionych w art. 476 § 3. Jeżeli na tej podstawie nie można ustalić sądu właściwego, właściwy jest sąd, w którego obszarze właściwości ma siedzibę organ rentowy, a w sprawie, w której występuje wymieniony w art. 476 § 3 organ inny niż rentowy – ten organ.
 
-§ 2. W sprawach z zakresu ubezpieczeń społecznych, w których wniesiono odwołanie od decyzji organu emerytalnego określonego przez ministra właściwego do spraw wewnętrznych, wojskowego organu emerytalnego albo organu emerytalnego właściwego w stosunku do funkcjonariuszy Służby Więziennej, właściwy jest sąd, w którego obszarze właściwości ma siedzibę ten organ. Przepisu art. 44 nie stosuje się, chyba że miałoby to prowadzić do nieważności postępowania.
+§ 2¹. W sprawach z zakresu ubezpieczeń społecznych, w których wniesiono odwołanie od decyzji organu emerytalnego określonego przez ministra właściwego do spraw wewnętrznych, wojskowego organu emerytalnego albo organu emerytalnego właściwego w stosunku do funkcjonariuszy Służby Więziennej, właściwy jest sąd, w którego obszarze właściwości ma siedzibę ten organ. Przepisu art. 44 nie stosuje się, chyba że miałoby to prowadzić do nieważności postępowania.
 
-§ 2. (uchylony) <§ 2 . W sprawach odwołań od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, właściwy do rozpoznania sprawy jest sąd rejonowy, w którego obszarze właściwości znajduje się miejsce wykonywania pracy ustalone w tej decyzji.
+§ 2². (uchylony)
 
-§ 2. W sprawach odwołań od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, właściwy do rozpoznania sprawy jest sąd okręgowy, w którego obszarze właściwości znajduje się miejsce zamieszkania albo siedziba odwołującego się.
+§ 2³. W sprawach odwołań od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, właściwy do rozpoznania sprawy jest sąd rejonowy, w którego obszarze właściwości znajduje się miejsce wykonywania pracy ustalone w tej decyzji.
+
+§ 2⁴. W sprawach odwołań od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, właściwy do rozpoznania sprawy jest sąd okręgowy, w którego obszarze właściwości znajduje się miejsce zamieszkania albo siedziba odwołującego się.
 
 § 3. Sąd właściwy może na zgodny wniosek stron przekazać sprawę do rozpoznania innemu sądowi równorzędnemu, rozpoznającemu sprawy z zakresu prawa pracy lub ubezpieczeń społecznych, jeżeli przemawiają za tym względy celowości.
 
-§ 4. Przepis art. 44 stosuje się odpowiednio, jeżeli stroną jest sąd będący pracodawcą.
+§ 4. Przepis art. 44² stosuje się odpowiednio, jeżeli stroną jest sąd będący pracodawcą.
 
 **Art. 462.** W sprawach z zakresu prawa pracy i ubezpieczeń społecznych organizacje pozarządowe w zakresie swoich zadań statutowych, za zgodą pracownika lub ubezpieczonego wyrażoną na piśmie, mogą wytaczać powództwa na rzecz pracownika lub wnosić odwołania od decyzji organów rentowych, a także, za zgodą pracownika lub ubezpieczonego wyrażoną na piśmie, przystępować do nich w toczącym się postępowaniu.
 
@@ -3924,7 +3946,9 @@ source: pdf
 
 § 1. Pełnomocnikiem pracownika lub ubezpieczonego może być również przedstawiciel związku zawodowego lub inspektor pracy albo pracownik zakładu pracy, w którym mocodawca jest lub był zatrudniony, a ubezpieczonego – także przedstawiciel organizacji zrzeszającej emerytów i rencistów.
 
-§ 1. Pełnomocnikiem pracodawcy niebędącego osobą prawną lub przedsiębiorcą albo organu rentowego może być również jego pracownik. Pełnomocnikiem wojewódzkiego zespołu do spraw orzekania o niepełnosprawności może być jego członek. <§ 1 . Pełnomocnikiem właściwego organu Państwowej Inspekcji Pracy w sprawach, o których mowa w art. 461 § 1 i 1 , może być również pracownik Państwowej Inspekcji Pracy.>
+§ 1¹. Pełnomocnikiem pracodawcy niebędącego osobą prawną lub przedsiębiorcą albo organu rentowego może być również jego pracownik. Pełnomocnikiem wojewódzkiego zespołu do spraw orzekania o niepełnosprawności może być jego członek.
+
+§ 1². Pełnomocnikiem właściwego organu Państwowej Inspekcji Pracy w sprawach, o których mowa w art. 461 § 1¹ i 1², może być również pracownik Państwowej Inspekcji Pracy.
 
 § 2. Do odbioru należności zasądzonych na rzecz pracownika lub ubezpieczonego jest wymagane pełnomocnictwo szczególne, udzielone po powstaniu tytułu egzekucyjnego.
 
@@ -3936,9 +3960,11 @@ source: pdf
 
 § 2. (uchylony)
 
-§ 3. (uchylony) § 3 . Stronę wnoszącą pismo wszczynające postępowanie wzywa się do usunięcia jego braków, tylko gdy braki te uniemożliwiają przeprowadzenie posiedzenia przygotowawczego z udziałem strony wnoszącej pismo.
+§ 3. (uchylony)
 
-§ 3. Posiedzenie przygotowawcze służy także usunięciu braków pisma wszczynającego postępowanie w zakresie niezbędnym do nadania sprawie prawidłowego biegu oraz, w razie potrzeby, ustaleniu przez sąd dowodów do przeprowadzenia z urzędu, a także wyjaśnieniu innych okoliczności istotnych dla prawidłowego i szybkiego rozpoznania sprawy.
+§ 3¹. Stronę wnoszącą pismo wszczynające postępowanie wzywa się do usunięcia jego braków, tylko gdy braki te uniemożliwiają przeprowadzenie posiedzenia przygotowawczego z udziałem strony wnoszącej pismo.
+
+§ 3². Posiedzenie przygotowawcze służy także usunięciu braków pisma wszczynającego postępowanie w zakresie niezbędnym do nadania sprawie prawidłowego biegu oraz, w razie potrzeby, ustaleniu przez sąd dowodów do przeprowadzenia z urzędu, a także wyjaśnieniu innych okoliczności istotnych dla prawidłowego i szybkiego rozpoznania sprawy.
 
 § 4. Jeżeli w sprawie z zakresu ubezpieczeń społecznych okaże się, że występują istotne braki w materiale, a jego uzupełnienie w postępowaniu sądowym byłoby połączone ze znacznymi trudnościami, przewodniczący może zwrócić organowi rentowemu akta sprawy w celu uzupełnienia materiału sprawy. To samo dotyczy przypadku, w którym decyzja organu rentowego nie zawiera:
 
@@ -3953,7 +3979,7 @@ source: pdf
 
 **Art. 471.** Przewodniczący i sąd są obowiązani podejmować czynności tak, by termin posiedzenia, na którym sprawa ma zostać rozpoznana, przypadł niepóźniej niż miesiąc od dnia zakończenia posiedzenia przygotowawczego, a jeżeli go nie przeprowadzono – niepóźniej niż sześć miesięcy od dnia złożenia odpowiedzi na pozew. Jeżeli odpowiedź ta była dotknięta brakami, termin ten biegnie od dnia usunięcia tych braków, a jeżeli odpowiedzi nie złożono – od dnia upływu terminu do jej złożenia.
 
-**Art. 472.** Sąd żąda przedstawienia niezbędnych do rozstrzygnięcia sprawy akt osobowych i innych dokumentów, stosując odpowiednio przepis art. 149 .
+**Art. 472.** Sąd żąda przedstawienia niezbędnych do rozstrzygnięcia sprawy akt osobowych i innych dokumentów, stosując odpowiednio przepis art. 149¹.
 
 **Art. 473.**
 
@@ -3971,7 +3997,10 @@ source: pdf
 
 § 1. Przez sprawy z zakresu prawa pracy rozumie się sprawy:
 
-- **1)** o roszczenia ze stosunku pracy lub z nim związane; 1 ) o ustalenie istnienia lub treści stosunku pracy, jeżeli łączący strony stosunek prawny, wbrew zawartej między nimi umowie, ma cechy stosunku pracy; <1 ) w których wniesiono odwołanie od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy; 1 ) w których wniesiono odwołanie od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
+- **1)** o roszczenia ze stosunku pracy lub z nim związane;
+- **1¹)** o ustalenie istnienia lub treści stosunku pracy, jeżeli łączący strony stosunek prawny, wbrew zawartej między nimi umowie, ma cechy stosunku pracy;
+- **1²)** w których wniesiono odwołanie od decyzji, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
+- **1³)** w których wniesiono odwołanie od decyzji, o której mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy;
 - **2)** o roszczenia z innych stosunków prawnych, do których z mocy odrębnych przepisów stosuje się przepisy prawa pracy;
 - **3)** o odszkodowania dochodzone od pracodawcy na podstawie przepisów o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych;
 - **4)** o ustalenie obowiązywania lub treści układu zbiorowego pracy i innych opartych na ustawie porozumień zbiorowych, regulaminów i statutów określających prawa i obowiązki osób wykonujących pracę zarobkową, pracodawców oraz zakładowej organizacji związkowej;
@@ -4006,21 +4035,27 @@ source: pdf
     - **c)** świadczenia w sprawach należących do właściwości Zakładu Ubezpieczeń Społecznych,
     - **d)** świadczenie odszkodowawcze przysługujące w razie wypadku lub choroby pozostające w związku ze służbą wojskową albo służbą w Policji, Straży Granicznej, Straży Marszałkowskiej, Służbie Celno-Skarbowej, Państwowej Straży Pożarnej, Biurze Ochrony Rządu, Służbie Ochrony Państwa, Służbie Więziennej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego oraz Centralnym Biurze Antykorupcyjnym.
 
-##### Rozdział 2 Postępowanie w sprawach z zakresu prawa pracy <Oddział 1 Przepisy ogólne >
+##### Rozdział 2 Postępowanie w sprawach z zakresu prawa pracy
+
+###### Oddział 1 Przepisy ogólne
 
 **Art. 477.** W postępowaniu wszczętym z powództwa pracownika wezwania do udziału w sprawie, o którym mowa w art. 194 § 1 i § 3, sąd może dokonać również z urzędu. Przewodniczący poucza pracownika o roszczeniach wynikających z przytoczonych przez niego faktów.
 
 **Art. 477¹.** Jeżeli pracownik dokonał wyboru jednego z przysługujących mu alternatywnie roszczeń, a zgłoszone roszczenie okaże się nieuzasadnione, sąd może z urzędu uwzględnić inne roszczenie alternatywne.
 
-**Art. 477¹a.** W przypadku wystąpienia z żądaniem zobowiązania pracodawcy do wydania świadectwa pracy, o którym mowa w art. 97 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25), jeżeli okaże się, że pracodawca nie istnieje albo z innych przyczyn wytoczenie przeciwko niemu powództwa jest niemożliwe, sąd rozpozna żądanie w postępowaniu nieprocesowym jako żądanie ustalenia uprawnienia do otrzymania świadectwa pracy.
+**Art. 477¹a.** W przypadku wystąpienia z żądaniem zobowiązania pracodawcy do wydania świadectwa pracy, o którym mowa w art. 97¹ § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25), jeżeli okaże się, że pracodawca nie istnieje albo z innych przyczyn wytoczenie przeciwko niemu powództwa jest niemożliwe, sąd rozpozna żądanie w postępowaniu nieprocesowym jako żądanie ustalenia uprawnienia do otrzymania świadectwa pracy.
 
 **Art. 477¹b.**
 
-§ 1. W wyroku uwzględniającym żądanie zobowiązania pracodawcy do wydania świadectwa pracy, o którym mowa w art. 97 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, sąd określa treść świadectwa pracy zgodnie z art. 97 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy i przepisami wydanymi na podstawie art. 97 § 4 tej ustawy. Jeżeli określenie wszystkich faktów wymienionych w tych przepisach jest niemożliwe, w wyroku określa się co najmniej okres i rodzaj wykonywanej pracy, wymiar czasu pracy, zajmowane stanowiska oraz tryb rozwiązania albo okoliczności wygaśnięcia stosunku pracy, a w sytuacji gdy określenie trybu rozwiązania albo okoliczności wygaśnięcia stosunku pracy również jest niemożliwe – wskazuje się, że rozwiązanie stosunku pracy nastąpiło za wypowiedzeniem dokonanym przez pracodawcę.
+§ 1. W wyroku uwzględniającym żądanie zobowiązania pracodawcy do wydania świadectwa pracy, o którym mowa w art. 97¹ § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, sąd określa treść świadectwa pracy zgodnie z art. 97 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy i przepisami wydanymi na podstawie art. 97 § 4 tej ustawy. Jeżeli określenie wszystkich faktów wymienionych w tych przepisach jest niemożliwe, w wyroku określa się co najmniej okres i rodzaj wykonywanej pracy, wymiar czasu pracy, zajmowane stanowiska oraz tryb rozwiązania albo okoliczności wygaśnięcia stosunku pracy, a w sytuacji gdy określenie trybu rozwiązania albo okoliczności wygaśnięcia stosunku pracy również jest niemożliwe – wskazuje się, że rozwiązanie stosunku pracy nastąpiło za wypowiedzeniem dokonanym przez pracodawcę.
 
 § 2. Prawomocny wyrok zobowiązujący pracodawcę do wydania świadectwa pracy zastępuje to świadectwo.
 
 § 3. Przepisy § 1 i 2 stosuje się odpowiednio do żądania sprostowania świadectwa pracy.
+
+**Art. 477¹c.**
+
+§ 1. W sprawach o ustalenie istnienia lub treści stosunku pracy sąd może rozpoznać sprawę na posiedzeniu niejawnym, jeżeli istnienie lub treść stosunku pracy nie budzi wątpliwości, a sąd uzna, mając na względzie całokształt twierdzeń i przeprowadzonych dotychczas dowodów, że przeprowadzenie rozprawy nie jest konieczne. Strony należy uprzedzić o możliwości wydania wyroku na posiedzeniu niejawnym i umożliwić im zajęcie stanowiska w piśmie procesowym, w terminie niekrótszym niż 7 dni.
 
 § 2. Sąd może wydać wyrok wstępny tylko co do istnienia stosunku pracy, a co do treści stosunku pracy zarządzić dalszą rozprawę albo jej odroczenie.
 
@@ -4042,15 +4077,19 @@ source: pdf
 
 **Art. 477⁶.**
 
-§ 1. Wyrok sądu pierwszej instancji zasądzający świadczenia na rzecz pracownika lub członków jego rodziny, w stosunku do którego sąd drugiej instancji oddalił apelację pracodawcy, podlega natychmiastowemu wykonaniu także w części, w której sąd nie nadał mu rygoru natychmiastowej wykonalności na podstawie art. 477 .
+§ 1. Wyrok sądu pierwszej instancji zasądzający świadczenia na rzecz pracownika lub członków jego rodziny, w stosunku do którego sąd drugiej instancji oddalił apelację pracodawcy, podlega natychmiastowemu wykonaniu także w części, w której sąd nie nadał mu rygoru natychmiastowej wykonalności na podstawie art. 477².
 
 § 2. Przepis § 1 stosuje się również do wyroków sądu drugiej instancji zasądzających świadczenia na rzecz pracownika lub członków jego rodziny.
 
 § 3. Sąd drugiej instancji nadaje z urzędu wyrokowi, o którym mowa w § 1 i 2, klauzulę wykonalności w dniu ogłoszenia wyroku i wyrok zaopatrzony klauzulą wydaje uprawnionemu.
 
-**Art. 477⁷.** Przepisów art. 464, art. 467 § 3 i art. 470–473 nie stosuje się w sprawach, w których pracownik jest stroną pozwaną.
+**Art. 477⁶a.** W postępowaniu o zadośćuczynienie lub odszkodowanie z tytułu naruszenia dóbr osobistych, naruszenia zasady równego traktowania lub mobbingu, nie jest dopuszczalne oddalenie powództwa, jeżeli ustalony stan faktyczny sprawy wskazuje na zasadność powództwa z tytułu innego niż wskazany przez pracownika.
 
-**Art. 477⁷a.** Przepisu art. 176 § 2 nie stosuje się w postępowaniach z zakresu prawa pracy, w sprawach, w których podmiot w restrukturyzacji, o którym mowa w art. 2 pkt 44 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, jest pozwanym. <Oddział 2 Postępowanie w sprawach dotyczących odwołań od decyzji Głównego Inspektora Pracy w przedmiocie interpretacji indywidualnych, odwołań od decyzji okręgowego inspektora pracy w przedmiocie stwierdzenia istnienia stosunku pracy oraz zażaleń na postanowienia o nadaniu decyzjom rygoru natychmiastowej wykonalności
+**Art. 477⁷.** Przepisów art. 464, art. 467 § 3¹ i art. 470–473 nie stosuje się w sprawach, w których pracownik jest stroną pozwaną.
+
+**Art. 477⁷a.** Przepisu art. 176 § 2 nie stosuje się w postępowaniach z zakresu prawa pracy, w sprawach, w których podmiot w restrukturyzacji, o którym mowa w art. 2 pkt 44 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, jest pozwanym.
+
+###### Oddział 2 Postępowanie w sprawach dotyczących odwołań od decyzji Głównego Inspektora Pracy w przedmiocie interpretacji indywidualnych, odwołań od decyzji okręgowego inspektora pracy w przedmiocie stwierdzenia istnienia stosunku pracy oraz zażaleń na postanowienia o nadaniu decyzjom rygoru natychmiastowej wykonalności
 
 **Art. 477⁷b.**
 
@@ -4094,17 +4133,17 @@ source: pdf
 
 **Art. 477⁷g.**
 
-§ 1. Sąd oddala odwołanie, o którym mowa w 477 § 1, jeżeli nie ma podstaw do jego uwzględnienia.
+§ 1. Sąd oddala odwołanie, o którym mowa w 477⁷b § 1, jeżeli nie ma podstaw do jego uwzględnienia.
 
-§ 2. W przypadku uwzględnienia odwołania, o którym mowa w art. 477 § 1, sąd zmienia w całości lub w części zaskarżoną decyzję i orzeka co do istoty sprawy.
+§ 2. W przypadku uwzględnienia odwołania, o którym mowa w art. 477⁷b § 1, sąd zmienia w całości lub w części zaskarżoną decyzję i orzeka co do istoty sprawy.
 
 § 3. Jeżeli decyzja okręgowego inspektora pracy została wydana z rażącym naruszeniem prawa, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania okręgowemu inspektorowi pracy.
 
 **Art. 477⁷h.** Sąd drugiej instancji, uchylając wyrok i decyzję okręgowego inspektora pracy, może sprawę przekazać do ponownego rozpoznania okręgowemu inspektorowi pracy, który wydał zaskarżoną decyzję.
 
-**Art. 477⁷i.** Przepisy art. 477 i art. 477 stosuje się odpowiednio.
+**Art. 477⁷i.** Przepisy art. 477¹c i art. 477¹d stosuje się odpowiednio.
 
-**Art. 477⁷j.** W sprawie odwołania od decyzji, o którym mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stosuje się odpowiednio przepisy art. 477 § 1, 2 i 5–7, art. 477 § 1 oraz art. 477 . Sąd może rozpoznać sprawę na posiedzeniu niejawnym, jeżeli przeprowadzenie rozprawy nie jest konieczne.
+**Art. 477⁷j.** W sprawie odwołania od decyzji, o którym mowa w art. 14b ust. 8 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, stosuje się odpowiednio przepisy art. 477⁷b § 1, 2 i 5–7, art. 477⁷e § 1 oraz art. 477⁷g. Sąd może rozpoznać sprawę na posiedzeniu niejawnym, jeżeli przeprowadzenie rozprawy nie jest konieczne.
 
 ##### Rozdział 3 Postępowanie w sprawach z zakresu ubezpieczeń społecznych
 
@@ -4128,9 +4167,13 @@ source: pdf
 
 § 1. Odwołania od decyzji organów rentowych lub orzeczeń wojewódzkich zespołów do spraw orzekania o niepełnosprawności lub decyzji wydanych przez ten zespół, wnosi się na piśmie do organu lub zespołu, który wydał decyzję lub orzeczenie, lub do protokołu sporządzonego przez ten organ lub zespół, w terminie miesiąca od dnia doręczenia decyzji lub orzeczenia.
 
-§ 2. Organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności niezwłocznie, niepóźniej niż w terminie trzydziestu dni od dnia, w którym otrzymał odwołanie, przekazuje je wraz z aktami sprawy do sądu. Organ ten lub zespół, jeżeli uzna odwołanie w całości za słuszne, może zmienić lub uchylić zaskarżoną decyzję lub orzeczenie. W tym przypadku odwołaniu nie nadaje się dalszego biegu. [§ 2 . Jeżeli w odwołaniu od decyzji organu rentowego wskazano nowe okoliczności dotyczące niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych, od którego nie wniesiono sprzeciwu, lub orzeczenia komisji lekarskiej Zakładu Ubezpieczeń Społecznych, organ rentowy nie przekazuje odwołania do sądu, lecz kieruje do lekarza orzecznika Zakładu Ubezpieczeń Społecznych do ponownego rozpatrzenia. Organ rentowy uchyla decyzję, rozpatruje nowe okoliczności i wydaje decyzję, od której przysługuje odwołanie do sądu. Przepis ten stosuje się także wówczas, gdy nie można ustalić daty powstania wskazanych w odwołaniu nowych okoliczności.] <§ 2 . Jeżeli w odwołaniu od decyzji organu rentowego wskazano nowe okoliczności dotyczące niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych albo przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, wobec którego nie wniesiono sprzeciwu, lub orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych wydanego w wyniku ponownego rozpatrzenia sprawy, organ rentowy nie przekazuje odwołania do sądu, lecz kieruje to odwołanie do lekarza orzecznika Zakładu Ubezpieczeń Społecznych do rozpatrzenia. Organ rentowy uchyla decyzję, rozpatruje nowe okoliczności i wydaje decyzję, od której przysługuje odwołanie do sądu. Przepis ten stosuje się także wówczas, gdy nie można ustalić daty powstania wskazanych w odwołaniu nowych okoliczności.
+§ 2. Organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności niezwłocznie, niepóźniej niż w terminie trzydziestu dni od dnia, w którym otrzymał odwołanie, przekazuje je wraz z aktami sprawy do sądu. Organ ten lub zespół, jeżeli uzna odwołanie w całości za słuszne, może zmienić lub uchylić zaskarżoną decyzję lub orzeczenie. W tym przypadku odwołaniu nie nadaje się dalszego biegu. [§ 2¹. Jeżeli w odwołaniu od decyzji organu rentowego wskazano nowe okoliczności dotyczące niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych, od którego nie wniesiono sprzeciwu, lub orzeczenia komisji lekarskiej Zakładu Ubezpieczeń Społecznych, organ rentowy nie przekazuje odwołania do sądu, lecz kieruje do lekarza orzecznika Zakładu Ubezpieczeń Społecznych do ponownego rozpatrzenia. Organ rentowy uchyla decyzję, rozpatruje nowe okoliczności i wydaje decyzję, od której przysługuje odwołanie do sądu. Przepis ten stosuje się także wówczas, gdy nie można ustalić daty powstania wskazanych w odwołaniu nowych okoliczności.] <§ 2¹. Jeżeli w odwołaniu od decyzji organu rentowego wskazano nowe okoliczności dotyczące niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych albo przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, wobec którego nie wniesiono sprzeciwu, lub orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych wydanego w wyniku ponownego rozpatrzenia sprawy, organ rentowy nie przekazuje odwołania do sądu, lecz kieruje to odwołanie do lekarza orzecznika Zakładu Ubezpieczeń Społecznych do rozpatrzenia. Organ rentowy uchyla decyzję, rozpatruje nowe okoliczności i wydaje decyzję, od której przysługuje odwołanie do sądu. Przepis ten stosuje się także wówczas, gdy nie można ustalić daty powstania wskazanych w odwołaniu nowych okoliczności.
 
-§ 3. Sąd odrzuci odwołanie wniesione po upływie terminu, chyba że przekroczenie terminu nie jest nadmierne i nastąpiło z przyczyn niezależnych od odwołującego się. [§ 3 . Sąd odrzuci odwołanie w sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych, a osoba zainteresowana nie wniosła sprzeciwu od tego orzeczenia do komisji lekarskiej Zakładu Ubezpieczeń Społecznych i odwołanie jest oparte wyłącznie na zarzutach dotyczących tego orzeczenia. Jeżeli odwołanie opiera się także na zarzucie nierozpatrzenia wniesionego po terminie sprzeciwu od tego orzeczenia, a wniesienie sprzeciwu po terminie nastąpiło z przyczyn niezależnych od osoby zainteresowanej, sąd uchyla decyzję, przekazuje sprawę do ponownego rozpoznania organowi rentowemu i umarza postępowanie. W takim przypadku organ rentowy kieruje sprzeciw do rozpatrzenia do komisji lekarskiej Zakładu Ubezpieczeń Społecznych.] <§ 3 . Sąd odrzuci odwołanie w sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie wydane przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych albo przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, a osoba zainteresowana nie złożyła sprzeciwu i odwołanie jest oparte wyłącznie na zarzutach dotyczących tego orzeczenia. Jeżeli odwołanie opiera się także na zarzucie nierozpatrzenia wniesionego po terminie sprzeciwu, a złożenie tego sprzeciwu po terminie nastąpiło z przyczyn niezależnych od osoby zainteresowanej, sąd uchyla decyzję, przekazuje sprawę do ponownego rozpoznania organowi rentowemu i umarza postępowanie. W takim przypadku organ rentowy kieruje sprzeciw do ponownego rozpatrzenia sprawy przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych.
+§ 3. Sąd odrzuci odwołanie wniesione po upływie terminu, chyba że przekroczenie terminu nie jest nadmierne i nastąpiło z przyczyn niezależnych od odwołującego się. [§ 3¹. Sąd odrzuci odwołanie w sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych, a osoba zainteresowana nie wniosła sprzeciwu od tego orzeczenia do komisji lekarskiej Zakładu Ubezpieczeń Społecznych i odwołanie jest oparte wyłącznie na zarzutach dotyczących tego orzeczenia. Jeżeli odwołanie opiera się także na zarzucie nierozpatrzenia wniesionego po terminie sprzeciwu od tego orzeczenia, a wniesienie sprzeciwu po terminie nastąpiło z przyczyn niezależnych od osoby zainteresowanej, sąd uchyla decyzję, przekazuje sprawę do ponownego rozpoznania organowi rentowemu i umarza postępowanie. W takim przypadku organ rentowy kieruje sprzeciw do rozpatrzenia do komisji lekarskiej Zakładu Ubezpieczeń Społecznych.] <§ 3¹. Sąd odrzuci odwołanie w sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie wydane przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych albo przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, a osoba zainteresowana nie złożyła sprzeciwu i odwołanie jest oparte wyłącznie na zarzutach dotyczących tego orzeczenia. Jeżeli odwołanie opiera się także na zarzucie nierozpatrzenia wniesionego po terminie sprzeciwu, a złożenie tego sprzeciwu po terminie nastąpiło z przyczyn niezależnych od osoby zainteresowanej, sąd uchyla decyzję, przekazuje sprawę do ponownego rozpoznania organowi rentowemu i umarza postępowanie. W takim przypadku organ rentowy kieruje sprzeciw do ponownego rozpatrzenia sprawy przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych.
+
+§ 3². (uchylony)
+
+§ 3³. Przepis § 3¹ stosuje się odpowiednio w sprawach o świadczenia z ubezpieczenia społecznego rolników.
 
 § 4. Jeżeli organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności nie wydał decyzji lub orzeczenia w terminie dwóch miesięcy od dnia zgłoszenia roszczenia w sposób przepisany, odwołanie można wnieść w każdym czasie po upływie tego terminu.
 
@@ -4166,9 +4209,9 @@ source: pdf
 
 § 1. Sąd oddala odwołanie, jeżeli nie ma podstaw do jego uwzględnienia.
 
-§ 2. W przypadku uwzględnienia odwołania sąd zmienia w całości lub w części zaskarżoną decyzję organu rentowego lub zaskarżone orzeczenie wojewódzkiego zespołu do spraw orzekania o niepełnosprawności lub decyzję tego zespołu i orzeka co do istoty sprawy.
+§ 2. W przypadku uwzględnienia odwołania sąd zmienia w całości lub w części zaskarżoną decyzję organu rentowego lub zaskarżone orzeczenie wojewódzkiego zespołu do spraw orzekania o niepełnosprawności lub decyzję tego zespołu i orzeka co do istoty sprawy. [§ 2¹. Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.] <§ 2¹. Jeżeli zaskarżona decyzja organu rentowego, inna niż rozstrzygająca o prawie do świadczenia po raz pierwszy, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu. Przekazując sprawę do ponownego rozpoznania, sąd wskazuje okoliczności, jakie organ rentowy jest obowiązany wziąć pod uwagę przy ponownym rozpoznaniu sprawy.> <§ 2². Jeżeli zaskarżona decyzja organu rentowego nie rozstrzyga co do istoty sprawy w całości lub w części, a jednocześnie kończy postępowanie w sprawie, sąd może uchylić tę decyzję i przekazać sprawę do ponownego rozpoznania organowi rentowemu.
 
-§ 2. Jeżeli decyzja nakładająca na ubezpieczonego zobowiązanie, ustalająca wymiar tego zobowiązania lub obniżająca świadczenie, została wydana z rażącym naruszeniem przepisów o postępowaniu przed organem rentowym, sąd uchyla tę decyzję i przekazuje sprawę do ponownego rozpoznania organowi rentowemu.
+§ 2³. Jeżeli w sprawie zachodzą przesłanki do umorzenia postępowania przed organem rentowym, sąd może uchylić zaskarżoną decyzję i umorzyć postępowanie przed organem rentowym oraz umorzyć postępowanie.
 
 § 3. Jeżeli odwołanie wniesiono w związku z niewydaniem decyzji przez organ rentowy lub niewydaniem orzeczenia przez wojewódzki zespół do spraw orzekania o niepełnosprawności lub decyzji przez ten zespół, sąd w razie uwzględnienia odwołania zobowiązuje organ lub zespół do wydania decyzji lub orzeczenia w określonym terminie, zawiadamiając o tym organ nadrzędny, albo orzeka co do istoty sprawy. Jednocześnie sąd stwierdza, czy niewydanie decyzji przez organ rentowy nastąpiło z rażącym naruszeniem prawa. [§ 4. W sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych lub orzeczenie komisji lekarskiej Zakładu Ubezpieczeń Społecznych i odwołanie od decyzji opiera się wyłącznie na zarzutach dotyczących tego orzeczenia, sąd nie orzeka co do istoty sprawy na podstawie nowych okoliczności dotyczących stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu złożenia odwołania od tej decyzji. W tym przypadku sąd uchyla decyzję, przekazuje sprawę do rozpoznania organowi rentowemu i umarza postępowanie.] <§ 4. W sprawie o świadczenie z ubezpieczeń społecznych, do którego prawo jest uzależnione od stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, jeżeli podstawę do wydania decyzji stanowi orzeczenie wydane przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych albo przez osobę wykonującą samodzielny zawód medyczny, o której mowa w art. 4 pkt 21 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, albo orzeczenie wydane w wyniku ponownego rozpatrzenia sprawy przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych i odwołanie od decyzji opiera się wyłącznie na zarzutach dotyczących tego orzeczenia, sąd nie orzeka co do istoty sprawy na podstawie nowych okoliczności dotyczących stwierdzenia niezdolności do pracy lub niezdolności do samodzielnej egzystencji albo stwierdzenia stałego lub długotrwałego uszczerbku na zdrowiu, które powstały po dniu złożenia odwołania od tej decyzji. W tym przypadku sąd uchyla decyzję, przekazuje sprawę do rozpoznania organowi rentowemu i umarza postępowanie.
 
@@ -4190,7 +4233,7 @@ source: pdf
 
 #### DZIAŁ IVa Postępowanie w sprawach z zakresu ochrony konkurencji i konsumentów oraz w sprawie praktyk nieuczciwie wykorzystujących przewagę kontraktową
 
-##### Rozdział 1
+Rozdział 1 (zawierający art. 479¹–479²⁷ – uchylony) (Rozdział 2 – uchylony)
 
 **Art. 479²⁸.**
 
@@ -4224,11 +4267,11 @@ source: pdf
 
 § 1. W przypadku wniesienia odwołania od decyzji Prezesa Urzędu, sąd ochrony konkurencji i konsumentów może na wniosek strony, która wniosła odwołanie, wstrzymać wykonanie decyzji do czasu rozstrzygnięcia sprawy.
 
-§ 2. W przypadku zawieszenia postępowania, o którym mowa w art. 479 , sąd ochrony konkurencji i konsumentów wstrzymuje wykonanie decyzji do czasu wydania przez Prezesa Urzędu decyzji albo wykonania lub podjęcia innej czynności stosownie do okoliczności sprawy na podstawie zatwierdzonej przez sąd ugody w sprawie odwołania do sądu ochrony konkurencji i konsumentów albo uprawomocnienia się postanowienia o odmowie zatwierdzenia ugody w sprawie odwołania do sądu ochrony konkurencji i konsumentów albo podjęcia postępowania na wniosek strony.
+§ 2. W przypadku zawieszenia postępowania, o którym mowa w art. 479³⁰b, sąd ochrony konkurencji i konsumentów wstrzymuje wykonanie decyzji do czasu wydania przez Prezesa Urzędu decyzji albo wykonania lub podjęcia innej czynności stosownie do okoliczności sprawy na podstawie zatwierdzonej przez sąd ugody w sprawie odwołania do sądu ochrony konkurencji i konsumentów albo uprawomocnienia się postanowienia o odmowie zatwierdzenia ugody w sprawie odwołania do sądu ochrony konkurencji i konsumentów albo podjęcia postępowania na wniosek strony.
 
 **Art. 479³⁰a.**
 
-§ 1. W sprawach, o których mowa w art. 479 § 1 pkt 1, strony mogą zawrzeć ugodę w przedmiocie przyjęcia ustaleń co do sposobu jej załatwienia (ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów).
+§ 1. W sprawach, o których mowa w art. 479²⁸ § 1 pkt 1, strony mogą zawrzeć ugodę w przedmiocie przyjęcia ustaleń co do sposobu jej załatwienia (ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów).
 
 § 2. Ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów zawiera:
 
@@ -4262,7 +4305,7 @@ source: pdf
 
 § 1. Jeżeli ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów została zatwierdzona, sąd ochrony konkurencji i konsumentów umarza postępowanie w zakresie objętym ugodą.
 
-§ 2. Jeżeli zatwierdzona ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów dotyczy części zaskarżonej decyzji, sąd ochrony konkurencji i konsumentów w pozostałym zakresie stosuje przepis art. 479 .
+§ 2. Jeżeli zatwierdzona ugoda w sprawie odwołania do sądu ochrony konkurencji i konsumentów dotyczy części zaskarżonej decyzji, sąd ochrony konkurencji i konsumentów w pozostałym zakresie stosuje przepis art. 479³¹a.
 
 **Art. 479³⁰e.**
 
@@ -4270,7 +4313,7 @@ source: pdf
 
 § 2. Jeżeli zatwierdzona ugoda przed sądem ochrony konkurencji i konsumentów dotyczy części zaskarżonej decyzji, o kosztach postępowania w pozostałym zakresie rozstrzyga się na podstawie przepisów tytułu V działu I.
 
-**Art. 479³⁰f.** W postępowaniu apelacyjnym przepisy art. 479 § 2 i art. 479 –479 stosuje się odpowiednio.
+**Art. 479³⁰f.** W postępowaniu apelacyjnym przepisy art. 479³⁰ § 2 i art. 479³⁰a –479³⁰e stosuje się odpowiednio.
 
 **Art. 479³¹.** (utracił moc)
 
@@ -4290,7 +4333,7 @@ source: pdf
 
 § 1. Zażalenie na postanowienie Prezesa Urzędu wnosi się do sądu ochrony konkurencji i konsumentów w terminie tygodnia od dnia doręczenia tego postanowienia.
 
-§ 2. Przepisy art. 479 § 2 i § 3 oraz art. 479 i art. 479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
+§ 2. Przepisy art. 479²⁸ § 2 i § 3 oraz art. 479³⁰ i art. 479³¹a stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
 
 **Art. 479³³.**
 
@@ -4323,7 +4366,7 @@ source: pdf
 
 § 2. Skarga kasacyjna od orzeczenia sądu drugiej instancji przysługuje niezależnie od wartości przedmiotu zaskarżenia.
 
-#### DZIAŁ IVb (zawierający art. 479 –479 – uchylony)
+#### DZIAŁ IVb (zawierający art. 479³⁶–479⁴⁴ – uchylony)
 
 **Art. 479⁴⁵.** (uchylony)
 
@@ -4360,9 +4403,9 @@ source: pdf
 
 **Art. 479⁵²a.**
 
-§ 1. W sprawach, o których mowa w art. 479 pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
+§ 1. W sprawach, o których mowa w art. 479⁴⁶ pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
 
-§ 2. W sprawach, o których mowa w art. 479 pkt 1, stosuje się odpowiednio przepisy art. 479 § 2 i art. 479 –479 .
+§ 2. W sprawach, o których mowa w art. 479⁴⁶ pkt 1, stosuje się odpowiednio przepisy art. 479³⁰ § 2 i art. 479³⁰a –479³⁰f.
 
 **Art. 479⁵³.**
 
@@ -4372,7 +4415,7 @@ source: pdf
 
 **Art. 479⁵⁴.** (uchylony)
 
-**Art. 479⁵⁵.** Przepisy art. 479 § 1 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
+**Art. 479⁵⁵.** Przepisy art. 479³² § 1 i art. 479⁴⁷–479⁵³ stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
 
 **Art. 479⁵⁵a.** Sąd rozpoznaje apelację w składzie jednego sędziego.
 
@@ -4415,9 +4458,9 @@ source: pdf
 
 **Art. 479⁶³a.**
 
-§ 1. W sprawach, o których mowa w art. 479 pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
+§ 1. W sprawach, o których mowa w art. 479⁵⁷ pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
 
-§ 2. W sprawach, o których mowa w art. 479 pkt 1, stosuje się odpowiednio przepisy art. 479 § 2 i art. 479 –479 .
+§ 2. W sprawach, o których mowa w art. 479⁵⁷ pkt 1, stosuje się odpowiednio przepisy art. 479³⁰ § 2 i art. 479³⁰a –479³⁰f.
 
 **Art. 479⁶⁴.**
 
@@ -4427,9 +4470,9 @@ source: pdf
 
 **Art. 479⁶⁵.** (uchylony)
 
-**Art. 479⁶⁶.** Przepisy art. 479 § 1 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
+**Art. 479⁶⁶.** Przepisy art. 479³² § 1 i art. 479⁵⁸–479⁶⁴ stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
 
-**Art. 479⁶⁶a.** W postępowaniu w sprawach z zakresu regulacji komunikacji elektronicznej i poczty przepisy art. 479 stosuje się odpowiednio.
+**Art. 479⁶⁶a.** W postępowaniu w sprawach z zakresu regulacji komunikacji elektronicznej i poczty przepisy art. 479³³ stosuje się odpowiednio.
 
 **Art. 479⁶⁶b.** Sąd rozpoznaje apelację w składzie jednego sędziego.
 
@@ -4472,9 +4515,9 @@ source: pdf
 
 **Art. 479⁷⁴a.**
 
-§ 1. W sprawach, o których mowa w art. 479 pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
+§ 1. W sprawach, o których mowa w art. 479⁶⁸ pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
 
-§ 2. W sprawach, o których mowa w art. 479 pkt 1, stosuje się odpowiednio przepisy art. 479 § 2 i art. 479 –479 .
+§ 2. W sprawach, o których mowa w art. 479⁶⁸ pkt 1, stosuje się odpowiednio przepisy art. 479³⁰ § 2 i art. 479³⁰a –479³⁰e.
 
 **Art. 479⁷⁵.**
 
@@ -4484,9 +4527,9 @@ source: pdf
 
 **Art. 479⁷⁶.** (uchylony)
 
-**Art. 479⁷⁷.** Przepisy art. 479 § 1 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
+**Art. 479⁷⁷.** Przepisy art. 479³² § 1 i art. 479⁶⁹–479⁷⁵ stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.
 
-**Art. 479⁷⁷a.** W postępowaniach w sprawach z zakresu regulacji transportu kolejowego stosuje się przepisy art. 479 § 1, 2 oraz 3–5.
+**Art. 479⁷⁷a.** W postępowaniach w sprawach z zakresu regulacji transportu kolejowego stosuje się przepisy art. 479³³ § 1, 2 oraz 3–5.
 
 **Art. 479⁷⁷b.** Sąd rozpoznaje apelację w składzie jednego sędziego.
 
@@ -4525,9 +4568,9 @@ source: pdf
 
 **Art. 479⁸⁵a.**
 
-§ 1. W sprawach, o których mowa w art. 479 pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
+§ 1. W sprawach, o których mowa w art. 479⁷⁹ pkt 1, strony mogą zawrzeć ugodę w sprawie odwołania do sądu ochrony konkurencji i konsumentów.
 
-§ 2. W sprawach, o których mowa w art. 479 pkt 1, stosuje się odpowiednio przepisy art. 479 § 2 i art. 479 –479 .
+§ 2. W sprawach, o których mowa w art. 479⁷⁹ pkt 1, stosuje się odpowiednio przepisy art. 479³⁰ § 2 i art. 479³⁰a –479³⁰f.
 
 **Art. 479⁸⁶.**
 
@@ -4539,11 +4582,58 @@ source: pdf
 
 § 1. Zażalenie na postanowienie organu regulacyjnego wnosi się do sądu ochrony konkurencji i konsumentów w terminie 7 dni od dnia doręczenia tego postanowienia.
 
-§ 2. Przepisy art. 479 § 4 i 5 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia organu regulacyjnego.
+§ 2. Przepisy art. 479³¹a § 4 i 5 i art. 479⁸⁰–479⁸⁶ stosuje się odpowiednio do zażaleń na postanowienia organu regulacyjnego.
 
 **Art. 479⁸⁷a.** Sąd rozpoznaje apelację w składzie jednego sędziego.
 
 **Art. 479⁸⁸.** Skarga kasacyjna od orzeczenia sądu drugiej instancji przysługuje niezależnie od wartości przedmiotu zaskarżenia.
+
+#### DZIAŁ IVFA Postępowanie w sprawach z zakresu sztucznej inteligencji
+
+**Art. 479⁸⁸a.** Sąd Okręgowy w Warszawie – sąd ochrony konkurencji i konsumentów jest właściwy w sprawach odwołań od decyzji i zażaleń na postanowienia Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji, o których mowa w ustawie z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Dz. U. poz. 1003).
+
+**Art. 479⁸⁸b.** Odwołanie od decyzji Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji wnosi się za jej pośrednictwem do sądu ochrony konkurencji i konsumentów w terminie miesiąca od dnia doręczenia decyzji.
+
+**Art. 479⁸⁸c.** Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji przekazuje niezwłocznie odwołanie wraz z aktami sprawy do sądu.
+
+**Art. 479⁸⁸d.** Odwołanie od decyzji Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji powinno czynić zadość wymaganiom przepisanym dla pisma procesowego oraz zawierać oznaczenie zaskarżonej decyzji i wartości przedmiotu sporu, przytoczenie zarzutów, zwięzłe ich uzasadnienie, wskazanie dowodów, a także wniosek o uchylenie albo zmianę decyzji w całości lub części.
+
+**Art. 479⁸⁸e.** Sąd ochrony konkurencji i konsumentów odrzuca odwołanie wniesione po upływie terminu do jego wniesienia, niedopuszczalne z innych przyczyn, a także wtedy, gdy nie uzupełniono w wyznaczonym terminie braków odwołania.
+
+**Art. 479⁸⁸f.**
+
+§ 1. W sprawach z zakresu naruszenia rozporządzenia Parlamentu Europejskiego i Rady (UE) 2024/1689 z dnia 13 czerwca 2024 r. w sprawie ustanowienia zharmonizowanych przepisów dotyczących sztucznej inteligencji oraz zmiany rozporządzeń (WE) nr 300/2008, (UE) nr 167/2013, (UE) nr 168/2013, (UE) 2018/858, (UE) 2018/1139 i (UE) 2019/2144 oraz dyrektyw 2014/90/UE, (UE) 2016/797 i (UE) 2020/1828 (akt w sprawie sztucznej inteligencji) (Dz. Urz. UE L 2024/1689 z 12.07.2024) i ustawy z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji stronami są Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji i podmiot będący stroną postępowania przed Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
+
+§ 2. Pełnomocnikiem Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji może być pracownik urzędu obsługującego ministra właściwego do spraw informatyzacji.
+
+**Art. 479⁸⁸g.**
+
+§ 1. Sąd ochrony konkurencji i konsumentów oddala odwołanie od decyzji Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji, jeżeli nie ma podstaw do jego uwzględnienia.
+
+§ 2. W razie uwzględnienia odwołania sąd ochrony konkurencji i konsumentów zaskarżoną decyzję uchyla albo zmienia w całości albo części i orzeka co do istoty sprawy. Jednocześnie sąd stwierdza, czy zaskarżona decyzja została wydana bez podstawy prawnej albo z rażącym naruszeniem prawa.
+
+**Art. 479⁸⁸h.**
+
+§ 1. W postępowaniu przed sądem ochrony konkurencji i konsumentów chroni się tajemnicę przedsiębiorstwa oraz inne tajemnice podlegające ochronie na podstawie odrębnych przepisów.
+
+§ 2. Sąd ochrony konkurencji i konsumentów może, w drodze postanowienia, ujawnić stronie postępowania sądowego informacje chronione w postępowaniu przed Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji jako tajemnica przedsiębiorstwa drugiej strony tylko wtedy, gdy:
+
+- **1)** zmieniły się istotnie okoliczności będące podstawą wydania przez Komisję Rozwoju i Bezpieczeństwa Sztucznej Inteligencji postanowienia ograniczającego prawo wglądu do materiału dowodowego załączonego przez strony do akt sprawy;
+- **2)** strona, której tajemnica przedsiębiorstwa jest chroniona, wyraziła na to zgodę.
+
+§ 3. Sąd na wniosek strony albo z urzędu może, w drodze postanowienia, w niezbędnym zakresie ograniczyć pozostałym stronom prawo wglądu do materiału dowodowego załączonego przez strony do akt sprawy w toku postępowania sądowego, jeżeli udostępnienie tego materiału groziłoby ujawnieniem tajemnicy przedsiębiorstwa lub innych tajemnic podlegających ochronie na podstawie odrębnych przepisów.
+
+§ 4. Ograniczenie prawa wglądu do materiału dowodowego, o którym mowa w § 3, nie dotyczy Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
+
+§ 5. Na postanowienie, o którym mowa w § 2 i 3, nie przysługuje zażalenie.
+
+**Art. 479⁸⁸i.**
+
+§ 1. Zażalenie na postanowienie Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji wnosi się do sądu ochrony konkurencji i konsumentów w terminie tygodnia od dnia doręczenia tego postanowienia.
+
+§ 2. Przepisy art. 479⁸⁸c, art. 479⁸⁸d, art. 479⁸⁸e, art. 479⁸⁸g i art. 479⁸⁸h stosuje się odpowiednio do zażaleń na postanowienia Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji.
+
+**Art. 479⁸⁸j.** Skarga kasacyjna od orzeczenia sądu drugiej instancji przysługuje niezależnie od wartości przedmiotu zaskarżenia.
 
 #### DZIAŁ IVG Postępowanie w sprawach własności intelektualnej
 
@@ -4581,7 +4671,7 @@ source: pdf
 
 **Art. 479⁹⁴.** Ilekroć w przepisach niniejszego działu jest mowa o naruszeniu, należy przez to rozumieć także zagrożenie tym naruszeniem.
 
-**Art. 479⁹⁵.** Stosując środki przewidziane w art. 479 , art. 479 lub art. 479 § 1, sąd uwzględni interesy stron w takiej mierze, aby uprawnionemu zapewnić należytą ochronę prawną, a obowiązanego lub pozwanego nie obciążać ponad potrzebę, mając na uwadze obciążenia obowiązanego lub pozwanego, jakie wynikałyby z zastosowanych środków, oraz ochronę tajemnicy przedsiębiorstwa.
+**Art. 479⁹⁵.** Stosując środki przewidziane w art. 479⁹⁷, art. 479¹⁰⁹ lub art. 479¹¹³ § 1, sąd uwzględni interesy stron w takiej mierze, aby uprawnionemu zapewnić należytą ochronę prawną, a obowiązanego lub pozwanego nie obciążać ponad potrzebę, mając na uwadze obciążenia obowiązanego lub pozwanego, jakie wynikałyby z zastosowanych środków, oraz ochronę tajemnicy przedsiębiorstwa.
 
 ##### Rozdział 2 Zabezpieczenie środka dowodowego
 
@@ -4673,7 +4763,7 @@ source: pdf
 
 ##### Rozdział 4 Wezwanie do udzielenia informacji
 
-**Art. 479¹¹².** Przepisy dotyczące obowiązanego stosuje się do osoby, w tym również pozwanego, która posiada informacje, o których mowa w art. 479 , lub dostęp do nich.
+**Art. 479¹¹².** Przepisy dotyczące obowiązanego stosuje się do osoby, w tym również pozwanego, która posiada informacje, o których mowa w art. 479¹¹³, lub dostęp do nich.
 
 **Art. 479¹¹³.**
 
@@ -4683,13 +4773,13 @@ source: pdf
 
 § 3. Obowiązanemu przysługuje roszczenie o naprawienie szkody wyrządzonej wykonaniem obowiązku udzielenia informacji, jeżeli uprawniony nie wniósł pisma wszczynającego postępowanie przeciwko naruszającemu w terminie wyznaczonym przez sąd albo pismo wszczynające postępowanie zostało cofnięte, jak również gdy pismo wszczynające postępowanie zostało zwrócone lub odrzucone albo powództwo bądź wniosek oddalono lub postępowanie umorzono.
 
-§ 4. Roszczenie, o którym mowa w § 3, wygasa, jeżeli nie będzie dochodzone w ciągu roku od dnia jego powstania. Przepisy art. 746 § 1 –3 stosuje się odpowiednio.
+§ 4. Roszczenie, o którym mowa w § 3, wygasa, jeżeli nie będzie dochodzone w ciągu roku od dnia jego powstania. Przepisy art. 746 § 1¹–3 stosuje się odpowiednio.
 
 § 5. Obowiązanemu przysługuje roszczenie o naprawienie szkody wyrządzonej wykonaniem obowiązku udzielenia informacji w przypadku wykorzystania przez uprawnionego informacji, o której mowa w ust. 1, dla celów innych niż dochodzenie przez uprawnionego roszczenia.
 
 § 6. Do wniosku, o którym mowa w § 1, przepisy art. 739, art. 742 oraz art. 745 stosuje się odpowiednio.
 
-**Art. 479¹¹⁴.** Przepis art. 479 stosuje się odpowiednio do innego niż naruszający obowiązanego, który:
+**Art. 479¹¹⁴.** Przepis art. 479¹¹³ stosuje się odpowiednio do innego niż naruszający obowiązanego, który:
 
 - **1)** posiada w ilości świadczącej o faktycznym prowadzeniu działalności gospodarczej towary, przy których zaprojektowaniu, wytworzeniu lub wprowadzeniu do obrotu nastąpiło naruszenie prawa własności intelektualnej lub których cechy estetyczne lub funkcjonalne naruszają te prawa lub
 - **2)** dostarcza, w rozmiarze świadczącym o faktycznym prowadzeniu działalności gospodarczej, usługi osobie, która narusza prawa własności intelektualnej, lub
@@ -4698,13 +4788,13 @@ source: pdf
 
 **Art. 479¹¹⁵.**
 
-§ 1. Wezwanie do udzielenia informacji, o których mowa w art. 479 , dotyczy wyłącznie:
+§ 1. Wezwanie do udzielenia informacji, o których mowa w art. 479¹¹³, dotyczy wyłącznie:
 
 - **1)** informacji o firmie, miejscu zamieszkania lub siedzibie i adresie producentów, wytwórców, dystrybutorów, dostawców oraz innych poprzednich posiadaczy, od których lub na rzecz których nastąpiło nabycie lub zbycie towarów, korzystanie z usług lub ich świadczenie, jak również przewidywanych hurtowników i detalistów tych towarów lub usług;
 - **2)** informacji o ilości wyprodukowanych, wytworzonych, wysłanych, otrzymanych lub zamówionych towarów lub świadczonych usług, jak również cenach otrzymanych w zamian za towary lub usługi;
 - **3)** w szczególnie uzasadnionych okolicznościach innych informacji, które są niezbędne do wykazania wysokości roszczenia.
 
-§ 2. Wezwanie banku lub spółdzielczej kasy oszczędnościowo-kredytowej do udzielenia informacji niezbędnych dla dochodzenia roszczenia, o którym mowa w art. 479 , dotyczy informacji obejmujących wyłącznie imię i nazwisko lub firmę, miejsce zamieszkania lub siedzibę posiadacza rachunku bankowego lub członka spółdzielczej kasy oszczędnościowo-kredytowej oraz kwotę i termin realizacji rozliczenia pieniężnego na rachunku dokonanego w związku z czynnościami naruszającymi prawa własności intelektualnej.
+§ 2. Wezwanie banku lub spółdzielczej kasy oszczędnościowo-kredytowej do udzielenia informacji niezbędnych dla dochodzenia roszczenia, o którym mowa w art. 479¹¹³, dotyczy informacji obejmujących wyłącznie imię i nazwisko lub firmę, miejsce zamieszkania lub siedzibę posiadacza rachunku bankowego lub członka spółdzielczej kasy oszczędnościowo-kredytowej oraz kwotę i termin realizacji rozliczenia pieniężnego na rachunku dokonanego w związku z czynnościami naruszającymi prawa własności intelektualnej.
 
 **Art. 479¹¹⁶.** Wniosek o udzielenie informacji powinien odpowiadać wymaganiom przepisanym dla pisma procesowego, a ponadto zawierać:
 
@@ -4763,7 +4853,7 @@ source: pdf
 
 **Art. 479¹²⁶.**
 
-§ 1. W przypadku wytoczenia powództwa, o którym mowa w art. 479 , sąd zwraca się do Prezesa Urzędu Patentowego Rzeczypospolitej Polskiej z żądaniem udzielenia informacji, czy przed Urzędem Patentowym Rzeczypospolitej Polskiej toczy się już sprawa o unieważnienie lub stwierdzenie wygaśnięcia prawa.
+§ 1. W przypadku wytoczenia powództwa, o którym mowa w art. 479¹²², sąd zwraca się do Prezesa Urzędu Patentowego Rzeczypospolitej Polskiej z żądaniem udzielenia informacji, czy przed Urzędem Patentowym Rzeczypospolitej Polskiej toczy się już sprawa o unieważnienie lub stwierdzenie wygaśnięcia prawa.
 
 § 2. Prezes Urzędu Patentowego Rzeczypospolitej Polskiej niezwłocznie udziela informacji, o których mowa w § 1, w formie pisemnej albo postaci elektronicznej.
 
@@ -4817,9 +4907,9 @@ source: pdf
 - **3)** miesiąc od dnia doręczenia nakazu w przypadku nakazu zapłaty wydanego w postępowaniu nakazowym, gdy doręczenie nakazu pozwanemu ma mieć miejsce na terytorium Unii Europejskiej;
 - **4)** trzy miesiące od dnia doręczenia nakazu, w przypadku gdy doręczenie nakazu ma mieć miejsce poza terytorium Unii Europejskiej.
 
-§ 2. Jeżeli po wydaniu nakazu zapłaty okaże się, że doręczenie nakazu zapłaty ma nastąpić w miejscu, które zgodnie z § 2 uzasadnia oznaczenie innego terminu, niż termin oznaczony w wydanym nakazie, sąd z urzędu wydaje postanowienie, którym zmienia nakaz w stosownym zakresie.
+§ 2¹. Jeżeli po wydaniu nakazu zapłaty okaże się, że doręczenie nakazu zapłaty ma nastąpić w miejscu, które zgodnie z § 2 uzasadnia oznaczenie innego terminu, niż termin oznaczony w wydanym nakazie, sąd z urzędu wydaje postanowienie, którym zmienia nakaz w stosownym zakresie.
 
-§ 2. O zmianie nakazu zapłaty na podstawie § 2 umieszcza się wzmiankę na oryginale nakazu, a na żądanie stron także na wydanych im wypisach. Dalsze odpisy i wypisy powinny być zredagowane w brzmieniu uwzględniającym postanowienie o zmianie nakazu.
+§ 2². O zmianie nakazu zapłaty na podstawie § 2¹ umieszcza się wzmiankę na oryginale nakazu, a na żądanie stron także na wydanych im wypisach. Dalsze odpisy i wypisy powinny być zredagowane w brzmieniu uwzględniającym postanowienie o zmianie nakazu.
 
 § 3. Nakaz zapłaty doręcza się stronom. Pozwanemu nakaz zapłaty doręcza się z odpisem pozwu, z odpisami załączników do pozwu oraz pouczeniem o terminie i sposobie zaskarżenia nakazu oraz skutkach jego niezaskarżenia.
 
@@ -4864,7 +4954,7 @@ source: pdf
 
 § 2. Sąd wydaje również nakaz zapłaty przeciwko zobowiązanemu z weksla lub czeku należycie wypełnionego, których prawdziwość i treść nie nasuwają wątpliwości. W przypadku przejścia na powoda praw z weksla lub czeku, do wydania nakazu niezbędne jest również przedstawienie dokumentów uzasadniających roszczenie, o ile przejście tych praw na powoda nie wynika bezpośrednio z weksla lub czeku. Jeżeli dłużnikiem jest konsument, niezbędne jest przedstawienie wraz z pozwem umowy, z której wynika roszczenie zabezpieczone wekslem, wraz z deklaracją wekslową i załącznikami. W treści pozwu skierowanego przeciwko osobie fizycznej zamieszcza się oświadczenie o tym, czy roszczenie dochodzone pozwem powstało w związku z umową zawartą z konsumentem.
 
-§ 2. Sąd wydaje nakaz zapłaty na podstawie dołączonej do pozwu umowy, dowodu spełnienia wzajemnego świadczenia niepieniężnego, dowodu doręczenia dłużnikowi faktury lub rachunku, jeżeli powód dochodzi należności zapłaty świadczenia pieniężnego w rozumieniu art. 4 pkt 1a ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych (Dz. U. z 2023 r. poz. 1790), odsetek w transakcjach handlowych określonych w tej ustawie lub rekompensaty, o której mowa w art. 10 ust. 1 tej ustawy, oraz na podstawie dokumentów potwierdzających poniesienie kosztów odzyskiwania należności, jeżeli powód dochodzi również zwrotu kosztów, o których mowa w art. 10 ust. 2 tej ustawy.
+§ 2¹. Sąd wydaje nakaz zapłaty na podstawie dołączonej do pozwu umowy, dowodu spełnienia wzajemnego świadczenia niepieniężnego, dowodu doręczenia dłużnikowi faktury lub rachunku, jeżeli powód dochodzi należności zapłaty świadczenia pieniężnego w rozumieniu art. 4 pkt 1a ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych (Dz. U. z 2023 r. poz. 1790), odsetek w transakcjach handlowych określonych w tej ustawie lub rekompensaty, o której mowa w art. 10 ust. 1 tej ustawy, oraz na podstawie dokumentów potwierdzających poniesienie kosztów odzyskiwania należności, jeżeli powód dochodzi również zwrotu kosztów, o których mowa w art. 10 ust. 2 tej ustawy.
 
 § 3. (uchylony)
 
@@ -4876,7 +4966,7 @@ source: pdf
 
 § 1. (uchylony)
 
-§ 2. W sprawach, o których mowa w art. 485 § 2 , przewodniczący i sąd są obowiązani podejmować czynności tak, by pierwsze posiedzenie wyznaczone w celu wydania nakazu zapłaty, rozpoznania sprawy lub nadania jej innego biegu odbyło się niepóźniej niż dwa miesiące od dnia wniesienia pozwu, a jeżeli pozew był dotknięty brakami – od dnia ich usunięcia.
+§ 2. W sprawach, o których mowa w art. 485 § 2¹, przewodniczący i sąd są obowiązani podejmować czynności tak, by pierwsze posiedzenie wyznaczone w celu wydania nakazu zapłaty, rozpoznania sprawy lub nadania jej innego biegu odbyło się niepóźniej niż dwa miesiące od dnia wniesienia pozwu, a jeżeli pozew był dotknięty brakami – od dnia ich usunięcia.
 
 **Art. 487.** (uchylony)
 
@@ -4902,7 +4992,7 @@ source: pdf
 
 § 1. Od nakazu zapłaty pozwany może wnieść zarzuty.
 
-§ 2. W piśmie zawierającym zarzuty pozwany powinien, poza elementami wskazanymi w art. 480 § 2, wymienić fakty, z których wywodzi żądania, i dowody na wykazanie każdego z nich.
+§ 2. W piśmie zawierającym zarzuty pozwany powinien, poza elementami wskazanymi w art. 480³ § 2, wymienić fakty, z których wywodzi żądania, i dowody na wykazanie każdego z nich.
 
 § 3. W postępowaniu po wniesieniu zarzutów:
 
@@ -4930,7 +5020,7 @@ source: pdf
 
 **Art. 498.** (uchylony)
 
-**Art. 499.** Sąd wydaje nakaz zapłaty w postępowaniu upominawczym w sprawach określonych w art. 480 § 1, chyba że według treści pozwu:
+**Art. 499.** Sąd wydaje nakaz zapłaty w postępowaniu upominawczym w sprawach określonych w art. 480¹ § 1, chyba że według treści pozwu:
 
 - **1)** roszczenie jest oczywiście bezzasadne;
 - **2)** twierdzenia co do faktów budzą wątpliwość;
@@ -4970,11 +5060,11 @@ source: pdf
 - **1)** należących do właściwości sądów okręgowych;
 - **2)** małżeńskich i z zakresu stosunków między rodzicami a dziećmi;
 - **3)** z zakresu prawa pracy rozpoznawanych z udziałem ławników;
-- **4)** z zakresu ubezpieczeń społecznych, z wyjątkiem spraw wymienionych w art. 477 § 2 i spraw o rentę.
+- **4)** z zakresu ubezpieczeń społecznych, z wyjątkiem spraw wymienionych w art. 477⁸ § 2 i spraw o rentę.
 
 § 3. Sąd może rozpoznać sprawę z pominięciem przepisów o postępowaniu uproszczonym, jeżeli może to przyczynić się do sprawniejszego rozwiązania sporu.
 
-**Art. 505¹a.** W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, przepisu art. 148 § 3 nie stosuje się.
+**Art. 505¹a.** W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, przepisu art. 148¹ § 3 nie stosuje się.
 
 **Art. 505².** W sprawach rozpoznawanych według przepisów niniejszego działu posiedzenia przygotowawczego nie przeprowadza się, chyba że z okoliczności sprawy wynika, że przeprowadzenie posiedzenia przygotowawczego może przyczynić się do sprawniejszego rozpoznania sprawy.
 
@@ -5018,11 +5108,13 @@ source: pdf
 
 § 3. Strona obecna na posiedzeniu, na którym ogłoszono wyrok, może po jego ogłoszeniu w oświadczeniu złożonym do protokołu zrzec się prawa do wniesienia apelacji. W razie zrzeczenia się prawa do wniesienia apelacji przez wszystkich uprawnionych wyrok staje się prawomocny.
 
-§ 4. W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, uzasadnienie wyroku ogranicza się do wyjaśnienia podstawy prawnej wyroku z przytoczeniem przepisów prawa. Od uznania sądu opartego na rozważeniu wszystkich okoliczności sprawy zależy rozszerzenie tego uzasadnienia o pozostałą treść określoną w art. 327 § 1.
+§ 4. W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, uzasadnienie wyroku ogranicza się do wyjaśnienia podstawy prawnej wyroku z przytoczeniem przepisów prawa. Od uznania sądu opartego na rozważeniu wszystkich okoliczności sprawy zależy rozszerzenie tego uzasadnienia o pozostałą treść określoną w art. 327¹ § 1.
 
 **Art. 505⁹.**
 
-§ 1. (uchylony) § 1 . Apelację można oprzeć na zarzutach:
+§ 1. (uchylony)
+
+§ 1¹. Apelację można oprzeć na zarzutach:
 
 - **1)** naruszenia prawa materialnego przez błędną jego wykładnię lub niewłaściwe zastosowanie;
 - **2)** naruszenia przepisów postępowania, jeżeli mogło ono mieć wpływ na wynik sprawy.
@@ -5037,9 +5129,9 @@ source: pdf
 
 § 1. Jeżeli sąd drugiej instancji stwierdzi, że zachodzi naruszenie prawa materialnego, a zgromadzone dowody nie dają wystarczających podstaw do zmiany wyroku, uchyla zaskarżony wyrok i przekazuje sprawę do ponownego rozpoznania.
 
-§ 1. W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, przepisu § 1 nie stosuje się, a zaskarżony wyrok może zostać uchylony tylko w przypadkach określonych w art. 386 § 2 i 3.
+§ 1¹. W sprawach, w których wartość przedmiotu sporu nie przekracza czterech tysięcy złotych, przepisu § 1 nie stosuje się, a zaskarżony wyrok może zostać uchylony tylko w przypadkach określonych w art. 386 § 2 i 3.
 
-§ 2. Uchylając zaskarżony wyrok sąd drugiej instancji może przekazać sprawę do rozpoznania z wyłączeniem przepisów o postępowaniu uproszczonym także wówczas, gdy sprawa stosownie do art. 505 podlega rozpoznaniu w tym postępowaniu.
+§ 2. Uchylając zaskarżony wyrok sąd drugiej instancji może przekazać sprawę do rozpoznania z wyłączeniem przepisów o postępowaniu uproszczonym także wówczas, gdy sprawa stosownie do art. 505¹ podlega rozpoznaniu w tym postępowaniu.
 
 § 3. Sąd drugiej instancji oddala apelację również wtedy, gdy mimo naruszenia prawa materialnego lub przepisów postępowania albo błędnego uzasadnienia zaskarżony wyrok odpowiada prawu.
 
@@ -5055,7 +5147,7 @@ source: pdf
 
 **Art. 505¹⁴.**
 
-§ 1. W postępowaniu uproszczonym w sprawach z zakresu prawa pracy przepisów art. 466, art. 477 i art. 477 nie stosuje się.
+§ 1. W postępowaniu uproszczonym w sprawach z zakresu prawa pracy przepisów art. 466, art. 477 i art. 477¹ nie stosuje się.
 
 § 2. (uchylony)
 
@@ -5135,7 +5227,7 @@ source: pdf
 
 **Art. 505²⁷.**
 
-§ 1. Przepisy art. 505 , art. 505 § 1 i 3 oraz art. 505 stosuje się.
+§ 1. Przepisy art. 505⁹, art. 505¹² § 1 i 3 oraz art. 505¹³ stosuje się.
 
 § 2. Uchylając zaskarżony wyrok, sąd drugiej instancji przekazuje sprawę do rozpoznania z wyłączeniem przepisów o postępowaniach odrębnych.
 
@@ -5164,13 +5256,13 @@ source: pdf
 
 **Art. 505²⁹.**
 
-§ 1. W elektronicznym postępowaniu upominawczym nie stosuje się przepisów o postępowaniach odrębnych innych niż wymienione w art. 505 § 1 oraz przepisów art. 89 § 1, art. 125 , art. 139 § 5 i art. 139 .
+§ 1. W elektronicznym postępowaniu upominawczym nie stosuje się przepisów o postępowaniach odrębnych innych niż wymienione w art. 505²⁸ § 1 oraz przepisów art. 89 § 1, art. 125¹, art. 139 § 5 i art. 139¹.
 
 § 2. Postanowienia wydane na posiedzeniu niejawnym, które podlegają zaskarżeniu, uzasadnia się z urzędu. Termin do wniesienia zażalenia wynosi tydzień od dnia doręczenia postanowienia z uzasadnieniem.
 
 § 3. Przepis § 2 stosuje się odpowiednio do zarządzeń przewodniczącego.
 
-§ 4. Postanowienia wydane na podstawie art. 505 i art. 505 doręcza się z urzędu tylko powodowi.
+§ 4. Postanowienia wydane na podstawie art. 505³³ i art. 505³⁴ doręcza się z urzędu tylko powodowi.
 
 **Art. 505²⁹a.** W elektronicznym postępowaniu upominawczym mogą być dochodzone roszczenia, które stały się wymagalne w okresie trzech lat przed dniem wniesienia pozwu.
 
@@ -5186,9 +5278,9 @@ source: pdf
 
 § 2. Jeżeli pozwany dokona wyboru wnoszenia pism procesowych za pośrednictwem systemu teleinformatycznego, dalsze pisma w sprawie wnosi wyłącznie za pośrednictwem tego systemu.
 
-§ 2. Pisma wniesione za pośrednictwem systemu teleinformatycznego nie wymagają opatrzenia ich podpisem, o którym mowa w art. 126 § 5.
+§ 2¹. Pisma wniesione za pośrednictwem systemu teleinformatycznego nie wymagają opatrzenia ich podpisem, o którym mowa w art. 126 § 5.
 
-§ 2. Pełnomocnik powołuje się na pełnomocnictwo, wskazując jego zakres oraz okoliczności wymienione w art. 87, wnosząc pierwsze pismo procesowe w sprawie.
+§ 2². Pełnomocnik powołuje się na pełnomocnictwo, wskazując jego zakres oraz okoliczności wymienione w art. 87, wnosząc pierwsze pismo procesowe w sprawie.
 
 § 3. (uchylony)
 
@@ -5230,7 +5322,7 @@ source: pdf
 
 § 2. Jeżeli w terminie trzech miesięcy od dnia wydania postanowienia o umorzeniu elektronicznego postępowania upominawczego powód wniesie pozew przeciwko pozwanemu o to samo roszczenie w postępowaniu innym niż elektroniczne postępowanie upominawcze, skutki prawne, które ustawa wiąże z wytoczeniem powództwa, następują z dniem wniesienia pozwu w elektronicznym postępowaniu upominawczym. Na żądanie stron sąd, rozpoznając sprawę, uwzględni koszty poniesione przez strony w elektronicznym postępowaniu upominawczym.
 
-**Art. 505³⁸.** Rozpoznanie zażalenia na postanowienie wydane w elektronicznym postępowaniu upominawczym, jak również na postanowienie wydane w postępowaniu o nadanie klauzuli wykonalności tytułowi wykonawczemu wydanemu w tym postępowaniu, następuje w składzie jednego sędziego. W postępowaniu toczącym się na skutek wniesienia zażalenia przepisy art. 505 § 2 i art. 505 stosuje się odpowiednio.
+**Art. 505³⁸.** Rozpoznanie zażalenia na postanowienie wydane w elektronicznym postępowaniu upominawczym, jak również na postanowienie wydane w postępowaniu o nadanie klauzuli wykonalności tytułowi wykonawczemu wydanemu w tym postępowaniu, następuje w składzie jednego sędziego. W postępowaniu toczącym się na skutek wniesienia zażalenia przepisy art. 505³⁰ § 2 i art. 505³¹ stosuje się odpowiednio.
 
 **Art. 505³⁹.** W razie wniesienia skargi o wznowienie postępowania sąd przekazuje sprawę do sądu według właściwości ogólnej. Do wznowienia postępowania właściwy jest sąd według właściwości ogólnej.
 
@@ -5250,7 +5342,7 @@ source: pdf
 
 § 3. Wyznaczenie następuje z urzędu albo na przedstawienie sądu właściwego, albo też na wniosek właściwego organu lub osoby zainteresowanej, po wysłuchaniu w razie potrzeby innych osób zainteresowanych.
 
-§ 4. Przepisu art. 48 nie stosuje się w sprawach rozpoznawanych w postępowaniu wieczystoksięgowym i postępowaniu rejestrowym, a także w sprawach z zakresu prawa spadkowego, z wyjątkiem spraw o stwierdzenie nabycia spadku i przedmiotu zapisu windykacyjnego oraz o dział spadku.
+§ 4. Przepisu art. 48¹ nie stosuje się w sprawach rozpoznawanych w postępowaniu wieczystoksięgowym i postępowaniu rejestrowym, a także w sprawach z zakresu prawa spadkowego, z wyjątkiem spraw o stwierdzenie nabycia spadku i przedmiotu zapisu windykacyjnego oraz o dział spadku.
 
 **Art. 509.** Sprawy o przysposobienie w pierwszej instancji sąd rozpoznaje w składzie jednego sędziego i dwóch ławników.
 
@@ -5264,7 +5356,7 @@ source: pdf
 
 § 4. Czynności w sprawach depozytowych może wykonywać referendarz sądowy, z wyłączeniem spraw o stwierdzenie likwidacji niepodjętego depozytu.
 
-§ 5. Przepisu art. 398 § 4 nie stosuje się do orzeczeń co do istoty sprawy wydawanych przez referendarza sądowego.
+§ 5. Przepisu art. 398²² § 4 nie stosuje się do orzeczeń co do istoty sprawy wydawanych przez referendarza sądowego.
 
 **Art. 510.**
 
@@ -5284,9 +5376,9 @@ source: pdf
 
 § 2. W terminie tygodniowym od dnia doręczenia zarządzenia o zwrocie pisma z przyczyn określonych w § 1 wnioskodawca może uiścić brakującą opłatę. Jeżeli opłata została wniesiona we właściwej wysokości, wniosek wywołuje skutek od daty pierwotnego wniesienia. Skutek taki nie następuje w razie kolejnego zwrotu wniosku z tej samej przyczyny.
 
-**Art. 511¹a.** Przepis art. 139 stosuje się, jeżeli w razie nieodebrania przesyłki przez uczestnika postępowania przewodniczący uzna doręczenie pisma za pośrednictwem komornika za konieczne.
+**Art. 511¹a.** Przepis art. 139¹ stosuje się, jeżeli w razie nieodebrania przesyłki przez uczestnika postępowania przewodniczący uzna doręczenie pisma za pośrednictwem komornika za konieczne.
 
-**Art. 511¹b.** Przepisu art. 125 § 1 nie stosuje się do pism procesowych wnoszonych w postępowaniu wieczystoksięgowym oraz postępowaniach rejestrowych.
+**Art. 511¹b.** Przepisu art. 125¹ § 1 nie stosuje się do pism procesowych wnoszonych w postępowaniu wieczystoksięgowym oraz postępowaniach rejestrowych.
 
 **Art. 511².**
 
@@ -5318,15 +5410,17 @@ source: pdf
 
 **Art. 518¹.**
 
-§ 1. (uchylony) § 1 . Na orzeczenie referendarza sądowego służy skarga także w przypadkach, w których na postanowienie sądu służyłaby apelacja.
+§ 1. (uchylony)
+
+§ 1¹. Na orzeczenie referendarza sądowego służy skarga także w przypadkach, w których na postanowienie sądu służyłaby apelacja.
 
 § 2. (uchylony)
 
 § 3. W razie wniesienia skargi na wpis w księdze wieczystej wpis nie traci mocy. Rozpoznając sprawę, sąd zmienia zaskarżony wpis przez jego wykreślenie i dokonanie nowego wpisu lub wydaje postanowienie, którym zaskarżony wpis utrzymuje w mocy albo uchyla go w całości lub w części i w tym zakresie wniosek oddala bądź odrzuca, względnie postępowanie umarza.
 
-§ 3. W postępowaniu rejestrowym o wpis do Krajowego Rejestru Sądowego oraz rejestru zastawów w razie wniesienia skargi na orzeczenie referendarza sądowego zarządzające wpis, pozostaje ono w mocy do chwili rozpatrzenia skargi przez sąd rejonowy rozpoznający sprawę jako sąd pierwszej instancji. Rozpoznając sprawę, sąd wydaje postanowienie, w którym zaskarżone orzeczenie i dokonany na jego podstawie wpis zmienia albo utrzymuje w mocy, albo uchyla w całości lub w części i w tym zakresie wniosek oddala bądź odrzuca, względnie postępowanie umarza.
+§ 3¹. W postępowaniu rejestrowym o wpis do Krajowego Rejestru Sądowego oraz rejestru zastawów w razie wniesienia skargi na orzeczenie referendarza sądowego zarządzające wpis, pozostaje ono w mocy do chwili rozpatrzenia skargi przez sąd rejonowy rozpoznający sprawę jako sąd pierwszej instancji. Rozpoznając sprawę, sąd wydaje postanowienie, w którym zaskarżone orzeczenie i dokonany na jego podstawie wpis zmienia albo utrzymuje w mocy, albo uchyla w całości lub w części i w tym zakresie wniosek oddala bądź odrzuca, względnie postępowanie umarza.
 
-§ 3. O ile przepis szczególny nie stanowi inaczej, orzeczenie co do istoty sprawy wydawane przez referendarza sądowego doręcza się wraz z uzasadnieniem. Uzasadnienie może ograniczać się do wyjaśnienia podstawy prawnej rozstrzygnięcia wraz z przytoczeniem przepisów prawa.
+§ 3². O ile przepis szczególny nie stanowi inaczej, orzeczenie co do istoty sprawy wydawane przez referendarza sądowego doręcza się wraz z uzasadnieniem. Uzasadnienie może ograniczać się do wyjaśnienia podstawy prawnej rozstrzygnięcia wraz z przytoczeniem przepisów prawa.
 
 § 4. Skargę wnosi się do sądu w terminie tygodniowym:
 
@@ -5340,7 +5434,7 @@ source: pdf
 
 **Art. 518².**
 
-§ 1. Sądem drugiej instancji w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r. oraz rozpoznawanych łącznie z nimi spraw określonych w art. 569 § 1 jest Sąd Apelacyjny w Warszawie.
+§ 1. Sądem drugiej instancji w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r. oraz rozpoznawanych łącznie z nimi spraw określonych w art. 569¹ § 1¹ jest Sąd Apelacyjny w Warszawie.
 
 § 2. Sąd Apelacyjny w Warszawie orzeka w sprawach określonych w § 1 w terminie sześciu tygodni od dnia przedstawienia przez sąd pierwszej instancji akt sprawy wraz z apelacją.
 
@@ -5352,9 +5446,9 @@ source: pdf
 
 § 2. W sprawach z zakresu prawa rodzinnego, opiekuńczego i kurateli skarga kasacyjna przysługuje tylko w sprawach o przysposobienie oraz o podział majątku wspólnego po ustaniu wspólności majątkowej między małżonkami, chyba że wartość przedmiotu zaskarżenia jest niższa niż sto pięćdziesiąt tysięcy złotych.
 
-§ 2. Skarga kasacyjna przysługuje także w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r.
+§ 2¹. Skarga kasacyjna przysługuje także w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r.
 
-§ 2. Skargę kasacyjną w sprawach, o których mowa w § 2 , mogą wnieść Prokurator Generalny, Rzecznik Praw Dziecka lub Rzecznik Praw Obywatelskich w terminie czterech miesięcy od dnia uprawomocnienia się postanowienia.
+§ 2². Skargę kasacyjną w sprawach, o których mowa w § 2¹, mogą wnieść Prokurator Generalny, Rzecznik Praw Dziecka lub Rzecznik Praw Obywatelskich w terminie czterech miesięcy od dnia uprawomocnienia się postanowienia.
 
 § 3. W postępowaniu rejestrowym skarga kasacyjna przysługuje jedynie od postanowień sądu drugiej instancji w przedmiocie wpisu lub wykreślenia z rejestru podmiotu podlegającego rejestracji.
 
@@ -5642,7 +5736,7 @@ source: pdf
 
 § 1. Wniosek o zobowiązanie osoby stosującej przemoc domową do opuszczenia wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia lub o wydanie zakazu zbliżania się do wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia, lub zakazu zbliżania się do osoby doznającej przemocy domowej, lub zakazu kontaktowania się z osobą doznającą przemocy domowej, lub zakazu wstępu na teren szkoły, placówki oświatowej, opiekuńczej lub artystycznej, lub obiektu sportowego, do których uczęszcza osoba doznająca przemocy domowej, miejsca pracy lub innego miejsca, w którym zwykle lub regularnie przebywa osoba doznająca przemocy domowej, i przebywania na tym terenie, może być złożony na urzędowym formularzu.
 
-§ 1. Wniosek, o którym mowa w § 1, może zawierać wskazanie numeru telefonu lub adresu poczty elektronicznej wnioskodawcy.
+§ 1¹. Wniosek, o którym mowa w § 1, może zawierać wskazanie numeru telefonu lub adresu poczty elektronicznej wnioskodawcy.
 
 § 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór i sposób udostępniania urzędowego formularza wniosku, o którym mowa w § 1, mając na względzie ustawowe wymagania przewidziane dla tego pisma, potrzebę zamieszczenia niezbędnych pouczeń co do sposobu wypełniania formularza, wnoszenia pisma i skutków niedostosowania go do ustawowych wymagań, a także konieczność bezpłatnego udostępniania formularzy w siedzibach sądów oraz sieci Internet w formie pozwalającej na dogodną edycję treści formularza.
 
@@ -5656,7 +5750,7 @@ source: pdf
 
 § 4. Jeżeli wnioskodawca w wyznaczonym terminie nie złoży wyjaśnień na piśmie lub nie stawi się na rozprawę, sąd rozstrzyga na podstawie twierdzeń zawartych we wniosku, o którym mowa w § 1, o czym należy wnioskodawcę pouczyć, zawiadamiając go o dopuszczalnych sposobach złożenia wyjaśnień.
 
-§ 5. Do wniosku, o którym mowa w § 1, stosuje się przepis art. 560 § 2.
+§ 5. Do wniosku, o którym mowa w § 1, stosuje się przepis art. 560⁴ § 2.
 
 § 6. Postanowienie jest skuteczne i wykonalne z chwilą ogłoszenia. Prawomocne postanowienie i ustalenia faktyczne sądu stanowiące podstawę rozstrzygnięcia nie wiążą sądu w postępowaniach, których przedmiotem jest żądanie co do własności rzeczy.
 
@@ -5692,7 +5786,7 @@ source: pdf
 
 § 1. Sąd, uwzględniając wniosek o zobowiązanie osoby stosującej przemoc domową do opuszczenia wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia lub o wydanie zakazu zbliżania się do wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia, wskazuje w postanowieniu obszar, który osoba stosująca przemoc domową ma opuścić i na którym nie może przebywać, lub odległość od wspólnie zajmowanego mieszkania, którą osoba stosująca przemoc domową jest obowiązana zachować.
 
-§ 2. W postanowieniu, o którym mowa w § 1, sąd na wniosek wnioskodawcy lub uczestnika postępowania może im tymczasowo przyznać prawo do korzystania z rzeczy znajdujących się we wspólnie zajmowanym mieszkaniu lub w jego bezpośrednim otoczeniu oraz określić sposób korzystania z nich, jeżeli nie spowoduje to nadmiernej zwłoki w postępowaniu. W postanowieniu sąd określa termin i sposób wydania rzeczy przyznanych do korzystania, a w uzasadnionych przypadkach okres korzystania z tych rzeczy. Do wykonania postanowienia o przyznaniu prawa do korzystania z rzeczy stosuje się odpowiednio przepisy art. 560 § 8 i 9. Prawomocne postanowienie i ustalenia faktyczne sądu stanowiące podstawę rozstrzygnięcia nie wiążą sądu w postępowaniach, których przedmiotem jest żądanie co do własności rzeczy.
+§ 2. W postanowieniu, o którym mowa w § 1, sąd na wniosek wnioskodawcy lub uczestnika postępowania może im tymczasowo przyznać prawo do korzystania z rzeczy znajdujących się we wspólnie zajmowanym mieszkaniu lub w jego bezpośrednim otoczeniu oraz określić sposób korzystania z nich, jeżeli nie spowoduje to nadmiernej zwłoki w postępowaniu. W postanowieniu sąd określa termin i sposób wydania rzeczy przyznanych do korzystania, a w uzasadnionych przypadkach okres korzystania z tych rzeczy. Do wykonania postanowienia o przyznaniu prawa do korzystania z rzeczy stosuje się odpowiednio przepisy art. 560³a § 8 i 9. Prawomocne postanowienie i ustalenia faktyczne sądu stanowiące podstawę rozstrzygnięcia nie wiążą sądu w postępowaniach, których przedmiotem jest żądanie co do własności rzeczy.
 
 § 3. Sąd, uwzględniając wniosek o wydanie zakazu zbliżania się do osoby doznającej przemocy domowej, wskazuje w postanowieniu wyrażoną w metrach odległość, na którą osoba stosująca przemoc domową nie może zbliżyć się do osoby doznającej tej przemocy.
 
@@ -5706,7 +5800,7 @@ source: pdf
 
 § 1. Sąd z urzędu doręcza odpis postanowienia uczestnikom postępowania, prokuratorowi, Policji lub Żandarmerii Wojskowej oraz zawiadamia właściwy miejscowo zespół interdyscyplinarny, o którym mowa w przepisach ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej, a gdy w mieszkaniu zamieszkują osoby małoletnie – także właściwy miejscowo sąd opiekuńczy. Sąd, uwzględniając wniosek o wydanie zakazu wstępu na teren szkoły, placówki oświatowej, opiekuńczej lub artystycznej, lub obiektu sportowego, do których uczęszcza osoba doznająca przemocy domowej, miejsca pracy lub innego miejsca, w którym zwykle lub regularnie przebywa osoba doznająca przemocy domowej, i przebywania na tym terenie, zawiadamia o treści postanowienia dyrektora szkoły, placówki oświatowej, opiekuńczej lub artystycznej, do której uczęszcza osoba doznająca przemocy domowej, osobę zarządzającą obiektem sportowym, do którego uczęszcza osoba doznająca przemocy domowej, lub pracodawcę osoby doznającej przemocy domowej. Sąd może także zawiadomić inne osoby odpowiedzialne za miejsce, w którym zwykle lub regularnie przebywa osoba doznająca przemocy domowej, jeżeli jest to niezbędne do prawidłowego wykonania postanowienia.
 
-§ 1. Sąd opiekuńczy po otrzymaniu zawiadomienia, o którym mowa w § 1, bezzwłocznie podejmuje czynności w celu ustalenia sytuacji małoletniego. Po ustaleniu sytuacji małoletniego sąd opiekuńczy wszczyna z urzędu postępowanie dotyczące władzy rodzicielskiej, chyba że nie zachodzi konieczność jego wszczęcia, w szczególności gdy takie postępowanie się toczy.
+§ 1¹. Sąd opiekuńczy po otrzymaniu zawiadomienia, o którym mowa w § 1, bezzwłocznie podejmuje czynności w celu ustalenia sytuacji małoletniego. Po ustaleniu sytuacji małoletniego sąd opiekuńczy wszczyna z urzędu postępowanie dotyczące władzy rodzicielskiej, chyba że nie zachodzi konieczność jego wszczęcia, w szczególności gdy takie postępowanie się toczy.
 
 § 2. Termin do złożenia wniosku o uzasadnienie biegnie od dnia ogłoszenia postanowienia.
 
@@ -5737,7 +5831,7 @@ source: pdf
 **Art. 564.** Postanowienie rozstrzygające o tym, czy okoliczność przedstawiona przez kierownika urzędu stanu cywilnego wyłącza zawarcie małżeństwa, a także o tym, czy okoliczności przedstawione przez kierownika urzędu stanu cywilnego uzasadniają odmowę:
 
 - **1)** przyjęcia oświadczeń o wstąpieniu w związek małżeński,
-- **2)** wydania zaświadczenia o braku okoliczności wyłączających zawarcie małżeństwa, o których mowa w art. 4 Kodeksu rodzinnego i opiekuńczego,
+- **2)** wydania zaświadczenia o braku okoliczności wyłączających zawarcie małżeństwa, o których mowa w art. 4¹ Kodeksu rodzinnego i opiekuńczego,
 - **3)** wydania zezwolenia na zawarcie małżeństwa przed upływem terminu, o którym mowa w art. 4 Kodeksu rodzinnego i opiekuńczego,
 - **4)** sporządzenia aktu małżeństwa zawartego zgodnie z art. 1 § 2 Kodeksu rodzinnego i opiekuńczego,
 - **5)** wydania zaświadczenia stwierdzającego, że zgodnie z prawem polskim można zawrzeć małżeństwo, sąd wydaje po przeprowadzeniu rozprawy.
@@ -5796,9 +5890,9 @@ source: pdf
 
 § 1. Do właściwości sądu okręgowego z siedzibą w miejscowości będącej siedzibą sądu apelacyjnego należą sprawy o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzone na podstawie konwencji haskiej z 1980 r., jeżeli na tym obszarze osoba podlegająca władzy rodzicielskiej lub pozostająca pod opieką ma miejsce zamieszkania lub pobytu.
 
-§ 1. W przypadku określonym w art. 1106 § 2, jeżeli w toku postępowania w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r., mającej miejsce zwykłego pobytu w państwie członkowskim Unii Europejskiej stosującym rozporządzenie Rady (UE) 2019/1111 z dnia 25 czerwca 2019 r. w sprawie jurysdykcji, uznawania i wykonywania orzeczeń w sprawach małżeńskich i w sprawach dotyczących odpowiedzialności rodzicielskiej oraz w sprawie uprowadzenia dziecka za granicę (wersja przekształcona) (Dz. Urz. UE L 178 z 02.07.2019, str. 1), zwane dalej „rozporządzeniem nr 2019/1111”, uczestnicy postępowania osiągnęli porozumienie co do powrotu albo odstąpienia od powrotu tej osoby do państwa, w którym bezpośrednio przed naruszeniem prawa wynikającego z władzy rodzicielskiej lub opieki miała ona miejsce zwykłego pobytu, a także co do wykonywania władzy rodzicielskiej lub sprawowania opieki nad tą osobą, utrzymywania z nią kontaktów lub alimentów na jej rzecz, sąd, o którym mowa w § 1, jest właściwy również w sprawach dotyczących tej osoby w przedmiocie władzy rodzicielskiej lub opieki, a także kontaktów lub alimentów.
+§ 1¹. W przypadku określonym w art. 1106³ § 2, jeżeli w toku postępowania w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r., mającej miejsce zwykłego pobytu w państwie członkowskim Unii Europejskiej stosującym rozporządzenie Rady (UE) 2019/1111 z dnia 25 czerwca 2019 r. w sprawie jurysdykcji, uznawania i wykonywania orzeczeń w sprawach małżeńskich i w sprawach dotyczących odpowiedzialności rodzicielskiej oraz w sprawie uprowadzenia dziecka za granicę (wersja przekształcona) (Dz. Urz. UE L 178 z 02.07.2019, str. 1), zwane dalej „rozporządzeniem nr 2019/1111”, uczestnicy postępowania osiągnęli porozumienie co do powrotu albo odstąpienia od powrotu tej osoby do państwa, w którym bezpośrednio przed naruszeniem prawa wynikającego z władzy rodzicielskiej lub opieki miała ona miejsce zwykłego pobytu, a także co do wykonywania władzy rodzicielskiej lub sprawowania opieki nad tą osobą, utrzymywania z nią kontaktów lub alimentów na jej rzecz, sąd, o którym mowa w § 1, jest właściwy również w sprawach dotyczących tej osoby w przedmiocie władzy rodzicielskiej lub opieki, a także kontaktów lub alimentów.
 
-§ 1. Porozumienie, o którym mowa w § 1 , jest zawierane na piśmie lub ustnie do protokołu i opatrywane datą oraz podpisem uczestników postępowania.
+§ 1². Porozumienie, o którym mowa w § 1¹, jest zawierane na piśmie lub ustnie do protokołu i opatrywane datą oraz podpisem uczestników postępowania.
 
 § 2. Sąd okręgowy orzeka w terminie sześciu tygodni od dnia wniesienia wniosku w sprawach, o których mowa w § 1.
 
@@ -5812,7 +5906,7 @@ source: pdf
 
 § 1. Sąd opiekuńczy może zarządzić przeprowadzenie przez kuratora sądowego wywiadu środowiskowego w celu zebrania informacji dotyczących małoletniego i jego środowiska, a w szczególności jego zachowania się, warunków wychowawczych i życiowych, w tym sytuacji bytowej rodziny, przebiegu nauki małoletniego i sposobu spędzania czasu wolnego, jego kontaktów środowiskowych, stosunku do niego rodziców lub opiekunów, podejmowanych oddziaływań wychowawczych, stanu zdrowia i znanych w środowisku uzależnień małoletniego.
 
-§ 1. Przepis § 1 stosuje się także wtedy, gdy sąd opiekuńczy powziął wiadomość o zdarzeniu uzasadniającym wszczęcie postępowania z urzędu, oraz w toku postępowania wykonawczego.
+§ 1¹. Przepis § 1 stosuje się także wtedy, gdy sąd opiekuńczy powziął wiadomość o zdarzeniu uzasadniającym wszczęcie postępowania z urzędu, oraz w toku postępowania wykonawczego.
 
 § 2. W przypadku gdy z rodziną małoletniego asystent rodziny prowadzi pracę określoną w przepisach o wspieraniu rodziny i systemie pieczy zastępczej, sąd opiekuńczy zwraca się o informacje, o których mowa w § 1, do właściwej jednostki organizacyjnej wspierania rodziny i systemu pieczy zastępczej.
 
@@ -5854,7 +5948,7 @@ source: pdf
 
 § 2. Sąd w sprawach dotyczących osoby lub majątku dziecka wysłucha je, jeżeli jego rozwój umysłowy, stan zdrowia i stopień dojrzałości na to pozwala, uwzględniając w miarę możliwości jego rozsądne życzenia. Wysłuchanie odbywa się poza salą posiedzeń sądowych.
 
-§ 3. Do wysłuchania, o którym mowa w § 2, stosuje się odpowiednio przepisy art. 216 § 3 i 4 oraz art. 216 .
+§ 3. Do wysłuchania, o którym mowa w § 2, stosuje się odpowiednio przepisy art. 216¹ § 3 i 4 oraz art. 216².
 
 **Art. 577.** Sąd opiekuńczy może zmienić swe postanowienie nawet prawomocne, jeżeli wymaga tego dobro osoby, której postępowanie dotyczy.
 
@@ -5915,7 +6009,7 @@ source: pdf
 
 § 4. W przypadku gdy z informacji, o której mowa w § 3, wynika, że liczba umieszczonych w rodzinnej pieczy zastępczej dzieci, na które powiat nie jest powiatem obowiązanym do ponoszenia wydatków, o których mowa w art. 191 ust. 1 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, przekroczyła 25 % ogólnej liczby miejsc w rodzinnej pieczy zastępczej zapewnianych przez ten powiat, sąd może umieścić dziecko w rodzinnej pieczy zastępczej zapewnianej przez ten powiat tylko za jego zgodą oraz jeżeli przemawia za tym dobro dziecka.
 
-**Art. 579³.** W sprawach, o których mowa w art. 579 § 1 i § 2, sąd może zarządzić przeprowadzenie przez kuratora sądowego wywiadu środowiskowego w miejscu zamieszkania kandydata do pełnienia funkcji rodziny zastępczej lub prowadzenia rodzinnego domu dziecka, w szczególności w zakresie jego:
+**Art. 579³.** W sprawach, o których mowa w art. 579² § 1 i § 2, sąd może zarządzić przeprowadzenie przez kuratora sądowego wywiadu środowiskowego w miejscu zamieszkania kandydata do pełnienia funkcji rodziny zastępczej lub prowadzenia rodzinnego domu dziecka, w szczególności w zakresie jego:
 
 - **1)** danych osobowych;
 - **2)** stopnia pokrewieństwa z dzieckiem;
@@ -5952,7 +6046,7 @@ source: pdf
 
 § 2. Jeżeli kierownik urzędu stanu cywilnego odmówił przyjęcia oświadczeń koniecznych do uznania ojcostwa, uznanie ojcostwa może nastąpić wyłącznie przed sądem opiekuńczym, właściwym ze względu na siedzibę urzędu stanu cywilnego, którego kierownik odmówił przyjęcia tych oświadczeń.
 
-§ 2. Jeżeli konsul odmówił przyjęcia oświadczeń koniecznych do uznania ojcostwa, uznanie ojcostwa może nastąpić wyłącznie przed sądem rejonowym dla m.st. Warszawy.
+§ 2¹. Jeżeli konsul odmówił przyjęcia oświadczeń koniecznych do uznania ojcostwa, uznanie ojcostwa może nastąpić wyłącznie przed sądem rejonowym dla m.st. Warszawy.
 
 § 3. Sąd opiekuńczy odmawia przyjęcia oświadczeń koniecznych do uznania ojcostwa, jeżeli uznanie jest niedopuszczalne albo poweźmie wątpliwość co do pochodzenia dziecka.
 
@@ -5968,7 +6062,7 @@ source: pdf
 - **2)** zobowiązać osobę, pod której pieczą dziecko pozostaje, do złożenia na rachunek depozytowy Ministra Finansów odpowiedniej kwoty pieniężnej w celu pokrycia wydatków uprawnionego związanych z wykonywaniem kontaktu na wypadek niewykonania lub niewłaściwego wykonania przez osobę zobowiązaną obowiązków wynikających z postanowienia o kontaktach; nie dotyczy to rodzin zastępczych, rodzinnych domów dziecka, rodzin pomocowych, placówek opiekuńczo-wychowawczych, regionalnych placówek opiekuńczo-terapeutycznych oraz interwencyjnych ośrodków preadopcyjnych;
 - **3)** odebrać od osoby uprawnionej do kontaktu z dzieckiem lub osoby, pod której pieczą dziecko pozostaje, przyrzeczenie określonego zachowania.
 
-§ 3. W razie uzasadnionej obawy naruszenia obowiązków wynikających z postanowienia o kontaktach przez osobę, pod której pieczą dziecko pozostaje, lub osobę uprawnioną do kontaktu z dzieckiem albo osobę, której tego kontaktu zakazano, sąd opiekuńczy może zagrozić nakazaniem zapłaty oznaczonej sumy pieniężnej, stosownie do zasad określonych w art. 598 :
+§ 3. W razie uzasadnionej obawy naruszenia obowiązków wynikających z postanowienia o kontaktach przez osobę, pod której pieczą dziecko pozostaje, lub osobę uprawnioną do kontaktu z dzieckiem albo osobę, której tego kontaktu zakazano, sąd opiekuńczy może zagrozić nakazaniem zapłaty oznaczonej sumy pieniężnej, stosownie do zasad określonych w art. 598¹⁵:
 
 - **1)** osobie, pod której pieczą dziecko pozostaje – na rzecz osoby uprawnionej do kontaktu z dzieckiem lub
 - **2)** osobie uprawnionej do kontaktu z dzieckiem albo osobie, której tego kontaktu zakazano – na rzecz osoby, pod której pieczą dziecko pozostaje.
@@ -5981,7 +6075,7 @@ source: pdf
 
 § 1. Wniosek o wyznaczenie reprezentanta dziecka, o którym mowa w art. 99 § 1 Kodeksu rodzinnego i opiekuńczego, sąd opiekuńczy rozpoznaje niezwłocznie, niepóźniej niż w terminie 7 dni od dnia wpływu tego wniosku.
 
-§ 2. Adwokat lub radca prawny, o którym mowa w art. 99 § 1 Kodeksu rodzinnego i opiekuńczego, jest wyznaczany z listy reprezentantów dziecka.
+§ 2. Adwokat lub radca prawny, o którym mowa w art. 99¹ § 1 Kodeksu rodzinnego i opiekuńczego, jest wyznaczany z listy reprezentantów dziecka.
 
 § 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób zapewnienia reprezentacji dziecka przez reprezentanta dziecka, w tym sposób ustalania listy reprezentantów dziecka, sposób wyznaczania reprezentanta dziecka oraz system szkoleniowy reprezentantów dziecka, mając na uwadze konieczność zapewnienia prawidłowego toku postępowania oraz prawidłowej realizacji prawa do ochrony interesów dziecka.
 
@@ -5995,9 +6089,9 @@ source: pdf
 
 § 2. Wniosek ten należy zgłosić w sądzie opiekuńczym właściwym dla osoby przysposabiającego lub osoby mającej być przysposobioną.
 
-§ 2. We wniosku, o którym mowa w § 1, przysposabiający wskazuje również ośrodek adopcyjny, w którym objęty był postępowaniem adopcyjnym, o którym mowa w ustawie z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej.
+§ 2¹. We wniosku, o którym mowa w § 1, przysposabiający wskazuje również ośrodek adopcyjny, w którym objęty był postępowaniem adopcyjnym, o którym mowa w ustawie z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej.
 
-§ 2. Sąd zwraca się do ośrodka adopcyjnego wskazanego we wniosku, o którym mowa w § 1, o:
+§ 2². Sąd zwraca się do ośrodka adopcyjnego wskazanego we wniosku, o którym mowa w § 1, o:
 
 - **1)** świadectwo ukończenia przez przysposabiającego szkolenia dla kandydatów do przysposobienia dziecka, z uwzględnieniem art. 172 ust. 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej;
 - **2)** opinię kwalifikacyjną o kandydatach do przysposobienia dziecka.
@@ -6006,7 +6100,7 @@ source: pdf
 
 **Art. 585¹.**
 
-§ 1. Wskazanie osoby przysposabiającego przez rodziców, o którym mowa w art. 119 Kodeksu rodzinnego i opiekuńczego, następuje przed sądem opiekuńczym właściwym dla osoby przysposabiającego lub osoby mającej być przysposobioną.
+§ 1. Wskazanie osoby przysposabiającego przez rodziców, o którym mowa w art. 119¹a Kodeksu rodzinnego i opiekuńczego, następuje przed sądem opiekuńczym właściwym dla osoby przysposabiającego lub osoby mającej być przysposobioną.
 
 § 2. W przypadku wskazania, o którym mowa w § 1, przed wszczęciem postępowania w sprawie o przysposobienie, sąd opiekuńczy wyznacza termin, w którym wskazany przez rodziców przysposabiający powinien zgłosić do sądu opiekuńczego wniosek o przysposobienie pod rygorem nieuwzględnienia wskazania. Termin ten nie może przekraczać dwóch tygodni.
 
@@ -6104,13 +6198,13 @@ source: pdf
 
 **Art. 598².**
 
-§ 1. W czasie trwania postępowania o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką toczącego się na podstawie konwencji haskiej z 1980 r. przed sądem, o którym mowa w art. 518 § 1 lub art. 569 § 1 lub 3, nie można rozstrzygać w przedmiocie władzy rodzicielskiej lub opieki nad tą osobą. Postępowanie w tych sprawach sąd zawiesza z urzędu z chwilą otrzymania informacji przesłanej przez polski organ centralny, o którym mowa w art. 3 ust. 1 ustawy z dnia 26 stycznia 2018 r. o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych, lub sąd, o którym mowa w art. 569 § 1 lub 3, o wniesieniu wniosku w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
+§ 1. W czasie trwania postępowania o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką toczącego się na podstawie konwencji haskiej z 1980 r. przed sądem, o którym mowa w art. 518² § 1 lub art. 569¹ § 1 lub 3, nie można rozstrzygać w przedmiocie władzy rodzicielskiej lub opieki nad tą osobą. Postępowanie w tych sprawach sąd zawiesza z urzędu z chwilą otrzymania informacji przesłanej przez polski organ centralny, o którym mowa w art. 3 ust. 1 ustawy z dnia 26 stycznia 2018 r. o wykonywaniu niektórych czynności organu centralnego w sprawach rodzinnych z zakresu obrotu prawnego na podstawie prawa Unii Europejskiej i umów międzynarodowych, lub sąd, o którym mowa w art. 569¹ § 1 lub 3, o wniesieniu wniosku w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
 
 § 2. Po zakończeniu postępowania o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką sąd podejmie zawieszone postępowanie.
 
 § 3. W przypadku innym niż określony w § 1, jeżeli do rozstrzygnięcia wniosku o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką niezbędne jest jego łączne rozpoznanie ze sprawą dotyczącą władzy rodzicielskiej, postępowanie toczy się z zachowaniem przepisu art. 579.
 
-§ 4. Przepisu § 1 nie stosuje się w przypadku, o którym mowa w art. 569 § 1 i art. 518 w związku z art. 569 , ani w przypadku toczącego się przed sądem innego państwa postępowania w sprawie o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonej na podstawie konwencji haskiej z 1980 r.
+§ 4. Przepisu § 1 nie stosuje się w przypadku, o którym mowa w art. 569¹ § 1¹ i art. 518² w związku z art. 569¹, ani w przypadku toczącego się przed sądem innego państwa postępowania w sprawie o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonej na podstawie konwencji haskiej z 1980 r.
 
 **Art. 598³.** Jeżeli miejsce pobytu osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką nie jest znane, sąd przeprowadzi stosowne dochodzenie w celu ustalenia jej miejsca pobytu. W szczególności sąd może zażądać ustalenia miejsca jej pobytu przez Policję.
 
@@ -6122,15 +6216,15 @@ source: pdf
 
 § 2. W postanowieniu o odebraniu osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką w sprawie prowadzonej na podstawie konwencji haskiej z 1980 r. sąd nakazuje zobowiązanemu zapewnić powrót tej osoby do państwa, w którym bezpośrednio przed naruszeniem prawa wynikającego z władzy rodzicielskiej lub opieki miała miejsce stałego pobytu, w terminie nieprzekraczającym dwóch tygodni od dnia uprawomocnienia się postanowienia.
 
-§ 3. Postanowienie w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką w sprawie prowadzonej na podstawie konwencji haskiej z 1980 r. wymaga uzasadnienia, które sporządza się w terminie dwóch tygodni od dnia ogłoszenia. Postanowienie wraz z uzasadnieniem doręcza się z urzędu uczestnikom postępowania oraz prokuratorowi. Przepisu art. 328 § 1 nie stosuje się.
+§ 3. Postanowienie w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką w sprawie prowadzonej na podstawie konwencji haskiej z 1980 r. wymaga uzasadnienia, które sporządza się w terminie dwóch tygodni od dnia ogłoszenia. Postanowienie wraz z uzasadnieniem doręcza się z urzędu uczestnikom postępowania oraz prokuratorowi. Przepisu art. 328 § 1¹ nie stosuje się.
 
-§ 4. Postanowienie, o którym mowa w § 2, staje się skuteczne i wykonalne po uprawomocnieniu się, z zastrzeżeniem art. 388 i art. 388 , o czym sąd poucza strony.
+§ 4. Postanowienie, o którym mowa w § 2, staje się skuteczne i wykonalne po uprawomocnieniu się, z zastrzeżeniem art. 388¹ i art. 388³, o czym sąd poucza strony.
 
 § 5. W sprawach, o których mowa w § 2, przepisu art. 577 nie stosuje się.
 
-**Art. 598⁵a.** Sąd, o którym mowa w art. 518 § 1, zawiadamia uczestników postępowania, prokuratora, podmioty wymienione w art. 519 § 2 oraz sąd okręgowy, który wydał orzeczenie w sprawie w pierwszej instancji, o wstrzymaniu wykonania postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką oraz uzyskaniu wykonalności tego postanowienia.
+**Art. 598⁵a.** Sąd, o którym mowa w art. 518² § 1, zawiadamia uczestników postępowania, prokuratora, podmioty wymienione w art. 519¹ § 2² oraz sąd okręgowy, który wydał orzeczenie w sprawie w pierwszej instancji, o wstrzymaniu wykonania postanowienia w przedmiocie odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką oraz uzyskaniu wykonalności tego postanowienia.
 
-**Art. 598⁶.** Jeżeli zobowiązany nie zastosuje się do postanowienia, o którym mowa w art. 598 § 1 lub 2, sąd, na wniosek uprawnionego, zleca kuratorowi sądowemu przymusowe odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
+**Art. 598⁶.** Jeżeli zobowiązany nie zastosuje się do postanowienia, o którym mowa w art. 598⁵ § 1 lub 2, sąd, na wniosek uprawnionego, zleca kuratorowi sądowemu przymusowe odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
 
 **Art. 598⁷.** W razie potrzeby sąd zwraca się o przymusowe odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką przez kuratora sądowego działającego w sądzie, w którego okręgu osoba ta faktycznie przebywa.
 
@@ -6156,7 +6250,7 @@ source: pdf
 
 § 3. Postanowienie sądu doręcza się osobie, u której przeszukanie ma być dokonane, w chwili przystąpienia do tej czynności.
 
-§ 4. Podczas przeszukania może być obecna osoba, o której mowa w § 3, kurator sądowy, który wykonuje postanowienie o przymusowym odebraniu, oraz uprawniony, o którym mowa w art. 598 . Podczas przeszukania może być także obecna osoba wskazana przez tego, u kogo dokonuje się przeszukania, o ile nie uniemożliwia to przeszukania albo nie utrudnia go w istotny sposób.
+§ 4. Podczas przeszukania może być obecna osoba, o której mowa w § 3, kurator sądowy, który wykonuje postanowienie o przymusowym odebraniu, oraz uprawniony, o którym mowa w art. 598⁹. Podczas przeszukania może być także obecna osoba wskazana przez tego, u kogo dokonuje się przeszukania, o ile nie uniemożliwia to przeszukania albo nie utrudnia go w istotny sposób.
 
 § 5. Jeżeli przy przeszukaniu nie ma osoby, o której mowa w § 3, należy do przeszukania przywołać przynajmniej jednego domownika lub inną osobę.
 
@@ -6174,15 +6268,15 @@ source: pdf
 
 § 2. Jeżeli wskutek wykonania orzeczenia miałoby doznać poważnego uszczerbku dobro osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, kurator sądowy wstrzyma się z wykonaniem orzeczenia do czasu ustania zagrożenia, chyba że wstrzymanie wykonania orzeczenia stwarza poważniejsze zagrożenie dla tej osoby.
 
-**Art. 598¹²a.** Postępowanie określone w art. 598 –598 może być podjęte na nowo na podstawie tego samego postanowienia, o którym mowa w art. 598 § 1 lub 2, jeżeli zobowiązany w okresie trzech miesięcy od wydania lub uprawomocnienia się postanowienia, o którym mowa odpowiednio w art. 598 § 1 lub 2, postąpił sprzecznie z treścią postanowienia dotyczącego władzy rodzicielskiej, miejsca zamieszkania, opieki lub kontaktów z dzieckiem, a okoliczności uzasadniające jego wydanie nie uległy zmianie.
+**Art. 598¹²a.** Postępowanie określone w art. 598⁶–598¹² może być podjęte na nowo na podstawie tego samego postanowienia, o którym mowa w art. 598⁵ § 1 lub 2, jeżeli zobowiązany w okresie trzech miesięcy od wydania lub uprawomocnienia się postanowienia, o którym mowa odpowiednio w art. 598⁵ § 1 lub 2, postąpił sprzecznie z treścią postanowienia dotyczącego władzy rodzicielskiej, miejsca zamieszkania, opieki lub kontaktów z dzieckiem, a okoliczności uzasadniające jego wydanie nie uległy zmianie.
 
-**Art. 598¹³.** Przepisy art. 598 –598 stosuje się odpowiednio do wykonania orzeczeń wydanych na zasadzie art. 569 § 2, dotyczących odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, a także orzeczeń o umieszczeniu małoletniego w placówce opiekuńczo-wychowawczej lub w rodzinie zastępczej.
+**Art. 598¹³.** Przepisy art. 598⁶–598¹² stosuje się odpowiednio do wykonania orzeczeń wydanych na zasadzie art. 569 § 2, dotyczących odebrania osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, a także orzeczeń o umieszczeniu małoletniego w placówce opiekuńczo-wychowawczej lub w rodzinie zastępczej.
 
 **Art. 598¹⁴.**
 
-§ 1. Dla przymusowego odebrania, zgodnie z art. 598 –598 , osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, na podstawie orzeczenia sądu albo innego organu państwa obcego, niezbędne jest stwierdzenie wykonalności tego orzeczenia. Przepisy art. 1150–1151 i 1151 stosuje się odpowiednio.
+§ 1. Dla przymusowego odebrania, zgodnie z art. 598⁶–598¹², osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką, na podstawie orzeczenia sądu albo innego organu państwa obcego, niezbędne jest stwierdzenie wykonalności tego orzeczenia. Przepisy art. 1150–1151² i 1151⁴ stosuje się odpowiednio.
 
-§ 2. Wniosek, o którym mowa w art. 598 , uprawniony składa do sądu, który byłby właściwy w sprawie o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
+§ 2. Wniosek, o którym mowa w art. 598⁶, uprawniony składa do sądu, który byłby właściwy w sprawie o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką.
 
 ###### Oddział 6 Sprawy dotyczące wykonywania kontaktów z dzieckiem
 
@@ -6196,9 +6290,9 @@ source: pdf
 
 **Art. 598¹⁶.**
 
-§ 1. Jeżeli osoba, której sąd opiekuńczy zagroził nakazaniem zapłaty oznaczonej sumy pieniężnej, nie wypełnia nadal swego obowiązku, sąd opiekuńczy nakazuje jej zapłatę należnej sumy pieniężnej, ustalając jej wysokość stosownie do liczby naruszeń. Sąd może w wyjątkowych wypadkach zmienić wysokość sumy pieniężnej, o której mowa w art. 598 , ze względu na zmianę okoliczności.
+§ 1. Jeżeli osoba, której sąd opiekuńczy zagroził nakazaniem zapłaty oznaczonej sumy pieniężnej, nie wypełnia nadal swego obowiązku, sąd opiekuńczy nakazuje jej zapłatę należnej sumy pieniężnej, ustalając jej wysokość stosownie do liczby naruszeń. Sąd może w wyjątkowych wypadkach zmienić wysokość sumy pieniężnej, o której mowa w art. 598¹⁵, ze względu na zmianę okoliczności.
 
-§ 2. Przepis § 1 stosuje się odpowiednio, jeżeli osoba, której sąd zagroził nakazaniem zapłaty oznaczonej sumy pieniężnej zgodnie z art. 582 § 3, dopuściła się naruszenia obowiązku wynikającego z orzeczenia o kontaktach.
+§ 2. Przepis § 1 stosuje się odpowiednio, jeżeli osoba, której sąd zagroził nakazaniem zapłaty oznaczonej sumy pieniężnej zgodnie z art. 582¹ § 3, dopuściła się naruszenia obowiązku wynikającego z orzeczenia o kontaktach.
 
 § 3. Na postanowienie sądu przysługuje zażalenie.
 
@@ -6206,7 +6300,7 @@ source: pdf
 
 **Art. 598¹⁷.**
 
-§ 1. Jeżeli do kontaktu nie doszło wskutek niewykonania lub niewłaściwego wykonania przez osobę, pod której pieczą dziecko pozostaje, obowiązków wynikających z orzeczenia albo z ugody zawartej przed sądem lub przed mediatorem w przedmiocie kontaktów z dzieckiem, sąd opiekuńczy przyzna od tej osoby uprawnionemu do kontaktu zwrot jego uzasadnionych wydatków poniesionych w związku z przygotowaniem kontaktu, w tym kosztów, o których mowa w art. 582 § 2 pkt 1.
+§ 1. Jeżeli do kontaktu nie doszło wskutek niewykonania lub niewłaściwego wykonania przez osobę, pod której pieczą dziecko pozostaje, obowiązków wynikających z orzeczenia albo z ugody zawartej przed sądem lub przed mediatorem w przedmiocie kontaktów z dzieckiem, sąd opiekuńczy przyzna od tej osoby uprawnionemu do kontaktu zwrot jego uzasadnionych wydatków poniesionych w związku z przygotowaniem kontaktu, w tym kosztów, o których mowa w art. 582¹ § 2 pkt 1.
 
 § 2. Przepis § 1 stosuje się odpowiednio, jeżeli uprawniony do kontaktu z dzieckiem narusza obowiązki dotyczące kontaktu wynikające z orzeczenia albo z ugody zawartej przed sądem lub przed mediatorem.
 
@@ -6224,7 +6318,7 @@ source: pdf
 
 § 1. Do wniosku o wszczęcie postępowania uregulowanego w niniejszym oddziale należy dołączyć odpis wykonalnego orzeczenia albo wykonalnej ugody zawartej przed sądem lub przed mediatorem w przedmiocie kontaktów z dzieckiem.
 
-§ 2. Jeżeli postępowanie ma się toczyć na podstawie orzeczenia sądu albo innego organu państwa obcego albo ugody zawartej przed sądem lub innym organem państwa obcego lub przez niego zatwierdzonej, niezbędne jest stwierdzenie wykonalności tego orzeczenia albo ugody. Przepisy art. 1150–1151 , 1151 i 1152 stosuje się odpowiednio.
+§ 2. Jeżeli postępowanie ma się toczyć na podstawie orzeczenia sądu albo innego organu państwa obcego albo ugody zawartej przed sądem lub innym organem państwa obcego lub przez niego zatwierdzonej, niezbędne jest stwierdzenie wykonalności tego orzeczenia albo ugody. Przepisy art. 1150–1151², 1151⁴ i 1152 stosuje się odpowiednio.
 
 **Art. 598²⁰.** Sąd umarza postępowanie, jeżeli w ciągu sześciu miesięcy od uprawomocnienia ostatniego postanowienia nie wpłynął kolejny wniosek w sprawach wykonywania kontaktów z dzieckiem.
 
@@ -6449,9 +6543,9 @@ source: pdf
 
 § 3. Do wniosku o wpis należy dołączyć dokumenty, stanowiące podstawę wpisu w księdze wieczystej.
 
-§ 3. Do wniosku o wpis w księdze wieczystej na podstawie tytułu wykonawczego, o którym mowa w art. 783 § 4, należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego.
+§ 3¹. Do wniosku o wpis w księdze wieczystej na podstawie tytułu wykonawczego, o którym mowa w art. 783 § 4, należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego.
 
-§ 4. Jeżeli z dokumentów załączonych do wniosku wynika, że nastąpiła zmiana w prawie własności, sąd, zwracając wniosek, stosuje art. 626 § 1.
+§ 4. Jeżeli z dokumentów załączonych do wniosku wynika, że nastąpiła zmiana w prawie własności, sąd, zwracając wniosek, stosuje art. 626¹³ § 1.
 
 § 5. Wniosek o wpis może złożyć właściciel nieruchomości, użytkownik wieczysty, osoba, na rzecz której wpis ma nastąpić, albo wierzyciel, jeżeli przysługuje mu prawo, które może być wpisane w księdze wieczystej. W sprawach dotyczących obciążeń powstałych z mocy ustawy wniosek może złożyć uprawniony organ.
 
@@ -6461,17 +6555,17 @@ source: pdf
 
 § 1. Notariusz oraz komornik składa wniosek o wpis wyłącznie za pośrednictwem systemu teleinformatycznego.
 
-§ 1. Naczelnik urzędu skarbowego składa wniosek o wpis w dziale III i IV księgi wieczystej wyłącznie za pośrednictwem systemu teleinformatycznego.
+§ 1¹. Naczelnik urzędu skarbowego składa wniosek o wpis w dziale III i IV księgi wieczystej wyłącznie za pośrednictwem systemu teleinformatycznego.
 
-§ 1. Wniosek, o którym mowa w § 1 i § 1 , opatruje się kwalifikowanym podpisem elektronicznym.
+§ 1². Wniosek, o którym mowa w § 1 i § 1¹, opatruje się kwalifikowanym podpisem elektronicznym.
 
-§ 2. Do wniosku, o którym mowa w § 1 i § 1 , dołącza się dokumenty stanowiące podstawę wpisu w księdze wieczystej, jeżeli zostały one sporządzone w postaci elektronicznej.
+§ 2. Do wniosku, o którym mowa w § 1 i § 1¹, dołącza się dokumenty stanowiące podstawę wpisu w księdze wieczystej, jeżeli zostały one sporządzone w postaci elektronicznej.
 
 § 3. Dokumenty stanowiące podstawę wpisu w księdze wieczystej niesporządzone w postaci elektronicznej notariusz, komornik oraz naczelnik urzędu skarbowego przesyła sądowi właściwemu do prowadzenia księgi wieczystej w terminie trzech dni od dnia złożenia wniosku o wpis.
 
-§ 3. W przypadku gdy wniosek o wpis w księdze wieczystej składany przez naczelnika urzędu skarbowego podlega opłacie, przepisów art. 130 § 6 i 7 nie stosuje się. Naczelnik urzędu skarbowego przesyła sądowi właściwemu do prowadzenia księgi wieczystej wraz z dokumentami, stanowiącymi podstawę wpisu, dowód uiszczenia opłaty.
+§ 3¹. W przypadku gdy wniosek o wpis w księdze wieczystej składany przez naczelnika urzędu skarbowego podlega opłacie, przepisów art. 130 § 6 i 7 nie stosuje się. Naczelnik urzędu skarbowego przesyła sądowi właściwemu do prowadzenia księgi wieczystej wraz z dokumentami, stanowiącymi podstawę wpisu, dowód uiszczenia opłaty.
 
-§ 3. Jeżeli wierzyciel został zwolniony od kosztów sądowych od wniosku o wpis w księdze wieczystej, naczelnik urzędu skarbowego przesyła sądowi właściwemu do prowadzenia księgi wieczystej wraz z dokumentami, stanowiącymi podstawę wpisu, prawomocne postanowienie sądu w przedmiocie zwolnienia od kosztów sądowych.
+§ 3². Jeżeli wierzyciel został zwolniony od kosztów sądowych od wniosku o wpis w księdze wieczystej, naczelnik urzędu skarbowego przesyła sądowi właściwemu do prowadzenia księgi wieczystej wraz z dokumentami, stanowiącymi podstawę wpisu, prawomocne postanowienie sądu w przedmiocie zwolnienia od kosztów sądowych.
 
 § 4. W przypadku wniosków składanych przez notariuszy i komorników obowiązek poprawienia lub uzupełnienia wniosku spoczywa odpowiednio na stronie czynności notarialnej lub wierzycielu. O zobowiązaniu wierzyciela do poprawienia lub uzupełnienia wniosku sąd jednocześnie zawiadamia za pośrednictwem systemu teleinformatycznego komornika, wskazując rodzaj braków formalnych, które uniemożliwiają nadanie wnioskowi prawidłowego biegu.
 
@@ -6481,7 +6575,7 @@ source: pdf
 
 § 1. O kolejności wniosku o wpis rozstrzyga chwila wpływu wniosku do właściwego sądu. Za chwilę wpływu wniosku uważa się godzinę i minutę, w której w danym dniu wniosek wpłynął do sądu.
 
-§ 1. Za chwilę wpływu wniosku o wpis złożonego za pośrednictwem systemu teleinformatycznego uważa się godzinę, minutę i sekundę umieszczenia wniosku w systemie.
+§ 1¹. Za chwilę wpływu wniosku o wpis złożonego za pośrednictwem systemu teleinformatycznego uważa się godzinę, minutę i sekundę umieszczenia wniosku w systemie.
 
 § 2. Wnioski, które wpłynęły w tej samej chwili, będą uważane za złożone równocześnie.
 
@@ -6501,7 +6595,7 @@ source: pdf
 
 § 2. Rozpoznając wniosek o wpis, sąd bada jedynie treść i formę wniosku, dołączonych do wniosku dokumentów oraz treść księgi wieczystej.
 
-§ 2. Przed rozpoznaniem wniosku o wpis na podstawie tytułu wykonawczego, o którym mowa w art. 783 § 4, istnienie i treść tego tytułu podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
+§ 2¹. Przed rozpoznaniem wniosku o wpis na podstawie tytułu wykonawczego, o którym mowa w art. 783 § 4, istnienie i treść tego tytułu podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
 
 § 3. Rozpoznając wniosek o wpis w księdze wieczystej, sąd z urzędu bada zgodność danych wskazanych we wniosku z danymi wynikającymi z systemów prowadzących ewidencje powszechnych numerów identyfikacyjnych, chyba że istnieją przeszkody faktyczne uniemożliwiające dokonanie takiego sprawdzenia.
 
@@ -6527,9 +6621,9 @@ source: pdf
 
 § 1. O dokonanym wpisie sąd zawiadamia uczestników postępowania. Nie zawiadamia się uczestnika, który na piśmie zrzekł się zawiadomienia.
 
-§ 1. Zrzeczenia się zawiadomienia można dokonać w akcie notarialnym dotyczącym czynności, z którą wiąże się wpis.
+§ 1¹. Zrzeczenia się zawiadomienia można dokonać w akcie notarialnym dotyczącym czynności, z którą wiąże się wpis.
 
-§ 1. Na wniosek uczestnika postępowania, zawarty w akcie notarialnym albo w odrębnym piśmie, zawiadomienie o wpisie doręcza się za pośrednictwem systemu teleinformatycznego, na konto wskazane w tym systemie. W przypadku wskazania danych o koncie uniemożliwiających skuteczne doręczenie, zawiadomienie o wpisie doręcza się w sposób określony w art. 131 § 1.
+§ 1². Na wniosek uczestnika postępowania, zawarty w akcie notarialnym albo w odrębnym piśmie, zawiadomienie o wpisie doręcza się za pośrednictwem systemu teleinformatycznego, na konto wskazane w tym systemie. W przypadku wskazania danych o koncie uniemożliwiających skuteczne doręczenie, zawiadomienie o wpisie doręcza się w sposób określony w art. 131 § 1.
 
 § 2. Zawiadomienie zawiera istotną treść wpisu.
 
@@ -6541,7 +6635,7 @@ source: pdf
 
 § 2. W razie wniesienia skargi kasacyjnej lub skargi nadzwyczajnej, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym, wpisu wzmianki o skardze kasacyjnej lub skardze nadzwyczajnej dokonuje się z urzędu niezwłocznie po przedstawieniu przez zainteresowanego zawiadomienia o wniesieniu skargi kasacyjnej lub skargi nadzwyczajnej.
 
-§ 3. Do wzmianki o apelacji, skardze kasacyjnej i skardze nadzwyczajnej, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym odpowiednio stosuje się art. 626 .
+§ 3. Do wzmianki o apelacji, skardze kasacyjnej i skardze nadzwyczajnej, o której mowa w art. 89 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym odpowiednio stosuje się art. 626⁷.
 
 **Art. 626¹².**
 
@@ -6565,6 +6659,8 @@ source: pdf
 
 **Art. 629.** (uchylony)
 
+(oznaczenie rozdziału 1 i tytuł oraz oznaczenie oddziału 1 i tytuł – uchylone)
+
 **Art. 630.** (uchylony)
 
 **Art. 631.** (uchylony)
@@ -6587,7 +6683,7 @@ source: pdf
 
 § 2. Wniosek może zgłosić każdy, kto uprawdopodobni, że jest spadkobiercą, uprawnionym do zachowku lub zapisobiercą, a ponadto wykonawca testamentu, zarządca sukcesyjny, tymczasowy przedstawiciel, współwłaściciel rzeczy, współuprawniony co do praw pozostałych po spadkodawcy, wierzyciel mający pisemny dowód należności przeciwko spadkodawcy oraz Skarb Państwa reprezentowany przez naczelnika właściwego urzędu skarbowego.
 
-§ 2. Wniosek powinien zawierać uprawdopodobnienie okoliczności go uzasadniających.
+§ 2¹. Wniosek powinien zawierać uprawdopodobnienie okoliczności go uzasadniających.
 
 § 3. Zabezpieczenia spadku dokonuje się z urzędu, jeżeli sąd poweźmie wiadomość, że:
 
@@ -6652,14 +6748,14 @@ source: pdf
 
 **Art. 638¹.**
 
-§ 1. Ogłoszenia, o których mowa w art. 636 § 3 i art. 637 § 3, zamieszcza się na stronie internetowej oraz na tablicy ogłoszeń sądu spadku.
+§ 1. Ogłoszenia, o których mowa w art. 636³ § 3 i art. 637 § 3, zamieszcza się na stronie internetowej oraz na tablicy ogłoszeń sądu spadku.
 
 § 2. Ogłoszenie zawiera:
 
 - **1)** imię i nazwisko, numer PESEL, jeżeli został nadany, oraz ostatni adres spadkodawcy;
 - **2)** datę śmierci spadkodawcy.
 
-§ 3. Ogłoszenie, o którym mowa w art. 636 § 3, poza danymi, o których mowa w § 2, zawiera również pouczenie, że:
+§ 3. Ogłoszenie, o którym mowa w art. 636³ § 3, poza danymi, o których mowa w § 2, zawiera również pouczenie, że:
 
 - **1)** ze złożonym wykazem inwentarza może się zapoznać każdy, kto taką potrzebę dostatecznie uzasadni;
 - **2)** osoby wskazane w art. 637 § 1 mogą złożyć wniosek o sporządzenie spisu inwentarza.
@@ -6712,7 +6808,7 @@ source: pdf
 
 § 4. W spisie inwentarza komornik wykazuje też wartość stanu czynnego spadku z uwzględnieniem wartości rzeczy i praw spornych.
 
-§ 5. Przy sporządzaniu spisu inwentarza stosuje się odpowiednio przepisy art. 638 § 1 i 3 oraz art. 947–949.
+§ 5. Przy sporządzaniu spisu inwentarza stosuje się odpowiednio przepisy art. 638⁴ § 1 i 3 oraz art. 947–949.
 
 **Art. 638⁹.** W razie potrzeby zamieszczenia w spisie inwentarza rzeczy znajdujących się w okręgu innego sądu sąd spadku może zwrócić się do tego sądu o wykonanie potrzebnych czynności. Po ich wykonaniu sąd wezwany przekazuje akta sprawy sądowi spadku.
 
@@ -6724,7 +6820,7 @@ source: pdf
 
 **Art. 638¹¹.** W razie ujawnienia przedmiotu należącego do spadku, przedmiotu zapisu windykacyjnego lub długu spadkowego niezamieszczonego w spisie inwentarza sąd spadku wydaje postanowienie o sporządzeniu uzupełniającego spisu inwentarza. W przypadkach, w których postanowienie o sporządzeniu spisu inwentarza wydaje się z urzędu, postanowienie o sporządzeniu uzupełniającego spisu inwentarza wydaje się również z urzędu.
 
-**Art. 638¹².** Po wykonaniu postanowienia o sporządzeniu spisu inwentarza komornik przesyła akta sądowi spadku, a w przypadku, o którym mowa w art. 638 , sądowi wezwanemu.
+**Art. 638¹².** Po wykonaniu postanowienia o sporządzeniu spisu inwentarza komornik przesyła akta sądowi spadku, a w przypadku, o którym mowa w art. 638⁹, sądowi wezwanemu.
 
 **Art. 639.** Minister Sprawiedliwości określi, w drodze rozporządzenia:
 
@@ -6756,20 +6852,22 @@ source: pdf
 
 § 2. Oświadczenie powinno również zawierać wymienienie wszelkich wiadomych składającemu oświadczenie osób należących do kręgu spadkobierców ustawowych, jak również wszelkich testamentów, chociażby składający oświadczenie uważał je za nieważne, oraz danych dotyczących treści i miejsca przechowania testamentów.
 
-§ 3. (uchylony) § 3 . Rodzic, składając w imieniu dziecka oświadczenie o odrzuceniu spadku, oświadcza o:
+§ 3. (uchylony)
+
+§ 3¹. Rodzic, składając w imieniu dziecka oświadczenie o odrzuceniu spadku, oświadcza o:
 
 - **1)** przysługiwaniu mu władzy rodzicielskiej i jej zakresie,
 - **2)** wyrażeniu przez drugiego z rodziców zgody na odrzucenie spadku, chyba że oświadczenie to jest składane wspólnie,
 - **3)** uprzednim odrzuceniu spadku przez któregokolwiek z rodziców,
 - **4)** odrzuceniu spadku przez innych zstępnych rodziców tego dziecka – chyba że przed złożeniem oświadczenia zostało wydane zezwolenie sądu na dokonanie czynności przekraczającej zakres zwykłego zarządu majątkiem dziecka w postaci odrzucenia spadku.
 
-§ 3. Oświadczenie w zakresie treści wskazanej w § 3 pkt 1–4 składane jest pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+§ 3². Oświadczenie w zakresie treści wskazanej w § 3¹ pkt 1–4 składane jest pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
-§ 3. Jeżeli oświadczenie jest składane przed sądem albo notariuszem, przed jego odebraniem sędzia albo notariusz uprzedza składającego oświadczenie o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+§ 3³. Jeżeli oświadczenie jest składane przed sądem albo notariuszem, przed jego odebraniem sędzia albo notariusz uprzedza składającego oświadczenie o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
-§ 3. Jeżeli oświadczenie o treści wskazanej w § 3 jest składane na piśmie z podpisem urzędowo poświadczonym, składający oświadczenie jest obowiązany do zawarcia w jego treści klauzuli o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+§ 3⁴. Jeżeli oświadczenie o treści wskazanej w § 3¹ jest składane na piśmie z podpisem urzędowo poświadczonym, składający oświadczenie jest obowiązany do zawarcia w jego treści klauzuli o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
-§ 3. Oświadczenie, o którym mowa w § 3 , może dotyczyć więcej niż jednego dziecka.
+§ 3⁵. Oświadczenie, o którym mowa w § 3¹, może dotyczyć więcej niż jednego dziecka.
 
 § 4. Jeżeli oświadczenie złożono ustnie, z oświadczenia sporządza się protokół.
 
@@ -6812,6 +6910,8 @@ source: pdf
 **Art. 653.** Testament wraz z protokołem otwarcia i ogłoszenia przechowuje się w sądzie spadku, chyba że został złożony u notariusza. Jednakże na żądanie sądu spadku notariusz przesyła złożony testament temu sądowi.
 
 **Art. 654.** Przepisy niniejszego rozdziału stosuje się odpowiednio do pisma stwierdzającego treść testamentu ustnego.
+
+(oznaczenie rozdziału 2 i tytuł tego rozdziału – uchylone)
 
 ##### Rozdział 4 Wyjawienie przedmiotów spadkowych
 
@@ -6863,7 +6963,7 @@ source: pdf
 
 ##### Rozdział 6a Sprawy dotyczące zarządu sukcesyjnego
 
-**Art. 665¹.** W sprawach dotyczących zarządu sukcesyjnego właściwy jest sąd spadku, z wyjątkiem art. 665 .
+**Art. 665¹.** W sprawach dotyczących zarządu sukcesyjnego właściwy jest sąd spadku, z wyjątkiem art. 665⁵.
 
 **Art. 665².** Wniosek o wydanie zezwolenia na dokonanie czynności przekraczającej zakres zwykłego zarządu składa zarządca sukcesyjny.
 
@@ -6879,7 +6979,7 @@ source: pdf
 
 § 1. W sprawach ograniczenia zarządu sukcesyjnego majątkiem osoby, która nie ma zdolności do czynności prawnych albo której zdolność do czynności prawnych jest ograniczona, właściwy jest sąd opiekuńczy.
 
-§ 2. W sprawach, o których mowa w § 1, przepisy art. 568, art. 569, art. 570, art. 570 § 1–2, art. 572–577, art. 578 § 1, art. 578 , art. 579 oraz art. 582 stosuje się odpowiednio.
+§ 2. W sprawach, o których mowa w § 1, przepisy art. 568, art. 569, art. 570, art. 570¹ § 1–2, art. 572–577, art. 578 § 1, art. 578¹, art. 579 oraz art. 582 stosuje się odpowiednio.
 
 ##### Rozdział 7 Zarząd spadku nieobjętego
 
@@ -6955,7 +7055,7 @@ source: pdf
 
 § 1. Sąd stwierdzi nabycie spadku przez spadkobierców, choćby były nimi inne osoby niż te, które wskazali uczestnicy.
 
-§ 1. Postanowienie o stwierdzeniu nabycia spadku zawiera:
+§ 1¹. Postanowienie o stwierdzeniu nabycia spadku zawiera:
 
 - **1)** imię i nazwisko spadkodawcy, imiona jego rodziców oraz jego numer PESEL, jeżeli został nadany, datę i miejsce zgonu albo znalezienia zwłok spadkodawcy oraz ostatnie miejsce jego zwykłego pobytu;
 - **2)** wszystkich spadkobierców, którym spadek przypadł – ich imię albo imiona, nazwisko, imiona rodziców oraz datę i miejsce urodzenia osób fizycznych, a w przypadku osób prawnych – nazwę i siedzibę;
@@ -6963,7 +7063,7 @@ source: pdf
 - **4)** sposób przyjęcia spadku;
 - **5)** spadkobierców dziedziczących gospodarstwo rolne podlegające dziedziczeniu z ustawy oraz ich udziały w nim.
 
-§ 2. W postanowieniu o stwierdzeniu nabycia spadku sąd stwierdza także nabycie przedmiotu zapisu windykacyjnego, wymieniając osobę, dla której spadkodawca uczynił zapis windykacyjny, oraz przedmiot tego zapisu. Przepis § 1 pkt 2 stosuje się odpowiednio.
+§ 2. W postanowieniu o stwierdzeniu nabycia spadku sąd stwierdza także nabycie przedmiotu zapisu windykacyjnego, wymieniając osobę, dla której spadkodawca uczynił zapis windykacyjny, oraz przedmiot tego zapisu. Przepis § 1¹ pkt 2 stosuje się odpowiednio.
 
 § 3. Stwierdzenie nabycia przedmiotu zapisu windykacyjnego może nastąpić również przez wydanie przez sąd postanowienia częściowego.
 
@@ -7037,7 +7137,7 @@ source: pdf
 
 **Art. 691².** Właściwy jest sąd miejsca siedziby przedsiębiorstwa, z którego działalnością wiąże się przedmiot sporu.
 
-**Art. 691³.** W sprawach, o których mowa w art. 691 , zdolność sądową mają ponadto dyrektor przedsiębiorstwa, działający w tym charakterze, oraz rada pracownicza przedsiębiorstwa.
+**Art. 691³.** W sprawach, o których mowa w art. 691¹, zdolność sądową mają ponadto dyrektor przedsiębiorstwa, działający w tym charakterze, oraz rada pracownicza przedsiębiorstwa.
 
 **Art. 691⁴.** W imieniu rady pracowniczej przedsiębiorstwa może występować każdy wyznaczony przez radę jej członek.
 
@@ -7073,7 +7173,7 @@ source: pdf
 
 § 4. Prawomocne postanowienie ustalające uprawnienie do otrzymania świadectwa pracy zastępuje to świadectwo.
 
-**Art. 691¹¹.** Przepis art. 691 stosuje się odpowiednio do żądania sprostowania świadectwa pracy.
+**Art. 691¹¹.** Przepis art. 691¹⁰ stosuje się odpowiednio do żądania sprostowania świadectwa pracy.
 
 #### DZIAŁ V Sprawy depozytowe
 
@@ -7206,25 +7306,29 @@ source: pdf
 
 § 2. Podmiot podlegający wpisowi do Krajowego Rejestru Sądowego jest uczestnikiem postępowania, chociażby nie był wnioskodawcą. Przepisu art. 510 § 2 nie stosuje się.
 
-§ 2. Brak organu lub brak w składzie organu powołanego do reprezentacji podmiotu podlegającego wpisowi do Krajowego Rejestru Sądowego nie stanowi przeszkody do dokonania wpisu z urzędu.
+§ 2¹. Brak organu lub brak w składzie organu powołanego do reprezentacji podmiotu podlegającego wpisowi do Krajowego Rejestru Sądowego nie stanowi przeszkody do dokonania wpisu z urzędu.
 
-§ 3. (uchylony) § 3 . (uchylony) § 3 . Do wniosku złożonego przez pełnomocnika za pośrednictwem systemu teleinformatycznego pełnomocnik dołącza pełnomocnictwo lub jego odpis.
+§ 3. (uchylony)
 
-§ 4. W postępowaniu przed sądem drugiej instancji przepisu art. 131 § 1 nie stosuje się.
+§ 3¹. (uchylony)
+
+§ 3². Do wniosku złożonego przez pełnomocnika za pośrednictwem systemu teleinformatycznego pełnomocnik dołącza pełnomocnictwo lub jego odpis.
+
+§ 4. W postępowaniu przed sądem drugiej instancji przepisu art. 131¹ § 1 nie stosuje się.
 
 § 5. (uchylony)
 
-§ 6. Jeżeli postępowanie przed sądem rejestrowym odbywa się za pośrednictwem systemu teleinformatycznego, przepisu art. 131 § 2 nie stosuje się.
+§ 6. Jeżeli postępowanie przed sądem rejestrowym odbywa się za pośrednictwem systemu teleinformatycznego, przepisu art. 131¹ § 2¹ nie stosuje się.
 
 **Art. 694³a.**
 
-§ 1. Jeżeli wniosek w postępowaniu przed sądem rejestrowym został złożony za pośrednictwem systemu teleinformatycznego, wszelkie pisma w tej sprawie wnosi się wyłącznie za pośrednictwem systemu teleinformatycznego, z wyłączeniem środków zaskarżenia, do których rozpoznania właściwy jest Sąd Najwyższy. Przepisów art. 125 § 2 i art. 131 § 2 nie stosuje się.
+§ 1. Jeżeli wniosek w postępowaniu przed sądem rejestrowym został złożony za pośrednictwem systemu teleinformatycznego, wszelkie pisma w tej sprawie wnosi się wyłącznie za pośrednictwem systemu teleinformatycznego, z wyłączeniem środków zaskarżenia, do których rozpoznania właściwy jest Sąd Najwyższy. Przepisów art. 125 § 2⁴ i art. 131¹ § 2¹ nie stosuje się.
 
-§ 2. Sąd rejestrowy przy pierwszym doręczeniu w sprawie poucza o treści art. 125 § 2 zdanie drugie.
+§ 2. Sąd rejestrowy przy pierwszym doręczeniu w sprawie poucza o treści art. 125 § 2¹ zdanie drugie.
 
-§ 3. Jeżeli pismo dotyczące podmiotu podlegającego wpisowi do rejestru przedsiębiorców lub w sprawie, w której wniosek został złożony w sposób, o którym mowa w § 1, zostało wniesione w postaci papierowej, a wnoszący pismo nie był pouczony o treści art. 125 § 2 zdanie drugie, przewodniczący wzywa do jego wniesienia za pośrednictwem systemu teleinformatycznego w terminie tygodniowym od dnia doręczenia wezwania, pouczając o treści tego przepisu. Przepis art. 130 § 3 stosuje się. Przepis art. 125 § 2 zdanie drugie nie stanowi przeszkody do podjęcia przez sąd rejestrowy czynności z urzędu.
+§ 3. Jeżeli pismo dotyczące podmiotu podlegającego wpisowi do rejestru przedsiębiorców lub w sprawie, w której wniosek został złożony w sposób, o którym mowa w § 1, zostało wniesione w postaci papierowej, a wnoszący pismo nie był pouczony o treści art. 125 § 2¹ zdanie drugie, przewodniczący wzywa do jego wniesienia za pośrednictwem systemu teleinformatycznego w terminie tygodniowym od dnia doręczenia wezwania, pouczając o treści tego przepisu. Przepis art. 130 § 3 stosuje się. Przepis art. 125 § 2¹ zdanie drugie nie stanowi przeszkody do podjęcia przez sąd rejestrowy czynności z urzędu.
 
-§ 4. Sąd odrzuca apelację, zażalenie albo skargę na orzeczenie referendarza sądowego złożone z naruszeniem § 1, jeżeli strona nie uczyniła zadość wezwaniu, o którym mowa w § 3, albo będąc pouczoną o treści art. 125 § 2 zdanie drugie, nie złożyła środka zaskarżenia za pośrednictwem systemu teleinformatycznego.
+§ 4. Sąd odrzuca apelację, zażalenie albo skargę na orzeczenie referendarza sądowego złożone z naruszeniem § 1, jeżeli strona nie uczyniła zadość wezwaniu, o którym mowa w § 3, albo będąc pouczoną o treści art. 125 § 2¹ zdanie drugie, nie złożyła środka zaskarżenia za pośrednictwem systemu teleinformatycznego.
 
 **Art. 694³b.** Do pisma wnoszonego za pośrednictwem systemu teleinformatycznego dołącza się załączniki w postaci elektronicznej.
 
@@ -7232,18 +7336,20 @@ source: pdf
 
 § 1. Dokumenty stanowiące podstawę wpisu do Krajowego Rejestru Sądowego albo podlegające złożeniu do akt rejestrowych składa się w oryginałach albo poświadczonych urzędowo odpisach lub wyciągach.
 
-§ 1. Ilekroć konieczne jest badanie tytułu wykonawczego, o którym mowa w art. 783 § 4, do wniosku o dokonanie wpisu należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego. Przed rozpoznaniem tego wniosku istnienie i treść tytułu wykonawczego podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
+§ 1¹. Ilekroć konieczne jest badanie tytułu wykonawczego, o którym mowa w art. 783 § 4, do wniosku o dokonanie wpisu należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego. Przed rozpoznaniem tego wniosku istnienie i treść tytułu wykonawczego podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
 
 § 2. Dokumenty, o których mowa w § 1, stanowiące załączniki do wniosku złożonego za pośrednictwem systemu teleinformatycznego, sporządzone w postaci elektronicznej, opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
-§ 2. (uchylony) § 2 . Jeżeli dokumenty, o których mowa w § 1, zostały sporządzone w postaci papierowej, do wniosku dołącza się:
+§ 2¹. (uchylony)
+
+§ 2². Jeżeli dokumenty, o których mowa w § 1, zostały sporządzone w postaci papierowej, do wniosku dołącza się:
 
 - **1)** odpisy elektronicznie poświadczone przez notariusza albo występującego w sprawie pełnomocnika będącego adwokatem lub radcą prawnym, albo radcę lub referendarza Prokuratorii Generalnej Rzeczypospolitej Polskiej, albo
 - **2)** elektroniczne kopie dokumentów.
 
-§ 2. W przypadku, o którym mowa w § 2 pkt 2, oryginał dokumentu albo jego odpis lub wyciąg poświadczony urzędowo przesyła się do sądu rejestrowego w terminie 3 dni od daty złożenia pisma. Przepisy art. 130 § 1–4 stosuje się odpowiednio.
+§ 2³. W przypadku, o którym mowa w § 2² pkt 2, oryginał dokumentu albo jego odpis lub wyciąg poświadczony urzędowo przesyła się do sądu rejestrowego w terminie 3 dni od daty złożenia pisma. Przepisy art. 130 § 1–4 stosuje się odpowiednio.
 
-§ 2. Podmioty dokonujące zgłoszenia okoliczności, o których mowa w art. 41 pkt 1 i 2 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym, mogą także dokonać samodzielnie elektronicznego poświadczenia dokumentów.
+§ 2⁴. Podmioty dokonujące zgłoszenia okoliczności, o których mowa w art. 41 pkt 1 i 2 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym, mogą także dokonać samodzielnie elektronicznego poświadczenia dokumentów.
 
 § 3. (uchylony)
 
@@ -7265,7 +7371,7 @@ source: pdf
 
 § 1. Postanowienie w przedmiocie wpisu oraz złożenia dokumentów do akt rejestrowych wydane zgodnie z wnioskiem nie wymaga uzasadnienia.
 
-§ 1. W sprawie innej niż sprawa o wpis do rejestru, w której wnioskodawca jest jedynym uczestnikiem postępowania, przepis § 1 stosuje się odpowiednio.
+§ 1¹. W sprawie innej niż sprawa o wpis do rejestru, w której wnioskodawca jest jedynym uczestnikiem postępowania, przepis § 1 stosuje się odpowiednio.
 
 § 2. Sąd rejestrowy z urzędu sporządza uzasadnienie postanowienia co do istoty sprawy, które zostało wydane z urzędu.
 
@@ -7339,7 +7445,9 @@ source: pdf
 
 **Art. 729.** Bieg przedawnienia przerwany przez pierwotne wszczęcie sprawy rozpoczyna się na nowo od daty uprawomocnienia się postanowienia stwierdzającego niemożliwość odtworzenia akt lub odmawiającego podjęcia dalszego postępowania.
 
-# CZĘŚĆ DRUGA POSTĘPOWANIE ZABEZPIECZAJĄCE (oznaczenie
+# CZĘŚĆ DRUGA POSTĘPOWANIE ZABEZPIECZAJĄCE
+
+(oznaczenie oraz tytuł księgi pierwszej – uchylone)
 
 ### TYTUŁ I Przepisy ogólne
 
@@ -7353,11 +7461,11 @@ source: pdf
 
 § 1. Udzielenia zabezpieczenia może żądać każda strona lub uczestnik postępowania, jeżeli uprawdopodobni roszczenie oraz interes prawny w udzieleniu zabezpieczenia.
 
-§ 1. W sprawach wymienionych w art. 479 sąd w ramach oceny, czy uprawdopodobniono roszczenie, bierze pod uwagę prawdopodobieństwo unieważnienia prawa wyłącznego w innym toczącym się postępowaniu. Okoliczność tę ustala się w oparciu o informacje pochodzące od stron, chyba że jest ona znana sądowi z urzędu.
+§ 1¹. W sprawach wymienionych w art. 479⁸⁹ sąd w ramach oceny, czy uprawdopodobniono roszczenie, bierze pod uwagę prawdopodobieństwo unieważnienia prawa wyłącznego w innym toczącym się postępowaniu. Okoliczność tę ustala się w oparciu o informacje pochodzące od stron, chyba że jest ona znana sądowi z urzędu.
 
 § 2. Interes prawny w udzieleniu zabezpieczenia istnieje wtedy, gdy brak zabezpieczenia uniemożliwi lub poważnie utrudni wykonanie zapadłego w sprawie orzeczenia lub w inny sposób uniemożliwi lub poważnie utrudni osiągnięcie celu postępowania w sprawie.
 
-§ 2. Interes prawny w udzieleniu zabezpieczenia uważa się za uprawdopodobniony, gdy żądającym zabezpieczenia jest powód dochodzący należności zapłaty z tytułu transakcji handlowej w rozumieniu ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, w przypadku gdy wartość tej transakcji nie przekracza siedemdziesięciu pięciu tysięcy złotych, a dochodzona należność nie została uregulowana i od dnia upływu terminu jej płatności upłynęły co najmniej trzy miesiące.
+§ 2¹. Interes prawny w udzieleniu zabezpieczenia uważa się za uprawdopodobniony, gdy żądającym zabezpieczenia jest powód dochodzący należności zapłaty z tytułu transakcji handlowej w rozumieniu ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, w przypadku gdy wartość tej transakcji nie przekracza siedemdziesięciu pięciu tysięcy złotych, a dochodzona należność nie została uregulowana i od dnia upływu terminu jej płatności upłynęły co najmniej trzy miesiące.
 
 § 3. Przy wyborze sposobu zabezpieczenia sąd uwzględni interesy stron lub uczestników postępowania w takiej mierze, aby uprawnionemu zapewnić należytą ochronę prawną, a obowiązanego nie obciążać ponad potrzebę.
 
@@ -7369,7 +7477,7 @@ source: pdf
 
 § 1. Udzielając zabezpieczenia przed wszczęciem postępowania w sprawie, sąd wyznacza termin, w którym pismo wszczynające postępowanie powinno być wniesione pod rygorem upadku zabezpieczenia. Termin ten nie może przekraczać dwóch tygodni.
 
-§ 2. W przypadku zabezpieczenia w formie miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753 § 1, termin upadku zabezpieczenia wyznaczany przez sąd, o którym mowa w § 1, wynosi sześć miesięcy. Sąd na uzasadniony wniosek pełnomocnika może wskazać dłuższy termin, wynoszący niewięcej jednak niż rok.
+§ 2. W przypadku zabezpieczenia w formie miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753³ § 1, termin upadku zabezpieczenia wyznaczany przez sąd, o którym mowa w § 1, wynosi sześć miesięcy. Sąd na uzasadniony wniosek pełnomocnika może wskazać dłuższy termin, wynoszący niewięcej jednak niż rok.
 
 **Art. 734.** Do udzielenia zabezpieczenia właściwy jest sąd, do którego właściwości należy rozpoznanie sprawy w pierwszej instancji. Jeżeli nie można ustalić takiego sądu, właściwy jest sąd, w którego okręgu ma być wykonane postanowienie o udzieleniu zabezpieczenia, a z braku tej podstawy lub w przypadku, w którym postanowienie o udzieleniu zabezpieczenia miałoby być wykonane w okręgach różnych sądów – sąd rejonowy dla m.st. Warszawy. Wniosek o udzielenie zabezpieczenia zgłoszony w toku postępowania rozpoznaje sąd tej instancji, w której toczy się postępowanie, z wyjątkiem przypadku, gdy sądem tym jest Sąd Najwyższy. Wtedy o zabezpieczeniu orzeka sąd pierwszej instancji.
 
@@ -7381,11 +7489,11 @@ source: pdf
 
 **Art. 735¹.**
 
-§ 1. W sprawach o udzielenie zabezpieczenia roszczeń pieniężnych, w których żądającym zabezpieczenia jest powód dochodzący należności zapłaty z tytułu transakcji handlowej w rozumieniu ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, o których mowa w art. 730 § 2 , postanowienie w przedmiocie udzielenia zabezpieczenia może wydać także referendarz sądowy. Referendarz sądowy nie może podejmować czynności zastrzeżonych dla sądu, o których mowa w art. 751.
+§ 1. W sprawach o udzielenie zabezpieczenia roszczeń pieniężnych, w których żądającym zabezpieczenia jest powód dochodzący należności zapłaty z tytułu transakcji handlowej w rozumieniu ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom w transakcjach handlowych, o których mowa w art. 730¹ § 2¹, postanowienie w przedmiocie udzielenia zabezpieczenia może wydać także referendarz sądowy. Referendarz sądowy nie może podejmować czynności zastrzeżonych dla sądu, o których mowa w art. 751.
 
 § 2. Przepisu § 1 zdanie pierwsze nie stosuje się do zabezpieczenia, o którym mowa w art. 747 pkt 6.
 
-§ 3. Do skargi na postanowienie referendarza sądowego stosuje się odpowiednio przepis art. 767 . Skarga podlega rozpoznaniu w terminie tygodnia od dnia jej wpływu do sądu.
+§ 3. Do skargi na postanowienie referendarza sądowego stosuje się odpowiednio przepis art. 767³a. Skarga podlega rozpoznaniu w terminie tygodnia od dnia jej wpływu do sądu.
 
 **Art. 736.**
 
@@ -7400,7 +7508,7 @@ source: pdf
 
 § 4. Jeżeli w ramach zabezpieczenia obowiązany składa sumę zabezpieczenia, sumę tę umieszcza na rachunku depozytowym Ministra Finansów, chyba że przepis szczególny stanowi inaczej.
 
-§ 5. W sprawach wymienionych w art. 479 wniosek powinien zawierać ponadto informację, czy toczy lub toczyło się postępowanie w przedmiocie unieważnienia prawa wyłącznego albo oświadczenie strony lub uczestnika postępowania o braku wiedzy o takim postępowaniu.
+§ 5. W sprawach wymienionych w art. 479⁸⁹ wniosek powinien zawierać ponadto informację, czy toczy lub toczyło się postępowanie w przedmiocie unieważnienia prawa wyłącznego albo oświadczenie strony lub uczestnika postępowania o braku wiedzy o takim postępowaniu.
 
 **Art. 737.** Wniosek o udzielenie zabezpieczenia podlega rozpoznaniu bezzwłocznie, niepóźniej jednak niż w terminie tygodnia od dnia jego wpływu do sądu, chyba że przepis szczególny stanowi inaczej. Jeżeli ustawa przewiduje rozpoznanie wniosku na rozprawie, należy ją wyznaczyć tak, aby rozprawa mogła odbyć się w terminie miesięcznym od dnia wpływu wniosku.
 
@@ -7432,7 +7540,7 @@ source: pdf
 
 **Art. 742.**
 
-§ 1. Obowiązany może w każdym czasie żądać uchylenia lub zmiany prawomocnego postanowienia, którym udzielono zabezpieczenia, gdy odpadnie lub zmieni się przyczyna zabezpieczenia. Jeżeli obowiązany złoży na rachunek depozytowy Ministra Finansów sumę zabezpieczenia żądaną przez uprawnionego we wniosku o udzielenie zabezpieczenia, zabezpieczenie upada. Przepis art. 754 § 3 stosuje się odpowiednio.
+§ 1. Obowiązany może w każdym czasie żądać uchylenia lub zmiany prawomocnego postanowienia, którym udzielono zabezpieczenia, gdy odpadnie lub zmieni się przyczyna zabezpieczenia. Jeżeli obowiązany złoży na rachunek depozytowy Ministra Finansów sumę zabezpieczenia żądaną przez uprawnionego we wniosku o udzielenie zabezpieczenia, zabezpieczenie upada. Przepis art. 754¹ § 3 stosuje się odpowiednio.
 
 § 2. Przed wydaniem postanowienia w przedmiocie uchylenia lub ograniczenia zabezpieczenia sąd wysłucha uprawnionego.
 
@@ -7458,7 +7566,7 @@ source: pdf
 
 § 3. Sprzeciw małżonka obowiązanego, o którym mowa w § 2, nie wstrzymuje wykonania zabezpieczenia. Jeżeli jednak zabezpieczenie prowadzi do zaspokojenia uprawnionego, wstrzymuje się wypłatę pieniędzy uzyskanych w postępowaniu zabezpieczającym.
 
-§ 4. W razie sprzeciwu, o którym mowa w § 2, uprawniony może w terminie dwóch tygodni od dnia zawiadomienia, pod rygorem upadku zabezpieczenia w zakresie wykonania na mieniu wchodzącym w skład majątku wspólnego, wystąpić do sądu o nadanie temu postanowieniu klauzuli wykonalności przeciwko małżonkowi obowiązanego. Przepisy art. 787 stosuje się odpowiednio. Upadek, o którym mowa w zdaniu pierwszym, następuje również w razie oddalenia wniosku o nadanie klauzuli wykonalności. Przepis art. 754 § 3 stosuje się odpowiednio.
+§ 4. W razie sprzeciwu, o którym mowa w § 2, uprawniony może w terminie dwóch tygodni od dnia zawiadomienia, pod rygorem upadku zabezpieczenia w zakresie wykonania na mieniu wchodzącym w skład majątku wspólnego, wystąpić do sądu o nadanie temu postanowieniu klauzuli wykonalności przeciwko małżonkowi obowiązanego. Przepisy art. 787 stosuje się odpowiednio. Upadek, o którym mowa w zdaniu pierwszym, następuje również w razie oddalenia wniosku o nadanie klauzuli wykonalności. Przepis art. 754¹ § 3 stosuje się odpowiednio.
 
 **Art. 744.**
 
@@ -7466,7 +7574,7 @@ source: pdf
 
 § 2. Zabezpieczenie upada również, gdy zostało udzielone przed wszczęciem postępowania, jeżeli uprawniony nie wystąpił we wszczętym postępowaniu w sprawie o całość roszczenia lub też wystąpił o roszczenia inne niż to, które zostało zabezpieczone.
 
-§ 3. W sprawach wymienionych w § 1 i § 2 przepis art. 754 § 3 stosuje się odpowiednio.
+§ 3. W sprawach wymienionych w § 1 i § 2 przepis art. 754¹ § 3 stosuje się odpowiednio.
 
 **Art. 745.**
 
@@ -7478,11 +7586,11 @@ source: pdf
 
 § 1. Jeżeli uprawniony nie wniósł pisma wszczynającego postępowanie w wyznaczonym terminie albo cofnął pozew lub wniosek, jak również gdy pozew lub wniosek zwrócono albo odrzucono albo powództwo bądź wniosek oddalono lub postępowanie umorzono, a także w przypadkach wskazanych w art. 744 § 2, obowiązanemu przysługuje przeciwko uprawnionemu roszczenie o naprawienie szkody wyrządzonej wykonaniem zabezpieczenia. Roszczenie wygasa, jeżeli nie będzie dochodzone w ciągu roku od dnia jego powstania.
 
-§ 1. W przypadku wniesienia skargi kasacyjnej termin, o którym mowa w § 1, rozpoczyna bieg w dniu prawomocnego zakończenia postępowania wywołanego jej wniesieniem.
+§ 1¹. W przypadku wniesienia skargi kasacyjnej termin, o którym mowa w § 1, rozpoczyna bieg w dniu prawomocnego zakończenia postępowania wywołanego jej wniesieniem.
 
 § 2. Uprawnieni, którzy łącznie uzyskali zabezpieczenie, ponoszą solidarną odpowiedzialność za wyrządzoną szkodę.
 
-§ 3. Jeżeli w terminie miesiąca od rozpoczęcia biegu terminu, o którym mowa w § 1 lub 1 , obowiązany nie wytoczył powództwa, sąd zwraca uprawnionemu, na jego wniosek, kaucję złożoną na zabezpieczenie roszczenia.
+§ 3. Jeżeli w terminie miesiąca od rozpoczęcia biegu terminu, o którym mowa w § 1 lub 1¹, obowiązany nie wytoczył powództwa, sąd zwraca uprawnionemu, na jego wniosek, kaucję złożoną na zabezpieczenie roszczenia.
 
 ### TYTUŁ II Zabezpieczenie roszczeń pieniężnych
 
@@ -7555,13 +7663,13 @@ source: pdf
 
 § 1. Zarząd przymusowy ustanowiony nad przedsiębiorstwem lub gospodarstwem rolnym obowiązanego lub nad zakładem wchodzącym w skład przedsiębiorstwa lub jego częścią albo nad częścią gospodarstwa rolnego wykonuje się według przepisów o zarządzie w toku egzekucji z nieruchomości.
 
-§ 1. Zarządcę ustanawia sąd wydający postanowienie o udzieleniu zabezpieczenia. Postanowienie o ustanowieniu zarządcy jest jednocześnie podstawą do wprowadzenia go w zarząd bez potrzeby nadania mu klauzuli wykonalności. Zarządcą nie może być obowiązany.
+§ 1¹. Zarządcę ustanawia sąd wydający postanowienie o udzieleniu zabezpieczenia. Postanowienie o ustanowieniu zarządcy jest jednocześnie podstawą do wprowadzenia go w zarząd bez potrzeby nadania mu klauzuli wykonalności. Zarządcą nie może być obowiązany.
 
 § 2. W toku sprawowania zarządu sąd może, za zgodą uprawnionego i obowiązanego, zezwolić na wykonywanie zarządu w inny sposób.
 
-§ 3. Za zgodą obowiązanego sąd postanowi, że dochód uzyskiwany z zarządu przeznaczony będzie na zaspokojenie uprawnionego. Zgoda taka nie jest potrzebna w sprawach wymienionych w art. 753, art. 753 i art. 754. Wydając postanowienie o przekazywaniu dochodu na zaspokojenie uprawnionego, sąd określi wysokość kwoty, do której wierzyciel winien być zaspokojony, jeżeli kwota ta nie została określona w postanowieniu o zabezpieczeniu.
+§ 3. Za zgodą obowiązanego sąd postanowi, że dochód uzyskiwany z zarządu przeznaczony będzie na zaspokojenie uprawnionego. Zgoda taka nie jest potrzebna w sprawach wymienionych w art. 753, art. 753¹ i art. 754. Wydając postanowienie o przekazywaniu dochodu na zaspokojenie uprawnionego, sąd określi wysokość kwoty, do której wierzyciel winien być zaspokojony, jeżeli kwota ta nie została określona w postanowieniu o zabezpieczeniu.
 
-§ 4. W razie wyrażenia zgody na zaspokojenie uprawnionego z dochodu uzyskanego przez zarząd, przepisy art. 753 stosuje się odpowiednio.
+§ 4. W razie wyrażenia zgody na zaspokojenie uprawnionego z dochodu uzyskanego przez zarząd, przepisy art. 753² stosuje się odpowiednio.
 
 § 5. W sprawach, o których mowa w § 2–4, orzeka sąd wydający postanowienie o zabezpieczeniu.
 
@@ -7569,9 +7677,9 @@ source: pdf
 
 **Art. 752⁶.**
 
-§ 1. W razie skierowania egzekucji do składników mienia objętego zarządem przymusowym dalsze postępowanie prowadzone będzie według przepisów o egzekucji przez zarząd przymusowy. Przepisy art. 1064 i art. 1064 stosuje się odpowiednio.
+§ 1. W razie skierowania egzekucji do składników mienia objętego zarządem przymusowym dalsze postępowanie prowadzone będzie według przepisów o egzekucji przez zarząd przymusowy. Przepisy art. 1064⁴ i art. 1064¹⁰ stosuje się odpowiednio.
 
-§ 2. Jeżeli do przedsiębiorstwa lub gospodarstwa rolnego objętego zarządem ustanowionym w postępowaniu zabezpieczającym skierowano egzekucję przez sprzedaż przedsiębiorstwa lub gospodarstwa rolnego, przepis art. 1064 stosuje się odpowiednio.
+§ 2. Jeżeli do przedsiębiorstwa lub gospodarstwa rolnego objętego zarządem ustanowionym w postępowaniu zabezpieczającym skierowano egzekucję przez sprzedaż przedsiębiorstwa lub gospodarstwa rolnego, przepis art. 1064¹⁴ stosuje się odpowiednio.
 
 **Art. 753.**
 
@@ -7597,7 +7705,7 @@ source: pdf
 
 § 3. W sprawach wymienionych w § 1 w pkt 1, 2 i 9 do udzielenia zabezpieczenia nie jest wymagane uprawdopodobnienie interesu prawnego.
 
-**Art. 753².** W sprawach, o których mowa w art. 753 i art. 753 , jeżeli osoba obowiązana do świadczeń uzna roszczenie, wyrok zasądzający świadczenie w zakresie niezaspokojonym może być wydany na posiedzeniu niejawnym.
+**Art. 753².** W sprawach, o których mowa w art. 753 i art. 753¹, jeżeli osoba obowiązana do świadczeń uzna roszczenie, wyrok zasądzający świadczenie w zakresie niezaspokojonym może być wydany na posiedzeniu niejawnym.
 
 **Art. 753³.**
 
@@ -7609,7 +7717,7 @@ source: pdf
 
 § 2. Łączna kwota zabezpieczenia na rzecz wszystkich uprawnionych w formie miesięcznego świadczenia na zapewnienie środków utrzymania na podstawie art. 444 § 2 oraz art. 446 § 2 Kodeksu cywilnego nie może przekraczać wysokości uzyskiwanego przez poszkodowanego miesięcznego wynagrodzenia netto lub dochodu w okresie poprzedzającym zdarzenie i pięciokrotnej wysokości kwoty najniższej emerytury określonej w art. 85 ust. 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych.
 
-**Art. 754.** Sąd może jeszcze przed urodzeniem się dziecka zabezpieczyć przyszłe roszczenia alimentacyjne związane z ustaleniem ojcostwa, o których mowa w art. 141 i art. 142 Kodeksu rodzinnego i opiekuńczego, przez zobowiązanie obowiązanego do wyłożenia odpowiedniej sumy na koszty utrzymania matki przez trzy miesiące w okresie porodu oraz na utrzymanie dziecka przez pierwsze trzy miesiące po urodzeniu. W sprawach tych termin do wytoczenia powództwa wynosi trzy miesiące od dnia urodzenia się dziecka. Postanowienie sąd wydaje po przeprowadzeniu rozprawy. Przepisy art. 733 § 1 i art. 753 stosuje się odpowiednio.
+**Art. 754.** Sąd może jeszcze przed urodzeniem się dziecka zabezpieczyć przyszłe roszczenia alimentacyjne związane z ustaleniem ojcostwa, o których mowa w art. 141 i art. 142 Kodeksu rodzinnego i opiekuńczego, przez zobowiązanie obowiązanego do wyłożenia odpowiedniej sumy na koszty utrzymania matki przez trzy miesiące w okresie porodu oraz na utrzymanie dziecka przez pierwsze trzy miesiące po urodzeniu. W sprawach tych termin do wytoczenia powództwa wynosi trzy miesiące od dnia urodzenia się dziecka. Postanowienie sąd wydaje po przeprowadzeniu rozprawy. Przepisy art. 733 § 1 i art. 753² stosuje się odpowiednio.
 
 **Art. 754¹.**
 
@@ -7633,11 +7741,11 @@ source: pdf
 
 § 2. W sprawach o ochronę dóbr osobistych zabezpieczenie polegające na zakazie publikacji może być udzielone tylko wtedy, gdy nie sprzeciwia się temu ważny interes publiczny. Udzielając zabezpieczenia, sąd określa czas trwania zakazu, który nie może być dłuższy niż rok. Jeżeli postępowanie w sprawie jest w toku, uprawniony może przed upływem okresu, na który orzeczono zakaz publikacji, żądać dalszego zabezpieczenia; przepisy zdania pierwszego i drugiego stosuje się. Jeżeli uprawniony zażądał dalszego zabezpieczenia, zakaz publikacji pozostaje w mocy do czasu prawomocnego rozstrzygnięcia wniosku.
 
-§ 2. Przepisu art. 731 nie stosuje się, jeżeli zabezpieczenie jest konieczne dla odwrócenia grożącej szkody lub innych niekorzystnych dla uprawnionego skutków.
+§ 2¹. Przepisu art. 731 nie stosuje się, jeżeli zabezpieczenie jest konieczne dla odwrócenia grożącej szkody lub innych niekorzystnych dla uprawnionego skutków.
 
-§ 2. W sprawach wymienionych w art. 479 sąd udziela zabezpieczenia po wysłuchaniu obowiązanego, chyba że konieczne jest natychmiastowe rozstrzygnięcie wniosku. Nie dotyczy to sposobów zabezpieczenia w całości podlegających wykonaniu przez komornika albo polegających na ustanowieniu zarządu przymusowego nad przedsiębiorstwem lub gospodarstwem rolnym albo zakładem wchodzącym w skład przedsiębiorstwa lub jego częścią albo częścią gospodarstwa rolnego.
+§ 2². W sprawach wymienionych w art. 479⁸⁹ sąd udziela zabezpieczenia po wysłuchaniu obowiązanego, chyba że konieczne jest natychmiastowe rozstrzygnięcie wniosku. Nie dotyczy to sposobów zabezpieczenia w całości podlegających wykonaniu przez komornika albo polegających na ustanowieniu zarządu przymusowego nad przedsiębiorstwem lub gospodarstwem rolnym albo zakładem wchodzącym w skład przedsiębiorstwa lub jego częścią albo częścią gospodarstwa rolnego.
 
-§ 2. W sprawach wymienionych w art. 479 sąd oddala wniosek o udzielenie zabezpieczenia, jeżeli został on złożony po upływie 6 miesięcy od dnia, w którym strona lub uczestnik postępowania powziął wiadomość o naruszeniu przysługującego mu prawa wyłącznego.
+§ 2³. W sprawach wymienionych w art. 479⁸⁹ sąd oddala wniosek o udzielenie zabezpieczenia, jeżeli został on złożony po upływie 6 miesięcy od dnia, w którym strona lub uczestnik postępowania powziął wiadomość o naruszeniu przysługującego mu prawa wyłącznego.
 
 § 3. Sąd doręcza obowiązanemu postanowienie wydane na posiedzeniu niejawnym, w którym nakazuje mu wykonanie lub zaniechanie czynności albo nieprzeszkadzanie czynnościom uprawnionego. Nie dotyczy to postanowień nakazujących wydanie rzeczy będących we władaniu obowiązanego.
 
@@ -7649,7 +7757,7 @@ source: pdf
 
 § 2. Sąd, udzielając zabezpieczenia, określa częstotliwość sprawdzania przez Policję albo Żandarmerię Wojskową, czy orzeczone nakaz i zakaz, o którym mowa w art. 15aa ust. 1 ustawy z dnia 6 kwietnia 1990 r. o Policji albo art. 18a ust. 1 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych, lub zakazy, o których mowa w art. 15aaa ustawy z dnia 6 kwietnia 1990 r. o Policji albo art. 18aa ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych, nie są naruszane, z uwzględnieniem art. 15ai ust. 1 ustawy z dnia 6 kwietnia 1990 r. o Policji albo art. 18i ust. 1 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych.
 
-§ 3. Przepisy art. 560 § 2 i art. 560 stosuje się odpowiednio.
+§ 3. Przepisy art. 560⁴ § 2 i art. 560⁶ stosuje się odpowiednio.
 
 § 4. Wniosek o udzielenie zabezpieczenia podlega rozpoznaniu bezzwłocznie, niepóźniej jednak niż w terminie trzech dni od dnia jego wpływu do sądu.
 
@@ -7663,17 +7771,21 @@ source: pdf
 
 § 2. Sąd, udzielając zabezpieczenia przez wydanie zakazu kontaktowania się z osobą doznającą przemocy domowej, na wniosek wnioskodawcy, gdy przemawiają za tym szczególne okoliczności, może w postanowieniu określić dopuszczalne sposoby kontaktowania się oraz ich zakres, mając na względzie bezpieczeństwo osoby doznającej przemocy domowej.
 
-**Art. 755⁴.** Sąd opiekuńczy po otrzymaniu zawiadomienia, o którym mowa w art. 15a ust. 4 lub art. 15ad ust. 4 ustawy z dnia 6 kwietnia 1990 r. o Policji albo art. 18 ust. 6 lub art. 18d ust. 4 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych, albo art. 755 § 5, bezzwłocznie podejmuje czynności w celu ustalenia sytuacji małoletniego i orzeka w przedmiocie zabezpieczenia. Po ustaleniu sytuacji małoletniego sąd opiekuńczy wszczyna z urzędu postępowanie dotyczące władzy rodzicielskiej, chyba że nie zachodzi konieczność jego wszczęcia, w szczególności gdy takie postępowanie się toczy.
+**Art. 755⁴.** Sąd opiekuńczy po otrzymaniu zawiadomienia, o którym mowa w art. 15a ust. 4 lub art. 15ad ust. 4 ustawy z dnia 6 kwietnia 1990 r. o Policji albo art. 18 ust. 6 lub art. 18d ust. 4 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych, albo art. 755² § 5, bezzwłocznie podejmuje czynności w celu ustalenia sytuacji małoletniego i orzeka w przedmiocie zabezpieczenia. Po ustaleniu sytuacji małoletniego sąd opiekuńczy wszczyna z urzędu postępowanie dotyczące władzy rodzicielskiej, chyba że nie zachodzi konieczność jego wszczęcia, w szczególności gdy takie postępowanie się toczy.
 
 **Art. 755⁵.**
 
 § 1. W sprawach z zakresu prawa pracy, w których pracownik podlegający szczególnej ochronie przed rozwiązaniem stosunku pracy za wypowiedzeniem lub bez wypowiedzenia dochodzi roszczenia o uznanie wypowiedzenia stosunku pracy za bezskuteczne lub o przywrócenie do pracy, sąd na wniosek uprawnionego na każdym etapie postępowania udzieli zabezpieczenia przez nakazanie dalszego zatrudnienia go przez pracodawcę do czasu prawomocnego zakończenia postępowania. Podstawą udzielenia zabezpieczenia jest jedynie uprawdopodobnienie istnienia roszczenia. Sąd może odmówić udzielenia zabezpieczenia wyłącznie w sytuacji, gdy roszczenie jest oczywiście bezzasadne.
 
-§ 2. Postanowienie o udzieleniu zabezpieczenia podlega wykonaniu w drodze egzekucji. Przepis art. 756 stosuje się.
+§ 2. Postanowienie o udzieleniu zabezpieczenia podlega wykonaniu w drodze egzekucji. Przepis art. 756² stosuje się.
 
 § 3. Obowiązany może żądać uchylenia prawomocnego postanowienia o udzieleniu zabezpieczenia wyłącznie jeżeli wykaże, że po udzieleniu zabezpieczenia zaistniały przesłanki, o których mowa w art. 52 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy. Zmiana postanowienia o udzieleniu zabezpieczenia jest niedopuszczalna.
 
 § 4. Na postanowienie w przedmiocie udzielenia zabezpieczenia przysługuje zażalenie do sądu drugiej instancji.
+
+**Art. 755⁶.**
+
+§ 1. W sprawie o ustalenie istnienia lub treści stosunku pracy albo w sprawie odwołania od decyzji okręgowego inspektora pracy w przedmiocie stwierdzenia istnienia stosunku pracy sąd może udzielić zabezpieczenia polegającego na tym, że umowa w trakcie postępowania może zostać zmieniona, wypowiedziana lub rozwiązana jedynie na zasadach określonych w przepisach prawa pracy dotyczących powszechnej i szczególnej ochrony pracowników przed wypowiedzeniem lub rozwiązaniem umowy o pracę.
 
 § 2. Jeżeli przemawia za tym potrzeba ochrony praw pracownika, a istnienie stosunku pracy zostało uprawdopodobnione, sąd może dodatkowo unormować prawa i obowiązki stron umowy na czas trwania postępowania.
 
@@ -7697,7 +7809,7 @@ source: pdf
 - **2)** sposobów kontaktów z dzieckiem,
 - **3)** sposobu roztoczenia pieczy nad małoletnim dzieckiem w ten sposób, że dziecko będzie mieszkać z każdym z rodziców w powtarzających się okresach – sąd, na wniosek uprawnionego, może w postanowieniu o udzieleniu zabezpieczenia zagrozić obowiązanemu nakazaniem zapłaty określonej sumy pieniężnej na rzecz uprawnionego na wypadek naruszenia obowiązków określonych w tym postanowieniu.
 
-§ 2. Przepisy art. 1050 i art. 1051 , a jeżeli zabezpieczenie polega na uregulowaniu sposobu kontaktów z dzieckiem albo ustaleniu, że dziecko będzie mieszkać z każdym z rodziców w powtarzających się okresach – przepis art. 582 § 3, stosuje się odpowiednio.
+§ 2. Przepisy art. 1050¹ i art. 1051¹, a jeżeli zabezpieczenie polega na uregulowaniu sposobu kontaktów z dzieckiem albo ustaleniu, że dziecko będzie mieszkać z każdym z rodziców w powtarzających się okresach – przepis art. 582¹ § 3, stosuje się odpowiednio.
 
 **Art. 756³.**
 
@@ -7725,13 +7837,13 @@ source: pdf
 
 **Art. 758.** Sprawy egzekucyjne należą do właściwości sądów rejonowych i działających przy tych sądach komorników.
 
-**Art. 758¹.** Jeżeli stroną lub uczestnikiem postępowania egzekucyjnego jest sąd właściwy do podjęcia czynności, przepisu art. 44 nie stosuje się.
+**Art. 758¹.** Jeżeli stroną lub uczestnikiem postępowania egzekucyjnego jest sąd właściwy do podjęcia czynności, przepisu art. 44² nie stosuje się.
 
 **Art. 759.**
 
 § 1. Czynności egzekucyjne są wykonywane przez komorników z wyjątkiem czynności zastrzeżonych dla sądów.
 
-§ 1. Czynności zastrzeżone dla sądu mogą być wykonywane przez referendarza sądowego, z wyłączeniem:
+§ 1¹. Czynności zastrzeżone dla sądu mogą być wykonywane przez referendarza sądowego, z wyłączeniem:
 
 - **1)** stosowania środków przymusu;
 - **2)** orzekania o ściągnięciu należności w trybie art. 873;
@@ -7750,9 +7862,9 @@ source: pdf
 
 § 1. Komornik dokonuje doręczeń administracyjnym organom egzekucyjnym, organom podatkowym oraz wierzycielom należności pieniężnych, których egzekucja została przejęta przez sądowy organ egzekucyjny w wyniku zbiegu egzekucji administracyjnej i sądowej, będącym podmiotami publicznymi obowiązanymi do udostępniania i obsługi elektronicznej skrzynki podawczej na podstawie art. 16 ust. 1a ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), wyłącznie za pośrednictwem systemu teleinformatycznego albo z użyciem środków komunikacji elektronicznej, w sposób określony w przepisach wydanych na podstawie art. 63a § 2 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268).
 
-§ 1. Doręczenia pomiędzy komornikiem a naczelnikiem urzędu skarbowego w przypadku zbiegu egzekucji sądowej i administracyjnej są dokonywane za pośrednictwem konta w e-Urzędzie Skarbowym. W tym przypadku przepisu § 1 nie stosuje się.
+§ 1¹. Doręczenia pomiędzy komornikiem a naczelnikiem urzędu skarbowego w przypadku zbiegu egzekucji sądowej i administracyjnej są dokonywane za pośrednictwem konta w e-Urzędzie Skarbowym. W tym przypadku przepisu § 1 nie stosuje się.
 
-§ 2. Do pism wysyłanych przez komornika w postępowaniu egzekucyjnym przepisu art. 139 nie stosuje się.
+§ 2. Do pism wysyłanych przez komornika w postępowaniu egzekucyjnym przepisu art. 139¹ nie stosuje się.
 
 § 3. Komornik może, na wniosek strony, doręczać jej odpisy pism za pośrednictwem Elektronicznej Platformy Usług Administracji Publicznej (ePUAP). Odpisy pism doręczanych w ten sposób nie wymagają dodatkowego uwierzytelnienia przez komornika. W przypadku nieodebrania pisma przez adresata, doręczenie uważa się za dokonane po upływie 14 dni, licząc od dnia wysłania pisma za pośrednictwem ePUAP.
 
@@ -7760,19 +7872,19 @@ source: pdf
 
 § 1. Wnioski i oświadczenia w postępowaniu egzekucyjnym składa się, według wyboru składającego, na piśmie albo ustnie do protokołu, chyba że przepis szczególny stanowi inaczej. Jeżeli przepis szczególny tak stanowi albo dokonano wyboru wnoszenia pism za pośrednictwem systemu teleinformatycznego, wnioski i oświadczenia składa się wyłącznie za pośrednictwem systemu teleinformatycznego.
 
-§ 1. Komornik niezwłocznie, niepóźniej jednak niż w terminie 7 dni od dnia otrzymania wniosku, podejmuje niezbędne czynności.
+§ 1¹. Komornik niezwłocznie, niepóźniej jednak niż w terminie 7 dni od dnia otrzymania wniosku, podejmuje niezbędne czynności.
 
 § 2. W przypadku gdy według przepisów niniejszego kodeksu zachodzi potrzeba wysłuchania strony, wysłuchanie odbywa się, stosownie do okoliczności, przez spisanie protokołu w obecności lub nieobecności drugiej strony albo przez oświadczenie strony złożone na piśmie lub za pośrednictwem systemu teleinformatycznego.
 
 **Art. 760¹.** Na żądanie wierzyciela, którego roszczenie stwierdzone jest tytułem wykonawczym lub tytułem egzekucyjnym, organ egzekucyjny, który prowadzi egzekucję lub który jest właściwy do jej prowadzenia według przepisów kodeksu, udzieli mu informacji, czy przeciwko dłużnikowi prowadzone jest przez ten organ egzekucyjny postępowanie egzekucyjne, a jeżeli tak, powiadomi go o stosowanych sposobach egzekucji oraz o wysokości egzekwowanych roszczeń, a także o aktualnym stanie sprawy.
 
-**Art. 760².** Organ egzekucyjny, dokonując zajęcia majątku dłużnika albo żądając udzielenia informacji, o których mowa w art. 761 § 1 , jest obowiązany podać numer PESEL, NIP lub REGON dłużnika, którego ta czynność dotyczy, jeżeli numery te zostały dłużnikowi nadane, a w razie konieczności także inne dane niezbędne do identyfikacji jego tożsamości.
+**Art. 760².** Organ egzekucyjny, dokonując zajęcia majątku dłużnika albo żądając udzielenia informacji, o których mowa w art. 761 § 1¹, jest obowiązany podać numer PESEL, NIP lub REGON dłużnika, którego ta czynność dotyczy, jeżeli numery te zostały dłużnikowi nadane, a w razie konieczności także inne dane niezbędne do identyfikacji jego tożsamości.
 
 **Art. 761.**
 
 § 1. Organ egzekucyjny może żądać od uczestników postępowania złożenia wyjaśnień.
 
-§ 1. Organ egzekucyjny może żądać od:
+§ 1¹. Organ egzekucyjny może żądać od:
 
 - **1)** organów administracji publicznej,
 - **2)** podmiotów wykonujących zadania z zakresu administracji publicznej,
@@ -7790,9 +7902,9 @@ source: pdf
 
 § 2. Od wykonania takiego żądania można uchylić się w takim zakresie, w jakim według przepisów części pierwszej Kodeksu można odmówić przedstawienia dokumentu lub złożenia zeznań w charakterze świadka albo odpowiedzi na zadane pytanie.
 
-§ 2. Informacji, o których mowa w § 1 , udziela się w oparciu o dane przekazane przez organ egzekucyjny, w terminie przez niego wyznaczonym, o ile przepisy szczególne nie przewidują innego terminu.
+§ 2¹. Informacji, o których mowa w § 1¹, udziela się w oparciu o dane przekazane przez organ egzekucyjny, w terminie przez niego wyznaczonym, o ile przepisy szczególne nie przewidują innego terminu.
 
-§ 2. Jeżeli pozyskanie informacji, o których mowa w § 1 , jest możliwe za pośrednictwem systemów teleinformatycznych funkcjonujących na podstawie przepisów odrębnych, komornik korzysta z tych systemów z wyłączeniem innych form komunikacji – na zasadach określonych w tych przepisach.
+§ 2². Jeżeli pozyskanie informacji, o których mowa w § 1¹, jest możliwe za pośrednictwem systemów teleinformatycznych funkcjonujących na podstawie przepisów odrębnych, komornik korzysta z tych systemów z wyłączeniem innych form komunikacji – na zasadach określonych w tych przepisach.
 
 § 3. Dłużnik, który został zawiadomiony o wszczęciu egzekucji, obowiązany jest do powiadomienia w terminie 7 dni organu egzekucyjnego o każdej zmianie miejsca swego pobytu, trwającej dłużej niż jeden miesiąc. O obowiązku tym oraz o skutkach jego zaniedbania poucza się dłużnika przy zawiadomieniu go o wszczęciu egzekucji.
 
@@ -7850,9 +7962,9 @@ source: pdf
 
 § 1. W razie oporu komornik może wezwać pomocy organów Policji. Jeżeli opór stawia osoba wojskowa, z wyjątkiem żołnierza pełniącego terytorialną służbę wojskową dyspozycyjnie, należy wezwać pomocy właściwego organu wojskowego, chyba że zwłoka grozi udaremnieniem egzekucji, a na miejscu nie ma organu wojskowego.
 
-§ 1. Policja udziela komornikowi, na jego wezwanie, pomocy przy czynnościach egzekucyjnych. W przypadku stwierdzenia okoliczności uzasadniających podejrzenie popełnienia przestępstwa, Policja niezwłocznie powiadamia prezesa właściwego sądu rejonowego i żąda od komornika wpisania zastrzeżeń do protokołu czynności.
+§ 1¹. Policja udziela komornikowi, na jego wezwanie, pomocy przy czynnościach egzekucyjnych. W przypadku stwierdzenia okoliczności uzasadniających podejrzenie popełnienia przestępstwa, Policja niezwłocznie powiadamia prezesa właściwego sądu rejonowego i żąda od komornika wpisania zastrzeżeń do protokołu czynności.
 
-§ 1. Otwarcia lub przeszukania mieszkania dłużnika komornik dokonuje wyłącznie w asyście Policji.
+§ 1². Otwarcia lub przeszukania mieszkania dłużnika komornik dokonuje wyłącznie w asyście Policji.
 
 § 2. Sposób udzielania pomocy komornikowi przy wykonywaniu czynności egzekucyjnych, przypadki, w których należy udzielić komornikowi pomocy, sposób postępowania, tryb występowania o udzielenie pomocy, sposób jej realizacji, a także sposób dokumentowania wykonywanych czynności i rozliczania ich kosztów, określa, w drodze rozporządzenia:
 
@@ -7874,23 +7986,23 @@ source: pdf
 
 § 1. Na czynności komornika przysługuje skarga do sądu rejonowego, jeżeli ustawa nie stanowi inaczej. Dotyczy to także zaniechania przez komornika dokonania czynności. Skargę rozpoznaje sąd właściwy ze względu na siedzibę kancelarii komornika.
 
-§ 1. Skarga nie przysługuje na zarządzenie komornika o wezwaniu do usunięcia braków pisma, na zawiadomienie o terminie czynności oraz na uiszczenie przez komornika podatku od towarów i usług.
+§ 1¹. Skarga nie przysługuje na zarządzenie komornika o wezwaniu do usunięcia braków pisma, na zawiadomienie o terminie czynności oraz na uiszczenie przez komornika podatku od towarów i usług.
 
 § 2. Skargę może złożyć strona lub inna osoba, której prawa zostały przez czynności lub zaniechanie komornika naruszone bądź zagrożone.
 
 § 3. Skarga na czynność komornika powinna czynić zadość wymaganiom pisma procesowego oraz określać zaskarżoną czynność lub czynność, której zaniechano, jak również wniosek o zmianę, uchylenie lub dokonanie czynności wraz z uzasadnieniem.
 
-§ 3. Skarga może być wniesiona na urzędowym formularzu.
+§ 3¹. Skarga może być wniesiona na urzędowym formularzu.
 
-§ 3. O możliwości wniesienia skargi na urzędowym formularzu oraz o sposobie, w jaki jest on udostępniany, komornik poucza dłużnika przy pierwszej czynności egzekucyjnej, a także strony i uczestników obecnych podczas czynności dokonywanej poza kancelarią, chyba że czynność ta podlega zaskarżeniu skargą w formie ustnej. Komornik doręcza urzędowy formularz skargi na żądanie strony lub uczestnika, jeżeli urzędowego formularza skargi im nie doręczono.
+§ 3². O możliwości wniesienia skargi na urzędowym formularzu oraz o sposobie, w jaki jest on udostępniany, komornik poucza dłużnika przy pierwszej czynności egzekucyjnej, a także strony i uczestników obecnych podczas czynności dokonywanej poza kancelarią, chyba że czynność ta podlega zaskarżeniu skargą w formie ustnej. Komornik doręcza urzędowy formularz skargi na żądanie strony lub uczestnika, jeżeli urzędowego formularza skargi im nie doręczono.
 
-§ 3. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór i sposób udostępniania urzędowego formularza skargi, mając na względzie ustawowe wymagania przewidziane dla tego pisma, potrzebę zamieszczenia niezbędnych pouczeń co do sposobu wypełniania formularza, wnoszenia pisma i skutków niedostosowania go do ustawowych wymagań, a także konieczność bezpłatnego udostępniania formularzy w kancelariach komorniczych, siedzibach sądów oraz sieci Internet w formie pozwalającej na dogodną edycję treści formularza.
+§ 3³. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór i sposób udostępniania urzędowego formularza skargi, mając na względzie ustawowe wymagania przewidziane dla tego pisma, potrzebę zamieszczenia niezbędnych pouczeń co do sposobu wypełniania formularza, wnoszenia pisma i skutków niedostosowania go do ustawowych wymagań, a także konieczność bezpłatnego udostępniania formularzy w kancelariach komorniczych, siedzibach sądów oraz sieci Internet w formie pozwalającej na dogodną edycję treści formularza.
 
 § 4. Skargę wnosi się w terminie tygodniowym od dnia dokonania czynności, gdy strona lub osoba, której prawo zostało przez czynność komornika naruszone bądź zagrożone, była przy czynności obecna lub była o jej terminie zawiadomiona; w innych przypadkach – od dnia zawiadomienia o dokonaniu czynności strony lub osoby, której prawo zostało przez czynność komornika naruszone bądź zagrożone, a w braku zawiadomienia – od dnia powzięcia wiadomości przez skarżącego o dokonanej czynności. Skargę na zaniechanie przez komornika dokonania czynności wnosi się w terminie tygodniowym od dnia, w którym skarżący dowiedział się, że czynność miała być dokonana.
 
 § 5. Skargę wnosi się do komornika, który dokonał zaskarżonej czynności lub zaniechał jej dokonania. Komornik w terminie trzech dni od dnia otrzymania skargi sporządza uzasadnienie zaskarżonej czynności, o ile nie zostało ono sporządzone wcześniej, albo przyczyn jej zaniechania i przekazuje je wraz ze skargą i aktami sprawy do właściwego sądu, chyba że skargę w całości uwzględnia. O uwzględnieniu skargi komornik zawiadamia skarżącego oraz zainteresowanych, których uwzględnienie skargi dotyczy.
 
-§ 5. Do skargi na czynność komornika przepisów art. 132 § 1, 1 i 1 nie stosuje się.
+§ 5¹. Do skargi na czynność komornika przepisów art. 132 § 1, 1⁴ i 1⁵ nie stosuje się.
 
 § 6. W przypadku stwierdzenia oczywistego naruszenia prawa przez komornika, sąd uwzględniając skargę, stosownie do okoliczności, może go obciążyć kosztami postępowania wywołanego skargą. Na postanowienie sądu przysługuje zażalenie stronom oraz komornikowi.
 
@@ -7912,7 +8024,7 @@ source: pdf
 
 § 1. Wniesienie skargi na postanowienie referendarza sądowego nie powoduje utraty mocy zaskarżonego postanowienia.
 
-§ 2. Jeżeli wniesiono skargę na postanowienie referendarza sądowego wydane na podstawie art. 398 § 4, ponowne wydanie postanowienia na tej podstawie przez referendarza sądowego nie jest dopuszczalne.
+§ 2. Jeżeli wniesiono skargę na postanowienie referendarza sądowego wydane na podstawie art. 398²² § 4, ponowne wydanie postanowienia na tej podstawie przez referendarza sądowego nie jest dopuszczalne.
 
 § 3. Sąd rozpoznaje skargę w składzie jednego sędziego jako sąd drugiej instancji. Po rozpoznaniu skargi sąd utrzymuje w mocy lub zmienia zaskarżone postanowienie, stosując odpowiednio przepisy o zażaleniu.
 
@@ -7920,17 +8032,17 @@ source: pdf
 
 § 1. Zażalenie na postanowienie sądu przysługuje w wypadkach wskazanych w ustawie.
 
-§ 1. Zażalenie rozpoznaje sąd, który wydał zaskarżone postanowienie, w składzie trzech sędziów, orzekając jako sąd drugiej instancji. Przepis art. 394 § 3 stosuje się.
+§ 1¹. Zażalenie rozpoznaje sąd, który wydał zaskarżone postanowienie, w składzie trzech sędziów, orzekając jako sąd drugiej instancji. Przepis art. 394¹a § 3 stosuje się.
 
-§ 1. Zażalenie na postanowienie:
+§ 1². Zażalenie na postanowienie:
 
-- **1)** którego przedmiotem są czynności w sprawach wymienionych w art. 759 § 1 pkt 4–6,
+- **1)** którego przedmiotem są czynności w sprawach wymienionych w art. 759 § 1¹ pkt 4–6,
 - **2)** wydane w wyniku rozpoznania zarzutów przeciwko planowi podziału sumy uzyskanej z egzekucji z nieruchomości,
 - **3)** wydane na podstawie art. 1037 § 1 – rozpoznaje sąd drugiej instancji.
 
-§ 1. Sąd, o którym mowa w § 1 zdanie pierwsze, może przekazać zażalenie do rozpoznania sądowi drugiej instancji, jeżeli przemawia za tym waga zaskarżonego orzeczenia lub jego precedensowy charakter. Sąd drugiej instancji w razie stwierdzenia braku podstaw do rozpoznania zażalenia zwraca sprawę sądowi właściwemu.
+§ 1³. Sąd, o którym mowa w § 1¹ zdanie pierwsze, może przekazać zażalenie do rozpoznania sądowi drugiej instancji, jeżeli przemawia za tym waga zaskarżonego orzeczenia lub jego precedensowy charakter. Sąd drugiej instancji w razie stwierdzenia braku podstaw do rozpoznania zażalenia zwraca sprawę sądowi właściwemu.
 
-§ 1. Sąd drugiej instancji rozpoznaje zażalenie w składzie jednego sędziego.
+§ 1⁴. Sąd drugiej instancji rozpoznaje zażalenie w składzie jednego sędziego.
 
 § 2. Na postanowienie sądu drugiej instancji wydane po rozpoznaniu zażalenia skarga kasacyjna nie przysługuje.
 
@@ -7944,7 +8056,7 @@ source: pdf
 
 **Art. 770.**
 
-§ 1. Dłużnik zwraca wierzycielowi koszty niezbędne do celowego przeprowadzenia egzekucji. Koszty te ściąga się wraz z egzekwowanym świadczeniem. Przepisów art. 98 § 1 i 1 nie stosuje się.
+§ 1. Dłużnik zwraca wierzycielowi koszty niezbędne do celowego przeprowadzenia egzekucji. Koszty te ściąga się wraz z egzekwowanym świadczeniem. Przepisów art. 98 § 1¹ i 1² nie stosuje się.
 
 § 2. Koszty postępowania egzekucyjnego ustala postanowieniem komornik wraz z ukończeniem postępowania egzekucyjnego, jeżeli przeprowadzenie egzekucji należy do niego.
 
@@ -7966,14 +8078,14 @@ source: pdf
 
 § 2. W przypadku zbiegu egzekucji administracyjnej prowadzonej na podstawie jednolitego tytułu wykonawczego państwa członkowskiego Unii Europejskiej albo zagranicznego tytułu wykonawczego określonych w ustawie z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych (Dz. U. z 2023 r. poz. 2009) i egzekucji sądowej do tej samej rzeczy albo prawa majątkowego – egzekucje do tej rzeczy albo prawa majątkowego prowadzi łącznie administracyjny organ egzekucyjny.
 
-§ 2. W przypadku zbiegu egzekucji sądowej i administracyjnej do tej samej rzeczy albo prawa majątkowego, gdy egzekucja sądowa dotyczy:
+§ 2¹. W przypadku zbiegu egzekucji sądowej i administracyjnej do tej samej rzeczy albo prawa majątkowego, gdy egzekucja sądowa dotyczy:
 
 - **1)** świadczeń alimentacyjnych, rentowych lub innych świadczeń powtarzających się,
 - **2)** świadczenia pieniężnego w walucie obcej – egzekucje do tej rzeczy albo prawa majątkowego prowadzi łącznie sądowy organ egzekucyjny.
 
-§ 2. W przypadku zbiegu egzekucji administracyjnej, o której mowa w § 2, i egzekucji sądowej, o której mowa w § 2 , do tej samej rzeczy albo prawa majątkowego egzekucje do tej rzeczy albo prawa majątkowego prowadzi łącznie sądowy organ egzekucyjny.
+§ 2². W przypadku zbiegu egzekucji administracyjnej, o której mowa w § 2, i egzekucji sądowej, o której mowa w § 2¹, do tej samej rzeczy albo prawa majątkowego egzekucje do tej rzeczy albo prawa majątkowego prowadzi łącznie sądowy organ egzekucyjny.
 
-§ 2. Prawa i obowiązki wierzyciela należności dochodzonej na podstawie jednolitego tytułu wykonawczego państwa członkowskiego Unii Europejskiej albo zagranicznego tytułu wykonawczego określonych w ustawie z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych wykonuje administracyjny organ egzekucyjny.
+§ 2³. Prawa i obowiązki wierzyciela należności dochodzonej na podstawie jednolitego tytułu wykonawczego państwa członkowskiego Unii Europejskiej albo zagranicznego tytułu wykonawczego określonych w ustawie z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych wykonuje administracyjny organ egzekucyjny.
 
 § 3. Zbieg egzekucji nie wstrzymuje czynności egzekucyjnych.
 
@@ -7981,11 +8093,11 @@ source: pdf
 
 § 5. Sądowy organ egzekucyjny prowadzi łącznie egzekucje w trybie dla niego właściwym.
 
-§ 5. Sądowy organ egzekucyjny, któremu przekazano adnotację, o której mowa w art. 62b § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji, zwaną dalej „adnotacją w sprawie zbiegu”, zawiadamia administracyjny organ egzekucyjny o przekazaniu sprawy innemu sądowemu organowi egzekucyjnemu.
+§ 5¹. Sądowy organ egzekucyjny, któremu przekazano adnotację, o której mowa w art. 62b § 1 pkt 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji, zwaną dalej „adnotacją w sprawie zbiegu”, zawiadamia administracyjny organ egzekucyjny o przekazaniu sprawy innemu sądowemu organowi egzekucyjnemu.
 
 § 6. W razie kolejnego zbiegu egzekucji sądowej i administracyjnej do tej samej rzeczy albo prawa majątkowego egzekucję administracyjną przejmuje sądowy organ egzekucyjny, który prowadzi łącznie egzekucje w wyniku pierwszego zbiegu egzekucji.
 
-§ 7. Jeżeli zbieg egzekucji dotyczy egzekucji administracyjnej, o której mowa w § 2, prowadzenie łącznie egzekucji przejmuje administracyjny organ egzekucyjny, z wyjątkiem przypadku określonego w § 2 .
+§ 7. Jeżeli zbieg egzekucji dotyczy egzekucji administracyjnej, o której mowa w § 2, prowadzenie łącznie egzekucji przejmuje administracyjny organ egzekucyjny, z wyjątkiem przypadku określonego w § 2².
 
 § 8. Jeżeli w wyniku kolejnego zbiegu egzekucji nastąpiła zmiana organu egzekucyjnego prowadzącego łącznie egzekucję do rzeczy lub prawa majątkowego, organ egzekucyjny, który przejął prowadzenie łącznie egzekucji w wyniku pierwszego zbiegu:
 
@@ -8000,9 +8112,9 @@ source: pdf
 
 § 3. Przekazując sprawę, komornik obowiązany jest rozliczyć koszty egzekucji.
 
-§ 3. Przepisy § 1 i 2 stosuje się odpowiednio do zbiegu zabezpieczeń sądowych.
+§ 3¹. Przepisy § 1 i 2 stosuje się odpowiednio do zbiegu zabezpieczeń sądowych.
 
-§ 3. W przypadku zbiegu egzekucji i zabezpieczenia sądowego sprawę o zabezpieczenie przejmuje komornik, który prowadził dotąd egzekucję.
+§ 3². W przypadku zbiegu egzekucji i zabezpieczenia sądowego sprawę o zabezpieczenie przejmuje komornik, który prowadził dotąd egzekucję.
 
 § 4. (uchylony)
 
@@ -8035,9 +8147,9 @@ source: pdf
 
 **Art. 775.**
 
-§ 1. W przypadku zbiegu egzekucji administracyjnej i zabezpieczenia sądowego, jak również zbiegu zabezpieczenia administracyjnego i egzekucji sądowej do tej samej rzeczy albo prawa majątkowego sprawę o zabezpieczenie przejmuje organ, który prowadził dotąd egzekucję do tej rzeczy albo prawa majątkowego. Jeżeli jednak egzekucja lub zabezpieczenie dotyczą tytułów wykonawczych lub świadczeń wymienionych odpowiednio w art. 773 § 2 i 2 , egzekucję i zabezpieczenie do objętej zbiegiem rzeczy albo prawa majątkowego prowadzi łącznie organ wskazany w tych przepisach jako właściwy.
+§ 1. W przypadku zbiegu egzekucji administracyjnej i zabezpieczenia sądowego, jak również zbiegu zabezpieczenia administracyjnego i egzekucji sądowej do tej samej rzeczy albo prawa majątkowego sprawę o zabezpieczenie przejmuje organ, który prowadził dotąd egzekucję do tej rzeczy albo prawa majątkowego. Jeżeli jednak egzekucja lub zabezpieczenie dotyczą tytułów wykonawczych lub świadczeń wymienionych odpowiednio w art. 773 § 2 i 2¹, egzekucję i zabezpieczenie do objętej zbiegiem rzeczy albo prawa majątkowego prowadzi łącznie organ wskazany w tych przepisach jako właściwy.
 
-§ 2. Do zbiegu egzekucji administracyjnej i zabezpieczenia sądowego, jak również zbiegu zabezpieczenia administracyjnego i egzekucji sądowej do tej samej rzeczy albo prawa majątkowego przepisy art. 773 § 2 i 3–8, art. 773 i art. 774 stosuje się odpowiednio.
+§ 2. Do zbiegu egzekucji administracyjnej i zabezpieczenia sądowego, jak również zbiegu zabezpieczenia administracyjnego i egzekucji sądowej do tej samej rzeczy albo prawa majątkowego przepisy art. 773 § 2² i 3–8, art. 773² i art. 774 stosuje się odpowiednio.
 
 **Art. 775¹.** Komornik, który przyjął wniosek o wszczęcie egzekucji, do prowadzenia której nie jest właściwy według przepisów niniejszego kodeksu, nie może odmówić przyjęcia innych wniosków o wszczęcie egzekucji przeciwko temu samemu dłużnikowi, jeżeli następni wierzyciele wnoszą o przeprowadzenie egzekucji według tych samych sposobów co wcześniejsi wierzyciele.
 
@@ -8059,8 +8171,10 @@ source: pdf
 
 § 1. Tytułami egzekucyjnymi są:
 
-- **1)** orzeczenie sądu prawomocne lub podlegające natychmiastowemu wykonaniu, jak również ugoda zawarta przed sądem; 1 ) orzeczenie referendarza sądowego prawomocne lub podlegające natychmiastowemu wykonaniu;
-- **2)** (uchylony) 2 ) (uchylony)
+- **1)** orzeczenie sądu prawomocne lub podlegające natychmiastowemu wykonaniu, jak również ugoda zawarta przed sądem;
+- **1¹)** orzeczenie referendarza sądowego prawomocne lub podlegające natychmiastowemu wykonaniu;
+- **2)** (uchylony)
+- **2¹)** (uchylony)
 - **3)** inne orzeczenia, ugody i akty, które z mocy ustawy podlegają wykonaniu w drodze egzekucji sądowej;
 - **4)** akt notarialny, w którym dłużnik poddał się egzekucji i który obejmuje obowiązek zapłaty sumy pieniężnej lub wydania rzeczy oznaczonych co do gatunku, ilościowo w akcie określonych, albo też wydania rzeczy indywidualnie oznaczonej, gdy w akcie wskazano termin wykonania obowiązku lub zdarzenie, od którego uzależnione jest wykonanie;
 - **5)** akt notarialny, w którym dłużnik poddał się egzekucji i który obejmuje obowiązek zapłaty sumy pieniężnej do wysokości w akcie wprost określonej albo oznaczonej za pomocą klauzuli waloryzacyjnej, gdy w akcie wskazano zdarzenie, od którego uzależnione jest wykonanie obowiązku, jak również termin, do którego wierzyciel może wystąpić o nadanie temu aktowi klauzuli wykonalności;
@@ -8068,7 +8182,7 @@ source: pdf
 
 § 2. Oświadczenie dłużnika o poddaniu się egzekucji może być złożone także w odrębnym akcie notarialnym. W takim przypadku w akcie notarialnym wskazuje się stosunek prawny, w związku z którym dłużnik poddaje się egzekucji, datę powstania zobowiązania dłużnika, jego treść, a w przypadku zobowiązań z umów wzajemnych – dodatkowo świadczenie wierzyciela z terminem jego wykonania.
 
-§ 2. Jeśli oświadczenie o poddaniu się egzekucji jest składane w celu zabezpieczenia roszczeń wynikających z zawarcia przez osobę fizyczną umowy pożyczki niezwiązanej bezpośrednio z działalnością gospodarczą lub zawodową prowadzoną przez tę osobę albo z zawarcia przez tę osobę innej umowy, do której przepisy o pożyczce stosuje się odpowiednio, wysokość sumy pieniężnej, do której dłużnik poddaje się egzekucji, nie może przekraczać sumy kwoty pożyczki powiększonej o wysokość odsetek maksymalnych obliczonych bezpośrednio od tej kwoty za okres, na który została udzielona pożyczka, wysokości odsetek maksymalnych za opóźnienie obliczonych od kwoty pożyczki za okres do 6 miesięcy oraz maksymalnej wysokości pozaodsetkowych kosztów, o których mowa w art. 720 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
+§ 2¹. Jeśli oświadczenie o poddaniu się egzekucji jest składane w celu zabezpieczenia roszczeń wynikających z zawarcia przez osobę fizyczną umowy pożyczki niezwiązanej bezpośrednio z działalnością gospodarczą lub zawodową prowadzoną przez tę osobę albo z zawarcia przez tę osobę innej umowy, do której przepisy o pożyczce stosuje się odpowiednio, wysokość sumy pieniężnej, do której dłużnik poddaje się egzekucji, nie może przekraczać sumy kwoty pożyczki powiększonej o wysokość odsetek maksymalnych obliczonych bezpośrednio od tej kwoty za okres, na który została udzielona pożyczka, wysokości odsetek maksymalnych za opóźnienie obliczonych od kwoty pożyczki za okres do 6 miesięcy oraz maksymalnej wysokości pozaodsetkowych kosztów, o których mowa w art. 720¹ ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
 
 § 3. (uchylony)
 
@@ -8090,19 +8204,21 @@ source: pdf
 
 **Art. 781.**
 
-§ 1. Tytułowi egzekucyjnemu pochodzącemu od sądu klauzulę wykonalności nadaje sąd pierwszej instancji, w którym sprawa się toczyła lub toczy. Sąd drugiej instancji nadaje klauzulę wykonalności, dopóki akta sprawy znajdują się w tym sądzie, nie dotyczy to jednak Sądu Najwyższego oraz przypadków, o których mowa w art. 778 , art. 778 , art. 778 , art. 786, art. 787, art. 787 , art. 788 i art. 789.
+§ 1. Tytułowi egzekucyjnemu pochodzącemu od sądu klauzulę wykonalności nadaje sąd pierwszej instancji, w którym sprawa się toczyła lub toczy. Sąd drugiej instancji nadaje klauzulę wykonalności, dopóki akta sprawy znajdują się w tym sądzie, nie dotyczy to jednak Sądu Najwyższego oraz przypadków, o których mowa w art. 778¹, art. 778², art. 778³, art. 786, art. 787, art. 787¹, art. 788 i art. 789.
 
-§ 1. Czynności w sprawach o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1, może wykonywać referendarz sądowy.
+§ 1¹. Czynności w sprawach o nadanie klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1, może wykonywać referendarz sądowy.
 
-§ 1. Tytułowi egzekucyjnemu, o którym mowa w art. 783 § 4, klauzulę wykonalności, w przypadkach określonych w art. 778 , art. 778 , art. 778 , 787, 787 , 788 oraz 789, nadaje sąd rejonowy właściwości ogólnej dłużnika.
+§ 1². Tytułowi egzekucyjnemu, o którym mowa w art. 783 § 4, klauzulę wykonalności, w przypadkach określonych w art. 778¹, art. 778², art. 778³, 787, 787¹, 788 oraz 789, nadaje sąd rejonowy właściwości ogólnej dłużnika.
 
-§ 1. Do wniosku o nadanie klauzuli wykonalności, o którym mowa w § 1 , należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego. Przed rozpoznaniem wniosku istnienie i treść tytułu wykonawczego podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
+§ 1³. Do wniosku o nadanie klauzuli wykonalności, o którym mowa w § 1², należy dołączyć dokument uzyskany z systemu teleinformatycznego umożliwiający sądowi weryfikację istnienia i treści tytułu wykonawczego. Przed rozpoznaniem wniosku istnienie i treść tytułu wykonawczego podlegają zweryfikowaniu przez sędziego lub referendarza sądowego w systemie teleinformatycznym.
 
-§ 1. Do wniosku o nadanie klauzuli wykonalności tytułowi egzekucyjnemu, o którym mowa w art. 777 § 1 pkt 4–6 lub § 2, w związku z udzieleniem pożyczki pieniężnej zawieranej z osobą fizyczną i niezwiązanej bezpośrednio z działalnością gospodarczą lub zawodową tej osoby należy dołączyć dokument potwierdzający wydanie przedmiotu pożyczki biorącemu pożyczkę lub wskazanej przez niego osobie.
+§ 1⁴. Do wniosku o nadanie klauzuli wykonalności tytułowi egzekucyjnemu, o którym mowa w art. 777 § 1 pkt 4–6 lub § 2, w związku z udzieleniem pożyczki pieniężnej zawieranej z osobą fizyczną i niezwiązanej bezpośrednio z działalnością gospodarczą lub zawodową tej osoby należy dołączyć dokument potwierdzający wydanie przedmiotu pożyczki biorącemu pożyczkę lub wskazanej przez niego osobie.
 
 § 2. Tytułom egzekucyjnym pochodzącym od sądu administracyjnego oraz innym tytułom klauzulę wykonalności nadaje sąd rejonowy właściwości ogólnej dłużnika. Jeżeli tej właściwości nie można ustalić, klauzulę nadaje sąd rejonowy, w którego okręgu ma być wszczęta egzekucja, a gdy wierzyciel zamierza wszcząć egzekucję za granicą – sąd rejonowy, w którego okręgu tytuł został sporządzony.
 
-§ 3. (uchylony) § 3 . (uchylony)
+§ 3. (uchylony)
+
+§ 3¹. (uchylony)
 
 § 4. (uchylony)
 
@@ -8112,7 +8228,7 @@ source: pdf
 
 § 1. Klauzulę wykonalności nadaje sąd w składzie jednego sędziego, na wniosek wierzyciela. Sąd z urzędu nadaje klauzulę wykonalności tytułowi egzekucyjnemu wydanemu w postępowaniu, które zostało lub mogło być wszczęte z urzędu, a także innemu tytułowi egzekucyjnemu w części, w jakiej obejmuje grzywnę lub karę pieniężną orzeczoną w postępowaniu cywilnym lub koszty sądowe w sprawach cywilnych przysługujące Skarbowi Państwa.
 
-§ 1. Tytułowi egzekucyjnemu nakazującemu osobie stosującej przemoc domową opuszczenie wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia sąd nadaje klauzulę wykonalności z urzędu. Tytuł wykonawczy doręcza się wierzycielowi z urzędu.
+§ 1¹. Tytułowi egzekucyjnemu nakazującemu osobie stosującej przemoc domową opuszczenie wspólnie zajmowanego mieszkania i jego bezpośredniego otoczenia sąd nadaje klauzulę wykonalności z urzędu. Tytuł wykonawczy doręcza się wierzycielowi z urzędu.
 
 § 2. Nakazowi zapłaty wydanemu w elektronicznym postępowaniu upominawczym nadaje się klauzulę wykonalności z urzędu niezwłocznie po jego uprawomocnieniu się.
 
@@ -8129,21 +8245,21 @@ source: pdf
 
 § 1. Postanowienie o nadaniu klauzuli wykonalności wymienia także tytuł egzekucyjny, a w razie potrzeby oznacza świadczenie podlegające egzekucji i zakres egzekucji oraz wskazuje czy orzeczenie podlega wykonaniu jako prawomocne, czy jako natychmiast wykonalne. Jeżeli przepis szczególny nie stanowi inaczej, tytułowi egzekucyjnemu opiewającemu na świadczenie pieniężne w walucie obcej sąd nada klauzulę wykonalności ze zobowiązaniem komornika do przeliczenia tej kwoty na walutę polską według średniego kursu waluty obcej ogłoszonego przez Narodowy Bank Polski na dzień sporządzenia planu podziału, a jeżeli planu podziału nie sporządza się – na dzień wypłaty kwoty wierzycielowi.
 
-§ 1. Niezwłocznie po ogłoszeniu postanowienia o nadaniu klauzuli wykonalności, a gdy ogłoszenia nie było niezwłocznie po jego wydaniu, klauzulę wykonalności umieszcza się na tytule egzekucyjnym, a w przypadkach, o których mowa w art. 781 § 1 , na zweryfikowanym przez sąd dokumencie uzyskanym z systemu teleinformatycznego potwierdzającym istnienie i treść tytułu egzekucyjnego. Klauzula wykonalności zawiera stwierdzenie, że tytuł egzekucyjny uprawnia do egzekucji, a w razie potrzeby – także informacje wskazane w § 1. Klauzulę wykonalności podpisuje sędzia albo referendarz sądowy.
+§ 1¹. Niezwłocznie po ogłoszeniu postanowienia o nadaniu klauzuli wykonalności, a gdy ogłoszenia nie było niezwłocznie po jego wydaniu, klauzulę wykonalności umieszcza się na tytule egzekucyjnym, a w przypadkach, o których mowa w art. 781 § 1², na zweryfikowanym przez sąd dokumencie uzyskanym z systemu teleinformatycznego potwierdzającym istnienie i treść tytułu egzekucyjnego. Klauzula wykonalności zawiera stwierdzenie, że tytuł egzekucyjny uprawnia do egzekucji, a w razie potrzeby – także informacje wskazane w § 1. Klauzulę wykonalności podpisuje sędzia albo referendarz sądowy.
 
-§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, brzmienie klauzuli wykonalności, mając na względzie treść § 1 i 1 oraz sprawne prowadzenie egzekucji i zapewnienie możliwości obrony praw jej uczestników.
+§ 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, brzmienie klauzuli wykonalności, mając na względzie treść § 1 i 1¹ oraz sprawne prowadzenie egzekucji i zapewnienie możliwości obrony praw jej uczestników.
 
-§ 3. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1 , jest wydawane bez spisywania odrębnej sentencji, przez umieszczenie na tytule egzekucyjnym klauzuli wykonalności i opatrzenie jej podpisem sędziego albo referendarza sądowego, który wydaje postanowienie. Na oryginale orzeczenia umieszcza się wzmiankę o nadaniu klauzuli wykonalności.
+§ 3. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1¹, jest wydawane bez spisywania odrębnej sentencji, przez umieszczenie na tytule egzekucyjnym klauzuli wykonalności i opatrzenie jej podpisem sędziego albo referendarza sądowego, który wydaje postanowienie. Na oryginale orzeczenia umieszcza się wzmiankę o nadaniu klauzuli wykonalności.
 
-§ 3. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1 , wydanym w postaci elektronicznej, jest wydawane bez spisywania odrębnej sentencji, poprzez umieszczenie klauzuli wykonalności w systemie teleinformatycznym i opatrzenie jej kwalifikowanym podpisem elektronicznym, sędziego albo referendarza sądowego, który wydaje postanowienie.
+§ 3¹. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1¹, wydanym w postaci elektronicznej, jest wydawane bez spisywania odrębnej sentencji, poprzez umieszczenie klauzuli wykonalności w systemie teleinformatycznym i opatrzenie jej kwalifikowanym podpisem elektronicznym, sędziego albo referendarza sądowego, który wydaje postanowienie.
 
-§ 3. Przepisów § 3 i 3 nie stosuje się w przypadkach, o których mowa w art. 778 , art. 778 , art. 778 , art. 787, art. 787 , art. 788 oraz art. 789.
+§ 3². Przepisów § 3 i 3¹ nie stosuje się w przypadkach, o których mowa w art. 778¹, art. 778², art. 778³, art. 787, art. 787¹, art. 788 oraz art. 789.
 
-§ 4. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1 , wydanym w postaci elektronicznej pozostawia się wyłącznie w systemie teleinformatycznym, z wyjątkiem przypadków, o których mowa w art. 778 , art. 778 , art. 778 , art. 787, art. 787 , art. 788 oraz art. 789.
+§ 4. Postanowienie o nadaniu klauzuli wykonalności tytułom egzekucyjnym, o których mowa w art. 777 § 1 pkt 1 i 1¹, wydanym w postaci elektronicznej pozostawia się wyłącznie w systemie teleinformatycznym, z wyjątkiem przypadków, o których mowa w art. 778¹, art. 778², art. 778³, art. 787, art. 787¹, art. 788 oraz art. 789.
 
-§ 4. (uchylony)
+§ 4¹. (uchylony)
 
-§ 5. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, czynności sądu związane z nadawaniem klauzuli wykonalności, o której mowa w § 3 , oraz sposób przechowywania tytułów wykonawczych i posługiwania się tytułami wykonawczymi, o których mowa w § 4, przy uwzględnieniu potrzeby usprawnienia postępowania oraz zapewnienia bezpieczeństwa korzystania z elektronicznych tytułów wykonawczych.
+§ 5. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, czynności sądu związane z nadawaniem klauzuli wykonalności, o której mowa w § 3¹, oraz sposób przechowywania tytułów wykonawczych i posługiwania się tytułami wykonawczymi, o których mowa w § 4, przy uwzględnieniu potrzeby usprawnienia postępowania oraz zapewnienia bezpieczeństwa korzystania z elektronicznych tytułów wykonawczych.
 
 **Art. 784.** Celem uzyskania klauzuli wykonalności tytułu pochodzącego od organu administracji publicznej lub sądu szczególnego, który sam nie nadaje klauzuli, wierzyciel złoży sądowi w razie potrzeby oprócz tytułu także ich zaświadczenie, że tytuł podlega wykonaniu.
 
@@ -8163,7 +8279,7 @@ source: pdf
 
 **Art. 787¹.** Tytułowi egzekucyjnemu wydanemu przeciwko osobie pozostającej w związku małżeńskim sąd nada klauzulę wykonalności przeciwko małżonkowi dłużnika z ograniczeniem jego odpowiedzialności do przedsiębiorstwa wchodzącego w skład majątku wspólnego małżonków, jeżeli wierzyciel wykaże dokumentem urzędowym lub prywatnym, że stwierdzona tytułem egzekucyjnym wierzytelność powstała w związku z prowadzeniem przedsiębiorstwa.
 
-**Art. 787².** Zawarcie umowy majątkowej małżeńskiej nie stanowi przeszkody do nadania klauzuli wykonalności według przepisów art. 787 i art. 787 oraz prowadzenia na podstawie tak powstałego tytułu wykonawczego egzekucji do tych składników, które należałyby do majątku wspólnego, gdyby umowy majątkowej nie zawarto. Przepis niniejszy nie wyłącza obrony małżonków w drodze powództw przeciwegzekucyjnych, jeżeli umowa majątkowa małżeńska była skuteczna wobec wierzyciela.
+**Art. 787².** Zawarcie umowy majątkowej małżeńskiej nie stanowi przeszkody do nadania klauzuli wykonalności według przepisów art. 787 i art. 787¹ oraz prowadzenia na podstawie tak powstałego tytułu wykonawczego egzekucji do tych składników, które należałyby do majątku wspólnego, gdyby umowy majątkowej nie zawarto. Przepis niniejszy nie wyłącza obrony małżonków w drodze powództw przeciwegzekucyjnych, jeżeli umowa majątkowa małżeńska była skuteczna wobec wierzyciela.
 
 **Art. 788.**
 
@@ -8171,7 +8287,7 @@ source: pdf
 
 § 2. Za przejście uprawnień lub obowiązków, o których mowa w paragrafie poprzedzającym, uważa się również zmiany w prawie rozporządzania mieniem wywołane ustanowieniem zarządcy masy majątkowej, kuratora spadku lub zarządu sukcesyjnego albo powołaniem wykonawcy testamentu lub tymczasowego przedstawiciela, jak również wygaśnięciem funkcji zarządcy masy majątkowej, kuratora spadku, zarządcy sukcesyjnego, wykonawcy testamentu lub tymczasowego przedstawiciela.
 
-§ 3. Sąd odmawia nadania klauzuli wykonalności, jeżeli wszczęcie lub dalsze prowadzenie egzekucji możliwe jest na zasadach przewidzianych w art. 804 i art. 804 . Przepisu tego nie stosuje się, jeżeli wnioskodawca wykaże, że organ egzekucyjny prawomocnym postanowieniem nie dopuścił go do udziału w postępowaniu lub odmówił wszczęcia egzekucji.
+§ 3. Sąd odmawia nadania klauzuli wykonalności, jeżeli wszczęcie lub dalsze prowadzenie egzekucji możliwe jest na zasadach przewidzianych w art. 804¹ i art. 804². Przepisu tego nie stosuje się, jeżeli wnioskodawca wykaże, że organ egzekucyjny prawomocnym postanowieniem nie dopuścił go do udziału w postępowaniu lub odmówił wszczęcia egzekucji.
 
 **Art. 789.** Przepis § 1 artykułu poprzedzającego stosuje się odpowiednio do nabywcy przedsiębiorstwa lub gospodarstwa rolnego, jeżeli tytuł egzekucyjny stał się prawomocny przed nabyciem.
 
@@ -8209,13 +8325,13 @@ source: pdf
 
 § 1. Postanowienie o nadaniu klauzuli wykonalności w części, w jakiej przyznano w nim wierzycielowi zwrot kosztów postępowania, podlega wykonaniu bez potrzeby zaopatrywania go w klauzulę wykonalności.
 
-§ 2. W razie wydania postanowienia o nadaniu klauzuli wykonalności w sposób określony w art. 783 § 3 albo 3 rozstrzygnięcie o przyznaniu wierzycielowi zwrotu kosztów postępowania umieszcza się w klauzuli wykonalności.
+§ 2. W razie wydania postanowienia o nadaniu klauzuli wykonalności w sposób określony w art. 783 § 3 albo 3¹ rozstrzygnięcie o przyznaniu wierzycielowi zwrotu kosztów postępowania umieszcza się w klauzuli wykonalności.
 
 **Art. 794².**
 
-§ 1. Postanowienia wydane na posiedzeniach niejawnych w postępowaniach przewidzianych w niniejszym dziale sąd doręcza tylko wierzycielowi. Postanowienie co do nadania klauzuli wykonalności, o której mowa w art. 783 § 4, doręcza się w sposób przewidziany w art. 131 .
+§ 1. Postanowienia wydane na posiedzeniach niejawnych w postępowaniach przewidzianych w niniejszym dziale sąd doręcza tylko wierzycielowi. Postanowienie co do nadania klauzuli wykonalności, o której mowa w art. 783 § 4, doręcza się w sposób przewidziany w art. 131¹.
 
-§ 2. W razie wydania postanowienia o nadaniu klauzuli wykonalności w sposób określony w art. 783 § 3 albo 3 uzasadnienie postanowienia sporządza się i doręcza wierzycielowi na jego wniosek zgłoszony w terminie tygodniowym od dnia wydania mu tytułu wykonawczego albo doręczenia zawiadomienia o utworzeniu tytułu wykonawczego w systemie teleinformatycznym.
+§ 2. W razie wydania postanowienia o nadaniu klauzuli wykonalności w sposób określony w art. 783 § 3 albo 3¹ uzasadnienie postanowienia sporządza się i doręcza wierzycielowi na jego wniosek zgłoszony w terminie tygodniowym od dnia wydania mu tytułu wykonawczego albo doręczenia zawiadomienia o utworzeniu tytułu wykonawczego w systemie teleinformatycznym.
 
 § 3. Dłużnik może żądać sporządzenia uzasadnienia postanowienia o nadaniu klauzuli wykonalności i doręczenia postanowienia z uzasadnieniem w terminie tygodniowym od dnia doręczenia mu zawiadomienia o wszczęciu egzekucji. Jeżeli postanowienie o nadaniu klauzuli wykonalności zostało wydane bez spisywania odrębnej sentencji, dłużnikowi doręcza się wyłącznie uzasadnienie postanowienia.
 
@@ -8223,11 +8339,11 @@ source: pdf
 
 § 1. Na postanowienie sądu co do nadania klauzuli wykonalności przysługuje zażalenie.
 
-§ 2. Termin do wniesienia zażalenia biegnie dla wierzyciela od dnia wydania mu tytułu wykonawczego lub zawiadomienia go o utworzeniu tytułu wykonawczego w systemie teleinformatycznym albo od dnia ogłoszenia postanowienia odmownego, a gdy ogłoszenia nie było – od dnia doręczenia tego postanowienia. Dla dłużnika termin ten biegnie od dnia doręczenia mu zawiadomienia o wszczęciu egzekucji. W razie zgłoszenia wniosku, o którym mowa w art. 794 § 2 albo 3, termin ten biegnie od dnia doręczenia stronie uzasadnienia postanowienia albo postanowienia z uzasadnieniem.
+§ 2. Termin do wniesienia zażalenia biegnie dla wierzyciela od dnia wydania mu tytułu wykonawczego lub zawiadomienia go o utworzeniu tytułu wykonawczego w systemie teleinformatycznym albo od dnia ogłoszenia postanowienia odmownego, a gdy ogłoszenia nie było – od dnia doręczenia tego postanowienia. Dla dłużnika termin ten biegnie od dnia doręczenia mu zawiadomienia o wszczęciu egzekucji. W razie zgłoszenia wniosku, o którym mowa w art. 794² § 2 albo 3, termin ten biegnie od dnia doręczenia stronie uzasadnienia postanowienia albo postanowienia z uzasadnieniem.
 
-§ 2. W przypadkach, o których mowa w art. 778 , art. 778 , art. 778 , art. 786, art. 787, art. 787 , art. 788 i art. 789, lub gdy tytułem egzekucyjnym nie jest orzeczenie sądu albo referendarza sądowego, sąd drugiej instancji, uwzględniając zażalenie wierzyciela na postanowienie o odmowie nadania klauzuli wykonalności, uchyla zaskarżone postanowienie i przekazuje wniosek do ponownego rozpoznania, jeżeli zachodzą podstawy do nadania klauzuli wykonalności.
+§ 2¹. W przypadkach, o których mowa w art. 778¹, art. 778², art. 778³, art. 786, art. 787, art. 787¹, art. 788 i art. 789, lub gdy tytułem egzekucyjnym nie jest orzeczenie sądu albo referendarza sądowego, sąd drugiej instancji, uwzględniając zażalenie wierzyciela na postanowienie o odmowie nadania klauzuli wykonalności, uchyla zaskarżone postanowienie i przekazuje wniosek do ponownego rozpoznania, jeżeli zachodzą podstawy do nadania klauzuli wykonalności.
 
-§ 3. Przepisy § 2 i 2 stosuje się odpowiednio do skargi na postanowienie referendarza sądowego.
+§ 3. Przepisy § 2 i 2¹ stosuje się odpowiednio do skargi na postanowienie referendarza sądowego.
 
 #### DZIAŁ IIa Zaświadczenie europejskiego tytułu egzekucyjnego
 
@@ -8261,7 +8377,7 @@ source: pdf
 
 **Art. 795⁵.**
 
-§ 1. Przepisy art. 795 –795 stosuje się odpowiednio do wydawania przewidzianych w przepisach rozporządzenia nr 805/2004 zaświadczeń o utracie lub ograniczeniu wykonalności tytułu egzekucyjnego opatrzonego zaświadczeniem europejskiego tytułu egzekucyjnego. Wniosek o wydanie takiego zaświadczenia może złożyć także dłużnik.
+§ 1. Przepisy art. 795¹–795²a stosuje się odpowiednio do wydawania przewidzianych w przepisach rozporządzenia nr 805/2004 zaświadczeń o utracie lub ograniczeniu wykonalności tytułu egzekucyjnego opatrzonego zaświadczeniem europejskiego tytułu egzekucyjnego. Wniosek o wydanie takiego zaświadczenia może złożyć także dłużnik.
 
 § 2. Na postanowienie w przedmiocie wydania zaświadczenia, o którym mowa w § 1, przysługuje zażalenie.
 
@@ -8315,7 +8431,7 @@ source: pdf
 
 § 3. Na postanowienie w przedmiocie zaświadczenia, o którym mowa w § 1 i 2, przysługuje zażalenie.
 
-**Art. 795¹¹c.** Postanowienia, o których mowa w art. 795 i art. 795 , sąd wydaje na posiedzeniu niejawnym.
+**Art. 795¹¹c.** Postanowienia, o których mowa w art. 795¹¹a i art. 795¹¹b, sąd wydaje na posiedzeniu niejawnym.
 
 #### DZIAŁ IIe Wyciągi z orzeczeń, ugód i innych tytułów egzekucyjnych w sprawach alimentacyjnych
 
@@ -8351,7 +8467,7 @@ source: pdf
 
 **Art. 795¹⁷.**
 
-§ 1. Przepis art. 795 stosuje się odpowiednio do wydawania określonych w rozporządzeniu nr 606/2013 zaświadczeń potwierdzających zawieszenie, ograniczenie lub uchylenie środka ochrony.
+§ 1. Przepis art. 795¹⁴ stosuje się odpowiednio do wydawania określonych w rozporządzeniu nr 606/2013 zaświadczeń potwierdzających zawieszenie, ograniczenie lub uchylenie środka ochrony.
 
 § 2. Na postanowienie w przedmiocie wydania zaświadczenia, o którym mowa w § 1, przysługuje zażalenie.
 
@@ -8371,7 +8487,7 @@ source: pdf
 
 § 1. We wniosku o wszczęcie egzekucji lub żądaniu przeprowadzenia egzekucji z urzędu wskazuje się świadczenie, które ma być spełnione. Do wniosku lub żądania dołącza się tytuł wykonawczy.
 
-§ 1. Jeżeli z treści tytułu wykonawczego wynika, że termin przedawnienia dochodzonego roszczenia upłynął, do wniosku należy dołączyć również dokument, z którego wynika, że doszło do przerwania biegu przedawnienia.
+§ 1¹. Jeżeli z treści tytułu wykonawczego wynika, że termin przedawnienia dochodzonego roszczenia upłynął, do wniosku należy dołączyć również dokument, z którego wynika, że doszło do przerwania biegu przedawnienia.
 
 § 2. Wniosek o wszczęcie egzekucji na podstawie tytułu wykonawczego, o którym mowa w art. 783 § 4, może być złożony do komornika także za pośrednictwem systemu teleinformatycznego.
 
@@ -8438,7 +8554,7 @@ source: pdf
 
 § 5. Przepisy art. 916 § 3 oraz art. 919 stosuje się odpowiednio.
 
-**Art. 801².** Wierzyciel może zlecić komornikowi poszukiwanie majątku dłużnika, jeżeli w drodze czynności przewidzianych w art. 801 § 1 pkt 1 nie zdołano ustalić majątku pozwalającego na zaspokojenie dochodzonego świadczenia. Poszukiwaniem majątku nie jest realizacja wniosków wierzyciela o zwrócenie się z żądaniem udzielenia informacji do podmiotów wymienionych w art. 761 § 1 pkt 1–6.
+**Art. 801².** Wierzyciel może zlecić komornikowi poszukiwanie majątku dłużnika, jeżeli w drodze czynności przewidzianych w art. 801 § 1 pkt 1 nie zdołano ustalić majątku pozwalającego na zaspokojenie dochodzonego świadczenia. Poszukiwaniem majątku nie jest realizacja wniosków wierzyciela o zwrócenie się z żądaniem udzielenia informacji do podmiotów wymienionych w art. 761 § 1¹ pkt 1–6.
 
 **Art. 802.** Jeżeli miejsce pobytu dłużnika nie jest znane, sąd ustanowi dla niego kuratora z urzędu, gdy egzekucja ma być wszczęta z urzędu, w innych zaś sprawach – na wniosek wierzyciela.
 
@@ -8448,7 +8564,7 @@ source: pdf
 
 § 1. Organ egzekucyjny nie jest uprawniony do badania zasadności i wymagalności obowiązku objętego tytułem wykonawczym.
 
-§ 2. Jeżeli z treści tytułu wykonawczego wynika, że termin przedawnienia dochodzonego roszczenia upłynął, a wierzyciel nie przedłożył dokumentu, o którym mowa w art. 797 § 1 , organ egzekucyjny odmawia wszczęcia egzekucji bez wzywania wierzyciela do uzupełnienia braków wniosku. Nie dotyczy to przedawnienia odsetek wymagalnych po powstaniu tytułu wykonawczego. Na postanowienie sądu przysługuje zażalenie.
+§ 2. Jeżeli z treści tytułu wykonawczego wynika, że termin przedawnienia dochodzonego roszczenia upłynął, a wierzyciel nie przedłożył dokumentu, o którym mowa w art. 797 § 1¹, organ egzekucyjny odmawia wszczęcia egzekucji bez wzywania wierzyciela do uzupełnienia braków wniosku. Nie dotyczy to przedawnienia odsetek wymagalnych po powstaniu tytułu wykonawczego. Na postanowienie sądu przysługuje zażalenie.
 
 **Art. 804¹.** W razie przejścia egzekwowanego uprawnienia na inną osobę po wszczęciu postępowania egzekucyjnego osoba ta może wstąpić do postępowania na miejsce wierzyciela za jego zgodą, o ile przejście będzie wykazane dokumentem urzędowym lub dokumentem prywatnym z podpisem urzędowo poświadczonym.
 
@@ -8460,7 +8576,7 @@ source: pdf
 
 § 3. W przypadku, o którym mowa w § 2, odpis postanowienia doręcza się tylko wnioskodawcy. Na postanowienie sądu przysługuje zażalenie.
 
-**Art. 804³.** Przepisy art. 804 oraz art. 804 § 1 nie mają zastosowania, jeżeli z przedłożonych dokumentów wynika, że przeniesienie uprawnienia:
+**Art. 804³.** Przepisy art. 804¹ oraz art. 804² § 1 nie mają zastosowania, jeżeli z przedłożonych dokumentów wynika, że przeniesienie uprawnienia:
 
 - **1)** ma charakter warunkowy, chyba że chodzi o warunek zawieszający, który spełnił się przed złożeniem wniosku o wszczęcie egzekucji albo wstąpieniem do postępowania, a wierzyciel lub osoba wstępująca do postępowania na miejsce wierzyciela przedłożyli dokument potwierdzający spełnienie warunku, albo
 - **2)** nastąpiło na rzecz podmiotu mającego miejsce zamieszkania lub siedzibę poza granicami Rzeczypospolitej Polskiej.
@@ -8469,9 +8585,9 @@ source: pdf
 
 § 1. Przy pierwszej czynności egzekucyjnej doręcza się dłużnikowi zawiadomienie o wszczęciu egzekucji, z podaniem treści tytułu wykonawczego i wymienieniem sposobu egzekucji oraz z pouczeniem o możliwości, terminie i sposobie wniesienia środka zaskarżenia na postanowienie o nadaniu klauzuli wykonalności, a także sporządzony przez organ egzekucyjny odpis tytułu wykonawczego albo zweryfikowanego przez komornika dokumentu, o którym mowa w art. 797 § 3. Komornik poucza dłużnika również o treści przepisów działu V tytułu I części trzeciej oraz prawie i sposobie złożenia wniosku o ograniczenie egzekucji, a także o treści art. 52a i art. 54 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331 i 340) oraz art. 13g ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379, 820, 1069, 1170 i 1191 oraz z 2026 r. poz. 331) i sposobie realizacji uprawnień wynikających z tych przepisów.
 
-§ 1. Jeżeli podstawę egzekucji stanowi tytuł wykonawczy w postaci zaopatrzonego w klauzulę wykonalności wyroku zaocznego lub nakazu zapłaty wydanego w postępowaniu nakazowym, upominawczym albo elektronicznym postępowaniu upominawczym, komornik poucza dłużnika również o treści art. 139 § 1 i 5, art. 168, art. 172, art. 820 § 1 i 2 i art. 824 § 1 pkt 5, a także stosownie do orzeczenia stanowiącego tytuł egzekucyjny o treści art. 344, art. 346, art. 480 , art. 492 § 3, art. 493 i art. 505 albo art. 505 .
+§ 1¹. Jeżeli podstawę egzekucji stanowi tytuł wykonawczy w postaci zaopatrzonego w klauzulę wykonalności wyroku zaocznego lub nakazu zapłaty wydanego w postępowaniu nakazowym, upominawczym albo elektronicznym postępowaniu upominawczym, komornik poucza dłużnika również o treści art. 139 § 1 i 5, art. 168, art. 172, art. 820³ § 1 i 2 i art. 824 § 1 pkt 5, a także stosownie do orzeczenia stanowiącego tytuł egzekucyjny o treści art. 344, art. 346, art. 480³, art. 492 § 3, art. 493 i art. 505 albo art. 505³⁵.
 
-§ 1. Pouczeń, o których mowa w § 1 zdanie drugie oraz w § 1 , dokonuje się przez wskazanie stronie adresu strony internetowej Krajowej Rady Komorniczej, na której jest przytoczona treść wymienionych przepisów oraz zawarte pouczenie o prawie i sposobie złożenia wniosku o ograniczenie egzekucji. Na żądanie dłużnika komornik przesyła pouczenia w postaci papierowej.
+§ 1². Pouczeń, o których mowa w § 1 zdanie drugie oraz w § 1¹, dokonuje się przez wskazanie stronie adresu strony internetowej Krajowej Rady Komorniczej, na której jest przytoczona treść wymienionych przepisów oraz zawarte pouczenie o prawie i sposobie złożenia wniosku o ograniczenie egzekucji. Na żądanie dłużnika komornik przesyła pouczenia w postaci papierowej.
 
 § 2. Na żądanie dłużnika komornik powinien okazać mu tytuł wykonawczy w oryginale.
 
@@ -8679,17 +8795,16 @@ source: pdf
 - **5)** jeżeli prawomocnym orzeczeniem tytuł wykonawczy został pozbawiony wykonalności albo orzeczenie, na którym oparto klauzulę wykonalności, zostało uchylone lub utraciło moc;
 - **6)** jeżeli egzekucję skierowano przeciwko osobie, która według klauzuli wykonalności nie jest dłużnikiem, i która sprzeciwiła się prowadzeniu egzekucji, albo jeżeli prowadzenie egzekucji pozostaje z innych powodów w oczywistej sprzeczności z treścią tytułu wykonawczego.
 
-§ 1. Termin, o którym mowa w § 1 pkt 4, biegnie od dnia dokonania ostatniej czynności egzekucyjnej, a w razie zawieszenia postępowania – od dnia ustania przyczyny zawieszenia. Jeżeli jednak postępowanie zawieszono z uwagi na śmierć dłużnika albo utratę przez niego zdolności procesowej, termin, o którym mowa w § 1 pkt 4, biegnie od daty wydania postanowienia o zawieszeniu postępowania.
+§ 1¹. Termin, o którym mowa w § 1 pkt 4, biegnie od dnia dokonania ostatniej czynności egzekucyjnej, a w razie zawieszenia postępowania – od dnia ustania przyczyny zawieszenia. Jeżeli jednak postępowanie zawieszono z uwagi na śmierć dłużnika albo utratę przez niego zdolności procesowej, termin, o którym mowa w § 1 pkt 4, biegnie od daty wydania postanowienia o zawieszeniu postępowania.
 
-§ 2. Umorzenie wskutek braku zdolności sądowej nastąpić może dopiero wówczas, gdy w terminie wyznaczonym przez organ egzekucyjny brak ten nie zostanie usunięty. W razie usunięcia braku stosuje się odpowiednio przepis art. 818
+§ 2. Umorzenie wskutek braku zdolności sądowej nastąpić może dopiero wówczas, gdy w terminie wyznaczonym przez organ egzekucyjny brak ten nie zostanie usunięty. W razie usunięcia braku stosuje się odpowiednio przepis art. 818 § 2.
 
-§ 2
-
-§ 3. Z chwilą uprawomocnienia się orzeczenia o zniesieniu separacji nie jest dopuszczalne wszczęcie postępowania egzekucyjnego na podstawie tytułu egzekucyjnego wydanego w sprawach, o których mowa w art. 567 , oraz rozstrzygającego o zaspokojeniu potrzeb rodziny, o świadczeniach alimentacyjnych małżonka pozostającego w separacji względem drugiego małżonka lub względem wspólnego małoletniego dziecka małżonków co do świadczeń za okres po zniesieniu separacji. Wszczęte w tych sprawach postępowanie egzekucyjne umarza się z urzędu.
+§ 3. Z chwilą uprawomocnienia się orzeczenia o zniesieniu separacji nie jest dopuszczalne wszczęcie postępowania egzekucyjnego na podstawie tytułu egzekucyjnego wydanego w sprawach, o których mowa w art. 567⁵, oraz rozstrzygającego o zaspokojeniu potrzeb rodziny, o świadczeniach alimentacyjnych małżonka pozostającego w separacji względem drugiego małżonka lub względem wspólnego małoletniego dziecka małżonków co do świadczeń za okres po zniesieniu separacji. Wszczęte w tych sprawach postępowanie egzekucyjne umarza się z urzędu.
 
 **Art. 825.** Organ egzekucyjny umorzy postępowanie w całości lub części na wniosek:
 
-- **1)** jeżeli tego zażąda wierzyciel; jednakże w sprawach, w których egzekucję wszczęto z urzędu lub na żądanie uprawnionego organu, wniosek wierzyciela o umorzenie postępowania wymaga zgody sądu lub uprawnionego organu, który zażądał wszczęcia egzekucji; 1 ) gdy zażąda tego dłużnik, jeżeli przed dniem złożenia wniosku o wszczęcie egzekucji roszczenie objęte tytułem wykonawczym uległo przedawnieniu, a wierzyciel nie wykaże dokumentem urzędowym lub prywatnym, że przed tym dniem nastąpiło zdarzenie, wskutek którego bieg terminu przedawnienia został przerwany;
+- **1)** jeżeli tego zażąda wierzyciel; jednakże w sprawach, w których egzekucję wszczęto z urzędu lub na żądanie uprawnionego organu, wniosek wierzyciela o umorzenie postępowania wymaga zgody sądu lub uprawnionego organu, który zażądał wszczęcia egzekucji;
+- **1¹)** gdy zażąda tego dłużnik, jeżeli przed dniem złożenia wniosku o wszczęcie egzekucji roszczenie objęte tytułem wykonawczym uległo przedawnieniu, a wierzyciel nie wykaże dokumentem urzędowym lub prywatnym, że przed tym dniem nastąpiło zdarzenie, wskutek którego bieg terminu przedawnienia został przerwany;
 - **2)** (uchylony)
 - **3)** (uchylony)
 - **4)** jeżeli wierzyciel jest w posiadaniu zastawu zabezpieczającego pełne zaspokojenie egzekwowanego roszczenia, chyba że egzekucja skierowana jest do przedmiotu zastawu.
@@ -8713,14 +8828,16 @@ source: pdf
 
 **Art. 829.** Nie podlegają egzekucji:
 
-- **1)** przedmioty urządzenia domowego niezbędne dla dłużnika i jego domowników, w szczególności lodówka, pralka, odkurzacz, piekarnik lub kuchenka mikrofalowa, płyta grzewcza służąca podgrzewaniu i przygotowywaniu posiłków, łóżka, stół i krzesła w liczbie niezbędnej dla dłużnika i jego domowników oraz po jednym źródle oświetlenia na izbę, chyba że są to przedmioty, których wartość znacznie przekracza przeciętną wartość nowych przedmiotów danego rodzaju; 1 ) pościel, bielizna i ubranie codzienne, w liczbie niezbędnej dla dłużnika i jego domowników, a także ubranie niezbędne do pełnienia służby lub wykonywania zawodu;
+- **1)** przedmioty urządzenia domowego niezbędne dla dłużnika i jego domowników, w szczególności lodówka, pralka, odkurzacz, piekarnik lub kuchenka mikrofalowa, płyta grzewcza służąca podgrzewaniu i przygotowywaniu posiłków, łóżka, stół i krzesła w liczbie niezbędnej dla dłużnika i jego domowników oraz po jednym źródle oświetlenia na izbę, chyba że są to przedmioty, których wartość znacznie przekracza przeciętną wartość nowych przedmiotów danego rodzaju;
+- **1¹)** pościel, bielizna i ubranie codzienne, w liczbie niezbędnej dla dłużnika i jego domowników, a także ubranie niezbędne do pełnienia służby lub wykonywania zawodu;
 - **2)** zapasy żywności i opału niezbędne dla dłużnika i będących na jego utrzymaniu członków jego rodziny na okres jednego miesiąca;
 - **3)** jedna krowa lub dwie kozy albo trzy owce potrzebne do wyżywienia dłużnika i będących na jego utrzymaniu członków jego rodziny wraz z zapasem paszy i ściółki do najbliższych zbiorów;
 - **4)** narzędzia i inne przedmioty niezbędne do osobistej pracy zarobkowej dłużnika oraz surowce niezbędne dla niego do produkcji na okres jednego tygodnia, z wyłączeniem jednak pojazdów mechanicznych;
 - **5)** u dłużnika pobierającego periodyczną stałą płacę – pieniądze w kwocie, która odpowiada niepodlegającej egzekucji części płacy za czas do najbliższego terminu wypłaty, a u dłużnika nieotrzymującego stałej płacy lub u dłużnika, będącego osobą fizyczną wykonującą działalność gospodarczą – pieniądze niezbędne dla niego i jego rodziny na utrzymanie przez dwa tygodnie;
 - **6)** przedmioty niezbędne do nauki, papiery osobiste, odznaczenia i przedmioty służące do wykonywania praktyk religijnych oraz przedmioty codziennego użytku, które mogą być sprzedane tylko znacznie poniżej ich wartości, a dla dłużnika mają znaczną wartość użytkową;
 - **7)** (uchylony)
-- **8)** produkty lecznicze w rozumieniu przepisów ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905, 924, 1416, 1537 i 1795) niezbędne do funkcjonowania podmiotu leczniczego w rozumieniu przepisów o działalności leczniczej przez okres trzech miesięcy; 8 ) niezbędne do funkcjonowania podmiotu leczniczego w rozumieniu przepisów o działalności leczniczej wyroby medyczne, wyposażenie wyrobów medycznych, systemy i zestawy zabiegowe, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm. ), oraz wyroby medyczne do diagnostyki in vitro i wyposażenie wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. );
+- **8)** produkty lecznicze w rozumieniu przepisów ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905, 924, 1416, 1537 i 1795) niezbędne do funkcjonowania podmiotu leczniczego w rozumieniu przepisów o działalności leczniczej przez okres trzech miesięcy;
+- **8¹)** niezbędne do funkcjonowania podmiotu leczniczego w rozumieniu przepisów o działalności leczniczej wyroby medyczne, wyposażenie wyrobów medycznych, systemy i zestawy zabiegowe, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm. ), oraz wyroby medyczne do diagnostyki in vitro i wyposażenie wyrobów medycznych do diagnostyki in vitro, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. );
 - **9)** przedmioty niezbędne ze względu na niepełnosprawność dłużnika lub członków jego rodziny.
 
 **Art. 829¹.** Jeżeli dłużnikiem jest rolnik prowadzący gospodarstwo rolne, egzekucji nie podlegają również:
@@ -8754,23 +8871,23 @@ source: pdf
 
 **Art. 829².**
 
-§ 1. Niezależnie od wyłączeń, o których mowa w art. 829 , egzekucji nie podlegają nadwyżka inwentarza żywego ponad stado podstawowe oraz przedmioty, o których mowa w art. 829 pkt 6, 8, 9, 11–13 i 15, ponad ilości wymienione w tych przepisach, jeżeli komornik, po zasięgnięciu opinii izby rolniczej właściwej ze względu na położenie gospodarstwa rolnego dłużnika, uzna je za niezbędne do prowadzenia tego gospodarstwa.
+§ 1. Niezależnie od wyłączeń, o których mowa w art. 829¹, egzekucji nie podlegają nadwyżka inwentarza żywego ponad stado podstawowe oraz przedmioty, o których mowa w art. 829¹ pkt 6, 8, 9, 11–13 i 15, ponad ilości wymienione w tych przepisach, jeżeli komornik, po zasięgnięciu opinii izby rolniczej właściwej ze względu na położenie gospodarstwa rolnego dłużnika, uzna je za niezbędne do prowadzenia tego gospodarstwa.
 
-§ 2. Komornik, w terminie 3 dni od dokonania zajęcia, występuje do izby rolniczej, właściwej ze względu na położenie gospodarstwa rolnego dłużnika, z wnioskiem o wydanie, w terminie 21 dni od dnia doręczenia tego wniosku, opinii, o której mowa w § 1. Do wniosku komornik załącza odpis protokołu zajęcia składników majątku dłużnika oraz informację o łącznej wysokości dochodzonych od dłużnika należności. Do czasu wydania opinii komornik wstrzymuje się z dokonaniem czynności egzekucyjnych dotyczących nadwyżki inwentarza żywego ponad stado podstawowe oraz przedmiotów, o których mowa w art. 829 pkt 6, 8, 9, 11–13 i 15.
+§ 2. Komornik, w terminie 3 dni od dokonania zajęcia, występuje do izby rolniczej, właściwej ze względu na położenie gospodarstwa rolnego dłużnika, z wnioskiem o wydanie, w terminie 21 dni od dnia doręczenia tego wniosku, opinii, o której mowa w § 1. Do wniosku komornik załącza odpis protokołu zajęcia składników majątku dłużnika oraz informację o łącznej wysokości dochodzonych od dłużnika należności. Do czasu wydania opinii komornik wstrzymuje się z dokonaniem czynności egzekucyjnych dotyczących nadwyżki inwentarza żywego ponad stado podstawowe oraz przedmiotów, o których mowa w art. 829¹ pkt 6, 8, 9, 11–13 i 15.
 
-§ 3. Opinia, o której mowa w § 1, nie stanowi informacji w rozumieniu art. 761 § 1 . Przepisu art. 762 nie stosuje się.
+§ 3. Opinia, o której mowa w § 1, nie stanowi informacji w rozumieniu art. 761 § 1¹. Przepisu art. 762 nie stosuje się.
 
 § 4. W uzasadnionych przypadkach, gdy zaistnieją wątpliwości co do treści opinii, o której mowa w § 1, komornik może powołać biegłego na okoliczność ustalenia dopuszczalnego zakresu zajęcia.
 
 § 5. W razie rozbieżności między opinią izby rolniczej a opinią biegłego komornik związany jest opinią biegłego.
 
-§ 6. W razie uznania nadwyżki inwentarza żywego ponad stado podstawowe oraz przedmiotów, o których mowa w art. 829 pkt 6, 8, 9, 11–13 i 15, za niezbędne do prowadzenia gospodarstwa rolnego dłużnika komornik umarza postępowanie egzekucyjne w tym zakresie.
+§ 6. W razie uznania nadwyżki inwentarza żywego ponad stado podstawowe oraz przedmiotów, o których mowa w art. 829¹ pkt 6, 8, 9, 11–13 i 15, za niezbędne do prowadzenia gospodarstwa rolnego dłużnika komornik umarza postępowanie egzekucyjne w tym zakresie.
 
 **Art. 829³.** Zajęte zwierzęta hodowlane w rozumieniu ustawy z dnia 10 grudnia 2020 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. z 2021 r. poz. 36 oraz z 2025 r. poz. 1795) wyłącza się spod egzekucji, jeżeli nie mogą być sprzedane osobie, która wykaże, że posiada gospodarstwo rolne, w którym istnieją warunki do dalszej hodowli tych zwierząt.
 
-**Art. 829⁴.** W sprawach o egzekucję alimentów lub renty mającej charakter alimentów, jak również w sprawach o egzekucję należności powstałych w związku z pracą zarobkową, wykonywaną w gospodarstwie rolnym dłużnika, nie stosuje się przepisów art. 829 pkt 1, 3–5 i 14 oraz art. 829 , chyba że egzekucja dotyczy świadczeń zaległych za okres dłuższy niż 6 miesięcy. Jeżeli w toku egzekucji doszło do sprzedaży rzeczy ruchomej albo przejęcia jej na własność przez wierzyciela, a cena nabycia przekracza wysokość zaległości za okres, o którym mowa w zdaniu poprzedzającym, nadwyżkę zalicza się na poczet pozostałych wymagalnych świadczeń.
+**Art. 829⁴.** W sprawach o egzekucję alimentów lub renty mającej charakter alimentów, jak również w sprawach o egzekucję należności powstałych w związku z pracą zarobkową, wykonywaną w gospodarstwie rolnym dłużnika, nie stosuje się przepisów art. 829¹ pkt 1, 3–5 i 14 oraz art. 829², chyba że egzekucja dotyczy świadczeń zaległych za okres dłuższy niż 6 miesięcy. Jeżeli w toku egzekucji doszło do sprzedaży rzeczy ruchomej albo przejęcia jej na własność przez wierzyciela, a cena nabycia przekracza wysokość zaległości za okres, o którym mowa w zdaniu poprzedzającym, nadwyżkę zalicza się na poczet pozostałych wymagalnych świadczeń.
 
-**Art. 829⁵.** Przepisów art. 829 –829 nie stosuje się w razie równoczesnego skierowania egzekucji do wszystkich nieruchomości wchodzących w skład gospodarstwa rolnego prowadzonego przez dłużnika.
+**Art. 829⁵.** Przepisów art. 829¹–829⁴ nie stosuje się w razie równoczesnego skierowania egzekucji do wszystkich nieruchomości wchodzących w skład gospodarstwa rolnego prowadzonego przez dłużnika.
 
 **Art. 830.** (uchylony)
 
@@ -8804,13 +8921,13 @@ source: pdf
 
 § 1. Wynagrodzenie ze stosunku pracy podlega egzekucji w zakresie określonym w przepisach Kodeksu pracy.
 
-§ 1. Przepisy art. 87 i art. 87 Kodeksu pracy stosuje się odpowiednio do zasiłków dla bezrobotnych, dodatków aktywizacyjnych oraz stypendiów, wypłacanych na podstawie ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794).
+§ 1¹. Przepisy art. 87 i art. 87¹ Kodeksu pracy stosuje się odpowiednio do zasiłków dla bezrobotnych, dodatków aktywizacyjnych oraz stypendiów, wypłacanych na podstawie ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794).
 
-§ 2. Przepisy art. 87 i art. 87 Kodeksu pracy stosuje się odpowiednio do uposażeń posłów i senatorów, należności członków rolniczych spółdzielni produkcyjnych i ich domowników z tytułu pracy w spółdzielni, wynagrodzeń członków spółdzielni pracy.
+§ 2. Przepisy art. 87 i art. 87¹ Kodeksu pracy stosuje się odpowiednio do uposażeń posłów i senatorów, należności członków rolniczych spółdzielni produkcyjnych i ich domowników z tytułu pracy w spółdzielni, wynagrodzeń członków spółdzielni pracy.
 
-§ 2. Przepisy art. 87 i art. 87 Kodeksu pracy stosuje się odpowiednio do wszystkich świadczeń powtarzających się, których celem jest zapewnienie utrzymania albo stanowiących jedyne źródło dochodu dłużnika będącego osobą fizyczną.
+§ 2¹. Przepisy art. 87 i art. 87¹ Kodeksu pracy stosuje się odpowiednio do wszystkich świadczeń powtarzających się, których celem jest zapewnienie utrzymania albo stanowiących jedyne źródło dochodu dłużnika będącego osobą fizyczną.
 
-§ 3. Ograniczeń przewidzianych w § 2 i 2 nie stosuje się do wierzytelności członków rolniczych spółdzielni produkcyjnych z tytułu udziału w dochodach spółdzielni przypadających im od wniesionych do spółdzielni wkładów.
+§ 3. Ograniczeń przewidzianych w § 2 i 2¹ nie stosuje się do wierzytelności członków rolniczych spółdzielni produkcyjnych z tytułu udziału w dochodach spółdzielni przypadających im od wniesionych do spółdzielni wkładów.
 
 § 4. Świadczenia pieniężne przewidziane w przepisach o zaopatrzeniu emerytalnym podlegają egzekucji w zakresie określonym w tych przepisach.
 
@@ -8820,9 +8937,7 @@ source: pdf
 
 § 7. Nie podlegają egzekucji świadczenia, dodatki i inne kwoty, o których mowa w art. 31 ust. 1, art. 80 ust. 1, art. 81, art. 83 ust. 1 i 4, art. 84 pkt 2 i 3 i art. 140 ust. 1 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, oraz środki finansowe na utrzymanie lokalu mieszkalnego w budynku wielorodzinnym lub domu jednorodzinnego, o których mowa w art. 83 ust. 2 i art. 84 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, w części przysługującej na umieszczone w rodzinie zastępczej lub rodzinnym domu dziecka dzieci i osoby, które osiągnęły pełnoletność przebywając w pieczy zastępczej.
 
-§ 8. Nie podlegają egzekucji dodatki mieszkaniowe wypłacone na podstawie ustawy z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych (Dz. U. z 2023 r. poz.
-
-- **1335)** oraz dodatki energetyczne wypłacone na podstawie ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
+§ 8. Nie podlegają egzekucji dodatki mieszkaniowe wypłacone na podstawie ustawy z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych (Dz. U. z 2023 r. poz. 1335) oraz dodatki energetyczne wypłacone na podstawie ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
 
 § 9. Nie podlegają egzekucji zapomogi udzielone na podstawie ustawy z dnia 11 sierpnia 2021 r. o kasach zapomogowo-pożyczkowych (Dz. U. poz. 1666).
 
@@ -8856,7 +8971,7 @@ source: pdf
 
 § 2. Jeżeli podstawą egzekucji jest tytuł pochodzący od organu administracyjnego, do stwierdzenia, że zobowiązanie wygasło lub nie może być egzekwowane, powołany jest organ, od którego tytuł pochodzi.
 
-**Art. 840¹.** Jeżeli dłużnik albo jego małżonek, przeciwko któremu sąd nadał klauzulę wykonalności na podstawie art. 787 lub art. 787 , podnosi wynikający z umowy majątkowej małżeńskiej zarzut wyłączenia lub ograniczenia jego odpowiedzialności całością lub częścią majątku, przepis art. 840 § 1 i § 2 stosuje się odpowiednio.
+**Art. 840¹.** Jeżeli dłużnik albo jego małżonek, przeciwko któremu sąd nadał klauzulę wykonalności na podstawie art. 787 lub art. 787¹, podnosi wynikający z umowy majątkowej małżeńskiej zarzut wyłączenia lub ograniczenia jego odpowiedzialności całością lub częścią majątku, przepis art. 840 § 1 i § 2 stosuje się odpowiednio.
 
 **Art. 840².** Jeżeli egzekucja prowadzona jest na podstawie tytułu egzekucyjnego lub innego dokumentu, któremu nie nadaje się klauzuli wykonalności, do ochrony praw dłużnika stosuje się odpowiednio przepisy art. 840 i art. 843.
 
@@ -8908,13 +9023,13 @@ source: pdf
 
 § 2. Zająć można ruchomości dłużnika będące w jego władaniu albo we władaniu samego wierzyciela, który do nich skierował egzekucję. Nie podlegają jednak zajęciu ruchomości, jeżeli z ujawnionych w sprawie okoliczności wynika, że nie stanowią one własności dłużnika. Ruchomości dłużnika będące we władaniu osoby trzeciej można zająć tylko wówczas, gdy osoba ta zgadza się na ich zajęcie albo przyznaje, że stanowią one własność dłużnika, oraz w przypadkach wskazanych w ustawie. Jednakże w razie zbiegu egzekucji sądowej i administracyjnej dopuszczalne jest zajęcie ruchomości na zasadach przewidzianych w przepisach o egzekucji administracyjnej.
 
-§ 2. W przypadku egzekucji świadczeń alimentacyjnych komornik może zająć także ruchomości będące we władaniu osoby zamieszkującej wspólnie z dłużnikiem bez zgody tej osoby, chyba że przedstawi ona dowód, że ruchomości są jej własnością.
+§ 2¹. W przypadku egzekucji świadczeń alimentacyjnych komornik może zająć także ruchomości będące we władaniu osoby zamieszkującej wspólnie z dłużnikiem bez zgody tej osoby, chyba że przedstawi ona dowód, że ruchomości są jej własnością.
 
-§ 2. Komornik umarza postępowanie w niezbędnym zakresie, jeżeli przedstawiono niebudzący wątpliwości dowód na piśmie, że zajęte ruchomości nie stanowią własności dłużnika. Nie dotyczy to sytuacji, w której sam dłużnik dokonał zbycia ruchomości na rzecz osoby trzeciej.
+§ 2². Komornik umarza postępowanie w niezbędnym zakresie, jeżeli przedstawiono niebudzący wątpliwości dowód na piśmie, że zajęte ruchomości nie stanowią własności dłużnika. Nie dotyczy to sytuacji, w której sam dłużnik dokonał zbycia ruchomości na rzecz osoby trzeciej.
 
-§ 2. W przypadku złożenia przez osobę trzecią skargi na zajęcie, miesięczny termin do wniesienia powództwa, o którym mowa w art. 841 § 1, zaczyna biec dla tej osoby od dnia doręczenia jej postanowienia oddalającego skargę.
+§ 2³. W przypadku złożenia przez osobę trzecią skargi na zajęcie, miesięczny termin do wniesienia powództwa, o którym mowa w art. 841 § 1, zaczyna biec dla tej osoby od dnia doręczenia jej postanowienia oddalającego skargę.
 
-§ 2. Tytuł wykonawczy wystawiony przeciwko osobie pozostającej w związku małżeńskim stanowi podstawę do zajęcia ruchomości wchodzącej w skład majątku wspólnego. Jeżeli zajęta ruchomość wchodzi w skład majątku wspólnego, dalsze czynności egzekucyjne dopuszczalne są na podstawie tytułu wykonawczego wystawionego przeciwko obojgu małżonkom.
+§ 2⁴. Tytuł wykonawczy wystawiony przeciwko osobie pozostającej w związku małżeńskim stanowi podstawę do zajęcia ruchomości wchodzącej w skład majątku wspólnego. Jeżeli zajęta ruchomość wchodzi w skład majątku wspólnego, dalsze czynności egzekucyjne dopuszczalne są na podstawie tytułu wykonawczego wystawionego przeciwko obojgu małżonkom.
 
 § 3. Nie należy zajmować więcej ruchomości ponad te, które są potrzebne do zaspokojenia należności i kosztów egzekucyjnych.
 
@@ -8964,13 +9079,13 @@ source: pdf
 
 § 1. Zajęte ruchomości komornik pozostawia pod dozorem osoby, u której je zajął. Jedynie z ważnych przyczyn komornik może, w każdym stanie postępowania, oddać zajęte ruchomości pod dozór innej osobie, nie wyłączając wierzyciela, choćby to było połączone z koniecznością ich przeniesienia. Osoba ta pełni obowiązki dozorcy. Komornik doręcza jej protokół zajęcia. Dozorcą nie może być komornik ani osoba przez niego zatrudniona, ich małżonkowie, dzieci, rodzice ani rodzeństwo. Komornik nie może nawet z ważnych przyczyn odebrać dozoru, jeżeli koszty przeniesienia lub przechowywania rzeczy byłyby niewspółmiernie wysokie w stosunku do jej wartości.
 
-§ 1. Odebranie dozoru następuje w drodze postanowienia, którego uzasadnienie zawiera w szczególności wskazanie przyczyn odebrania dozoru.
+§ 1¹. Odebranie dozoru następuje w drodze postanowienia, którego uzasadnienie zawiera w szczególności wskazanie przyczyn odebrania dozoru.
 
-§ 1. O odebraniu dozoru komornik niezwłocznie zawiadamia sąd właściwy ze względu na siedzibę kancelarii komornika, przesyłając odpis postanowienia, o którym mowa w § 1 , oraz nośnik zawierający nagranie z przebiegu czynności.
+§ 1². O odebraniu dozoru komornik niezwłocznie zawiadamia sąd właściwy ze względu na siedzibę kancelarii komornika, przesyłając odpis postanowienia, o którym mowa w § 1¹, oraz nośnik zawierający nagranie z przebiegu czynności.
 
-§ 1. W razie uchylenia postanowienia, o którym mowa w § 1 , sąd może obciążyć komornika kosztami związanymi z nieuzasadnionym odebraniem dozoru. W takim przypadku sumę wydatków i wysokość wynagrodzenia ustala postanowieniem sąd.
+§ 1³. W razie uchylenia postanowienia, o którym mowa w § 1¹, sąd może obciążyć komornika kosztami związanymi z nieuzasadnionym odebraniem dozoru. W takim przypadku sumę wydatków i wysokość wynagrodzenia ustala postanowieniem sąd.
 
-§ 1. W przypadkach uzasadniających odebranie dozoru, komornik może przejąć pod osobisty dozór drobne ruchomości należące do dłużnika. W takim przypadku przepisu art. 858 nie stosuje się. Zajęte przedmioty przechowywane są w kancelarii komornika. Na polecenie sądu albo zgodne wezwanie obu stron komornik obowiązany jest wydać ruchomości uprawnionemu.
+§ 1⁴. W przypadkach uzasadniających odebranie dozoru, komornik może przejąć pod osobisty dozór drobne ruchomości należące do dłużnika. W takim przypadku przepisu art. 858 nie stosuje się. Zajęte przedmioty przechowywane są w kancelarii komornika. Na polecenie sądu albo zgodne wezwanie obu stron komornik obowiązany jest wydać ruchomości uprawnionemu.
 
 § 2. Jeżeli właściwości zajętych ruchomości za tym przemawiają, komornik składa je do depozytu sądowego albo oddaje na przechowanie właściwej instytucji.
 
@@ -9035,7 +9150,7 @@ source: pdf
 
 **Art. 866².**
 
-§ 1. Do oszacowania zajętych przedmiotów o wartości historycznej lub artystycznej komornik wzywa biegłego. Przedmioty te mogą być sprzedane za pośrednictwem przedsiębiorstwa zajmującego się ich obrotem albo państwowemu muzeum, bibliotece, archiwum lub ośrodkowi badań i dokumentacji. Przepis art. 864 stosuje się odpowiednio.
+§ 1. Do oszacowania zajętych przedmiotów o wartości historycznej lub artystycznej komornik wzywa biegłego. Przedmioty te mogą być sprzedane za pośrednictwem przedsiębiorstwa zajmującego się ich obrotem albo państwowemu muzeum, bibliotece, archiwum lub ośrodkowi badań i dokumentacji. Przepis art. 864¹ stosuje się odpowiednio.
 
 § 2. Do oszacowania wyrobów ze złota i platyny komornik powołuje biegłego. Wyroby ze złota i platyny, z wyjątkiem przedmiotów użytkowych, oraz przedmioty ze złota lub platyny niezdatne do użytku komornik sprzedaje przedsiębiorstwu jubilerskiemu lub innemu zajmującemu się obrotem lub przerobem metali szlachetnych. Przepis art. 865 stosuje się odpowiednio.
 
@@ -9045,17 +9160,17 @@ source: pdf
 
 **Art. 867.**
 
-§ 1. Zajęte ruchomości, niesprzedane według przepisów poprzedzających, z wyłączeniem przypadku, o którym mowa w art. 866 , komornik sprzedaje w drodze licytacji publicznej.
+§ 1. Zajęte ruchomości, niesprzedane według przepisów poprzedzających, z wyłączeniem przypadku, o którym mowa w art. 866¹, komornik sprzedaje w drodze licytacji publicznej.
 
-§ 1. Obwieszczenie o licytacji zamieszcza się na tablicy ogłoszeń w budynku sądu rejonowego właściwego dla miejsca licytacji oraz na stronie internetowej Krajowej Rady Komorniczej. Jeżeli wartość ruchomości, objętych jednym obwieszczeniem o licytacji, została oszacowana na kwotę wyższą niż pięć tysięcy złotych, komornik może zamieścić obwieszczenie o licytacji także w dzienniku lub czasopiśmie poczytnym w danej miejscowości. Obwieszczenie o licytacji doręcza się stronom i dozorcy zajętych ruchomości.
+§ 1¹. Obwieszczenie o licytacji zamieszcza się na tablicy ogłoszeń w budynku sądu rejonowego właściwego dla miejsca licytacji oraz na stronie internetowej Krajowej Rady Komorniczej. Jeżeli wartość ruchomości, objętych jednym obwieszczeniem o licytacji, została oszacowana na kwotę wyższą niż pięć tysięcy złotych, komornik może zamieścić obwieszczenie o licytacji także w dzienniku lub czasopiśmie poczytnym w danej miejscowości. Obwieszczenie o licytacji doręcza się stronom i dozorcy zajętych ruchomości.
 
-§ 1. W obwieszczeniu o licytacji komornik określa czas, miejsce, przedmiot oraz warunki licytacji, sumę oszacowania i cenę wywołania oraz miejsce i czas, w których można oglądać ruchomości. Ponadto w obwieszczeniu o licytacji zamieszcza się wzmiankę, że prawa osób trzecich nie będą przeszkodą do przeprowadzenia licytacji i przybicia na rzecz nabywcy bez zastrzeżeń, jeżeli osoby te przed rozpoczęciem przetargu nie złożą dowodu, że wniosły powództwo o zwolnienie ruchomości od egzekucji i uzyskały w tym zakresie orzeczenie wstrzymujące egzekucję.
+§ 1². W obwieszczeniu o licytacji komornik określa czas, miejsce, przedmiot oraz warunki licytacji, sumę oszacowania i cenę wywołania oraz miejsce i czas, w których można oglądać ruchomości. Ponadto w obwieszczeniu o licytacji zamieszcza się wzmiankę, że prawa osób trzecich nie będą przeszkodą do przeprowadzenia licytacji i przybicia na rzecz nabywcy bez zastrzeżeń, jeżeli osoby te przed rozpoczęciem przetargu nie złożą dowodu, że wniosły powództwo o zwolnienie ruchomości od egzekucji i uzyskały w tym zakresie orzeczenie wstrzymujące egzekucję.
 
-§ 1. Jeżeli na licytację została wystawiona znaczna liczba ruchomości, w obwieszczeniu o licytacji wystarczy ogólnie podać ich rodzaj, liczbę i łączną sumę oszacowania, a ponadto wskazać rodzaj, sumę oszacowania i cenę wywołania przedmiotów o większej wartości.
+§ 1³. Jeżeli na licytację została wystawiona znaczna liczba ruchomości, w obwieszczeniu o licytacji wystarczy ogólnie podać ich rodzaj, liczbę i łączną sumę oszacowania, a ponadto wskazać rodzaj, sumę oszacowania i cenę wywołania przedmiotów o większej wartości.
 
-§ 1. W razie możliwości ogłasza się jedno obwieszczenie o licytacjach ruchomości, choćby należały one do różnych dłużników i różne były terminy licytacji. Koszty ogłoszenia rozkłada się pomiędzy poszczególne sprawy proporcjonalnie do sum oszacowania ruchomości.
+§ 1⁴. W razie możliwości ogłasza się jedno obwieszczenie o licytacjach ruchomości, choćby należały one do różnych dłużników i różne były terminy licytacji. Koszty ogłoszenia rozkłada się pomiędzy poszczególne sprawy proporcjonalnie do sum oszacowania ruchomości.
 
-§ 1. Podmiot obowiązany do udostępnienia obwieszczenia usuwa je niezwłocznie po upływie wskazanego w obwieszczeniu terminu licytacji.
+§ 1⁵. Podmiot obowiązany do udostępnienia obwieszczenia usuwa je niezwłocznie po upływie wskazanego w obwieszczeniu terminu licytacji.
 
 § 2. Cena wywołania w pierwszym terminie licytacji publicznej wynosi trzy czwarte wartości szacunkowej. Jeżeli licytacja w pierwszym terminie nie dojdzie do skutku, zajęte ruchomości mogą być sprzedane w drugim terminie licytacyjnym. Cena wywołania w drugim terminie licytacyjnym wynosi połowę wartości szacunkowej. Sprzedaż licytacyjna nie może nastąpić za cenę niższą od ceny wywołania.
 
@@ -9151,7 +9266,7 @@ source: pdf
 
 § 1. Komornik dokonuje sprzedaży w drodze licytacji elektronicznej na wniosek wierzyciela złożony po dokonaniu zajęcia. Jeżeli ruchomość została zajęta na zaspokojenie kilku wierzytelności dochodzonych w różnych postępowaniach, sprzedaży ruchomości w drodze licytacji elektronicznej dokonuje się, jeżeli zażądał tego którykolwiek z wierzycieli.
 
-§ 2. W razie złożenia wniosku komornik oddaje zajęte ruchomości, co do których zajęcie uprawomocniło się, pod dozór innej osobie niż dłużnik, chyba że dłużnik daje rękojmię należytego sprawowania dozoru albo dozór taki został już ustanowiony, albo ruchomość została złożona do depozytu sądowego lub oddana na przechowanie właściwej instytucji. Przepisu art. 855 § 1 nie stosuje się. W przypadku odebrania dozoru, początek licytacji nie może przypadać wcześniej niż po upływie dwóch tygodni od dnia odebrania dozoru.
+§ 2. W razie złożenia wniosku komornik oddaje zajęte ruchomości, co do których zajęcie uprawomocniło się, pod dozór innej osobie niż dłużnik, chyba że dłużnik daje rękojmię należytego sprawowania dozoru albo dozór taki został już ustanowiony, albo ruchomość została złożona do depozytu sądowego lub oddana na przechowanie właściwej instytucji. Przepisu art. 855 § 1² nie stosuje się. W przypadku odebrania dozoru, początek licytacji nie może przypadać wcześniej niż po upływie dwóch tygodni od dnia odebrania dozoru.
 
 **Art. 879³.** Wniosek o dokonanie sprzedaży w drodze licytacji elektronicznej składa się przed wyznaczeniem terminu licytacji lub wraz z wnioskiem o wyznaczenie drugiej licytacji.
 
@@ -9159,19 +9274,19 @@ source: pdf
 
 § 1. Sprzedaż w drodze licytacji elektronicznej jest dokonywana za pośrednictwem systemu teleinformatycznego.
 
-§ 2. Obwieszczenie o sprzedaży ruchomości w drodze licytacji elektronicznej zamieszcza się na stronie internetowej Krajowej Rady Komorniczej co najmniej tydzień przed terminem licytacji, a w przypadku rzeczy określonych w art. 864 § 2 w terminie 3 dni przed terminem licytacji. Przepisów art. 867 § 1 i 1 nie stosuje się.
+§ 2. Obwieszczenie o sprzedaży ruchomości w drodze licytacji elektronicznej zamieszcza się na stronie internetowej Krajowej Rady Komorniczej co najmniej tydzień przed terminem licytacji, a w przypadku rzeczy określonych w art. 864 § 2 w terminie 3 dni przed terminem licytacji. Przepisów art. 867 § 1¹ i 1² nie stosuje się.
 
-§ 3. W obwieszczeniu o sprzedaży ruchomości w drodze licytacji elektronicznej wskazuje się przedmiot oraz warunki licytacji, sumę oszacowania i cenę wywołania oraz miejsce i czas, w których można oglądać ruchomość, a ponadto zdjęcie lub zdjęcia ruchomości podlegającej sprzedaży, informację o chwili rozpoczęcia i o chwili zakończenia licytacji oraz informację o tym, że warunkiem udziału w licytacji jest złożenie rękojmi. W obwieszczeniu o licytacji elektronicznej zamieszcza się wzmiankę, że prawa osób trzecich nie będą przeszkodą do przeprowadzenia licytacji i przybicia na rzecz nabywcy bez zastrzeżeń, jeżeli osoby te przed rozpoczęciem przetargu nie złożą dowodu, że wniosły powództwo o zwolnienie ruchomości od egzekucji i uzyskały w tym zakresie orzeczenie wstrzymujące egzekucję. W obwieszczeniu o licytacji elektronicznej komornik poucza o treści art. 879 , art. 879 § 1 i 2 , art. 879 § 3 i art. 879 .
+§ 3. W obwieszczeniu o sprzedaży ruchomości w drodze licytacji elektronicznej wskazuje się przedmiot oraz warunki licytacji, sumę oszacowania i cenę wywołania oraz miejsce i czas, w których można oglądać ruchomość, a ponadto zdjęcie lub zdjęcia ruchomości podlegającej sprzedaży, informację o chwili rozpoczęcia i o chwili zakończenia licytacji oraz informację o tym, że warunkiem udziału w licytacji jest złożenie rękojmi. W obwieszczeniu o licytacji elektronicznej zamieszcza się wzmiankę, że prawa osób trzecich nie będą przeszkodą do przeprowadzenia licytacji i przybicia na rzecz nabywcy bez zastrzeżeń, jeżeli osoby te przed rozpoczęciem przetargu nie złożą dowodu, że wniosły powództwo o zwolnienie ruchomości od egzekucji i uzyskały w tym zakresie orzeczenie wstrzymujące egzekucję. W obwieszczeniu o licytacji elektronicznej komornik poucza o treści art. 879⁵, art. 879⁶ § 1 i 2¹, art. 879⁷ § 3 i art. 879⁹.
 
 § 4. (uchylony)
 
 § 5. Krajowa Rada Komornicza usuwa obwieszczenie o sprzedaży ruchomości w drodze licytacji elektronicznej z upływem dnia zakończenia przetargu.
 
-§ 6. Doręczając dłużnikowi i wierzycielowi obwieszczenie o licytacji komornik poucza o treści art. 879 § 1 i 3.
+§ 6. Doręczając dłużnikowi i wierzycielowi obwieszczenie o licytacji komornik poucza o treści art. 879⁷ § 1 i 3.
 
 **Art. 879⁵.**
 
-§ 1. Rękojmię należy złożyć na rachunek bankowy komornika najpóźniej na 2 dni robocze przed rozpoczęciem przetargu. Za datę złożenia rękojmi przyjmuje się dzień uznania rachunku bankowego komornika. Przepisu art. 867 § 4 nie stosuje się.
+§ 1. Rękojmię należy złożyć na rachunek bankowy komornika najpóźniej na 2 dni robocze przed rozpoczęciem przetargu. Za datę złożenia rękojmi przyjmuje się dzień uznania rachunku bankowego komornika. Przepisu art. 867¹ § 4 nie stosuje się.
 
 § 2. Przed przystąpieniem do licytacji licytant obowiązany jest do podania w systemie teleinformatycznym danych niezbędnych do wydania postanowienia o przybiciu: numeru PESEL, numeru dokumentu stwierdzającego tożsamość i oświadczenia, czy pozostaje w związku małżeńskim, a jeżeli tak, czy ruchomość zamierza nabyć do majątku wspólnego czy osobistego, oraz do wskazania, czy licytuje we własnym imieniu czy jako pełnomocnik innej osoby, a także innych danych, jeżeli potrzeba ich podania wynika z przepisów odrębnych ustaw. Jeżeli licytant bierze udział w licytacji jako pełnomocnik innej osoby, powinien zgłosić ten fakt najpóźniej na 5 dni przed terminem licytacji.
 
@@ -9187,7 +9302,7 @@ source: pdf
 
 § 2. Komornik wyznacza licytację elektroniczną w taki sposób, aby zarówno termin rozpoczęcia, jak i zakończenia przetargu przypadał pomiędzy godziną 9.00 a 14.00 w dni robocze. Czas trwania przetargu wynosi 7 dni. W przypadku ruchomości wymienionych w art. 864 § 2 czas trwania przetargu można skrócić do co najmniej dwóch dni, z zachowaniem warunków, o których mowa w zdaniu pierwszym.
 
-§ 2. Jeżeli w ciągu 5 minut przed planowanym terminem zakończenia przetargu zgłoszono postąpienie, termin ten ulega odroczeniu o 5 minut. Jeżeli w dodatkowym czasie zgłoszono dalsze postąpienie, termin zakończenia przetargu podlega każdorazowo odroczeniu o kolejne 5 minut, aż do momentu gdy ustaną postąpienia.
+§ 2¹. Jeżeli w ciągu 5 minut przed planowanym terminem zakończenia przetargu zgłoszono postąpienie, termin ten ulega odroczeniu o 5 minut. Jeżeli w dodatkowym czasie zgłoszono dalsze postąpienie, termin zakończenia przetargu podlega każdorazowo odroczeniu o kolejne 5 minut, aż do momentu gdy ustaną postąpienia.
 
 § 3. Komornik natychmiast po zakończeniu licytacji elektronicznej udziela przybicia osobie ofiarującej najwyższą cenę w chwili zakończenia licytacji elektronicznej. Jeżeli jednak do udzielenia przybicia niezbędne jest przedłożenie oryginału pełnomocnictwa do udziału w przetargu, przybicie następuje niezwłocznie po jego złożeniu, o czym należy poinformować uczestników przetargu przez obwieszczenie w systemie teleinformatycznym. Przybicie jest udzielane w systemie teleinformatycznym.
 
@@ -9203,17 +9318,17 @@ source: pdf
 
 § 4. W razie nieuwzględnienia skargi komornik niezwłocznie po jej wniesieniu przekazuje sądowi poświadczony przez siebie odpis skargi, wraz z protokołem z przebiegu przetargu lub innymi dokumentami niezbędnymi do jej rozpoznania.
 
-**Art. 879⁸.** W razie wniesienia skargi, o której mowa w art. 879 § 2 lub 3, termin dla nabywcy do zrzeczenia się nabycia ruchomości wynosi miesiąc od dnia zakończenia przetargu. Zrzeczenie dokonywane jest wyłącznie za pośrednictwem systemu teleinformatycznego.
+**Art. 879⁸.** W razie wniesienia skargi, o której mowa w art. 879⁷ § 2 lub 3, termin dla nabywcy do zrzeczenia się nabycia ruchomości wynosi miesiąc od dnia zakończenia przetargu. Zrzeczenie dokonywane jest wyłącznie za pośrednictwem systemu teleinformatycznego.
 
 **Art. 879⁹.** Nabywca jest obowiązany zapłacić cenę nabycia w dniu następnym po doręczeniu zawiadomienia o przybiciu w godzinach urzędowania kancelarii komorniczej lub na rachunek bankowy komornika do godziny osiemnastej dnia następnego. Jeżeli ten dzień przypada w sobotę lub dzień ustawowo wolny od pracy, cenę uiszcza się w następnym dniu po dniu albo dniach wolnych od pracy. Za datę zapłaty ceny nabycia przyjmuje się dzień uznania rachunku bankowego komornika.
 
 **Art. 879¹⁰.**
 
-§ 1. W przypadkach, o których mowa w art. 865 § 1, art. 866 oraz art. 866 § 1 i 2, wybór przedsiębiorcy lub przedsiębiorstwa może być dokonany na wniosek wierzyciela złożony za pośrednictwem systemu teleinformatycznego.
+§ 1. W przypadkach, o których mowa w art. 865 § 1, art. 866¹ oraz art. 866² § 1 i 2, wybór przedsiębiorcy lub przedsiębiorstwa może być dokonany na wniosek wierzyciela złożony za pośrednictwem systemu teleinformatycznego.
 
-§ 2. Komornik może sprzedać ruchomości, o których mowa w art. 864 § 2, oraz dokonać wyboru osoby, której sprzeda ruchomość, w trybie określonym w art. 864 , za pośrednictwem systemu teleinformatycznego.
+§ 2. Komornik może sprzedać ruchomości, o których mowa w art. 864 § 2, oraz dokonać wyboru osoby, której sprzeda ruchomość, w trybie określonym w art. 864¹, za pośrednictwem systemu teleinformatycznego.
 
-**Art. 879¹¹.** Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przeprowadzenia licytacji elektronicznej oraz sposób wykorzystania systemu teleinformatycznego obsługującego licytację elektroniczną do czynności, o których mowa w art. 879 , mając na względzie zapewnienie ochrony praw osób uczestniczących w licytacji, sprawność postępowania, skuteczność egzekucji, zapewnienie bezpieczeństwa posługiwania się dokumentami w postaci elektronicznej oraz dostępność systemu teleinformatycznego.
+**Art. 879¹¹.** Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób przeprowadzenia licytacji elektronicznej oraz sposób wykorzystania systemu teleinformatycznego obsługującego licytację elektroniczną do czynności, o których mowa w art. 879¹⁰, mając na względzie zapewnienie ochrony praw osób uczestniczących w licytacji, sprawność postępowania, skuteczność egzekucji, zapewnienie bezpieczeństwa posługiwania się dokumentami w postaci elektronicznej oraz dostępność systemu teleinformatycznego.
 
 #### DZIAŁ II Egzekucja z wynagrodzenia za pracę
 
@@ -9225,7 +9340,7 @@ source: pdf
 
 § 2. Komornik zawiadamia dłużnika, że do wysokości egzekwowanego świadczenia i aż do pełnego pokrycia długu nie wolno mu odbierać wynagrodzenia poza częścią wolną od zajęcia ani rozporządzać nim w żaden inny sposób. Dotyczy to w szczególności periodycznego wynagrodzenia za pracę i wynagrodzenia za prace zlecone oraz nagród i premii przysługujących dłużnikowi za okres jego zatrudnienia, jak również związanego ze stosunkiem pracy zysku lub udziału w funduszu zakładowym oraz wszelkich innych funduszach, pozostających w związku ze stosunkiem pracy.
 
-§ 2. Jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 , komornik zawiadamia pracodawcę o charakterze egzekwowanych świadczeń.
+§ 2¹. Jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹, komornik zawiadamia pracodawcę o charakterze egzekwowanych świadczeń.
 
 § 3. Komornik wzywa pracodawcę, aby w granicach określonych w paragrafie drugim nie wypłacał dłużnikowi poza częścią wolną od zajęcia żadnego wynagrodzenia, lecz:
 
@@ -9248,7 +9363,7 @@ source: pdf
 
 § 1. W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy wynagrodzenie nie wystarcza na pokrycie wszystkich egzekwowanych należności, pracodawca dokonuje wypłat na rzecz sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, oraz niezwłocznie zawiadamia o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, o czym komornik poucza pracodawcę, dokonując zajęcia.
 
-§ 2. W razie zbiegu egzekucji administracyjnej i sądowej świadczeń, o których mowa w art. 773 § 2 , w przypadku gdy wynagrodzenie nie wystarcza na pokrycie wszystkich egzekwowanych należności, pracodawca dokonuje wypłat na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
+§ 2. W razie zbiegu egzekucji administracyjnej i sądowej świadczeń, o których mowa w art. 773 § 2¹, w przypadku gdy wynagrodzenie nie wystarcza na pokrycie wszystkich egzekwowanych należności, pracodawca dokonuje wypłat na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
 
 **Art. 883.**
 
@@ -9301,11 +9416,11 @@ source: pdf
 - **1)** przesyła do banku, w którym dłużnik posiada rachunek, zawiadomienie o zajęciu wierzytelności pieniężnej dłużnika pochodzącej z rachunku bankowego do wysokości należności będącej przedmiotem egzekucji wraz z kosztami egzekucyjnymi i wzywa bank, aby nie dokonywał wypłat z rachunku bez zgody komornika do wysokości zajętej wierzytelności albo zawiadomił komornika w terminie siedmiu dni o przeszkodzie do przekazania zajętej kwoty; zawiadomienie jest skuteczne także w przypadku niewskazania rachunku bankowego;
 - **2)** zawiadamia dłużnika o zajęciu jego wierzytelności z rachunku bankowego, doręczając mu odpis zawiadomienia skierowanego do banku, o zakazie wypłat z rachunku bankowego.
 
-§ 1. Jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 , komornik zawiadamia bank o charakterze egzekwowanych świadczeń.
+§ 1¹. Jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹, komornik zawiadamia bank o charakterze egzekwowanych świadczeń.
 
 § 2. Równocześnie komornik przesyła wierzycielowi odpis zawiadomienia przesłanego do banku.
 
-§ 3. Jeżeli wierzytelność z rachunku bankowego zajęta została w dwu lub więcej postępowaniach egzekucyjnych, a znajdująca się na rachunku kwota nie wystarcza na zaspokojenie wszystkich wierzycieli, bank wstrzymuje się z wypłatą zajętych kwot, powiadamiając o tym komorników prowadzących egzekucję. Zajęte wierzytelności bank wypłaca, po przekazaniu wszystkich spraw w trybie art. 773 , komornikowi, który prowadzi dalszą egzekucję.
+§ 3. Jeżeli wierzytelność z rachunku bankowego zajęta została w dwu lub więcej postępowaniach egzekucyjnych, a znajdująca się na rachunku kwota nie wystarcza na zaspokojenie wszystkich wierzycieli, bank wstrzymuje się z wypłatą zajętych kwot, powiadamiając o tym komorników prowadzących egzekucję. Zajęte wierzytelności bank wypłaca, po przekazaniu wszystkich spraw w trybie art. 773¹, komornikowi, który prowadzi dalszą egzekucję.
 
 **Art. 889¹.**
 
@@ -9322,15 +9437,17 @@ source: pdf
 - **1)** których nie było na rachunku bankowym w chwili jego zajęcia, a zostały wpłacone na ten rachunek po dokonaniu zajęcia;
 - **2)** które zostały wpłacone na inny rachunek, otwarty po dokonaniu zajęcia.
 
-§ 1. Zajęcie wierzytelności z rachunku bankowego nie obejmuje kwot pochodzących ze świadczeń, dodatków i zasiłków, o których mowa w art. 833 § 6, oraz świadczeń, dodatków i innych kwot, o których mowa w art. 31 ust. 1, art. 80 ust. 1 i 1a , art. 81, art. 83 ust. 1 i 4, art. 84 pkt 2 i 3 i art. 140 ust. 1 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, a także świadczenia dobry start oraz środków finansowych na utrzymanie lokalu mieszkalnego w budynku wielorodzinnym lub domu jednorodzinnego, o których mowa w art. 83 ust. 2 i art. 84 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, a także świadczenia dobry start w części przysługującej na umieszczone w rodzinie zastępczej lub rodzinnym domu dziecka dzieci i osoby, które osiągnęły pełnoletność, przebywając w pieczy zastępczej.
+§ 1¹. Zajęcie wierzytelności z rachunku bankowego nie obejmuje kwot pochodzących ze świadczeń, dodatków i zasiłków, o których mowa w art. 833 § 6, oraz świadczeń, dodatków i innych kwot, o których mowa w art. 31 ust. 1, art. 80 ust. 1 i 1a , art. 81, art. 83 ust. 1 i 4, art. 84 pkt 2 i 3 i art. 140 ust. 1 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, a także świadczenia dobry start oraz środków finansowych na utrzymanie lokalu mieszkalnego w budynku wielorodzinnym lub domu jednorodzinnego, o których mowa w art. 83 ust. 2 i art. 84 pkt 1 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, a także świadczenia dobry start w części przysługującej na umieszczone w rodzinie zastępczej lub rodzinnym domu dziecka dzieci i osoby, które osiągnęły pełnoletność, przebywając w pieczy zastępczej.
 
-§ 1. (uchylony) § 1 . (uchylony)
+§ 1². (uchylony)
+
+§ 1³. (uchylony)
 
 § 2. Wynikający z zajęcia wierzytelności z rachunku bankowego zakaz wypłat z tego rachunku nie dotyczy bieżących wypłat na wynagrodzenie za pracę wraz z podatkami i innymi ciężarami ustawowymi oraz na zasądzone alimenty i renty o charakterze alimentacyjnym zasądzone tytułem odszkodowania – do wysokości przeciętnego wynagrodzenia z poprzedniego kwartału ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 20 pkt 2 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych. Wypłata na wynagrodzenie za pracę następuje po złożeniu komornikowi odpisu listy płac lub innego wiarygodnego dowodu, a wypłata na alimenty i renty alimentacyjne – tytułu wykonawczego stwierdzającego obowiązek dłużnika do płacenia alimentów lub renty.
 
-§ 2. Bank dokonuje wypłat, o których mowa w § 2, na podstawie zezwolenia komornika. Wypłaty na alimenty i renty alimentacyjne następują do rąk uprawnionego do tych świadczeń.
+§ 2¹. Bank dokonuje wypłat, o których mowa w § 2, na podstawie zezwolenia komornika. Wypłaty na alimenty i renty alimentacyjne następują do rąk uprawnionego do tych świadczeń.
 
-§ 2. (uchylony)
+§ 2². (uchylony)
 
 § 3. (uchylony)
 
@@ -9348,7 +9465,7 @@ source: pdf
 
 § 1. W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy kwoty znajdujące się na rachunku bankowym nie wystarczają na pokrycie wszystkich egzekwowanych należności, bank dokonuje wypłat z tego rachunku na rzecz sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, oraz niezwłocznie zawiadamia o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, o czym komornik poucza bank, dokonując zajęcia.
 
-§ 2. W razie zbiegu egzekucji administracyjnej i sądowej świadczeń, o których mowa w art. 773 § 2 , w przypadku gdy kwoty znajdujące się na rachunku bankowym nie wystarczają na pokrycie wszystkich egzekwowanych należności, bank dokonuje wypłat z tego rachunku na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
+§ 2. W razie zbiegu egzekucji administracyjnej i sądowej świadczeń, o których mowa w art. 773 § 2¹, w przypadku gdy kwoty znajdujące się na rachunku bankowym nie wystarczają na pokrycie wszystkich egzekwowanych należności, bank dokonuje wypłat z tego rachunku na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
 
 **Art. 891¹.**
 
@@ -9380,9 +9497,9 @@ source: pdf
 
 § 4. Komornik doręcza niezwłocznie zawiadomienie o zajęciu rachunku bankowego, na który wystawiono dowód imienny, wierzycielowi.
 
-§ 4. W terminie dwóch tygodni od daty doręczenia zawiadomienia o zajęciu rachunku bankowego, na który wystawiono dowód imienny, wierzyciel występuje do sądu z wnioskiem o umorzenie książeczki oszczędnościowej dłużnika i zawiadamia o tym niezwłocznie właściwy oddział banku, doręczając mu odpis złożonego do sądu wniosku o umorzenie książeczki oszczędnościowej. W razie niedoręczenia odpisu, o którym mowa w zdaniu poprzedzającym, w terminie miesiąca od daty zajęcia rachunku bankowego, na który wystawiono dowód imienny, właściwy oddział banku odwołuje wstrzymanie wypłat z tego rachunku, o czym zawiadamia właściciela książeczki oszczędnościowej.
+§ 4¹. W terminie dwóch tygodni od daty doręczenia zawiadomienia o zajęciu rachunku bankowego, na który wystawiono dowód imienny, wierzyciel występuje do sądu z wnioskiem o umorzenie książeczki oszczędnościowej dłużnika i zawiadamia o tym niezwłocznie właściwy oddział banku, doręczając mu odpis złożonego do sądu wniosku o umorzenie książeczki oszczędnościowej. W razie niedoręczenia odpisu, o którym mowa w zdaniu poprzedzającym, w terminie miesiąca od daty zajęcia rachunku bankowego, na który wystawiono dowód imienny, właściwy oddział banku odwołuje wstrzymanie wypłat z tego rachunku, o czym zawiadamia właściciela książeczki oszczędnościowej.
 
-§ 4. W zawiadomieniu, o którym mowa w § 4, poucza się wierzyciela o treści § 4 .
+§ 4². W zawiadomieniu, o którym mowa w § 4, poucza się wierzyciela o treści § 4¹.
 
 § 5. Minister właściwy do spraw finansów publicznych w porozumieniu z ministrem właściwym do spraw łączności oraz Ministrem Sprawiedliwości określi, w drodze rozporządzenia, tryb zawiadamiania placówek banków, placówek pocztowych w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe i innych placówek, uwzględniając dane zawarte w zawiadomieniu, mając na względzie sprawne prowadzenie egzekucji.
 
@@ -9394,7 +9511,7 @@ source: pdf
 
 **Art. 893²a.** Komornik doręcza pisma bankowi za pośrednictwem systemu teleinformatycznego obsługującego zajęcie wierzytelności z rachunku bankowego, a bank wnosi pisma do komornika wyłącznie za pośrednictwem tego systemu.
 
-**Art. 893³.** Przepisy art. 893 i 893 stosuje się odpowiednio w wypadku niemożności odebrania innego dokumentu, z którego posiadaniem jest związana wierzytelność na rachunku bankowym.
+**Art. 893³.** Przepisy art. 893¹ i 893² stosuje się odpowiednio w wypadku niemożności odebrania innego dokumentu, z którego posiadaniem jest związana wierzytelność na rachunku bankowym.
 
 **Art. 893⁴.** Przepisy niniejszego działu stosuje się odpowiednio do egzekucji z rachunków prowadzonych przez spółdzielcze kasy oszczędnościowo-kredytowe.
 
@@ -9414,11 +9531,12 @@ source: pdf
 
 § 1. Do egzekucji z wierzytelności komornik przystępuje przez jej zajęcie. W celu zajęcia komornik:
 
-- **1)** zawiadomi dłużnika, że nie wolno mu odbierać żadnego świadczenia ani rozporządzać zajętą wierzytelnością i ustanowionym dla niej zabezpieczeniem; 1 ) zawiadomi dłużnika wierzytelności o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 ;
+- **1)** zawiadomi dłużnika, że nie wolno mu odbierać żadnego świadczenia ani rozporządzać zajętą wierzytelnością i ustanowionym dla niej zabezpieczeniem;
+- **1¹)** zawiadomi dłużnika wierzytelności o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹;
 - **2)** wezwie dłużnika wierzytelności, aby należnego od niego świadczenia nie uiszczał dłużnikowi, lecz złożył je komornikowi lub na rachunek depozytowy Ministra Finansów;
 - **3)** wezwie dłużnika wierzytelności, aby w razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy świadczenie nie wystarcza na pokrycie wszystkich egzekwowanych należności, uiszczał je na rzecz:
     - **a)** sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, albo
-    - **b)** sądowego organu egzekucyjnego – jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 – oraz niezwłocznie zawiadomił o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, a w przypadku, o którym mowa w art. 773 § 2 – także na charakter egzekwowanych świadczeń.
+    - **b)** sądowego organu egzekucyjnego – jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹ – oraz niezwłocznie zawiadomił o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, a w przypadku, o którym mowa w art. 773 § 2¹ – także na charakter egzekwowanych świadczeń.
 
 § 2. Jednocześnie z zajęciem wierzytelności komornik wezwie jej dłużnika, aby w ciągu tygodnia złożył oświadczenie:
 
@@ -9453,11 +9571,11 @@ source: pdf
 
 § 3. Od dłużnika zajętej wierzytelności związanej z posiadaniem dokumentu komornik zażąda zapłaty poszukiwanej sumy, a jeżeli wierzytelność wymagalna jest po wypowiedzeniu, dokona jej wypowiedzenia. Na wniosek wierzyciela, dłużnika albo z urzędu, komornik dokona również czynności zachowawczych, jeżeli zajdzie tego potrzeba.
 
-§ 4. Zajęte papiery wartościowe niezapisane na rachunku papierów wartościowych komornik może sprzedać za pośrednictwem firmy inwestycyjnej w rozumieniu przepisów, o których mowa w art. 752 . Sprzedaż w tym trybie może nastąpić w okresie miesiąca od dnia zajęcia. Za zgodą dłużnika sprzedaż może nastąpić także po tym terminie. Do ustalenia ceny sprzedaży należy powołać biegłego. Na wniosek dłużnika sprzedaż może nastąpić po cenie przez niego wskazanej.
+§ 4. Zajęte papiery wartościowe niezapisane na rachunku papierów wartościowych komornik może sprzedać za pośrednictwem firmy inwestycyjnej w rozumieniu przepisów, o których mowa w art. 752¹. Sprzedaż w tym trybie może nastąpić w okresie miesiąca od dnia zajęcia. Za zgodą dłużnika sprzedaż może nastąpić także po tym terminie. Do ustalenia ceny sprzedaży należy powołać biegłego. Na wniosek dłużnika sprzedaż może nastąpić po cenie przez niego wskazanej.
 
 § 5. Jeżeli zobowiązany z weksla nie zapłaci poszukiwanej sumy, komornik sprzeda weksel. Dokonany przez komornika indos wywiera skutki indosu wpisanego przez zobowiązanego. Jeżeli na wekslu zostały umieszczone wyrazy „nie na zlecenie” lub inne zastrzeżone równoważnie, komornik może przenieść weksel na nabywcę tylko w formie i ze skutkiem przewidzianym w przepisach o przelewie wierzytelności.
 
-§ 6. Do zbycia weksli przepisy art. 904 stosuje się odpowiednio.
+§ 6. Do zbycia weksli przepisy art. 904¹ stosuje się odpowiednio.
 
 **Art. 902.** Do skutków zajęcia stosuje się odpowiednio art. 885, 887 i 888, a do skutków niezastosowania się do wezwań komornika oraz do obowiązków wynikających z zajęcia – art. 886.
 
@@ -9467,17 +9585,17 @@ source: pdf
 
 § 1. Zajęcie nadpłaty i zwrotu podatku obejmuje wszelkie wierzytelności z tytułu nadpłaty lub zwrotu podatku istniejące w chwili zajęcia oraz powstałe po zajęciu. Przepisu art. 896 § 2 nie stosuje się.
 
-§ 1. Zajęcie nadpłaty i zwrotu podatku skierowane do naczelnika urzędu skarbowego nie wywołuje skutku, jeżeli dotyczy dłużnika, który nie jest zaewidencjonowany w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników.
+§ 1¹. Zajęcie nadpłaty i zwrotu podatku skierowane do naczelnika urzędu skarbowego nie wywołuje skutku, jeżeli dotyczy dłużnika, który nie jest zaewidencjonowany w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników.
 
-§ 1. Zajęcie nadpłaty i zwrotu podatku skierowane do naczelnika urzędu skarbowego jest skuteczne wobec pozostałych naczelników urzędów skarbowych.
+§ 1². Zajęcie nadpłaty i zwrotu podatku skierowane do naczelnika urzędu skarbowego jest skuteczne wobec pozostałych naczelników urzędów skarbowych.
 
 § 2. Dłużnik wierzytelności z tytułu nadpłaty lub zwrotu podatku zawiadamia sądowy organ egzekucyjny o braku swojej właściwości, jeżeli nie jest dłużnikiem wierzytelności. Zdania pierwszego nie stosuje się do naczelnika urzędu skarbowego.
 
-§ 2. Do zbiegu egzekucji do wierzytelności z tytułu zajęcia nadpłaty lub zwrotu podatku dochodzi z chwilą zaistnienia podstaw do zwrotu nadpłaty lub zwrotu podatku. W takim przypadku dłużnik zajętej wierzytelności zawiadamia organy egzekucyjne o zbiegu egzekucji i o dacie dokonania uczestniczących w zbiegu zajęć, z jednoczesnym przekazaniem właściwemu organowi egzekucyjnemu środków pieniężnych. W przypadku zbiegu egzekucji przepisów art. 773 § 6 i 8 nie stosuje się.
+§ 2¹. Do zbiegu egzekucji do wierzytelności z tytułu zajęcia nadpłaty lub zwrotu podatku dochodzi z chwilą zaistnienia podstaw do zwrotu nadpłaty lub zwrotu podatku. W takim przypadku dłużnik zajętej wierzytelności zawiadamia organy egzekucyjne o zbiegu egzekucji i o dacie dokonania uczestniczących w zbiegu zajęć, z jednoczesnym przekazaniem właściwemu organowi egzekucyjnemu środków pieniężnych. W przypadku zbiegu egzekucji przepisów art. 773 § 6 i 8 nie stosuje się.
 
-§ 2. Przepisów art. 773–773 i art. 774 nie stosuje się, jeżeli dokonane zajęcie dotyczy wierzytelności z tytułu nadpłaty lub zwrotu podatku w wysokości nie wyższej niż 100 zł. Dłużnik wierzytelności przekazuje środki pieniężne organowi egzekucyjnemu, który jako pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – organowi egzekucyjnemu, który dokonał zajęcia na poczet należności w wyższej kwocie.
+§ 2². Przepisów art. 773–773² i art. 774 nie stosuje się, jeżeli dokonane zajęcie dotyczy wierzytelności z tytułu nadpłaty lub zwrotu podatku w wysokości nie wyższej niż 100 zł. Dłużnik wierzytelności przekazuje środki pieniężne organowi egzekucyjnemu, który jako pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – organowi egzekucyjnemu, który dokonał zajęcia na poczet należności w wyższej kwocie.
 
-§ 2. Jeżeli po przekazaniu, o którym mowa w § 2 , pozostały środki pieniężne, dłużnik wierzytelności przekazuje je, aż do całkowitego rozliczenia wierzytelności z tytułu nadpłaty lub zwrotu podatku, organowi egzekucyjnemu, który jako kolejny dokonał zajęcia nadpłaty i zwrotu podatku, a w razie niemożności ustalenia kolejności – organowi, który dokonał zajęcia na poczet należności w wyższej kwocie.
+§ 2³. Jeżeli po przekazaniu, o którym mowa w § 2², pozostały środki pieniężne, dłużnik wierzytelności przekazuje je, aż do całkowitego rozliczenia wierzytelności z tytułu nadpłaty lub zwrotu podatku, organowi egzekucyjnemu, który jako kolejny dokonał zajęcia nadpłaty i zwrotu podatku, a w razie niemożności ustalenia kolejności – organowi, który dokonał zajęcia na poczet należności w wyższej kwocie.
 
 § 3. Zawiadomienie o zajęciu nadpłaty i zwrotu podatku oraz inne związane z dokonanym zajęciem dokumenty doręcza się dłużnikowi zajętej wierzytelności przy wykorzystaniu systemu teleinformatycznego albo z użyciem środków komunikacji elektronicznej, w sposób określony w przepisach wydanych na podstawie art. 67 § 2c ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji. Doręczenia pomiędzy komornikiem a naczelnikiem urzędu skarbowego dokonywane są za pośrednictwem konta w e-Urzędzie Skarbowym.
 
@@ -9533,11 +9651,12 @@ source: pdf
 
 § 1. Do egzekucji z praw majątkowych komornik przystąpi przez zajęcie prawa. W tym celu komornik:
 
-- **1)** zawiadomi dłużnika, że nie wolno mu rozporządzać, obciążać ani realizować zajętego prawa, jak również nie wolno mu pobierać żadnego świadczenia przysługującego z zajętego prawa; 1 ) zawiadomi osobę, która z zajętego prawa jest obciążona obowiązkiem względem dłużnika, o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 ;
+- **1)** zawiadomi dłużnika, że nie wolno mu rozporządzać, obciążać ani realizować zajętego prawa, jak również nie wolno mu pobierać żadnego świadczenia przysługującego z zajętego prawa;
+- **1¹)** zawiadomi osobę, która z zajętego prawa jest obciążona obowiązkiem względem dłużnika, o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹;
 - **2)** zawiadomi osobę, która z zajętego prawa jest obciążona obowiązkiem względem dłużnika, by obowiązku tego wobec dłużnika nie realizowała, a wynikające z prawa świadczenia pieniężne uiszczała komornikowi lub na rachunek depozytowy Ministra Finansów, oraz wzywa tę osobę, by w terminie tygodnia złożyła oświadczenie, czy inne osoby roszczą sobie pretensje do zajęcia prawa, czy i w jakim sądzie lub przed jakim organem toczy się lub toczyła się sprawa o zajęte prawo, jak również czy oraz o jakie roszczenie skierowana jest egzekucja do zajętego prawa;
 - **3)** wezwie osobę, która z zajętego prawa jest obciążona obowiązkiem względem dłużnika, aby w razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy świadczenie nie wystarcza na pokrycie wszystkich egzekwowanych należności, uiszczała je na rzecz:
     - **a)** sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, albo
-    - **b)** sądowego organu egzekucyjnego – jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 – oraz niezwłocznie zawiadomiła o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, a w przypadku, o którym mowa w art. 773 § 2 – także na charakter egzekwowanych świadczeń.
+    - **b)** sądowego organu egzekucyjnego – jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹ – oraz niezwłocznie zawiadomiła o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, a w przypadku, o którym mowa w art. 773 § 2¹ – także na charakter egzekwowanych świadczeń.
 
 § 2. Prawo jest zajęte z chwilą doręczenia zawiadomienia osobie, która z mocy zajętego prawa jest obciążona obowiązkiem wobec dłużnika. Jednakże jeżeli zawiadomienie o zajęciu zostało doręczone dłużnikowi wcześniej, skutki zajęcia powstają wobec dłużnika z chwilą doręczenia mu zawiadomienia o zajęciu.
 
@@ -9553,7 +9672,7 @@ source: pdf
 
 § 2. Jeżeli zachodzi potrzeba realizacji innych uprawnień wynikających z zajętego prawa niż wymienione w § 1, sąd na wniosek dłużnika lub wierzyciela albo z urzędu ustanowi zarządcę. Do zarządcy stosuje się odpowiednio przepisy o zarządzie w egzekucji z nieruchomości.
 
-**Art. 910³.** Do egzekucji z prawa majątkowego wchodzącego w skład majątku wspólnego małżonków stosuje się odpowiednio przepisy art. 923 .
+**Art. 910³.** Do egzekucji z prawa majątkowego wchodzącego w skład majątku wspólnego małżonków stosuje się odpowiednio przepisy art. 923¹.
 
 **Art. 910⁴.**
 
@@ -9582,7 +9701,7 @@ source: pdf
 
 § 1. Zajmując udział wspólnika w spółce handlowej albo prawa wspólnika z tytułu udziału w takiej spółce, którymi wspólnikowi wolno rozporządzać, jak również prawa majątkowe akcjonariusza, komornik powiadomi o zajęciu spółkę oraz zgłosi ten fakt sądowi rejestrowemu.
 
-§ 2. W razie zajęcia praw majątkowych zarejestrowanych w rejestrze akcjonariuszy, o którym mowa w art. 300 § 1 i art. 328 § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, komornik występuje także z żądaniem ujawnienia zajęcia tych praw do podmiotu prowadzącego ten rejestr, wzywając go do zawiadomienia, w terminie 7 dni od dnia doręczenia żądania, o:
+§ 2. W razie zajęcia praw majątkowych zarejestrowanych w rejestrze akcjonariuszy, o którym mowa w art. 300³⁰ § 1 i art. 328¹ § 1 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, komornik występuje także z żądaniem ujawnienia zajęcia tych praw do podmiotu prowadzącego ten rejestr, wzywając go do zawiadomienia, w terminie 7 dni od dnia doręczenia żądania, o:
 
 - **1)** dacie wpisania zajęcia praw majątkowych w rejestrze akcjonariuszy albo przeszkodzie do jego dokonania;
 - **2)** liczbie lub wartości oraz rodzaju, seriach i numerach albo odrębnych oznaczeniach, o których mowa w art. 55 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, zajętych praw majątkowych, jeżeli rejestr akcjonariuszy zawiera takie dane.
@@ -9595,7 +9714,7 @@ source: pdf
 
 § 1. Zaspokojenie wierzyciela z zajętego prawa następuje z dochodu, jeżeli zajęte prawo przynosi dochód, albo z realizacji lub sprzedaży prawa.
 
-§ 2. Zaspokojenie z dochodu lub realizacji prawa, jeżeli nie nastąpi w trybie art. 911 , następuje w drodze egzekucji przez zarząd przymusowy. Przepisy art. 1064 –1064 stosuje się odpowiednio.
+§ 2. Zaspokojenie z dochodu lub realizacji prawa, jeżeli nie nastąpi w trybie art. 911⁵, następuje w drodze egzekucji przez zarząd przymusowy. Przepisy art. 1064¹–1064¹¹ stosuje się odpowiednio.
 
 § 3. (uchylony)
 
@@ -9615,12 +9734,13 @@ source: pdf
 
 § 1. Do egzekucji z instrumentów finansowych zapisanych na rachunku papierów wartościowych lub innym rachunku, komornik przystąpi przez ich zajęcie. W tym celu komornik:
 
-- **1)** zawiadamia dłużnika, że nie wolno mu odbierać żadnego świadczenia, jak również rozporządzać, z wyjątkiem zleceń, o których mowa w § 2, zajętymi instrumentami finansowymi czy wartościami zebranymi na rachunku; 1 ) zawiadamia podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 ;
+- **1)** zawiadamia dłużnika, że nie wolno mu odbierać żadnego świadczenia, jak również rozporządzać, z wyjątkiem zleceń, o których mowa w § 2, zajętymi instrumentami finansowymi czy wartościami zebranymi na rachunku;
+- **1¹)** zawiadamia podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, o charakterze egzekwowanych świadczeń, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹;
 - **2)** wezwie podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, by nie wykonywał dyspozycji dłużnika, z wyjątkiem zleceń, o których mowa w § 2, ani też nie wypłacał dłużnikowi pieniędzy ulokowanych na jego rachunku, lecz zajęte sumy pieniężne do wysokości egzekwowanej należności wydał komornikowi lub złożył na rachunek depozytowy Ministra Finansów.
 
-§ 1. Komornik może doręczać pisma podmiotowi prowadzącemu działalność maklerską za pośrednictwem systemu teleinformatycznego obsługującego zajęcie wierzytelności z rachunku bankowego, a podmiot prowadzący działalność maklerską wnosi pisma do komornika za pośrednictwem tego systemu, jeżeli podmiot prowadzący działalność maklerską korzysta z tego systemu.
+§ 1¹. Komornik może doręczać pisma podmiotowi prowadzącemu działalność maklerską za pośrednictwem systemu teleinformatycznego obsługującego zajęcie wierzytelności z rachunku bankowego, a podmiot prowadzący działalność maklerską wnosi pisma do komornika za pośrednictwem tego systemu, jeżeli podmiot prowadzący działalność maklerską korzysta z tego systemu.
 
-§ 2. Jeżeli znajdujące się na rachunku dłużnika sumy pieniężne nie wystarczają na pokrycie egzekwowanego roszczenia, podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, niezwłocznie wzywa dłużnika, aby w terminie trzech dni złożył zlecenie sprzedaży celem zaspokojenia wierzyciela przez okres miesiąca, wskazując, które ze zdeponowanych instrumentów finansowych mają być przedmiotem zlecenia sprzedaży. Jeżeli zajęto instrumenty finansowe, które wcześniej były zajęte na podstawie postanowienia o zabezpieczeniu, dyspozycja dłużnika dotycząca zlecenia ich sprzedaży będzie wykonana po zajęciu dokonanym w egzekucji, jeżeli samo zlecenie sprzedaży dłużnik złożył w terminie określonym w art. 752 .
+§ 2. Jeżeli znajdujące się na rachunku dłużnika sumy pieniężne nie wystarczają na pokrycie egzekwowanego roszczenia, podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, niezwłocznie wzywa dłużnika, aby w terminie trzech dni złożył zlecenie sprzedaży celem zaspokojenia wierzyciela przez okres miesiąca, wskazując, które ze zdeponowanych instrumentów finansowych mają być przedmiotem zlecenia sprzedaży. Jeżeli zajęto instrumenty finansowe, które wcześniej były zajęte na podstawie postanowienia o zabezpieczeniu, dyspozycja dłużnika dotycząca zlecenia ich sprzedaży będzie wykonana po zajęciu dokonanym w egzekucji, jeżeli samo zlecenie sprzedaży dłużnik złożył w terminie określonym w art. 752¹.
 
 § 3. Jeżeli dłużnik nie dokona czynności, o której mowa w § 2, albo pomimo wykonania czynności nie dojdzie do sprzedaży instrumentów finansowych, prowadzący rachunek w terminie trzech dni powiadamia wierzyciela, za pośrednictwem komornika, jakie instrumenty finansowe umieszczone są na rachunku. Wierzyciel składa zlecenie dokonania sprzedaży wybranych instrumentów finansowych.
 
@@ -9628,11 +9748,11 @@ source: pdf
 
 § 5. Jeżeli zajęcia dokonano na rzecz dwu lub więcej wierzycieli, zlecenie, o którym mowa w § 3, składa kurator ustanowiony w trybie art. 908, chyba że wierzyciele złożą zgodny wniosek o sprzedaży instrumentów finansowych. W razie ustanowienia kuratora termin dwutygodniowy liczy się od dnia powołania kuratora.
 
-§ 5. W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy kwoty znajdujące się na rachunku nie wystarczają na pokrycie wszystkich egzekwowanych należności, podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonuje wypłat z tego rachunku na rzecz sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, oraz niezwłocznie zawiadamia o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, o czym komornik poucza podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonując zajęcia.
+§ 5¹. W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy kwoty znajdujące się na rachunku nie wystarczają na pokrycie wszystkich egzekwowanych należności, podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonuje wypłat z tego rachunku na rzecz sądowego albo administracyjnego organu egzekucyjnego, który pierwszy dokonał zajęcia, a w razie niemożności ustalenia tego pierwszeństwa – na rzecz organu, który dokonał zajęcia na poczet należności w wyższej kwocie, oraz niezwłocznie zawiadamia o zbiegu egzekucji właściwe organy egzekucyjne, wskazując datę doręczenia zawiadomień o zajęciach dokonanych przez te organy i wysokość należności, na poczet których zostały dokonane zajęcia, o czym komornik poucza podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonując zajęcia.
 
-§ 5. W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy kwoty znajdujące się na rachunku nie wystarczają na pokrycie wszystkich egzekwowanych należności, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2 , podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonuje wypłat z tego rachunku na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
+§ 5². W razie zbiegu egzekucji sądowej i administracyjnej, w przypadku gdy kwoty znajdujące się na rachunku nie wystarczają na pokrycie wszystkich egzekwowanych należności, jeżeli egzekucja dotyczy świadczeń, o których mowa w art. 773 § 2¹, podmiot prowadzący działalność maklerską, w którym dłużnik ma rachunek, dokonuje wypłat z tego rachunku na rzecz sądowego organu egzekucyjnego, a zawiadamiając o zbiegu egzekucji właściwe organy egzekucyjne, wskazuje na charakter egzekwowanych świadczeń.
 
-§ 6. Przepisów § 1–5 nie stosuje się do rachunku zbiorczego, o którym mowa w art. 8a ust. 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi.
+§ 6. Przepisów § 1–5² nie stosuje się do rachunku zbiorczego, o którym mowa w art. 8a ust. 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi.
 
 **Art. 912.**
 
@@ -9646,7 +9766,7 @@ source: pdf
 
 § 1. Jeżeli zajęty w egzekucji majątek dłużnika nie rokuje zaspokojenia egzekwowanych należności lub jeżeli wierzyciel wykaże, że na skutek prowadzonej egzekucji nie uzyskał w pełni zaspokojenia swej należności, może on żądać zobowiązania dłużnika do złożenia wykazu majątku z wymienieniem rzeczy i miejsca, gdzie się znajdują, przypadających mu wierzytelności i innych praw majątkowych lub informacji o odpłatnych i nieodpłatnych czynnościach prawnych, których przedmiotem jest rzecz lub prawo o wartości przekraczającej w dniu dokonania tych czynności wysokość minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę, dokonanych na rzecz osób trzecich, w pięcioletnim okresie poprzedzającym wszczęcie egzekucji, w wyniku których stał się niewypłacalny albo stał się niewypłacalny w wyższym stopniu niż był przed dokonaniem czynności, oraz do złożenia przyrzeczenia według roty: „Świadomy znaczenia mych słów i odpowiedzialności przed prawem zapewniam, że złożony przeze mnie wykaz majątku jest prawdziwy i zupełny.”.
 
-§ 1. Dłużnik składa wykaz, o którym mowa w § 1, pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia, o czym sąd poucza go przed odebraniem wykazu.
+§ 1¹. Dłużnik składa wykaz, o którym mowa w § 1, pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia, o czym sąd poucza go przed odebraniem wykazu.
 
 § 2. Wierzyciel może żądać wyjawienia majątku także przed wszczęciem egzekucji, jeżeli:
 
@@ -9675,7 +9795,7 @@ source: pdf
 
 § 2. Na postanowienie sądu w przedmiocie skazania na grzywnę oraz orzeczenie aresztu przysługuje zażalenie.
 
-§ 3. Jeżeli dłużnikiem jest osoba prawna lub jednostka organizacyjna, o której mowa w art. 64 § 1 , środkom przymusu podlegają osoby uprawnione do działania w jej imieniu.
+§ 3. Jeżeli dłużnikiem jest osoba prawna lub jednostka organizacyjna, o której mowa w art. 64 § 1¹, środkom przymusu podlegają osoby uprawnione do działania w jej imieniu.
 
 **Art. 917.**
 
@@ -9699,9 +9819,7 @@ source: pdf
 
 § 1. Przepisy art. 913–917, 919 i 920 stosuje się odpowiednio do wyjawienia przez dłużnika stanu oszczędności na rachunkach bankowych w związku z żądaniem wydania książeczki oszczędnościowej lub innego dowodu posiadania wkładu. W wykazie majątku dłużnik jest obowiązany podać, czy i jakie oszczędności ma na rachunku bankowym, w jakim banku zostały zgromadzone, jeżeli zaś nie posiada dowodu bankowego, jest obowiązany wskazać osobę, u której znajduje się ten dowód.
 
-§ 2. Uchylenie się dłużnika od wydania książeczki oszczędnościowej lub innego odpowiedniego dowodu albo wskazania osoby, u której się one znajdują, powoduje takie skutki, jak odmowa złożenia wykazu albo udzielenia odpowiedzi na pytanie (art.
-
-- **916)** .
+§ 2. Uchylenie się dłużnika od wydania książeczki oszczędnościowej lub innego odpowiedniego dowodu albo wskazania osoby, u której się one znajdują, powoduje takie skutki, jak odmowa złożenia wykazu albo udzielenia odpowiedzi na pytanie (art. 916).
 
 **Art. 920².** (uchylony)
 
@@ -9761,17 +9879,17 @@ source: pdf
 
 § 1. Zajęcie obejmuje nieruchomość i to wszystko, co według przepisów prawa rzeczowego stanowi przedmiot obciążenia hipoteką.
 
-§ 1. Pobranie z góry przez dłużnika przed zajęciem czynszu najmu za czas dłuższy niż trzy miesiące, a czynszu dzierżawy za czas dłuższy niż sześć miesięcy, licząc w obu przypadkach od dnia zajęcia, nie zwalnia najemcy lub dzierżawcy od obowiązku zapłaty czynszu do rąk komornika.
+§ 1¹. Pobranie z góry przez dłużnika przed zajęciem czynszu najmu za czas dłuższy niż trzy miesiące, a czynszu dzierżawy za czas dłuższy niż sześć miesięcy, licząc w obu przypadkach od dnia zajęcia, nie zwalnia najemcy lub dzierżawcy od obowiązku zapłaty czynszu do rąk komornika.
 
 § 2. Zajęcie obejmuje także prawa wynikające z umów ubezpieczenia przedmiotów wymienionych w § 1. Do odszkodowania z ubezpieczeń majątkowych przepisu art. 831 § 1 pkt 5 nie stosuje się, a uzyskane w toku egzekucji świadczenia wchodzą w skład sumy uzyskanej w egzekucji.
 
-§ 3. Komornik z urzędu zbada, czy ruchomości, wierzytelności lub prawa zajęte według przepisów § 1 i § 2 nie są obciążone zastawem rejestrowym. Przepisy art. 805 § 1 i § 4 stosuje się odpowiednio.
+§ 3. Komornik z urzędu zbada, czy ruchomości, wierzytelności lub prawa zajęte według przepisów § 1 i § 2 nie są obciążone zastawem rejestrowym. Przepisy art. 805¹ § 1 i § 4 stosuje się odpowiednio.
 
 **Art. 930.**
 
 § 1. Rozporządzenie nieruchomością po jej zajęciu nie ma wpływu na dalsze postępowanie, a kolejni wierzyciele dłużnika mogą przyłączyć się do prowadzonej egzekucji. Nabywca może uczestniczyć w postępowaniu w charakterze dłużnika. W każdym razie czynności egzekucyjne są ważne tak w stosunku do dłużnika, jak i w stosunku do nabywcy.
 
-§ 1. Zajęcie nieruchomości, o której mowa w § 1, przez wierzycieli nabywcy jest dopuszczalne. Postępowanie prowadzone przez wierzyciela nabywcy podlega jednak zawieszeniu na czas trwania postępowania egzekucyjnego wszczętego wcześniej przeciwko dłużnikowi będącemu zbywcą nieruchomości. W razie uprawomocnienia się postanowienia o przysądzeniu własności nieruchomości wydanego w postępowaniu prowadzonym przeciwko dłużnikowi będącemu zbywcą nieruchomości, postępowanie prowadzone co do tej samej nieruchomości celem zaspokojenia wierzycieli nabywcy, o którym mowa w § 1, podlega umorzeniu.
+§ 1¹. Zajęcie nieruchomości, o której mowa w § 1, przez wierzycieli nabywcy jest dopuszczalne. Postępowanie prowadzone przez wierzyciela nabywcy podlega jednak zawieszeniu na czas trwania postępowania egzekucyjnego wszczętego wcześniej przeciwko dłużnikowi będącemu zbywcą nieruchomości. W razie uprawomocnienia się postanowienia o przysądzeniu własności nieruchomości wydanego w postępowaniu prowadzonym przeciwko dłużnikowi będącemu zbywcą nieruchomości, postępowanie prowadzone co do tej samej nieruchomości celem zaspokojenia wierzycieli nabywcy, o którym mowa w § 1, podlega umorzeniu.
 
 § 2. Rozporządzenia przedmiotami podlegającymi zajęciu razem z nieruchomością po ich zajęciu są nieważne. Nie dotyczy to rozporządzeń zarządcy nieruchomości w zakresie jego ustawowych uprawnień.
 
@@ -9841,7 +9959,7 @@ source: pdf
 
 § 2. Nadwyżki dochodów uzyskane po pokryciu wydatków, o których mowa w § 1, zarządca przekazuje nierzadziej niż raz w roku komornikowi, który pokrywa z nich przypadające w toku zarządu należności wierzycieli alimentacyjnych.
 
-**Art. 941.** Nadwyżkę dochodów pozostałą po zaspokojeniu należności, o których mowa w art. 940 § 2, za czas do dnia przejścia własności nieruchomości na nabywcę, komornik składa na rachunek depozytowy Ministra Finansów. Nadwyżka ta wchodzi w skład sumy uzyskanej w egzekucji. Jeżeli egzekucja ulega umorzeniu, nadwyżkę tę otrzymuje dłużnik, z uwzględnieniem art. 985 § 1 .
+**Art. 941.** Nadwyżkę dochodów pozostałą po zaspokojeniu należności, o których mowa w art. 940 § 2, za czas do dnia przejścia własności nieruchomości na nabywcę, komornik składa na rachunek depozytowy Ministra Finansów. Nadwyżka ta wchodzi w skład sumy uzyskanej w egzekucji. Jeżeli egzekucja ulega umorzeniu, nadwyżkę tę otrzymuje dłużnik, z uwzględnieniem art. 985 § 1¹.
 
 ##### Rozdział 3 Opis i oszacowanie
 
@@ -9866,14 +9984,14 @@ source: pdf
 
 § 2. Komornik wzywa ponadto przez obwieszczenie publiczne w budynku sądowym oraz na stronie internetowej Krajowej Rady Komorniczej uczestników, o których nie ma wiadomości, oraz inne osoby, które roszczą sobie prawa do nieruchomości i przedmiotów razem z nią zajętych, aby przed ukończeniem opisu i oszacowania zgłosiły swoje prawa.
 
-§ 2. Poza informacjami, o których mowa w § 2, w obwieszczeniu wymienia się nadto:
+§ 2¹. Poza informacjami, o których mowa w § 2, w obwieszczeniu wymienia się nadto:
 
 - **1)** nieruchomość, która ma być przedmiotem opisu i oszacowania, ze wskazaniem miejsca jej położenia i przeznaczenia gospodarczego, wraz z podaniem numeru księgi wieczystej lub z oznaczeniem zbioru dokumentów i sądu, w którym zbiór jest prowadzony, a także imienia i nazwiska dłużnika, z wyłączeniem innych danych osobowych pozwalających go zidentyfikować;
 - **2)** termin i miejsce opisu i oszacowania.
 
 § 3. Zawiadomienia i obwieszczenia powinny być dokonane niepóźniej niż na dwa tygodnie przed rozpoczęciem opisu.
 
-§ 3. Niezwłocznie po upływie wskazanego w obwieszczeniu terminu opisu i oszacowania podmiot obowiązany do jego udostępnienia usuwa obwieszczenie.
+§ 3¹. Niezwłocznie po upływie wskazanego w obwieszczeniu terminu opisu i oszacowania podmiot obowiązany do jego udostępnienia usuwa obwieszczenie.
 
 § 4. Jeżeli opis i oszacowanie nie zostały ukończone w terminie podanym w zawiadomieniu, komornik o fakcie ukończenia opisu i oszacowania zawiadomi znanych mu uczestników.
 
@@ -9899,7 +10017,7 @@ source: pdf
 - **8)** zgłoszone prawa do nieruchomości;
 - **9)** inne szczegóły istotne dla oznaczenia lub oszacowania nieruchomości.
 
-§ 1. Jeżeli na ruchomościach, wierzytelnościach lub prawach zajętych wspólnie z nieruchomością ustanowiony został zastaw rejestrowy, w opisie należy wymienić przedmiot obciążony zastawem rejestrowym oraz wierzytelność, którą zastaw ten zabezpiecza.
+§ 1¹. Jeżeli na ruchomościach, wierzytelnościach lub prawach zajętych wspólnie z nieruchomością ustanowiony został zastaw rejestrowy, w opisie należy wymienić przedmiot obciążony zastawem rejestrowym oraz wierzytelność, którą zastaw ten zabezpiecza.
 
 § 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, szczegółowy sposób przeprowadzenia opisu i oszacowania nieruchomości, mając na względzie zapewnienie prawidłowej wyceny nieruchomości oraz sprawność postępowania i skuteczność egzekucji.
 
@@ -9907,7 +10025,7 @@ source: pdf
 
 § 1. Podstawą oszacowania nieruchomości jest operat szacunkowy sporządzony przez biegłego uprawnionego do określania wartości nieruchomości zgodnie z ustawą z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080). Celem sporządzenia operatu szacunkowego, w rozumieniu art. 156 ust. 3 tej ustawy, jest dokonanie oszacowania nieruchomości. Oszacowania nieruchomości można również dokonać na podstawie operatu szacunkowego sporządzonego na potrzeby obrotu rynkowego w okresie roku przed terminem opisu i oszacowania nieruchomości, jeżeli jego treść odpowiada wymogom oszacowania nieruchomości w egzekucji z nieruchomości.
 
-§ 1. Jeżeli wniosek o wszczęcie nowej egzekucji złożono do tego samego komornika w terminie trzech lat od daty umorzenia egzekucji, w toku której dokonano opisu i oszacowania nieruchomości, nowego oszacowania dokonuje się tylko na wniosek wierzyciela lub dłużnika. Dłużnik może złożyć taki wniosek w terminie dwóch tygodni od daty doręczenia mu wezwania do zapłaty, o czym należy go pouczyć przy doręczeniu wezwania. W toku nowej egzekucji od sporządzenia protokołu opisu i oszacowania nieruchomości można odstąpić wyłącznie w przypadku, jeżeli od dnia przeprowadzenia poprzedniego opisu i oszacowania minął mniej niż rok, a w okresie tym nie zaszły zmiany w stanie nieruchomości.
+§ 1¹. Jeżeli wniosek o wszczęcie nowej egzekucji złożono do tego samego komornika w terminie trzech lat od daty umorzenia egzekucji, w toku której dokonano opisu i oszacowania nieruchomości, nowego oszacowania dokonuje się tylko na wniosek wierzyciela lub dłużnika. Dłużnik może złożyć taki wniosek w terminie dwóch tygodni od daty doręczenia mu wezwania do zapłaty, o czym należy go pouczyć przy doręczeniu wezwania. W toku nowej egzekucji od sporządzenia protokołu opisu i oszacowania nieruchomości można odstąpić wyłącznie w przypadku, jeżeli od dnia przeprowadzenia poprzedniego opisu i oszacowania minął mniej niż rok, a w okresie tym nie zaszły zmiany w stanie nieruchomości.
 
 § 2. W oszacowaniu poza wartością całej nieruchomości należy podać osobno wartość przynależności i pożytków, a także części nieruchomości, która zgodnie z art. 946 może zostać wydzielona celem wystawienia oddzielnie na licytację. Wartości powyższe należy podać zarówno z uwzględnieniem, jak i bez uwzględnienia praw, które pozostają w mocy bez zaliczenia na cenę nabycia, oraz wartości praw nieokreślonych sumą pieniężną obciążających nieruchomość, w szczególności świadczeń z tytułu takich praw.
 
@@ -9964,7 +10082,7 @@ source: pdf
 
 § 1. Obwieszczenie o licytacji należy co najmniej dwa tygodnie przed jej terminem ogłosić publicznie na stronie internetowej oraz tablicy ogłoszeń sądu sprawującego nadzór nad egzekucją z nieruchomości, w lokalu organu gminy właściwego ze względu na miejsce położenia nieruchomości oraz na stronie internetowej Krajowej Rady Komorniczej.
 
-§ 1. Podmiot obowiązany do udostępnienia obwieszczenia usuwa je niezwłocznie po upływie wskazanego w obwieszczeniu terminu licytacji.
+§ 1¹. Podmiot obowiązany do udostępnienia obwieszczenia usuwa je niezwłocznie po upływie wskazanego w obwieszczeniu terminu licytacji.
 
 § 2. Na wniosek i koszt strony komornik może zarządzić ogłoszenie również w inny wskazany przez nią sposób, w szczególności w dzienniku lub czasopiśmie poczytnym w danej miejscowości.
 
@@ -10096,7 +10214,7 @@ source: pdf
 
 § 1. Jeżeli po drugiej licytacji żaden z wierzycieli nie przejął nieruchomości na własność, postępowanie egzekucyjne umarza się i nowa egzekucja z tej nieruchomości może być wszczęta dopiero po upływie 6 miesięcy od daty drugiej licytacji.
 
-§ 1. Jeżeli w toku egzekucji uzyskano sumy, o których mowa w art. 929 § 2 lub art. 941, przed umorzeniem postępowania egzekucyjnego sporządza się plan podziału tych sum, z uwzględnieniem pierwszeństwa przysługującego należnościom zabezpieczonym hipoteką lub zastawem rejestrowym. Przepis art. 1036 stosuje się.
+§ 1¹. Jeżeli w toku egzekucji uzyskano sumy, o których mowa w art. 929 § 2 lub art. 941, przed umorzeniem postępowania egzekucyjnego sporządza się plan podziału tych sum, z uwzględnieniem pierwszeństwa przysługującego należnościom zabezpieczonym hipoteką lub zastawem rejestrowym. Przepis art. 1036¹ stosuje się.
 
 § 2. (uchylony)
 
@@ -10108,7 +10226,7 @@ source: pdf
 
 § 1. Do sprzedaży nieruchomości w drodze licytacji elektronicznej stosuje się przepisy rozdziałów 4–6 i 7 z odrębnościami wynikającymi z niniejszego rozdziału.
 
-§ 2. Do sprzedaży nieruchomości w drodze licytacji elektronicznej przepisów art. 809 § 1 pkt 5 oraz art. 972 § 2 nie stosuje się.
+§ 2. Do sprzedaży nieruchomości w drodze licytacji elektronicznej przepisów art. 809¹ § 1 pkt 5 oraz art. 972 § 2 nie stosuje się.
 
 **Art. 986².** (uchylony)
 
@@ -10151,7 +10269,7 @@ source: pdf
 
 § 4. Komornik potwierdza fakt złożenia rękojmi i podania danych, o których mowa w § 2, niezwłocznie po ich otrzymaniu, poprzez dopuszczenie licytanta do udziału w przetargu. O odmowie dopuszczenia do przetargu zawiadamia się zainteresowanego za pośrednictwem systemu teleinformatycznego.
 
-**Art. 986⁶.** Na dzień przed rozpoczęciem przetargu w systemie teleinformatycznym udostępnia się informacje, o których mowa w art. 973, oraz pouczenia o treści przepisów art. 967, art. 969, art. 971, art. 976, art. 978 § 2, art. 981, art. 986 § 3 i 5 oraz art. 986 .
+**Art. 986⁶.** Na dzień przed rozpoczęciem przetargu w systemie teleinformatycznym udostępnia się informacje, o których mowa w art. 973, oraz pouczenia o treści przepisów art. 967, art. 969, art. 971, art. 976, art. 978 § 2, art. 981, art. 986⁷ § 3¹ i 5 oraz art. 986⁸.
 
 **Art. 986⁷.**
 
@@ -10161,9 +10279,9 @@ source: pdf
 
 § 3. W toku przetargu licytanci ofiarują cenę nabycia za pośrednictwem systemu teleinformatycznego. Przepisu art. 980 nie stosuje się.
 
-§ 3. Jeżeli w ciągu 5 minut przed planowanym terminem zakończenia przetargu zgłoszono postąpienie, termin ten ulega odroczeniu o 5 minut. Jeżeli w dodatkowym czasie zgłoszono dalsze postąpienie, termin zakończenia przetargu podlega każdorazowo odroczeniu o kolejne 5 minut, aż do momentu gdy ustaną postąpienia.
+§ 3¹. Jeżeli w ciągu 5 minut przed planowanym terminem zakończenia przetargu zgłoszono postąpienie, termin ten ulega odroczeniu o 5 minut. Jeżeli w dodatkowym czasie zgłoszono dalsze postąpienie, termin zakończenia przetargu podlega każdorazowo odroczeniu o kolejne 5 minut, aż do momentu gdy ustaną postąpienia.
 
-§ 4. W razie umorzenia egzekucji na podstawie art. 981 komornik niezwłocznie anuluje przetarg. Jeżeli w jednym z kilku prowadzonych równocześnie na podstawie art. 986 § 3 zdanie drugie przetargów zaofiarowano cenę przekraczającą łączną wysokość należności wierzycieli egzekwujących i kosztów egzekucyjnych, komornik może anulować pozostałe przetargi. Z chwilą anulowania przetargu zaofiarowane przez licytantów ceny przestają wiązać.
+§ 4. W razie umorzenia egzekucji na podstawie art. 981 komornik niezwłocznie anuluje przetarg. Jeżeli w jednym z kilku prowadzonych równocześnie na podstawie art. 986³ § 3 zdanie drugie przetargów zaofiarowano cenę przekraczającą łączną wysokość należności wierzycieli egzekwujących i kosztów egzekucyjnych, komornik może anulować pozostałe przetargi. Z chwilą anulowania przetargu zaofiarowane przez licytantów ceny przestają wiązać.
 
 § 5. Przetarg wygrywa licytant, którego oferta była w chwili zakończenia przetargu najwyższa.
 
@@ -10311,7 +10429,7 @@ source: pdf
 
 § 2. Dokonując zajęcia, komornik, w miarę możności, zabezpieczy budynek lub lokal przed możliwością objęcia go we władanie przez dłużnika lub osoby trzecie. W razie potrzeby komornik ustanowi dozór nad budynkiem lub lokalem. Dozorcą może być także wierzyciel. Do dozoru stosuje się odpowiednio przepisy o dozorze ruchomości.
 
-§ 3. Jeżeli w toku opisu okaże się, że nieruchomość nie odpowiada wymogom określonym w art. 1013 , dalsze postępowanie egzekucyjne toczy się w trybie przepisów działu poprzedzającego.
+§ 3. Jeżeli w toku opisu okaże się, że nieruchomość nie odpowiada wymogom określonym w art. 1013¹, dalsze postępowanie egzekucyjne toczy się w trybie przepisów działu poprzedzającego.
 
 **Art. 1013³.**
 
@@ -10319,9 +10437,9 @@ source: pdf
 
 § 2. Sprzedaż nastąpi po upływie dwóch tygodni od dnia opisu i oszacowania. O sprzedaży komornik zawiadamia uczestników stosownie do art. 954.
 
-§ 3. Jeżeli sprzedaż z wolnej ręki nie nastąpi w terminie miesiąca od dnia zakończenia opisu i oszacowania, sprzedaż nieruchomości następuje w trybie art. 1013 .
+§ 3. Jeżeli sprzedaż z wolnej ręki nie nastąpi w terminie miesiąca od dnia zakończenia opisu i oszacowania, sprzedaż nieruchomości następuje w trybie art. 1013⁶.
 
-**Art. 1013⁴.** Przepis art. 1013 stosuje się odpowiednio do zbycia innych nieruchomości, do których stosuje się przepisy niniejszego działu, jeżeli oszacowanie nieruchomości nie zostało zaskarżone przez dłużnika. Za zgodą dłużnika sprzedaż z wolnej ręki może nastąpić także w pozostałych przypadkach; wtedy jednak dłużnik może określić cenę minimalną i wyznaczyć nabywcę.
+**Art. 1013⁴.** Przepis art. 1013³ stosuje się odpowiednio do zbycia innych nieruchomości, do których stosuje się przepisy niniejszego działu, jeżeli oszacowanie nieruchomości nie zostało zaskarżone przez dłużnika. Za zgodą dłużnika sprzedaż z wolnej ręki może nastąpić także w pozostałych przypadkach; wtedy jednak dłużnik może określić cenę minimalną i wyznaczyć nabywcę.
 
 **Art. 1013⁵.**
 
@@ -10408,7 +10526,8 @@ source: pdf
 § 1. Z kwoty uzyskanej z egzekucji zaspokaja się w następującej kolejności:
 
 - **1)** koszty egzekucyjne z wyjątkiem kosztów zastępstwa prawnego przyznanych przez komornika w postępowaniu egzekucyjnym;
-- **2)** należności alimentacyjne wymagalne; 2 ) należności alimentacyjne przyszłe – w wysokości stanowiącej równowartość minimalnego wynagrodzenia za pracę za okres roku – na każdego wierzyciela prowadzącego egzekucję;
+- **2)** należności alimentacyjne wymagalne;
+- **2¹)** należności alimentacyjne przyszłe – w wysokości stanowiącej równowartość minimalnego wynagrodzenia za pracę za okres roku – na każdego wierzyciela prowadzącego egzekucję;
 - **3)** należności za pracę za okres 3 miesięcy do wysokości minimalnego wynagrodzenia za pracę, renty z tytułu odszkodowania za wywołanie choroby, niezdolności do pracy, kalectwa albo śmierci, należności zasądzone na rzecz pokrzywdzonego lub osób wykonujących prawa pokrzywdzonego w postępowaniu karnym i koszty zwykłego pogrzebu dłużnika;
 - **4)** należności zabezpieczone hipoteką morską lub przywilejem na statku morskim;
 - **5)** należności zabezpieczone hipoteką, zastawem, zastawem rejestrowym i zastawem skarbowym albo korzystające z ustawowego pierwszeństwa oraz prawa, które ciążyły na nieruchomości przed dokonaniem w księdze wieczystej wpisu o wszczęciu egzekucji lub przed złożeniem do zbioru dokumentów wniosku o dokonanie takiego wpisu;
@@ -10422,9 +10541,9 @@ source: pdf
 
 § 3. W równym stopniu z należnością ulegają zaspokojeniu odsetki i koszty postępowania oraz przyznane przez komornika koszty zastępstwa prawnego w postępowaniu egzekucyjnym. Z pierwszeństwa równego należnościom kategorii czwartej i piątej korzystają wszystkie roszczenia o świadczenia uboczne objęte zabezpieczeniem na mocy odrębnych przepisów. Roszczenia o świadczenia uboczne nieobjęte zabezpieczeniem zaspokaja się w kategorii dziesiątej, chyba że należność podlegałaby zaspokojeniu w kategorii wcześniejszej. To samo dotyczy roszczeń o świadczenia należne dożywotnikowi.
 
-§ 3. Z pierwszeństwa równego należnościom kategorii siódmej korzystają należności celne, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającym unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm. ), dochodzone na podstawie tytułu wykonawczego innego niż jednolity tytuł wykonawczy państwa członkowskiego Unii Europejskiej albo zagraniczny tytuł wykonawczy określone w ustawie z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych. Po zaspokojeniu należności celnych ulegają zaspokojeniu koszty egzekucyjne i koszty upomnienia powstałe w egzekucji tych należności, a następnie odsetki od należności celnych.
+§ 3¹. Z pierwszeństwa równego należnościom kategorii siódmej korzystają należności celne, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającym unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm. ), dochodzone na podstawie tytułu wykonawczego innego niż jednolity tytuł wykonawczy państwa członkowskiego Unii Europejskiej albo zagraniczny tytuł wykonawczy określone w ustawie z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych. Po zaspokojeniu należności celnych ulegają zaspokojeniu koszty egzekucyjne i koszty upomnienia powstałe w egzekucji tych należności, a następnie odsetki od należności celnych.
 
-§ 3. Sumy przypadające na poczet należności alimentacyjnych niewymagalnych w dniu sporządzenia planu podziału pozostawia się na rachunku depozytowym Ministra Finansów. Komornik podejmuje zdeponowane środki, jeżeli zaspokojenie bieżących należności alimentacyjnych nie jest możliwe w inny sposób.
+§ 3². Sumy przypadające na poczet należności alimentacyjnych niewymagalnych w dniu sporządzenia planu podziału pozostawia się na rachunku depozytowym Ministra Finansów. Komornik podejmuje zdeponowane środki, jeżeli zaspokojenie bieżących należności alimentacyjnych nie jest możliwe w inny sposób.
 
 § 4. Jeżeli przedmiotem egzekucji jest spółdzielcze własnościowe prawo do lokalu, wierzytelność spółdzielni mieszkaniowej z tytułu niewniesionego wkładu budowlanego związana z tym prawem ulega zaspokojeniu przed należnością zabezpieczoną na tym prawie hipotecznie.
 
@@ -10435,15 +10554,15 @@ source: pdf
 
 § 6. Roszczenie Ubezpieczeniowego Funduszu Gwarancyjnego wynikające z art. 48 ust. 8 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym podlega zaspokojeniu z kwoty uzyskanej z egzekucji z nieruchomości, na której jest prowadzone przedsięwzięcie deweloperskie lub zadanie inwestycyjne, o których mowa w art. 5 pkt 7 i 8 tej ustawy, z pierwszeństwem wynikającym z ujawnienia w księdze wieczystej przysługującego Ubezpieczeniowemu Funduszowi Gwarancyjnemu roszczenia także w przypadku, gdy wpis o ujawnieniu roszczenia z umowy deweloperskiej, o której mowa w art. 5 pkt 6 tej ustawy, albo jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 tej ustawy, został wykreślony.
 
-§ 7. Z kwoty przypadającej dłużnikowi po zaspokojeniu wszystkich wierzytelności, o których mowa w § 1–6, pozostawia się na rachunku depozytowym Ministra Finansów sumę stanowiącą równowartość minimalnego wynagrodzenia za pracę za okres roku – na każdego wierzyciela prowadzącego egzekucję należności alimentacyjnych, o ile zachodzą podstawy do przyjęcia, że należności zabezpieczone zgodnie z § 1 pkt 2 nie wystarczą na pełne zaspokojenie przyszłych należności tych wierzycieli. Przepis § 3 zdanie drugie stosuje się odpowiednio.
+§ 7. Z kwoty przypadającej dłużnikowi po zaspokojeniu wszystkich wierzytelności, o których mowa w § 1–6, pozostawia się na rachunku depozytowym Ministra Finansów sumę stanowiącą równowartość minimalnego wynagrodzenia za pracę za okres roku – na każdego wierzyciela prowadzącego egzekucję należności alimentacyjnych, o ile zachodzą podstawy do przyjęcia, że należności zabezpieczone zgodnie z § 1 pkt 2¹ nie wystarczą na pełne zaspokojenie przyszłych należności tych wierzycieli. Przepis § 3² zdanie drugie stosuje się odpowiednio.
 
-§ 8. Przepisów § 1 pkt 2 oraz § 7 nie stosuje się w przypadku, jeżeli w wyniku prowadzonych wcześniej egzekucji przeciwko dłużnikowi pozostawiono na rachunku depozytowym Ministra Finansów sumę stanowiącą równowartość minimalnego wynagrodzenia za pracę za okres dwóch lat – na każdego wierzyciela prowadzącego egzekucję należności alimentacyjnych. W razie potrzeby zdeponowana kwota podlega jednak uzupełnieniu do wysokości określonej w zdaniu pierwszym.
+§ 8. Przepisów § 1 pkt 2¹ oraz § 7 nie stosuje się w przypadku, jeżeli w wyniku prowadzonych wcześniej egzekucji przeciwko dłużnikowi pozostawiono na rachunku depozytowym Ministra Finansów sumę stanowiącą równowartość minimalnego wynagrodzenia za pracę za okres dwóch lat – na każdego wierzyciela prowadzącego egzekucję należności alimentacyjnych. W razie potrzeby zdeponowana kwota podlega jednak uzupełnieniu do wysokości określonej w zdaniu pierwszym.
 
 **Art. 1026.**
 
 § 1. Jeżeli suma objęta podziałem nie wystarcza na zaspokojenie w całości wszystkich należności i praw tej samej kategorii, należności zaliczone w artykule poprzedzającym do kategorii czwartej i piątej będą zaspokojone w kolejności odpowiadającej przysługującemu im pierwszeństwu, inne zaś należności – stosunkowo do wysokości każdej z nich.
 
-§ 1. Jeżeli z kwoty uzyskanej z egzekucji zaspokojeniu podlegają zarówno wierzytelności zabezpieczone hipoteką, jak i prawa lub roszczenia ciążące na nieruchomości, o pierwszeństwie między hipoteką a tymi prawami lub roszczeniami rozstrzyga chwila, od której liczy się skutki wpisu hipoteki, prawa lub roszczenia do księgi wieczystej.
+§ 1¹. Jeżeli z kwoty uzyskanej z egzekucji zaspokojeniu podlegają zarówno wierzytelności zabezpieczone hipoteką, jak i prawa lub roszczenia ciążące na nieruchomości, o pierwszeństwie między hipoteką a tymi prawami lub roszczeniami rozstrzyga chwila, od której liczy się skutki wpisu hipoteki, prawa lub roszczenia do księgi wieczystej.
 
 § 2. Wydzieloną wierzycielowi sumę zalicza się przede wszystkim na koszty postępowania, następnie na odsetki, a w końcu na sumę dłużną.
 
@@ -10453,7 +10572,7 @@ source: pdf
 
 § 1. Odpis planu podziału doręcza się dłużnikowi, osobom uczestniczącym w podziale oraz innym osobom, które zgłosiły swój udział, a ich należności nie zostały uwzględnione w podziale.
 
-§ 2. Zarzuty przeciwko planowi podziału wnosi się do organu egzekucyjnego, który go sporządził, w terminie dwóch tygodni od dnia doręczenia tego planu. Przepisów art. 132 § 1, 1 i 1 nie stosuje się.
+§ 2. Zarzuty przeciwko planowi podziału wnosi się do organu egzekucyjnego, który go sporządził, w terminie dwóch tygodni od dnia doręczenia tego planu. Przepisów art. 132 § 1, 1⁴ i 1⁵ nie stosuje się.
 
 § 3. O zarzutach wniesionych do komornika rozstrzyga sąd.
 
@@ -10483,11 +10602,11 @@ source: pdf
 
 § 1. Na podstawie oświadczenia pracodawcy o wynagrodzeniu dłużnika oraz spisu wierzytelności i praw osób uczestniczących w podziale komornik sporządza plan podziału, ustalając, w jakim procencie przypada na każdego wierzyciela udział w sumach potrąconych każdorazowo przez pracodawcę z wynagrodzenia dłużnika i wpłaconych komornikowi. Jeżeli zaś komornik nie może sporządzić planu podziału na podstawie samego oświadczenia pracodawcy, sporządzi go niezwłocznie po złożeniu na rachunek depozytowy Ministra Finansów sumy podlegającej podziałowi.
 
-§ 1. Wierzyciel może zrzec się doręczenia planu podziału, o którym mowa w § 1, podając jednocześnie adres poczty elektronicznej. W takim przypadku termin do wniesienia zarzutów przeciwko planowi podziału zaczyna biec od dnia wysłania wierzycielowi, na podany adres poczty elektronicznej, informacji o treści planu podziału.
+§ 1¹. Wierzyciel może zrzec się doręczenia planu podziału, o którym mowa w § 1, podając jednocześnie adres poczty elektronicznej. W takim przypadku termin do wniesienia zarzutów przeciwko planowi podziału zaczyna biec od dnia wysłania wierzycielowi, na podany adres poczty elektronicznej, informacji o treści planu podziału.
 
 § 2. Razem z planem podziału należy doręczyć odpis oświadczenia pracodawcy o wynagrodzeniu dłużnika.
 
-§ 3. Przy podziale sum, o których mowa w § 1, przepisów art. 1025 § 1 pkt 2 oraz § 7 i 8 nie stosuje się.
+§ 3. Przy podziale sum, o których mowa w § 1, przepisów art. 1025 § 1 pkt 2¹ oraz § 7 i 8 nie stosuje się.
 
 **Art. 1030.** W podziale sum uzyskanych w sposób przewidziany w art. 1029 oprócz wierzyciela egzekwującego uczestniczą: wierzyciele składający tytuł wykonawczy z dowodem doręczenia dłużnikowi wezwania do zapłaty, wierzyciele, którzy uzyskali zabezpieczenie powództwa, oraz wierzyciele, którym przysługuje umowne prawo zastawu i którzy udowodnili je dokumentem urzędowym lub prywatnym z podpisem urzędowo poświadczonym, jak również wierzyciele, którym przysługuje ustawowe prawo zastawu i którzy udowodnili je dokumentem, jeżeli zgłosili swe wierzytelności najpóźniej w dniu złożenia na rachunek depozytowy Ministra Finansów sumy ulegającej podziałowi.
 
@@ -10578,11 +10697,11 @@ source: pdf
 
 § 4. Wykonując obowiązek opróżnienia lokalu służącego zaspokojeniu potrzeb mieszkaniowych dłużnika na podstawie tytułu wykonawczego, z którego nie wynika uprawnienie dłużnika do zawarcia umowy najmu socjalnego lokalu lub prawo do lokalu zamiennego, komornik usunie dłużnika do innego lokalu lub pomieszczenia, do którego dłużnikowi przysługuje tytuł prawny i w którym może on zamieszkać. Jeżeli dłużnikowi nie przysługuje tytuł prawny do innego lokalu lub pomieszczenia, w którym może zamieszkać, komornik wstrzyma się z dokonaniem czynności do czasu, gdy gmina właściwa ze względu na miejsce położenia lokalu podlegającego opróżnieniu, na wniosek komornika, wskaże dłużnikowi tymczasowe pomieszczenie.
 
-§ 4. (uchylony)
+§ 4¹. (uchylony)
 
 § 5. Komornik nie może wstrzymać się z dokonaniem czynności, jeżeli wierzyciel lub dłużnik albo osoba trzecia wskaże pomieszczenie odpowiadające wymogom tymczasowego pomieszczenia.
 
-§ 5. Jeżeli dłużnikowi nie przysługuje prawo do tymczasowego pomieszczenia, komornik usunie dłużnika do noclegowni, schroniska lub innej placówki zapewniającej miejsca noclegowe, wskazanej na wniosek komornika przez gminę właściwą ze względu na miejsce położenia lokalu podlegającego opróżnieniu.
+§ 5¹. Jeżeli dłużnikowi nie przysługuje prawo do tymczasowego pomieszczenia, komornik usunie dłużnika do noclegowni, schroniska lub innej placówki zapewniającej miejsca noclegowe, wskazanej na wniosek komornika przez gminę właściwą ze względu na miejsce położenia lokalu podlegającego opróżnieniu.
 
 § 6. (uchylony)
 
@@ -10610,19 +10729,19 @@ source: pdf
 
 § 1. Jeżeli w samym tytule egzekucyjnym nie postanowiono, że w razie niewykonania przez dłużnika w wyznaczonym terminie czynności, którą może wykonać także inna osoba, wierzyciel będzie umocowany do wykonania tej czynności na koszt dłużnika – sąd, w którego okręgu czynność ma być wykonana, na wniosek wierzyciela wezwie dłużnika do jej wykonania w wyznaczonym terminie.
 
-§ 1. W postępowaniu prowadzonym na podstawie niniejszego artykułu sąd bada fakt wykonania przez dłużnika czynności nakazanej tytułem wykonawczym, stosując odpowiednio przepisy o postępowaniu nieprocesowym.
+§ 1¹. W postępowaniu prowadzonym na podstawie niniejszego artykułu sąd bada fakt wykonania przez dłużnika czynności nakazanej tytułem wykonawczym, stosując odpowiednio przepisy o postępowaniu nieprocesowym.
 
-§ 1. W razie stwierdzenia, że w wyznaczonym terminie dłużnik nie wykonał czynności, sąd udzieli wierzycielowi umocowania do wykonania czynności na koszt dłużnika, wyznaczając odpowiedni termin do jej wykonania. Termin wykonania czynności może być na uzasadniony wniosek wierzyciela przedłużony.
+§ 1². W razie stwierdzenia, że w wyznaczonym terminie dłużnik nie wykonał czynności, sąd udzieli wierzycielowi umocowania do wykonania czynności na koszt dłużnika, wyznaczając odpowiedni termin do jej wykonania. Termin wykonania czynności może być na uzasadniony wniosek wierzyciela przedłużony.
 
-§ 1. Dłużnik może wykonać czynność nakazaną tytułem wykonawczym do chwili rozpoczęcia wykonania czynności przez wierzyciela. W razie wykonania czynności po tej chwili, dłużnik jest obowiązany zwrócić wierzycielowi, na jego wniosek, poniesione koszty.
+§ 1³. Dłużnik może wykonać czynność nakazaną tytułem wykonawczym do chwili rozpoczęcia wykonania czynności przez wierzyciela. W razie wykonania czynności po tej chwili, dłużnik jest obowiązany zwrócić wierzycielowi, na jego wniosek, poniesione koszty.
 
-§ 1. Udzielając wierzycielowi umocowania, sąd może oznaczyć, na wniosek którejkolwiek ze stron, maksymalną wysokość kosztów czynności, z uwzględnieniem średnich cen obowiązujących na danym rynku. Postanowienie w tym przedmiocie zapada po przeprowadzeniu rozprawy. Z wnioskiem o oznaczenie maksymalnej wysokości kosztów czynności może wystąpić także wierzyciel, którego w tytule egzekucyjnym umocowano do wykonania czynności na koszt dłużnika.
+§ 1⁴. Udzielając wierzycielowi umocowania, sąd może oznaczyć, na wniosek którejkolwiek ze stron, maksymalną wysokość kosztów czynności, z uwzględnieniem średnich cen obowiązujących na danym rynku. Postanowienie w tym przedmiocie zapada po przeprowadzeniu rozprawy. Z wnioskiem o oznaczenie maksymalnej wysokości kosztów czynności może wystąpić także wierzyciel, którego w tytule egzekucyjnym umocowano do wykonania czynności na koszt dłużnika.
 
-§ 1. Po wykonaniu czynności wierzyciel może wystąpić do sądu o przyznanie mu od dłużnika zwrotu udokumentowanych i celowych kosztów czynności, przy czym ich suma nie może przekraczać maksymalnej wysokości kosztów oznaczonej przez sąd zgodnie z § 1 .
+§ 1⁵. Po wykonaniu czynności wierzyciel może wystąpić do sądu o przyznanie mu od dłużnika zwrotu udokumentowanych i celowych kosztów czynności, przy czym ich suma nie może przekraczać maksymalnej wysokości kosztów oznaczonej przez sąd zgodnie z § 1⁴.
 
-§ 1. Prawomocne postanowienie sądu przyznające wierzycielowi od dłużnika zwrot kosztów czynności podlega wykonaniu bez zaopatrywania go w klauzulę wykonalności. Powyższe nie wyłącza dochodzenia przez wierzyciela zwrotu pozostałych poniesionych kosztów na zasadach ogólnych.
+§ 1⁶. Prawomocne postanowienie sądu przyznające wierzycielowi od dłużnika zwrot kosztów czynności podlega wykonaniu bez zaopatrywania go w klauzulę wykonalności. Powyższe nie wyłącza dochodzenia przez wierzyciela zwrotu pozostałych poniesionych kosztów na zasadach ogólnych.
 
-§ 1. Jeżeli wierzyciel w terminie sześciu miesięcy od daty upływu wyznaczonego mu terminu nie zgłosił faktu dokonania czynności, sąd umarza postępowanie. Powyższe nie wyłącza dochodzenia przez wierzyciela zwrotu poniesionych kosztów na zasadach ogólnych.
+§ 1⁷. Jeżeli wierzyciel w terminie sześciu miesięcy od daty upływu wyznaczonego mu terminu nie zgłosił faktu dokonania czynności, sąd umarza postępowanie. Powyższe nie wyłącza dochodzenia przez wierzyciela zwrotu poniesionych kosztów na zasadach ogólnych.
 
 § 2. Przepisów niniejszego artykułu nie stosuje się do czynności polegających na świadczeniu rzeczy oznaczonych co do tożsamości lub na złożeniu oświadczenia odpowiedniej treści i w odpowiedniej formie w związku z naruszeniem dóbr osobistych.
 
@@ -10630,7 +10749,7 @@ source: pdf
 
 § 1. Jeżeli dłużnik ma wykonać czynność, której inna osoba wykonać za niego nie może, a której wykonanie zależy wyłącznie od jego woli, sąd, w którego okręgu czynność ma być wykonana, na wniosek wierzyciela po wysłuchaniu stron wyznaczy dłużnikowi termin do wykonania i zagrozi mu grzywną na wypadek, gdyby w wyznaczonym terminie czynności nie wykonał.
 
-§ 1. W sprawach z zakresu prawa pracy wierzyciel może złożyć wniosek, o którym mowa w § 1, do sądu właściwości ogólnej dłużnika albo do sądu, w którego okręgu praca jest, była lub miała być wykonywana, albo do sądu, w okręgu którego znajduje się zakład pracy.
+§ 1¹. W sprawach z zakresu prawa pracy wierzyciel może złożyć wniosek, o którym mowa w § 1, do sądu właściwości ogólnej dłużnika albo do sądu, w którego okręgu praca jest, była lub miała być wykonywana, albo do sądu, w okręgu którego znajduje się zakład pracy.
 
 § 2. Jeżeli wykonanie czynności wymaga wydatków pieniężnych lub dostarczenia materiałów, a obowiązek dostarczenia ich ciąży na wierzycielu, sąd przystąpi do egzekucji w myśl paragrafu poprzedzającego dopiero po wykazaniu przez wierzyciela, że dokonał czynności, od których zależy obowiązek dłużnika, chyba że tytuł egzekucyjny zawiera w tym względzie inne zarządzenie.
 
@@ -10662,7 +10781,7 @@ source: pdf
 
 § 2. Po stwierdzeniu, że dłużnik w dalszym ciągu działał wbrew obowiązkowi, sąd, na wniosek wierzyciela, po wysłuchaniu stron, nakazuje dłużnikowi zapłatę wierzycielowi sumy pieniężnej. Tak samo sąd postąpi w razie dalszego wniosku wierzyciela.
 
-§ 3. Przepisy art. 1050 § 2 zdanie trzecie i czwarte, art. 1050 § 4 oraz art. 1051 § 2 i 3 stosuje się odpowiednio.
+§ 3. Przepisy art. 1050¹ § 2 zdanie trzecie i czwarte, art. 1050¹ § 4 oraz art. 1051 § 2 i 3 stosuje się odpowiednio.
 
 **Art. 1052.** W jednym postanowieniu sąd może wymierzyć grzywnę niewyższą niż piętnaście tysięcy złotych, chyba że dwukrotne wymierzenie grzywny okazało się nieskuteczne. Ogólna suma grzywien w tej samej sprawie nie może przewyższać miliona złotych. W razie wykonania czynności przez dłużnika lub umorzenia postępowania grzywny niezapłacone do tego czasu ulegają umorzeniu.
 
@@ -10680,7 +10799,7 @@ source: pdf
 
 § 3. Jeżeli dłużnik zgłosił się ponownie do wykonania czynności, sąd może odmówić zwolnienia go z aresztu przed upływem oznaczonego czasu.
 
-**Art. 1055.** Na postanowienie sądu co do wezwania dłużnika do wykonania czynności, zagrożenia grzywną i jej zamiany na areszt, co do zabezpieczenia szkody wierzyciela oraz na postanowienia, o których mowa w art. 1050 § 1–3 oraz art. 1051 § 1 i 2, przysługuje zażalenie.
+**Art. 1055.** Na postanowienie sądu co do wezwania dłużnika do wykonania czynności, zagrożenia grzywną i jej zamiany na areszt, co do zabezpieczenia szkody wierzyciela oraz na postanowienia, o których mowa w art. 1050¹ § 1–3 oraz art. 1051¹ § 1 i 2, przysługuje zażalenie.
 
 **Art. 1056.**
 
@@ -10712,9 +10831,9 @@ source: pdf
 
 § 1. Jeżeli dłużnikiem jest Skarb Państwa, wierzyciel – wskazując na tytuł egzekucyjny – wzywa do spełnienia świadczenia bezpośrednio państwową jednostkę organizacyjną, z której działalnością wiąże się to świadczenie; jednostka ta jest obowiązana spełnić niezwłocznie świadczenie stwierdzone tytułem egzekucyjnym.
 
-§ 1. W sprawach o naprawienie szkody wyrządzonej przez wydanie ustawy, rozporządzenia Rady Ministrów lub rozporządzenia innego organu konstytucyjnie do tego powołanego, niezgodnych z Konstytucją, ratyfikowaną umową międzynarodową lub ustawą, a także w sprawie o naprawienie szkody wyrządzonej przez niewydanie takiego aktu normatywnego, którego obowiązek wydania przewiduje przepis prawa, wierzyciel – wskazując na tytuł egzekucyjny – wzywa do spełnienia świadczenia bezpośrednio ministra właściwego do spraw finansów publicznych, który jest obowiązany spełnić niezwłocznie świadczenie stwierdzone tytułem egzekucyjnym ze środków utworzonej w ramach budżetu państwa rezerwy celowej.
+§ 1¹. W sprawach o naprawienie szkody wyrządzonej przez wydanie ustawy, rozporządzenia Rady Ministrów lub rozporządzenia innego organu konstytucyjnie do tego powołanego, niezgodnych z Konstytucją, ratyfikowaną umową międzynarodową lub ustawą, a także w sprawie o naprawienie szkody wyrządzonej przez niewydanie takiego aktu normatywnego, którego obowiązek wydania przewiduje przepis prawa, wierzyciel – wskazując na tytuł egzekucyjny – wzywa do spełnienia świadczenia bezpośrednio ministra właściwego do spraw finansów publicznych, który jest obowiązany spełnić niezwłocznie świadczenie stwierdzone tytułem egzekucyjnym ze środków utworzonej w ramach budżetu państwa rezerwy celowej.
 
-§ 2. W wypadku gdy tytuł egzekucyjny, obejmujący należność pieniężną, nie zostanie wykonany w ciągu dwóch tygodni od dnia doręczenia wezwania, o którym mowa w § 1, wierzyciel może wystąpić do sądu o nadanie tytułowi egzekucyjnemu klauzuli wykonalności w celu przeprowadzenia egzekucji z rachunku bankowego właściwej państwowej jednostki organizacyjnej dłużnika. W przypadku, o którym mowa w § 1 , egzekucję prowadzi się z rachunków bankowych służących do obsługi centralnego rachunku bieżącego budżetu państwa.
+§ 2. W wypadku gdy tytuł egzekucyjny, obejmujący należność pieniężną, nie zostanie wykonany w ciągu dwóch tygodni od dnia doręczenia wezwania, o którym mowa w § 1, wierzyciel może wystąpić do sądu o nadanie tytułowi egzekucyjnemu klauzuli wykonalności w celu przeprowadzenia egzekucji z rachunku bankowego właściwej państwowej jednostki organizacyjnej dłużnika. W przypadku, o którym mowa w § 1¹, egzekucję prowadzi się z rachunków bankowych służących do obsługi centralnego rachunku bieżącego budżetu państwa.
 
 § 3. W wypadku gdy w terminie, o którym mowa w paragrafie poprzedzającym, nie zostanie wykonany tytuł egzekucyjny obejmujący świadczenie niepieniężne, sąd, na wniosek wierzyciela, wyznacza termin do spełnienia świadczenia kierownikowi właściwej państwowej jednostki organizacyjnej i temu kierownikowi wymierza grzywnę w razie niespełnienia świadczenia w wyznaczonym terminie.
 
@@ -10816,7 +10935,7 @@ source: pdf
 
 **Art. 1064¹⁵.**
 
-§ 1. Wydając postanowienie o wszczęciu egzekucji, sąd ustanawia zarząd przymusowy nad przedsiębiorstwem lub gospodarstwem rolnym podlegającym sprzedaży. Do zarządu tego stosuje się odpowiednio przepisy art. 1064 –1064 .
+§ 1. Wydając postanowienie o wszczęciu egzekucji, sąd ustanawia zarząd przymusowy nad przedsiębiorstwem lub gospodarstwem rolnym podlegającym sprzedaży. Do zarządu tego stosuje się odpowiednio przepisy art. 1064¹–1064¹¹.
 
 § 2. Postanowienie o wszczęciu egzekucji sąd przesyła do sądu właściwego do prowadzenia księgi wieczystej dla nieruchomości wchodzącej w skład przedsiębiorstwa lub gospodarstwa rolnego. Sąd właściwy do prowadzenia księgi wieczystej z urzędu dokonuje wpisu o wszczęciu egzekucji albo składa postanowienie do zbioru dokumentów. W razie wszczęcia egzekucji przeciwko przedsiębiorcy podlegającemu wpisowi do właściwego rejestru, sąd przesyła postanowienie o wszczęciu egzekucji w celu złożenia do akt rejestrowych. Ponadto sąd zarządza zamieszczenie ogłoszenia o wszczęciu egzekucji w Monitorze Sądowym i Gospodarczym oraz na stronie internetowej Krajowej Rady Komorniczej. Sąd może również zarządzić zamieszczenie ogłoszenia w dzienniku lub czasopiśmie poczytnym w danej miejscowości właściwej ze względu na miejsce położenia nieruchomości wchodzącej w skład przedsiębiorstwa lub gospodarstwa rolnego.
 
@@ -10840,7 +10959,7 @@ source: pdf
 
 **Art. 1064¹⁹.**
 
-§ 1. Sąd zarządzi zamieszczenie ogłoszenia postanowienia, o którym mowa w art. 1064 § 1, w Monitorze Sądowym i Gospodarczym oraz na stronie internetowej Krajowej Rady Komorniczej. Sąd może również zarządzić zamieszczenie tego ogłoszenia w dzienniku lub czasopiśmie poczytnym w danej miejscowości właściwej ze względu na miejsce położenia nieruchomości wchodzącej w skład przedsiębiorstwa lub gospodarstwa rolnego.
+§ 1. Sąd zarządzi zamieszczenie ogłoszenia postanowienia, o którym mowa w art. 1064¹⁶ § 1, w Monitorze Sądowym i Gospodarczym oraz na stronie internetowej Krajowej Rady Komorniczej. Sąd może również zarządzić zamieszczenie tego ogłoszenia w dzienniku lub czasopiśmie poczytnym w danej miejscowości właściwej ze względu na miejsce położenia nieruchomości wchodzącej w skład przedsiębiorstwa lub gospodarstwa rolnego.
 
 § 2. O wydaniu postanowienia nakazującego sprzedaż zarządca zawiadomi uczestników stosownie do art. 954.
 
@@ -10862,7 +10981,7 @@ source: pdf
 
 **Art. 1064²².**
 
-§ 1. Nabywca przedsiębiorstwa lub gospodarstwa rolnego w egzekucji prowadzonej według przepisów niniejszego rozdziału jest odpowiedzialny solidarnie z dłużnikiem za ujawnione w toku egzekucji zobowiązania związane z prowadzeniem przedsiębiorstwa lub gospodarstwa rolnego według zasad określonych w art. 55 Kodeksu cywilnego.
+§ 1. Nabywca przedsiębiorstwa lub gospodarstwa rolnego w egzekucji prowadzonej według przepisów niniejszego rozdziału jest odpowiedzialny solidarnie z dłużnikiem za ujawnione w toku egzekucji zobowiązania związane z prowadzeniem przedsiębiorstwa lub gospodarstwa rolnego według zasad określonych w art. 55⁴ Kodeksu cywilnego.
 
 § 2. Jeżeli przed zawarciem umowy sprzedaży przedsiębiorstwa lub gospodarstwa rolnego nabywca spłacił lub przejął zobowiązania, o których mowa w § 1, wartość przejętych należności zalicza się na poczet ceny kupna. Jeżeli nabywca wcześniej wpłacił cenę niepomniejszoną o tę wartość, zarządca zwraca mu nadwyżkę w terminie tygodniowym od daty zawarcia umowy sprzedaży. Zaliczenie lub zwrot nadwyżki nastąpi na podstawie dokumentów urzędowych lub prywatnych z podpisem urzędowo poświadczonym, stwierdzających spłatę lub przejęcie zobowiązań wymienionych w § 1.
 
@@ -10944,6 +11063,8 @@ source: pdf
 
 # CZĘŚĆ CZWARTA PRZEPISY Z ZAKRESU MIĘDZYNARODOWEGO POSTĘPOWANIA CYWILNEGO
 
+(Przepis wstępny – uchylone)
+
 **Art. 1096.** (uchylony)
 
 ## KSIĘGA PIERWSZA JURYSDYKCJA KRAJOWA
@@ -10979,6 +11100,8 @@ source: pdf
 § 1. Jeżeli brak podstaw uzasadniających jurysdykcję krajową w sprawie, a przeprowadzenie postępowania przed sądem lub innym organem państwa obcego nie jest możliwe albo nie można wymagać jego przeprowadzenia, sprawa należy do jurysdykcji krajowej, gdy wykazuje wystarczający związek z polskim porządkiem prawnym.
 
 § 2. W razie prawomocnego ustalenia przez sąd, że orzeczenie sądu lub innego organu państwa obcego nie podlega uznaniu w Rzeczypospolitej Polskiej, sprawa rozstrzygnięta tym orzeczeniem należy do jurysdykcji krajowej mimo braku podstaw uzasadniających tę jurysdykcję, jeżeli wykazuje wystarczający związek z polskim porządkiem prawnym.
+
+(oznaczenie oraz tytuł Tytułu II – uchylone)
 
 **Art. 1100.** (uchylony)
 
@@ -11046,7 +11169,7 @@ source: pdf
 
 § 2. W sprawach, o których mowa w § 1, druga strona umowy z konsumentem jest traktowana jak podmiot mający miejsce zamieszkania albo siedzibę w Rzeczypospolitej Polskiej, jeżeli ma zakład lub oddział w Rzeczypospolitej Polskiej, a umowa z konsumentem została zawarta w ramach działalności zakładu lub oddziału.
 
-**Art. 1103⁷.** Sprawy rozpoznawane w procesie, inne niż wymienione w art. 1103 –1103 , należą do jurysdykcji krajowej także wtedy, gdy dotyczą:
+**Art. 1103⁷.** Sprawy rozpoznawane w procesie, inne niż wymienione w art. 1103¹–1103⁶, należą do jurysdykcji krajowej także wtedy, gdy dotyczą:
 
 - **1)** zobowiązania wynikającego z czynności prawnej, które zostało wykonane albo ma lub miało być wykonane w Rzeczypospolitej Polskiej;
 - **2)** zobowiązania niewynikającego z czynności prawnej, które powstało w Rzeczypospolitej Polskiej;
@@ -11127,7 +11250,7 @@ source: pdf
 - **1)** dziecko, którego sprawa dotyczy, ma miejsce zamieszkania lub miejsce zwykłego pobytu w Rzeczypospolitej Polskiej lub
 - **2)** wnioskodawca i dziecko, którego sprawa dotyczy, są obywatelami polskimi.
 
-§ 2. Do jurysdykcji krajowej należą także sprawy dotyczące władzy rodzicielskiej lub kontaktów, o których mowa w art. 569 § 1 , jeżeli uczestnicy wyrazili na to zgodę lub uznali jurysdykcję sądu polskiego w toku postępowania w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r.
+§ 2. Do jurysdykcji krajowej należą także sprawy dotyczące władzy rodzicielskiej lub kontaktów, o których mowa w art. 569¹ § 1¹, jeżeli uczestnicy wyrazili na to zgodę lub uznali jurysdykcję sądu polskiego w toku postępowania w sprawach o odebranie osoby podlegającej władzy rodzicielskiej lub pozostającej pod opieką prowadzonych na podstawie konwencji haskiej z 1980 r.
 
 **Art. 1106⁴.**
 
@@ -11139,7 +11262,7 @@ source: pdf
 
 **Art. 1106⁵.**
 
-§ 1. Sąd występujący do sądu lub innego organu państwa obcego z wnioskiem sporządzonym na podstawie art. 8 ust. 1 tiret pierwsze konwencji haskiej z 1996 r. wyznacza termin sześciu tygodni od dnia doręczenia postanowienia, o którym mowa w art. 1106 pkt 1, na stwierdzenie jurysdykcji przez sąd lub inny organ państwa obcego i powiadomienie sądu występującego.
+§ 1. Sąd występujący do sądu lub innego organu państwa obcego z wnioskiem sporządzonym na podstawie art. 8 ust. 1 tiret pierwsze konwencji haskiej z 1996 r. wyznacza termin sześciu tygodni od dnia doręczenia postanowienia, o którym mowa w art. 1106⁷ pkt 1, na stwierdzenie jurysdykcji przez sąd lub inny organ państwa obcego i powiadomienie sądu występującego.
 
 § 2. W przypadku gdy w terminie, o którym mowa w § 1, sąd lub inny organ państwa obcego nie udzieli odpowiedzi, przyjmuje się, że sąd lub inny organ państwa obcego nie stwierdził swojej jurysdykcji.
 
@@ -11189,9 +11312,9 @@ source: pdf
 
 § 3. Do jurysdykcji krajowej należą również inne sprawy rozpoznawane przez sąd rejestrowy, jeżeli właściwy miejscowo sąd rejestrowy znajduje się w Rzeczypospolitej Polskiej.
 
-**Art. 1110.** Do jurysdykcji krajowej należą również inne niż wymienione w art. 1106–1109 sprawy rozpoznawane w postępowaniu nieprocesowym, jeżeli sprawa dotyczy osoby będącej obywatelem polskim, cudzoziemca mającego miejsce zamieszkania lub miejsce zwykłego pobytu w Rzeczypospolitej Polskiej albo osoby prawnej lub niebędącej osobą prawną jednostki organizacyjnej, mającej siedzibę w Rzeczypospolitej Polskiej, a także, jeżeli sprawa z innych względów wykazuje wystarczający związek z polskim porządkiem prawnym.
+**Art. 1110.** Do jurysdykcji krajowej należą również inne niż wymienione w art. 1106–1109¹ sprawy rozpoznawane w postępowaniu nieprocesowym, jeżeli sprawa dotyczy osoby będącej obywatelem polskim, cudzoziemca mającego miejsce zamieszkania lub miejsce zwykłego pobytu w Rzeczypospolitej Polskiej albo osoby prawnej lub niebędącej osobą prawną jednostki organizacyjnej, mającej siedzibę w Rzeczypospolitej Polskiej, a także, jeżeli sprawa z innych względów wykazuje wystarczający związek z polskim porządkiem prawnym.
 
-**Art. 1110¹.** W sprawach o podział majątku wspólnego, o dział spadku, jak również w sprawach dotyczących zarządu związanego ze współwłasnością i o zniesienie współwłasności, przepisy art. 1104–1105 stosuje się odpowiednio.
+**Art. 1110¹.** W sprawach o podział majątku wspólnego, o dział spadku, jak również w sprawach dotyczących zarządu związanego ze współwłasnością i o zniesienie współwłasności, przepisy art. 1104–1105¹ stosuje się odpowiednio.
 
 **Art. 1110².** Jurysdykcja krajowa w sprawach rozpoznawanych w postępowaniu nieprocesowym jest wyłączna w zakresie, w którym rozstrzygnięcie dotyczy praw rzeczowych na nieruchomości lub posiadania nieruchomości położonej w Rzeczypospolitej Polskiej.
 
@@ -11398,7 +11521,7 @@ source: pdf
 - **1)** ich wykonanie byłoby sprzeczne z podstawowymi zasadami porządku prawnego Rzeczypospolitej Polskiej (klauzula porządku publicznego);
 - **2)** ich wykonanie nie należy do zakresu działania sądów polskich;
 - **3)** państwo, z którego pochodzi wniosek, odmawia sądom polskim wykonywania takich czynności;
-- **4)** nie została złożona w terminie zaliczka, o której mowa w art. 1135 § 3.
+- **4)** nie została złożona w terminie zaliczka, o której mowa w art. 1135¹ § 3.
 
 **Art. 1135¹.**
 
@@ -11424,7 +11547,7 @@ source: pdf
 
 § 2. Przepis § 1 stosuje się odpowiednio do doręczania pism sądowych obywatelom polskim przebywającym za granicą, którzy korzystają z immunitetu dyplomatycznego lub konsularnego.
 
-**Art. 1135⁴.** Przepisy art. 1135–1135 stosuje się odpowiednio do wykonywania przez sądy polskie innych czynności niż przeprowadzanie dowodu oraz do doręczania pism pozasądowych.
+**Art. 1135⁴.** Przepisy art. 1135–1135³ stosuje się odpowiednio do wykonywania przez sądy polskie innych czynności niż przeprowadzanie dowodu oraz do doręczania pism pozasądowych.
 
 **Art. 1135⁵.**
 
@@ -11476,7 +11599,7 @@ source: pdf
 
 **Art. 1142¹.** W zakresie nieuregulowanym w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 650/2012 z dnia 4 lipca 2012 r. w sprawie jurysdykcji, prawa właściwego, uznawania i wykonywania orzeczeń, przyjmowania i wykonywania dokumentów urzędowych dotyczących dziedziczenia oraz w sprawie ustanowienia europejskiego poświadczenia spadkowego (Dz. Urz. UE L 201 z 27.07.2012, str. 107, z późn. zm.) do postępowań dotyczących europejskiego poświadczenia spadkowego stosuje się odpowiednio przepisy o stwierdzeniu nabycia spadku i przedmiotu zapisu windykacyjnego, chyba że przepisy niniejszego tytułu stanowią inaczej.
 
-**Art. 1142².** W postępowaniach dotyczących europejskiego poświadczenia spadkowego sąd może orzekać na posiedzeniu niejawnym. Przepisu art. 509 § 3 nie stosuje się.
+**Art. 1142².** W postępowaniach dotyczących europejskiego poświadczenia spadkowego sąd może orzekać na posiedzeniu niejawnym. Przepisu art. 509¹ § 3 nie stosuje się.
 
 **Art. 1142³.**
 
@@ -11484,9 +11607,9 @@ source: pdf
 
 § 2. Wnioskodawcy doręcza się postanowienie o wydaniu europejskiego poświadczenia spadkowego wraz z poświadczonym odpisem tego poświadczenia.
 
-**Art. 1142⁴.** W razie stwierdzenia, że istnieje określona w rozporządzeniu, o którym mowa w art. 1142 , podstawa do zmiany lub uchylenia europejskiego poświadczenia spadkowego, sąd może je zmienić lub uchylić także z urzędu.
+**Art. 1142⁴.** W razie stwierdzenia, że istnieje określona w rozporządzeniu, o którym mowa w art. 1142¹, podstawa do zmiany lub uchylenia europejskiego poświadczenia spadkowego, sąd może je zmienić lub uchylić także z urzędu.
 
-**Art. 1142⁵.** Sąd z urzędu doręcza postanowienie o sprostowaniu, zmianie lub uchyleniu europejskiego poświadczenia spadkowego albo zawieszeniu jego skutków wraz z pouczeniem o przysługującym środku odwoławczym. Przepis art. 1142 § 1 zdanie drugie stosuje się odpowiednio. Postanowienia w tym przedmiocie sąd doręcza z urzędu także wszystkim osobom, którym wydano poświadczone odpisy europejskiego poświadczenia spadkowego.
+**Art. 1142⁵.** Sąd z urzędu doręcza postanowienie o sprostowaniu, zmianie lub uchyleniu europejskiego poświadczenia spadkowego albo zawieszeniu jego skutków wraz z pouczeniem o przysługującym środku odwoławczym. Przepis art. 1142³ § 1 zdanie drugie stosuje się odpowiednio. Postanowienia w tym przedmiocie sąd doręcza z urzędu także wszystkim osobom, którym wydano poświadczone odpisy europejskiego poświadczenia spadkowego.
 
 **Art. 1142⁶.**
 
@@ -11638,7 +11761,7 @@ source: pdf
 
 **Art. 1151².**
 
-§ 1. Egzekucja na podstawie orzeczenia sądu państwa obcego może być wszczęta po uprawomocnieniu się postanowienia o nadaniu klauzuli wykonalności. Do czasu upływu terminu do wniesienia zażalenia na postanowienie sądu okręgowego o nadaniu klauzuli wykonalności, a w razie wniesienia zażalenia – do czasu jego rozpoznania przez sąd apelacyjny, postanowienie to stanowi tytuł zabezpieczenia. Sposób zabezpieczenia określa wierzyciel we wniosku o dokonanie zabezpieczenia. Dla orzeczeń obejmujących roszczenia pieniężne dopuszczalne są wyłącznie rodzaje zabezpieczeń wymienione w art. 747. W razie potrzeby rodzaj zabezpieczenia może określić na wniosek wierzyciela także sąd okręgowy w postanowieniu o nadaniu klauzuli wykonalności. Do zabezpieczenia tego art. 750– 752 , art. 754 , art. 755 i art. 757 stosuje się odpowiednio.
+§ 1. Egzekucja na podstawie orzeczenia sądu państwa obcego może być wszczęta po uprawomocnieniu się postanowienia o nadaniu klauzuli wykonalności. Do czasu upływu terminu do wniesienia zażalenia na postanowienie sądu okręgowego o nadaniu klauzuli wykonalności, a w razie wniesienia zażalenia – do czasu jego rozpoznania przez sąd apelacyjny, postanowienie to stanowi tytuł zabezpieczenia. Sposób zabezpieczenia określa wierzyciel we wniosku o dokonanie zabezpieczenia. Dla orzeczeń obejmujących roszczenia pieniężne dopuszczalne są wyłącznie rodzaje zabezpieczeń wymienione w art. 747. W razie potrzeby rodzaj zabezpieczenia może określić na wniosek wierzyciela także sąd okręgowy w postanowieniu o nadaniu klauzuli wykonalności. Do zabezpieczenia tego art. 750– 752⁶, art. 754¹, art. 755 i art. 757 stosuje się odpowiednio.
 
 § 2. Wykonanie zabezpieczenia, o którym mowa w § 1, sąd okręgowy może uzależnić od złożenia przez wierzyciela kaucji. Dłużnikowi przysługuje pierwszeństwo zaspokojenia z kaucji złożonej przez wierzyciela przed wszystkimi innymi wierzycielami wierzyciela.
 
@@ -11646,9 +11769,9 @@ source: pdf
 
 **Art. 1151³.** W przypadkach, o których mowa w art. 840 § 1, podstawy powództwa o pozbawienie wykonalności orzeczenia sądu państwa obcego zaopatrzonego w klauzulę wykonalności nie mogą stanowić zarzuty co do przeszkód określonych w art. 1146 § 1 i 2.
 
-**Art. 1151⁴.** Przepisy art. 1150–1151 stosuje się odpowiednio do rozstrzygnięć innych organów państw obcych wydanych w sprawach cywilnych.
+**Art. 1151⁴.** Przepisy art. 1150–1151³ stosuje się odpowiednio do rozstrzygnięć innych organów państw obcych wydanych w sprawach cywilnych.
 
-**Art. 1152.** Ugody w sprawach cywilnych zawarte przed sądami i innymi organami państw obcych lub przez nie zatwierdzone stają się tytułami wykonawczymi po stwierdzeniu ich wykonalności, jeżeli są one wykonalne w państwie pochodzenia i nie są sprzeczne z podstawowymi zasadami porządku prawnego w Rzeczypospolitej Polskiej (klauzula porządku publicznego). Przepisy art. 1151–1151 stosuje się odpowiednio.
+**Art. 1152.** Ugody w sprawach cywilnych zawarte przed sądami i innymi organami państw obcych lub przez nie zatwierdzone stają się tytułami wykonawczymi po stwierdzeniu ich wykonalności, jeżeli są one wykonalne w państwie pochodzenia i nie są sprzeczne z podstawowymi zasadami porządku prawnego w Rzeczypospolitej Polskiej (klauzula porządku publicznego). Przepisy art. 1151–1151³ stosuje się odpowiednio.
 
 **Art. 1153.** (uchylony)
 
@@ -11690,11 +11813,11 @@ source: pdf
 
 **Art. 1153¹⁶.**
 
-§ 1. Jeżeli tytuły wykonawcze, o których mowa w art. 1153 pkt 1 albo 6, wymagają dostosowania zgodnie z przepisami, odpowiednio, rozporządzenia nr 1215/2012 albo rozporządzenia nr 606/2013, organ egzekucyjny wydaje postanowienie w przedmiocie dostosowania. W razie potrzeby komornik może zwrócić się do sądu o wydanie postanowienia, o którym mowa w zdaniu pierwszym.
+§ 1. Jeżeli tytuły wykonawcze, o których mowa w art. 1153¹⁴ pkt 1 albo 6, wymagają dostosowania zgodnie z przepisami, odpowiednio, rozporządzenia nr 1215/2012 albo rozporządzenia nr 606/2013, organ egzekucyjny wydaje postanowienie w przedmiocie dostosowania. W razie potrzeby komornik może zwrócić się do sądu o wydanie postanowienia, o którym mowa w zdaniu pierwszym.
 
 § 2. Na postanowienie sądu przysługuje zażalenie.
 
-**Art. 1153¹⁶a.** O wszczęciu postępowania wykonawczego na podstawie orzeczeń wydanych w państwach członkowskich Unii Europejskiej, a także dokumentów urzędowych i porozumień, o którym mowa w art. 1153 , sąd właściwy do prowadzenia postępowania wykonawczego zawiadamia właściwego prokuratora okręgowego.
+**Art. 1153¹⁶a.** O wszczęciu postępowania wykonawczego na podstawie orzeczeń wydanych w państwach członkowskich Unii Europejskiej, a także dokumentów urzędowych i porozumień, o którym mowa w art. 1153¹⁵b, sąd właściwy do prowadzenia postępowania wykonawczego zawiadamia właściwego prokuratora okręgowego.
 
 **Art. 1153¹⁶b.**
 
@@ -11708,19 +11831,19 @@ source: pdf
 
 **Art. 1153¹⁷.**
 
-§ 1. W postępowaniu egzekucyjnym wszczętym na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 1, wraz z zawiadomieniem o wszczęciu egzekucji organ egzekucyjny doręcza dłużnikowi także określone w przepisach rozporządzenia nr 1215/2012 zaświadczenie wystawione w państwie członkowskim Unii Europejskiej, z którego pochodzi tytuł wykonawczy.
+§ 1. W postępowaniu egzekucyjnym wszczętym na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 1, wraz z zawiadomieniem o wszczęciu egzekucji organ egzekucyjny doręcza dłużnikowi także określone w przepisach rozporządzenia nr 1215/2012 zaświadczenie wystawione w państwie członkowskim Unii Europejskiej, z którego pochodzi tytuł wykonawczy.
 
 § 2. Jeżeli dłużnik zażądał tłumaczenia tytułu wykonawczego zgodnie z przepisami rozporządzenia nr 1215/2012, organ egzekucyjny ogranicza egzekucję do środków zabezpieczających, stosując odpowiednio przepisy o sposobach zabezpieczenia roszczeń w postępowaniu zabezpieczającym. Dalsze czynności egzekucyjne są dopuszczalne po doręczeniu tłumaczenia dłużnikowi. Na postanowienie sądu przysługuje zażalenie.
 
 **Art. 1153¹⁸.**
 
-§ 1. Na wniosek dłużnika sąd zawiesza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 2, jeżeli dłużnik przedstawił przewidziane w przepisach rozporządzenia nr 805/2004 zaświadczenie o utracie lub ograniczeniu wykonalności, z którego wynika, że wykonanie tytułu zostało tymczasowo zawieszone lub uzależnione od złożenia przez wierzyciela zabezpieczenia, które dotychczas nie zostało wpłacone.
+§ 1. Na wniosek dłużnika sąd zawiesza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 2, jeżeli dłużnik przedstawił przewidziane w przepisach rozporządzenia nr 805/2004 zaświadczenie o utracie lub ograniczeniu wykonalności, z którego wynika, że wykonanie tytułu zostało tymczasowo zawieszone lub uzależnione od złożenia przez wierzyciela zabezpieczenia, które dotychczas nie zostało wpłacone.
 
 § 2. Jeżeli z zaświadczenia o utracie lub ograniczeniu wykonalności wynika, że wykonanie tytułu zostało tymczasowo ograniczone do środków zabezpieczających, sąd na wniosek dłużnika orzeka o ograniczeniu egzekucji do takich środków. Orzekając o ograniczeniu egzekucji do środków zabezpieczających, sąd określa sposób zabezpieczenia, stosując odpowiednio przepisy o sposobach zabezpieczenia roszczeń w postępowaniu zabezpieczającym. Na postanowienie sądu przysługuje zażalenie.
 
-§ 3. Na wniosek dłużnika sąd zawiesza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 1 albo 5, jeżeli wykonalność tytułu została zawieszona w państwie członkowskim Unii Europejskiej, z którego tytuł pochodzi.
+§ 3. Na wniosek dłużnika sąd zawiesza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 1 albo 5, jeżeli wykonalność tytułu została zawieszona w państwie członkowskim Unii Europejskiej, z którego tytuł pochodzi.
 
-**Art. 1153¹⁹.** Na wniosek strony sąd zawiesza lub umarza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 6, jeżeli wnioskodawca przedstawił określone w przepisach rozporządzenia nr 606/2013 zaświadczenie potwierdzające zawieszenie, ograniczenie lub uchylenie środka ochrony.
+**Art. 1153¹⁹.** Na wniosek strony sąd zawiesza lub umarza postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 6, jeżeli wnioskodawca przedstawił określone w przepisach rozporządzenia nr 606/2013 zaświadczenie potwierdzające zawieszenie, ograniczenie lub uchylenie środka ochrony.
 
 **Art. 1153¹⁹a.**
 
@@ -11728,26 +11851,26 @@ source: pdf
 
 - **1)** przesłanka odmowy uznania lub wykonania orzeczenia, o której mowa w art. 38, art. 39 lub art. 41 rozporządzenia nr 2019/1111 lub
 - **2)** podstawa odmowy uznania i wykonania orzeczenia, o której mowa w art. 50 rozporządzenia nr 2019/1111, lub
-- **3)** podstawa odmowy uznania lub wykonania dokumentu urzędowego lub porozumienia, o której mowa w art. 68 rozporządzenia nr 2019/1111 – sąd lub organ odmawia prowadzenia postępowania na podstawie przedłożonego im orzeczenia, dokumentu urzędowego lub porozumienia objętych zakresem zastosowania tego rozporządzenia, pouczając jednocześnie wnioskodawcę o prawie do wystąpienia w trybie art. 1153 do sądu okręgowego z wnioskiem, o którym mowa w art. 1153 § 2 pkt 2.
+- **3)** podstawa odmowy uznania lub wykonania dokumentu urzędowego lub porozumienia, o której mowa w art. 68 rozporządzenia nr 2019/1111 – sąd lub organ odmawia prowadzenia postępowania na podstawie przedłożonego im orzeczenia, dokumentu urzędowego lub porozumienia objętych zakresem zastosowania tego rozporządzenia, pouczając jednocześnie wnioskodawcę o prawie do wystąpienia w trybie art. 1153²³ do sądu okręgowego z wnioskiem, o którym mowa w art. 1153²⁵ § 2 pkt 2.
 
 § 2. Jeżeli w trakcie postępowania wykonawczego wystąpiono do sądu okręgowego z wnioskiem o odmowę uznania lub wykonania orzeczenia, dokumentu urzędowego lub porozumienia objętych zakresem zastosowania rozporządzenia nr 2019/1111, sąd lub organ może zawiesić postępowanie prowadzone na ich podstawie do czasu prawomocnego zakończenia postępowania przed sądem okręgowym. W razie oddalenia wniosku o odmowę uznania lub wykonania orzeczenia, dokumentu urzędowego lub porozumienia objętych zakresem zastosowania rozporządzenia nr 2019/1111 postępowanie prowadzone na ich podstawie umarza się.
 
 **Art. 1153²⁰.**
 
-§ 1. Na wniosek dłużnika sąd może zawiesić postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 1–5, także wówczas, gdy możliwość taka wynika z przepisów, odpowiednio, rozporządzenia nr 1215/2012, rozporządzenia nr 805/2004, rozporządzenia nr 1896/2006, rozporządzenia nr 861/2007 lub rozporządzenia nr 4/2009.
+§ 1. Na wniosek dłużnika sąd może zawiesić postępowanie egzekucyjne prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 1–5, także wówczas, gdy możliwość taka wynika z przepisów, odpowiednio, rozporządzenia nr 1215/2012, rozporządzenia nr 805/2004, rozporządzenia nr 1896/2006, rozporządzenia nr 861/2007 lub rozporządzenia nr 4/2009.
 
 § 2. Sąd może również, na wniosek dłużnika, ograniczyć egzekucję do środków zabezpieczających lub uzależnić wykonanie tytułu od złożenia przez wierzyciela stosownego zabezpieczenia, jeżeli taką możliwość przewidują przepisy rozporządzenia nr 1215/2012, rozporządzenia nr 805/2004, rozporządzenia nr 1896/2006, rozporządzenia nr 861/2007 lub rozporządzenia nr 4/2009. Orzekając o ograniczeniu egzekucji do środków zabezpieczających, sąd określa sposób zabezpieczenia, stosując odpowiednio przepisy o sposobach zabezpieczenia roszczeń w postępowaniu zabezpieczającym. Na postanowienie sądu przysługuje zażalenie.
 
 **Art. 1153²¹.** Organ egzekucyjny umarza postępowanie egzekucyjne w całości lub w części na wniosek także wtedy, gdy:
 
-- **1)** postępowanie jest prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153 pkt 2, a dłużnik przedstawi przewidziane w przepisach rozporządzenia nr 805/2004 zaświadczenie o utracie lub ograniczeniu wykonalności, z którego wynika, że tytuł nie jest już wykonalny;
-- **2)** prawomocnym orzeczeniem odmówiono uznania lub wykonania tytułu wykonawczego, o którym mowa w art. 1153 .
+- **1)** postępowanie jest prowadzone na podstawie tytułu wykonawczego, o którym mowa w art. 1153¹⁴ pkt 2, a dłużnik przedstawi przewidziane w przepisach rozporządzenia nr 805/2004 zaświadczenie o utracie lub ograniczeniu wykonalności, z którego wynika, że tytuł nie jest już wykonalny;
+- **2)** prawomocnym orzeczeniem odmówiono uznania lub wykonania tytułu wykonawczego, o którym mowa w art. 1153¹⁴.
 
-**Art. 1153²².** Przepisy art. 1153 , art. 1153 i art. 1153 pkt 2 stosuje się odpowiednio do orzeczeń obejmujących środki ochrony wchodzące w zakres zastosowania rozporządzenia nr 606/2013, które podlegają wykonaniu w inny sposób niż w drodze egzekucji.
+**Art. 1153²².** Przepisy art. 1153¹⁶, art. 1153¹⁹ i art. 1153²¹ pkt 2 stosuje się odpowiednio do orzeczeń obejmujących środki ochrony wchodzące w zakres zastosowania rozporządzenia nr 606/2013, które podlegają wykonaniu w inny sposób niż w drodze egzekucji.
 
 **Art. 1153²²a.**
 
-§ 1. Przepisy art. 1144 , art. 1144 , art. 1144 i art. 1144 stosuje się odpowiednio do postępowania wykonawczego dotyczącego tytułu zabezpieczenia, o którym mowa w art. 1153 .
+§ 1. Przepisy art. 1144³, art. 1144⁹, art. 1144¹² i art. 1144¹³ stosuje się odpowiednio do postępowania wykonawczego dotyczącego tytułu zabezpieczenia, o którym mowa w art. 1153¹⁵a.
 
 § 2. Właściwym organem w rozumieniu art. 4 pkt 14 rozporządzenia nr 655/2014 w zakresie czynności, o których mowa w art. 10 ust. 2, art. 23 ust. 3, 5 i 6, art. 25 ust. 3, art. 27 ust. 2, art. 28 ust. 3 oraz art. 36 ust. 5 akapit drugi rozporządzenia nr 655/2014, jest komornik. W przypadku czynności, która była poprzedzona wystąpieniem do banku o wykonanie europejskiego nakazu zabezpieczenia na rachunku bankowym, właściwy jest komornik, który skierował do banku takie wystąpienie.
 
@@ -11771,9 +11894,9 @@ source: pdf
 
 **Art. 1153²⁵.**
 
-§ 1. Przepisy art. 1153 i art. 1153 stosuje się odpowiednio do orzeczeń obejmujących środki ochrony wchodzące w zakres zastosowania rozporządzenia nr 606/2013, które podlegają wykonaniu w inny sposób niż w drodze egzekucji.
+§ 1. Przepisy art. 1153²³ i art. 1153²⁴ stosuje się odpowiednio do orzeczeń obejmujących środki ochrony wchodzące w zakres zastosowania rozporządzenia nr 606/2013, które podlegają wykonaniu w inny sposób niż w drodze egzekucji.
 
-§ 2. Przepisy art. 1153 i art. 1153 stosuje się odpowiednio do:
+§ 2. Przepisy art. 1153²³ i art. 1153²⁴ stosuje się odpowiednio do:
 
 - **1)** wniosku o odmowę uznania lub wykonania orzeczenia, dokumentu urzędowego i porozumienia objętych zakresem zastosowania rozporządzenia nr 2019/1111 na podstawie przesłanki lub podstawy, o których mowa w art. 38, art. 39, art. 41, art. 50 lub art. 68 tego rozporządzenia;
 - **2)** wniosku o stwierdzenie braku podstaw do odmowy uznania orzeczenia, dokumentu urzędowego i porozumienia objętych zakresem zastosowania rozporządzenia nr 2019/1111 na podstawie przesłanki lub podstawy, o których mowa w art. 38, art. 39, art. 41, art. 50 lub art. 68 tego rozporządzenia.
@@ -11863,7 +11986,7 @@ source: pdf
 
 § 1. W razie wniesienia do sądu sprawy dotyczącej sporu objętego zapisem na sąd polubowny, sąd odrzuca pozew lub wniosek o wszczęcie postępowania nieprocesowego, jeżeli pozwany albo uczestnik postępowania nieprocesowego podniósł zarzut zapisu na sąd polubowny przed wdaniem się w spór co do istoty sprawy.
 
-§ 1. Sąd z urzędu odrzuca pozew lub wniosek o wszczęcie postępowania nieprocesowego, jeżeli dotyczy on sporu, który był przedmiotem sprawy umorzonej na podstawie art. 1161 § 2.
+§ 1¹. Sąd z urzędu odrzuca pozew lub wniosek o wszczęcie postępowania nieprocesowego, jeżeli dotyczy on sporu, który był przedmiotem sprawy umorzonej na podstawie art. 1161¹ § 2.
 
 § 2. Przepisu § 1 nie stosuje się, gdy zapis na sąd polubowny jest nieważny, bezskuteczny, niewykonalny albo utracił moc, jak również wtedy, gdy sąd polubowny orzekł o swej niewłaściwości.
 
@@ -11893,7 +12016,7 @@ source: pdf
 
 § 2. W braku takiego określenia powołuje się sąd polubowny w składzie trzech arbitrów.
 
-§ 2. Jeżeli z powództwem występują albo pozwano dwie lub więcej osób, powołują one arbitra jednomyślnie, chyba że zapis na sąd polubowny stanowi inaczej.
+§ 2¹. Jeżeli z powództwem występują albo pozwano dwie lub więcej osób, powołują one arbitra jednomyślnie, chyba że zapis na sąd polubowny stanowi inaczej.
 
 § 3. Postanowienia umowy przyznające jednej ze stron więcej uprawnień przy powołaniu sądu polubownego są bezskuteczne.
 
