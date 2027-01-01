@@ -38,11 +38,7 @@ source: pdf
 
 4b. W przypadku dofinansowania przez jednostki samorządu terytorialnego inwestycji związanych z realizacją zadania publicznego, o których mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, organizacje pozarządowe i podmioty wymienione w art. 3 ust. 3 zapewniają środki finansowe własne lub środki finansowe pochodzące z innych źródeł, służące realizacji tych inwestycji.”;
 
-- **3)** po dziale I dodaje się dział IA w brzmieniu: „Dział IA Dzień Społeczeństwa Obywatelskiego i odznaka „Za Zasługi dla Społeczeństwa Obywatelskiego”
-
-**Art. 5d.** Dzień 24 kwietnia ustanawia się Dniem Społeczeństwa Obywatelskiego.
-
-**Art. 5e.**
+- **3)** po dziale I dodaje się dział IA w brzmieniu: „Dział IA Dzień Społeczeństwa Obywatelskiego i odznaka „Za Zasługi dla Społeczeństwa Obywatelskiego” Art. 5d. Dzień 24 kwietnia ustanawia się Dniem Społeczeństwa Obywatelskiego. Art. 5e.
 
 1. Ustanawia się odznakę „Za Zasługi dla Społeczeństwa Obywatelskiego”, zwaną dalej „odznaką”.
 
@@ -55,9 +51,7 @@ source: pdf
 
 4. Odznaka może być nadana tej samej osobie tylko raz.
 
-5. W sprawach o nadanie odznaki nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
-
-**Art. 5f.**
+5. W sprawach o nadanie odznaki nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691). Art. 5f.
 
 1. Wniosek o nadanie odznaki zawiera:
 
@@ -70,9 +64,7 @@ source: pdf
 - **4)** imię, nazwisko i podpis osoby działającej w imieniu wnioskodawcy;
 - **5)** datę wniosku.
 
-2. Odznaka jest wręczana wraz z dyplomem potwierdzającym jej nadanie.
-
-**Art. 5g.**
+2. Odznaka jest wręczana wraz z dyplomem potwierdzającym jej nadanie. Art. 5g.
 
 1. Przewodniczący Komitetu prowadzi ewidencję osób wyróżnionych odznaką, zwaną dalej „ewidencją”.
 
@@ -91,17 +83,13 @@ source: pdf
 
 5. Administratorem danych, o których mowa w ust. 3, jest Przewodniczący Komitetu.
 
-6. Okres przechowywania danych w ewidencji wynosi 80 lat.
-
-**Art. 5h.**
+6. Okres przechowywania danych w ewidencji wynosi 80 lat. Art. 5h.
 
 1. W przypadku zniszczenia lub utraty odznaki Przewodniczący Komitetu wydaje za opłatą, na wniosek osoby wyróżnionej odznaką, wtórny egzemplarz odznaki.
 
 2. Opłata, o której mowa w ust. 1, jest ustalana w wysokości kosztów wydania wtórnego egzemplarza odznaki, z tym że jej wysokość nie może przekraczać 5 % minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), obowiązującego w danym roku kalendarzowym. Opłata stanowi dochód budżetu państwa.
 
-3. W przypadku zniszczenia lub utraty dyplomu potwierdzającego nadanie odznaki Przewodniczący Komitetu wydaje nieodpłatnie, na wniosek osoby wyróżnionej odznaką, wtórny egzemplarz dyplomu potwierdzającego jej nadanie.
-
-**Art. 5i.** Przewodniczący Komitetu określi, w drodze rozporządzenia:
+3. W przypadku zniszczenia lub utraty dyplomu potwierdzającego nadanie odznaki Przewodniczący Komitetu wydaje nieodpłatnie, na wniosek osoby wyróżnionej odznaką, wtórny egzemplarz dyplomu potwierdzającego jej nadanie. Art. 5i. Przewodniczący Komitetu określi, w drodze rozporządzenia:
 
 - **1)** wzór wniosku o nadanie odznaki i sposób jego składania,
 - **2)** sposób postępowania w sprawach o nadanie odznaki oraz wydanie wtórnego egzemplarza odznaki lub dyplomu potwierdzającego nadanie odznaki,
@@ -154,9 +142,7 @@ source: pdf
 
 5. Członek organu zarządzającego uprawniony do reprezentowania kontrolowanej organizacji pożytku publicznego lub osoba przez niego upoważniona może zgłosić w terminie 14 dni od dnia otrzymania projektu wystąpienia pokontrolnego pisemne umotywowane zastrzeżenia do tego projektu.
 
-6. W przypadku nieuwzględnienia zastrzeżeń, o których mowa w ust. 5, kierownik komórki właściwej do spraw kontroli organizacji pożytku publicznego organu przeprowadzającego kontrolę przekazuje członkowi organu zarządzającego uprawnionemu do reprezentowania kontrolowanej organizacji pożytku publicznego lub osobie przez niego upoważnionej, w terminie 21 dni od dnia otrzymania zastrzeżeń, pisemne stanowisko wobec zgłoszonych zastrzeżeń wraz z uzasadnieniem.
-
-**Art. 32.**
+6. W przypadku nieuwzględnienia zastrzeżeń, o których mowa w ust. 5, kierownik komórki właściwej do spraw kontroli organizacji pożytku publicznego organu przeprowadzającego kontrolę przekazuje członkowi organu zarządzającego uprawnionemu do reprezentowania kontrolowanej organizacji pożytku publicznego lub osobie przez niego upoważnionej, w terminie 21 dni od dnia otrzymania zastrzeżeń, pisemne stanowisko wobec zgłoszonych zastrzeżeń wraz z uzasadnieniem. Art. 32.
 
 1. Po zakończeniu kontroli, z uwzględnieniem terminu, o którym mowa w art. 31 ust. 6, osoby przeprowadzające kontrolę sporządzają wystąpienie pokontrolne.
 

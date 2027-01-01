@@ -43,9 +43,7 @@ source: pdf
 
 3. Zakazu, o którym mowa w ust. 1, nie stosuje się także podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8. Statut szkoły określa warunki korzystania przez uczniów z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, podczas wycieczek organizowanych zgodnie z przepisami wydanymi na podstawie art. 47 ust. 1 pkt 8, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów z tych telefonów i urządzeń podczas tych wycieczek jest zakazane, z uwzględnieniem wyjątków, o których mowa w ust. 2.
 
-4. Jeżeli w szkole artystycznej jest realizowane kształcenie ogólne w zakresie szkoły podstawowej i liceum ogólnokształcącego, przepisy ust. 1–3 stosuje się do uczniów klas tej szkoły realizujących kształcenie ogólne w zakresie szkoły podstawowej.
-
-**Art. 98b.**
+4. Jeżeli w szkole artystycznej jest realizowane kształcenie ogólne w zakresie szkoły podstawowej i liceum ogólnokształcącego, przepisy ust. 1–3 stosuje się do uczniów klas tej szkoły realizujących kształcenie ogólne w zakresie szkoły podstawowej. Art. 98b.
 
 1. Dyrektor szkoły może, za zgodą rady pedagogicznej i rady rodziców oraz po zasięgnięciu opinii samorządu uczniowskiego, zorganizować miejsce lub miejsca przechowywania telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, w tym w miejscach prowadzenia zajęć edukacyjnych, oraz określić szczegółowe zasady odkładania tych telefonów i urządzeń do miejsca lub miejsc przechowywania i odbierania ich z tego miejsca lub tych miejsc.
 
@@ -53,11 +51,7 @@ source: pdf
 
 3. Miejsce lub miejsca przechowywania, o których mowa w ust. 1, są zorganizowane w sposób zapewniający bezpieczeństwo przechowywania telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, a także zapewniający ochronę prawa ucznia do prywatności, w szczególności w zakresie uniemożliwienia przeglądania zawartości tych telefonów i urządzeń przez osoby nieuprawnione.
 
-4. Jeżeli uczeń nie przestrzega szczegółowych zasad, o których mowa w ust. 1, nauczyciel nakazuje uczniowi odłożenie telefonu komórkowego lub innego urządzenia elektronicznego umożliwiającego porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku do miejsca przechowywania, o którym mowa w ust. 1.
-
-**Art. 98c.** W przypadku gdy w szkole zorganizowano internat, statut tej szkoły określa warunki korzystania przez uczniów w internacie z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów w internacie z tych telefonów i urządzeń jest zakazane, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2.
-
-**Art. 98d.**
+4. Jeżeli uczeń nie przestrzega szczegółowych zasad, o których mowa w ust. 1, nauczyciel nakazuje uczniowi odłożenie telefonu komórkowego lub innego urządzenia elektronicznego umożliwiającego porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku do miejsca przechowywania, o którym mowa w ust. 1. Art. 98c. W przypadku gdy w szkole zorganizowano internat, statut tej szkoły określa warunki korzystania przez uczniów w internacie z telefonów komórkowych i innych urządzeń elektronicznych umożliwiających porozumiewanie się na odległość lub rejestrowanie obrazu lub dźwięku, z tym że statut szkoły może określić dodatkowo przypadki, w których korzystanie przez uczniów w internacie z tych telefonów i urządzeń jest zakazane, z uwzględnieniem wyjątków, o których mowa w art. 98a ust. 2. Art. 98d.
 
 1. W przypadku naruszenia warunków lub zakazów, o których mowa w art. 98 ust. 1 pkt 17a, art. 98a, art. 98b ust. 1 lub art. 98c, lub niewykonania nakazu, o którym mowa w art. 98b ust. 4, wobec ucznia stosuje się:
 

@@ -64,7 +64,11 @@ w sprawie zapotrzebowania na produkty lecznicze lub wyroby medyczne wystawianego
 
 § 6. Informacje, o których mowa w § 5, osoba realizująca zapotrzebowanie nanosi na zapotrzebowanie czytelnie i trwale albo odnotowuje je w ten sam sposób w osobnym dokumencie przechowywanym łącznie z tym zapotrzebowaniem zgodnie z wymogiem art. 96 ust. 2ec ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne.
 
-§ 7. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. K. Kacperczyk Załącznik do rozporządzenia Ministra Zdrowia z dnia 12 listopada 2026 r. (Dz. U. poz. 1521) WZÓR Załącznik do rozporządzenia Ministra Zdrowia z dnia 12 listopada 2026 r. (poz. …) WZÓR ZAPOTRZEBOWANIE armatora / Shipowner’s ORDER FORM .................................................................................... (kolejny numer druku zapotrzebowania i data wystawienia / sequential number of the order form and the date of issue)
+§ 7. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Zdrowia: wz. K. Kacperczyk
+
+## Załącznik do rozporządzenia Ministra Zdrowia z dnia 12 listopada 2026 r. (Dz. U. poz. 1521)
+
+WZÓR Załącznik do rozporządzenia Ministra Zdrowia z dnia 12 listopada 2026 r. (poz. …) WZÓR ZAPOTRZEBOWANIE armatora / Shipowner’s ORDER FORM .................................................................................... (kolejny numer druku zapotrzebowania i data wystawienia / sequential number of the order form and the date of issue)
 
 ### DZIAŁ I / SECTION I Zamawiający – armator / Purchaser – shipowner: ............................................................................................................................................................................................................................................................
 

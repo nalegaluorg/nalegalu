@@ -32,7 +32,11 @@ zmieniające rozporządzenie w sprawie wieloletniej prognozy finansowej jednostk
 
 § 2. Wzór wieloletniej prognozy finansowej jednostki samorządu terytorialnego określony w załączniku nr 1 do rozporządzenia zmienianego w § 1, w brzmieniu nadanym niniejszym rozporządzeniem, stosuje się po raz pierwszy do opracowania projektu uchwały, o którym mowa w art. 230 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, przedstawionego wraz z projektem uchwały budżetowej na rok 2027.
 
-§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów i Gospodarki: wz. J. Drop Załącznik do rozporządzenia Ministra Finansów i Gospodarki z dnia 27 lipca 2026 r. (Dz. U. poz. 1029) WZÓR Wieloletnia prognoza finansowa jednostki samorządu terytorialnego1)
+§ 3. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia. Minister Finansów i Gospodarki: wz. J. Drop
+
+## Załącznik do rozporządzenia Ministra Finansów i Gospodarki z dnia 27 lipca 2026 r. (Dz. U. poz. 1029)
+
+WZÓR Wieloletnia prognoza finansowa jednostki samorządu terytorialnego1)
 
 - **1)** Wzór może być stosowany także w układzie pionowym, w którym poszczególne pozycje są przedstawione w kolumnach, a lata w wierszach.
 - **2)** Zgodnie z art. 227 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm.), zwanej dalej „ustawą”, wieloletnia prognoza finansowa obejmuje okres roku budżetowego oraz co najmniej trzech kolejnych lat. W przypadku dłuższego okresu prognozowania finansowego wzór stosuje się dla lat wykraczających poza minimalny (4-letni) okres prognozy wynikający z art. 227 ustawy.

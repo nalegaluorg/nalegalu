@@ -64,9 +64,7 @@ source: pdf
 - **3)** w art. 99 po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Właściwej okręgowej radzie izby samorządu zawodowego niezwłocznie doręcza się odpis ostatecznej decyzji:
 - **1)** o ukaraniu zakazem wykonywania samodzielnej funkcji technicznej w budownictwie w przypadku, o którym mowa w art. 96 ust. 1 pkt 3;
 - **2)** stwierdzającej utratę uprawnień budowlanych w przypadku, o którym mowa w art. 96 ust. 6.”;
-- **4)** po rozdziale 10 dodaje się rozdział 10a w brzmieniu: „Rozdział 10a Przepisy epizodyczne
-
-**Art. 102a.**
+- **4)** po rozdziale 10 dodaje się rozdział 10a w brzmieniu: „Rozdział 10a Przepisy epizodyczne Art. 102a.
 
 1. W okresie 18 miesięcy od dnia 20 września 2026 r. projekt zagospodarowania działki lub terenu lub projekt architektoniczno-budowlany, może zostać sporządzony zgodnie z przepisami wydanymi na podstawie art. 7 ust. 2 pkt 1, obowiązującymi do dnia 19 września 2026 r. do:
 
@@ -78,11 +76,7 @@ source: pdf
 
 3. Przepis ust. 1 stosuje się także do dokumentów legalizacyjnych, o których mowa w art. 48b ust. 2 i 3, oraz wykonania obowiązku, o którym mowa w art. 51 ust. 1 pkt 3.
 
-4. W przypadku złożenia przez inwestora oświadczenia, o którym mowa w ust. 1, przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. stosuje się do decyzji administracyjnych dotyczących całego zamierzenia budowlanego.
-
-**Art. 102b.** W okresie 18 miesięcy od dnia 20 września 2026 r. inwestor może stosować przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. do budowy, o której mowa w art. 29 ust. 2, oraz wykonywania robót budowlanych, o których mowa w art. 29 ust. 4.
-
-**Art. 102c.** W okresie 18 miesięcy od dnia 20 września 2026 r. dopuszcza się utrzymywanie i użytkowanie budynków mieszkalnych zgodnie z przepisami wydanymi na podstawie art. 7 ust. 3 pkt 1, obowiązującymi do dnia 19 września 2026 r.”.
+4. W przypadku złożenia przez inwestora oświadczenia, o którym mowa w ust. 1, przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. stosuje się do decyzji administracyjnych dotyczących całego zamierzenia budowlanego. Art. 102b. W okresie 18 miesięcy od dnia 20 września 2026 r. inwestor może stosować przepisy wydane na podstawie art. 7 ust. 2 pkt 1, obowiązujące do dnia 19 września 2026 r. do budowy, o której mowa w art. 29 ust. 2, oraz wykonywania robót budowlanych, o których mowa w art. 29 ust. 4. Art. 102c. W okresie 18 miesięcy od dnia 20 września 2026 r. dopuszcza się utrzymywanie i użytkowanie budynków mieszkalnych zgodnie z przepisami wydanymi na podstawie art. 7 ust. 3 pkt 1, obowiązującymi do dnia 19 września 2026 r.”.
 
 **Art. 3.** Do postępowań dyscyplinarnych wszczętych na podstawie ustawy zmienianej w art. 1 oraz postępowań w sprawie odpowiedzialności zawodowej w budownictwie wszczętych na podstawie ustawy zmienianej w art. 2 i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe.
 

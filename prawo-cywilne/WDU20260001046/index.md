@@ -43,9 +43,7 @@ source: pdf
 
 § 2. W przypadku wielokrotnego naruszenia wobec osoby zasady równego traktowania w zatrudnieniu sąd ocenia rozmiar krzywdy wyrządzonej tej osobie i zasądza na jej rzecz zadośćuczynienie stanowiące kwotę odpowiednio wyższą, nieniższe niż trzykrotność minimalnego wynagrodzenia za pracę, ustalanego na podstawie odrębnych przepisów.
 
-§ 3. Pod pojęciem wielokrotnego naruszenia wobec osoby zasady równego traktowania w zatrudnieniu rozumie się naruszenia powtarzalne z tej samej przyczyny, z wielu przyczyn lub naruszenie jednokrotne z wielu przyczyn jednocześnie.
-
-**Art. 18³e.**
+§ 3. Pod pojęciem wielokrotnego naruszenia wobec osoby zasady równego traktowania w zatrudnieniu rozumie się naruszenia powtarzalne z tej samej przyczyny, z wielu przyczyn lub naruszenie jednokrotne z wielu przyczyn jednocześnie. Art. 18³e.
 
 § 1. Skorzystanie przez pracownika z uprawnień przysługujących z tytułu naruszenia przepisów prawa pracy, w tym naruszenia zasady równego traktowania w zatrudnieniu, nie może być podstawą jakiegokolwiek niekorzystnego traktowania pracownika, a także nie może powodować jakichkolwiek negatywnych konsekwencji dla pracownika, zwłaszcza nie może stanowić przyczyny uzasadniającej wypowiedzenie stosunku pracy lub jego rozwiązanie bez wypowiedzenia przez pracodawcę.
 
@@ -57,9 +55,7 @@ source: pdf
 
 - **3)** po art. 18³e dodaje się art. 18³f i art. 18³g w brzmieniu: „Art. 18³f. § 1. W postępowaniach o naruszenie zasady równego traktowania w zatrudnieniu, toczących się na podstawie ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830 i 1003) lub na podstawie obowiązujących u danego pracodawcy przepisów lub postanowień wydanych w celu wykonania obowiązków wynikających z przepisów prawa powszechnie obowiązującego, osoba zarzucająca naruszenie zasady równego traktowania w zatrudnieniu uprawdopodobnia fakt jej naruszenia.
 
-§ 2. W przypadku uprawdopodobnienia naruszenia zasady równego traktowania w zatrudnieniu pracodawca, któremu zarzucono naruszenie tej zasady, jest obowiązany wykazać, że nie dopuścił się jej naruszenia.
-
-**Art. 18³g.** Pracodawca jest obowiązany systematycznie przeciwdziałać naruszaniu zasady równego traktowania w zatrudnieniu w szczególności przez działania prewencyjne, wykrywanie naruszenia tej zasady oraz właściwe reagowanie na jej naruszenie, a także przez działania naprawcze i wsparcie osób dotkniętych nierównym traktowaniem.”;
+§ 2. W przypadku uprawdopodobnienia naruszenia zasady równego traktowania w zatrudnieniu pracodawca, któremu zarzucono naruszenie tej zasady, jest obowiązany wykazać, że nie dopuścił się jej naruszenia. Art. 18³g. Pracodawca jest obowiązany systematycznie przeciwdziałać naruszaniu zasady równego traktowania w zatrudnieniu w szczególności przez działania prewencyjne, wykrywanie naruszenia tej zasady oraz właściwe reagowanie na jej naruszenie, a także przez działania naprawcze i wsparcie osób dotkniętych nierównym traktowaniem.”;
 
 - **4)** w art. 94:
     - **a)** pkt 2b otrzymuje brzmienie: „2b) przeciwdziałać wszelkiemu nierównemu traktowaniu, dyskryminacji oraz mobbingowi w zatrudnieniu;”,

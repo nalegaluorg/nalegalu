@@ -28,19 +28,13 @@ source: pdf
 | Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001155) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/1155/text/T/D20261155L.pdf) |
 
-**Art. 1.** W ustawie z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 1402 i 1847 oraz z 2026 r. poz. 875 i 1123) po rozdziale 3 dodaje się rozdział 3a w brzmieniu: „Rozdział 3a Rekultywacja, scalanie i wykup gruntów zdewastowanych w wyniku powodzi lub gruntów zdegradowanych w wyniku powodzi
-
-**Art. 57a.** Ilekroć w niniejszym rozdziale jest mowa o gruntach:
+**Art. 1.** W ustawie z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 1402 i 1847 oraz z 2026 r. poz. 875 i 1123) po rozdziale 3 dodaje się rozdział 3a w brzmieniu: „Rozdział 3a Rekultywacja, scalanie i wykup gruntów zdewastowanych w wyniku powodzi lub gruntów zdegradowanych w wyniku powodzi Art. 57a. Ilekroć w niniejszym rozdziale jest mowa o gruntach:
 
 - **1)** zdewastowanych w wyniku powodzi – należy przez to rozumieć grunty rolne lub leśne, które utraciły całkowicie wartość użytkową w wyniku wystąpienia powodzi;
-- **2)** zdegradowanych w wyniku powodzi – należy przez to rozumieć grunty rolne lub leśne, których wartość użytkowa została ograniczona w wyniku wystąpienia powodzi.
-
-**Art. 57b.** W zakresie nieuregulowanym w niniejszym rozdziale do:
+- **2)** zdegradowanych w wyniku powodzi – należy przez to rozumieć grunty rolne lub leśne, których wartość użytkowa została ograniczona w wyniku wystąpienia powodzi. Art. 57b. W zakresie nieuregulowanym w niniejszym rozdziale do:
 
 - **1)** rekultywacji gruntów stosuje się przepisy ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82 oraz z 2026 r. poz. 781, 875 i 1155);
-- **2)** scalania gruntów stosuje się odpowiednio przepisy ustawy z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów (Dz. U. z 2023 r. poz. 1197).
-
-**Art. 57c.**
+- **2)** scalania gruntów stosuje się odpowiednio przepisy ustawy z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów (Dz. U. z 2023 r. poz. 1197). Art. 57c.
 
 1. W przypadku gruntów rolnych zdewastowanych w wyniku powodzi i gruntów rolnych zdegradowanych w wyniku powodzi, starosta, na wniosek właściciela tych gruntów złożony w terminie 6 miesięcy od dnia wystąpienia powodzi, dokonuje analizy zasadności ich rekultywacji na cele rolnicze oraz możliwości otrzymania przez właściciela tych gruntów w zamian gruntów o równej wartości szacunkowej ustalonej zgodnie z art. 57i w wyniku scalenia z wykorzystaniem gruntów stanowiących własność Skarbu Państwa, w tym gruntów wchodzących w skład Zasobu Własności Rolnej Skarbu Państwa.
 
@@ -58,17 +52,13 @@ source: pdf
 - **2)** grunty te są położone na obszarze, na którym prawdopodobieństwo wystąpienia powodzi jest wysokie i wynosi co najmniej 10 %, lub
 - **3)** grunty te są położone na obszarze istniejących lub planowanych polderów zalewowych albo planowanych do budowy zbiorników służących ochronie przeciwpowodziowej, wskazanych w aktach planowania przestrzennego lub planach zarządzania ryzykiem powodziowym.
 
-5. Jeżeli z analizy, o której mowa w ust. 1, wynika, że rekultywacja gruntów, o których mowa w ust. 1, na cele rolnicze jest niezasadna, starosta wydaje decyzję o odmowie przeprowadzenia tej rekultywacji.
-
-**Art. 57d.**
+5. Jeżeli z analizy, o której mowa w ust. 1, wynika, że rekultywacja gruntów, o których mowa w ust. 1, na cele rolnicze jest niezasadna, starosta wydaje decyzję o odmowie przeprowadzenia tej rekultywacji. Art. 57d.
 
 1. Grunty zdewastowane w wyniku powodzi i grunty zdegradowane w wyniku powodzi, w odniesieniu do których starosta wydał decyzję o odmowie przeprowadzenia rekultywacji na cele rolnicze, wydziela się w wyniku scalenia na rzecz Skarbu Państwa. Dotychczasowemu właścicielowi tych gruntów wydziela się w zamian grunty o równej wartości szacunkowej ustalonej zgodnie z art. 57i.
 
 2. Grunty wydzielone w wyniku scalenia pod drogi dojazdowe do gruntów rolnych i leśnych stają się własnością gminy z dniem, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna.
 
-3. Grunty, o których mowa w ust. 1, stają się własnością Skarbu Państwa z dniem, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna, i z tym dniem wchodzą w skład zasobu nieruchomości Skarbu Państwa.
-
-**Art. 57e.**
+3. Grunty, o których mowa w ust. 1, stają się własnością Skarbu Państwa z dniem, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna, i z tym dniem wchodzą w skład zasobu nieruchomości Skarbu Państwa. Art. 57e.
 
 1. Postępowaniem scaleniowym prowadzonym na podstawie niniejszego rozdziału mogą być objęte grunty:
 
@@ -79,9 +69,7 @@ source: pdf
 
 2. Starosta określa obszar scalenia, którym mogą być objęte grunty położone na terenie jednej gminy lub kilku gmin. Obszar scalenia nie musi stanowić zwartego kompleksu gruntów.
 
-3. W celu umożliwienia wydzielenia gruntów o równej wartości szacunkowej za grunty będące przedmiotem umowy dzierżawy, za zgodą dzierżawcy oraz podmiotu gospodarującego nieruchomością Skarbu Państwa stanowiącą przedmiot umowy dzierżawy, do scalenia mogą być włączone grunty będące przedmiotem tej umowy.
-
-**Art. 57f.**
+3. W celu umożliwienia wydzielenia gruntów o równej wartości szacunkowej za grunty będące przedmiotem umowy dzierżawy, za zgodą dzierżawcy oraz podmiotu gospodarującego nieruchomością Skarbu Państwa stanowiącą przedmiot umowy dzierżawy, do scalenia mogą być włączone grunty będące przedmiotem tej umowy. Art. 57f.
 
 1. Postępowanie scaleniowe wszczyna się z urzędu.
 
@@ -92,11 +80,7 @@ source: pdf
 - **3)** proponowany obszar scalenia;
 - **4)** zakres zagospodarowania poscaleniowego;
 - **5)** termin oraz szacowane koszty wykonania scalenia gruntów i zagospodarowania poscaleniowego;
-- **6)** wpływ planowanego scalenia gruntów oraz zagospodarowania poscaleniowego na środowisko, w tym na obszary Natura 2000.
-
-**Art. 57g.** Prace scaleniowe oraz zagospodarowanie poscaleniowe finansuje się ze środków budżetu państwa pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków.
-
-**Art. 57h.**
+- **6)** wpływ planowanego scalenia gruntów oraz zagospodarowania poscaleniowego na środowisko, w tym na obszary Natura 2000. Art. 57g. Prace scaleniowe oraz zagospodarowanie poscaleniowe finansuje się ze środków budżetu państwa pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków. Art. 57h.
 
 1. Prace scaleniowe koordynuje i wykonuje samorząd województwa przy pomocy jednostek organizacyjnych właściwego samorządu województwa utworzonych do realizacji tych zadań, a w przypadku braku takich jednostek – na podstawie porozumienia z innym samorządem województwa.
 
@@ -105,27 +89,19 @@ source: pdf
 - **1)** określenia obszaru scalenia;
 - **2)** opracowania projektu scalenia gruntów;
 - **3)** wyznaczenia na gruncie projektu scalenia gruntów i okazania go uczestnikom scalenia;
-- **4)** stabilizacji punktów granicznych projektu scalenia gruntów trwałymi znakami granicznymi, chyba że warunki terenowe na to nie pozwalają.
-
-**Art. 57i.**
+- **4)** stabilizacji punktów granicznych projektu scalenia gruntów trwałymi znakami granicznymi, chyba że warunki terenowe na to nie pozwalają. Art. 57i.
 
 1. Wartość gruntów objętych scaleniem szacuje się na podstawie danych z ewidencji gruntów i budynków według stanu ujawnionego w tej ewidencji na dzień poprzedzający dzień wystąpienia powodzi.
 
-2. Szacunek części składowych gruntów podlegających scaleniu jest wykonywany przez rzeczoznawcę majątkowego. W szacunku nie uwzględnia się wartości krzewów i drzew w wieku do 10 lat, niebędących nasadzeniami.
-
-**Art. 57j.**
+2. Szacunek części składowych gruntów podlegających scaleniu jest wykonywany przez rzeczoznawcę majątkowego. W szacunku nie uwzględnia się wartości krzewów i drzew w wieku do 10 lat, niebędących nasadzeniami. Art. 57j.
 
 1. Decyzja starosty o zatwierdzeniu projektu scalenia gruntów stanowi podstawę do zmiany umowy dzierżawy przez podmiot gospodarujący nieruchomościami Skarbu Państwa albo rozwiązania umowy dzierżawy bez odszkodowania za wcześniejsze rozwiązanie tej umowy.
 
-2. Rozwiązanie umowy dzierżawy i wydanie nieruchomości następują w terminie 12 miesięcy od dnia, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna. Do rozwiązania umowy dzierżawy nie jest wymagana zgoda dzierżawcy.
-
-**Art. 57k.**
+2. Rozwiązanie umowy dzierżawy i wydanie nieruchomości następują w terminie 12 miesięcy od dnia, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna. Do rozwiązania umowy dzierżawy nie jest wymagana zgoda dzierżawcy. Art. 57k.
 
 1. Termin objęcia w posiadanie gruntów wydzielonych w wyniku scalenia nie może być dłuższy niż 12 miesięcy od dnia, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna.
 
-2. Jeżeli grunty wydzielone w wyniku scalenia były objęte umową dzierżawy, objęcie tych gruntów w posiadanie może nastąpić niewcześniej niż po ich wydaniu przez dzierżawcę zgodnie z art. 57j ust. 2.
-
-**Art. 57l.**
+2. Jeżeli grunty wydzielone w wyniku scalenia były objęte umową dzierżawy, objęcie tych gruntów w posiadanie może nastąpić niewcześniej niż po ich wydaniu przez dzierżawcę zgodnie z art. 57j ust. 2. Art. 57l.
 
 1. W przypadku gdy w wyniku analizy, o której mowa w art. 57f ust. 2, starosta ustali, że w zamian za grunty zdewastowane w wyniku powodzi lub grunty zdegradowane w wyniku powodzi, w odniesieniu do których wydał decyzję o odmowie przeprowadzenia rekultywacji na cele rolnicze, nie ma możliwości wydzielenia na rzecz właściciela tych gruntów gruntów o równej wartości szacunkowej ustalonej zgodnie z art. 57i, starosta:
 
