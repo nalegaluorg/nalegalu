@@ -9,7 +9,7 @@ Więcej informacji: [nalegalu.org](https://nalegalu.org)
 <!-- Przy każdej publikacji przyrostowej zaktualizuj datę i sumę aktów ze wszystkich dziedzin w poniższej tabeli. -->
 | Opublikowane akty | Ostatnia aktualizacja przyrostowa | Ostatni pełny przebieg |
 |---:|:---:|:---:|
-| **20 492** | 2027-01-01 | [2026-07-13](#statystyki-pełnego-przebiegu) |
+| **20 498** | 2027-01-02 | [2026-07-13](#statystyki-pełnego-przebiegu) |
 
 [Szczegóły aktualizacji](#historia-aktualizacji) · [Akty według dziedzin](#dziedziny-prawa)
 
@@ -53,6 +53,8 @@ Claude sam otworzy Kodeks cywilny, znajdzie art. 415, sprawdzi orzecznictwo i pr
 
 ## Historia aktualizacji
 
+**2 stycznia 2027 r.** Dodano sześć ustaw z 2026 r. po porównaniu ich treści z PDF z ELI. Zbiór zawiera 20 498 aktów. W [wykazie do weryfikacji](WERYFIKACJA-2027-01-01.csv) pozostało 3 256 pozycji.
+
 **1 stycznia 2027 r.** Zaktualizowano [Kodeks pracy](prawo-pracy/WDU19740240141/index.md) i [Kodeks postępowania cywilnego](prawo-cywilne/WDU19640430296/index.md) na podstawie tekstów ujednoliconych Sejmu. Dodano 54 akty, dla których ELI podaje tę datę jako dzień wejścia w życie. Dodano również [nowelizację dotyczącą VAT](prawo-podatkowe/WDU20260001745/index.md) z 6 listopada 2026 r. [Pozycje do sprawdzenia w ELI](WERYFIKACJA-2027-01-01.csv)
 
 **31 grudnia 2026 r. · Aktualizacja częściowa** — nowe akty (159) i dwie zaktualizowane ustawy. Liczba aktów w repozytorium wynosiła po tej partii 20 437.
@@ -90,7 +92,7 @@ Raporty zbiorcze, statystyki i wyniki testów poniżej dotyczą poprzedniego pe�
 | [Prawo telekomunikacyjne](prawo-telekomunikacyjne/README.md) | 6 | [Pełna lista aktów →](prawo-telekomunikacyjne/README.md) (2 z orzecznictwem) |
 | [Prawo upadłościowe](prawo-upadlosciowe/README.md) | 15 | [Pełna lista aktów →](prawo-upadlosciowe/README.md) (3 z orzecznictwem) |
 | [Prawo zamówień publicznych](prawo-zamowien/README.md) | 17 | [Pełna lista aktów →](prawo-zamowien/README.md) (7 z orzecznictwem) |
-| [Inne](inne/README.md) | 19611 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
+| [Inne](inne/README.md) | 19617 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
 
 ## Bramka jakości
 

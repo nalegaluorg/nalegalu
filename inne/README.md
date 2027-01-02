@@ -2,7 +2,7 @@
 
 Akty prawne z dziedziny: **Inne**.
 
-Łącznie: **19611** aktów
+Łącznie: **19617** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
@@ -31,7 +31,9 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001751](WDU20260001751/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
 | [WDU20260001749](WDU20260001749/index.md) | Rozporządzenie Rady Ministrów z dnia 15 grudnia 2026 r. w sprawie Narodoweg | Rozporządzenie | obowiązujący |  |
 | [WDU20260001747](WDU20260001747/index.md) | Ustawa z dnia 6 listopada 2026 r. o szczególnych rozwiązaniach służących re | Ustawa | obowiązujący |  |
+| [WDU20260001744](WDU20260001744/index.md) | Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy - Karta Nauczyciela | Ustawa | obowiązujący |  |
 | [WDU20260001743](WDU20260001743/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001739](WDU20260001739/index.md) | Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o środkach ochrony rośli | Ustawa | obowiązujący |  |
 | [WDU20260001728](WDU20260001728/index.md) | Ustawa z dnia 6 listopada 2026 r. zmieniająca ustawę o zmianie ustawy - Pra | Ustawa | obowiązujący |  |
 | [WDU20260001721](WDU20260001721/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001719](WDU20260001719/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
@@ -71,6 +73,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001614](WDU20260001614/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001613](WDU20260001613/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260001606](WDU20260001606/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001591](WDU20260001591/index.md) | Ustawa z dnia 22 października 2026 r. zmieniająca ustawę o zmianie ustawy o | Ustawa | obowiązujący |  |
 | [WDU20260001590](WDU20260001590/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o służbie zagraniczn | Ustawa | obowiązujący |  |
 | [WDU20260001588](WDU20260001588/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001587](WDU20260001587/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
@@ -91,6 +94,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001521](WDU20260001521/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. w sprawie zapot | Rozporządzenie | obowiązujący |  |
 | [WDU20260001518](WDU20260001518/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Prawo farmaceutycz | Ustawa | obowiązujący |  |
 | [WDU20260001516](WDU20260001516/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001514](WDU20260001514/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o Centralnym Porcie  | Ustawa | obowiązujący |  |
 | [WDU20260001508](WDU20260001508/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20260001493](WDU20260001493/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 listopada 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260001491](WDU20260001491/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
@@ -102,6 +106,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001449](WDU20260001449/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20260001448](WDU20260001448/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001443](WDU20260001443/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001439](WDU20260001439/index.md) | Ustawa z dnia 18 września 2026 r. o ratyfikacji Międzynarodowej konwencji z | Ustawa | obowiązujący |  |
 | [WDU20260001437](WDU20260001437/index.md) | Rozporządzenie Rady Ministrów z dnia 23 października 2026 r. w sprawie plan | Rozporządzenie | obowiązujący |  |
 | [WDU20260001434](WDU20260001434/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001431](WDU20260001431/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
@@ -171,6 +176,7 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU20260001113](WDU20260001113/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001110](WDU20260001110/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001102](WDU20260001102/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o rehabilitacji zawodowej i | Ustawa | obowiązujący |  |
+| [WDU20260001100](WDU20260001100/index.md) | Ustawa z dnia 17 lipca 2026 r. o ratyfikacji Umowy między Rzecząpospolitą P | Ustawa | obowiązujący |  |
 | [WDU20260001099](WDU20260001099/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o nabywaniu nieruchomości p | Ustawa | obowiązujący |  |
 | [WDU20260001095](WDU20260001095/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 sierpnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260001086](WDU20260001086/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
